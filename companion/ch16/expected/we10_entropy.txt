@@ -1,0 +1,32 @@
+WE 16-10: Shannon entropy of the fission source, 1-D core row
+histories per generation, generations .. 2000, 150
+entropy bins over the row ........ 20
+maximum entropy log2(bins) ....... 4.3219 bits
+bins covering the fuel ........... 7.27
+dominance ratio k2/k1 (diffusion) .. 0.4823
+generations to cut an error 100x .. 6.3
+Full row (both sides, phi = 0 on both outer faces, h = 0.25 cm):
+k1, k2 (antisymmetric), k3 ....... 1.06017, 0.90869, 0.51110
+dominance k2/k1, full row ........ 0.8571
+symmetric ratio k3/k1, full row .. 0.4821
+generations to cut a tilt 100x ... 29.9
+gen  H uniform  H left  k uniform   k left
+---  ---------  ------  ---------  -------
+1       2.9702  0.8267    1.16493  1.09754
+2       3.0046  2.5226    1.08771  1.15533
+3       3.0228  2.8138    1.06790  1.04685
+5       3.0198  2.9797    1.03517  1.07462
+8       2.9775  2.9922    1.13271  1.13502
+10      3.0416  2.9711    1.02046  1.07852
+15      2.9856  2.9975    1.06986  1.06869
+20      3.0116  2.9818    0.98665  1.05713
+30      2.9992  3.0224    1.07322  1.06109
+50      2.9750  3.0102    1.07861  1.04274
+100     2.9853  3.0041    1.03446  1.04719
+150     2.9858  3.0040    1.10275  1.06904
+first generation in the band (uniform) .. 1
+entropy mean, sd last 50 (uniform) .. 2.9939, 0.0166
+first generation in the band (left) .. 5
+entropy mean, sd last 50 (left) .. 2.9961, 0.0193
+mean k gens 1-10 (left start) .... 1.07553
+mean k gens 51-150 (left start) .. 1.07148

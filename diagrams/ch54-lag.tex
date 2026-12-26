@@ -1,0 +1,15 @@
+% Chapter 54: gas and detector temperature. Data: data/ch54-lag.csv
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=180, ymin=20, ymax=130, xlabel={زمان از نخستین شعله (ثانیه)}, ylabel={دما ($\mathrm{{}^{\circ}C}$)}]
+    \addplot[s2] table[x=t, y=g, col sep=comma] {data/ch54-lag.csv};
+    \addplot[s1] table[x=t, y=d, col sep=comma] {data/ch54-lag.csv};
+    \addplot[sLimit] coordinates {(0,68) (180,68)};
+    \draw[dimline] (axis cs:98.7,68) -- (axis cs:140.1,68);
+    \node[note, text=cInk, anchor=south] at (axis cs:119,58) {$41\ \mathrm s$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:128,92) {گاز زیر سقف}; \node[note, text=cInk, anchor=north west] at (axis cs:142,64) {قطعه آشکارساز};
+    \node[note, text=cInk, anchor=south west] at (axis cs:2,69) {دمای کار: $68$ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

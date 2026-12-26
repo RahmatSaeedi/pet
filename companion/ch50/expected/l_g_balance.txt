@@ -1,0 +1,48 @@
+Lesson g2: the activity balance of the pool, source = decay + removal
+(bypass flow, efficiency and Chapter 55's classroom concentrations by name)
+
+removal k = eta Q / V, register volume 200 m3
+k ................................ 6.2500e-06 1/s
+1/k (mean residence before the bed) .. 44.44 h
+
+nuclide   half-life     lambda 1/s    lambda/k   atoms taken by bed
+Co-60       5.27 a    4.1669e-09     0.0007     99.9334 %
+Mn-54     312.20 d    2.5697e-08     0.0041     99.5905 %
+Zn-65     243.93 d    3.2889e-08     0.0053     99.4765 %
+Na-24      14.96 h    1.2874e-05     2.0598     32.6818 %
+Mn-56       2.58 h    7.4660e-05    11.9456      7.7246 %
+Al-28       2.25 min  5.1459e-03   823.3374      0.1213 %
+
+steady state A = lam N, N = Ndot/(lam + k), per atom/s of source:
+  Co-60   6.6627e-04 Bq per (atom/s)
+  Mn-54   4.0947e-03 Bq per (atom/s)
+  Zn-65   5.2346e-03 Bq per (atom/s)
+  Na-24   6.7318e-01 Bq per (atom/s)
+  Mn-56   9.2275e-01 Bq per (atom/s)
+  Al-28   9.9879e-01 Bq per (atom/s)
+
+inverse: the source that Chapter 55's classroom concentrations demand
+  (a classroom value of that chapter, NOT a measurement)
+  Co-60  C  1000.0 Bq/m3  A 2.000e+05 Bq  Ndot 3.002e+08 atoms/s
+  Mn-54  C  1500.0 Bq/m3  A 3.000e+05 Bq  Ndot 7.327e+07 atoms/s
+  Zn-65  C   800.0 Bq/m3  A 1.600e+05 Bq  Ndot 3.057e+07 atoms/s
+
+compare the bed rate with Chapter 55's R = C Q eta / 3600:
+  Co-60  R = 1.2500 Bq/s   (this chapter 1.2500)
+  Mn-54  R = 1.8750 Bq/s   (this chapter 1.8750)
+  Zn-65  R = 1.0000 Bq/s   (this chapter 1.0000)
+
+which Co-59 / Zn-64 mass in the water would that source need?
+  Co-60: Co-59 atoms 5.930e+20 -> element mass 0.0580 g in the pool;
+       one-box release 0.0313 g/d of the element (abundance 1.0000)
+  Zn-65: Zn-64 atoms 2.929e+21 -> element mass 0.6467 g in the pool;
+       one-box release 0.3492 g/d of the element (abundance 0.4917)
+
+steel that carries that Co at 0.1 wt % .. 31.34 g/d
+aluminium the clad releases (lesson d3) .. 0.3355 g/d
+ratio steel needed / aluminium released .. 93.4
+
+clean-up of a long-lived species after the source stops (register V)
+  Co-60  10x: removal alone  102.34 h; with decay  102.27 h
+  Zn-65  10x: removal alone  102.34 h; with decay  101.80 h
+  Na-24  10x: removal alone  102.34 h; with decay   33.45 h

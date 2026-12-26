@@ -1,0 +1,18 @@
+concentration leaving the core ... 2.2182e+06 Bq/cm3
+hold time for a factor 1e-3 (ln 1000 / lam) .. 71.06 s
+  in half-lives .................. 9.97
+hold time for a factor 1e-6 ...... 142.11 s
+volume passing in 1e-3 hold time .. 16.89 m3
+after the 3 s pipe run only ...... 0.7470
+
+remaining after core + pipe run + hold (factor and Bq/cm3)
+hold s      factor     Bq/cm3
+------  ----------  ---------
+0       7.4703e-01  1.657e+06
+10      2.8258e-01  6.268e+05
+30      4.0433e-02  8.969e+04
+60      2.1884e-03  4.854e+03
+120     6.4109e-06  1.422e+01
+saturation check: lam t_core = 0.0196 (production is far from balance)
+concentration if the core were infinitely long .. 1.1406e+08 Bq/cm3
+leaving-core / saturation ........ 0.0194

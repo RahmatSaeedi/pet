@@ -1,0 +1,8 @@
+1-D meat centre (spec hot spot) .. 79.468 C
+ny   T centre  T meat edge  T plate edge  margin share
+---  --------  -----------  ------------  ------------
+70     79.468       63.536        59.670        0.0288
+140    79.468       63.478        59.678        0.0288
+280    79.468       63.463        59.680        0.0288
+k_frame = k_clad; the side-plate groove is insulated
+fin tanh(mb) with b = 1.75 mm .... 0.5883

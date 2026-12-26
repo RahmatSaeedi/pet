@@ -1,0 +1,9 @@
+Lesson c-collision: energy given to the struck nucleus
+bin centre near 1 MeV ............ 0.9456 MeV
+nuclide     AWR  4a/(1+a)^2  Tmax keV  iso keV  aniso keV     a1
+-------  ------  ----------  --------  -------  ---------  -----
+Be-9      8.935      0.3621     342.4    171.2      143.0  0.165
+Al-27    26.750      0.1390     131.4     65.7       46.2  0.297
+Fe-56    55.454      0.0696      65.8     32.9       24.1  0.266
+Ni-58    57.438      0.0673      63.6     31.8       28.3  0.112
+iso: mean recoil T_max/2 (isotropic CM); aniso: T_max (1 - a1)/2

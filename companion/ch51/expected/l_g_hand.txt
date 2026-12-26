@@ -1,0 +1,25 @@
+--- unequal pair without rooms, guess of the node pressure
+  guess   100: 0.1146 0.2427, the duct asks for 191.4 Pa
+  guess   143: 0.0809 0.2279, the duct asks for 143.1 Pa
+--- the cell fan against the node
+  before: node 48.60, cell -10.08, difference 58.68
+          fan 96.00, filter 37.32, q 0.0600
+   after: node 126.59, cell -19.83, difference 146.42
+          fan 149.61, filter 3.18, q 0.0051
+gap flow at 0.14 Pa .............. 0.0087 m3/s
+--- both extracts keep a share of their flow, supply constant
+  100 %: corridor   2.90, laboratory  -5.43, cell -10.08
+   80 %: corridor   4.61, laboratory  -1.72, cell  -4.86
+   60 %: corridor   5.56, laboratory   0.10, cell  -1.78
+   40 %: corridor   6.84, laboratory   2.33, cell   0.97
+    0 %: corridor  12.77, laboratory  11.01, cell  10.82
+share at which the laboratory reaches the outside pressure .. 0.6308
+--- all slow down: exhausts on their curves, supply as speed
+   0.0 s:   2.897  -5.425 -10.085
+   1.0 s:   2.113  -2.867  -5.738
+   2.0 s:   1.637  -1.612  -3.526
+   4.0 s:   1.092  -0.548  -1.533
+   6.0 s:   0.787  -0.177  -0.749
+   8.0 s:   0.590  -0.041  -0.398
+  10.0 s:   0.449  -0.001  -0.235
+  12.0 s:   0.349   0.009  -0.150

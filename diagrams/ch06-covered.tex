@@ -1,0 +1,26 @@
+% Chapter 6: bare and cadmium-covered foils in the core (f = 5.4). The bars
+% are the rectangle (f) and the strip (Q0) in units of the larger total of
+% each foil: gold Q0 = 15.71, R = 1 + 5.4/15.71 = 1.34; cobalt Q0 = 1.99,
+% R = 1 + 5.4/1.99 = 3.71. Areas to scale inside each pair.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1cm, y=0.85cm]
+  % gold (right half): total 6 cm, strip share 1/1.344 = 0.744
+  % cobalt (left half): total 6 cm, strip share 1/3.714 = 0.269
+  \foreach \xo/\s/\t/\r in {7.3/0.744/{طلا}/{1.34},0/0.269/{کبالت}/{3.71}}{
+    \node[font=\small\bfseries, text=cInk] at (\xo+2.75,3.75) {\t};
+    \fill[c2] (\xo,2.3) rectangle (\xo+5.5*\s,3.1);
+    \fill[c1] (\xo+5.5*\s,2.3) rectangle (\xo+5.5,3.1);
+    \fill[c2] (\xo,0.9) rectangle (\xo+5.5*\s,1.7);
+    \draw[cInk, line width=1.6pt, rounded corners=2pt] (\xo-0.08,0.78) rectangle (\xo+5.5*\s+0.08,1.82);
+    \draw[white, line width=0.8pt] (\xo+5.5*\s,2.3) -- (\xo+5.5*\s,3.1);
+    \node[font=\small, text=cInk, anchor=north] at (\xo+2.75,0.55) {$R_\mathrm{Cd}=\r$};
+  }
+  \node[font=\footnotesize, text=cInk] at (6.4,2.7) {برهنه};
+  \node[font=\footnotesize, text=cInk] at (6.4,1.3) {پوشیده};
+  \fill[c1] (8.9,-1.15) rectangle (9.3,-0.85);
+  \node[font=\footnotesize, text=cInk, anchor=west] at (9.35,-1.0) {سهم حرارتی};
+  \fill[c2] (2.3,-1.15) rectangle (2.7,-0.85);
+  \node[font=\footnotesize, text=cInk, anchor=west] at (2.75,-1.0) {سهم اپی‌ترمال};
+\end{tikzpicture}}
+\end{document}

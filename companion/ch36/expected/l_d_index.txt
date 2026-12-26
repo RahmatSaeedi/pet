@@ -1,0 +1,24 @@
+cyclotron hot cell, peak activity .. 7.190e+10 Bq
+cyclotron hot cell, yardstick at 1 m .. 2.742e-03 Gy/h
+reactor I-131 inventory .......... 8.681e+15 Bq
+I-131 yardstick at 1 m ........... 4.434e+02 Gy/h
+reactor Mo-99 inventory .......... 1.894e+16 Bq
+Mo-99 yardstick at 1 m ........... 3.717e+02 Gy/h
+
+activity: I-131 over cyclotron ... 1.207e+05
+yardstick: I-131 over cyclotron .. 1.617e+05
+log10 activity ratio ............. 5.08
+log10 yardstick ratio ............ 5.21
+
+I-131: Gy/h per Bq ............... 5.108e-14
+Gamma F-18 over Gamma I-131 (per Bq) .. 2.63
+
+Gamma F-18 (Ch 32, uGy m2/(MBq h)) .. 0.1345
+Gamma I-131 (Ch 32, uGy m2/(MBq h)) .. 0.0511
+Gamma Mo-99 (Ch 32, uGy m2/(MBq h)) .. 0.0196
+
+heat if all hot-cell activity were F-18 .. 15.0 mW
+core decay heat one hour after shutdown .. 114.2 kW
+F-18 left after 10 h ............. 0.023
+F-18 left after 24 h ............. 1.1e-04
+I-131 left after 24 h ............ 0.917

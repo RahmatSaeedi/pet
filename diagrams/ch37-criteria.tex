@@ -1,0 +1,20 @@
+% Chapter 37: temperatures of the hot clad and published material temperatures
+% on one scale. 79.5 (Ch 21), 113 (saturation, Ch 21), 157.8 (l_hot_ria),
+% 515 (NRC 1988, through Ch 24), 582 (TECDOC-643 vol. 3).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=36mm, width=140mm, xmin=0, xmax=640, ymin=0, ymax=2, axis y line=none,
+      ymajorgrids=false, xlabel={دمای غلاف ($^\circ\mathrm{C}$)}]
+    \addplot[only marks, mark=*, mark size=2.4pt, c1] coordinates {(79.5,0.35) (157.8,0.35)};
+    \addplot[only marks, mark=diamond*, mark size=3pt, c5] coordinates {(515,0.35) (582,0.35)};
+    \addplot[only marks, mark=square*, mark size=2pt, cInkB] coordinates {(113,0.35)};
+    \node[note, anchor=south] at (axis cs:52,0.55) {کار عادی، فصل ۲۱\\$79.5$};
+    \node[note, anchor=south] at (axis cs:118,1.35) {اشباع آب\\$113$};
+    \draw[cRule] (axis cs:113,0.5) -- (axis cs:113,1.35);
+    \node[note, anchor=south] at (axis cs:195,0.55) {قله گذرای\\یک‌ونیم دلاری: $158$};
+    \node[note, anchor=south] at (axis cs:480,0.55) {آغاز تاول\\$515$};
+    \node[note, anchor=south] at (axis cs:612,0.55) {ذوب غلاف\\$582$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,43 @@
+Monte Carlo k of the bare box 46.2 x 40.5 x 60.0 cm
+40000 histories x 45 counted generations (infinite medium: 23), seed 808
+case                  k      +-  reach 0.625 eV      +-
+---------------  ------  ------  --------------  ------
+infinite medium  1.7017  0.0004          0.8267  0.0002
+bare box         1.0427  0.0007          0.5200  0.0003
+k(box)/k(infinite) ............... 0.6127
+reach(box)/reach(infinite) ....... 0.6290
+
+fate of 100 fission neutrons
+fate       infinite  bare box
+---------  --------  --------
+leak_fast       0.0      36.8
+U-238           8.5       5.5
+U-235           8.1       5.2
+other           0.8       0.5
+leak_th         0.0       1.6
+abs_th         82.7      50.4
+
+same box, deterministic routes, two choices of the edge distance d
+d from   d cm  B2 1/cm2  age exp  1/(1+M2B2)  34 groups
+-------  ----  --------  -------  ----------  ---------
+thermal  0.57   0.01273    1.008       1.117      0.896
+fast     3.73   0.00989    1.133       1.209      1.016
+
+age of the mixture to 0.625 eV, without absorption (cm2)
+age theory ....................... 39.6
+Monte Carlo ...................... 55.2
+statistical error ................ 0.2
+first flight 2 l^2/6 ............. 8.4
+Monte Carlo without the first flight .. 42.9
+Monte Carlo, U-238 scattering left out .. 59.6
+statistical error ................ 0.2
+
+fast non-leakage, to be compared with reach(box)/reach(infinite)
+edge distance     tau  exp(-B2 tau)  1/(1+B2 tau)
+---------------  ----  ------------  ------------
+thermal 0.57 cm  39.6         0.604         0.665
+thermal 0.57 cm  55.2         0.495         0.587
+fast 3.73 cm     39.6         0.676         0.718
+fast 3.73 cm     55.2         0.579         0.647
+last cell / reach(box)/reach(infinite) - 1 .. +0.028
+rms distance sqrt(6 tau), Monte Carlo .. 18.2 cm

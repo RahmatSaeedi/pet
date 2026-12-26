@@ -1,0 +1,388 @@
+1. Epithermal NAA: E = Q0/(f+Q0), the share of the rate that survives a Cd
+cover
+nuclide   s0 b  I0 b     Q0
+-------  -----  ----  -----
+Au-197   98.65  1550  15.71
+Co-59    37.18    74   1.99
+Mn-55    13.36  13.4  1.003
+Mo-98     0.13   6.7  51.54
+Zn-64     0.79  1.37  1.734
+
+position               f  Au-197   Co-59   Mn-55   Mo-98   Zn-64
+-----------------  -----  ------  ------  ------  ------  ------
+pneumatic_tube     150.0  0.0948  0.0131  0.0066  0.2557  0.0114
+graphite_row        60.0  0.2075  0.0321  0.0164  0.4621  0.0281
+flux_trap_average   23.0  0.4059  0.0796  0.0418  0.6914  0.0701
+in-core_fuel_avg     5.4  0.7442  0.2693  0.1566  0.9052  0.2431
+
+selectivity gain G = E_x / E_ref, reference Mn-55
+position               f  Au-197  Co-59  Mn-55   Mo-98  Zn-64
+-----------------  -----  ------  -----  -----  ------  -----
+pneumatic_tube     150.0  14.275  1.971  1.000  38.500  1.721
+graphite_row        60.0  12.622  1.953  1.000  28.103  1.709
+flux_trap_average   23.0   9.713  1.906  1.000  16.547  1.678
+in-core_fuel_avg     5.4   4.751  1.719  1.000   5.778  1.552
+
+price of the cover at the graphite row: irradiation time factor 1/E
+nuclide       E    1/E
+-------  ------  -----
+Au-197   0.2075   4.82
+Co-59    0.0321  31.15
+Mn-55    0.0164  60.82
+Mo-98    0.4621   2.16
+Zn-64    0.0281  35.60
+
+alpha = 0.05: Q0(alpha) with Er (Au 5.684 eV, Co 133.6 eV)
+nuclide      Q0  Q0(alpha)  change %  E(alpha=0)  E(alpha)
+-------  ------  ---------  --------  ----------  --------
+Au-197   15.712     14.416     -8.25      0.7442    0.7275
+Co-59     1.990      1.629    -18.13      0.2693    0.2318
+change % on the alpha = 0 base, in-core f
+
+2. Threshold interference at the graphite row, f = 60
+reaction         sig mb    s0 b     Q0  r=0.01  r=0.05  r=0.2    r=1
+---------------  ------  ------  -----  ------  ------  -----  -----
+Fe-56(n,p)Mn-56    1.08  13.360  1.003   0.717   3.585  14.34   71.7
+Ni-60(n,p)Co-60    2.18  37.180  1.990  0.1494  0.7471  2.989  14.94
+apparent analyte mass, ug per g of matrix; r = fast/thermal flux ratio
+the Cd cover does not help: the fast flux passes the cover
+
+reaction         bare, r=0.2  Cd-covered, r=0.2  factor 1/E
+---------------  -----------  -----------------  ----------
+Fe-56(n,p)Mn-56        14.34              872.2      60.821
+Ni-60(n,p)Co-60        2.989              93.08      31.146
+covered value = bare value / E: the true signal falls, the fast one does not
+
+3. Thermal self-shielding of plates, G = (1/2 - E3(tau))/tau
+Sigma_a of iron (1/cm) ........... 0.21737
+Sigma_a of gold (1/cm) ........... 5.8272
+Au foil thickness (cm) ........... 0.0025
+tau of the Au foil ............... 0.01457
+G of the Au foil ................. 0.96244
+
+plate cm   tau Fe     G Fe  loss %
+--------  -------  -------  ------
+0.010     0.00217  0.99233   0.767
+0.050     0.01087  0.97039   2.961
+0.100     0.02174  0.94828   5.172
+0.500     0.10869  0.82731  17.269
+loss % on the unshielded base
+
+same-matrix standard, a plate of 0.05 cm iron with known Mn
+sample plate cm  bias % (G_s / G_std - 1)
+---------------  ------------------------
+0.010                              +2.261
+0.050                              +0.000
+0.100                              -2.279
+0.500                             -14.745
+with scattering (closure of Chapter 26), iron Sigma_s 0.9867 /cm
+plate cm  G absorb only  G scatter  loss % scatter  G change %
+--------  -------------  ---------  --------------  ----------
+0.010           0.99233    0.99403           0.597       +0.17
+0.050           0.97039    0.97753           2.247       +0.74
+0.100           0.94828    0.96054           3.946       +1.29
+0.500           0.82731    0.85383          14.617       +3.21
+a same-matrix standard cancels the matrix; only the thickness difference
+stays
+
+tau 0.01: G 0.97234; thick limit 1/(2 tau) 50.00000
+tau 0.1: G 0.83709; thick limit 1/(2 tau) 5.00000
+tau 1: G 0.39031; thick limit 1/(2 tau) 0.50000
+tau 3: G 0.16369; thick limit 1/(2 tau) 0.16667
+
+4. Rotation about the ingot axis: flux 1 + a x + b x^2, x = position/R
+a = 0.1, b = 0.05; fluence average over the angle
+rho/R  no rotation, near side  far side  rotated  1 + b rho^2/(2R^2)
+-----  ----------------------  --------  -------  ------------------
+0.00                  1.00000   1.00000  1.00000             1.00000
+0.50                  1.06250   0.96250  1.00625             1.00625
+1.00                  1.15000   0.95000  1.02500             1.02500
+not rotated: max/min over the cross-section .. 1.2105
+rotated: max/min over the cross-section .. 1.02499
+
+axial: cosine profile, H_e = 76 cm, ingot length 40 cm, centre offset z0
+z0 cm  max/min, no flip  max/min, flipped  min/max flipped
+-----  ----------------  ----------------  ---------------
+0.0              1.4765            1.4765           0.6773
+5.0              1.9536            1.4765           0.6773
+10.0             3.0798            1.4765           0.6773
+15.0             8.0846            1.4765           0.6773
+flipping makes the profile symmetric about the ingot centre; it leaves the
+cosine
+dip (centre high, ends low) that the symmetric ingot already has
+share of the length with fluence >= 0.95 of the centre .. 0.3842
+
+5. Si-31 cooling and the damage of the doping capture itself
+whole-ingot Si-31 activity at EOB (TBq) .. 20.371
+1266 keV photons per decay ....... 0.00055
+1266 keV photon emission rate at EOB (GBq) .. 11.285
+A/A_EOB  cooling h  ingot activity GBq
+-------  ---------  ------------------
+1e-02        17.41               203.7
+1e-03        26.12               20.37
+1e-04        34.82               2.037
+1e-05        43.53              0.2037
+1e-06        52.23             0.02037
+t = ln(A_EOB/A) / lambda, counted from the end of irradiation
+wait for Si-31 = 1e-3 of final P (h) .. 25.495
+A/A_EOB at that wait ............. 1.1787e-03
+the two criteria differ: P residual is on the final-P base, activity on the
+EOB base
+
+S_n(Si-31) = Q of 30Si(n,g)  (keV) .. 6587.4
+recoil energy of the product for one photon of energy Q (eV) .. 752.0
+displacement threshold of Si, mean over directions (eV) .. 36
+displacement threshold of Si, minimum (eV) .. 13
+recoil / E_d ..................... 20.9
+largest recoil from the beta decay of Si-31 (eV) .. 65.0
+recoil for one 3 MeV photon of a cascade (eV) .. 156
+displaced atoms per capture, Kinchin-Pease T/(2 E_d) .. 10.44
+the same with the factor 0.8 of the NRT model .. 8.36
+mean recoil of Si from a 1 MeV neutron, isotropic elastic (eV) .. 66935
+ratio to the capture recoil ...... 89.0
+mean recoil of Si from a 0.0253 eV neutron (eV) .. 0.00169
+Si-31 atoms made per cm3 (= P per cm3) .. 4.6233e+13
+displacements per atom from the recoils, one displacement each .. 9.254e-10
+displacements per atom with T/(2 E_d) each .. 9.665e-09
+Si atoms per cm3 ................. 4.9961e+22
+upper-end value: one photon carries all of Q; a cascade shares it and lowers
+the recoil
+
+6. Penumbra of a disc aperture: edge profile and transfer function
+u at 10 percent, 90 percent ...... -0.68705
+  u90 ............................ 0.68705
+10-90 width / full penumbra U_g .. 0.68705
+x where 2 J1(x)/x = 0.1 .......... 3.4197
+period of the finest grating at MTF 0.1, in units of U_g (pi/x) .. 0.9187
+x where 2 J1(x)/x = 0.5 .......... 2.2151
+period at MTF 0.5, units of U_g .. 1.4183
+
+l cm  L/D  U_g mm  10-90 mm  period mm  total mm  time x
+----  ---  ------  --------  ---------  --------  ------
+0.5   100  0.0500    0.0344     0.0459    0.1118       1
+0.5   200  0.0250    0.0172     0.0230    0.1031       4
+0.5   400  0.0125    0.0086     0.0115    0.1008      16
+2.0   100  0.2000    0.1374     0.1837    0.2236       1
+2.0   200  0.1000    0.0687     0.0919    0.1414       4
+2.0   400  0.0500    0.0344     0.0459    0.1118      16
+5.0   100  0.5000    0.3435     0.4593    0.5099       1
+5.0   200  0.2500    0.1718     0.2297    0.2693       4
+5.0   400  0.1250    0.0859     0.1148    0.1601      16
+10.0  100  1.0000    0.6870     0.9187    1.0050       1
+10.0  200  0.5000    0.3435     0.4593    0.5099       4
+10.0  400  0.2500    0.1718     0.2297    0.2693      16
+l = detail-to-detector distance; total = U_g and detector blur in quadrature
+time x: relative exposure for the same image-plane fluence, (L/D)^2 / 100^2
+
+period at total MTF 0.1: disc x Gaussian detector (FWHM 0.10 mm)
+l cm  L/D  U_g mm  period mm  quadrature mm
+----  ---  ------  ---------  -------------
+2.0   200  0.1000     0.1465         0.1358
+5.0   200  0.2500     0.2491         0.2505
+5.0   400  0.1250     0.1590         0.1523
+10.0  200  0.5000     0.4680         0.4701
+quadrature = hypot(0.9187 U_g, detector FWHM)
+
+object thickness t above gap 2 cm, L/D = 200: back face and front face U_g
+t cm  U_g back mm  U_g front mm
+----  -----------  ------------
+1.0        0.1000        0.1500
+5.0        0.1000        0.3500
+10.0       0.1000        0.6000
+
+7. Neutron against 0.5 MeV photon attenuation per gram (neutron, 2200 m/s:
+Lamarsh for water and Al, Sears bound values for Si, Lu, Bi)
+material  neutron cm2/g  photon cm2/g  ratio n/ph
+--------  -------------  ------------  ----------
+water             3.472        0.0969       35.84
+Al              0.03839        0.0844        0.45
+Si              0.05013        0.0875        0.57
+Lu               0.2795        0.1305        2.14
+Bi              0.02648        0.1656        0.16
+
+neutron mass attenuation: water / Al .. 90.43
+photon mass attenuation: water / Al .. 1.147
+
+water layer thickness (cm) ....... 0.50
+neutron Sigma of water (1/cm) .... 3.4655
+photon 0.5 MeV mu of water (1/cm) .. 0.0967
+neutron: fraction removed by the layer .. 0.8232
+photon: fraction removed by the layer .. 0.0472
+neutron: fraction removed by 5 cm Al .. 0.4043
+photon: fraction removed by 5 cm Al .. 0.6801
+neutron: layer seen against 5 cm Al, signal ratio .. 0.1768
+photon: layer seen against 5 cm Al, signal ratio .. 0.9528
+
+water thickness that removes 5 percent of the beam
+neutron (cm) ..................... 0.01480
+0.5 MeV photon (cm) .............. 0.5304
+
+8. Ranging of the position constraint in the allocation LP
+positions  optimum value  shadow price     NTD     NAA    beam
+---------  -------------  ------------  ------  ------  ------
+0.3000            1651.5        5504.9  0.0000  0.3000  0.0000
+2.0000            6971.9        3019.9  1.6249  0.3751  0.0000
+4.0000           13011.7        3019.9  3.6249  0.3751  0.0000
+6.0000           19051.6        3019.9  5.6249  0.3751  0.0000
+7.0000           22024.2        2800.0  6.4099  0.3751  0.2150
+8.0000           24824.2        2800.0  6.4099  0.3751  1.2150
+9.0000           27022.1           0.0  6.4099  0.3751  2.0000
+shadow price = change of the optimum per extra position (value units per
+position-cycle)
+
+duals of the three upper bounds at the base case: NTD, NAA, beam
+bound        dual
+--------  -------
+NTD cap    219.91
+NAA cap   2704.91
+beam cap    -0.00
+position price ................... 2800.00
+
+no beam user: optimum ............ 21422.1
+no beam user: shadow price ....... 0.00
+positions left unused without a beam user .. 0.2150
+
+NTD t/yr  NTD positions  optimum  shadow price  beam positions
+--------  -------------  -------  ------------  --------------
+100              4.2733  20569.7           0.0          2.0000
+150              6.4099  22024.2        2800.0          0.2150
+200              8.5465  22071.5        3019.9          0.0000
+250             10.6832  22071.5        3019.9          0.0000
+
+value of a position used for NTD (per position-cycle) .. 3019.91
+value of a position used for NAA .. 5504.91
+price in kg of NTD silicon per position-cycle .. 2800.0
+
+9. Plate thickness for a given self-shielding loss (absorption only)
+G target      tau  Fe plate cm  Au foil um
+--------  -------  -----------  ----------
+0.99      0.00297      0.01364        5.09
+0.95      0.02083      0.09582       35.74
+0.90      0.05110      0.23510       87.70
+
+10. Bismuth thickness at 1 MeV: photon fraction per transmitted neutron
+t cm     T gamma  T n best   rho best  T n worst  rho worst
+----  ----------  --------  ---------  ---------  ---------
+5     2.9726e-02    0.9953  1.493e-02     0.2751  5.403e-02
+10    8.8362e-04    0.9906  4.460e-04     0.0757  5.838e-03
+15    2.6266e-05    0.9859  1.332e-05     0.0208  6.308e-04
+
+11. Thinnest layer removing 5 percent of a thermal neutron beam
+material       t5 cm
+--------  ----------
+water     1.4801e-02
+Al        4.9505e-01
+Cd        4.5066e-04
+
+12. Strong duality of the allocation LP
+primal optimum ................... 22024.18
+P x price ........................ 19600.00
+NTD cap x dual ................... 1409.63
+NAA cap x dual ................... 1014.56
+beam cap x dual .................. -0.00
+dual objective ................... 22024.18
+NTD per position-year (t) ........ 23.4013
+positions for 150 t/yr ........... 6.4099
+
+13. E in-core / E pneumatic
+Au-197 ........................... 7.85
+Mn-55 ............................ 23.58
+Mo-98 ............................ 3.54
+
+14. Design from the smallest detail: L/D for a detail of 0.2 mm at l = 5 cm
+U_g (mm) ......................... 0.2177
+L/D .............................. 229.7
+exposure relative to L/D = 100 ... 5.27
+
+15. Photon emission rate of the cooled ingot (1266 keV, 0.0554 percent)
+A/A_EOB  photons MBq
+-------  -----------
+1e-02        112.854
+1e-03         11.285
+1e-04          1.129
+
+16. Recoil displacements scale with the phosphorus made, 1/rho
+rho 10 ohm cm: dpa ............... 9.254e-09
+rho 100 ohm cm: dpa .............. 9.254e-10
+rho 1000 ohm cm: dpa ............. 9.254e-11
+
+17. Beam divergence D/L
+L/D 100: mrad, degrees ........... 10.00
+L/D 200: mrad, degrees ........... 5.00
+L/D 400: mrad, degrees ........... 2.50
+
+18. Pure gold foil of 25 um in the graphite row (factors of Chapter 26)
+whole factor ..................... 0.8389
+rate lost, percent ............... 16.1
+R_Cd that the foil shows ......... 10.88
+f read by the thin-foil formula .. 155.2
+
+19. Edge of the cadmium cover, 0.43 to 0.89 eV: change of E against 0.5 eV
+nuclide   0.43 eV, %  0.89 eV, %
+--------  ----------  ----------
+pure 1/v        +7.8       -24.9
+Mn-55           +3.5       -11.1
+Au-197          +0.2        -0.6
+
+20. g(T) of Lu-176 at two water temperatures
+g at 20 C ........................ 1.706
+g at 60 C ........................ 1.979
+change, percent (base 20 C) ...... 16.0
+
+21. Standard made of the same iron: w_s (w_x + w*)/(w_s + w*)
+w_x 100, w_s 50, w* 14.3 ug/g: reported .. 88.9
+w_x 100, w_s 100, w* 14.3 ug/g: reported .. 100.0
+w_x 100, w_s 200, w* 14.3 ug/g: reported .. 106.7
+
+22. Particles per pixel in front of the puzzle body for SNR = 3
+neutron .......................... 54
+  water in place of aluminium: mu difference (1/cm) .. +3.362
+photon 0.5 MeV ................... 85198
+  water in place of aluminium: mu difference (1/cm) .. -0.131
+photon 100 keV ................... 111599
+  water in place of aluminium: mu difference (1/cm) .. -0.290
+
+23. L/D from the total blur asked for, l = 2 cm, b = 0.1 mm
+total 0.15 mm: L/D ............... 179
+total 0.12 mm: L/D ............... 302
+total 0.11 mm: L/D ............... 436
+
+24. Half-value thickness of bismuth at 1 MeV
+cm ............................... 0.986
+half-values in 10 cm ............. 10.14
+
+25. Slit of width U in place of the disc: sin(x)/x = 0.1, x = pi U/p
+p / U ............................ 1.101
+
+26. A cobalt content by the k0 equation (invented counts), graphite row
+spectrum factor .................. 1.2214
+w of cobalt (ug/g) ............... 9.992
+without the spectrum factor (ug/g) .. 8.181
+
+26b. Zn-65: which datum makes the built k0 differ from the measured one
+abundance x photon probability of the book .. 0.24644
+built k0 over measured k0, percent .. +8.70
+sigma0 of Zn-64 used here (b) .... 0.790
+sigma0 that the measured k0 asks for (b) .. 0.7267
+k0 built with the 2024 value over measured, percent .. -1.07
+
+27. Beam tube: neutrons that enter and that arrive, per neutron made
+D 6 cm: enter (1/s) .............. 4.241e+14
+  arrive on 25 cm2 (1/s) ......... 9.375e+09
+  arrive per neutron made in the core (7.53e17 /s) .. 1.24e-08
+D 3 cm: enter (1/s) .............. 1.060e+14
+  arrive on 25 cm2 (1/s) ......... 2.344e+09
+  arrive per neutron made in the core (7.53e17 /s) .. 3.11e-09
+D 1.5 cm: enter (1/s) ............ 2.651e+13
+  arrive on 25 cm2 (1/s) ......... 5.859e+08
+  arrive per neutron made in the core (7.53e17 /s) .. 7.78e-10
+
+28. One tube built, 150 t: a whole extra position
+silicon lacks (positions) ........ 0.7850
+optimum with 7 and with 8 positions .. 21851.6
+  with 8 ......................... 24222.1
+gain of the whole position ....... 2370.6
+lack x silicon value ............. 2370.6
+
+29. The same positions with the hot cycle of 33.01 days
+all position-cycles times ........ 0.8224

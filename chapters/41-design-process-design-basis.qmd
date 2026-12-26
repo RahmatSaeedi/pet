@@ -1,0 +1,83 @@
+# فرآیند طراحی تأسیسات هسته‌ای و مبنای طراحی {#sec-ch41}
+
+<!--
+  Chapter 41 (v5, readability rewrite). Plan and log:
+  outline/plans/ch41-rewrite.md. Companion: companion/ch41/.
+  Ids of this chapter (ledger only, never in reader text): A-800...A-819, U-400...U-406.
+-->
+
+{{< include /chapters/41/_41-a-goals.qmd >}}
+
+## نظریه {#sec-ch41-theory}
+
+{{< include /chapters/41/_41-b-map.qmd >}}
+
+### از نیاز تا مبنا {#sec-ch41-c}
+
+{{< include /chapters/41/_41-c-phases.qmd >}}
+
+{{< include /chapters/41/_41-e-req.qmd >}}
+
+{{< include /chapters/41/_41-e2-alloc.qmd >}}
+
+{{< include /chapters/41/_41-c-basis.qmd >}}
+
+{{< include /chapters/41/_41-c-inputs.qmd >}}
+
+### رده، زمین‌لرزه و حاشیه {#sec-ch41-d}
+
+{{< include /chapters/41/_41-d-class.qmd >}}
+
+{{< include /chapters/41/_41-d-seismic.qmd >}}
+
+{{< include /chapters/41/_41-d2-closed.qmd >}}
+
+{{< include /chapters/41/_41-d-codes.qmd >}}
+
+{{< include /chapters/41/_41-e-margin.qmd >}}
+
+### از کاغذ تا نقشه {#sec-ch41-e}
+
+{{< include /chapters/41/_41-e-vmodel.qmd >}}
+
+{{< include /chapters/41/_41-e-trace.qmd >}}
+
+{{< include /chapters/41/_41-f-bim.qmd >}}
+
+{{< include /chapters/41/_41-f-interfaces.qmd >}}
+
+{{< include /chapters/41/_41-f2-n2.qmd >}}
+
+### بازبینی و زمان تصمیم {#sec-ch41-f}
+
+{{< include /chapters/41/_41-f-capture.qmd >}}
+
+{{< include /chapters/41/_41-f-uneven.qmd >}}
+
+{{< include /chapters/41/_41-f-review.qmd >}}
+
+{{< include /chapters/41/_41-f-estimate.qmd >}}
+
+{{< include /chapters/41/_41-f3-last.qmd >}}
+
+{{< include /chapters/41/_41-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch41-examples}
+
+{{< include /chapters/41/_41-m-examples.qmd >}}
+
+{{< include /chapters/41/_41-u-homayoun.qmd >}}
+
+{{< include /chapters/41/_41-w-pitfalls.qmd >}}
+
+{{< include /chapters/41/_41-w2-summary.qmd >}}
+
+{{< include /chapters/41/_41-x-exercises.qmd >}}
+
+{{< include /chapters/41/_41-v1-data.qmd >}}
+
+{{< include /chapters/41/_41-v-tools.qmd >}}
+
+{{< include /chapters/41/_41-y-references.qmd >}}
+
+{{< include /chapters/41/_41-z-scope.qmd >}}

@@ -1,0 +1,27 @@
+% Chapter 35, design studio DS-V: distributions of a net reading. Top: one month
+% in the office, with and without dose. Bottom: one year on the wall, two walls.
+% Data: ch35-ds5-badge.csv (companion/ch35/ds5_ledger.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[name=top, bookplot, width=118mm, height=43mm, xmin=-0.08, xmax=0.37, ymin=0, ymax=19, ytick=\empty,
+      xticklabels={}, ymajorgrids=false, title={دزیمتر کارشناس، یک ماه در دفتر}]
+    \addplot[s1] table[x=x, y=none, col sep=comma] {data/ch35-ds5-badge.csv};
+    \addplot[s2] table[x=x, y=month, col sep=comma] {data/ch35-ds5-badge.csv};
+    \draw[sLimit] (axis cs:0.0465,0) -- (axis cs:0.0465,17);
+    \node[note, anchor=west] at (axis cs:0.05,15.5) {$L_C$};
+    \draw[s1] (axis cs:0.13,11.5) -- (axis cs:0.16,11.5); \node[note, anchor=west, text=cInk] at (axis cs:0.165,11.5) {بدون دز};
+    \draw[s2] (axis cs:0.13,8) -- (axis cs:0.16,8); \node[note, anchor=west, text=cInk] at (axis cs:0.165,8) {پشت چهارده ورق};
+  \end{axis}
+  \begin{axis}[at={(top.south west)}, anchor=north west, yshift=-13mm, bookplot, width=118mm, height=43mm, xmin=-0.08, xmax=0.37,
+      ymin=0, ymax=19, ytick=\empty, ymajorgrids=false, title={دزیمتر روی دیوار، یک سال}, scaled x ticks=false,
+      xtick={0,0.1,0.2,0.3}, xticklabels={$0$,$0.1$,$0.2$,$0.3$}, xlabel={خواندن خالص ($\mathrm{mSv}$)}]
+    \addplot[s2] table[x=x, y=wall, col sep=comma] {data/ch35-ds5-badge.csv};
+    \addplot[s3] table[x=x, y=narrow, col sep=comma] {data/ch35-ds5-badge.csv};
+    \draw[sLimit] (axis cs:0.0465,0) -- (axis cs:0.0465,17);
+    \node[note, anchor=east] at (axis cs:0.043,15.5) {$L_C$};
+    \node[note, text=cInk] at (axis cs:0.113,16.3) {چهارده ورق};
+    \node[note, text=cInk] at (axis cs:0.25,16.3) {دیوار باریکه باریک};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

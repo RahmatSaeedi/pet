@@ -1,0 +1,30 @@
+WE 62-5: design a lot plan and read a zero-defect result (A-1231, A-1235)
+reader's points: p1 = 0.01, alpha = 0.05, p2 = 0.06, beta = 0.1
+smallest plan (n, c) ............. (110, 3)
+alpha of that plan ............... 0.0250
+beta of that plan ................ 0.0980
+
+The neighbours of the answer
+plan      alpha    beta
+-------  ------  ------
+(109,3)  0.0243  0.1019
+(110,3)  0.0250  0.0980
+(111,3)  0.0258  0.0943
+(110,2)  0.0987  0.0359
+(110,4)  0.0051  0.2041
+
+A delivered lot of 250: 30 items inspected, none defective
+binomial bound p_up .............. 0.09503
+3/n rule ......................... 0.10000
+p_up x N (binomial) .............. 23.758
+D max, exact (hypergeometric) .... 22
+P(zero found) at D = Dmax ........ 0.05252
+P(zero found) at D = Dmax + 1 .... 0.04561
+sampled share of the lot ......... 0.1200
+
+The same result if defects arrive in clusters (beta-binomial)
+icc   P(zero) p=0.02  P(zero) p=0.05
+----  --------------  --------------
+0.00          0.5455          0.2146
+0.05          0.6917          0.3942
+0.20          0.8342          0.6336

@@ -1,0 +1,11 @@
+% Chapter 45: four boxes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, ybar, bar width=9mm, width=120mm, ymin=0, ymax=2.9, xmin=0.4, xmax=4.6, xtick={1,2,3,4},
+    xticklabels={{هم‌کف،\\سفت},{هم‌کف،\\$4\ \mathrm{Hz}$},{بام،\\سفت},{بام،\\$4\ \mathrm{Hz}$}}, xticklabel style={align=center, font=\footnotesize, text=cInkB}, ylabel={شتاب مطلق جعبه ($g$)}, nodes near coords={\pgfmathprintnumber[fixed, fixed zerofill, precision=2]{\pgfplotspointmeta}}, nodes near coords align={below}, every node near coord/.append style={font=\footnotesize, text=cInk}]
+    \addplot[fill=c1!55, draw=c1] coordinates {(1,0.24)(2,0.69)(3,0.60)(4,2.45)};
+    \draw[sLimit] (axis cs:0.4,0.8) -- (axis cs:4.6,0.8) node[pos=0.17, above, note] {آغاز کشش مهار: $0.8\,g$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

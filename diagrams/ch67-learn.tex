@@ -1,0 +1,12 @@
+% Chapter 67: findings inside one organisation and between two
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=12, ymin=0, ymax=10, xtick={0,2,4,6,8,10,12}, ytick={0,2,4,6,8,10}, xlabel={تعداد تمرین‌ها}, ylabel={تعداد یافته‌های باز}]
+    \addplot[s1, mark=*, mark size=1.3pt, mark options=solid] coordinates {(0,0.000) (1,5.000) (2,7.025) (3,7.845) (4,8.177) (5,8.312) (6,8.366) (7,8.388) (8,8.397) (9,8.401) (10,8.402) (11,8.403) (12,8.403)};
+    \addplot[s2, mark=*, mark size=1.3pt, mark options=solid] coordinates {(0,0.000) (1,1.000) (2,1.830) (3,2.519) (4,3.091) (5,3.565) (6,3.959) (7,4.286) (8,4.557) (9,4.783) (10,4.970) (11,5.125) (12,5.254)};
+    \node[text=cInk, anchor=south] at (axis cs:7,8.5) {درون یک سازمان: $5$ یافته تازه در هر تمرین};
+    \node[text=cInk, anchor=north] at (axis cs:8.6,3.9) {میان دو سازمان: $1$ یافته تازه در هر تمرین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

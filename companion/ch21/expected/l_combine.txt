@@ -1,0 +1,32 @@
+Teaching subfactors for the HRR hot channel (A-401) and combinations
+item                type     Fq  Fbulk  Ffilm
+------------------  ----  -----  -----  -----
+meat_thickness      rand  1.070  1.000  1.070
+u235_homogeneity    rand  1.100  1.000  1.100
+u235_loading        rand  1.030  1.015  1.030
+power_density_calc  rand  1.100  1.050  1.100
+flow_distribution   rand  1.000  1.100  1.079
+power_measurement   syst  1.050  1.050  1.050
+flow_measurement    syst  1.000  1.050  1.040
+h_correlation       syst  1.000  1.000  1.200
+channel_gap         rand  1.000  1.078  1.014
+
+method       Fq  Fbulk  Ffilm  Tw max    ONB    OFI  CHFR M
+--------  -----  -----  -----  ------  -----  -----  ------
+spec 1.2  1.200  1.200  1.200   79.50  2.248  3.663    7.08
+det       1.400  1.394  1.913   99.53  1.433  3.154    5.98
+stat      1.168  1.154  1.276   81.28  2.130  3.808    7.30
+mixed     1.219  1.254  1.546   89.04  1.764  3.506    6.94
+
+Monte Carlo: 20000 samples, each random tolerance = 2 sigma
+one-sided level of k sigma ....... 0.9772
+Fq: MC quantile / RSS ............ 1.1677 / 1.1606
+Fbulk: MC quantile / RSS ......... 1.1423 / 1.1373
+Ffilm: MC quantile / RSS ......... 1.1908 / 1.1796
+
+our core (water-filled trap; F film 2.10, F rise 1.9, He 0.76 m),
+same engineering factors:
+method            Fq  Fbulk  Ffilm  Tw max    ONB    OFI  CHFR M
+-------------  -----  -----  -----  ------  -----  -----  ------
+trap spec 1.2  1.200  1.200  1.200   91.81  1.702  2.699    5.22
+trap mixed     1.219  1.254  1.546  103.95  1.339  2.583    5.11

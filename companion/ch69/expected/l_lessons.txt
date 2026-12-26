@@ -1,0 +1,84 @@
+The puzzle by hand: normal curve with the mean, sd and correlation
+rho    mean      sd    corr   budget  sd of sum       z       P
+---  ------  ------  ------  -------  ---------  ------  ------
+0.0  1.0632  0.3838  0.0000  13.4255     1.2137  2.3019  0.9893
+0.3  1.0632  0.3838  0.2872  13.4255     2.2981  1.2157  0.8880
+0.6  1.0632  0.3838  0.5852  13.4255     3.0384  0.9195  0.8211
+0.9  1.0632  0.3838  0.8944  13.4255     3.6511  0.7652  0.7779
+1.0  1.0632  0.3838  1.0000  13.4255     3.8380  0.7279  0.7667
+
+Relative spread of a sum of n equal items over that of one item
+n    rho 0    0.3    0.6      1
+---  -----  -----  -----  -----
+1    1.000  1.000  1.000  1.000
+2    0.707  0.806  0.894  1.000
+5    0.447  0.663  0.825  1.000
+10   0.316  0.608  0.800  1.000
+20   0.224  0.579  0.787  1.000
+100  0.100  0.554  0.777  1.000
+
+each of ten must reach, for 0.80 together .. 0.9779
+   and for five .................. 0.9564
+
+Class 3 band on the base estimate, two readings
+  interval 0.80: sigma 0.1894  P(X>E) 0.5412  P80/E 1.1961  contingency 3.409
+  interval 0.90: sigma 0.1476  P(X>E) 0.5529  P80/E 1.1547  contingency 2.690
+
+annual fixed cost, option B ...... 3625931 cu
+crf(0.08, 20) .................... 0.10185
+crf(0.05, 20) .................... 0.08024
+
+Staged plan against the large one: where do they tie?
+gap low, base, high .............. +13.855  -1.855  -11.453
+p(high), p(low) stays 0.30 ....... 0.298
+p(low), others in proportion ..... 0.249
+
+The two rules by hand on small cases
+  six items of the campus
+      means 3.641 4.897 2.992 1.416 0.714 0.619
+      sds   0.549 0.989 0.760 0.214 0.144 0.157
+      mean of sum 14.279  sd of sum 1.396  money for 0.80 15.454
+     correlation 0.3
+      means 3.641 4.897 2.992 1.416 0.714 0.619
+      sds   0.549 0.989 0.760 0.214 0.144 0.157
+      mean of sum 14.279  sd of sum 1.934  money for 0.80 15.906
+  four items, median 5, sigma 0.30
+      means 5.230 5.230 5.230 5.230
+      sds   1.605 1.605 1.605 1.605
+      mean of sum 20.921  sd of sum 3.210  money for 0.80 23.622
+     correlation 0.3
+      means 5.230 5.230 5.230 5.230
+      sds   1.605 1.605 1.605 1.605
+      mean of sum 20.921  sd of sum 4.425  money for 0.80 24.644
+four single envelopes at 0.80 .... 25.744
+  10 tasks, 100 d, sigma 0.25: each 0.9779, z 2.013, day 165.4; one 123.4
+  3 tasks, 100 d, sigma 0.20: each 0.9283, z 1.463, day 134.0; one 118.3
+  simulated: 23.51  24.36  134.00 (money, rho 0.3, day)
+correlation of the costs, sigma 0.35, 0.3 of logs .. 0.2872
+
+How safe is one task in a year of state g (sigma cancels), correlation 0.3?
+g   one task  all ten
+--  --------  -------
+-1     0.952    0.609
++0     0.843    0.181
++1     0.637    0.011
+mean of p(g) to the tenth ........ 0.2754
+
+Class 3 to class 2, same base estimate: contingency and MEAN cost
+  class 3: mean 18.053   cont. 0.80 3.409
+  class 2: mean 17.721   cont. 0.80 2.278
+
+Inflation by two roads: nominal 0.08, inflation 0.03, one unit after 30 a
+real rate ........................ 0.04854
+constant money at the real rate .. 0.2412
+money of the day at the nominal rate .. 0.2412
+mixed up: constant money at the nominal rate .. 0.0994
+
+The staged plan in the high future: why it stays behind the large one
+9 Mcu of year three today ........ 7.144 Mcu
+building dearer today ............ 1.144 Mcu
+doses not sold in three years .... 10.308 Mcu
+large minus staged, high future .. 11.453 Mcu
+staged minus large, low future ... 13.855 Mcu
+p(low) at the tie, the rest to the middle .. 0.240
+mean if we ALWAYS enlarge ........ 7.12 Mcu

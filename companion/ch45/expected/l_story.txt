@@ -1,0 +1,57 @@
+ground peak (Ch 42, 475 a) ....... 0.2422 g
+floor peaks 1, 2, 3 (g) .......... 0.2968  0.5160  0.6046
+roof peak / ground peak .......... 2.497
+box weight ....................... 39.240 kN
+uplift onset B/(2h), no vertical .. 0.800 g
+
+case                          a g    T kN   V kN   linear ellipse
+ground, 4 Hz                0.690    0.00   6.77   0.271   0.073
+roof, 4 Hz                  2.452   21.61  24.06   1.683   1.445
+ground, rigid               0.242    0.00   2.38   0.095   0.009
+roof, rigid                 0.605    0.00   5.93   0.237   0.056
+roof, 30 Hz                 0.614    0.00   6.02   0.241   0.058
+roof, damping 0.10          1.716   11.99  16.84   1.073   0.613
+roof, mass at 0.5 m         2.452    5.57  24.06   1.148   0.960
+floor 1, 4 Hz               0.701    0.00   6.88   0.275   0.076
+floor 2, 4 Hz               1.665   11.31  16.33   1.030   0.569
+box / its floor: ground .......... 2.850
+box / its floor: roof ............ 4.056
+upper box / lower box ............ 3.553
+linear sum = 1 at ................ 1.628 g
+
+box frequency sweep, damping 0.03: peak acceleration (g)
+ f Hz   ground   roof   linear(roof)
+ 2.000   0.517   1.052     0.523
+ 2.500   0.552   1.642     1.011
+ 3.000   0.690   4.778     3.609
+ 3.183   0.574   5.154     3.921
+ 3.500   0.592   3.567     2.606
+ 4.000   0.690   2.452     1.683
+ 4.500   0.577   1.549     0.934
+ 5.000   0.516   1.237     0.676
+ 6.000   0.596   1.220     0.662
+ 8.000   0.509   1.548     0.933
+10.000   0.406   0.774     0.304
+15.000   0.414   0.652     0.256
+30.000   0.280   0.614     0.241
+
+building frequencies multiplied by x; box 4 Hz on the roof
+  x 0.85  f1  2.71 Hz  a  1.254 g  linear  0.690
+  x 0.90  f1  2.86 Hz  a  1.705 g  linear  1.063
+  x 1.00  f1  3.18 Hz  a  2.452 g  linear  1.683
+  x 1.10  f1  3.50 Hz  a  3.635 g  linear  2.663
+  x 1.15  f1  3.66 Hz  a  4.248 g  linear  3.170
+
+box as a fourth mass that pushes back on the roof
+  f 4.000 Hz: alone  2.452 g  coupled  2.166 g  linear  1.446
+  f 3.183 Hz: alone  5.154 g  coupled  3.439 g  linear  2.500
+box mass / building mass ......... 0.0073
+
+400 random records of the same recipe, each scaled to 0.2422 g
+case            mean g    sd   se(mean)  tension>0  linear>1  ellipse>1
+ground 4 Hz     0.716  0.112   0.0056     0.2225    0.0000    0.0000
+roof rigid      0.790  0.116   0.0058     0.4350    0.0000    0.0000
+roof 4 Hz       2.639  0.407   0.0204     1.0000    0.9975    0.9075
+standard error of the ellipse share .. 0.0145
+smallest upper / lower box ratio .. 2.527
+mean upper / lower box ratio ..... 3.723

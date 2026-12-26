@@ -1,0 +1,21 @@
+% Chapter 47, design studio DS-VIII: wet face at the foot of the cantilever wall.
+% Values: companion/ch47/expected/ds8_pool.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=120mm, height=70mm, ybar stacked, bar width=11mm, ymin=0, ymax=4.6,
+      xmin=0.4, xmax=5.6, xtick={1,2,3,4,5}, xticklabels={{بدون زلزله},SC-A,SC-B,SC-C,SC-D}, x tick label style={text=cInk},
+      ylabel={تنش وجه تر، پای دیوار ($\mathrm{MPa}$)},
+      legend style={at={(0.5,-0.17)}, anchor=north, legend columns=3}, area legend]
+    \addplot[draw=c1, fill=c1!35] coordinates {(1,1.495) (2,1.495) (3,1.495) (4,1.495) (5,1.495)};
+    \addplot[draw=c2, fill=c2!45] coordinates {(1,0) (2,0.402) (3,0.507) (4,0.689) (5,1.022)};
+    \addplot[draw=c4, fill=c4!45] coordinates {(1,0) (2,0.545) (3,0.687) (4,0.933) (5,1.385)};
+    \legend{آب ساکن, آب شتاب‌دار, جرم خود دیوار}
+    \draw[sLimit] (axis cs:0.4,2.5) -- (axis cs:5.6,2.5);
+    \node[note, anchor=south west, text=cInk] at (axis cs:0.42,2.52) {استحکام کششی بتن (فرض): $2.5$};
+    \node[note, anchor=south, text=cInk] at (axis cs:1,1.52) {$1.50$};
+    \node[note, anchor=south, text=cInk] at (axis cs:4,3.14) {$3.12$};
+    \node[note, anchor=south, text=cInk] at (axis cs:5,3.92) {$3.90$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

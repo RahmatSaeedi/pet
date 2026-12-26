@@ -1,0 +1,19 @@
+Pressure at the core inlet: benchmark against the teaching pool
+benchmark inlet pressure ......... 1.70 bar abs
+water column that gives it ....... 7.05 m
+static pressure at 8.5 m ......... 1.841 bar abs
+difference of the two columns .... 1.45 m
+
+(the force of the flow on one element: l_a_element.txt)
+
+N-16 left over after the rise from the core to the surface (7.13 s)
+route                      speed m/s   time s   exp(-lam t)
+upward jet (assumed)          1.00       8.5   4.377e-01
+upward plume (assumed)        0.10      85.0   2.578e-04
+downward core flow: the water leaves by the pipe, not by the surface
+
+Natural-circulation valve (flapper) of Chapter 22 A-423 as a resistor
+flow / nominal   Q m3/s   speed m/s   dp Pa
+        0.01    0.0028      0.088         5.8
+        0.05    0.0139      0.442       145.7
+        1.00    0.2778      8.846     58282.1

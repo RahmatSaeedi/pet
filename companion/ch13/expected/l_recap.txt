@@ -1,0 +1,16 @@
+Point-kinetics constants of the HRR LEU core (ANL families)
+beta (sum of six families) ....... 0.007275
+1 dollar ......................... 727.5 pcm
+Lambda ........................... 43.74 us
+beta/Lambda ...................... 166.33 1/s
+Lambda/beta ...................... 6.012 ms
+sum beta_i/lambda_i .............. 0.09186 s
+mean delay sum/beta .............. 12.625 s
+one-group lambda = beta/sum ...... 0.07920 1/s
+
+step $  rho pcm    jump  period T s  small-rho T s
+------  -------  ------  ----------  -------------
+0.05      36.38  1.0526     218.394         252.63
+0.10      72.75  1.1111      94.276         126.31
+0.20     145.51  1.2500      34.919          63.16
+0.50     363.77  2.0000       5.371          25.26

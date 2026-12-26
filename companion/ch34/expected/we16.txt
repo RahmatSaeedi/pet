@@ -1,0 +1,6 @@
+WE 34-16: patient chain with 370 MBq and walk speed 1.2 m/s
+speed 0.8 m/s: pass dose 0.02379 uSv, 4500 patients 0.1070 mSv/a at 1 m
+speed 1.2 m/s: pass dose 0.01586 uSv, 4500 patients 0.0714 mSv/a at 1 m
+uptake room per visit at 1 m, 370 MBq (uSv) .. 26.513
+same, 250 MBq (uSv) .............. 17.914
+ratio 370/250 .................... 1.480

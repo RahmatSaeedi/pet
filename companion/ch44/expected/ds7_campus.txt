@@ -1,0 +1,142 @@
+task 3: footprint 12027 m2, x 3.5 = 42093 m2; grid 32400 m2; difference 9693
+ratio at which the land equals the grid .. 2.694
+all units two storeys ............ 24255 m2
+scanners added, footprint of imaging, share of its 3600 m2 cell, land over
+      footprint
+  0  2000  0.556  3.50
+  1  2280  0.633  3.42
+  2  2560  0.711  3.34
+  3  2840  0.789  3.27
+  4  3120  0.867  3.20
+  5  3400  0.944  3.14
+without the reactor building: 33645 m2, over the grid by 0.038; ratio may fall
+      0.037
+
+task 4: price q from which a layout is first, zoned
+q from       J  N_x       layout
+------  ------  ---  -----------
+0.00    843.15   68  CAT/RPF/WML
+0.03    843.24   65  CAT/RPF/MLW
+4.96    872.99   59  RAT/PCF/WML
+6.61    925.83   51  RTA/PFC/WLM
+6.80    953.04   47  ATC/RPF/MLW
+  points on the front: 10
+task 4: price q from which a layout is first, all
+q from        J  N_x       layout
+------  -------  ---  -----------
+0.00     841.42   66  MAT/RPF/WLC
+0.14     842.44   59  MAT/RPF/CLW
+1.07     851.02   51  WAT/RPF/MLC
+7.67     881.69   47  CAT/PLF/RMW
+13.42    921.95   44  CAT/PLF/WRM
+16.53    988.06   40  FTA/CPL/WRM
+32.55   1085.73   37  WTM/PFA/RCL
+  points on the front: 9
+price of the zoning rule: q=0: 0.2 %  q=1: 0.8 %  q=3: 3.4 %  q=5: 5.6 %  q=7:
+      6.1 %  q=10: 5.3 %  q=15: 4.8 %
+flow weights, q = 5: 18 of 36 changes give another layout
+    people x 1.10 -> CAT/RPF/MLW, loss of the old one 0.43 %
+    people x 0.75 -> RTA/PFC/WLM, loss of the old one 1.68 %
+    people x 1.25 -> CAT/RPF/MLW, loss of the old one 1.05 %
+    people x 0.50 -> RTA/PFC/WLM, loss of the old one 5.49 %
+    people x 1.50 -> CAT/RPF/MLW, loss of the old one 1.94 %
+    patients x 1.25 -> RTA/PFC/WLM, loss of the old one 0.05 %
+    patients x 1.50 -> RTA/PFC/WLM, loss of the old one 1.17 %
+    material x 1.10 -> CAT/RPF/MLW, loss of the old one 0.07 %
+    material x 1.25 -> CAT/RPF/MLW, loss of the old one 0.20 %
+    material x 1.50 -> CAT/RPF/MLW, loss of the old one 0.42 %
+    product x 0.90 -> CAT/RPF/MLW, loss of the old one 0.28 %
+    product x 0.75 -> CAT/RPF/MLW, loss of the old one 0.76 %
+    product x 0.50 -> TAF/CRP/WML, loss of the old one 2.40 %
+    waste x 1.25 -> CAT/RPF/MLW, loss of the old one 0.03 %
+    waste x 1.50 -> CAT/RPF/MLW, loss of the old one 0.08 %
+    maintenance x 0.90 -> CAT/RPF/MLW, loss of the old one 0.00 %
+    maintenance x 0.75 -> CAT/RPF/MLW, loss of the old one 0.04 %
+    maintenance x 0.50 -> CAT/RPF/MLW, loss of the old one 0.10 %
+conflict scores, q = 5: 27 of 66 changes give another layout
+    relations in all these first layouts: TA 1.00, Pmid 1.00, RP 1.00
+trip table, one row by a half, q = 5: 32 of 86 give another layout; relations
+      TA 1.00, Pmid 1.00, RP 1.00
+no reactor trips, q = 5: RTA/CFP/WML
+flow weights, q = 10: 5 of 36 changes give another layout
+    people x 0.50 -> RTA/PFC/WLM, loss of the old one 0.20 %
+    people x 1.50 -> TAF/CRP/WML, loss of the old one 1.22 %
+    material x 0.50 -> ATF/CRP/MWL, loss of the old one 0.07 %
+    product x 1.25 -> RTA/PFC/WLM, loss of the old one 0.12 %
+    product x 1.50 -> RTA/PFC/WLM, loss of the old one 1.09 %
+conflict scores, q = 10: 15 of 66 changes give another layout
+    relations in all these first layouts: TA 1.00, Pmid 1.00, RP 0.99
+trip table, one row by a half, q = 10: 9 of 86 give another layout; relations
+      TA 1.00, Pmid 1.00, RP 1.00
+no reactor trips, q = 10: RTA/CFP/WML
+
+the order in which the six flows choose their streets: 720 orders
+  q=   3:   6 first layouts; order of Ch 43 agrees in 404 of 720; TA 1.00,
+      Pmid 1.00, RP 0.97
+  q=   5:  10 first layouts; order of Ch 43 agrees in  23 of 720; TA 1.00,
+      Pmid 1.00, RP 0.97
+  q=   7:  18 first layouts; order of Ch 43 agrees in  18 of 720; TA 1.00,
+      Pmid 1.00, RP 0.97
+  q=  10:  23 first layouts; order of Ch 43 agrees in 105 of 720; TA 1.00,
+      Pmid 0.99, RP 0.91
+  q=  15:  28 first layouts; order of Ch 43 agrees in  65 of 720; TA 1.00,
+      Pmid 1.00, RP 0.90
+  q=  20:  27 first layouts; order of Ch 43 agrees in  70 of 720; TA 1.00,
+      Pmid 1.00, RP 0.80
+  different first layouts over these prices: 37; by chance TA 0.67, Pmid 0.75,
+      RP 0.50
+  Z5 kept at q = 10: loss over the best of the same order, median 2.8 %, above
+      5 % in 29 % of the orders, at most 10.6 %
+  a zoned layout beats the designer's in both numbers in 720 of 720 orders
+best streets (stored by ds7_streets): winner, price of processing in the
+      middle row, of imaging beside administration
+  q= 5 CAT/RPF/WML J 843.1 N_x 46; -3.9 %, -13.2 %
+  q= 7 RAT/CPF/WML J 854.0 N_x 44; -2.6 %, -12.0 %
+  q=10 RAT/CPF/WML J 854.0 N_x 44; -1.0 %, -10.0 %
+  q=12 RAT/CPF/WML J 854.0 N_x 44; -0.0 %, -8.7 %
+  q=15 PAT/CRF/WML J 926.5 N_x 38; +0.8 %, -8.1 %
+  q=20 PAT/CRF/WML J 926.5 N_x 38; +0.4 %, -7.2 %
+  q=30 ATF/RPC/LMW J 996.3 N_x 35; -1.0 %, -6.9 %
+  q=40 ATF/RPC/LMW J 996.3 N_x 35; -2.1 %, -7.0 %
+  CAT/RPF/WML: N_x from 53 to 80
+  CAT/RPF/MLW: N_x from 58 to 75
+  RAT/PCF/WML: N_x from 53 to 68
+  RTA/PFC/WLM: N_x from 48 to 57
+  ATC/RPF/MLW: N_x from 47 to 54
+
+task 5: plug thickness 2.0286 m; corridor for plug 1.7779, for yoke 1.8385 m
+clearance at which the yoke passes 1.8 m .. 0.0819 m
+each cm of clearance widens the corridor by .. 2.12 cm
+plug thickness from which the plug governs .. 2.200 m
+  over today's ................... 0.084
+  x 0.90: plug thickness -> 1.838; clearance -> 1.817 m
+  x 1.10: plug thickness -> 1.850; clearance -> 1.860 m
+  x 0.75: plug thickness -> 1.838; clearance -> 1.785 m
+  x 1.25: plug thickness -> 1.957; clearance -> 1.892 m
+  x 0.50: plug thickness -> 1.838; clearance -> 1.732 m
+  x 1.50: plug thickness -> 2.136; clearance -> 1.945 m
+longest plug a 2.0 m corridor turns .. 2.657 m
+half yoke that passes 1.8 m: width 1.046 m (-4.9 %) or length 2.291 m (-4.5 %)
+plug mass (Ch 44) ................ 6.719 t
+
+growth, expected present value (million): retrofit 6.554  provision 5.726
+      modular 5.298
+  only low: retrofit 3.538  provision 2.903  modular 2.747
+  only base: retrofit 5.978  provision 4.709  modular 4.639
+  only high: retrofit 10.723  provision 10.583  modular 9.169
+cost inputs changed alone: 54 tests, same order in 54
+smallest lead of modular over provision .. 0.283
+lead today ....................... 0.428 million
+modular surcharge equal to provision .. 0.414
+loss of works below which the late way beats modular .. 0.175 million/a
+cost of the place at which modular equals provision, surcharge 0.15 .. 0.428
+      million
+cost of the place at which modular equals provision, surcharge 0.30 .. 0.185
+      million
+need never comes: retrofit 0.00  provision 0.28  modular 0.00; with
+      probability 0.9: retrofit 0.66  provision 0.83  modular 0.53
+late below modular at any probability of 'never' .. False
+loss of a closure in the modular way at which it equals provision .. 0.311
+      million/a
+0.43 million over the footprint of five scanners .. 305 per m2
+rework of a concept decision 8.4, mean 4.12

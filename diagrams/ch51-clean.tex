@@ -1,0 +1,20 @@
+% Chapter 51: steady particle level against the air change rate. Data: data/ch51-*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=4, xmax=400, ymin=1e3, ymax=1e7, xtick={5,10,20,50,100,200,400}, xticklabels={$5$,$10$,$20$,$50$,$100$,$200$,$400$}, xlabel={تعویض هوا در ساعت}, ylabel={ذره در مترمکعب}]
+    \addplot[s1] table[x=n, y=a, col sep=comma] {data/ch51-clean.csv};
+    \addplot[s2] table[x=n, y=b, col sep=comma] {data/ch51-clean.csv};
+    \addplot[sLimit] coordinates {(4,352000) (400,352000)};
+    \addplot[sLimit] coordinates {(4,3520) (400,3520)};
+    \addplot[sLimit] coordinates {(4,3520000) (400,3520000)};
+    \fill[c5] (axis cs:20,600000) circle (2.2pt);
+    \node[note, text=cInk, anchor=south east] at (axis cs:390,3700000.0) {$\mathrm{C}$ هنگام کار، $3\,520\,000$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:390,370000.0) {$\mathrm{B}$ هنگام کار، $352\,000$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.4,3700.0) {$\mathrm{A}$ هنگام کار، $3520$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:21,750000.0) {اتاق ما};
+    \node[note, text=cInk, anchor=south west] at (axis cs:125,105000.0) {چشمه پایه};
+    \node[note, text=cInk, anchor=south west] at (axis cs:30,44000.0) {چشمه یک‌دهم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

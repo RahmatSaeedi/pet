@@ -1,0 +1,11 @@
+% Chapter 50: carrying capacity of the water against the need
+% Numbers and data: companion/ch50/l_d.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=42mm, xmode=log, xmin=0.001, xmax=100, ymin=-0.6, ymax=2.6, y dir=reverse, ymajorgrids=false, xmajorgrids=true, ytick={0,1,2}, yticklabels={{باید حل شود},{ظرفیت آب، $\mathrm{pH}=5.7$},{ظرفیت آب، $\mathrm{pH}=5.0$}}, yticklabel style={font=\footnotesize, text=cInk}, xlabel={مول آلومینیم در روز}]
+    \draw[draw=c5, fill=c5!50] (axis cs:0.001,-0.25) rectangle (axis cs:0.00784,0.25); \draw[draw=c1, fill=c1!60] (axis cs:0.001,0.75) rectangle (axis cs:0.7075,1.25); \draw[draw=c1, fill=c1!60] (axis cs:0.001,1.75) rectangle (axis cs:8.68,2.25);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.0085,0) {$0.0078$}; \node[note, text=cInk, anchor=west] at (axis cs:0.78,1) {$0.71$}; \node[note, text=cInk, anchor=west] at (axis cs:9.6,2) {$8.7$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

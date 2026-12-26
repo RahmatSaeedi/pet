@@ -1,0 +1,64 @@
+# مدیریت ساخت و سوابق کیفیت {#sec-ch64}
+
+<!--
+  Chapter 64 (v5, readability rewrite). Plan and log: outline/plans/ch64-rewrite.md. Companion: companion/ch64/.
+  Ids of this chapter (ledger only, never in reader text): A-1260...A-1279, U-630...U-639.
+-->
+
+{{< include /chapters/64/_64-a-goals.qmd >}}
+
+## نظریه {#sec-ch64-theory}
+
+{{< include /chapters/64/_64-b-map.qmd >}}
+
+{{< include /chapters/64/_64-c-evid.qmd >}}
+
+{{< include /chapters/64/_64-e-fin.qmd >}}
+
+{{< include /chapters/64/_64-c-group.qmd >}}
+
+{{< include /chapters/64/_64-e-meas.qmd >}}
+
+{{< include /chapters/64/_64-d-hold.qmd >}}
+
+{{< include /chapters/64/_64-d-pod.qmd >}}
+
+{{< include /chapters/64/_64-d-flaw.qmd >}}
+
+{{< include /chapters/64/_64-d-second.qmd >}}
+
+{{< include /chapters/64/_64-c-qual.qmd >}}
+
+{{< include /chapters/64/_64-f-sigma.qmd >}}
+
+{{< include /chapters/64/_64-f-fck.qmd >}}
+
+{{< include /chapters/64/_64-g-ncr.qmd >}}
+
+{{< include /chapters/64/_64-g-trace.qmd >}}
+
+{{< include /chapters/64/_64-g-record.qmd >}}
+
+{{< include /chapters/64/_64-h-turn.qmd >}}
+
+{{< include /chapters/64/_64-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch64-examples}
+
+{{< include /chapters/64/_64-m-examples.qmd >}}
+
+{{< include /chapters/64/_64-u-homayoun.qmd >}}
+
+{{< include /chapters/64/_64-w-pitfalls.qmd >}}
+
+{{< include /chapters/64/_64-w2-summary.qmd >}}
+
+{{< include /chapters/64/_64-x-exercises.qmd >}}
+
+{{< include /chapters/64/_64-v1-data.qmd >}}
+
+{{< include /chapters/64/_64-v-tools.qmd >}}
+
+{{< include /chapters/64/_64-y-references.qmd >}}
+
+{{< include /chapters/64/_64-z-scope.qmd >}}

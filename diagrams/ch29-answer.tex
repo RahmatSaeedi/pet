@@ -1,0 +1,14 @@
+% Chapter 29: the answer to the puzzle: where 900 W goes, and through which area.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \node[blkB, minimum width=26mm] (a) at (12.6,0) {باریکه\\ $900\ \mathrm{W}$};
+  \node[blk, minimum width=30mm] (b) at (8.6,0) {دو ورقه پنجره\\ $37\ \mathrm{W}$};
+  \node[blkA, minimum width=30mm] (c) at (4.4,0) {آب، جوشان\\ $863\ \mathrm{W}$};
+  \node[blkC, minimum width=30mm] (d) at (0,0) {دیواره و آب خنک‌کن\\ $863\ \mathrm{W}$};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow, draw=c3] (b) -- ++(0,-1.35); \node[note, anchor=north] at (8.6,-1.4) {هلیم سرد};
+  \fill[c2!55] (4.18,1.1) rectangle (4.62,1.54); \node[note, anchor=south] at (4.4,1.6) {$0.79\ \mathrm{cm^2}$، $1099\ \mathrm{W/cm^2}$};
+  \fill[c3!45] (-.73,-2.45) rectangle (.73,-.99); \node[note, anchor=north] at (0,-2.5) {$8.7\ \mathrm{cm^2}$، $100\ \mathrm{W/cm^2}$};
+\end{tikzpicture}}
+\end{document}

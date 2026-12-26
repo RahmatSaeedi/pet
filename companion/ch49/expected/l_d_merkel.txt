@@ -1,0 +1,27 @@
+Chapter 49, lesson d2: the Merkel integral by hand-sized pieces
+hot water, cold water ............ 37.209, 30.000 degC
+range R .......................... 7.2095 K
+c_w .............................. 4179.2 J/(kg K)
+L/G (mass of water per mass of dry air) .. 1.00
+air in: h_in ..................... 64.171 kJ/kg
+air out by balance: h_out ........ 94.301 kJ/kg
+
+four tower-practice stations (fractions 0.1 0.4 0.6 0.9 of the range)
+T degC   h_air    h_sat  h_sat-h    1/dh
+------  ------  -------  -------  ------
+30.721  67.184  103.644   36.460  0.0274
+32.884  76.223  115.919   39.696  0.0252
+34.326  82.249  124.806   42.557  0.0235
+36.489  91.288  139.308   48.020  0.0208
+(h in kJ/kg dry air; 1/dh = 1/(h_sat - h) in kg/kJ)
+
+four-station KaV/L ............... 0.730214
+Simpson, 2 panels ................ 0.730264
+Simpson, 4 panels ................ 0.730287
+Simpson, 8 panels ................ 0.730288
+Simpson, 16 panels ............... 0.730288
+Simpson, 200 panels .............. 0.730288
+(4-station - Simpson200)/Simpson200 .. -0.0101 %
+
+largest L/G before the pinch ..... 2.6654
+pinch at T ....................... 37.209 degC

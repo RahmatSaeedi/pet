@@ -1,0 +1,38 @@
+(a) trap water density -10 %
+exact drho ....................... 189.31 pcm
+first order ...................... 204.04 pcm
+exact, cents (ANL LEU beta) ...... 26.02
+first-order term     pcm
+----------------  ------
+leakage            43.40
+absorption        182.40
+transfer          -21.76
+fission             0.00
+sum of the terms ................. 204.04 pcm
+
+(b) capsule displacing 10 cm3 at P1
+exact drho ....................... 10.67 pcm
+first order ...................... 10.70 pcm
+exact, cents (ANL LEU beta) ...... 1.47
+first-order term    pcm
+----------------  -----
+leakage           -0.68
+absorption         8.38
+transfer           3.00
+fission            0.00
+sum of the terms ................. 10.70 pcm
+
+smeared density drop in (b) ...... 0.0386
+
+(c) empty capsule of 10 cm3 at each site, pcm: first-order terms,
+    exact, and the sum with the absorption of a target (Te: thermal only)
+site  leak.  absorb  transf  empty     Lu  Lu+cap      Te  Te+cap
+----  -----  ------  ------  -----  -----  ------  ------  ------
+P1    -0.68    8.38    3.00  10.67  -3.57    7.10  -14.46   -3.79
+P2    -2.07    1.46    0.60   0.01  -0.61   -0.60   -2.48   -2.47
+P3    -1.63    0.02   -0.08  -1.67  -0.62   -2.29   -2.46   -4.14
+P4    -1.49    0.69    0.45  -0.33  -0.29   -0.62   -1.16   -1.49
+P5    -0.06    0.01    0.04  -0.01  -0.01   -0.02   -0.02   -0.03
+water constants D1, D2 ........... 1.1518, 0.16525 cm
+water constants Sa1, Sa2, S12 .... 4.876e-04, 1.7799e-02, 5.1658e-02 1/cm
+mean free path 3 D2 in water ..... 0.50 cm

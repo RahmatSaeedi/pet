@@ -1,0 +1,20 @@
+% Chapter 19: map of the chapter. Six groups of the main route, right to left and
+% then down; the five supplementary lessons in a dashed box.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{g/.style={draw=c1, fill=c1!7, line width=0.7pt, rounded corners=2pt, text width=33mm, align=center,
+                     minimum height=24mm, inner sep=1.5mm, text=cInk}}
+  \node[g] (a) at (8.2,0) {\textbf{۱. گرما در جسم جامد}\\[2pt] قانون فوریه\\معادله گرما};
+  \node[g] (b) at (4.1,0) {\textbf{۲. تولید گرما}\\[2pt] انرژی یک شکافت\\سه پایه حجم};
+  \node[g] (c) at (0,0) {\textbf{۳. دما در ضخامت صفحه}\\[2pt] تیغه، صفحه سه‌لایه\\اکسید، سرمایش نامتقارن};
+  \node[g] (d) at (8.2,-3.3) {\textbf{۴. دما در طول کانال}\\[2pt] آب، دیواره، گرم‌ترین نقطه\\داغ‌ترین صفحه، مقیاس‌ها};
+  \node[g] (e) at (4.1,-3.3) {\textbf{۵. سوختگی و زمان}\\[2pt] سوخت پراکنشی\\رسانندگی پس از پرتودهی\\صفحه پس از تغییر توان};
+  \node[g] (f) at (0,-3.3) {\textbf{۶. اعتبار مدل}\\[2pt] هر ساده‌سازی چند درجه؟};
+  \foreach \u/\v in {a/b, b/c, d/e, e/f} \draw[flow] (\u) -- (\v);
+  \draw[flow] (c.south) -- ++(0,-0.3) -| (d.north);
+  \node[draw=cInkB, dash pattern=on 5pt off 3pt, line width=0.6pt, rounded corners=2pt, text width=114mm, align=center,
+        inner sep=2mm, text=cInk] (s) at (4.1,-5.65) {\textbf{درس‌های تکمیلی:} رسانندگی وابسته به دما، جای دقیق چشمه، لبه صفحه، حل عددی، از دما به توان};
+  \draw[flowinfo] (f.south) -- (f.south |- s.north);
+\end{tikzpicture}}
+\end{document}

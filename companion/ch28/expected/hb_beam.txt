@@ -1,0 +1,33 @@
+Beam and heat: extra hand-check numbers (teaching values)
+protons in 1 h at 50 uA .......... 1.123e+18
+charge in 1 h .................... 0.180 C
+amount of protons in 1 h ......... 1.866 umol
+mass of those protons ............ 1.88 ug
+energy per proton, 18 MeV ........ 2.8839e-12 J
+power, 50 uA at 18 kV (not MV) ... 0.90 W
+20 uA at 12 MeV .................. 240 W
+20 uA at 14 MeV .................. 280 W
+10 g of water, 900 W, no cooling .. 21.5 K/s
+
+Gaussian spot, d = 10 mm, sigma = d/4
+Gaussian sigma (d/4) ............. 2.50 mm
+2 pi sigma^2 ..................... 0.3927 cm2
+peak flux ........................ 2292 W/cm2
+share of beam inside r = d/2 ..... 0.8647
+flux at r = d/2 .................. 310 W/cm2
+FWHM = 2.355 sigma ............... 5.89 mm
+
+Copper foil 25 um: one midpoint step, heat and cooling
+mass thickness ................... 22.40 mg/cm2
+S copper at 18 MeV (PSTAR) ....... 17.53 MeV cm2/g
+Euler: S(18) x thickness ......... 0.3927 MeV
+midpoint energy .................. 17.8037 MeV
+S at midpoint (PSTAR, linear) .... 17.681 MeV cm2/g
+midpoint step: energy lost ....... 0.3961 MeV
+Euler error, base midpoint ....... -0.86 %
+heating rate in the foil ......... 10086 W/cm3
+adiabatic rise rate (c from register) .. 2924 K/s
+time for +100 K .................. 34.2 ms
+radial conduction only: dT centre .. 503 K
+  prefactor P/(2 pi k t) ......... 314.3 K
+  ln(b/a) + 1/2 .................. 1.5986

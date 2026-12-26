@@ -1,0 +1,17 @@
+rectangular pulse a0 of duration td, undamped oscillator T = 0.4 s
+peak |u| over a0/w^2: exact 2 sin(pi td/T) if td < T/2, else 2
+td/T    stepping   exact
+0.10     0.61430   0.61430
+0.25     1.41143   1.41143
+0.50     1.99999   2.00000
+1.00     2.00000   2.00000
+1.50     2.00000   2.00000
+2.00     2.00000   2.00000
+
+record of Chapter 45 (PGA from Chapter 42), zeta 0.05: peak |u| in mm
+T s     recurrence    Duhamel   rel diff
+0.10      1.50076     1.50515  +2.93e-03
+0.30     18.52958    18.54370  +7.62e-04
+1.00     83.61406    83.62904  +1.79e-04
+peak ground acceleration ......... 0.4209 g (Chapter 42)
+n samples, dt .................... 4001

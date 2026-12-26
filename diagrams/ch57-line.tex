@@ -1,0 +1,13 @@
+% Chapter 57: F-18 left at each station for the short and the long line
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=68mm, xmin=0, xmax=80, ymin=55, ymax=102, xlabel={زمان از ورود به سلول (دقیقه)}, ylabel={فلوئور ۱۸ باقی‌مانده (درصد)}, ytick={60,70,80,90,100}]
+    \addplot[s1] table[x=min, y=f, col sep=comma] {data/ch57-line.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, c3] coordinates {(41,77.19)};
+    \addplot[only marks, mark=square*, mark size=2.4pt, c5] coordinates {(72,63.47)};
+    \node[text=cInk, anchor=south west] at (axis cs:41,78) {ایستگاه‌ها کنار هم: $77$};
+    \node[text=cInk, anchor=south] at (axis cs:70,66) {دور از هم: $63$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

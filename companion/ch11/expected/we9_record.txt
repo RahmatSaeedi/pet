@@ -1,0 +1,7 @@
+class          pcm  MC N per run  first/exact  x 3 sigma meas
+----------  ------  ------------  -----------  --------------
+1 cent         7.3      3.35e+09        1.001            1.39
+10 cents      72.8      3.35e+07        1.009           13.91
+1 dollar     727.5      3.35e+05        1.101          139.08
+10 dollars  7275.0      3.35e+03       13.557         1390.77
+largest worth in the layer sweep .. 7324 pcm

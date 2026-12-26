@@ -1,0 +1,12 @@
+% Chapter 52: Hold-up of the scanner supply.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=50, ymin=300, ymax=600, xlabel={زمان پس از قطع ورودی (میلی‌ثانیه)}, ylabel={ولتاژ خازن (ولت)}]
+    \addplot[s1] table[x=ms, y=V, col sep=comma] {data/ch52-dclink.csv};
+    \addplot[sLimit] coordinates {(0,400) (50,400)}; \node[note, anchor=north west] at (axis cs:0.4,398) {کمترین ولتاژ کار};
+    \draw[sLimit] (axis cs:42.7,300) -- (axis cs:42.7,400); \node[note, anchor=east] at (axis cs:42,335) {$43$ میلی‌ثانیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

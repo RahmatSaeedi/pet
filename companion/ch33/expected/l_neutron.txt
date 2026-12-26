@@ -1,0 +1,84 @@
+Removal cross section per mass, element table (cm2/g) and inferred H
+  H inferred from water 0.1030 /cm: 0.5990 cm2/g (check water: 0.1030 /cm)
+
+Second compilation: ANL-6000 (Chapter 24, tag b), cm2/g from the
+book's atomic weights, against ORNL-RSIC-26 / inferred hydrogen
+element  ANL-6000  this chapter  ANL/this-1
+-------  --------  ------------  ----------
+H         0.59743       0.59904       -0.3%
+O         0.03726       0.04050       -8.0%
+C         0.04061       0.05020      -19.1%
+Al        0.02924       0.02930       -0.2%
+Fe        0.02135       0.01980       +7.8%
+  water Sigma_R /cm: this chapter 0.10300, ANL-6000 0.09995
+  ANL/this-1 = -3.0%
+  polyethylene /cm: this chapter 0.12134, ANL C and H 0.11340
+  ANL/this-1 = -6.5%
+
+WE 33-3: 100 cm concrete, NIST composition with H varied
+H wt    Sigma_R /cm  fast transmission  TVL cm
+------  -----------  -----------------  ------
+0.0050      0.08748          1.588e-04    26.3
+0.0100      0.09396          8.305e-05    24.5
+0.0150      0.10044          4.342e-05    22.9
+0.0220      0.10952          1.752e-05    21.0
+0.0300      0.11990          6.208e-06    19.2
+
+Portland concrete of PNNL-15870 (H 1.0 %): Sigma_R 0.0922 /cm,
+  transmission of 100 cm 9.86e-05, 5.7 x the concrete with H 2.21 %
+The same wall dries from H 2.21 % to 0.5 % (mass and density fall):
+  water lost 0.368 g/cm3, density 1.93, Sigma_R 0.0718 /cm,
+  flux behind 100 cm 44 x
+Nine ordinary concretes of ORNL-RSIC-26 Table 4: 0.078 to 0.099 /cm,
+  water 5.8 to 7.6 %
+Eq. 35 of the same report, density 2.3, water 19.8 %: 0.1104 /cm,
+  element sum 0.1097 /cm (-0.7%)
+Concrete O-6 heated: density 2.33 to 2.23, measured Sigma_R 0.078 to 0.070
+  loss x 0.103 = 0.0103 /cm, measured fall 0.0080 /cm
+
+Point source 1e10 fast n/s, 2 m, 1 m of concrete: open 1.989e+04 /cm2 s
+concrete           Sigma_R       exp   flux
+-----------------  -------  --------  -----
+H 2.2 %             0.1095  1.75e-05  0.349
+Portland, H 1.0 %   0.0922  9.86e-05   1.96
+
+Borated layer, Sigma_a averaged over a thermal spectrum: 1.80 /cm,
+  through 1 cm 0.166 (2200 m/s value: 0.132)
+Slow-neutron constants from the composition (slow_constants.py)
+  transport cross section of bound hydrogen 29.4 b
+concrete            Sigma_R   D cm  Sigma_a2     of H  kappa  limit
+------------------  -------  -----  --------  -------  -----  -----
+concrete, H 2.21 %   0.1097  0.300   0.01347  0.00895  0.212   11.1
+Portland, H 1.0 %    0.0922  0.542   0.00962  0.00405  0.133   18.4
+  limit of slow/fast when D is changed:
+D cm   kappa  limit
+-----  -----  -----
+0.255  0.230   10.5
+0.300  0.212   11.1
+0.345  0.198   11.8
+0.550  0.157   16.0
+  graphite: 1/L 0.0169 /cm, Sigma_R 0.0803 /cm
+
+Removal-diffusion, concrete H 2.21 wt: Sigma_R 0.10965 /cm,
+  factor in front 11.11
+x cm       fast       slow  slow/fast
+----  ---------  ---------  ---------
+10    3.340e-01  2.378e+00      7.119
+30    3.727e-02  3.950e-01     10.597
+60    1.389e-03  1.540e-02     11.089
+100   1.729e-05  1.922e-04     11.113
+
+Neutron separation energies S_n (keV) from AME2020 mass excesses
+compound  target  S_n keV
+--------  ------  -------
+H-2          H-1   2224.6
+N-15        N-14  10833.3
+O-17        O-16   4143.1
+Si-29      Si-28   8473.6
+Fe-57      Fe-56   7646.2
+Al-28      Al-27   7725.2
+
+B-10(n,alpha): Q to Li-7 ground 2789.9 keV, to 477.6 level 2312.3
+  branch to the 477.6-keV level 0.9370 (Yue et al. 2018, tag b)
+Borated polyethylene: Sigma_a H 0.0255, B-10 2.0001 /cm
+  boron share 0.987, mean absorption path 0.494 cm

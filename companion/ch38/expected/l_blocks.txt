@@ -1,0 +1,20 @@
+three units, each failing with q = 0.05; success needs k of 3
+k  fail (formula)  fail (enumerated)  Ch5 k_of_n success
+-  --------------  -----------------  ------------------
+1        0.000125           0.000125            0.000125
+2        0.007250           0.007250            0.007250
+3        0.142625           0.142625            0.142625
+
+reliability over a mission of t hours, units with lam = 2e-5 /h
+t h    R unit  series 3  parallel 3   2-of-3
+-----  ------  --------  ----------  -------
+1000   0.9802    0.9418     0.99999  0.99884
+10000  0.8187    0.5488     0.99404  0.91334
+50000  0.3679    0.0498     0.74742  0.30643
+
+Chapter 5 supplier availability (read by name) .. 0.95
+two in parallel, days lost per 250 d .. 0.63
+
+two trains, each a sensor and a logic unit, every unit q = 0.05
+separate trains, (1-(1-q)^2)^2 ... 0.0095
+every sensor feeds both logics, 1-(1-q^2)^2 .. 0.0050

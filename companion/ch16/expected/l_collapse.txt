@@ -1,0 +1,31 @@
+The 1 % of the cell: Monte Carlo collapsed to the three groups
+Monte Carlo, continuous energy ... 1.65720 +- 0.00021
+three-group library, characteristics .. 1.67363
+library relative to Monte Carlo .. +0.99 %
+
+share of the absorptions, %   G1    G2    G3
+---------------------------  ---  ----  ----
+library                      2.7  16.9  80.4
+Monte Carlo                  2.3  18.6  79.2
+leaves the group downwards, 1/cm       G1       G2
+--------------------------------  -------  -------
+library                           0.04282  0.08203
+Monte Carlo                       0.04506  0.07594
+library / Monte Carlo             0.95021  1.08018
+fast/thermal flux in the meat, library .. 3.86
+fast/thermal flux in the meat, Monte Carlo .. 3.55
+production / absorption of the meat in G3, library .. 2.0243
+the same, Monte Carlo ............ 2.0238
+U-235 share of uranium absorption in G2, library .. 0.61
+the same, Monte Carlo ............ 0.61
+
+k-infinity with Monte Carlo constants put into the library:
+replaced                                k  change %
+--------------------------------  -------  --------
+library as it is                  1.67363     +0.00
+G3 absorption, production         1.66956     -0.24
+G1 and G2 absorption, production  1.67144     -0.13
+all absorption, production        1.66737     -0.37
+transfers only                    1.66426     -0.56
+everything                        1.65726     -0.98
+This does not test the Monte Carlo: its own constants are used.

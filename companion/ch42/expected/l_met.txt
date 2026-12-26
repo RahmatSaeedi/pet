@@ -1,0 +1,39 @@
+10 years = 87660 hourly records (synthetic); mean speed 4.87 m/s, median 4.58
+Weibull mean c Gamma(1+1/k) = 4.874 m/s
+
+wind rose: frequency of the wind blowing FROM each 22.5-degree sector [%]
+from     N   NNE    NE   ENE     E   ESE    SE   SSE
+----  ----  ----  ----  ----  ----  ----  ----  ----
+%     4.94  3.80  3.30  3.02  2.99  3.13  3.34  3.75
+from     S   SSW    SW    WSW      W    WNW    NW   NNW
+----  ----  ----  ----  -----  -----  -----  ----  ----
+%     4.77  6.57  9.07  11.56  12.61  11.50  9.09  6.58
+largest sector: W 12.61 %; uniform would be 6.25 %
+
+joint frequency of speed class and stability [%]
+u [m/s]  unstable  neutral  stable
+-------  --------  -------  ------
+0-2          2.17     6.45    4.02
+2-4          5.77    17.77    5.16
+4-6          6.30    19.24    2.76
+6-10         6.27    19.16    1.23
+10-inf       0.92     2.74    0.04
+stable fraction overall 13.2 %, neutral 65.4 %, unstable 21.4 %
+
+illustrative index X = s_class/u: percentiles over all hours
+percentile     50     90     95     99   99.5
+----------  -----  -----  -----  -----  -----
+X           0.203  0.785  1.242  2.884  4.113
+site lies toward 90 deg of the source: wind from 270 deg (+-11.25) blows
+  toward it
+  fraction of hours in that sector: 12.61 %
+  95th percentile of X inside the sector: 1.232 (all hours: 1.242)
+
+how the 95th and 99.5th percentiles scatter with the record length
+(independent records of k years, 400 each; sd over records)
+years  mean P95  rel sd P95  mean P99.5  rel sd P99.5
+-----  --------  ----------  ----------  ------------
+1         1.246      0.0297       4.153        0.0813
+2         1.242      0.0206       4.142        0.0494
+5         1.241      0.0131       4.140        0.0336
+10        1.242      0.0090       4.154        0.0245

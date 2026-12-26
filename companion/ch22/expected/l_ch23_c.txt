@@ -1,0 +1,10 @@
+gamma part of the summation decay power, U-235 alone, and how far
+Way-Wigner lies below the summation (base: summation)
+t s    gamma share  U-235 sum of ph  WW below sum %
+-----  -----------  ---------------  --------------
+1            0.502           0.3424            -4.2
+10           0.529           0.2790            22.0
+60           0.552           0.2104            30.6
+600          0.563           0.1301            34.9
+3600         0.568           0.0758            29.6
+86400        0.594           0.0218            12.4

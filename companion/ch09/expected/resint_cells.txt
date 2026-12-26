@@ -1,0 +1,9 @@
+I NR at the cell values: read from the table above, and direct
+(lin: I linear in ln sigma_d; log: ln I linear in ln sigma_d)
+case                   sigma_d b   lin b   log b  direct b
+---------------------  ---------  ------  ------  --------
+HEU lattice, a = 1       38805.5  235.67  235.43    237.74
+MEU lattice, a = 1        2089.4   99.05   98.64     98.82
+LEU lattice, a = 1         521.9   48.87   48.66     48.66
+LEU lattice, a fitted      584.6   52.25   51.62     51.62
+isolated LEU plate        1110.4   72.57   71.96     72.05

@@ -1,0 +1,57 @@
+F-18: the six largest contributions of 1 lines
+E keV       y  mu_en/rho   y E mu
+-----  ------  ---------  -------
+511.0  1.9346    0.02964  0.02931
+  sum of the six ................. 0.02931 MeV cm2/g
+  sum of all lines ............... 0.02931 MeV cm2/g
+  six lines carry ................ 1.0000
+  Gamma_K, all lines ............. 0.1345 uGy m2/(MBq h)
+
+Co-60: the six largest contributions of 2 lines
+E keV        y  mu_en/rho   y E mu
+------  ------  ---------  -------
+1332.5  0.9998    0.02624  0.03495
+1173.2  0.9985    0.02700  0.03163
+  sum of the six ................. 0.06659 MeV cm2/g
+  sum of all lines ............... 0.06659 MeV cm2/g
+  six lines carry ................ 1.0000
+  Gamma_K, all lines ............. 0.3056 uGy m2/(MBq h)
+
+Na-24: the six largest contributions of 3 lines
+E keV        y  mu_en/rho   y E mu
+------  ------  ---------  -------
+2754.0  0.9986    0.02115  0.05815
+1368.6  0.9999    0.02606  0.03567
+3866.2  0.0007    0.01891  0.00005
+  sum of the six ................. 0.09387 MeV cm2/g
+  sum of all lines ............... 0.09387 MeV cm2/g
+  six lines carry ................ 1.0000
+  Gamma_K, all lines ............. 0.4309 uGy m2/(MBq h)
+
+Lu-177: the six largest contributions of 12 lines
+E keV       y  mu_en/rho   y E mu
+-----  ------  ---------  -------
+208.4  0.1036    0.02692  0.00058
+112.9  0.0617    0.02375  0.00017
+55.9   0.0279    0.03412  0.00005
+54.7   0.0159    0.03536  0.00003
+321.3  0.0021    0.02890  0.00002
+249.7  0.0020    0.02780  0.00001
+  sum of the six ................. 0.00086 MeV cm2/g
+  sum of all lines ............... 0.00089 MeV cm2/g
+  six lines carry ................ 0.9724
+  Gamma_K, all lines ............. 0.0041 uGy m2/(MBq h)
+
+mu_en/rho of air by energy (NIST, log-log interpolation)
+E keV  mu_en/rho
+-----  ---------
+30       0.15370
+60       0.03041
+100      0.02325
+300      0.02872
+511      0.02964
+1000     0.02789
+2000     0.02345
+6129     0.01638
+
+conversion factor, MeV cm2/g to uGy m2/(MBq h) .. 4.5899e+00

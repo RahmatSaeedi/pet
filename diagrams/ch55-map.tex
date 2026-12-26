@@ -1,0 +1,36 @@
+% Chapter 55: map
+% Numbers and data: companion/ch55/lessons.py, puzzle.py, gen_tables.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=26mm, text width=24.5mm, minimum height=9mm, font=\footnotesize, inner sep=0.8mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}, head/.style={minimum width=26mm, text width=24mm, font=\footnotesize\bfseries}}
+  \node[blkA, head] (a) at (15,0) {پسماند چیست؟};
+  \node[lesson, draw=c1] (a0) at (15,-1.6) {چه وقت پسماند است؟}; \draw[cInkB, line width=0.5pt] (a) -- (a0);
+  \node[lesson, draw=c1] (a1) at (15,-2.9) {غلظت فعالیت}; \draw[cInkB, line width=0.5pt] (a0) -- (a1);
+  \node[extra, draw=c1] (a2) at (15,-4.2) {شش رده آژانس}; \draw[cInkB, line width=0.5pt] (a1) -- (a2);
+  \node[extra, draw=c1] (a3) at (15,-5.5) {ترازنامه یک سری}; \draw[cInkB, line width=0.5pt] (a2) -- (a3);
+  \node[blkB, head] (b) at (12,0) {انتظار};
+  \node[lesson, draw=c2] (b0) at (12,-1.6) {زمان تا سطح}; \draw[cInkB, line width=0.5pt] (b) -- (b0);
+  \node[lesson, draw=c2] (b1) at (12,-2.9) {ده نیمه‌عمر}; \draw[cInkB, line width=0.5pt] (b0) -- (b1);
+  \node[lesson, draw=c2] (b2) at (12,-4.2) {مخلوط}; \draw[cInkB, line width=0.5pt] (b1) -- (b2);
+  \node[extra, draw=c2] (b3) at (12,-5.5) {ژنراتور در پایان عمر}; \draw[cInkB, line width=0.5pt] (b2) -- (b3);
+  \node[blkC, head] (c) at (9,0) {آب};
+  \node[lesson, draw=c3] (c0) at (9,-1.6) {مخزن پر می‌شود}; \draw[cInkB, line width=0.5pt] (c) -- (c0);
+  \node[lesson, draw=c3] (c1) at (9,-2.9) {چند مخزن؟}; \draw[cInkB, line width=0.5pt] (c0) -- (c1);
+  \node[lesson, draw=c3] (c2) at (9,-4.2) {رقیق‌سازی و جداسازی}; \draw[cInkB, line width=0.5pt] (c1) -- (c2);
+  \node[blkD, head] (d) at (6,0) {جامد};
+  \node[lesson, draw=c4] (d0) at (6,-1.6) {بشکه و فشرده کردن}; \draw[cInkB, line width=0.5pt] (d) -- (d0);
+  \node[extra, draw=c4] (d1) at (6,-2.9) {ورقه پنجره}; \draw[cInkB, line width=0.5pt] (d0) -- (d1);
+  \node[extra, draw=c4] (d2) at (6,-4.2) {رزین}; \draw[cInkB, line width=0.5pt] (d1) -- (d2);
+  \node[extra, draw=c4] (d3) at (6,-5.5) {سوخت در قفسه}; \draw[cInkB, line width=0.5pt] (d2) -- (d3);
+  \node[blkWarn, head] (e) at (3,0) {سطح};
+  \node[lesson, draw=c5] (e0) at (3,-1.6) {سطح از کجا می‌آید؟}; \draw[cInkB, line width=0.5pt] (e) -- (e0);
+  \node[lesson, draw=c5] (e1) at (3,-2.9) {زیر سطح، با چه اطمینانی؟}; \draw[cInkB, line width=0.5pt] (e0) -- (e1);
+  \node[extra, draw=c5] (e2) at (3,-4.2) {جرم و زمان سناریو}; \draw[cInkB, line width=0.5pt] (e1) -- (e2);
+  \node[extra, draw=c5] (e3) at (3,-5.5) {عدم قطعیت زمان}; \draw[cInkB, line width=0.5pt] (e2) -- (e3);
+  \node[blkA, head] (f) at (0,0) {انبار};
+  \node[lesson, draw=c1] (f0) at (0,-1.6) {ده سال انبار}; \draw[cInkB, line width=0.5pt] (f) -- (f0);
+  \foreach \u/\v in {a/b,b/c,c/d,d/e,e/f} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (0,-4.0) {کادر خط‌چین:\\درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

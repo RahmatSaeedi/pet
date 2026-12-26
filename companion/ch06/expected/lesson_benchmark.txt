@@ -1,0 +1,28 @@
+ANL benchmark group fluxes (LEU, BOL, 10 MW), n/(cm2 s)
+core average, fast group phi_1 ... 1.1292e+14
+core average, middle group phi_2 .. 5.2788e+13
+core average, thermal group ...... 4.4719e+13
+trap average, thermal group ...... 1.9017e+14
+
+lethargy width of the middle group .. 9.0881
+phi_epi = phi_2 / width (1/E law) .. 5.8085e+12
+n v0 / n vbar at 293.15 K ........ 0.8869
+(1) whole thermal group = Maxwellian
+core: n v0 ....................... 3.9662e+13
+core: f .......................... 6.828
+trap: n v0 ....................... 1.6866e+14
+(2) thermal group = Maxwellian + 1/E tail below 0.625 eV
+tail lethargy weight w (J, 5 kT) .. 1.5990
+core: tail w phi_epi ............. 9.2879e+12
+core: tail share of the group .... 0.208
+core: Maxwellian part phi_M ...... 3.5431e+13
+core: phi_th = n_th v0 ........... 3.1424e+13
+core: f = phi_th / phi_epi ....... 5.410
+core: bias of (1) in f ........... +0.262
+trap: phi_th with f = 23 ......... 1.5887e+14
+trap: tail share of the group .... 0.058
+trap: bias of (1) in phi_th ...... +0.062
+
+fast flux > 5.531 keV, 1/E + fission tail .. 4.186e+13
+benchmark fast group phi_1 ....... 1.129e+14
+benchmark / model ................ 2.70

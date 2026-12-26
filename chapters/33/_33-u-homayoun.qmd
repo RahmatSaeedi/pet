@@ -1,0 +1,58 @@
+## پیامدها برای پردیس همایون {#sec-ch33-u-homayoun}
+
+<!--
+  Ledger (never in reader text): A-640 point_kernel, A-641 line_source,
+  A-642 neutron_wall, A-643 duct, A-644 skyshine, A-645 lead_glass,
+  A-646 capture, A-647 mc_settings, A-648 vr_slab, A-649 ch23_kernel.
+  Open: U-320 resolved 2026-12-23 for the buildup tables (read in NUREG/CR-5740); the
+  published G-P coefficients are still not used; U-321 Ch 32 publishes 50 keys now;
+  the worked examples still use teaching sources and are not re-read against them; U-322 CLOSED 2026-12-23: water 0.103 /cm
+  read in Lamarsh and Baratta, Table 10.4; hydrogen measured 0.598 +/- 0.03 cm2/g in AECD-3978
+  (ORNL-1843), Table 2; U-323 Berger table read from
+  a scan (D at 1 MeV exposure ambiguous, kerma columns used); U-324 empirical
+  skyshine forms not retrieved; U-325 published gamma albedo tables not
+  retrieved; U-326 Ca/K/Na capture spectra not tabulated; U-327 Ca/K/Na
+  thermal cross sections not used; U-328 bremsstrahlung and Pb K-fluorescence
+  not modelled; U-329 neutron duct albedo not retrieved; U-914 CLOSED 2026-12-23: B-10(n,alpha1)
+  branch 93.70 % read in Yue et al. 2018;
+  U-915 lead mu_en above 1 MeV only: Chapter 34 reads NIST lead mu_en to 1 MeV; the
+  XCOM partial-coefficient estimate fails against it at 1 MeV (lower edge 5.3 %
+  above NIST) and its 1.25 and 2 MeV values stay without a NIST check;
+  U-916 lead Z/A outside the atomic-weight table; U-917 electron ranges
+  (charged-particle equilibrium) absent from the data; U-918 lead slow-group
+  D and Sigma_a are teaching (c) values; U-919 inelastic scatter remark in
+  f4-order is qualitative; U-920 f4-order photon treatments differ by ~4x in
+  size; U-921 g4-voids slit-born Monte Carlo tally noisy; U-922 ICRP 74
+  conversion coefficients not quoted (not in the data). Decisions proposed: D-330 buildup basis = own MC +
+  G-P form (tag m), Berger as independent check; D-331 response = air kerma;
+  D-332 coherent scattering excluded; D-333 key naming = object/basis only;
+  D-334 Chapter 23 deferral honoured by the published kernel.* keys.
+  Added 2026-12-23: A-652 opening_wall, A-653 wall_runs.
+-->
+
+پردیس هنوز روی کاغذ است. این فصل هیچ دیوار آن را طراحی نکرد. ولی چیزی ساخت که طراحی دیوار بدون آن ممکن نیست: راه حساب، و اندازه خطای هر ساده‌سازی.
+
+### آنچه برای پردیس به دست آمد {#sec-ch33-u-findings}
+
+1. **قانون نمایی به‌تنهایی کافی نیست.** در دیوار معما، شمارش فوتون‌ها $25$ برابر و کرمای هوا $14$ برابر پیش‌بینی آن بود. هر حساب حفاظ پردیس باید ضریب انباشت داشته باشد، یا بگوید چرا ندارد.
+2. **جدول محیط بی‌نهایت پشت دیوار پاسخ را بیشتر نشان می‌دهد.** در $1\ \mathrm{MeV}$، $X$ تا $10$ و باریکه عمود، عدد جدول از مقدار پشت دیوار بزرگ‌تر است. این نسبت در بتن $1.1$ تا $1.8$ و در سرب تا حدود $1.1$ است. در تابش خیلی مایل، یا وقتی کسی پشت دیوار ایستاده باشد، جهت اختلاف می‌تواند برعکس شود.
+3. **در دیوار دولایه، لایه آخر بیشترین اثر را بر $B$ دارد.** سه قاعده دستی برای یک حفاظ جواب‌هایی دادند که بزرگ‌ترینشان دوازده برابر کوچک‌ترین بود. هیچ‌کدام با ترابرد یکی نشد.
+4. **مقدار آب بتن بخشی از مشخصات حفاظ نوترون است.** بتن این فصل مرطوب است. در بتن پرتلند با یک درصد هیدروژن، شار سریع پشت یک متر $5.7$ برابر شد. اگر دیوار مرطوب تا $0.5$ درصد خشک شود، حدود $44$ برابر می‌شود.
+5. **مدل‌های یک‌برخوردی مجرا و آسمان مقداری کمتر از ترابرد می‌دهند.** پاسخ کل در مجرای مثال دو برابر مدل یک بازتاب بود، و در آسمان $5.8$ تا $82$ برابر مدل یک پراکندگی.
+6. **عدم قطعیت کوچک ورودی پشت دیوار ضخیم بزرگ می‌شود.** عدم قطعیت پنج درصدی $X$ در عمق $10$، بازه‌ای از $0.4$ تا $2.2$ برابر می‌سازد.
+
+### عددهایی که فصل‌های بعد به کار می‌برند {#sec-ch33-u-handover}
+
+{{< include /chapters/33/_33-gen-handover.qmd >}}
+
+سه شرط در این کلیدها پنهان است. ضریب انباشت‌ها برای چشمه نقطه‌ای در محیط بی‌نهایت و پاسخ کرمای هوا هستند و فقط تا $X=10$. ضریب‌های تضعیف پراکندگی همدوس ندارند. و آلبدو برای باریکه عمود $0.511\ \mathrm{MeV}$ بر بتن ضخیم است؛ برای تابش مایل عددهای درس @sec-ch33-g-duct را ببینید.
+
+فصل @sec-ch34 با این‌ها دیوارهای آموزشی پردیس را حساب می‌کند. فصل @sec-ch23 نسبت دو هسته را برای گرمای گاما می‌خواند، و فصل @sec-ch35 از کرمای هوا به دز بدن می‌رسد.
+
+### پرسش‌های باز {#sec-ch33-u-open}
+
+- **بتن پردیس.** ترکیب و چگالی بتن از جدول عمومی آمده است. ترکیب بتن واقعی، و مقدار آب آن پس از خشک شدن، باید اندازه‌گیری شود.
+- **آلبدو و پراکندگی از آسمان.** هیچ جدول منتشرشده‌ای برای سنجش مستقل آن‌ها نخوانده‌ایم. زمین هم در مدل آسمان نیست، جز به صورت یک حد جاذب. آلبدوی نوترون را هم نداریم.
+- **گامای گیراندازی.** فقط انرژی کل گاما را حساب کردیم. طیف گامای سیلیسیم، کلسیم و آهن در فصل نیست.
+- **فیزیک کنار گذاشته‌شده.** تابش ترمزی و پرتو ایکس مشخصه سرب در مونت‌کارلوی ما نیست. اندازه اثر آن‌ها را نسنجیده‌ایم.
+- **چشمه‌ها.** چشمه‌های مثال‌ها آموزشی‌اند. پیش از هر کار واقعی باید با فهرست چشمه‌های فصل @sec-ch32 جایگزین شوند.

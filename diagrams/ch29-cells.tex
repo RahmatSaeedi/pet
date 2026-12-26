@@ -1,0 +1,21 @@
+% Chapter 29: half of the copper plate in four cells, with the conductances of one metre of length.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \draw[draw=cInkB, fill=c2!10] (0,0) rectangle (8,3.2);
+  \draw[cInkB] (4,0) -- (4,3.2) (0,1.6) -- (8,1.6);
+  \fill[c1!20] (0,-.7) rectangle (8,0);
+  \foreach \x in {.6,1.7,2.8,3.6} \draw[flow, draw=c5] (\x,4.1) -- (\x,3.25);
+  \node[note, anchor=south] at (2,4.1) {$5749\ \mathrm{W/m}$};
+  \foreach \x/\y/\n in {2/2.4/3, 6/2.4/4, 2/.8/1, 6/.8/2} \fill[cInk] (\x,\y) circle (1.6pt);
+  \node[font=\footnotesize, anchor=south east] at (1.95,2.4) {$T_3$}; \node[font=\footnotesize, anchor=south west] at (6.05,2.4) {$T_4$};
+  \node[font=\footnotesize, anchor=north east] at (1.95,.8) {$T_1$}; \node[font=\footnotesize, anchor=north west] at (6.05,.8) {$T_2$};
+  \draw[flow, draw=c1] (2,2.25) -- (2,.95); \draw[flow, draw=c1] (2.2,2.4) -- (5.8,2.4); \draw[flow, draw=c1] (2.2,.8) -- (5.8,.8); \draw[flow, draw=c1] (6,2.25) -- (6,.95);
+  \draw[flow, draw=c1] (2,.65) -- (2,-.45); \draw[flow, draw=c1] (6,.65) -- (6,-.45);
+  \node[note, anchor=west] at (2.05,1.62) {\colorbox{white}{$2005$}}; \node[note, anchor=south] at (4,2.42) {\colorbox{white}{$80$}};
+  \node[note, anchor=west] at (2.05,.22) {$129$}; \node[note, anchor=west] at (6.05,.22) {$129$};
+  \draw[cInkB, dash pattern=on 6pt off 2pt on 1pt off 2pt] (0,-1) -- (0,4.4); \node[note, anchor=south] at (0,4.4) {محور باریکه};
+  \draw[dimline] (0,-1.05) -- (8,-1.05); \node[note, anchor=north] at (4,-1.1) {نیمه پهنا: $10\ \mathrm{mm}$};
+  \draw[dimline] (8.35,0) -- (8.35,3.2); \node[note, anchor=west] at (8.4,1.6) {$2\ \mathrm{mm}$};
+\end{tikzpicture}}
+\end{document}

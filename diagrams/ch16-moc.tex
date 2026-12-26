@@ -1,0 +1,33 @@
+% Chapter 16, lesson 16-e-moc: three-group scalar flux across the reflective
+% half cell (meat | clad | water | extra) from the method of characteristics,
+% normalised to the meat thermal flux. One panel per group (own y range, same
+% x); vertical lines are the region faces. Data: diagrams/data/ch16-moc-flux.csv
+% (p_lattice.py, out_moc).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \pgfplotsset{panel/.style={bookplot, height=36mm, xmin=0, xmax=0.2152,
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=3},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      extra x ticks={0.0255,0.0635,0.1750}, extra x tick labels={},
+      extra x tick style={grid=major, major grid style={draw=cInkB, line width=0.5pt, dashed}},
+      xmajorgrids=false}}
+  \begin{axis}[panel, name=p1, ymin=3.74, ymax=3.88, xticklabels={},
+      ylabel={$G_1$}]
+    \addplot[s1, mark=*, mark size=1pt] table[x=x_cm, y=g1, col sep=comma] {data/ch16-moc-flux.csv};
+    \node[note, anchor=south] at (axis cs:0.01275,3.88) {مغز سوخت};
+    \node[note, anchor=south] at (axis cs:0.0475,3.88) {غلاف};
+    \node[note, anchor=south] at (axis cs:0.11925,3.88) {آب};
+    \node[note, anchor=south] at (axis cs:0.1951,3.88) {ناحیه اضافی};
+  \end{axis}
+  \begin{axis}[panel, at={(p1.south west)}, anchor=north west, yshift=-3mm, name=p2,
+      ymin=1.61, ymax=1.65, xticklabels={}, ylabel={$G_2$}]
+    \addplot[s2, mark=*, mark size=1pt] table[x=x_cm, y=g2, col sep=comma] {data/ch16-moc-flux.csv};
+  \end{axis}
+  \begin{axis}[panel, at={(p2.south west)}, anchor=north west, yshift=-3mm,
+      ymin=0.98, ymax=1.09, ylabel={$G_3$},
+      xlabel={فاصله از مرکز مغز $x$ ($\mathrm{cm}$)}]
+    \addplot[s3, mark=*, mark size=1pt] table[x=x_cm, y=g3, col sep=comma] {data/ch16-moc-flux.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

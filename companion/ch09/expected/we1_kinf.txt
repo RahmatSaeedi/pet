@@ -1,0 +1,18 @@
+factor   homogenized  heterogeneous    ratio
+-------  -----------  -------------  -------
+eta          2.03612        2.03612  1.00000
+f            0.90842        0.90362  0.99472
+p            0.91979        0.93295  1.01431
+epsilon      1.00574        1.00574  1.00000
+k_inf        1.71105        1.72637  1.00896
+I_eff, homogenized (NR, sigma_d) .. 62.19 b
+sigma_d of the homogenized cell .. 836 b
+I_eff, heterogeneous (CP slab, NR) .. 51.62 b
+
+k_inf ANL EPRI-CELL (published) .. 1.65475
+k_inf EIR WIMS-D (published) ..... 1.63565
+heterogeneous - ANL .............. +0.0716
+heterogeneous - EIR .............. +0.0907
+homogenized - ANL ................ +0.0563
+ANL - EIR (two published codes) .. +0.0191
+d ln p / d I_eff = Delta k/k per barn .. -1.344e-03 1/b

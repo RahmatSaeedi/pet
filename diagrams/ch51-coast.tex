@@ -1,0 +1,19 @@
+% Chapter 51: cell pressure after the fans lose power. Data: data/ch51-*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=12, ymin=-11, ymax=6, xlabel={زمان پس از ایستادن (ثانیه)}, ylabel={فشار سلول نسبت به بیرون ($\mathrm{Pa}$)}]
+    \addplot[s5] table[x=t, y=a, col sep=comma] {data/ch51-coast.csv};
+    \addplot[s1] table[x=t, y=c, col sep=comma] {data/ch51-coast.csv};
+    \addplot[s2] table[x=t, y=b, col sep=comma] {data/ch51-coast.csv};
+    \addplot[sLimit] coordinates {(0,0) (12,0)};
+    \fill[c5] (axis cs:3.61,0) circle (2.2pt);
+    \node[note, text=cInk, anchor=south east] at (axis cs:3.5,0.2) {$3.6\ \mathrm s$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:6.2,3.6) {خروجی‌ها می‌ایستند، ورودی کار می‌کند};
+    \node[note, text=cInk, anchor=north west] at (axis cs:5.0,-3.6) {هر سه کند می‌شوند، مدل ساده‌تر};
+    \draw[cInkB, line width=0.4pt] (axis cs:5.6,-3.7) -- (axis cs:5.2,-2.0);
+    \node[note, text=cInk, anchor=north west] at (axis cs:7.6,-1.7) {هر سه، با منحنی بادزن‌ها};
+    \draw[cInkB, line width=0.4pt] (axis cs:8.0,-1.8) -- (axis cs:7.7,-0.5);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

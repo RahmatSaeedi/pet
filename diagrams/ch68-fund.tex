@@ -1,0 +1,11 @@
+% Chapter 68: lesson g-fund: balance of the fund at the planned and at a lower real rate (data/ch68-fund.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=68mm, xmin=0, xmax=40, ymin=0, ymax=106, xlabel={سال پرداخت}, ylabel={موجودی صندوق (درصد هدف)}]
+    \addplot[s1] table[x=t, y=b5, col sep=comma] {data/ch68-fund.csv}; \addplot[s2] table[x=t, y=b3, col sep=comma] {data/ch68-fund.csv};
+    \node[note, text=cInk, anchor=south east] at (axis cs:33.5,72) {نرخ واقعی $5$ درصد}; \node[note, text=cInk, anchor=north west] at (axis cs:28,30) {نرخ واقعی $3$ درصد};
+    \draw[dimline] (axis cs:40,63) -- (axis cs:40,99.5); \node[note, text=cInk, anchor=west] at (axis cs:40.5,81) {کسری\\$38$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

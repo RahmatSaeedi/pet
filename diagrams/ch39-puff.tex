@@ -1,0 +1,12 @@
+% Chapter 39: a puff passing at 1 km. Data: ch39-puff.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=120, xmax=280, ymin=0, ymax=5, xlabel={زمان پس از رهایش (ثانیه)}, ylabel={غلظت به ازای $1\ \mathrm{Bq}$ ($10^{-7}\ \mathrm{Bq/m^3}$)}]
+    \addplot[s1, name path=A] table[x=t, y=c, col sep=comma] {data/ch39-puff.csv};
+    \path[name path=B] (axis cs:120,0) -- (axis cs:280,0);
+    \addplot[c1!15] fill between[of=A and B];
+    \node[note, text=cInk, anchor=west] at (axis cs:222,3) {سطح زیر منحنی:\\$1.6\times10^{-5}\ \mathrm{Bq\,s/m^3}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

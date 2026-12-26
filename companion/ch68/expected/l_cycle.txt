@@ -1,0 +1,70 @@
+Lesson d-cycle: K identical cycles, exact series against duty average
+full-power days per cycle (Ch 14) .. 40.14 d
+outage between cycles (Ch 14) .... 7.0 d
+cycles per year (Ch 14) .......... 7.749
+life (Ch 24) ..................... 40.0 a
+cycles in the life, K ............ 310
+life covered by K cycles ......... 40.009 a
+time fraction at power in a cycle .. 0.8515
+Chapter 14 duty (year basis) ..... 0.8515
+full-power days/year, Ch 14 basis .. 311.0 d
+full-power days/year, Ch 24 DS-II basis .. 301.4 d
+fluence ratio Ch 14 basis / Ch 24 basis .. 1.0318
+
+nuclide  lam 1e-9/s  N/N_sat    loop-1  duty/exact-1    lam*Tc
+-------  ----------  -------  --------  ------------  --------
+Mn-54          25.7   1.0077  -7.8e-16     -7.62e-03    0.0891
+Fe-55         8.005   1.0024  -1.0e-15     -2.41e-03    0.0278
+Co-60         4.167   0.9961   5.6e-15     -1.26e-03    0.0145
+H-3           1.783   0.8952  -5.6e-15     -5.38e-04   0.00618
+Ni-63        0.2179   0.2405  -7.3e-15     -6.59e-05  0.000756
+C-14       0.003853   0.0049   0.0e+00     -1.17e-06  1.34e-05
+
+Co-60 lam*(Tc+Toff) .............. 0.0170
+Co-60 one-cycle fraction e^{-lam Tc} .. 0.98565
+
+time fraction at power, Ch 24 DS-II basis .. 0.8252
+nuclide  Ch14 / Ch24 basis  over fluence ratio
+-------  -----------------  ------------------
+Mn-54               1.0305              0.9987
+Fe-55               1.0314              0.9996
+Co-60               1.0316              0.9998
+H-3                 1.0318              0.9999
+Ni-63               1.0319              1.0000
+C-14                1.0319              1.0000
+
+position              phi_th      f  epi/thermal
+------------------  --------  -----  -----------
+flux trap           1.60e+14   23.0        0.087
+in-core             3.10e+13    5.4        0.369
+graphite reflector  6.00e+13   60.0        0.033
+pneumatic           1.00e+13  150.0        0.013
+
+use of the target: activity over (rate x time fraction)
+years  Co grid  Co tubes  Co box  Co constant  Ni-63 grid
+-----  -------  --------  ------  -----------  ----------
+5       0.4734    0.4764  0.4094       0.4819      0.0335
+10      0.6941    0.7036  0.5104       0.7315      0.0640
+15      0.7932    0.8110  0.4846       0.8609      0.0932
+20      0.8262    0.8526  0.4119       0.9279      0.1205
+22      0.8288    0.8586  0.3806       0.9446      0.1305
+25      0.8258    0.8608  0.3311       0.9627      0.1459
+30      0.8095    0.8524  0.2594       0.9806      0.1690
+40      0.7569    0.8147  0.1490       0.9948      0.2116
+grid: sigma eff, b ............... 50.88
+grid: k per year ................. 0.00848
+grid: Co-59 left after the life .. 0.7124
+grid: year of the largest Co-60 .. 22.3 a
+grid: with use / constant cobalt .. 0.7598
+tubes: sigma eff, b .............. 38.41
+tubes: k per year ................ 0.00619
+tubes: Co-59 left after the life .. 0.7805
+tubes: year of the largest Co-60 .. 24.4 a
+tubes: with use / constant cobalt .. 0.8179
+reflbox: sigma eff, b ............ 38.41
+reflbox: k per year .............. 0.06193
+reflbox: Co-59 left after the life .. 0.0839
+reflbox: year of the largest Co-60 .. 10.8 a
+reflbox: with use / constant cobalt .. 0.1496
+Ni-63 grid: with use and burning / without .. 0.8799
+  use of Ni-62 only .............. 0.9511

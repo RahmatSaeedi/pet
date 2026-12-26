@@ -1,0 +1,56 @@
+Spares for n identical units with a constant failure rate (A-1234)
+units n .......................... 12
+failure rate per unit lambda ..... 0.120 per year (MTBF 8.33 a)
+replenishment lead time L ........ 0.75 a
+mean failures during one lead time, mu = n lambda L .. 1.0800
+
+S spares  P(K = S)  P(K < S)  P(shelf empty)
+--------  --------  --------  --------------
+0          0.33960   0.00000         1.00000
+1          0.36676   0.33960         0.66040
+2          0.19805   0.70636         0.29364
+3          0.07130   0.90441         0.09559
+4          0.01925   0.97571         0.02429
+5          0.00416   0.99496         0.00504
+6          0.00075   0.99912         0.00088
+  K: number of failures in the last lead time, Poisson with mean mu
+
+spares for 0.95 .................. 4
+spares for 0.99 .................. 5
+check: P(K < S) at the 0.95 answer .. 0.97571
+check: P(K < S) one spare fewer .. 0.90441
+
+The answer against the lead time and the failure rate (target 0.95)
+L a      mu  S at 0.95  S at 0.99
+----  -----  ---------  ---------
+0.25  0.360          3          3
+0.50  0.720          3          4
+0.75  1.080          4          5
+1.50  2.160          6          7
+3.00  4.320          9         11
+lambda /a     mu  S at 0.95  S at 0.99
+---------  -----  ---------  ---------
+0.060      0.540          3          4
+0.090      0.810          3          4
+0.120      1.080          4          5
+0.180      1.620          5          6
+0.240      2.160          6          7
+
+Simulation of the stock: 400 runs of 2000 failures, start with no orders
+S  simulated       se  Poisson  diff / se
+-  ---------  -------  -------  ---------
+1    0.65978  0.00053  0.66040      -1.18
+2    0.29345  0.00066  0.29364      -0.28
+3    0.09553  0.00045  0.09559      -0.14
+4    0.02395  0.00025  0.02429      -1.35
+runs R ........................... 400
+failures per run ................. 2000
+
+Without any replenishment over the horizon (spares must last Th years)
+target  spares  P(N <= spares)
+------  ------  --------------
+0.50         7         0.56894
+0.90        11         0.93709
+0.95        12         0.96734
+0.99        14         0.99272
+expected failures over the horizon n lambda T .. 7.200

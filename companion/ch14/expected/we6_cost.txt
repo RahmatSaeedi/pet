@@ -1,0 +1,23 @@
+WE 14-6: fuel-cycle cost per MWd (illustrative prices)
+standard / control element price .. 60000, 70000 EUR
+back end per element ............. 40000 EUR
+discount rate, purchase lead ..... 0.05, 1.0 1/a, a
+residence time (Bd 50 %) ......... 1.291 a
+energy per standard element ...... 167.5 MWd
+energy per control element ....... 123.8 MWd
+cost per MWd, standard ........... 634.7 EUR/MWd
+cost per MWd, control ............ 948.3 EUR/MWd
+core mean (energy-weighted) ...... 673.4 EUR/MWd
+  without discounting ............ 632.8 EUR/MWd
+fuel cost per year ............... 2.094 MEUR/a
+AF end-of-year, continuous ....... 1.2205, 1.2507
+core mean, continuous delivery ... 657.1 EUR/MWd
+
+case         EUR/MWd  MEUR/a
+-----------  -------  ------
+Bd 40 %        840.4   2.614
+Bd 60 %        562.0   1.748
+rate 0 %       632.8   1.968
+rate 10 %      716.3   2.228
+price -30 %    545.6   1.697
+price +30 %    801.2   2.492

@@ -1,0 +1,23 @@
+% Chapter 11: map of phi2 phi2+ (thermal danger coefficient, max = 1) in
+% the HRR teaching model (144 x 156 cells). Data:
+% diagrams/data/ch11-danger-map.csv (companion/ch11/l_danger.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=100mm, height=105mm, axis equal image,
+      xmin=-48.6, xmax=48.6, ymin=-50.05, ymax=50.05, ymajorgrids=false,
+      xtick={-40,-20,0,20,40}, ytick={-40,-20,0,20,40},
+      xlabel={$x\ (\mathrm{cm})$}, ylabel={$y\ (\mathrm{cm})$},
+      colormap={bw}{rgb255=(255,255,255) rgb255=(120,170,220) rgb255=(20,60,140)},
+      colorbar, colorbar style={width=3mm, ytick={0,0.25,0.5,0.75,1},
+        tick label style={font=\footnotesize}},
+      point meta min=0, point meta max=1]
+    \addplot[matrix plot*, mesh/cols=144, mesh/rows=156, point meta=explicit, shader=flat corner]
+      table[x=x, y=y, meta=v, col sep=comma] {data/ch11-danger-map.csv};
+    \draw[cInk, line width=0.5pt] (axis cs:-24.3,-19.25) rectangle (axis cs:24.3,19.25);
+    \draw[cInk, line width=0.5pt] (axis cs:-16.2,19.25) rectangle (axis cs:16.2,26.95);
+    \draw[cInk, line width=0.5pt] (axis cs:-16.2,-26.95) rectangle (axis cs:16.2,-19.25);
+    \draw[cInk, line width=0.5pt] (axis cs:-4.05,-3.85) rectangle (axis cs:4.05,3.85);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

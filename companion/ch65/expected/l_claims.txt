@@ -1,0 +1,26 @@
+six milestones: prerequisites, phase length, slack (A-1280)
+claim  all prereq  weeks  ES  EF  TF  items
+-----  ----------  -----  --  --  --  -----
+CC              0      0   0   0   0     40
+SV              1      6   0   6   0    120
+CM              2     10   6  16   0     85
+QL              3      8  16  24   4     30
+AU              3     12  16  28   0     25
+CL              5      2  28  30   0     12
+
+total weeks along the longest chain .. 30 weeks
+critical milestones .............. 5
+evidence items in all ............ 312
+share of items due by commissioning end .. 0.7853
+sum of all phase lengths (no overlap) .. 38 weeks
+overlap gained by running QL beside AU .. 8 weeks
+
+one failed claim: which milestones can no longer be claimed
+fails  n blocked  blocked milestones
+-----  ---------  ------------------
+CC             5      SV CM QL AU CL
+SV             4         CM QL AU CL
+CM             3            QL AU CL
+QL             1                  CL
+AU             1                  CL
+CL             0                   -

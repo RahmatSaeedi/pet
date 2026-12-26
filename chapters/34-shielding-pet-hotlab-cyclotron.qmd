@@ -1,0 +1,94 @@
+# روش طراحی حفاظ بخش PET/CT، آزمایشگاه داغ و سیکلوترون {#sec-ch34}
+
+<!--
+  Chapter 34 (v5, readability rewrite). Plan and log:
+  outline/plans/ch34-rewrite.md. Companion: companion/ch34/.
+  Ids of this chapter (ledger only, never in reader text): A-660...A-679,
+  U-330...U-339 (overflow U-940...U-942), D-340...D-349.
+-->
+
+{{< include /chapters/34/_34-a-goals.qmd >}}
+
+## نظریه {#sec-ch34-theory}
+
+{{< include /chapters/34/_34-b-map.qmd >}}
+
+### هدف طراحی و آدم پشت دیوار {#sec-ch34-c}
+
+{{< include /chapters/34/_34-c-goal.qmd >}}
+
+{{< include /chapters/34/_34-c2-occ.qmd >}}
+
+### بیمار به عنوان چشمه {#sec-ch34-d}
+
+{{< include /chapters/34/_34-d-source.qmd >}}
+
+{{< include /chapters/34/_34-d2-decay.qmd >}}
+
+### منحنی عبور و انتخاب ماده {#sec-ch34-e}
+
+{{< include /chapters/34/_34-e-curve.qmd >}}
+
+{{< include /chapters/34/_34-j6-routes.qmd >}}
+
+{{< include /chapters/34/_34-j7-material.qmd >}}
+
+{{< include /chapters/34/_34-j1-laminate.qmd >}}
+
+### دیوارهای بخش تصویربرداری {#sec-ch34-f}
+
+{{< include /chapters/34/_34-f-suite.qmd >}}
+
+{{< include /chapters/34/_34-j8-sens.qmd >}}
+
+{{< include /chapters/34/_34-h2-transport.qmd >}}
+
+{{< include /chapters/34/_34-j5-chain.qmd >}}
+
+### اتاق سیکلوترون: دیوار، در و سقف {#sec-ch34-g}
+
+{{< include /chapters/34/_34-g-vault.qmd >}}
+
+{{< include /chapters/34/_34-j2-maze.qmd >}}
+
+{{< include /chapters/34/_34-g2-self.qmd >}}
+
+{{< include /chapters/34/_34-j3-roof.qmd >}}
+
+### آزمایشگاه داغ و انبار پسماند {#sec-ch34-h}
+
+{{< include /chapters/34/_34-h-dispense.qmd >}}
+
+{{< include /chapters/34/_34-j4-hotlab.qmd >}}
+
+{{< include /chapters/34/_34-h3-waste.qmd >}}
+
+### حاشیه حساب {#sec-ch34-i}
+
+{{< include /chapters/34/_34-i-stack.qmd >}}
+
+{{< include /chapters/34/_34-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch34-examples}
+
+{{< include /chapters/34/_34-m-examples.qmd >}}
+
+{{< include /chapters/34/_34-n-examples.qmd >}}
+
+{{< include /chapters/34/_34-o-examples.qmd >}}
+
+{{< include /chapters/34/_34-u-homayoun.qmd >}}
+
+{{< include /chapters/34/_34-w-pitfalls.qmd >}}
+
+{{< include /chapters/34/_34-w2-summary.qmd >}}
+
+{{< include /chapters/34/_34-x-exercises.qmd >}}
+
+{{< include /chapters/34/_34-v1-data.qmd >}}
+
+{{< include /chapters/34/_34-v-tools.qmd >}}
+
+{{< include /chapters/34/_34-y-references.qmd >}}
+
+{{< include /chapters/34/_34-z-scope.qmd >}}

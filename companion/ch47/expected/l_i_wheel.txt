@@ -1,0 +1,37 @@
+transporter empty ................ 18.0 t
+plug mass read from Chapter 44 ... 6.7188 t
+total mass ....................... 24.7188 t
+weight W ......................... 242.491 kN
+heaviest axle (40 %) ............. 96.996 kN
+wheel load (2 wheels per axle) ... 48.498 kN
+tyre pressure .................... 800 kPa
+contact area P/p ................. 0.06062 m2
+equivalent circle radius a ....... 0.13891 m
+
+stress under the wheel centre: circle formula and the 2:1 rule
+   z m    Boussinesq circle   as fraction of p
+   0.10        640.464          0.80058
+   0.20        356.766          0.44596
+   0.30        202.219          0.25277
+   0.45        102.098          0.12762
+   0.60         60.267          0.07533
+   0.90         27.760          0.03470
+   1.20         15.815          0.01977
+
+allowable subgrade stress (teaching) .. 60.0 kPa
+depth where the circle formula gives that stress .. 0.6014 m
+check: stress at that depth ...... 60.0000 kPa
+2:1 rule on a square of equal area: depth for the same stress .. 0.6528 m
+ratio 2:1 / circle formula ....... 1.0855
+
+damage exponent (assumed) ........ 4.0
+damage per pass relative to the reference axle .. 2.1610
+passes in 30 years ............... 7800
+equivalent reference-axle passes .. 16856.1
+sensitivity of the damage ratio to the axle load
+  axle x 0.8: damage x  0.4096
+  axle x 0.9: damage x  0.6561
+  axle x 1.0: damage x  1.0000
+  axle x 1.1: damage x  1.4641
+  axle x 1.2: damage x  2.0736
+a 10 % heavier axle with exponent 4 .. 1.4641

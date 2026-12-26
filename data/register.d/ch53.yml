@@ -1,0 +1,68 @@
+# Chapter 53 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group ictl (tag c throughout): TEACHING values of Chapter 53
+# (instrumentation, control, data systems and cybersecurity governance).
+# Ledger ids A-1040 ... A-1049 (A-1050 ... A-1059 unused).
+#
+# PROVENANCE (D-937): NO failure rate, coverage, test interval, uncertainty,
+# drift, response time, demand count or organisational structure below was read
+# from a document. Every number is a round value chosen so that the calculation
+# has a realistic size; none is recalled from a named database and none may be
+# attributed to one. The documents the writer opened (refs/ch53.bib) support
+# terms and methods, not these numbers.
+# NOTHING here is a setpoint, an operating limit, a reliability target or an
+# adequacy claim. The "setpoint" example (A-1043) concerns an invented variable
+# in arbitrary units and no reactor, no cyclotron and no campus system.
+# Open items: U-520 ... U-529 (see chapters/53/_53-u-homayoun.qmd).
+
+ictl:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۵۳ (ابزار دقیق، کنترل، داده و حاکمیت امنیت سایبری)"
+  channel:
+    {value: {lam_safe_per_h: 1.0e-5, lam_dd_per_h: 2.4e-6, lam_du_per_h: 1.6e-6},
+     unit: "per hour", tag: c,
+     name_fa: "نرخ‌های خرابی یک کانال آموزشی: ایمن (فرمان بی‌جا)، خطرناک آشکارشده و خطرناک آشکارنشده", ledger: A-1040,
+     note: "plausible round numbers, recalled from no database (U-521); coverage of dangerous failures 0.6 follows from the two dangerous rates"}
+  testing:
+    {value: {t_proof_h: 4380.0, t_test_h: 1.0, mttr_h: 8.0},
+     unit: h, tag: c,
+     name_fa: "فاصله آزمون اثبات، مدت از کار افتادن حین آزمون و زمان تعمیر", ledger: A-1041,
+     note: "teaching values; not a surveillance interval of any facility (U-521)"}
+  ccf:
+    {value: {beta_spurious: 0.10, beta_dangerous_from_ch5_key: "reliability.common_cause_beta", weights: {design: 0.30, manufacture: 0.20, environment: 0.25, maintenance: 0.15, software: 0.10}, removed_by_diversity: {design: 0.80, manufacture: 0.80, environment: 0.20, maintenance: 0.30, software: 0.80}},
+     unit: "-", tag: c,
+     name_fa: "ضریب بتای فرمان بی‌جا، و وزن‌ها و کسرهای حذف‌شده با تنوع در مدل تقسیم بتا", ledger: A-1042,
+     note: "the partition model is an invention of this chapter (U-523); the dangerous-side beta itself is read by name from Chapter 5"}
+  setpoint:
+    {value: {al_au: 100.0, ref_accuracy_2s: 0.8, calibration_2s: 0.5, drift_2s_at_ref_interval: 1.0, drift_ref_interval_h: 4380.0, temperature_2s: 0.4, process_2s: 0.6, rack_2s: 0.5, as_left_2s: 0.4, bias_known: 0.3, ramp_au_per_s: 0.5, normal_max_au: 96.0, noise_sigma_au: 0.35, reading_rate_per_s: 1.0, spurious_target_per_a: 0.1},
+     unit: "a.u. (arbitrary units)", tag: c,
+     name_fa: "ورودی‌های مثال سطح فرمان برای یک متغیر ساختگی با یکای دلخواه", ledger: A-1043,
+     note: "an invented variable in arbitrary units; no reactor, cyclotron or campus system is meant (U-524); uncertainties are stated as two-standard-deviation values"}
+  response:
+    {value: {sensor_tau_s: 0.30, trip_unit_s: 0.05, logic_cycle_s: 0.10, actuator_s: 0.25},
+     unit: s, tag: c,
+     name_fa: "اجزای زمان پاسخ آموزشی: حسگر، واحد مقایسه، دوره منطق و محرک", ledger: A-1044,
+     note: "teaching values; not the response time of any real channel"}
+  software:
+    {value: {target_pfd: 1.0e-3, confidence: 0.95, n_requirements: 40, hard_region_mass: 0.04, theta_hard: 0.05, theta_easy: 5.0e-4},
+     unit: "-", tag: c,
+     name_fa: "ورودی‌های مدل نرم‌افزار: هدف احتمال خرابی در هر نیاز، اطمینان، تعداد خواسته‌ها و تابع دشواری ساختگی", ledger: A-1045,
+     note: "the difficulty function is a toy; no software was measured (U-525)"}
+  data_system:
+    {value: {eob_activity_GBq: 50.0, clock_error_min: 2.0, doses: 6, backup_interval_h: 24.0, records_per_batch: 120},
+     unit: "GBq, min, h", tag: c,
+     name_fa: "ورودی‌های مثال سامانه داده: فعالیت پایان تابش، خطای ساعت، شمار دز و فاصله پشتیبان‌گیری", ledger: A-1046,
+     note: "an invented production lot; not a campus production plan (U-526)"}
+  governance:
+    {value: {n_activities: 10, n_roles: 6, n_zones: 4, n_conduits: 5, audit_defect_rate: 0.05, audit_confidence: 0.95, layer_added_delay_s: 0.020, layer_series_lam_per_h: 1.0e-6},
+     unit: "-", tag: c,
+     name_fa: "ورودی‌های مثال حاکمیت: شمار فعالیت‌ها، نقش‌ها، ناحیه‌ها و مجراها و نرخ نقص حسابرسی", ledger: A-1047,
+     note: "a generic organisation chart, not that of any real facility; nothing here describes a network (U-529)"}
+  agreement:
+    {value: {shares_pct: {standard: 3.0, drift: 2.5, supply: 0.5, position: 0.4}, own_pct: [0.2, -0.2, 0.0], wrong_limit_pct: 4.0, agree_limit_pct: 2.0, self_check_limit_pct: 3.5, ordered_MBq: 250.0},
+     unit: "percent; MBq", tag: c,
+     name_fa: "معمای فصل: سهم چهار علت مشترک در کم خواندن سه اتاقک، خطای خاص هر اتاقک، و سه حد آموزشی", ledger: A-1048,
+     note: "invented for the puzzle; the three limits (wrong, agree, self check) are teaching values, not acceptance criteria of any instrument"}
+  variants:
+    {value: {coverage_high: 0.9, repair_long_h: 730.0, missed_by_test_fraction: 0.10, common_cause_two_channel_share: 0.5, review_stage_finds_pct: [50, 40, 60, 50, 30], hard_defect_share: 0.30, independent_error_per_dose_pct: 2.0},
+     unit: "-; h; percent", tag: c,
+     name_fa: "حالت‌های دیگر درس‌ها: پوشش تشخیص بیشتر، تعمیر یک‌ماهه، خرابی‌هایی که آزمون پیدا نمی‌کند، علت مشترکی که فقط دو کانال را از کار می‌اندازد، پنج مرحله بازبینی و خطای مستقل هر دز در ترازنامه", ledger: A-1049,
+     note: "teaching values that show how a result moves; from no database and no real review or channel"}

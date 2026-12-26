@@ -1,0 +1,11 @@
+% Chapter 61: lost appointments with two vans against the share of common delay
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=72mm, xmin=0, xmax=1.02, ymin=0, ymax=39, xtick={0,0.2,0.4,0.6,0.8,1}, xlabel={سهم روزهایی که یک علت وضع هر دو خودرو را تعیین می‌کند}, ylabel={نوبت ازدست‌رفته در صد روز}]
+    \addplot[s4] table[x=b, y=two, col sep=comma] {data/ch61-common.csv}; \addplot[s1, domain=0:1] {15};
+    \node[text=cInk, anchor=south east] at (axis cs:0.66,26.5) {دو خودرو، بی‌حاشیه}; \node[text=cInk, anchor=south west] at (axis cs:0.55,10.5) {یک خودرو، $20$ دقیقه حاشیه};
+    \fill[cInk] (axis cs:0.223,15) circle (1.8pt); \draw[cInkB, line width=0.4pt] (axis cs:0.223,15) -- (axis cs:0.223,0) node[pos=0.62, right, text=cInk] {$0.22$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

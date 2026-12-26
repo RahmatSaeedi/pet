@@ -1,0 +1,28 @@
+Sr-82/Rb-82 under constant flow, removal constant k = 1.0 1/min
+(column at equilibrium when the flow starts; A1 = 1)
+t min  A2 on column  activity out per min
+-----  ------------  --------------------
+0.0          1.0000                1.0000
+0.5          0.6522                0.6522
+1.0          0.4920                0.4920
+2.0          0.3843                0.3843
+3.0          0.3615                0.3615
+5.0          0.3556                0.3556
+steady A2 = l2/(l2 + k) .......... 0.3553
+share leaving k/(l2 + k) ......... 0.6447
+time constant 1/(l2 + k) ......... 0.645 min
+
+Infusion of duration T from a column at equilibrium (A1 = 1):
+T min  activity out  reaching patient
+-----  ------------  ----------------
+0.5          0.4019            0.3051
+1.0          0.6828            0.5183
+2.0          1.1076            0.8408
+3.0          1.4777            1.1217
+out in minute 1, 2, 3, 4 ......... 0.68, 0.42, 0.37, 0.36
+transit survival (30 s) .......... 0.759
+
+Flow twice as fast (k = 2 1/min), share reaching the patient:
+k = 1, tube 30 s ................. 0.489
+tube time kept at 30 s ........... 0.595, 1.22 times
+tube time halved to 15 s ......... 0.683, 1.40 times

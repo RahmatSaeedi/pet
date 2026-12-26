@@ -1,0 +1,29 @@
+occupancy h/a .................... 2000
+trigger            mSv/a    T=1  T=0.5  T=0.25
+-----------------  -----  -----  -----  ------
+controlled          6.00  3.000  6.000  12.000
+supervised          1.00  0.500  1.000   2.000
+public constraint   0.30  0.150  0.300   0.600
+(columns T: dose rate in uSv/h at which the annual trigger is reached)
+
+Gamma F-18 (Ch 32) uGy m2/(MBq h) .. 0.1345
+patient ratio, lower member (Ch 32) .. 0.4472
+patient ratio, upper member (Ch 32) .. 0.6840
+patient activity MBq ............. 250
+r m  bare uGy/h  pat. low  pat. high
+---  ----------  --------  ---------
+0.5      134.51     60.16      92.00
+1.0       33.63     15.04      23.00
+2.0        8.41      3.76       5.75
+4.0        2.10      0.94       1.44
+8.0        0.53      0.23       0.36
+(patient columns: uSv/h read as uGy/h x the ratio; see the lesson)
+r where patient rate = controlled trigger, low .. 2.24 m
+r where patient rate = controlled trigger, high .. 2.77 m
+
+dose per pass (Chapter 34), uSv .. 0.01607
+passes per year (18 patients/d) .. 4500
+annual dose from passes .......... 72.33 uSv
+as share of the 0.3 mSv/a constraint .. 0.241
+patient rate at 1 m / controlled trigger, low .. 5.01
+patient rate at 1 m / controlled trigger, high .. 7.67

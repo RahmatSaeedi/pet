@@ -1,0 +1,33 @@
+% Chapter 6: cadmium ratio R_Cd = 1 + f/Q0 of four flux monitors against
+% the thermal-to-epithermal flux ratio f (Hogdahl convention, F_Cd = 1,
+% Q0 = I0/sigma0 from the data file). Vertical lines: f of the teaching
+% positions (in-core 5.4, trap 23 = Monte Carlo mean of the water-filled trap,
+% graphite reflector 60, pneumatic 150).
+% Data: diagrams/data/ch06-cdratio.csv (companion/ch06/lesson_ghi_cdratio.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1, xmax=200, ymin=1, ymax=120,
+      log basis x=10, log basis y=10,
+      xlabel={نسبت شار حرارتی به اپی‌ترمال $f$}, ylabel={نسبت کادمیم $R_\mathrm{Cd}$},
+      legend columns=2]
+    \addplot[s2] table[x=f, y=co, col sep=comma] {data/ch06-cdratio.csv};
+    \addplot[s1] table[x=f, y=au, col sep=comma] {data/ch06-cdratio.csv};
+    \addplot[s3] table[x=f, y=inn, col sep=comma] {data/ch06-cdratio.csv};
+    \addplot[s4] table[x=f, y=zr96, col sep=comma] {data/ch06-cdratio.csv};
+    \legend{{$^{59}\mathrm{Co}$ ($Q_0=1.99$)}, {$^{197}\mathrm{Au}$ ($Q_0=15.7$)},
+            {$^{115}\mathrm{In}$ ($Q_0=16.3$)}, {$^{96}\mathrm{Zr}$ ($Q_0=231$)}}
+    \draw[sLimit] (axis cs:5.4,1) -- (axis cs:5.4,120);
+    \draw[sLimit] (axis cs:23,1) -- (axis cs:23,120);
+    \draw[sLimit] (axis cs:60,1) -- (axis cs:60,120);
+    \draw[sLimit] (axis cs:150,1) -- (axis cs:150,120);
+    \node[note, anchor=north west] at (axis cs:5.6,110) {درون قلب};
+    \node[note, anchor=north east] at (axis cs:22.4,110) {تله شار};
+    \node[note, anchor=north west] at (axis cs:61,110) {بازتابنده};
+    \node[note, anchor=north east] at (axis cs:147,30) {پنوماتیک};
+    \node[note, anchor=west] at (axis cs:3,4.2) {$^{59}\mathrm{Co}$};
+    \node[note, anchor=south west] at (axis cs:8,2.0) {$^{197}\mathrm{Au}$};
+    \node[note, anchor=south] at (axis cs:13,1.1) {$^{96}\mathrm{Zr}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

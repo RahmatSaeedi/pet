@@ -1,0 +1,13 @@
+Q per damper ..................... 2.000e-02
+beta ............................. 0.150
+  n=2: Q^n 4.000e-04 approx 3.28900e-03 exact 3.28813e-03
+       approx / exact - 1 = +2.64e-04
+  n=3: Q^n 8.000e-06 approx 3.00491e-03 exact 3.00490e-03
+       approx / exact - 1 = +4.90e-06
+  n=4: Q^n 1.600e-07 approx 3.00008e-03 exact 3.00008e-03
+       approx / exact - 1 = +8.35e-08
+floor beta Q ..................... 3.000e-03
+worth of the third damper: approx(2)/approx(3) .. 1.09454
+worth of the third damper: exact(2)/exact(3) .. 1.09426
+diverse pair, beta = beta/5, exact .. 9.7613e-04
+gain of the diverse pair over the identical pair .. 3.369

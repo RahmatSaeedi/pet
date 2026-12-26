@@ -1,0 +1,21 @@
+O-18(p,n)F-18 from AME2020 atomic mass excesses
+
+particle   Delta keV  unc keV
+--------  ----------  -------
+O-18      -782.81634  0.00064
+p         7288.97106  0.00001
+F-18       873.11200  0.46300
+n         8071.31806  0.00044
+
+Q = D(O18)+D(H1)-D(F18)-D(n) ..... -2438.275 keV
+1-sigma of Q (independent) ....... 0.463 keV
+T_th non-relativistic ............ 2.57480 MeV
+T_th exact (relativistic) ........ 2.57498 MeV
+difference exact - nonrel ........ 0.177 keV
+CM energy at threshold ........... 2.43844 MeV
+|Q| check: E_cm(threshold)+Q ..... 0.17 keV
+published threshold (IAEA) ....... 2.574 MeV
+ours - published ................. 1.0 keV
+Coulomb barrier p+O-18 (r0 1.2 fm) .. 2.651 MeV (CM)
+barrier in the lab ............... 2.800 MeV
+TENDL-2019 header threshold ...... 2.660 MeV

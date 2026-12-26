@@ -1,0 +1,35 @@
+mu 0.14912 /cm, X = 11.482, exp(-X) = 1.0315e-05
+per 1e+07 incident photons behind the wall:
+  never collided 103.2
+  collided       2491.7  (se 13.4)
+  all / law      25.16   (collided per uncollided 24.16)
+  in air kerma: B = 14.16 (se 0.10)
+  mean energy of the collided photons 0.391 MeV
+two reasons for the step from the count to the kerma:
+  count 25.16 -> energy alone 10.63 -> energy and slant (1/cos) 14.16
+  k(mean energy) / k(1 MeV) = 0.412
+  2 to 4 collisions 35.3%, 5 or more 56.0%, 11 or more 11.2%
+
+collisions before leaving the wall, photons per 1e7
+collisions  photons  share
+----------  -------  -----
+1             216.5   8.7%
+2             286.4  11.5%
+3             303.2  12.2%
+4             289.7  11.6%
+5             264.0  10.6%
+6             232.2   9.3%
+7             199.6   8.0%
+8             169.0   6.8%
+9             139.9   5.6%
+10            113.2   4.5%
+11+           278.0  11.2%
+
+energy of the collided photons
+MeV      share
+-------  -----
+0.0-0.2  36.2%
+0.2-0.4  21.8%
+0.4-0.6  16.3%
+0.6-0.8  13.8%
+0.8-1.0  11.9%

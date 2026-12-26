@@ -1,0 +1,7 @@
+B. Plane source S_p = 1 n/(cm2 s); fraction absorbed beyond x
+medium   L cm  phi(0)        x=1        x=5       x=10       x=30  absorbed
+------  -----  ------  ---------  ---------  ---------  ---------  --------
+H2O      2.85   8.906  7.041e-01  1.730e-01  2.993e-02  2.681e-05  1.000000
+C 1.7   55.68  35.215  9.822e-01  9.141e-01  8.356e-01  5.835e-01  1.000000
+phi(0) = S_p L/(2D) in 1/(cm2 s); 'absorbed' = integral of
+Sigma_a phi over all x (must be 1)

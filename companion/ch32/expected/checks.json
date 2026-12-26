@@ -1,0 +1,110 @@
+{
+ "n16.flux_above_threshold": {
+  "a": 130600000000.0,
+  "b": 104400000000.0,
+  "diff": 0.25095785440613017,
+  "se": null
+ },
+ "cyclotron.against_whole_target": {
+  "a": 8201000000.0,
+  "b": 29900000000.0,
+  "diff": -0.7257190635451505,
+  "se": null
+ },
+ "cyclotron.above_5MeV_per_proton": {
+  "a": 0.000761,
+  "b": 0.00078,
+  "diff": -0.024358974358974383,
+  "se": null
+ },
+ "room.c": {
+  "a": 5.36,
+  "b": 1.72,
+  "diff": 2.116279069767442,
+  "se": null
+ },
+ "gammaK.Co-60": {
+  "a": 0.30563274176439403,
+  "b": 0.30689999999999995,
+  "diff": -0.004129222012401179,
+  "se": null
+ },
+ "gammaK.Cs-137": {
+  "a": 0.07695863129770593,
+  "b": 0.07728,
+  "diff": -0.004158497700492703,
+  "se": null
+ },
+ "patient.at_1m_against_tg108": {
+  "a": 0.6210715701718053,
+  "b": 0.64,
+  "diff": -0.029575671606554277,
+  "se": 0.0012594769070847509
+ },
+ "patient.per_injected_against_quinn": {
+  "a": 0.0445633920830291,
+  "b": 0.067,
+  "diff": -0.3348747450294165,
+  "se": null
+ },
+ "patient.uncollided_mc_against_chords": {
+  "a": 0.4460125,
+  "b": 0.44722603892748103,
+  "diff": -0.0027134800343721066,
+  "se": null
+ },
+ "argon.rays_against_integral": {
+  "a": 0.8481,
+  "b": 0.8484475,
+  "diff": -0.0004095715998928551,
+  "se": 0.00072
+ },
+ "argon.grid_against_integral": {
+  "a": 0.85632,
+  "b": 0.8484475,
+  "diff": 0.00927871200044783,
+  "se": null
+ },
+ "spent.cs137_hand_against_network": {
+  "a": 2.7482e+22,
+  "b": 2.7242e+22,
+  "diff": 0.008809925849790678,
+  "se": null
+ },
+ "spent.heat_against_ch22": {
+  "a": 1690.7,
+  "b": 1771.3,
+  "diff": -0.04550330265906388,
+  "se": null
+ },
+ "n16.growth_against_ode": {
+  "a": 2218192.5456377235,
+  "b": 2218192.5456377175,
+  "diff": 2.6645352591003757e-15,
+  "se": null
+ },
+ "bolt.total_against_integration": {
+  "a": 6261100.0,
+  "b": 6261100.0,
+  "diff": 0.0,
+  "se": null
+ },
+ "lines.sum_against_mean": {
+  "a": 0.9964047789827102,
+  "b": 0.999998550110623,
+  "diff": 0.0,
+  "se": null
+ },
+ "lines.lu177m_endf_against_ensdf": {
+  "a": 166.9757351726202,
+  "b": 1009.134895788,
+  "diff": -0.8345357633854943,
+  "se": null
+ },
+ "n16.watt_against_table": {
+  "a": 0.778,
+  "b": 1.0,
+  "diff": -0.22199999999999998,
+  "se": null
+ }
+}

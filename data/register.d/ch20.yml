@@ -1,0 +1,79 @@
+# Chapter 20 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Hydraulics of plate-type fuel assemblies. Benchmark geometry and flow come
+# from data/homayoun-register.yml (group hrr) and Chapter 13's overlay
+# (hrr_safety13.channel_inner_width_mm, plates_total; water13 water
+# properties at 1.7 bar). This file adds published hydraulic data (tag b,
+# group hyd20) and the chapter's teaching values (tag c, group ch20, ledger
+# ids A-380 ... A-399). Sources: research/ch20-notes.md (accessed 2026-11-28).
+
+hyd20:
+  title_fa: "داده‌های منتشرشده هیدرولیک و پایداری صفحه برای مجموعه‌های سوخت صفحه‌ای (فصل ۲۰)"
+  element_depth_mm:
+    {value: {with_support_plate: 80.5, without_support_plate: 80.0, width: 76.0}, unit: mm, tag: b, name_fa: "ابعاد مقطع مجموعه سوخت محک با و بدون صفحه نگه‌دارنده", source: "IAEA-TECDOC-233 App. F-0 Table 1 (p. 444)"}
+  control_al_positions:
+    {value: [1, 3, 21, 23], unit: "plate position", tag: b, name_fa: "جای چهار صفحه آلومینیمی مجموعه کنترل در شبکه ۲۳ جایی صفحه استاندارد؛ جاهای ۲ و ۲۲ شکاف آب برای پره جاذب", source: "IAEA-TECDOC-233 App. F-0 Table 1 (p. 444)"}
+  absorber_blade_cm:
+    {value: 0.31, unit: cm, tag: b, name_fa: "ضخامت ناحیه جاذب در مدل مجموعه کنترل ANL", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Fig. 2 (p. 17)", note: "read from the figure of the diffusion model; used as the blade thickness"}
+  flow_channels_per_plate:
+    {value: 551, unit: "", tag: b, name_fa: "تعداد کانال‌های فعال خنک‌کننده برابر تعداد صفحه‌های سوخت (۱۰۰۰ تقسیم بر ۵۵۱ = ۱٫۸۱۵ مترمکعب بر ساعت هر کانال)", source: "IAEA-TECDOC-643 Vol. 3 App. G-5 (JEN) sec. 7.3 f (p. 140)", note: "same rule as ANL's plate/channel constraint, TECDOC-233 App. A Eq. (1) (p. 93)"}
+  anl_th_10mw:
+    {value: {plates: 23, elements: 28, channel_mm: 2.188, channel_width_cm: 6.64, heated_width_cm: 6.30, Lc_cm: 62.5, K_in: 0.5, T_props_C: 48.0, rho: 998.04, mu: 5.551e-4, v_ms: 2.97, q_elem_m3h: 35.7, dp_channel_bar: 0.193, dp_friction_bar: 0.17, E_bar: 0.7306e+6, nu: 0.33, p_bar: 1.566}, unit: "-, -, mm, cm, cm, cm, -, C, kg/m3, Pa s, m/s, m3/h, bar, bar, bar, -, bar abs", tag: b, name_fa: "ورودی‌ها و نتیجه مرجع محاسبه ترموهیدرولیک ANL برای رآکتور ۱۰ مگاواتی هم‌خانواده (۲۸ مجموعه ۲۳ صفحه‌ای)", source: "IAEA-TECDOC-233 App. A sec. A.1.3 Eqs. (3)-(10) (pp. 93-95), Table A26 (p. 157), Table A27 first row (p. 162)", note: "the 23+5 conversion-study reactor, not the 21+4 benchmark core (D-010); used only to verify the chapter's pressure-drop chain; Fanning factor 0.0791 Re^-0.25 (Rohsenow and Choi 1961)"}
+  anl_th_rows:
+    {value: {v_ms: [2.97, 3.24, 3.59, 3.80], q_elem_m3h: [35.7, 39.0, 43.2, 45.7], dp_bar: [0.193, 0.226, 0.272, 0.300]}, unit: "m/s, m3/h, bar", tag: b, name_fa: "چهار سطر نخست جدول ANL برای کانال ۲٫۱۸۸ میلی‌متری: سرعت، دبی هر مجموعه و افت کل کانال", source: "IAEA-TECDOC-233 App. A Table A27 (p. 162)", note: "first row = reference case; same 23-plate channel at higher velocities"}
+  anl_endbox_share:
+    {value: [0.25, 0.333], unit: "fraction of total element pressure drop", tag: b, name_fa: "سهم افت جعبه‌های بالا و پایین از افت فشار کل مجموعه به گفته ANL", source: "IAEA-TECDOC-233 App. A p. 93"}
+  anl_vc_ratio:
+    {value: 5, unit: "", tag: b, name_fa: "نسبت تقریبی سرعت بحرانی محاسبه‌شده به سرعت اسمی کانال در رآکتور ۱۰ مگاواتی (ANL)", source: "IAEA-TECDOC-233 App. A sec. A.3.3.3 (p. 160) and Fig. A50", note: "stated as 'generally about 5 times larger'"}
+  miller:
+    {value: {coef_clamped: 15.0, coef_simple: 2.5, coef_clad_only: 30.0}, unit: "", tag: b, name_fa: "ضریب‌های رابطه سرعت بحرانی میلر: لبه گیردار، لبه ساده، و حالت «فقط غلاف» (دو ورق غلاف مستقل)", source: "D. R. Miller, KAPL-1954 (1958) Eqs. (5), (6) and p. 22", note: "V_c^2 = coef E a^3 h / (rho b^4 (1-nu^2)); clad-only uses the cladding thickness on each surface for a"}
+  miller_amplification:
+    {value: "dQ/Q0 = p0 / {[30 E a^3 h/((1-nu^2) b^4)] [1 - (V0/Vc)^2]}", unit: "", tag: b, name_fa: "تقویت خیز ناشی از اختلاف فشار اولیه با نزدیک شدن سرعت به سرعت بحرانی", source: "Miller, KAPL-1954 (1958) Eq. (48), pp. 17-18"}
+  etr_collapse:
+    {value: {calc_fts: 54.0, observed_fts: 30.0, design_fts: 35.0}, unit: "ft/s", tag: b, name_fa: "سرعت بحرانی محاسبه‌شده، سرعت فروریزش مشاهده‌شده و سرعت طراحی مجموعه ETR", source: "Miller, KAPL-1954 (1958) p. 23, citing Doan, Nucleonics 16(1) (1958)"}
+  andrade2022:
+    {value: {miller_ms: 17.0, instability_ms: 14.5, channel_mm: [70.5, 2.45]}, unit: "m/s, mm", tag: b, name_fa: "آزمایش سه‌کانالی: سرعت بحرانی میلر محاسبه‌شده و سرعت ناپایداری مشاهده‌شده", source: "Andrade et al., Braz. J. Radiat. Sci. 10-03 (2022), conclusions pp. 14-15"}
+  design_fraction:
+    {value: 0.6667, unit: "", tag: b, name_fa: "کسر دوسوم سرعت میلر که در یک راهنمای منتشرشده برای طراحی پیشنهاد شده است", source: "IAEA-TECDOC-233 App. A Eq. (11) (p. 96), citing McLain and Martens, Reactor Handbook Vol. IV (1964)", note: "quoted as published practice; NOT an acceptance criterion of this book or of any reactor"}
+  al6061:
+    {value: {E_GPa: 68.9, nu: 0.33, rho: 2700.0, yield_MPa: 55.2}, unit: "GPa, -, kg/m3, MPa", tag: b, name_fa: "مدول کشسانی، ضریب پواسون، چگالی و حد تسلیم کششی آلیاژ آلومینیم ۶۰۶۱-O", source: "Aluminum 6061-O data sheet (Aluminum Association typical values, via Aerospace Specification Metals, accessed 2026-11-28)", note: "TECDOC-233 Table A26 uses E = 73.06 GPa, nu 0.33; ORNL/TM-11580 uses 68.9 GPa. Yield 55.2 MPa is the ANNEALED (O) temper; the temper of the HRR cladding is not given by the benchmark and is not verified (a rolled, work-hardened clad is stronger)"}
+  anl_outer_plate:
+    {value: {plate_mm: 1.50, clad_mm: 0.495}, unit: mm, tag: b, name_fa: "ضخامت صفحه و غلاف بیرونی در مجموعه‌های محاسبه ANL (همین خانواده)", source: "IAEA-TECDOC-233 Table A24 (p. 147)", note: "the benchmark specification itself (F-0 Table 1) has 23 identical 1.27 mm plates"}
+  al6061_E_tecdoc:
+    {value: 73.06, unit: GPa, tag: b, name_fa: "مدول کشسانی به‌کاررفته در محاسبه ANL", source: "IAEA-TECDOC-233 Table A26 (p. 157)"}
+  plate_length_cm:
+    {value: 62.5, unit: cm, tag: b, name_fa: "طول کانال (طول صفحه) در محاسبه ANL برای مجموعه‌های هم‌خانواده", source: "IAEA-TECDOC-233 Table A26 (p. 157), Lc", note: "the benchmark gives only the 600 mm active height; the plate is longer than the meat"}
+  pltemp_friction:
+    {value: {re_lam: 2200.0, re_turb: 3000.0, bridge: "f = (3.75 - 8250/Re)(f_t(3000) - f_l(2200)) + f_l(2200)"}, unit: "", tag: b, name_fa: "مرزهای رژیم آرام و آشفته و پل گذار در برنامه PLTEMP/ANL", source: "Olson and Kalimullah, ANL/RERTR/TM-11-22 Rev. 1 (2015) sec. 3.7.1 Eqs. (16)-(17) (p. 14)"}
+  weisbach:
+    {value: {a: 0.63, b: 0.37, power: 3}, unit: "", tag: b, name_fa: "رابطه تجربی وایسباخ برای ضریب انقباض: 0.63 + 0.37 sigma^3", source: "fit as given by Oertel et al., Prandtl's Essentials of Fluid Mechanics (Springer 2004) pp. 163-165, via the Wikipedia article Borda-Carnot equation (accessed 2026-11-28); data: Weisbach, Mechanics of Engineering: Theoretical Mechanics, transl. Coxe (1875) sec. 438 pp. 887-888 (read 2026-12-11)", note: "the fit follows Weisbach's ten values within 0.008; the model K = (1/Cc - 1)^2 leaves out the loss before the narrowest section and is therefore low (U-191: Kays 1950 and Idelchik still not read)"}
+  weisbach_table:
+    {value: {sigma: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0], cc: [0.624, 0.632, 0.643, 0.659, 0.681, 0.712, 0.755, 0.813, 0.892, 1.000], K_small: 0.505}, unit: "-", tag: b, name_fa: "ضریب انقباض اندازه‌گیری‌شده وایسباخ برای نسبت سطح مقطع ۰٫۱ تا ۱ و ضریب مقاومت لوله کوتاه با دهانه لبه‌تیز", source: "J. Weisbach, Mechanics of Engineering: Theoretical Mechanics, transl. E. B. Coxe, Van Nostrand, New York (1875) secs. 437-438 pp. 886-888 (archive.org scan, read 2026-12-11)"}
+  woodruff_gap:
+    {value: {gap_short_frac: 0.06, thickness_frac: 0.03, xi: 0.2, example_fh: 1.04, example_fb: 1.19}, unit: "", tag: b, name_fa: "مثال منتشرشده رواداری: کانال تا حدود ۶ درصد باریک‌تر و ضخامت صفحه حدود ۳ درصد؛ ضریب‌های نمونه برای کانال ۱۰ درصد باریک‌تر", source: "Woodruff, ANL/RERTR/TM-28 (1997) pp. 3-5"}
+  pltemp_gap:
+    {value: {channel_in: 0.124, tol_in: 0.010, factor: 1.09, xi: 0.25}, unit: "in, in, -, -", tag: b, name_fa: "مثال PLTEMP: کانال ۰٫۱۲۴ اینچ با رواداری ۰٫۰۱۰ اینچ، نسبت فاصله دو صفحه ۱٫۰۹ (ورودی ضریب کانال داغ) و نمای اصطکاک ξ=۰٫۲۵ در رابطه F_bulk", source: "ANL/RERTR/TM-11-22 Rev. 1 (2015) App. V Table V-1 and pp. 111-112"}
+  ho2004:
+    {value: {f_air_Hz: 684.0, f_water_Hz: 100.0, miller_ms: 15.4, collapse_ms: [11.9, 12.0], plate_mm: [780, 78, 1.2], channel_mm: 4.3, channel_width_mm: 78.2, E_GPa: 70.0, nu: 0.33, rho_water: 998.2}, unit: "Hz, m/s, mm, GPa", tag: b, name_fa: "آزمایش ارتعاش و فروریزش دو صفحه آلومینیمی گیردار: بسامد در هوا و در آب ساکن، سرعت میلر و سرعت فروریزش", source: "Ho, Hong and Mack, 15th Australasian Fluid Mechanics Conference, Sydney (2004)"}
+
+ch20:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۲۰ (هیدرولیک مجموعه‌های صفحه‌ای)"
+  channel_model:
+    {value: {inner_std: 22, outer_gap_rule: "81 mm pitch minus the plate stack", outer_shared: true, ctl_fuel_channels: 18, ctl_slots: 2, slot_gap_rule: "2 x gap + plate thickness"}, unit: "", tag: c, name_fa: "مدل کانال‌ها: ۲۲ کانال درونی در مجموعه استاندارد، یک کانال بیرونی مشترک میان دو مجموعه همسایه (گام منهای دسته صفحه‌ها)، ۱۸ کانال سوخت و دو شکاف جاذب در مجموعه کنترل", ledger: A-380, note: "the benchmark gives 551 channels = plates but not the outer channels; this interpretation follows the plate stack, the 77 x 81 mm grid and the Al-plate positions"}
+  rods:
+    {value: {baseline: withdrawn, cases: [withdrawn, inserted]}, unit: "", tag: c, name_fa: "حالت پره‌های جاذب در محاسبه جریان: بیرون (حالت پایه) و درون شکاف", ledger: A-381}
+  fittings:
+    {value: {box_area_rule: "66.5 x 80.5 mm", box_entry_K: 0.343, nozzle_d_mm: 65.0, nozzle_L_mm: 120.0, nozzle_exit_K: 1.0}, unit: "mm, -", tag: c, name_fa: "اتصالات دو سر مجموعه: سطح جعبه‌ها، ورود از استخر به جعبه بالا، قطر و طول نازل پایین و خروج نازل به محفظه زیر صفحه شبکه", ledger: A-382, note: "illustrative; checked against ANL's statement that end boxes take 1/4 to 1/3 of the element pressure drop"}
+  bypass:
+    {value: {trap_orifice_d_mm: 20.0, other_holes_n: 8, other_holes_d_mm: 12.0, orifice_mu: 0.63, leak_od_mm: 68.0, leak_clearance_mm: 0.10, leak_L_mm: 20.0, leak_K: 1.5}, unit: "mm, -", tag: c, name_fa: "راه‌های کنارگذر آموزشی: روزنه جایگاه تله شار، روزنه‌های جایگاه‌های غیرسوختی و نشت حلقوی پیرامون نازل هر مجموعه در صفحه شبکه", ledger: A-383, note: "the benchmark specifies no bypass; these paths only illustrate the physics"}
+  properties:
+    {value: {T_channels: "inlet + half the core rise", flow_basis: "1000 m3/h at the inlet density"}, unit: "", tag: c, name_fa: "دمای خاصیت‌ها: میانگین ورودی و خروجی قلب برای همه راه‌ها؛ دبی جرمی از دبی حجمی محک با چگالی ورودی", ledger: A-384}
+  roughness:
+    {value: {baseline_um: 0.0, illustrative_um: 1.5}, unit: um, tag: c, name_fa: "زبری دیواره: صاف در حالت پایه و ۱٫۵ میکرومتر برای نشان دادن اثر", ledger: A-385}
+  tolerance:
+    {value: {gap_hot_mm: -0.10, gap_sd_mm: 0.05, plate_sd_mm: 0.02, n_mc: 20000, seed: 2020}, unit: "mm", tag: c, name_fa: "رواداری آموزشی: فاصله میانگین دو صفحه در کانال داغ ۰٫۱۰ میلی‌متر کمتر از اسمی، انحراف معیار این فاصله و ضخامت و تنظیم مونت‌کارلو", ledger: A-386, note: "4.5 % of the gap, inside the published examples (Woodruff 6 %, PLTEMP 8 %); sd 0.05 mm as Ch 17 A-325; not a specification"}
+  fiv:
+    {value: {strouhal: 0.2, damping: 0.02, buffet_rms: 0.05, gap_mass_model: "inviscid water closed in by the side plates, zero extra pressure at the two ends of the channel; first clamped shape across the width, sin(n pi z/L) along the plate"}, unit: "", tag: c, name_fa: "ارتعاش: عدد استروهال لبه پایین‌دست صفحه، نسبت میرایی و مدل جرم افزوده", ledger: A-387, note: "order-of-magnitude teaching values; the mass model replaced on 2026-12-11 (before: water leaving at the two long edges, which the side plates close)"}
+  pump:
+    {value: {shape_a: 0.5, loop_share: 0.6}, unit: "", tag: c, name_fa: "منحنی پمپ آموزشی H = H0 (1 - a (Q/Q0)^2) و سهم بقیه حلقه از افت کل در دبی اسمی", ledger: A-388, note: "illustrative; the primary loop is Chapter 48"}
+  pressure_ref:
+    {value: {where: "upper end box, just above the plates", p_bar: "hrr.inlet_pressure"}, unit: "", tag: c, name_fa: "جای فشار ورودی محک (۱٫۷ بار) در مدل فشار کانال: جعبه بالایی درست بالای صفحه‌ها", ledger: A-389, note: "the benchmark says only 'coolant inlet pressure'"}

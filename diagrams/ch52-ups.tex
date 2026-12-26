@@ -1,0 +1,11 @@
+% Chapter 52: Double-conversion UPS.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkD, minimum width=22mm] (g) at (12.4,0) {شبکه یا\\دیزل}; \node[blkA, minimum width=24mm] (r) at (9,0) {یکسوساز\\متناوب به مستقیم};
+  \node[blkC, minimum width=22mm] (b) at (6.2,-2.2) {باتری}; \node[blkA, minimum width=24mm] (i) at (3.4,0) {وارونگر\\مستقیم به متناوب}; \node[blkB, minimum width=22mm] (l) at (0,0) {بارهای\\حساس};
+  \draw[flow] (g) -- (r); \draw[flow] (r) -- (i); \draw[flow] (i) -- (l); \draw[flow] (b.north) -- (6.2,0);
+  \draw[flowinfo] (g.north) -- (12.4,1.5) -- (0,1.5) -- (l.north); \node[note] at (6.2,1.85) {راه کنارگذر};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,50 @@
+same drift for all: mean, sd of life (formula) .. 200 d
+sd (formula) ..................... 84.9 d
+drift differs with cv, no process noise: sd about cv x mean .. 80 d
+
+same drift: 1.0000 reached the limit; life mean 199.9 d, sd 84.9 d, 5 % 95
+    d, 50 % 183 d
+alert at a: P(alert before failure), P(part in time), median warning, age at
+     alert / life (mean)
+  a 3: 1.000  fixed 30 d 0.991  lognormal mean 30 d 0.976  warning   122 d
+    used 0.32
+  a 4: 1.000  fixed 30 d 0.972  lognormal mean 30 d 0.952  warning   103 d
+    used 0.41
+  a 5: 0.999  fixed 30 d 0.925  lognormal mean 30 d 0.904  warning    84 d
+    used 0.51
+  a 6: 0.994  fixed 30 d 0.827  lognormal mean 30 d 0.815  warning    64 d
+    used 0.61
+  a 7: 0.966  fixed 30 d 0.669  lognormal mean 30 d 0.673  warning    45 d
+    used 0.71
+  a 8: 0.872  fixed 30 d 0.464  lognormal mean 30 d 0.486  warning    26 d
+    used 0.81
+  renewal at a fixed age with the same share of failures as alert 6: age 69
+    d, mean run 69 d; with alert 6 mean run 120 d
+
+drift differs, cv 0.4: 1.0000 reached the limit; life mean 233.0 d, sd 162.5
+     d, 5 % 84 d, 50 % 190 d
+alert at a: P(alert before failure), P(part in time), median warning, age at
+     alert / life (mean)
+  a 3: 1.000  fixed 30 d 0.984  lognormal mean 30 d 0.970  warning   126 d
+    used 0.32
+  a 4: 1.000  fixed 30 d 0.960  lognormal mean 30 d 0.942  warning   107 d
+    used 0.41
+  a 5: 0.999  fixed 30 d 0.910  lognormal mean 30 d 0.893  warning    87 d
+    used 0.51
+  a 6: 0.994  fixed 30 d 0.816  lognormal mean 30 d 0.810  warning    67 d
+    used 0.61
+  a 7: 0.967  fixed 30 d 0.669  lognormal mean 30 d 0.677  warning    47 d
+    used 0.71
+  a 8: 0.874  fixed 30 d 0.480  lognormal mean 30 d 0.502  warning    27 d
+    used 0.80
+  renewal at a fixed age with the same share of failures as alert 6: age 59
+    d, mean run 59 d; with alert 6 mean run 137 d
+
+Every input varied (drift cv 0 to 0.6), 400 cases of 2000 machines: P(part
+    in time) falls when a goes 4 -> 6 -> 8?
++-10 %: falls 1.000; less life thrown away with a higher level 0.953; below
+    0.9 at 0.8 of the limit 1.000
++-25 %: falls 1.000; less life thrown away with a higher level 0.915; below
+    0.9 at 0.8 of the limit 1.000
++-50 %: falls 1.000; less life thrown away with a higher level 0.863; below
+    0.9 at 0.8 of the limit 0.980

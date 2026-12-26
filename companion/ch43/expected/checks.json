@@ -1,0 +1,85 @@
+[
+ {
+  "name": "J(A): per-flow sum vs merged matrix",
+  "a": 1440.700077551171,
+  "b": 1440.7000775511708,
+  "rel": 1.578216583632801e-16,
+  "kind": "re-run",
+  "differs": "same trips and distances, summed in another order"
+ },
+ {
+  "name": "min J: 9! enumeration vs swap descent",
+  "a": 841.4214922741761,
+  "b": 841.4214922741761,
+  "rel": 0.0,
+  "kind": "consistency",
+  "differs": "same objective; a different SEARCH, so it can fail to agree"
+ },
+ {
+  "name": "mean weighted crossings: sumK/3 vs enumeration",
+  "a": 4.0,
+  "b": 4.0,
+  "rel": 0.0,
+  "kind": "same model, exact vs numerical",
+  "differs": "closed counting argument vs all 40320 orders"
+ },
+ {
+  "name": "gate overlaps/h: formula vs simulation",
+  "a": 4.789515669515669,
+  "b": 4.7557,
+  "rel": 0.007060352622061433,
+  "kind": "same model, exact vs numerical",
+  "differs": "5 runs x 2000 h; se 0.0407; gap 0.8 se",
+  "se": 0.04074512240747355,
+  "n": 10000,
+  "diff_over_se": 0.8299317198631545
+ },
+ {
+  "name": "DISP-RADC min drop: hand 4s vs Floyd-Warshall",
+  "a": 50.0,
+  "b": 50.0,
+  "rel": 0.0,
+  "kind": "same model, exact vs numerical",
+  "differs": "loop sum by hand vs all-pairs shortest path"
+ },
+ {
+  "name": "r_sup at 20 cm: closed form vs root of D(r)",
+  "a": 1.5152873178779018,
+  "b": 1.5152873178779016,
+  "rel": 1.4653630523087578e-16,
+  "kind": "re-run",
+  "differs": "same formula, solved two ways"
+ },
+ {
+  "name": "tau for 0.1 mSv/a at 2.5 m: here vs Chapter 34",
+  "a": 0.04651765477811259,
+  "b": 0.04651765477811259,
+  "rel": 0.0,
+  "kind": "consistency",
+  "differs": "both read D1 from Chapter 34; only the algebra is independent"
+ },
+ {
+  "name": "concrete for 1 mSv/a at 1.5 m: slab MC vs point buildup (cm)",
+  "a": 15.981700989467697,
+  "b": 20.158121920585096,
+  "rel": 0.2613251827117623,
+  "kind": "fuller physics",
+  "differs": "finite slab with air behind it against an infinite medium"
+ },
+ {
+  "name": "gross total: sum of net/eta vs net total/eta_mean",
+  "a": 13860.02966258806,
+  "b": 13860.02966258806,
+  "rel": 0.0,
+  "kind": "re-run",
+  "differs": "identical by algebra; guards the table sum"
+ },
+ {
+  "name": "one retrofit at year 8, PV: hand vs term-by-term",
+  "a": 3077431.341298096,
+  "b": 3077431.341298096,
+  "rel": 0.0,
+  "kind": "re-run",
+  "differs": "algebraic regrouping only"
+ }
+]

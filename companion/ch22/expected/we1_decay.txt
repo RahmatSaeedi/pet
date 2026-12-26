@@ -1,0 +1,10 @@
+WE 22-1: decay power after 40.14 FPD at 10 MW
+operating time T ................. 3.4681e+06 s
+t            WW  WW kW  summation  +actinides     kW
+------  -------  -----  ---------  ----------  -----
+10 s    0.03619  361.9    0.04319     0.04374  437.4
+1 min   0.02437  243.7    0.03133     0.03189  318.9
+1 h     0.00903   90.3    0.01110     0.01142  114.2
+1 d     0.00336   33.6    0.00321     0.00340   34.0
+1 week  0.00138   13.8    0.00141     0.00145   14.5
+(summation: fission products only; +actinides: groups + U-239/Np-239)

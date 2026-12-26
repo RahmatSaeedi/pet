@@ -1,0 +1,14 @@
+ANL buckling B^2 ................. 7.83670e-03 1/cm2
+Fermi age tau = D1/(Sa1+S12) ..... 47.20 cm2
+thermal diffusion area L^2 ....... 2.473 cm2
+migration area M^2 ............... 49.68 cm2
+k_inf (two-group, EIR) ........... 1.63644
+fast non-leakage P_FNL ........... 0.7300
+thermal non-leakage P_TNL ........ 0.9810
+k_eff two-group bare ............. 1.17475
+k_eff = k_inf/(1 + M^2 B^2) ...... 1.17788
+k_eff with exp(-tau B^2) (age) ... 1.10893
+
+ANL k_eff fresh LEU core (diffusion) .. 1.16830
+ANL k_eff fresh LEU core (Monte Carlo) .. 1.168
+two-group bare - ANL diffusion ... +0.0064

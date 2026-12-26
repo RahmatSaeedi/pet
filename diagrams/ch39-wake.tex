@@ -1,0 +1,15 @@
+% Chapter 39: building wake: calm-looking region behind a building.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[cInkB, line width=0.8pt] (-2.5,0) -- (11,0);
+  \fill[c5!12] (2,0) -- (2,1.8) .. controls (4,2.3) and (6,1.6) .. (6.5,0) -- cycle;
+  \draw[fill=cFill, draw=cInkB] (0,0) rectangle (2,1.8); \node[note, text=cInk] at (1,0.9) {ساختمان};
+  \draw[flow, draw=c1] (-2.4,0.8) -- (-0.5,0.8);
+  \draw[flow, draw=c1] (-2.4,2.0) .. controls (0,2.2) and (0.5,2.8) .. (3,2.7) .. controls (6,2.6) and (7,1.6) .. (10.5,1.6);
+  \draw[flow, draw=c5] (5.2,0.35) .. controls (4.2,0.2) and (3,0.3) .. (2.5,0.8); \draw[flow, draw=c5] (2.6,1.2) .. controls (3.4,1.7) and (4.6,1.5) .. (5.2,0.8);
+  \node[note, text=cInk] at (3.9,0.9) {چرخش هوا};
+  \draw[dimline] (2,-0.35) -- (6.5,-0.35) node[midway, below, note] {تا حدود $2.5$ برابر ارتفاع ساختمان};
+  \node[note, anchor=south] at (-1.6,2.2) {باد};
+\end{tikzpicture}}
+\end{document}

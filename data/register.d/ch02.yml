@@ -1,0 +1,198 @@
+# =====================================================================
+#  Chapter 2 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+#  adds keys only). Tag c = teaching value with a ledger id A-020..A-039
+#  (CLAUDE.md "Parallel chapter writing"); tag b = sourced value with its source.
+#  Research notes with access dates: research/pet-clinical-part1.md (sec. 1-3)
+#  and research/ch02-notes.md.
+# =====================================================================
+
+pet_physics:
+  title_fa: "ثابت‌های فیزیک تصویربرداری PET (فصل ۲)"
+  acol_moses_per_D:
+    {value: 0.0022, unit: "mm FWHM per mm of ring diameter", tag: b, name_fa: "ضریب تاری ناهم‌خطی (0.0044R)", source: "Moses 2011, NIM A 648 S236, sec. 2.3; accessed 2026-11-19"}
+  acol_shibuya_per_D:
+    {value: 0.00243, unit: "mm FWHM per mm of ring diameter", tag: b, name_fa: "ضریب تاری ناهم‌خطی اندازه‌گیری‌شده", source: "Shibuya et al. 2007, Phys Med Biol 52:5249 (abstract): 0.00243 +- 0.00014; accessed 2026-11-19"}
+  recon_factor:
+    {value: 1.25, unit: "", tag: b, name_fa: "ضریب تخریب بازسازی در رابطه موزس", source: "Moses 2011 Eq. 2; accessed 2026-11-19"}
+  eanm_fdg_uptake_min:
+    {value: [55, 75, 10], unit: "min (acceptable range low, high; serial-study tolerance)", tag: b, name_fa: "بازه پذیرفتنی زمان جذب FDG و رواداری اسکن‌های پیاپی", source: "EANM FDG guideline v2.0 (Boellaard et al. 2015), section on uptake interval; accessed 2026-11-19"}
+  tomitani_factor:
+    {value: 1.6, unit: "", tag: b, name_fa: "ضریب تومیتانی در بهره TOF، D/(1.6 dx)", source: "Vandenberghe et al. 2016, EJNMMI Phys 3:3, sec. Factors responsible for the TOF gain; accessed 2026-11-19"}
+  nema_phantom_mm:
+    {value: [700, 203], unit: "mm (length, diameter)", tag: b, name_fa: "فانتوم پراکندگی استوانه‌ای پلی‌اتیلنی", source: "Merlet et al. 2024, EJNMMI Phys 11:65: 700 mm length, 101.5 mm radius; accessed 2026-11-19"}
+  nema_line_offset_mm:
+    {value: 45, unit: mm, tag: b, name_fa: "فاصله شعاعی سوراخ چشمه خطی از محور فانتوم", source: "Smith et al. 2023, arXiv:2308.06255 sec. 2.5 (preprint); accessed 2026-11-19"}
+  tof_trend_ps:
+    {value: [500, 200], unit: ps, tag: b, name_fa: "تفکیک‌پذیری زمانی رایج پیشین و کنونی", source: "Zhang et al. 2024, J Nucl Med (PMC11619581), Introduction; accessed 2026-11-19"}
+
+pet_scanners:
+  title_fa: "داده‌های منتشرشده اسکنرهای PET (فصل ۲)"
+  vision:
+    {value: [26.1, 214, 16.4, 306, 32], unit: "AFOV cm, TOF ps, sensitivity cps/kBq, peak NECR kcps, at kBq/mL", tag: b, name_fa: "Biograph Vision", source: "Pena-Acosta et al. 2025 Table 1 (AFOV, TOF); van Sluis et al. 2019 abstract (sensitivity, NECR); accessed 2026-11-19"}
+  vision_ring_cm:
+    {value: 88.6, unit: cm, tag: b, name_fa: "قطر حلقه Biograph Vision", source: "Pena-Acosta et al. 2025, Z Med Phys 35:318, Table 1; accessed 2026-11-19"}
+  vision_ctw_ns:
+    {value: 4.7, unit: ns, tag: b, name_fa: "پنجره زمانی هم‌زمانی Biograph Vision", source: "Pena-Acosta et al. 2025 Table 1; accessed 2026-11-19"}
+  dmi_ctw_ns:
+    {value: 4.9, unit: ns, tag: b, name_fa: "پنجره زمانی هم‌زمانی اسمی Discovery MI", source: "Merlet et al. 2024, EJNMMI Phys 11:65; accessed 2026-11-19"}
+  quadra_mrd85:
+    {value: [106, 228, 83, 1613, 27.49], unit: "AFOV cm, TOF ps, sensitivity cps/kBq, peak NECR kcps, at kBq/mL", tag: b, name_fa: "Biograph Vision Quadra، MRD 85", source: "Prenosil et al. 2022, J Nucl Med 63:476 (abstract); accessed 2026-11-19"}
+  quadra_mrd322:
+    {value: [106, 230, 176, 2956, 27.49], unit: "AFOV cm, TOF ps, sensitivity cps/kBq, peak NECR kcps, at kBq/mL", tag: b, name_fa: "Biograph Vision Quadra، MRD 322", source: "Prenosil et al. 2022, J Nucl Med 63:476 (abstract); accessed 2026-11-19"}
+  uexplorer:
+    {value: [194, null, 174, 2000, null], unit: "AFOV cm, TOF ps (not verified), sensitivity cps/kBq, peak NECR kcps (approximately), at kBq/mL (not read)", tag: b, name_fa: "uEXPLORER", source: "Spencer et al. 2021, J Nucl Med 62:861 (abstract); accessed 2026-11-19", note: "TOF and NECR-peak concentration not in the abstract (U-004)"}
+  vision_resolution_mm:
+    {value: [3.6, 3.5], unit: "mm FWHM (transverse, axial) at 1 cm", tag: b, name_fa: "تفکیک‌پذیری اندازه‌گیری‌شده Biograph Vision", source: "van Sluis et al. 2019, J Nucl Med 60:1031 (abstract via Europe PMC); accessed 2026-11-19"}
+  vision_crystal_mm:
+    {value: [3.2, 3.2, 20], unit: "mm (width, width, length), LSO", tag: b, name_fa: "ابعاد بلور LSO در Biograph Vision", source: "van Sluis et al. 2019 (abstract via Europe PMC); accessed 2026-11-19"}
+  vision_energy_window_keV:
+    {value: [435, 585], unit: keV, tag: b, name_fa: "پنجره انرژی Biograph Vision", source: "Pena-Acosta et al. 2025, Z Med Phys 35:318, Table 1; accessed 2026-11-19"}
+  dmi_energy_window_keV:
+    {value: [425, 650], unit: keV, tag: b, name_fa: "پنجره انرژی Discovery MI", source: "Zeimpekis et al. 2022, EJNMMI (PMC9250480), Table 1; accessed 2026-11-19"}
+  dmi_energy_resolution:
+    {value: 0.0955, unit: "FWHM / 511 keV", tag: b, name_fa: "تفکیک‌پذیری انرژی میانگین Discovery MI پنج‌حلقه‌ای", source: "Pan et al. 2019, Med Phys 46:3025 (abstract); accessed 2026-11-19"}
+  vision_tof_range_ps:
+    {value: [210, 215], unit: ps, tag: b, name_fa: "گستره تفکیک‌پذیری زمانی Vision تا اوج NECR", source: "van Sluis et al. 2019 abstract via Europe PMC; accessed 2026-11-19"}
+  omni_resolution_mm:
+    {value: [3.73, 5.11], unit: "mm FWHM, tangential at 1 cm and 10 cm", tag: b, name_fa: "تفکیک‌پذیری مماسی Omni Legend در 1 و 10 سانتی‌متری مرکز", source: "Smith et al. 2023, arXiv:2308.06255 sec. 3 (preprint); accessed 2026-11-19"}
+  omni_count_loss_error_pct:
+    {value: 5.5, unit: "%", tag: b, name_fa: "بیشترین خطای تصحیح شمارش‌های گم‌شده و تصادفی‌ها تا اوج NEC در Omni Legend", source: "Smith et al. 2023 abstract (preprint); accessed 2026-11-19"}
+  dmi5:
+    {value: [25, 381.7, 20.84, 266.3, 20.8], unit: "AFOV cm, TOF ps, sensitivity cps/kBq, peak NECR kcps, at kBq/mL", tag: b, name_fa: "Discovery MI پنج‌حلقه‌ای", source: "Pan et al. 2019, Med Phys 46:3025 (abstract); AFOV from Zeimpekis et al. 2022; accessed 2026-11-19"}
+  panorama:
+    {value: [148.2, 188.8, 176.3, 3350, 57.57], unit: "AFOV cm, TOF ps, sensitivity cps/kBq (70-cm line source), peak NECR kcps, at kBq/mL", tag: b, name_fa: "uMI Panorama GS", source: "Zhang et al. 2024, J Nucl Med (PMC11619581); accessed 2026-11-19; sensitivity read in the abstract 2026-12-11"}
+  omni:
+    {value: [32, null, 44.36, 501, 17.8], unit: "AFOV cm, TOF ps (the scanner has no time of flight), sensitivity cps/kBq, peak NECR kcps, at kBq/mL", tag: b, name_fa: "Omni Legend", source: "Smith et al. 2023, arXiv:2308.06255 abstract (preprint); accessed 2026-11-19, read again 2026-12-11", note: "BGO scanner; the abstract states that the system does not use time of flight"}
+  crc_10mm_pct:
+    {value: {omni: 52, panorama: 68.17}, unit: "% (10-mm hot sphere, image-quality phantom)", tag: b, name_fa: "ضریب بازیابی کنتراست کره ده میلی‌متری", source: "Smith et al. 2023 abstract (preprint); Zhang et al. 2024 (PMC11619581); accessed 2026-12-11"}
+  lafov_patient_gain:
+    {value: {vision_min: 16.06, lesion_min: 1.63, lesion_se: 0.19, snr_min: 1.82, patients: 44}, unit: "min of scan for the same 106 cm of body (Vision; Quadra at equal lesion counts, its standard error, and at equal signal-to-noise ratio), patients", tag: b, name_fa: "زمان هم‌ارز دو اسکنر در اسکن بیماران", source: "Alberts et al. 2021, Eur J Nucl Med Mol Imaging 48:2395, full text (PMC8241747); accessed 2026-12-11", note: "Quadra reconstructed with a maximum ring difference of 85; the MRD 322 mode was not available. 16.06/1.63 = 9.85 for lesion counts, 16.06/1.82 = 8.8 for signal to noise"}
+
+hs1:
+  title_fa: "اسکنر آموزشی HS-1 پردیس همایون (فصل ۲)"
+  trues_kcps_per_kBqmL:
+    {value: 35, unit: "kcps per kBq/mL", tag: c, name_fa: "آهنگ هم‌زمانی‌های درست در آهنگ کم، به ازای غلظت فانتوم", ledger: A-020, note: "chosen so the peak NECR falls inside the published range of 25-32 cm AFOV scanners (Vision, Discovery MI, Omni Legend)"}
+  scatter_fraction:
+    {value: 0.38, unit: "", tag: c, name_fa: "کسر پراکندگی", ledger: A-020, note: "published SF 35-40 % (Quadra 36-37 %, Discovery MI 40.2 %, Omni 35.48 %)"}
+  singles_Mcps_per_kBqmL:
+    {value: 0.8, unit: "Mcps per kBq/mL", tag: c, name_fa: "آهنگ کل تکی‌ها به ازای غلظت فانتوم", ledger: A-020}
+  coinc_pair_fraction:
+    {value: 0.35, unit: "", tag: c, name_fa: "کسر جفت‌آشکارسازهایی که در هم‌زمانی پذیرفته می‌شوند", ledger: A-020}
+  ctw_ns:
+    {value: 4.7, unit: ns, tag: c, name_fa: "پنجره زمانی هم‌زمانی HS-1", ledger: A-020, note: "same as the published Biograph Vision window"}
+  deadtime_ns:
+    {value: 14, unit: ns, tag: c, name_fa: "زمان مرده مؤثر سامانه (مدل فلج‌شونده روی تکی‌ها)", ledger: A-020}
+  narrow_ctw_ns:
+    {value: 3.0, unit: ns, tag: c, name_fa: "پنجره زمانی باریک‌تر برای مقایسه", ledger: A-020, note: "narrow teaching window: half-window 1.5 ns accepts annihilations up to 22.5 cm from the middle of the line of response (c tau / 2)"}
+  pair_singles_kcps:
+    {value: 50, unit: kcps, tag: c, name_fa: "آهنگ تکی‌های هر یک از دو آشکارساز در مثال جفت", ledger: A-020}
+  decay_series:
+    {value: [60, 12, 60, 200], unit: "start kBq/mL, duration h, frame s, noise realizations", tag: c, name_fa: "سری واپاشی آموزشی برای برازش منحنی NECR", ledger: A-037, note: "frames every quarter half-life over about 12 h, as described by Smith et al. 2023 for an NU 2-2018 test"}
+  afov_cm:
+    {value: 26.1, unit: cm, tag: c, name_fa: "میدان دید محوری HS-1", ledger: A-020, note: "same as the published Biograph Vision"}
+  crystal_mm:
+    {value: [3.2, 4.0], unit: mm, tag: c, name_fa: "پهنای بلور (گزینه پایه، گزینه درشت‌تر)", ledger: A-024}
+  decoding_mm:
+    {value: 0.0, unit: mm, tag: c, name_fa: "سهم رمزگشایی بلوک در تفکیک‌پذیری (جفت‌شدگی یک‌به‌یک)", ledger: A-024, note: "the value for block decoding is not verified (U-012)"}
+
+pet_protocol:
+  title_fa: "پروتکل‌ها و بیمار مرجع برای مثال‌های فصل ۲"
+  safov_acq_min:
+    {value: 20, unit: min, tag: c, name_fa: "مدت جمع‌آوری PET کل‌بدن در اسکنر میدان دید کوتاه", ledger: A-021}
+  overhead_min:
+    {value: 25, unit: min, tag: c, name_fa: "بخش غیر جمع‌آوری هر نوبت (جابه‌جایی، CT، آماده‌سازی تخت)", ledger: A-021, note: "20 + 25 = 45 min = pet.slot_min (A-007)"}
+  body_mass_kg:
+    {value: 75, unit: kg, tag: c, name_fa: "جرم بیمار مرجع", ledger: A-022}
+  body_volume_L:
+    {value: 75, unit: L, tag: c, name_fa: "حجم توزیع بیمار مرجع (چگالی یک)", ledger: A-022}
+  object_diameters_cm:
+    {value: [20, 30, 40], unit: cm, tag: c, name_fa: "قطر مؤثر جسم برای بهره TOF", ledger: A-025}
+  lafov_activity_factor:
+    {value: 0.5, unit: "", tag: c, name_fa: "ضریب فعالیت تجویزی در سناریوی میدان دید بلند فصل ۱", ledger: A-026, note: "the Ch 1 scenario (companion/ch01/scenarios.py)"}
+  windows_min:
+    {value: {F-18: [60, 20], Ga-68: [60, 20], C-11: [20, 20], Rb-82: [1.5, 5], Cu-64: [60, 20], Zr-89: [4320, 30]}, unit: "min (uptake, acquisition)", tag: c, name_fa: "زمان جذب و مدت جمع‌آوری برای بودجه فوتون", ledger: A-028, note: "uptake times inside published ranges where cited: FDG 60 min (EANM); PSMA 50-100 min; Cu-64 DOTATATE 45-90 min; Rb-82 60-90 s and 5-min acquisition (labels); the C-11 (20/20 min) and Zr-89 (3 d / 30 min) windows are teaching values without a cited range"}
+
+dose_coeff:
+  title_fa: "ضریب‌های دز مؤثر بیمار (فصل ۲)"
+  fdg_icrp128:
+    {value: 0.019, unit: mSv/MBq, tag: b, name_fa: "[18F]FDG، ICRP 128 (وزن‌های ICRP 60)", source: "ICRP 128 value printed in Kamp et al. 2023 Table 4 and Boellaard et al. 2015 Table 1; accessed 2026-11-19"}
+  fdg_revised_icrp103:
+    {value: 0.017, unit: mSv/MBq, tag: b, name_fa: "[18F]FDG، مدل بازنگری‌شده با وزن‌های ICRP 103", source: "Kamp et al. 2023, EJNMMI Phys 10:10, Table 4; accessed 2026-11-19"}
+  fdg_andersson_icrp103:
+    {value: 0.0159, unit: mSv/MBq, tag: b, name_fa: "[18F]FDG، فانتوم‌های وکسلی و وزن‌های ICRP 103", source: "Andersson et al. 2014, EJNMMI Phys 1:9, Table S1; accessed 2026-11-19"}
+  rb82_icrp128:
+    {value: 0.0011, unit: mSv/MBq, tag: b, name_fa: "[82Rb]کلرید، ICRP 128", source: "Mercolli et al. 2024, Eur J Nucl Med Mol Imaging, Table 5; accessed 2026-11-19"}
+  ga68_psma11:
+    {value: 0.0169, unit: mSv/MBq, tag: b, name_fa: "[68Ga]Ga-PSMA-11", source: "US prescribing information (Illuccix/Locametz), radiation dosimetry table; accessed 2026-11-19"}
+  f18_dcfpyl:
+    {value: 0.0116, unit: mSv/MBq, tag: b, name_fa: "[18F]DCFPyL", source: "PYLARIFY US prescribing information; accessed 2026-11-19"}
+  ga68_dotatate:
+    {value: 0.021, unit: mSv/MBq, tag: b, name_fa: "[68Ga]Ga-DOTA-TATE", source: "NETSPOT US prescribing information, sec. 2; accessed 2026-11-19"}
+  cu64_dotatate:
+    {value: 0.032, unit: mSv/MBq, tag: b, name_fa: "[64Cu]Cu-DOTA-TATE", source: "DETECTNET US prescribing information; accessed 2026-11-19"}
+  fdg_bladder_wall_icrp128:
+    {value: 0.13, unit: mGy/MBq, tag: b, name_fa: "دز جذبی دیواره مثانه برای [18F]FDG، ICRP 128", source: "ICRP 128 value printed in Kamp et al. 2023, EJNMMI Phys 10:10, Table 4 (1.3E-01 mGy/MBq); accessed 2026-11-19"}
+  icrp60_wT_bladder:
+    {value: 0.05, unit: "", tag: b, name_fa: "ضریب وزنی بافت مثانه در ICRP 60 (پایه ضریب‌های ICRP 128)", source: "ICRP Publication 60 (1991) tissue weighting factors, as used by ICRP 128; accessed 2026-11-19"}
+  planning_MBq:
+    {value: {fdg: 250, ga68_psma11: 185, f18_dcfpyl: 333, ga68_dotatate: 150, cu64_dotatate: 148, rb82: 2220}, unit: MBq, tag: c, name_fa: "فعالیت برنامه‌ریزی هر مطالعه برای محاسبه دز (نه دستور تجویز)", ledger: A-023, note: "fdg = A-008; others inside published label ranges: PSMA-11 111-259; DCFPyL 296-370; DOTATATE 2 MBq/kg up to 200; Cu-64 DOTATATE 148; Rb-82 two components (rest + stress) of 1110 inside the EANM 740-1480 MBq range"}
+
+suv_budget:
+  title_fa: "بودجه عدم قطعیت SUV (فصل ۲)"
+  components:
+    {value: {dose_calibrator: 0.05, scanner_calibration: 0.05, cross_calibration_drift: 0.03, weight_kg: 1.0, clock_offset_min: 3.0}, unit: "relative (1 sigma), kg, min", tag: c, name_fa: "مؤلفه‌های عدم قطعیت SUV", ledger: A-027, note: "scanner calibrated with the centre's own dose calibrator: a constant dose-calibrator error is then common to the image and to the injected activity and cancels in one SUV (companion/ch02/we7_suv.py)"}
+  qiba_fdg:
+    {value: {wcv_pct: [10, 12], increase_pct: 39, decrease_pct: 28}, unit: "% (within-subject coefficient of variation of SUVmax; smallest increase and decrease that show a true change with 95 % confidence)", tag: b, name_fa: "مرز تغییر واقعی SUV در FDG", source: "Kinahan et al. 2020, Radiology 294:647 (abstract, read at Scholars@Duke); accessed 2026-12-11"}
+
+scanner_choice:
+  title_fa: "سند تصمیم خرید اسکنر (فصل ۲)"
+  relative_capex:
+    {value: {safov: 1.0, lafov: 2.5}, unit: "relative to one short-axial-FOV TOF scanner", tag: c, name_fa: "هزینه سرمایه‌ای نسبی", ledger: A-029, note: "[data requiring verification]: no verified price; teaching value only"}
+  weights:
+    {value: {capex: 0.30, throughput: 0.25, tracer_demand: 0.20, patient_dose: 0.15, flexibility: 0.10}, unit: "", tag: c, name_fa: "وزن معیارهای تصمیم", ledger: A-029}
+
+pet_materials:
+  title_fa: "مواد بلور و آزمون‌های NEMA (فصل ۲)"
+  density_LSO:
+    {value: 7.4, unit: "g/cm3", tag: b, name_fa: "چگالی Lu2SiO5:Ce (LSO)", source: "LBNL Scintillation Properties library (Derenzo et al.), https://scintillator.lbl.gov/inorganic-scintillator-library/ (Melcher 1992 and others); accessed 2026-11-19"}
+  density_BGO:
+    {value: 7.13, unit: "g/cm3", tag: b, name_fa: "چگالی Bi4Ge3O12 (BGO)", source: "LBNL Scintillation Properties library (Weber 1973 and others); accessed 2026-11-19"}
+  emission_peak_nm:
+    {value: {LSO: 420, BGO: 480}, unit: nm, tag: b, name_fa: "طول موج بیشینه گسیل نور سوسوزن", source: "LBNL Scintillation Properties library (Melcher 1992; Weber 1973); accessed 2026-11-19"}
+  decay_time_ns:
+    {value: {LSO: 40, BGO: 300}, unit: ns, tag: b, name_fa: "زمان واپاشی نور سوسوزن", source: "LBNL Scintillation Properties library (Melcher 1992; Weber 1973); accessed 2026-11-19"}
+  light_yield_per_MeV:
+    {value: {LSO: 27000, BGO: 8200}, unit: "photons/MeV", tag: b, name_fa: "بازده نوری سوسوزن", source: "LBNL Scintillation Properties library (Melcher 1996; Holl 1988); accessed 2026-11-19"}
+  nema_sleeves:
+    {value: [5, 1.25, 700], unit: "number, wall mm each, length mm", tag: b, name_fa: "غلاف‌های آلومینیمی آزمون حساسیت", source: "Smith et al. 2023, arXiv:2308.06255 sec. 2.4 (NU 2-2018 evaluation, preprint); accessed 2026-11-19"}
+  nema_resolution_offsets_cm:
+    {value: [1, 10, 20], unit: cm, tag: b, name_fa: "فاصله‌های شعاعی چشمه نقطه‌ای در آزمون تفکیک‌پذیری", source: "Smith et al. 2023, sec. 2.3; accessed 2026-11-19"}
+  nema_iq_spheres_mm:
+    {value: [10, 13, 17, 22, 28, 37], unit: mm, tag: b, name_fa: "قطر کره‌های فانتوم کیفیت تصویر", source: "Smith et al. 2023, sec. 2.7; accessed 2026-11-19"}
+  nema_iq_background_kBq_mL:
+    {value: 5.3, unit: kBq/mL, tag: b, name_fa: "غلظت زمینه فانتوم کیفیت تصویر", source: "Smith et al. 2023, sec. 2.7; accessed 2026-11-19"}
+  nema_iq_ratio:
+    {value: 4, unit: "", tag: b, name_fa: "نسبت غلظت کره‌های گرم به زمینه در فانتوم کیفیت تصویر", source: "Smith et al. 2023, sec. 2.7 (4:1); accessed 2026-11-19"}
+  nema_frames:
+    {value: [24, 12], unit: "frames, h (each frame a quarter half-life)", tag: b, name_fa: "سری واپاشی آزمون آهنگ شمارش", source: "Smith et al. 2023, sec. 2.5; accessed 2026-11-19"}
+
+teach02:
+  title_fa: "مقدارهای آموزشی تازه فصل ۲ (نسخه ۴)"
+  sleeve_measurement:
+    {value: [2000, 300, 0.01, 7], unit: "count rate of the first sleeve cps, acquisition s, extra relative noise, seed", tag: c, name_fa: "اندازه‌گیری مصنوعی غلاف‌ها برای برازش", ledger: A-030, note: "synthetic data for teaching the sleeve extrapolation; not a measurement"}
+  nec_mc:
+    {value: [400, 100, 80, 20000, 11], unit: "T, S, R counts per frame, frames, seed", tag: c, name_fa: "آزمون مونت‌کارلوی واریانس NEC", ledger: A-031}
+  window_acceptance:
+    {value: 0.68, unit: "", tag: c, name_fa: "کسر بلور فعال و پنجره انرژی در بازده تک‌فوتون", ledger: A-032, note: "backed out from the Vision sensitivity and the LSO interaction probability (eps 0.562 / 0.824 = 0.68); used unchanged for BGO in the crystal comparison"}
+  dose_bounds:
+    {value: {positron_only: 1, all_photons: 1}, unit: "flags", tag: c, name_fa: "دو کران دز جذبی کل‌بدن بدون دفع زیستی", ledger: A-033, note: "lower bound: only positron kinetic energy absorbed; upper bound: all annihilation-photon energy absorbed; physical decay only; whole body 75 kg (A-022)"}
+  syringe_residual:
+    {value: 0.045, unit: "", tag: c, name_fa: "کسر فعالیت باقی‌مانده در سرنگ پس از تزریق", ledger: A-034, note: "same value as the Chapter 1 v3 worked example on calibrated activity (4.5 %); kept here so Chapter 2 does not depend on Chapter 1's program"}
+  slice:
+    {value: {half_axes_cm: [17.0, 11.5], counts: 1000000, pixel_mm: 2.0, angles: 180, blur_mm: 4.0, smooth_mm: 6.0, seed: 21}, unit: "cm, events, mm", tag: c, name_fa: "برش شبیه‌سازی‌شده تن برای تصویرهای آموزشی", ledger: A-035, note: "simulated transverse slice (companion/ch02/imaging.py): true coincidences only, attenuation taken as corrected, no scatter, no randoms; counts chosen so that the noise is visible in print"}
+  journey:
+    {value: {length_cm: 170.0, events: 4000000, seed: 5}, unit: "cm, simulated pairs, seed", tag: c, name_fa: "تن استوانه‌ای برای شمردن سرنوشت جفت فوتون‌ها", ledger: A-036, note: "uniform cylinder of 75 L (A-022) centred in the scanner; used by companion/ch02/journey.py and gain.py"}
+  head_scanner:
+    {value: {ring_mm: 500, crystal_mm: 2.0}, unit: "mm", tag: c, name_fa: "اسکنر خیالی سر: قطر حلقه و پهنای بلور ریز", ledger: A-038, note: "two purchase options for a brain centre in WE 2-1; not a product"}
+  old_scanner:
+    {value: {trues_kcps_per_kBqmL: 30, ctw_ns: 6.0, deadtime_ns: 30}, unit: "kcps per kBq/mL, ns, ns", tag: c, name_fa: "اسکنر دست‌دوم خیالی برای مثال آهنگ شمارش", ledger: A-039, note: "older electronics: wider window and longer dead time; scatter fraction, singles and pair fraction as HS-1; used only in WE 2-2"}

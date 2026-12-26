@@ -1,0 +1,23 @@
+% Chapter 1: one synthesis, two yields. Vertical comparison (same moment) is
+% the decay-corrected yield; the diagonal one is the practical yield.
+% Data: diagrams/data/ch01-yields.csv (companion/ch01/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=66mm, xmin=-3, xmax=38, ymin=45, ymax=106,
+      xtick={0,10,20,30}, ytick={50,60,70,80,90,100}, xlabel={دقیقه از آغاز سنتز}, ylabel={واحد فعالیت}]
+    \addplot[s4] table[x=t, y=all, col sep=comma] {data/ch01-yields.csv};
+    \addplot[s1] table[x=t, y=product, col sep=comma] {data/ch01-yields.csv};
+    \draw[draw=c3, line width=1.5pt, -{Stealth[length=2.2mm]}] (axis cs:0,99) -- (axis cs:0,73.6);
+    \draw[draw=c5, line width=1.5pt, -{Stealth[length=2.2mm]}] (axis cs:0.4,99.4) -- (axis cs:29.3,60.8);
+    \fill[cInk] (axis cs:0,100) circle (1.1mm); \fill[cInk] (axis cs:30,60) circle (1.1mm);
+    \draw[c1, fill=white, line width=0.9pt] (axis cs:0,72.5) circle (1.1mm);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:0.7,103) {وارد شد: $100$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:30.8,60) {در دست: $60$};
+    \node[anchor=west, text=c3!70!black, font=\footnotesize\bfseries] at (axis cs:0.9,80) {$72.5\,\%$};
+    \node[anchor=west, text=c5, font=\footnotesize\bfseries] at (axis cs:10.5,76.4) {$60\,\%$};
+    \node[anchor=west, text=cInkB, font=\footnotesize] at (axis cs:30.8,82.7) {فقط واپاشی};
+    \node[anchor=north, text=cInkB, font=\footnotesize] at (axis cs:10,64) {محصول، برگردانده به آغاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

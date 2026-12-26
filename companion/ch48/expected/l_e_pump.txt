@@ -1,0 +1,20 @@
+WE 48-3 (part 2): affinity laws and the cost of throttling
+hydraulic power rho g Q H ........ 67.62 kW
+shaft power / efficiency 0.80 .... 84.53 kW
+
+flow reduced to a fraction by (a) throttling, (b) speed, valve open (eff 0.80)
+Q/Q_d  throttle: H m   shaft kW | speed n/n_d  H m   shaft kW  saving
+ 1.00         25.00      84.5 |       0.896   18.84      63.7   0.246
+ 0.90         26.19      79.7 |       0.806   15.26      46.4   0.417
+ 0.80         27.25      73.7 |       0.717   12.06      32.6   0.558
+ 0.70         28.19      66.7 |       0.627    9.23      21.8   0.673
+ 0.50         29.69      50.2 |       0.448    4.71       8.0   0.841
+
+affinity check: n x 0.7 on the design point of the pump
+Q, H, P at 0.7 n ................. 700.0 m3/h, 12.25 m, 29.0 kW
+ratios 0.7, 0.49, 0.343 .......... 0.700, 0.490, 0.343
+
+Energy carried to the water per year at the design flow (teaching)
+shaft energy, 8760 h ............. 740.5 MWh
+part spent in the throttle ....... 0.246
+= energy per year ................ 182.5 MWh

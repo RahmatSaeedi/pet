@@ -1,0 +1,11 @@
+HRR, step of +0.1 $ (rho = 7.275e-04)
+Lambda ........................... 43.74 us
+sum beta_i / lambda_i ............ 0.09185 s
+average generation time l_eff .... 0.09189 s
+l_eff / Lambda ................... 2101
+
+model                       period s  n(1 s)/n0
+--------------------------  --------  ---------
+prompt neutrons only         0.06012  1.672e+07
+average lifetime l_eff/rho     126.3      1.008
+inhour (exact, asymptotic)     94.28      1.011

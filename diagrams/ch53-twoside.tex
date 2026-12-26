@@ -1,0 +1,14 @@
+% Chapter 53: late side and early side against the command level.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=96.8, xmax=99.8, ymin=0, ymax=1, xlabel={سطح فرمان (یکای دلخواه)}, ylabel={احتمال}, legend cell align=right]
+    \addplot[s5] table[x=level, y=late, col sep=comma] {data/ch53-twoside.csv};
+    \addplot[s1] table[x=level, y=prone, col sep=comma] {data/ch53-twoside.csv};
+    \addplot[sInk] table[x=level, y=sum, col sep=comma] {data/ch53-twoside.csv};
+    \legend{دیر عمل کردن, فرمان بی‌جای زیاد, جمع}
+    \draw[cInkB, line width=0.4pt] (axis cs:98.53,0.335) -- (axis cs:98.4,0.62); \node[note, anchor=south] at (axis cs:98.55,0.62) {کمترین جمع $0.34$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

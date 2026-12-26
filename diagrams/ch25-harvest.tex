@@ -1,0 +1,17 @@
+% Chapter 25: Lu-177 activity after the end of irradiation over its value at
+% the end, Yb route, three irradiation lengths. Data: diagrams/data/ch25-harvest.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=24, ymin=0.9, ymax=1.27, xtick={0,4,8,12,16,20,24},
+      xlabel={زمان پس از پایان تابش (ساعت)}, ylabel={$A_\mathrm{Lu}(t)/A_\mathrm{Lu}(0)$}]
+    \addplot[s2] table[x=t_h, y=T05, col sep=comma] {data/ch25-harvest.csv};
+    \addplot[s3] table[x=t_h, y=T1, col sep=comma] {data/ch25-harvest.csv};
+    \addplot[s1] table[x=t_h, y=T7, col sep=comma] {data/ch25-harvest.csv};
+    \draw[cRule] (axis cs:0,1) -- (axis cs:24,1);
+    \node[note, anchor=south] at (axis cs:8.3,1.245) {تابش نیم‌روزه};
+    \node[note, anchor=south] at (axis cs:6.5,1.095) {تابش یک‌روزه};
+    \node[note, anchor=north] at (axis cs:16,0.945) {تابش هفت‌روزه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

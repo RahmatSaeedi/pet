@@ -1,0 +1,57 @@
+the wall of the cyclotron room, base case
+dose rate without wall ........... 6953 mSv/h
+thickness ........................ 202.86 cm
+one batch ........................ 11.36 GBq
+saturation activity, 100 uA ...... 809.7 GBq
+beam time of one batch ........... 2.24 min
+beam hours a year for the need ... 18.64 h
+1000 h over that ................. 53.6
+wall for the need only ........... 150.7 cm
+wall for 500 h ................... 193.8 cm
+wall for 2000 h .................. 212.0 cm
+
+one input 10 % less favourable: wall (cm), change, dose behind the base wall
+source or dose factor     1.1   204.11   +1.25   1.100   S = +0.0648
+beam hours                1.1   204.11   +1.25   1.100   S = +0.0648
+goal                      0.9   204.25   +1.39   1.111   S = -0.0648
+distance                  0.9   204.29   +1.43   1.115   S = -0.0689
+attenuation length        1.1   221.83  +18.97   3.733   S = +0.9392
+
+the four lengths: wall, dose behind 203 cm over goal
+ 13.0  p 0.2  wall  189.20  dose   0.33
+ 14.0  p 0.4  wall  202.86  dose   1.00
+ 15.0  p 0.3  wall  216.43  dose   2.62
+ 16.0  p 0.1  wall  229.90  dose   6.10
+chance that the wall is too thin .. 0.40
+
+pour (all in working days)
+four ways, the same costs in each: rework, waiting, extra concrete
+203 now            96.0    0.0   19.8   sum  115.8
+230 now             0.0    0.0   81.0   sum   81.0
+216 now            24.0    0.0   43.2   sum   67.2
+wait                8.0   40.0   19.8   sum   67.8
+waiting, thinner wall redrawn too .. 63.4
+days/cm at which 216 = wait, without that saving .. 3.08
+days/cm at which 216 = wait, with that saving .. 2.64
+waiting without the wait itself .. 27.8
+last arrival worth waiting for, against 203 now .. 8.80 months
+last arrival worth waiting for, against 230 now .. 5.32 months
+last arrival worth waiting for, against 216 now .. 3.94 months
+pour, limit over p ............... 22.0 months
+pour, p at which month 4 is the limit .. 0.182
+pour, r at which month 4 is the limit .. 0.455
+drawing, limit over p ............ 0.662 months
+drawing, limit if a month costs 10 days .. 0.80 months
+hours for 1 mSv behind 203 cm, lambda 15 .. 381 h, 20.4 times the need
+hours for 1 mSv behind 203 cm, lambda 16 .. 163 h, 8.8 times the need
+factor 3 on the source ........... 14.4 cm
+last useful month, drawings ...... 0.265
+  the same in days ............... 8.0
+drawing now: p x 20 .............. 8.0
+drawing after the answer ......... 120
+
+the drain
+decide now ....................... 6.0
+wait ............................. 10.2
+last useful month ................ 2.90
+last useful month against two drains .. 1.40

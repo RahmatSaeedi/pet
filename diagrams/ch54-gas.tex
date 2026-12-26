@@ -1,0 +1,14 @@
+% Chapter 54: oxygen against gas added. Data: data/ch54-gas.csv
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=0.8, ymin=10, ymax=22, restrict x to domain=0:0.8, xlabel={حجم گاز افزوده بخش بر حجم اتاق}, ylabel={اکسیژن (درصد)}]
+    \addplot[s1] table[x=v, y=y, col sep=comma] {data/ch54-gas.csv};
+    \addplot[s2] table[x=s, y=y, col sep=comma] {data/ch54-gas.csv};
+    \addplot[sLimit] coordinates {(0,14) (0.8,14)};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(0.4007,14) (0.4929,14)};
+    \node[note, text=cInk, anchor=north east] at (axis cs:0.40,13.8) {$0.40$}; \node[note, text=cInk, anchor=south west] at (axis cs:0.49,14.1) {$0.49$};
+    \node[note, text=cInk, anchor=north east] at (axis cs:0.26,16.0) {با راه خروج}; \node[note, text=cInk, anchor=south west] at (axis cs:0.24,17.2) {بی‌روزن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

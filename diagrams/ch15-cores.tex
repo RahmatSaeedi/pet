@@ -1,0 +1,17 @@
+% Chapter 15: the three candidate cores and the result of the design loop: trap
+% flux against days of the hot cycle. Data: diagrams/data/ch15-pareto.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=112mm, height=70mm, xmin=-20, xmax=95, ymin=0.78, ymax=1.32, xtick={-20,0,20,40,60,80}, ytick={0.8,0.9,1,1.1,1.2,1.3},
+      xlabel={روزهای چرخه گرم}, ylabel={شار در تله شار بر مگاوات، نسبت به محک}]
+    \addplot[cInkB, dashed, line width=0.8pt, skip coords between index={3}{4}] table[x=days, y=trap, col sep=comma] {data/ch15-pareto.csv};
+    \addplot[only marks, mark=*, mark size=3pt, color=c1, skip coords between index={3}{4}] table[x=days, y=trap, col sep=comma] {data/ch15-pareto.csv};
+    \addplot[only marks, mark=o, mark size=3.2pt, line width=1.2pt, color=c2, skip coords between index={0}{3}] table[x=days, y=trap, col sep=comma] {data/ch15-pareto.csv};
+    \draw[cInkB, densely dotted] (axis cs:0,0.78) -- (axis cs:0,1.32);
+    \node[anchor=south west] at (axis cs:-7,1.205) {فشرده}; \node[anchor=south west] at (axis cs:34,1.0) {محک}; \node[anchor=south] at (axis cs:77,0.875) {بزرگ‌تر};
+    \node[anchor=west, align=center] at (axis cs:39,1.22) {پایان حلقه طراحی};
+    \draw[->, cInk, line width=1pt] (axis cs:66,1.06) -- (axis cs:82,1.16); \node[anchor=north] at (axis cs:74,1.06) {بهتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

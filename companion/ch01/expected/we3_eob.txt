@@ -1,0 +1,36 @@
+Chain for one injection of 250 MBq at 14:00, hospital B
+
+stage             t_i min  eta_i  ends at  A after MBq
+----------------  -------  -----  -------  -----------
+transfer                5  0.950    10:05       1633.1
+synthesis              30  0.725    10:35        979.9
+dispense+QC            40  0.980    11:15        745.9
+pack+dispatch          15  1.000    11:30        678.5
+transport              90  1.000    13:00        384.4
+wait                   60  1.000    14:00        263.2
+syringe residual        0  0.950    14:00        250.0
+
+total time T ..................... 240 min
+decay factor exp(-lambda T) ...... 0.2197
+product of yields ................ 0.6414
+chain factor Phi ................. 0.1409
+EOB time ......................... 10:00
+required A_EOB ................... 1774 MBq
+A_EOB / A_inj .................... 7.10
+share lost to decay .............. 0.780
+
+A real day: 1850 MBq at 10:00, then forward
+stage             t_i min  eta_i  ends at  A after MBq
+----------------  -------  -----  -------  -----------
+transfer                5  0.950    10:05       1702.9
+synthesis              30  0.689    10:35        970.6
+dispense+QC            48  0.980    11:23        702.5
+pack+dispatch          15  1.000    11:38        639.0
+transport             105  1.000    13:23        329.3
+wait                   37  1.000    14:00        260.7
+syringe residual        0  0.950    14:00        247.6
+injected / wanted ................ 0.991
+A_EOB that would have given the dose .. 1868 MBq
+arrival later than planned by .... 23 min
+  loss if the wait did not absorb it .. 13.5 %
+price of one hour of planned wait .. 46 %

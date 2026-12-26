@@ -1,0 +1,54 @@
+<!--
+  WORKED-EXAMPLE TEMPLATE (decision D-005; brief §5.2). Copy into a section
+  file `chapters/NN/_NN-m-....qmd`. Rules:
+  * Label exm-chNN-weM for the brief's "WE N-M"; extra examples continue the
+    numbering (WE N-7, N-8, ...) and get a row in outline/worked-examples.yml.
+  * The title carries the brief number and the type tag(s).
+  * Every number in «پاسخ», «بررسی درستی», «حساسیت» and «تفسیر» is read from
+    the printed output above it. Write those lines AFTER running the program.
+  * Data items carry (الف)/(ب)/(ج) and the register key or Appendix C entry.
+  * The program reads every input from data/*.yml via homayoun.data.
+  * Keep the brief's examples first and in order (WE N-1, N-2, ...), then the
+    extra ones: Quarto numbers examples per chapter in order of appearance,
+    so «مثال ۱.۳» in the book is the brief's WE 1-3. No extra ### heading:
+    coverage.yml maps an example item to its exm- label directly.
+-->
+
+::: {#exm-chNN-weM}
+## «عنوان کوتاه» — [A]{.ltr}
+
+**پرسش و زمینه.** «پرسش مهندسی و این‌که چرا برای پردیس همایون مهم است.»
+
+**داده‌ها.**
+
+| کمیت | مقدار | نوع و منبع |
+|---|---|------|
+| «نیمه‌عمر $^{18}\mathrm{F}$» | [109.77 min]{.ltr} | (الف) پیوست C |
+| «زمان سنتز» | [… min]{.ltr} | (ج) مقدار فرضی آموزشی، `fdg.synthesis_min` |
+
+**فرض‌ها و انتخاب مدل.** «فرض‌ها، و چرا این مدل (نه مدل پیچیده‌تر) برای این پرسش کافی است.»
+
+**حل.** «گام‌ها با یکا؛ سپس برنامه:»
+
+```{.python include="companion/chNN/weM_name.py" start="# [start: solve]" end="# [end: solve]"}
+```
+
+```{.text include="companion/chNN/expected/weM_name.txt"}
+```
+
+**پاسخ.** «عدد از خروجی، با یکا و زمان مرجع.» نتیجه آموزشی — مقدار طراحی نیست.
+
+**بررسی درستی.** «حالت حدی، مرتبه بزرگی یا مقایسه با یک مقدار منتشرشده.»
+
+**حساسیت.** «کدام ورودی بیشترین اثر را دارد، با عدد از خروجی.»
+
+**تفسیر.** «این عدد چه تصمیمی را تغییر می‌دهد و تا کجا معتبر است.»
+:::
+
+::: {.callout-note}
+## در طراحی واقعی چه فرق می‌کند؟
+«کد صحه‌گذاری‌شده، راستی‌آزمایی و صحه‌گذاری، عدم قطعیت، بررسی مستقل، ویرایش معتبر
+استاندارد، پذیرش نهاد قانون‌گذار — هر کدام که به این مثال مربوط است.»
+:::
+
+برنامه همراه: `companion/chNN/weM_name.py` (پیوست @sec-app-f).

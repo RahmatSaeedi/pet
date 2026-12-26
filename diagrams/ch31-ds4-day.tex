@@ -1,0 +1,39 @@
+% Chapter 31, design studio DS-IV: the beam day. Top: 6:30 to 11:30. Bottom:
+% the last half hour before 10:00 for the batch of the day and for 56.3 GBq.
+% Clock times: companion/ch31/expected/ds4_prod.txt (minutes after 6:30 or 9:30).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  % top panel: 300 min = 114 mm, 0.38 mm per minute
+  \begin{scope}[x=0.38mm, y=1mm]
+    \draw[cInk!70] (0,0) -- (300,0);
+    \foreach \m/\l in {0/6{:}30, 30/7{:}00, 90/8{:}00, 150/9{:}00, 210/10{:}00, 270/11{:}00, 300/11{:}30}
+      {\draw[cInk!70] (\m,0) -- (\m,-1.4) node[below] {$\l$};}
+    \fill[c1] (6.4,3) rectangle (10,10);
+    \fill[c1] (187.2,3) rectangle (190,10);
+    \fill[c1!55] (191.1,3) rectangle (210,10);
+    \draw[c4, fill=c4!25] (20,3) rectangle (82,10);
+    \node[anchor=south] at (10,10.5) {$9.0$};
+    \node[anchor=south] at (185,10.5) {$7.2$};
+    \node[anchor=south] at (204,10.5) {$45.5$};
+    \node at (51,6.5) {مس ۶۴};
+    \node[note, text width=42mm, align=center] at (135,6.5) {باریکه آزاد};
+    \draw[flow] (300,10) -- (300,1);
+    \node[note, anchor=south] at (100,14.5) {عدد بالای هر سری: گیگابکرل در پایان بمباران};
+    \node[anchor=south] at (285,10.5) {حرکت خودروها};
+  \end{scope}
+  % bottom panel: 9:30 to 10:00, 3.8 mm per minute
+  \begin{scope}[yshift=-34mm, x=3.8mm, y=1mm]
+    \draw[cInk!70] (0,-9) -- (30,-9);
+    \foreach \m/\l in {0/9{:}30, 10/9{:}40, 20/9{:}50, 30/10{:}00}
+      {\draw[cInk!70] (\m,-9) -- (\m,-10.4) node[below] {$\l$};}
+    \draw[cInk!50, densely dashed] (10,-9) -- (10,17);
+    \fill[c1] (7.16,9) rectangle (10,15);
+    \node[anchor=east] at (7.0,12) {$7.2$};
+    \draw[c1, fill=c1!30] (11.12,1) rectangle (30,7);
+    \node at (20.5,4) {$45.5$ گیگابکرل};
+    \draw[c2, fill=c2!25] (6.29,-7) rectangle (30,-1);
+    \node at (18,-4) {$56.3$ گیگابکرل};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

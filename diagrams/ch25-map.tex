@@ -1,0 +1,26 @@
+% Chapter 25: concept map. Rows are read from right to left; the thick borders mark the two key derivations (coupled burn-out equation and optimal irradiation time). The bottom box is the campus question.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{c/.style={minimum width=36mm, minimum height=9mm, text width=34mm, align=center},
+           key/.style={line width=1.6pt}}
+  \node[blkA, c] (a1) at (12,0) {آهنگ فعال‌سازی هر اتم: $g\sigma_0\varphi_{th}+I_0\varphi_{th}/f$};
+  \node[blkA, c] (a2) at (8,0) {اشباع و ضریب تحویل};
+  \node[blkB, c, key] (b1) at (4,0) {هدف مصرف می‌شود و فراورده می‌سوزد: معادله جفت‌شده};
+  \node[blkB, c] (b2) at (0,0) {رژیم‌ها و دوره‌های متوالی};
+  \node[blkC, c] (c1) at (12,-2.4) {پیش‌ساز در رآکتور: زنجیره سه‌عضوی و برداشت};
+  \node[blkC, c] (c2) at (8,-2.4) {انشعاب گیراندازی به ایزومر};
+  \node[blkD, c] (d1) at (4,-2.4) {فعالیت ویژه، حامل و غنای هدف};
+  \node[blkD, c] (d2) at (0,-2.4) {ناخالصی ایزومری و عنصرهای کمیاب};
+  \node[blkA, c, key] (e1) at (12,-4.8) {معیارها و زمان بهینه (شرط مماس)};
+  \node[blkA, c] (e2) at (8,-4.8) {برنامه هفتگی چندهدفه};
+  \node[blkA, c] (e3) at (4,-4.8) {حساسیت و عدم قطعیت};
+  \node[blkA, c] (e4) at (0,-4.8) {مبادله عملکرد، خلوص و مصرف};
+  \node[blkWarn, minimum width=84mm, text width=82mm, align=center] (q) at (6,-7.2) {پرسش پردیس: هدف معین را چند روز، در کدام جایگاه، تابش بدهیم؟};
+  \foreach \u/\v in {a1/a2, a2/b1, b1/b2, c1/c2, c2/d1, d1/d2, e1/e2, e2/e3, e3/e4}
+    \draw[flow] (\u) -- (\v);
+  \draw[flowinfo] (b2.south) -- ++(0,-0.7) -| (c1.north);
+  \draw[flowinfo] (d2.south) -- ++(0,-0.7) -| (e1.north);
+  \draw[flow] (e4.south) -- ++(0,-0.4) -| (q.north);
+\end{tikzpicture}}
+\end{document}

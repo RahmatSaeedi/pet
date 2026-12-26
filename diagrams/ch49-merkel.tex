@@ -1,0 +1,15 @@
+% Chapter 49: saturation curve, air line and four slices
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=78mm, xmin=20, xmax=40, ymin=40, ymax=160, xlabel={دمای آب (درجه)}, ylabel={آنتالپی هوا (کیلوژول بر کیلوگرم هوای خشک)}]
+    \addplot[s1] table[x=T, y=hs, col sep=comma] {data/ch49-merkel.csv};
+    \addplot[s2, domain=30:37.21] {64.17+4.179*(x-30)};
+    \draw[c4, line width=1.3pt] (axis cs:30.90,67.9) -- (axis cs:30.90,104.6) (axis cs:32.70,75.5) -- (axis cs:32.70,114.9) (axis cs:34.51,83.0) -- (axis cs:34.51,126.0) (axis cs:36.31,90.5) -- (axis cs:36.31,138.0);
+    \node[note, anchor=east] at (axis cs:30.8,87) {$36.7$}; \node[note, anchor=east] at (axis cs:32.6,96) {$39.4$}; \node[note, anchor=east] at (axis cs:34.4,105) {$43.0$}; \node[note, anchor=east] at (axis cs:36.2,115) {$47.5$};
+    \draw[sLimit] (axis cs:22,40) -- (axis cs:22,64.4) -- (axis cs:30,64.2); \node[note, anchor=west, text=cInk] at (axis cs:22.2,46) {دمای تر هوا};
+    \node[note, text=cInk, anchor=south east] at (axis cs:33.5,126) {هوای اشباع، چسبیده به آب}; \node[note, text=cInk, anchor=north west] at (axis cs:32.6,72) {هوایی که بالا می‌رود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

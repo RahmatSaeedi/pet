@@ -1,0 +1,22 @@
+% Chapter 11, lesson e-terms: first-order worth of six changes in the
+% reflected two-group slab. Values: diagrams/data/ch11-terms.csv
+% (companion/ch11/figs_v5.py, numbers of l_terms.py), rounded.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=128mm, height=70mm, ybar, bar width=9mm, xmin=0.4, xmax=6.6, ymin=-125, ymax=85,
+      ytick={-100,-50,0,50}, xtick={1,...,6}, axis x line*=bottom,
+      xticklabels={{جذب\\ در مرکز},{انتقال\\ در مرکز},{جذب در\\ بیشینه شار آب},{انتقال در\\ بیشینه شار آب},{$D_1$\\ در لبه قلب},{$D_2$\\ در لبه قلب}},
+      xticklabel style={align=center, font=\footnotesize, text=cInk}, ylabel={ارزش (pcm)}]
+    \draw[cInkB, line width=0.6pt] (axis cs:0.4,0) -- (axis cs:6.6,0);
+    \addplot[fill=c5!75, draw=none, bar shift=0pt] coordinates {(1,-102.5) (3,-41.7) (4,-4.9) (5,-8.7)};
+    \addplot[fill=c1, draw=none, bar shift=0pt] coordinates {(2,56.4) (6,4.2)};
+    \node[note, anchor=north, text=cInk] at (axis cs:1,-103) {$-102$};
+    \node[note, anchor=south, text=cInk] at (axis cs:2,57) {$+56$};
+    \node[note, anchor=north, text=cInk] at (axis cs:3,-42) {$-42$};
+    \node[note, anchor=north, text=cInk] at (axis cs:4,-5) {$-4.9$};
+    \node[note, anchor=north, text=cInk] at (axis cs:5,-9) {$-8.7$};
+    \node[note, anchor=south, text=cInk] at (axis cs:6,5) {$+4.2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

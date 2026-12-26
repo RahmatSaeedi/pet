@@ -1,0 +1,13 @@
+resistance meat a/(2 k_m) ........ 2.550 1e-6 m2K/W
+resistance clad c/k_c ............ 2.111 1e-6 m2K/W
+resistance film 1/h .............. 58.785 1e-6 m2K/W
+total ............................ 63.446 1e-6 m2K/W
+film share of the total .......... 0.9265
+specification product (Ch 15) .... 2.520
+case           q'' W/cm2  T centre  T meat/clad  T wall    T_b
+-------------  ---------  --------  -----------  ------  -----
+mean plate         22.93     57.36        56.77   56.29  42.81
+spec hot spot      57.77     79.47        78.00   76.78  42.81
+mean plate: drops meat 0.585, clad 0.484, film 13.48 K
+spec hot spot: drops meat 1.473, clad 1.220, film 33.96 K
+centre minus mean meat T, mean plate .. 0.195 K

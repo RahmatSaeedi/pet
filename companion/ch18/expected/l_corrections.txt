@@ -1,0 +1,62 @@
+1. Target burnup during irradiation (exact / thin-target formula)
+case                      r t_irr  A_true/A_thin
+----------------------  ---------  -------------
+Au foil 10 min in-core  7.174e-06        1.00000
+Au foil 1 d in-core     1.033e-03        0.99946
+Lu-176 1 d, trap rate   5.134e-02        0.97433
+Lu-176 7 d, trap rate   3.594e-01        0.82195
+(Lu-176 rate per nucleus in the trap 5.942e-07 1/s: Chapter 6 WE 6-3,
+ scaled to Chapter 10's trap mean phi_th 1.5887e+14)
+(rows above: target burnup only, product capture left out)
+
+1a. Lu-176 with capture in Lu-177 (activation_ch25.sigma_lu177, as Chapter 17)
+sigma of Lu-177 (tag c, U-240) ... 1000 b
+trap phi_th (Chapter 10 hand-over) .. 1.5887e+14 1/(cm2 s)
+case             r t  s_p phi t  A_true/A_thin  1-rt/2-spt/2
+------------  ------  ---------  -------------  ------------
+Lu 1 d, both  0.0513     0.0137        0.96773       0.96747
+Lu 7 d, both  0.3594     0.0961        0.78602       0.77228
+
+1b. Gold with product burnup (Au-198 capture, in-core phi_th)
+sigma_g of Au-198 ................ 26000 b
+sigma_p phi_th ................... 8.0600e-07 1/s
+lambda' = lambda + sigma_p phi ... 3.7838e-06 1/s
+sigma_p phi / lambda ............. 0.2707
+Au 10 min, target + product ...... 0.99975
+Au 1 d, target + product ......... 0.96689
+
+2. Thermal self-shielding G_th = (1 - 2 E3(tau)) / (2 tau)
+foil               Sigma_a 1/cm         tau     G_th
+-----------------  ------------  ----------  -------
+pure Au 25 um            5.8272  1.4568e-02  0.96244
+pure Au 50 um            5.8272  2.9136e-02  0.93491
+pure Au 100 um           5.8272  5.8272e-02  0.88973
+Al-0.1% Au 100 um        0.0147  1.4730e-04  0.99928
+thin-foil form 1 - (tau/2)(3/2 - gamma - ln tau), 25 um .. 0.96247
+alloy: G_th with gold alone (no aluminium) .. 0.999949
+
+3. Au-197 resonance at 4.8997 eV (ENDF/B-VIII.0 parameters)
+peak total cross section, nuclei at rest .. 3.681e+04 b
+pure Au 25 um: tau at that peak .. 5.437
+peak capture, Doppler at 311.15 K .. 2.709e+04 b
+peak total, Doppler at 311.15 K .. 3.044e+04 b
+pure Au 25 um: tau at the broadened peak .. 4.495
+  fraction passing straight through .. 0.0112
+  fraction left at half depth .... 0.1057
+alloy 0.1 % Au 100 um: tau at the broadened peak .. 0.0025
+alloy: resonance self-shielding G_epi (1/E, 0.5 eV - 10 keV) .. 0.99609
+  loss of epithermal activation .. 0.39 %
+
+4. Gamma self-absorption, slab: (1 - exp(-mu t)) / (mu t)
+mu/rho Au at 411.8 keV (log-log) .. 0.2082 cm2/g
+mu/rho Al at 411.8 keV (log-log) .. 0.0916 cm2/g
+pure Au 25 um: escape factor ..... 0.99499
+pure Au 100 um: escape factor .... 0.98016
+Al alloy 100 um: escape factor ... 0.99876
+
+5. Power history: 300 s at 5 MW then 300 s at 10 MW (Au-198)
+sum of interval factors / P_last .. 1.33902e-03
+constant-power F_s (600 s) ....... 1.78510e-03
+ratio (history / constant) ....... 0.75011
+time-averaged power / final power .. 0.75000
+Mn-56, 1 h at 5 then 1 h at 10 MW: ratio .. 0.78340

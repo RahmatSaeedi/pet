@@ -1,0 +1,41 @@
+Impurity ratio rho = A_i/A_p and share f_i = A_i/(A_i + A_p)
+rho              f_i   f_i %  (f_i-rho)/rho %
+-------  -----------  ------  ---------------
+1.0e-06  9.99999e-07  0.0001          -0.0001
+2.0e-04   0.00019996    0.02          -0.0200
+1.0e-02   0.00990099  0.9901          -0.9901
+1.0e-01    0.0909091   9.091          -9.0909
+1.0e+00          0.5      50         -50.0000
+1.0e+01     0.909091   90.91         -90.9091
+
+One impurity: f_i = 0.02 of the total activity
+rho = f_i/(1 - f_i) .............. 0.020408
+rho above f_i (base f_i) ......... 2.041 %
+f_i below rho (base rho) ......... -2.000 %
+
+Two impurities against the same product activity
+rho_tot = rho_1 + rho_2 .......... 5.0000e-04
+f_tot = rho_tot/(1+rho_tot) ...... 4.997501e-04
+f_1 + f_2 (separate shares) ...... 4.998700e-04
+f_1 + f_2 above f_tot (base f_tot) .. 0.0240 %
+
+Second-order check: f_i = rho (1 - rho + rho^2 - ...)
+rho = 0.01: exact f_i ............ 0.009901
+rho = 0.01: first order rho(1-rho) .. 0.009900
+rho = 0.1: exact f_i ............. 0.090909
+rho = 0.1: first order rho(1-rho) .. 0.090000
+
+Lu-177m/Lu-177 measured at t = 14 d after the reference
+lambda_p, lambda_i ............... 0.104322, 0.004321 1/d
+rho(t) measured .................. 8.10e-04
+rho(0) = rho(t) exp(-(lp-li) t) .. 1.997e-04
+growth factor over t ............. 4.055
+term                             relative u
+-------------------------------  ----------
+measurement of rho(t)               0.05000
+time of the two points (15 min)     0.00104
+half-lives of both nuclides         0.00023
+combined (quadrature)               0.05001
+share of variance: measurement ... 0.99955
+share of variance: time .......... 0.0004338
+share of variance: half-lives .... 0.0000208

@@ -1,0 +1,11 @@
+U-235 thermal: nu_d / nu (ENDF/B-VIII.0)
+nu_d (1e-5 eV) ................... 0.01585
+nu total (Ch 6) .................. 2.4298
+beta = nu_d / nu ................. 0.006523
+
+set                      beta  mean delay s  lam 1-group  sum b/l s
+-------------------  --------  ------------  -----------  ---------
+HRR (ANL, LEU)       0.007275        12.625      0.07920    0.09185
+U-235 ENDF/B-VIII.0  0.006523        11.060      0.09042    0.07215
+U-235 Keepin         0.006502        13.040      0.07669    0.08478
+lam 1-group: 1/lam = sum (beta_i/beta)/lam_i (mean-life weight)

@@ -1,0 +1,17 @@
+Gold foil: G = (1 - 2 E3(tau)) / (2 tau), tau = Sigma_a t
+N(Au) = rho N_A / M .............. 5.9070e+22 1/cm3
+Sigma_a = N sigma_a (98.65 b) .... 5.8272 1/cm
+t um         tau        G  thin form  1/(2 tau)
+----  ----------  -------  ---------  ---------
+5     2.9136e-03  0.99015    0.99015  171.60795
+25    1.4568e-02  0.96244    0.96247   34.32159
+50    2.9136e-02  0.93491    0.93505   17.16080
+100   5.8272e-02  0.88973    0.89029    8.58040
+250   1.4568e-01  0.78899    0.79247    3.43216
+1000  5.8272e-01  0.52102    0.57379    0.85804
+5000  2.9136e+00  0.16821    1.21358    0.17161
+thin form: 1 - (tau/2)(ln(1/tau) + 3/2 - gamma_E), small tau only
+thick: G -> 1/(2 tau)
+
+Chapter 18 (pure Au 25 um): G_th, called from its program .. 0.96244
+this program, same inputs (same closed form: not independent) .. 0.96244

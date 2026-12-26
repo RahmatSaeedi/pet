@@ -1,0 +1,24 @@
+(n,g) in the HRR flux trap, thermal capture only
+trap-average thermal flux (BOL) .. 1.9017e+14 n/(cm2 s)
+Westcott flux n v0 = (sqrt(pi)/2) phi .. 1.6853e+14 n/(cm2 s)
+
+target  g*sig0 b  R/atom 1/s  Asat TBq/g  Afree TBq/g     ratio    burn/d
+------  --------  ----------  ----------  -----------  --------  --------
+Cu-63        4.5   7.584e-10        4.97    1.428e+05  3.48e-05  6.55e-05
+Lu-176      3551   5.985e-07        53.3         4109  1.30e-02  5.17e-02
+Asat: saturation activity per gram of the natural element;
+Afree: carrier-free product; burn/d: target atoms used per day
+
+Lu-177 with the burn-up of Lu-176 (capture in Lu-177 left out)
+most Lu-177 in the target after .. 13.3 d
+atoms Lu-177 per loaded atom Lu-176 .. 0.249
+Lu-176 used by then .............. 0.498
+constant-target formula k/lambda would say .. 0.496
+theta   days  per atom loaded  share of Lu left  TBq per g loaded
+------  ----  ---------------  ----------------  ----------------
+0.0259   7.0           0.0055            0.0055              22.7
+0.0259  13.3           0.0064            0.0065              26.7
+0.0259  20.0           0.0059            0.0059              24.4
+0.8000   7.0           0.1687            0.1822             701.0
+0.8000  13.3           0.1989            0.2486             826.7
+0.8000  20.0           0.1819            0.2730             756.1

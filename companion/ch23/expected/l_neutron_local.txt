@@ -1,0 +1,55 @@
+Energy of the reactions inside the bodies (trap centre, midplane)
+trap mean -> centre, midplane .... 1.783
+Te:
+rate per atom .................... 6.022e-11 1/s
+atoms per gram ................... 1.286e+21
+S_n .............................. 5.929 MeV
+capture energy, all .............. 0.07357 W/g
+photon part kept (mu_en rho 4R/3) .. 0.0791
+Lu:
+thin-sample rate per atom ........ 1.059e-06 1/s
+Sigma_a R ........................ 1.76
+mean flux in the pellet / outside .. 0.264
+rate per atom .................... 2.795e-07 1/s
+atoms per gram ................... 2.421e+21
+S_n .............................. 7.073 MeV
+capture energy, all .............. 767 W/g
+photon part kept (mu_en rho 4R/3) .. 0.0081
+Te: kept ......................... 0.0058 W/g
+Lu: kept from capture photons .... 6.22 W/g
+Lu-177 decays per g after 7 d .... 3.194e+14 1/(g s)
+Lu-177 mean beta energy .......... 0.1336 MeV
+Lu: beta heating then ............ 6.84 W/g
+each 0.1 MeV of electrons per capture would add .. 10.84 W/g
+Al wall: Al-28 beta .............. 0.291 W/g
+Te-130: epithermal part of the rate at f = 23 .. 0.082
+Te-130: rate at f = 40 over rate at this f .. 0.9652
+Cu: own reactions (captures per g and s, heating if all kept)
+isotope  sigma_eff b  captures 1/(g s)  capture energy W/g
+-------  -----------  ----------------  ------------------
+Cu-63          4.716         8.238e+12             10.4477
+Cu-65          2.265         1.765e+12              1.9984
+Cu: mean flux in the rod / outside .. 0.941
+Cu: capture photons, all ......... 12.446 W/g
+Cu: photon part kept (mu_en rho 4R/3) .. 0.0435
+Cu: capture photons kept ......... 0.542 W/g
+Cu: beta, positron, electron of the products .. 0.463 W/g
+Cu: decay photons kept ........... 0.0118 W/g
+Cu: own reactions, total ......... 1.016 W/g
+MoO3: own reactions (captures per g and s, heating if all kept)
+isotope  sigma_eff b  captures 1/(g s)  capture energy W/g
+-------  -----------  ----------------  ------------------
+Mo-92          0.116         1.962e+10              0.0254
+Mo-94          0.389         4.120e+10              0.0486
+Mo-95         18.530         3.394e+12              4.9773
+Mo-96          1.239         2.384e+11              0.2605
+Mo-97          2.826         3.124e+11              0.4326
+Mo-98          0.421         1.181e+11              0.1121
+Mo-100         0.362         4.075e+10              0.0352
+MoO3: mean flux in the rod / outside .. 0.973
+MoO3: capture photons, all ....... 5.892 W/g
+MoO3: photon part kept (mu_en rho 4R/3) .. 0.0652
+MoO3: capture photons kept ....... 0.384 W/g
+MoO3: beta, positron, electron of the products .. 0.014 W/g
+MoO3: decay photons kept ......... 0.0011 W/g
+MoO3: own reactions, total ....... 0.400 W/g

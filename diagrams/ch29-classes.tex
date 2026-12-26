@@ -1,0 +1,38 @@
+% Chapter 29: three targets at three scales: water 3.3 mm, nitrogen 20 cm, metal layer 0.26 mm along the beam.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  % liquid
+  \begin{scope}[xshift=11.2cm]
+    \draw[draw=cInkB, fill=cFill] (0,0) rectangle (3.2,3);
+    \fill[c1!25] (.7,.5) rectangle (2.6,2.5); \draw[c1] (.7,.5) rectangle (2.6,2.5);
+    \fill[c2!55] (2.28,1.05) rectangle (2.6,1.95);
+    \draw[cInkB, line width=1.2pt] (2.6,.5) -- (2.6,2.5);
+    \draw[flow, draw=c2, line width=1.4pt] (4.1,1.5) -- (2.72,1.5);
+    \node[note] at (1.6,-.45) {آب غنی‌شده};
+    \node[note] at (1.6,-1.0) {برد: $3.3\ \mathrm{mm}$};
+  \end{scope}
+  % gas
+  \begin{scope}[xshift=5.4cm]
+    \draw[draw=cInkB, fill=cFill] (0,.7) rectangle (4.2,2.3);
+    \fill[c3!14] (.25,.95) rectangle (3.95,2.05); \draw[c3] (.25,.95) rectangle (3.95,2.05);
+    \shade[left color=c2!10, right color=c2!55] (.45,1.3) rectangle (3.95,1.7);
+    \draw[cInkB, line width=1.2pt] (3.95,.95) -- (3.95,2.05);
+    \draw[flow, draw=c2, line width=1.4pt] (5.0,1.5) -- (4.08,1.5);
+    \node[note] at (2.1,-.45) {نیتروژن فشرده};
+    \node[note] at (2.1,-1.0) {محفظه: $20\ \mathrm{cm}$};
+  \end{scope}
+  % solid
+  \begin{scope}[yshift=.4cm]
+    \begin{scope}[yshift=1.2cm, rotate=-16]
+      \draw[draw=cInkB, fill=c2!22] (0,0) rectangle (3.4,.5);
+      \draw[draw=c4, fill=c4!55] (.4,.5) rectangle (3.0,.62);
+      \draw[draw=c1, fill=c1!20] (0,-.36) rectangle (3.4,0);
+    \end{scope}
+    \draw[flow, draw=c2, line width=1.4pt] (4.3,1.2) -- (2.32,1.2);
+    \draw[flow, draw=c2, line width=1.4pt] (4.3,1.5) -- (1.27,1.5);
+    \node[note] at (1.8,-.85) {لایه فلز روی و پشت‌بند};
+    \node[note] at (1.8,-1.4) {راه پروتون در لایه: $0.26\ \mathrm{mm}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

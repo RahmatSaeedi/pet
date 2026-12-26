@@ -1,0 +1,11 @@
+Ch 37 bin: AOO at or above ....... 1e-02 1/a
+Ch 37 bin: DBA at or above ....... 1e-06 1/a
+
+ANL result                            peak MW  peak / P0  energy MJ
+------------------------------------  -------  ---------  ---------
+ramp 1.35 $, benchmark scram             63.2       6.32       1.54
+ramp 1.50 $, benchmark scram            147.7      14.77       2.95
+ramp 1.50 $, no scram (self-limited)    283.0      28.30       5.56
+
+no-scram peak over scram peak (base: scram, 1.50 $) .. 1.916
+no-scram energy over scram energy (base: scram) .. 1.885

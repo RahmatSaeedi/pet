@@ -1,0 +1,9 @@
+WE 63-1: the shield calculation changes; 0.3 per arrow
+documents within reach ........... 10
+WALL: chance; 0.3 times that of WALL .. 0.3000, 0.3000
+DOOR: chance; 0.3 times that of WALL .. 0.0900, 0.0900
+TEST: chance; 0.3 times that of WALL .. 0.0395, 0.0395
+AB: chance; 0.3 times that of WALL .. 0.0478, 0.0478
+AB: sum over the paths ........... 10: 0.0603
+mean number touched .............. 0.911
+the wall not touched ............. 0.70

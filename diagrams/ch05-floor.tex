@@ -1,0 +1,18 @@
+% Chapter 5: working days without FDG a year against the number of identical
+% suppliers, for common-cause shares 0, 2 and 10 per cent. Data:
+% diagrams/data/ch05-floor.csv (companion/ch05/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=108mm, height=72mm, ymode=log, log origin=infty, xmin=0.8, xmax=5.2,
+      ymin=0.005, ymax=30, xtick={1,...,5}, ytick={0.01,0.1,1,10}, yticklabels={$0.01$,$0.1$,$1$,$10$},
+      xlabel={تعداد تأمین‌کننده هم‌نوع}, ylabel={روز خالی در سال}, clip=true]
+    \addplot[s3, mark=*, mark size=1.6pt] table[x=n, y=b0, col sep=comma] {data/ch05-floor.csv};
+    \addplot[s1, mark=*, mark size=1.6pt] table[x=n, y=b2, col sep=comma] {data/ch05-floor.csv};
+    \addplot[s5, mark=*, mark size=1.6pt] table[x=n, y=b10, col sep=comma] {data/ch05-floor.csv};
+    \node[font=\footnotesize, text=cInk, anchor=south east] at (axis cs:5.1,1.45) {ضریب بتا ۱۰ درصد};
+    \node[font=\footnotesize, text=cInk, anchor=south east] at (axis cs:5.1,0.29) {ضریب بتا ۲ درصد};
+    \node[font=\footnotesize, text=cInk, anchor=west] at (axis cs:3.6,0.012) {بدون علت مشترک};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

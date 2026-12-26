@@ -1,0 +1,28 @@
+% Chapter 8: migration length as the hypotenuse of the slowing-down length and
+% the diffusion length. Water (5.2, 2.85) and graphite (19.2, 59.2), each to
+% its own scale. Values: companion/ch08/expected/we1_age.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % water, 1 cm of page = 1.15 cm
+  \begin{scope}
+    \coordinate (A) at (0,0); \coordinate (B) at (4.52,0); \coordinate (C) at (4.52,2.48);
+    \fill[c1!8] (A) -- (B) -- (C) -- cycle;
+    \draw[s1] (A) -- node[below, text=cInk] {$\sqrt{\tau}=5.2\ \mathrm{cm}$} (B);
+    \draw[s3] (B) -- node[right, text=cInk] {$L=2.8\ \mathrm{cm}$} (C);
+    \draw[s2, line width=1.6pt] (A) -- node[above, sloped, text=cInk] {$M=5.9\ \mathrm{cm}$} (C);
+    \draw[cInkB] (4.27,0) -- (4.27,0.25) -- (4.52,0.25);
+    \node[text=cInk] at (2.2,-1.2) {\textbf{آب}: $\sqrt\tau$ بزرگ‌تر از $L$};
+  \end{scope}
+  % graphite, 1 cm of page = 15 cm
+  \begin{scope}[xshift=94mm]
+    \coordinate (A) at (0,0); \coordinate (B) at (1.28,0); \coordinate (C) at (1.28,3.95);
+    \fill[c1!8] (A) -- (B) -- (C) -- cycle;
+    \draw[s1] (A) -- node[below, text=cInk] {$19\ \mathrm{cm}$} (B);
+    \draw[s3] (B) -- node[right, text=cInk] {$59\ \mathrm{cm}$} (C);
+    \draw[s2, line width=1.6pt] (A) -- node[left, text=cInk] {$62\ \mathrm{cm}$} (C);
+    \draw[cInkB] (1.03,0) -- (1.03,0.25) -- (1.28,0.25);
+    \node[text=cInk] at (0.9,-1.2) {\textbf{گرافیت}: $L$ بزرگ‌تر از $\sqrt\tau$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

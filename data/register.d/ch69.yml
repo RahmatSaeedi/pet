@@ -1,0 +1,140 @@
+# Chapter 69 overlay of the Homayoun register (adds keys only). Group econ69.
+# TEACHING values of Chapter 69 (cost, schedule, risk and isotope-production economics as arithmetic):
+# cost breakdown and estimate classes, contingency, discounting, levelized cost per delivered GBq,
+# OECD-NEA full-cost recovery, schedule risk on Chapter 62's network, staged investment and real options.
+# Ledger ids A-1360 ... A-1379 (primary block; this file uses A-1360 ... A-1377, A-1376 and A-1377 being the design studio
+# DS-XI's (risk map, rules of the plan); overflow A-1730 ... A-1739 is unused). The studio's one scoped unknown is U-1141 (overflow
+# pool U-1140 ... U-1149, D-911); U-1140 and U-1149 are NOT claimed by this file.
+#   U-1141 (DS-XI, scoped) no chapter states how Chapter 62's 18-task network (whose last task is the installation)
+#          joins Chapter 65's 40-activity commissioning network (whose clock starts at the acceptance of the
+#          handover file): no lag, no overlap and no shared activity is stored. The studio adds the two
+#          durations (453 + 139 d) with the assumptions printed (all tests after the whole installation, no
+#          waiting between them, one meaning of "day") and leaves the missing lag as an EMPTY cell. Chapter 65
+#          counts working days (A-1285); only Chapter 62's "day" is open. A second clause of the same unknown: no
+#          chapter states WHICH date anchors the decommissioning liability (the calendar, or the commissioning
+#          day), so the studio prints the fund's reply to a late start for the calendar-anchored case and says
+#          that it is nil if the end of life moves as well. What the book holds instead: each
+#          network's own length and Chapter 68's 40 a horizon, each a teaching value.
+#
+# PROVENANCE, stated once and plainly. All money is in a fictional unit, cu (1 Mcu = one million cu), with
+# no exchange rate to any real currency. NO cost, price, index, escalation rate, estimate-class range or
+# discount-rate policy was read from a document. The one document opened for this chapter is the OECD-NEA
+# report The Supply of Medical Radioisotopes: The Path to Reliability (NEA No. 6985, 2011), section 10
+# pp. 113-117, which is the source of the full-cost-recovery cost elements and of the 250 / 31 million example
+# (group econ69.nea_example, tag b). Inputs read by name from other chapters are NOT restated here:
+# Chapter 5 (costs: capex, fixed opex, variable cost, life, rate 0.08), Chapter 43 (dose activity,
+# margin per exam, rate 0.07), Chapter 62 (the chain network, its Monte Carlo seed, spares inputs),
+# Chapter 66 (policy cost ratio, spares keys), Chapter 68 (fund keys, rate 0.05).
+#
+# Open items (U-680 ... U-689):
+#   U-680  NARROWED 2026-12-05 onto Chapter 41's U-403, which is the stronger, scoped form.
+#          This chapter opened no cost-estimating recommended practice either (AACE International
+#          RP 18R-97 and its kin are NAMED only), but it no longer writes the classes from memory:
+#          the five classes, their definition-maturity ranges and their accuracy bands are READ BY
+#          NAME from ch41.estimate_class (A-813, tag b), which Chapter 41 took from a SECONDARY
+#          summary of RP 18R-97 and still carries U-403 on -- other summaries disagree at the
+#          class-5 and class-1 ends, so the numbers stay marked as needing confirmation.
+#          2026-12-24: Appendix G of DOE G 413.3-21A (read in a public copy) says that about 80 % of projects
+#          should fall within such ranges, for an estimate that CONTAINS contingency. What remains this
+#          chapter's own convention: the band laid around the BASE estimate, and the rest split equally (A-1361).
+#   U-681  of the NEA documents only NEA No. 6985 was opened; the later economic diagnosis (2019) and the
+#          guidance on proportioning common costs that No. 6985 promised for end-2011 were NOT opened, so
+#          the allocation keys of the allocation lesson are teaching values, not the HLG-MR's
+#   U-682  every cost, price, escalation rate, labour or equipment index is invented; none was read
+#   U-683  the book holds three discount rates (0.05 Chapters 24, 35, 68; 0.07 Chapter 43; 0.08 Chapter 5;
+#          Chapter 14 also uses 0.05); no national or institutional discount-rate guidance was opened; the risk-free rate
+#          of the lattice lesson (0.03) is an invented value
+#   U-684  the volatility, the spanning assumption and the cash-flow yield of the real-option lessons are
+#          teaching values; no market or project volatility was measured
+#   U-685  the three-point duration ranges, their shapes and the common-cause correlation of the schedule
+#          lessons are teaching values; no project history was read
+#   U-686  Chapter 52 holds two scanner "average" loads, 18.0 kW (connected, with demand factor 0.8) and
+#          12.0 kW (scan-time average of its WE 5), 50 % apart, and an idle 6.0 kW; they are not reconciled
+#          here and not averaged; the isotope cost does not depend on which is used (computed in lesson)
+#   U-687  demand scenarios and margins are teaching values inside the anchored planning ranges
+#          (IAEA HHS No. 11 about 2000 scans per scanner per a; OECD 2024 PET exams per 1000 of 1.2 to 31.1);
+#          no tariff, reimbursement or market price was read
+#   U-688  the decommissioning liability as a fraction of capital cost is a teaching value; the
+#          engineering basis is Chapter 68's and no decommissioning cost record was read
+#   U-689  the one-factor correlation structure of cost lines and of durations is a modelling choice, not a
+#          measured dependence
+
+econ69:
+  title_fa:
+    "مقدارهای آموزشی فصل ۶۹ (هزینه، زمان‌بندی، ریسک و اقتصاد تولید ایزوتوپ)"
+  cbs:
+    {value: {lines: [[building_shell, 3.6], [cyclotron_targets, 4.8], [radiochemistry_hotcells, 2.9], [services, 1.4], [qc_lab, 0.7], [install_commissioning, 0.6]], wbs: {facility: [building_shell, services], process: [cyclotron_targets, radiochemistry_hotcells, qc_lab], project: [install_commissioning]}, epcm_fraction: 0.15, owner_fraction: 0.08, spend_profile: [0.20, 0.50, 0.30], escalation_per_a: 0.03},
+     unit: "Mcu; -; -; -; 1/a", tag: c, name_fa: "شکست هزینه مستقیم تأسیسات سیکلوترون ۱۴ میلیون cu به شش قلم، گروه‌بندی WBS، سهم مهندسی و مدیریت، سهم هزینه مالک، مشخصه پرداخت سه‌ساله و نرخ افزایش بها", ledger: A-1360,
+     note: "invented; the six direct lines sum to 14.0 Mcu on purpose, which is Chapter 5's capex of its option B (costs.capex_M.B), so the two chapters describe the same facility"}
+  class_band_confidence:
+    {value: 0.80,
+     unit: "probability", tag: c, name_fa: "بازه دوسویه‌ای که این فصل باند دقت هر رده برآورد را به آن می‌خواند: ۸۰ درصد، یعنی کران پایین چندک ۱۰ و کران بالا چندک ۹۰", ledger: A-1361,
+     note: "the five classes themselves (definition maturity and accuracy band) are NOT this chapter's: they are read BY NAME from ch41.estimate_class, ledger A-813, tag b, a secondary summary of AACE RP 18R-97 with Chapter 41's open item U-403 still on it. Chapter 41 owns that table (D-942) and this chapter retypes none of it. The 0.80 agrees with Appendix G of DOE G 413.3-21A (about 80 % of projects, for an estimate that already contains contingency; read in a public copy 2026-12-24). This chapter's own conventions are two: the band is laid around the base estimate, which contains none, and the 0.20 outside is split equally (P10 to P90). An example of Chapter 41 reads the same band at 0.90 (P5 to P95). The choice scales every fitted sigma by the ratio of the two z values and changes nothing else (U-680)"}
+  scale:
+    {value: {rule_exponent: 0.6, exponent_range: [0.5, 0.8], vendor_sizes_GBq_per_batch: [50, 100, 200, 400, 800, 1600], truth_C0_Mcu: 1.2, truth_S0: 100.0, truth_exponent: 0.62, noise_log_sd: 0.12, seed: 6901},
+     unit: "-; -; GBq per batch; Mcu; GBq per batch; -; -; -", tag: c, name_fa: "نمای مقیاس‌گذاری هزینه و شش «پیشنهاد فروشنده»ی ساختگی برای برازش (سلول داغ و ماژول پرتوی با ظرفیت متفاوت)", ledger: A-1362,
+     note: "synthetic quotations generated by the lesson from a known truth so that the fitted exponent can be compared with it; no vendor quotation exists"}
+  uncertainty:
+    {value: {line_log_sd: [0.15, 0.20, 0.25, 0.15, 0.20, 0.25], rho_grid: [0.0, 0.3, 0.6, 1.0], rho_base: 0.3, mc_n: 200000, batches: 20, seed: 6902, target_p: 0.80},
+     unit: "-; -; -; histories; count; -; probability", tag: c, name_fa: "پراکندگی لگ‌نرمال هر قلم هزینه، همبستگی تک‌عاملی بین قلم‌ها و تنظیمات مونت‌کارلو", ledger: A-1363,
+     note: "log-sd of each line in the order of the cbs lines; one common factor with weight sqrt(rho) (U-689)"}
+  risks:
+    {value: {register: [[site_ground, 0.25, 0.9, 0.40], [equipment_delivery_slip, 0.30, 0.5, 0.50], [licensing_change, 0.20, 1.2, 0.40], [vendor_replacement, 0.05, 3.0, 0.50], [scope_growth, 0.35, 0.8, 0.30], [commissioning_rework, 0.40, 0.4, 0.40], [price_spike, 0.15, 1.0, 0.40], [utility_connection, 0.30, 0.3, 0.30]], flat_rule: 0.10},
+     unit: "[name, probability, median impact Mcu, impact log-sd]; fraction", tag: c, name_fa: "فهرست هشت ریسک گسسته: احتمال وقوع، میانه اثر و پراکندگی لگ‌نرمال اثر؛ و قاعده ده درصدی ثابت", ledger: A-1364,
+     note: "invented; each risk occurs at most once and independently of the others"}
+  rates:
+    {value: {low: 0.05, mid: 0.07, high: 0.08, inflation: 0.02, risk_free: 0.03, grid: [0.0, 0.03, 0.05, 0.07, 0.08, 0.10, 0.12]},
+     unit: "1/a", tag: c, name_fa: "سه نرخ تنزیل کتاب (۰٫۰۵، ۰٫۰۷، ۰٫۰۸)، نرخ تورم ۰٫۰۲، نرخ بدون ریسک ۰٫۰۳ و شبکه نرخ‌ها برای جاروب", ledger: A-1365,
+     note: "the three rates are the book's own, each a teaching value in the chapter that owns it: 0.05 Chapters 24, 35, 68; 0.07 Chapter 43; 0.08 Chapter 5. Chapter 14 also uses 0.05. This chapter chooses none as THE answer. The risk-free rate and inflation are this chapter's invention (U-683)"}
+  campus:
+    {value: {life_a: 20, build_profile: [0.4, 0.6], ramp: [0.4, 0.7, 1.0], dose_MBq_at_injection: 250.0, synthesis_min: 35.0, decay_corrected_yield: 0.65, transport_h: 1.5, capacity_doses_per_a: 20000, scan_hours_per_exam: 0.4, electricity_cu_per_kWh: 0.12, scans_per_scanner_per_a: 2000, target_GBq_per_h: 167.0},
+     unit: "a; -; -; MBq; min; -; h; doses per a; h; cu per kWh; scans; GBq per target-hour", tag: c, name_fa: "ورودی‌های هزینه هر گیگابکرل تحویل‌شده: عمر، مشخصه ساخت و بالا رفتن تقاضا، فعالیت هر دوز، زمان سنتز، بازده، زمان حمل، ظرفیت و برق", ledger: A-1366,
+     note: "capex, fixed and variable costs, life and rate are READ from Chapter 5 (costs.*) and the dose activity from Chapter 43 (ch43.delivery.dose_activity_MBq_at_injection); here only what those chapters do not hold. The synthesis time 35 min and the decay-corrected yield 0.65 sit inside IAEA RRS No. 3's ranges (25 to 45 min; above 65 %); 167 GBq per target-hour is RRS No. 3's value and is also in homayoun-register.yml (tag b there)"}
+  tornado:
+    {value: {capex: [-0.30, 0.30], fixed_opex: [-0.20, 0.20], variable: [-0.25, 0.25], rate: [0.05, 0.08], life_a: [15, 25], demand: [-0.40, 0.60], availability: [0.90, 0.98]},
+     unit: "fraction; fraction; fraction; 1/a; a; fraction; fraction", tag: c, name_fa: "بازه هر ورودی در نمودار گردبادی هزینه هر دوز", ledger: A-1367,
+     note: "the rate range is the span of the book's own 0.05 to 0.08; the other ranges are invented"}
+  fcr:
+    {value: {reactor_overhead_Mcu_per_a: 3.0, reactor_operations_Mcu_per_a: 10.5, reactor_specific_Mcu_per_a: 2.5, liability_fraction_of_capex: 0.20, missions: [therapy_isotopes, ntd_silicon, activation_analysis, training_research], key_space_time: [0.30, 0.40, 0.10, 0.20], key_revenue: [0.45, 0.35, 0.15, 0.05], key_hours: [0.35, 0.30, 0.15, 0.20], therapy_doses_per_a: 297, therapy_GBq_per_dose: 7.0},
+     unit: "Mcu per a; -; -; -; doses; GBq", tag: c, name_fa: "تجزیه هزینه سالانه ثابت رآکتور به عناصر سربار، بهره‌برداری و ویژه، سهم بدهی برچیدن از سرمایه، چهار مأموریت و سه کلید تسهیم", ledger: A-1368,
+     note: "the three annual lines sum to 16.0 Mcu per a, which is Chapter 5's fixed opex of its option C (costs.fixed_opex_M.C); 297 therapy doses per a is Chapter 5's teaching value; the 7.0 GBq per dose and every key are invented (U-681)"}
+  nea_example:
+    {value: {new_Mmoney: 250.0, new_life_a: 40, old_Mmoney: 31.0, old_life_a: 5}, unit: "million EUR; a; million EUR; a", tag: b, name_fa: "مثال سازمان انرژی هسته‌ای OECD: رآکتور نو با ۲۵۰ میلیون یورو و عمر ۴۰ سال در برابر رآکتور قدیمی با ۳۱ میلیون یورو و بازیافت پنج‌ساله",
+     source: "OECD-NEA, The Supply of Medical Radioisotopes: The Path to Reliability, NEA No. 6985 (2011), section 10, p. 115 (document opened and read in full for this section 2026-12-05)", ledger: A-1369,
+     note: "printed in the document 'for example'; the document gives no discount rate for the comparison"}
+  maintenance:
+    {value: {c_preventive_Mcu: 0.02, operating_hours_per_a: 6000, pumps: 4, life_a: 40, spare_price_Mcu: 0.35, holding_extra: 0.04, transfer_cost_Mcu: 0.01},
+     unit: "Mcu; h; count; a; Mcu; 1/a; Mcu", tag: c, name_fa: "ورودی‌های اقتصاد سیاست نگهداری و یدکی مشترک: هزینه تعویض برنامه‌ریزی‌شده، ساعت کار، شمار پمپ، عمر، بهای یدکی، سربار نگهداری انبار و هزینه انتقال", ledger: A-1370,
+     note: "the cost RATIO failure to preventive (8) and the Weibull shape and scale are READ from Chapter 66 and Chapter 38; the pooled and separate stocks (4 and 9) are READ from Chapter 62 and Chapter 66 keys; only the money is invented"}
+  schedule:
+    {value: {classes: {vendor: [0.85, 1.0, 1.6], civil: [0.90, 1.0, 1.4], paper: [0.90, 1.0, 1.5], logistics: [0.95, 1.0, 1.3]}, task_class: {spec: paper, tender: paper, eval: paper, award: paper, vdesign: vendor, vdata_ok: paper, manufacture: vendor, fat: paper, ship: logistics, receive: logistics, excavate: civil, foundation: civil, embeds: vendor, b_design: vendor, b_make: vendor, b_ship: logistics, b_receive: logistics, install: civil}, rho_grid: [0.0, 0.3, 0.6], mc_n: 100000, batches: 20, seed: 6903},
+     unit: "min, mode, max as multiples of the planned duration; -; -; histories; count; -", tag: c, name_fa: "بازه سه‌نقطه‌ای مدت هر فعالیت (کمینه، بیشینه و مد نسبت به مدت برنامه‌ای) برای چهار رده و همبستگی عامل مشترک", ledger: A-1371,
+     note: "the network and the planned durations are Chapter 62's (procure62.chain), read by name; the ranges are invented (U-685)"}
+  delay:
+    {value: {standby_Mcu_per_d: 0.0020, early_cost_Mcu_per_d: 0.0010, due_day: 422.0},
+     unit: "Mcu per d; Mcu per d; d", tag: c, name_fa: "هزینه آماده‌باش هر روز تأخیر، هزینه هر روز اعلام زودهنگام و موعد پایه", ledger: A-1372,
+     note: "the lost margin of a delay day is COMPUTED from Chapter 43's margin per exam and Chapter 5's demand; this chapter's per-day delay cost is a different quantity from Chapter 62's 0.12 cu per day on a 100 cu package (a relative unit of that chapter) and from Chapter 65's loss ratio, and is not aligned with either"}
+  staged:
+    {value: {scenarios: {low: [0.30, 6000], base: [0.50, 12000], high: [0.20, 20000]}, value_per_dose_cu: 400.0, small: {K: 8000, capex_Mcu: 8.0, fixed_Mcu: 1.4}, large: {K: 20000, capex_Mcu: 14.0, fixed_Mcu: 2.2}, expand_cost_Mcu: 9.0, decide_year: 3, life_a: 20},
+     unit: "[probability, doses per a]; cu per dose; ...", tag: c, name_fa: "سه سناریوی تقاضا و دو اندازه تأسیسات برای سرمایه‌گذاری مرحله‌ای", ledger: A-1373,
+     note: "large is Chapter 5's option B (capex 14.0, fixed 2.2) read by name; the value per dose 400 cu is the top of Chapter 5's own purchase-price sweep; the small facility, the expansion cost and the scenarios are invented inside the anchored ranges (U-687)"}
+  lattice:
+    {value: {V0_Mcu: 15.5, strike_Mcu: 14.0, T_a: 3.0, sigma: 0.30, steps_grid: [1, 2, 3, 6, 12, 50, 200], steps: 60, sigma_grid: [0.10, 0.20, 0.30, 0.40, 0.50]},
+     unit: "Mcu; Mcu; a; 1/sqrt(a); count", tag: c, name_fa: "ورودی‌های درخت دوجمله‌ای گزینه تعویق: ارزش پروژه، هزینه سرمایه‌گذاری، افق انتظار و نوسان‌پذیری", ledger: A-1374,
+     note: "invented (U-684); the cash-flow yield forgone while waiting is derived from the annuity factor, not assumed"}
+  we_inputs:
+    {value: {tornado_mc_n: 100000, tornado_seed: 6904, class_budget_levels: [0.0, 0.10, 0.20], pv_horizon_a: 40, puzzle: {items: 10, log_sd: 0.35, p_each: 0.80, rho_grid: [0.0, 0.3, 0.6, 0.9, 1.0], mc_n: 400000, seed: 69010}},
+     unit: "histories; -; fraction; a", tag: c, name_fa: "تنظیمات مثال‌های حل‌شده", ledger: A-1375,
+     note: "sample sizes and seeds of the worked examples"}
+
+ds11:
+  title_fa:
+    "مقدارهای آموزشی کارگاه طراحی DS-XI (طرح تحویل)"
+  risk_map:
+    {value: {site_ground: [excavate, foundation], equipment_delivery_slip: [manufacture, ship, b_make, b_ship], licensing_change: [], vendor_replacement: [], scope_growth: [], commissioning_rework: [], price_spike: [], utility_connection: []},
+     unit: "risk name: tasks of Chapter 62's 18-task network the risk can lengthen", tag: c, name_fa: "نگاشت هر یک از هشت ریسک ثبت فصل ۶۹ به فعالیت‌های شبکه هجده‌فعالیتی فصل ۶۲ که آن ریسک می‌تواند طولانی‌شان کند؛ فهرست خالی یعنی شبکه فعالیتی با آن سازوکار ندارد", ledger: A-1376,
+     note: "the studio's own reading, not a measurement: a risk is mapped to a task only where the mechanism is the same (ground conditions to the two civil tasks; a late delivery to the manufacture and shipping tasks of the two packages). Every empty list means the 18 tasks hold no activity for that mechanism, not that the mechanism is absent. Commissioning rework is a mechanism of Chapter 65's own network, which is NOT Chapter 62's and is joined to it by no key (U-1141)"}
+  plan:
+    {value: {promise_level: 0.8, days_per_week: [7, 5], date_corr: 0.6, mc_n: 200000, corr_batches: 10, seed: 6911, turn_n: 20000, turn_draws: [200, 200, 3000], turn_seed: 6912, steps: [0.1, 0.25, 0.5]},
+     unit: "promise_level: probability with which a promised day or a budget is kept in the teaching model; days_per_week: calendar days and working days in a week; date_corr: common cause of all durations in the second reading of the dates; the rest: numbers of histories, seeds and the relative changes of the inputs", tag: c, name_fa: "قاعده‌های آموزشی کارگاه یازدهم: سطح احتمال قول تاریخ و بودجه، تعداد روزهای کاری هفته، و اندازه تغییرهایی که با آن‌ها جواب کارگاه آزموده می‌شود", ledger: A-1377,
+     note: "studio XI only. The level 0.8 and the correlation 0.6 are the ones Chapter 69 uses in its lessons; the five working days are Chapter 65's own week (A-1285 counts working days). No chapter says whether Chapter 62 counts working or calendar days (U-1141), so both readings are run. corr_batches: batches of mc_n histories for the row with the common cause; turn_draws: one number of random sets for each of the three steps"}

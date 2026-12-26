@@ -1,0 +1,105 @@
+# معماری، عوامل انسانی و جریان‌ها {#sec-ch44}
+
+<!--
+  Chapter 44 (v5, readability rewrite). Plan and log:
+  outline/plans/ch44-rewrite.md. Companion: companion/ch44/.
+  Ids of this chapter (ledger only, never in reader text): A-860...A-876, U-430...U-439.
+  No security layout, no lifting procedure, no emergency route is published.
+  The studio (_44-zz-ds7.qmd) is a separate piece of work.
+-->
+
+{{< include /chapters/44/_44-a-goals.qmd >}}
+
+## نظریه {#sec-ch44-theory}
+
+{{< include /chapters/44/_44-b-map.qmd >}}
+
+### کار و زمان {#sec-ch44-c}
+
+{{< include /chapters/44/_44-c-task.qmd >}}
+
+{{< include /chapters/44/_44-c-hick.qmd >}}
+
+### هشدار {#sec-ch44-f}
+
+{{< include /chapters/44/_44-f-alarm.qmd >}}
+
+{{< include /chapters/44/_44-f-burst.qmd >}}
+
+### اندازه بدن، برد دست و خط دید {#sec-ch44-e}
+
+{{< include /chapters/44/_44-e-anthro.qmd >}}
+
+{{< include /chapters/44/_44-e-joint.qmd >}}
+
+{{< include /chapters/44/_44-e-corr.qmd >}}
+
+{{< include /chapters/44/_44-e-reach.qmd >}}
+
+{{< include /chapters/44/_44-e-sight.qmd >}}
+
+### چیدمان وسیله‌ها و پیدا کردن راه {#sec-ch44-d}
+
+{{< include /chapters/44/_44-d-link.qmd >}}
+
+{{< include /chapters/44/_44-d-robust.qmd >}}
+
+{{< include /chapters/44/_44-f-way.qmd >}}
+
+### قطعه‌های بزرگ، نیروها و دز هنگام عبور {#sec-ch44-g}
+
+{{< include /chapters/44/_44-g-route.qmd >}}
+
+{{< include /chapters/44/_44-g-lift.qmd >}}
+
+{{< include /chapters/44/_44-g-sway.qmd >}}
+
+{{< include /chapters/44/_44-g-access.qmd >}}
+
+{{< include /chapters/44/_44-g-dose.qmd >}}
+
+### پاک‌سازی سطح {#sec-ch44-h}
+
+{{< include /chapters/44/_44-h-decon.qmd >}}
+
+{{< include /chapters/44/_44-h-decay.qmd >}}
+
+{{< include /chapters/44/_44-h-select.qmd >}}
+
+### دیوار: گرما، شبنم و عمر بتن {#sec-ch44-i}
+
+{{< include /chapters/44/_44-i-envelope.qmd >}}
+
+{{< include /chapters/44/_44-i-life.qmd >}}
+
+### آزمودن طرح با آدم‌ها {#sec-ch44-j}
+
+هر دو درس این بخش تکمیلی‌اند. اگر از آن‌ها می‌گذرید، دو نتیجه را به خاطر بسپارید: ماکت بعضی مشکل‌ها را پیش از ساختن نشان می‌دهد؛ و اگر بعضی مشکل‌ها سخت دیده شوند، تعداد مشکل‌های مانده بیشتر از آن است که از فهرست ارزیاب‌ها برآورد می‌کنیم.
+
+{{< include /chapters/44/_44-c-process.qmd >}}
+
+{{< include /chapters/44/_44-c-sample.qmd >}}
+
+{{< include /chapters/44/_44-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch44-examples}
+
+{{< include /chapters/44/_44-m-examples.qmd >}}
+
+{{< include /chapters/44/_44-u-homayoun.qmd >}}
+
+{{< include /chapters/44/_44-w-pitfalls.qmd >}}
+
+{{< include /chapters/44/_44-w2-summary.qmd >}}
+
+{{< include /chapters/44/_44-x-exercises.qmd >}}
+
+{{< include /chapters/44/_44-v1-data.qmd >}}
+
+{{< include /chapters/44/_44-v-tools.qmd >}}
+
+{{< include /chapters/44/_44-y-references.qmd >}}
+
+{{< include /chapters/44/_44-z-scope.qmd >}}
+
+{{< include /chapters/44/_44-zz-ds7.qmd >}}

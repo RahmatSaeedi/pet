@@ -1,0 +1,9 @@
+Lesson c-viscosity: laminar flow between plates, 38 C, v = 0.05 m/s
+mu at 38 C (Pa s) ................ 6.7930e-04
+dp/dx = 12 mu v / g^2 (Pa/m) ..... 81.96
+dp over 0.6 m (Pa) ............... 49.18
+wall shear 6 mu v / g (Pa) ....... 0.0914
+Re on D_h = 2g ................... 326.0
+f = 96/Re ........................ 0.2945
+mu(60 C)/mu(38 C) ................ 0.6861
+mu(20 C)/mu(38 C) ................ 1.4745

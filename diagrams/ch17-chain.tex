@@ -1,0 +1,22 @@
+% Chapter 17: the chain from three published fluxes to the Lu-177 activity,
+% bar = share of the variance of the activity (expected/l_chain.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=35mm] (a) at (12,0) {میانگین سه محاسبه\\ \footnotesize پراکندگی: $2.6\%$};
+  \node[blkB, minimum width=35mm] (b) at (7.9,0) {ضریب روش محاسبه\\ \footnotesize $\times1.00$، $\ \pm3\%$};
+  \node[blkC, minimum width=35mm] (c) at (3.8,0) {شار میانگین تله شار\\ \footnotesize $u=5.0\%$};
+  \node[blkD, minimum width=35mm] (d) at (-0.3,0) {فعالیت لوتسیم\\ \footnotesize $0.803\pm0.044\ \mathrm{TBq/mg}$};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \node[note, text=cInk, align=center] (p) at (3.8,1.65) {توان $2\%$، تبدیل شار $2\%$،\\ داده سوخت و آب $1.1\%$}; \draw[flowinfo] (p) -- (c);
+  \node[note, text=cInk, align=center] (l) at (-0.3,1.65) {داده لوتسیم ۱۷۶ $3.7\%$،\\ جذب نوترون در لوتسیم ۱۷۷ $1.3\%$}; \draw[flowinfo] (l) -- (d);
+  \begin{scope}[yshift=-26mm, xshift=-21mm]
+    \foreach \a/\b/\cc in {0/0.454/c4, 0.454/0.633/c2, 0.633/0.762/c1, 0.762/0.841/c3, 0.841/0.920/c5, 0.920/0.975/c4, 0.975/1/c1} \filldraw[fill=\cc!45, draw=white, line width=0.8pt] ({16*\a},0) rectangle ({16*\b},0.85);
+    \node at (3.63,0.42) {داده لوتسیم ۱۷۶: $45\%$}; \node at (8.70,0.42) {روش: $18\%$}; \node at (11.16,0.42) {$13\%$}; \node at (12.82,0.42) {$8\%$}; \node at (14.09,0.42) {$8\%$}; \node at (15.16,0.42) {$5\%$};
+    \node[note] at (11.16,-0.35) {پراکندگی}; \node[note] at (12.82,-0.35) {توان}; \node[note] at (14.09,-0.35) {تبدیل شار};
+    \draw[cInkB, line width=0.4pt] (15.16,-0.02) -- (15.16,-0.62); \node[note, anchor=north east] at (15.4,-0.6) {جذب در لوتسیم ۱۷۷};
+    \draw[cInkB, line width=0.4pt] (15.81,0.87) -- (15.81,1.08); \node[note, anchor=south east] at (16.1,1.02) {داده سوخت و آب: $3\%$};
+    \node[note] at (6,1.25) {سهم هر بخش در واریانس فعالیت};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

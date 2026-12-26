@@ -1,0 +1,25 @@
+Extraction energy vs stripping radius (isochronous, B0 = 1.2 T)
+r m    T MeV    beta  dT per mm keV
+----  ------  ------  -------------
+0.30   6.262  0.1149             42
+0.40  11.221  0.1532             57
+0.45  14.269  0.1724             65
+0.48  16.287  0.1838             70
+0.50  17.712  0.1915             73
+0.52  19.202  0.1992             76
+
+stripping radius for 16 MeV ...... 0.4759 m
+stripping radius for 17 MeV ...... 0.4901 m
+stripping radius for 18 MeV ...... 0.5039 m
+T = p^2/2m with the exact p ...... 18.172 MeV
+
+local mean field at 18 MeV ....... 1.2230 T
+orbit radius = p/(qB) check ...... 0.5039 m
+
+energy lost in 5 ug/cm2 carbon ... 0.127 keV
+energy lost in 20 ug/cm2 carbon .. 0.506 keV
+energy lost in 100 ug/cm2 carbon .. 2.531 keV
+
+strip prob., 2 ug/cm2, sigma 1e-17 .. 0.6331
+strip prob., 5 ug/cm2, sigma 1e-17 .. 0.9185
+strip prob., 10 ug/cm2, sigma 1e-17 .. 0.9934

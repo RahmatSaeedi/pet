@@ -1,0 +1,13 @@
+WE 37-2: when does the coolant rise return to its full-power value?
+root of  P_decay(t)/P_0 = exp(-t/tau)  against the ODE model
+tau s  hand root s  model 2nd peak s  model W=0 s  2nd-1st K
+-----  -----------  ----------------  -----------  ---------
+1.0            3.0              12.4          8.6      11.29
+10.0          33.3              40.9         36.8       4.05
+25.0          88.1              89.7         85.9       1.59
+60.0         223.2             203.1        199.7       0.26
+(hand root: algebra on two curves; model: momentum balance, heat
+ capacity, buoyancy and feedback; the roots land within seconds)
+
+trip time, tau 25 s .............. 4.063 s
+hand trip time  tau ln(1/0.85) ... 4.063 s

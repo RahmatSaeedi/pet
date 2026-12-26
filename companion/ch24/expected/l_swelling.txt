@@ -1,0 +1,12 @@
+Lesson f-swelling: meat swelling and channel narrowing at discharge
+particle rate  dV/V part %  dV/V meat %  net of pores %  dt plate um  gap %
+-------------  -----------  -----------  --------------  -----------  -----
+U3Si2                16.14         6.27            0.00         32.0   1.44
+UAlx rate *          15.62         6.07            0.00         31.0   1.39
+* UAlx particle rate on the silicide picture (V_p of U3Si2):
+  its particle column belongs to neither fuel; read the meat columns
+porosity of the silicide picture .. 0.1058
+water channel (benchmark) ........ 2.23 mm
+ORR tests: thickness change up to .. 112 um
+  at peak burnup ................. 98 % U-235
+  scaled linearly to 50 % ........ 57 um

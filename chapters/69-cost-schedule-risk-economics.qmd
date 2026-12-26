@@ -1,0 +1,74 @@
+# هزینه، زمان‌بندی، ریسک و اقتصاد تولید ایزوتوپ {#sec-ch69}
+
+<!--
+  Chapter 69 (v5, readability rewrite). Plan and log: outline/plans/ch69-rewrite.md. Companion: companion/ch69/.
+  Ids of this chapter (ledger only, never in reader text):
+  A-1360...A-1377 used (A-1376 is the DS-XI risk map, A-1377 the rules of the DS-XI plan; A-1378 and A-1379 unused); U-680...U-689 used; U-1141 (DS-XI, overflow pool).
+  The design studio DS-XI is the last include, chapters/69/_69-zz-ds11.qmd.
+-->
+
+{{< include /chapters/69/_69-a-goals.qmd >}}
+
+## نظریه {#sec-ch69-theory}
+
+{{< include /chapters/69/_69-b-map.qmd >}}
+
+{{< include /chapters/69/_69-c-cbs.qmd >}}
+
+{{< include /chapters/69/_69-c-class.qmd >}}
+
+{{< include /chapters/69/_69-c-sum.qmd >}}
+
+{{< include /chapters/69/_69-c-common.qmd >}}
+
+{{< include /chapters/69/_69-c-contin.qmd >}}
+
+{{< include /chapters/69/_69-c-scale.qmd >}}
+
+{{< include /chapters/69/_69-f-merge.qmd >}}
+
+{{< include /chapters/69/_69-f-conf.qmd >}}
+
+{{< include /chapters/69/_69-f-dist.qmd >}}
+
+{{< include /chapters/69/_69-f-crit.qmd >}}
+
+{{< include /chapters/69/_69-f-delay.qmd >}}
+
+{{< include /chapters/69/_69-d-rates.qmd >}}
+
+{{< include /chapters/69/_69-d-lcoe.qmd >}}
+
+{{< include /chapters/69/_69-d-util.qmd >}}
+
+{{< include /chapters/69/_69-d-tornado.qmd >}}
+
+{{< include /chapters/69/_69-e-alloc.qmd >}}
+
+{{< include /chapters/69/_69-g-tree.qmd >}}
+
+{{< include /chapters/69/_69-g-lattice.qmd >}}
+
+{{< include /chapters/69/_69-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch69-examples}
+
+{{< include /chapters/69/_69-m-examples.qmd >}}
+
+{{< include /chapters/69/_69-u-homayoun.qmd >}}
+
+{{< include /chapters/69/_69-w-pitfalls.qmd >}}
+
+{{< include /chapters/69/_69-w2-summary.qmd >}}
+
+{{< include /chapters/69/_69-x-exercises.qmd >}}
+
+{{< include /chapters/69/_69-v1-data.qmd >}}
+
+{{< include /chapters/69/_69-v-tools.qmd >}}
+
+{{< include /chapters/69/_69-y-references.qmd >}}
+
+{{< include /chapters/69/_69-z-scope.qmd >}}
+
+{{< include /chapters/69/_69-zz-ds11.qmd >}}

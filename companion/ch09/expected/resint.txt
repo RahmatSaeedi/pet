@@ -1,0 +1,36 @@
+fuel temperature ................. 293.15 K
+resolved s-wave resonances used .. 43
+U-238 potential scattering 4 pi a^2 .. 11.29 b
+dilute I, resonances only ........ 269.15 b
+1/v capture tail above 0.625 eV .. 1.080 b
+dilute I (resonances + tail) ..... 270.23 b
+Atlas 2006 dilute I_gamma (from 0.5 eV) .. 277 b
+  1/v part between 0.5 and 0.625 eV .. 0.127 b
+  missing above 1 keV (Atlas - ours) .. 6.64 b
+
+Largest dilute contributions; share of the resonance-only sum
+E0 eV    I_i b  share
+------  ------  -----
+6.674   129.67  0.482
+20.872   66.12  0.246
+36.683   41.04  0.152
+66.030   11.03  0.041
+80.752    1.08  0.004
+6.67 eV: peak sigma0 ............. 24259 b
+6.67 eV: Gamma / Doppler width ... 0.4528
+
+Effective resonance integral I(sigma_d), barns, tail included
+sigma_d b    I NR    I WR
+---------  ------  ------
+10           9.52    8.33
+20          11.43   11.58
+50          15.87   18.20
+100         21.43   25.84
+200         29.84   36.82
+500         47.59   58.88
+1000        68.27   83.28
+2000        96.76  115.03
+5000       144.76  164.33
+10000      182.83  199.95
+30000      230.07  239.94
+100000     256.24  260.07

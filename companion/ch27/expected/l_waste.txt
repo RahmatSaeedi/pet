@@ -1,0 +1,41 @@
+Lesson 13: activity per Bq of Mo-99, end of a 5 d irradiation
+(U-235 yields; I-131, Xe-133 and Pm-147 with their slow precursors)
+nuclide     T1/2 d    Y_cum  A / A(Mo-99)
+-------  ---------  -------  ------------
+Mo-99        2.747  0.06109             1
+Xe-133       5.247  0.06699        0.5795
+Ba-140       12.75  0.06214        0.3378
+I-131        8.025  0.02891        0.2193
+Sr-89        50.56  0.04733        0.0716
+Ce-144       284.9  0.05500       0.01518
+Pm-147       958.2  0.02247      0.000264
+Cs-137   1.099e+04  0.06188     0.0004457
+Sr-90    1.056e+04  0.05782     0.0004333
+arrival fraction of I-131 at 5 d .. 0.9472
+arrival fraction of Xe-133 at 5 d .. 0.7836
+arrival fraction of Pm-147 at 5 d .. 0.1425
+Pm-147: largest activity at day .. 69.2
+Cs + Sr pass Ce + Pm after ....... 4.66 a
+
+Cs-137 + Sr-90 per EOB curie of Mo-99 .. 0.879 mCi
+Mo-99 at EOB, world week (5 d, 12 h) .. 51564 Ci
+world week: Cs-137 + Sr-90 ....... 45.33 Ci per week
+world year (52 weeks) ............ 2.36 kCi per year
+
+Second route: per megawatt-day of fission, and other irradiation times
+fissions per MWd ................. 2.6784e+21
+Cs-137 atoms per MWd ............. 1.6575e+20
+Cs-137 mass per MWd .............. 37.71 mg
+Cs-137 activity per MWd .......... 3.271 Ci
+Sr-90 atoms per MWd .............. 1.5486e+20
+Sr-90 mass per MWd ............... 23.14 mg
+Sr-90 activity per MWd ........... 3.180 Ci
+world week: fission energy ....... 7.03 MWd
+world week: Cs-137 + Sr-90 by this route .. 45.33 Ci
+
+rho(Cs-137) for T = 3 d .......... 3.6109e-04
+rho(Cs-137) for T = 7 d .......... 5.3951e-04
+
+I-131 / Mo-99 limit for T -> infinity (Y ratio) .. 0.4732
+Cs-137 / Mo-99 limit for T -> infinity (Y ratio) .. 1.0130
+irradiation time for Cs-137 to reach half its limit .. 30.08 a

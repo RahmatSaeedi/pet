@@ -1,0 +1,26 @@
+bank worth W (ANL 3D, LEU BOL) ... 0.1374
+in dollars ....................... 18.89 $
+inserted cm  withdrawn %  fraction  worth $  pcm/cm  cents/cm
+-----------  -----------  --------  -------  ------  --------
+0                  100.0    0.0000     0.00    38.7      5.32
+5                   91.7    0.0239     0.45    96.2     13.22
+10                  83.3    0.0718     1.36   168.4     23.15
+15                  75.0    0.1468     2.77   243.1     33.42
+20                  66.7    0.2475     4.68   307.9     42.32
+25                  58.3    0.3683     6.96   351.6     48.33
+30                  50.0    0.5000     9.44   367.1     50.46
+35                  41.7    0.6317    11.93   351.6     48.33
+40                  33.3    0.7525    14.21   307.9     42.32
+45                  25.0    0.8532    16.11   243.1     33.42
+50                  16.7    0.9282    17.53   168.4     23.15
+55                   8.3    0.9761    18.43    96.2     13.22
+60                   0.0    1.0000    18.89    38.7      5.32
+critical insertion (sin^2) ....... 16.09 cm
+differential worth there ......... 258.5 pcm/cm
+
+sensitivity: bank worth +-5 % (teaching), same excess
+W x 0.95: critical insertion ..... 16.55 cm
+W x 1.05: critical insertion ..... 15.66 cm
+sensitivity: excess at EOL (BOL - ANL 5 % step)
+excess, rods out, EOL estimate ... 0.0035
+critical insertion at EOL (sin^2) .. 5.21 cm

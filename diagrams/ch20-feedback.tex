@@ -1,0 +1,19 @@
+% Chapter 20: a plate that bends a little: the channel it narrows speeds up and its pressure falls, the other slows and its pressure rises. Deflection drawn much enlarged.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{pl/.style={fill=cInkB!35, draw=cInkB, line width=0.4pt}}
+  % cross-section: plates horizontal, side plates at left and right
+  \fill[c1!14] (0,-2) rectangle (9,2);
+  \path[pl] (0,2) rectangle (9,2.25); \path[pl] (0,-2.25) rectangle (9,-2);
+  \path[pl] (-0.5,-2.6) rectangle (0,2.6); \path[pl] (9,-2.6) rectangle (9.5,2.6);
+  \draw[draw=cInkB, densely dashed] (0,0) -- (9,0);
+  \draw[draw=c2, line width=3.2pt] plot[domain=0:9, samples=60] (\x, {0.75*16*(\x/9)^2*(1-\x/9)^2});
+  \draw[dimline] (4.5,0) -- (4.5,0.70); \node[anchor=east, text=cInk] at (4.4,0.30) {$\delta(x)$};
+  \node[text=cInk] at (4.5,1.5) {کانال باریک‌تر: سرعت بیشتر، فشار کمتر};
+  \node[text=cInk] at (4.5,-1.0) {کانال گشادتر: سرعت کمتر، فشار بیشتر};
+  \foreach \x in {2.2,6.8} {\draw[flow, draw=c5, line width=1.5pt] (\x,-0.65) -- (\x,0.25);}
+  \node[text=cInkB, font=\footnotesize, rotate=90] at (-0.8,0) {صفحه کناری}; \node[text=cInkB, font=\footnotesize, rotate=90] at (9.8,0) {صفحه کناری};
+  \draw[dimline] (0,-2.9) -- (9,-2.9) node[midway, below, text=cInk] {عرض آزاد صفحه $w$};
+\end{tikzpicture}}
+\end{document}

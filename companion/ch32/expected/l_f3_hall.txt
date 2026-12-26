@@ -1,0 +1,19 @@
+production (lesson d4) ........... 5.0469e+08 1/s
+Ar-41 half-life .................. 109.61 min
+decay constant ................... 0.3794 1/h
+hall volume (A-629) .............. 2000 m3
+
+ACH 1/h  tau h    A_ss Bq  C_ss Bq/m3    A/P
+-------  -----  ---------  ----------  -----
+0.0      2.636  5.047e+08   2.523e+05  1.000
+0.5      1.137  2.177e+08   1.089e+05  0.431
+1.0      0.725  1.388e+08   6.941e+04  0.275
+2.0      0.420  8.048e+07   4.024e+04  0.159
+4.0      0.228  4.373e+07   2.186e+04  0.087
+
+C_ss = A_ss / V in Bq/m3; tau = 1/(lam + nu); A/P is lam/(lam+nu)
+approach to steady, 1 ACH: after 1 h .. 0.7483
+approach to steady, 1 ACH: after 3 h .. 0.9840
+removal share by decay at 1 ACH .. 0.2751
+removal share by air change at 1 ACH .. 0.7249
+Gamma_K Ar-41 .................... 0.1557 uGy m2/(MBq h)

@@ -1,0 +1,18 @@
+Infinite uniform mixture (upper bound): q_mix = S/rho
+q_mix, core average .............. 4.105 W/g
+axial average / midplane (ANL trap) .. 0.7627
+q_mix, midplane .................. 5.383 W/g
+material  q avg W/g  q midplane W/g
+--------  ---------  --------------
+water         3.860           5.061
+Al            3.366           4.413
+Cu            3.280           4.301
+MoO3          3.404           4.463
+TeO2          3.434           4.502
+Lu2O3         4.252           5.574
+
+Check against the benchmark direct-moderator fraction
+water share of absorbed photons .. 0.2487
+photon MeV per fission in water .. 4.066 MeV
+benchmark: (f_d - neutron share) ER .. 3.898 MeV
+fission photons only: S .......... 7.314 W/cm3

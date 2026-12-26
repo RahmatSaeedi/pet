@@ -1,0 +1,17 @@
+% Chapter 18, design studio DS-II: five numbers of the report by several
+% published calculations of one core, each divided by the ANL value.
+% Data: diagrams/data/ch18-ds2-spread.csv (companion/ch18/ds2_confidence.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, scale only axis, width=92mm, height=52mm, xmin=0.5, xmax=3.4, ymin=-4.6, ymax=0.6,
+      xtick={1,1.5,2,2.5,3}, xticklabels={$1$,$1.5$,$2$,$2.5$,$3$},
+      ytick={0,-1,-2,-3,-4}, yticklabels={{طول چرخه},{واکنش‌پذیری اضافی آغاز چرخه},{افت در یک گام سوختگی},{اورانیم مصرفی سال},{شار مرکز تله شار به سوخت}},
+      y tick label style={font=\footnotesize}, ymajorgrids=false,
+      xlabel={نسبت به محاسبه $\mathrm{ANL}$}]
+    \draw[dashed, cInkB] (axis cs:1,-4.6) -- (axis cs:1,0.6);
+    \addplot[line width=5pt, c2!22, unbounded coords=jump, no marks] table[x=x, y=row, col sep=comma] {data/ch18-ds2-range.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] table[x=x, y=row, col sep=comma] {data/ch18-ds2-spread.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

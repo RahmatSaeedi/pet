@@ -1,0 +1,83 @@
+Cost ratio above which renewing the washer beats waiting, from the list and
+    from a Weibull life
+  age 60: list 2.00   Weibull 2.03   mean life / age 2.00
+  age 78: list 1.54   Weibull 1.61   mean life / age 1.54
+  age 90: list 1.41   Weibull 1.43   mean life / age 1.33
+  age 94: list 1.34   Weibull 1.39   mean life / age 1.28
+  +-10 %, 4000 cases, seed 6620: 5 % 1.76  50 % 2.02  95 % 2.31
+  +-25 %, 4000 cases, seed 6620: 5 % 1.47  50 % 2.01  95 % 2.82
+  +-50 %, 4000 cases, seed 6620: 5 % 1.20  50 % 2.03  95 % 4.26
+
+The part of the lesson (k 2.5, 10000 h): cost relative to waiting
+  ratio 8, age 1000 h: 1.135
+  ratio 2, age 3925 h: 1.268
+  ratio 2, best age 8836 h: 0.921
+
+All three worse than no programme, by the form of the valve life, inputs
+    +-10 %, 1000 cases each form
+  weibull    0.941
+  gamma      1.000
+  lognormal  0.002
+  invgauss   0.477
+  40000 fresh sets of ten ages: all worse than washer only 0.865, all worse
+    than none 0.493
+
+If the rate were constant with mean 120 d
+  one piece passes 78 d: 0.522; all ten: 0.00150
+  six or more of ten fail before 60 d: 0.156
+  a list with a ratio of 2.28 or more: 0.0049  (400000 lists, seed 6623)
+  valve after 60 d: 4 failures in 884 d, 0.0045 per d
+
+Bearing: run per bearing when 0.6 % fail in service; 60000 machines per
+    plan, readings every 14 d
+  same drift     fixed age 69 d: run 69 d
+  same drift     alert, spare shelf     : level 6.0, run 120 d, gain over
+    the fixed age 1.74
+  same drift     alert, spare on its way: level 2.7, run 86 d, gain over the
+     fixed age 1.25
+  drift differs  fixed age 59 d: run 59 d
+  drift differs  alert, spare shelf     : level 5.9, run 134 d, gain over
+    the fixed age 2.27
+  drift differs  alert, spare on its way: level 2.1, run 81 d, gain over the
+     fixed age 1.38
+  the index falls on 0.43 of the days and over 0.27 of the fortnights
+  sd of the difference of two readings a fortnight apart: 2.40
+
+One line, half the failures need a part, 30 d on its way; 400000 failures
+    that need a part, 20 batches
+  1 spare(s): wait 3.87 d (se 0.009), MTTR 2.83 d, A 0.934; formula 4.98 d
+  2 spare(s): wait 0.40 d (se 0.004), MTTR 1.10 d, A 0.973
+
+Sign visible 45 d before failure, part 30 d on its way: chance that a
+    reading falls in the first 15 d
+  every 7 d: 1.00
+  every 14 d: 1.00
+  every 15 d: 1.00
+  every 30 d: 0.50
+  every 60 d: 0.25
+Rounds of readings: benefit 10 a year when every failure is seen in time,
+    0.1 per reading (exercise 7)
+  every  10 d: benefit 10.00  cost  3.65  ratio   2.7  difference  6.35
+  every  15 d: benefit 10.00  cost  2.43  ratio   4.1  difference  7.57
+  every  30 d: benefit  5.00  cost  1.22  ratio   4.1  difference  3.78
+  every  60 d: benefit  2.50  cost  0.61  ratio   4.1  difference  1.89
+  every 120 d: benefit  1.25  cost  0.30  ratio   4.1  difference  0.95
+Wall: line through the five printed values: slope 0.0244, start 2.066, life
+    35.5 a
+
+Greedy purchases, in order (index of the item, price)
+  money 100: stock [4, 1, 0, 4, 0, 4, 6], left 0, short 0.4093
+  money 150: stock [3, 1, 1, 4, 0, 3, 5], left 1, short 0.1712
+  money 200: stock [7, 1, 1, 7, 0, 6, 10], left 0, short 0.1544
+  money 200, item bought: money left
+  io_module 198; monitor_detector 195; io_module 193; valve_actuator 189;
+    ion_source 184; monitor_detector 181; io_module 179; ion_source 174;
+    valve_actuator 170; monitor_detector 167; io_module 165; ion_source 160;
+     valve_actuator 156; primary_pump 116; monitor_detector 113;
+    crane_gearbox 53; io_module 51; ion_source 46; valve_actuator 42;
+    monitor_detector 39; io_module 37; ion_source 32; io_module 30;
+    monitor_detector 27; valve_actuator 23; ion_source 18; io_module 16;
+    monitor_detector 13; valve_actuator 9; ion_source 4; io_module 2;
+    io_module 0
+  equal shares of 150: [4, 0, 0, 7, 0, 5, 10] spends 81, short 0.6193
+  equal shares of 200: [5, 0, 0, 9, 0, 7, 14] spends 108, short 0.6181

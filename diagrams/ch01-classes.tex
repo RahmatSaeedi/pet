@@ -1,0 +1,39 @@
+% Chapter 1: how far each nuclide can travel: t10 on a logarithmic axis, with
+% the three supply classes. Data: diagrams/data/ch01-classes.csv (figures.py).
+\input{_preamble}
+\usepackage{pgfplotstable}
+\begin{document}
+\pgfplotstableread[col sep=comma]{data/ch01-classes.csv}\clstab
+\newcommand{\XX}[1]{\pgfplotstablegetelem{#1}{lg}\of\clstab \pgfmathsetmacro{\xx}{1.95*\pgfplotsretval+2.6}}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \pgfmathsetmacro{\xa}{1.95*log10(1.5)+2.6}
+  \pgfmathsetmacro{\xb}{1.95*log10(24)+2.6}
+  \fill[c5!9] (0,0) rectangle (\xa,3.5);
+  \fill[c2!11] (\xa,0) rectangle (\xb,3.5);
+  \fill[c3!11] (\xb,0) rectangle (11.6,3.5);
+  \node[text=cInk, font=\small\bfseries] at ({\xa/2},3.8) {فقط در محل};
+  \node[text=cInk, font=\small\bfseries] at ({(\xa+\xb)/2},3.8) {منطقه‌ای};
+  \node[text=cInk, font=\small\bfseries] at ({(\xb+11.6)/2},3.8) {ملی و بین‌المللی};
+  \draw[cInkB, line width=0.7pt] (0,0) -- (11.6,0);
+  \foreach \h/\t in {0.0833/{۵ دقیقه}, 1/{۱ ساعت}, 4/{۴ ساعت}, 24/{۱ روز}, 168/{۱ هفته}, 720/{۱ ماه}, 8760/{۱ سال}} {
+    \pgfmathsetmacro{\x}{1.95*log10(\h)+2.6}
+    \draw[cInkB] (\x,0) -- (\x,-0.1); \node[text=cInkB] at (\x,-0.35) {\t};}
+  % PET nuclides
+  \foreach \k/\n/\y in {1/{$^{15}\mathrm{O}$}/1.5, 2/{$^{13}\mathrm{N}$}/1.5, 3/{$^{11}\mathrm{C}$}/1.5,
+      5/{$^{18}\mathrm{F}$}/1.5, 6/{$^{64}\mathrm{Cu}$}/1.5, 8/{$^{89}\mathrm{Zr}$}/1.5} {
+    \XX{\k} \fill[c1] (\xx,\y) circle (1.2mm); \node[text=cInk, above=1mm] at (\xx,\y) {\n};}
+  \foreach \k/\n in {0/{$^{82}\mathrm{Rb}$}, 4/{$^{68}\mathrm{Ga}$}} {
+    \XX{\k} \fill[c1] (\xx,2.4) circle (1.2mm); \node[text=cInk, anchor=west] at (\xx+0.08,2.28) {\n};}
+  % reactor products
+  \foreach \k/\n/\y in {7/{$^{99}\mathrm{Mo}$}/0.55, 10/{$^{177}\mathrm{Lu}$}/0.55} {
+    \XX{\k} \fill[c4] (\xx-0.1,\y-0.1) rectangle (\xx+0.1,\y+0.1); \node[text=cInk, above=1mm] at (\xx,\y) {\n};}
+  % generator parents
+  \foreach \k/\d/\n in {12/0/{$^{82}\mathrm{Sr}$}, 13/4/{$^{68}\mathrm{Ge}$}} {
+    \XX{\k} \edef\xp{\xx} \XX{\d} \edef\xd{\xx}
+    \draw[flowinfo, draw=c2] (\xp,2.75) .. controls (\xp-1,3.35) and (\xd+1,3.35) .. (\xd+0.1,2.52);
+    \draw[c2, line width=1pt, fill=white] (\xp,2.6) circle (1.4mm); \node[text=cInk, below=1mm] at (\xp,2.6) {\n};}
+  \fill[c1] (11.0,-1.0) circle (1.2mm); \node[text=cInk, anchor=east] at (10.8,-1.0) {هسته PET};
+  \fill[c4] (7.6,-1.1) rectangle (7.8,-0.9); \node[text=cInk, anchor=east] at (7.5,-1.0) {محصول رآکتور};
+  \draw[c2, line width=1pt, fill=white] (4.2,-1.0) circle (1.4mm); \node[text=cInk, anchor=east] at (4.0,-1.0) {مادر در ژنراتور};
+\end{tikzpicture}}
+\end{document}

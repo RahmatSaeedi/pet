@@ -1,0 +1,55 @@
+quantity                2 h a day  4 h a day   ratio
+----------------------  ---------  ---------  ------
+wall cm                    193.75     202.86  1.0470
+Ar-41 Bq/m3 at the end      59973      60042  1.0012
+F-18 GBq at the end         430.2     631.84  1.4687
+Co-60 Bq/g after 20 a     0.70219     1.4044  2.0000
+Eu-152 Bq/g after 20 a     1.4266     2.8532  2.0000
+wall change ...................... 9.11 cm
+half-lives Ar-41, F-18 ........... 1.8268, 1.8295 h
+
+x = kT and the ratio 1 + exp(-x), T = 2 h
+N-16 in water, decay only ........ 700   1.00000
+Ar-41, fan on .................... 6.759   1.00116
+Ar-41, no fan .................... 0.7589   1.46820
+F-18 in the target ............... 0.7577   1.46872
+Eu-152 ........................... 1.168e-05   1.99999
+Co-60 ............................ 3e-05   1.99997
+
+one thing changed at a time: argon ratio, fluorine ratio, wall change
+case                 Ar ratio  F ratio  wall +cm
+-------------------  --------  -------  --------
+base                   1.0012   1.4687      9.11
+fan off                1.4682   1.4687      9.11
+fan at 0.5 per hour    1.1722   1.4687      9.11
+fan at 1 per hour      1.0634   1.4687      9.11
+source x 4             1.0012   1.4687      9.13
+source / 4             1.0012   1.4687      9.08
+one-hour run           1.0341   1.6846      9.11
+lambda 11.4 cm         1.0012   1.4687      7.47
+lambda 16.8 cm         1.0012   1.4687     10.86
+cobalt ratio if its half-life were .. 5.27 a 2.0000, 1 a 1.9998, 1 d 1.9439,
+    Ar-41 1.4682
+two runs of 2 h with 2 h between, ACH 3: ratio at the last minute .. 1.00000
+two runs of 2 h with 2 h between, ACH 0: ratio at the last minute .. 1.21922
+Ar-41 atoms leaving with the air per day, 2 h / 4 h .. 3.076e+11 / 6.153e+11
+20 -> 40 years, Co-60 ratio ...... 1.0721
+20 -> 40 years, Eu-152 ratio ..... 1.3591
+
+2000 cases, lambda, source, goal, distance, h*, run length, fan and hours
+    changed together and at random
+up to 10 % ....................... {'order': 2000, 'ar_max':
+    1.0038198876087134, 'ar_small': 2000, 'f_min': 1.434521847822798, 'f_max':
+    1.5056183559853915, 'w_min': 8.211305762184963, 'w_max':
+    10.010443676049022, 'rel_max': 0.04820489031745634, 'less': 2000, 'n':
+    2000}
+up to 25 % ....................... {'order': 2000, 'ar_max':
+    1.0187980600061073, 'ar_small': 2000, 'f_min': 1.387871509469011, 'f_max':
+    1.5660170134820584, 'w_min': 6.861778142463493, 'w_max':
+    11.350172177455931, 'rel_max': 0.05003207425275358, 'less': 2000, 'n':
+    2000}
+up to 50 % ....................... {'order': 2000, 'ar_max':
+    1.146912365009545, 'ar_small': 1905, 'f_min': 1.321297445753822, 'f_max':
+    1.6844325216236733, 'w_min': 4.630153772454321, 'w_max':
+    13.604146665164194, 'rel_max': 0.05420566046593844, 'less': 1898, 'n':
+    2000}

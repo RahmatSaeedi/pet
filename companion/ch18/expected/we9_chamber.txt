@@ -1,0 +1,17 @@
+In-core fission chamber, 1 mg U-235, phi = 1e+14 nv
+sensitivity s .................... 1.2777e-03 cps per nv
+pulse rate n = s phi ............. 1.2777e+11 1/s
+n tau (tau = 1e-07 s) ............ 1.2777e+04
+rate allowed by the loss criterion .. 1.1111e+06 1/s
+U-235 mass for that rate ......... 8.696 ng
+mean current n q ................. 3.8332e-03 A
+
+Coating burnup and the neutron/gamma share (gamma constant)
+days     N/N0       I_n A  I_n/I_g    V_n/V_g
+----  -------  ----------  -------  ---------
+1     0.99413  3.8107e-03    381.1  2.286e+05
+7     0.95966  3.6785e-03    367.9  2.207e+05
+30    0.83821  3.2130e-03    321.3  1.928e+05
+90    0.58892  2.2574e-03    225.7  1.354e+05
+365   0.11680  4.4772e-04    44.77  2.686e+04
+coating half-life at this flux ... 117.82 d

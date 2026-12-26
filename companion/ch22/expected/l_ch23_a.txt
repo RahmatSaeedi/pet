@@ -1,0 +1,13 @@
+Chapter 23 (Way-Wigner) against Chapter 22 (ENDF/B-VIII.0 summation)
+history: 30 d at constant power (Ch 23 key ch23.history)
+Ch 23 photon share at power (its l_capture) .. 0.0822
+Ch 23 gamma part of delayed energy (const.) .. 0.4934
+HRR mixture; 'of photons' = delayed gamma / Ch 23's power-on photons
+t s    WW P/P0  sum P/P0   WW gam  sum gam  WW of ph  sum of ph  sum/WW
+-----  -------  --------  -------  -------  --------  ---------  ------
+1      0.05896   0.05561  0.02909  0.02792    0.3539     0.3397   0.960
+10     0.03600   0.04299  0.01776  0.02276    0.2161     0.2769   1.282
+60     0.02418   0.03115  0.01193  0.01719    0.1452     0.2091   1.440
+600    0.01406   0.01893  0.00694  0.01065    0.0844     0.1296   1.536
+3600   0.00885   0.01091  0.00437  0.00620    0.0531     0.0754   1.421
+86400  0.00318   0.00302  0.00157  0.00179    0.0191     0.0218   1.142

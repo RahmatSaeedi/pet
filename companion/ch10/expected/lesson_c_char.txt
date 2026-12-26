@@ -1,0 +1,8 @@
+Fresh LEU (EIR 0 %), characteristic equation at k = 1
+cA = D1 D2 (with B^4) ............ 0.44439 cm^2
+cB = D1 Sa2 + D2 (S_R1 - nuSf1) .. 0.187132
+cC = (S_R1 - nuSf1) Sa2 - nuSf2 S12 .. -2.4228e-03 cm^-2
+discriminant cB^2 - 4 cA cC ...... 3.9325e-02
+root mu^2 ........................ 0.012572 cm^-2
+root -nu^2 ....................... -0.43367 cm^-2
+product of the roots cC/cA ....... -5.4519e-03 cm^-4

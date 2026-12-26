@@ -1,0 +1,55 @@
+% Chapter 56: map: lessons in five groups, supplementary lessons dashed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lesson/.style={blk, minimum width=28mm, text width=26.5mm, minimum height=9mm, align=center, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=28mm, text width=26mm] (h0) at (12.8,0) {هوای فشرده};
+  \node[lesson, draw=c1] (l00) at (12.8,-1.50) {مصرف};
+  \draw[cInkB, line width=0.5pt] (h0) -- (l00);
+  \node[lesson, draw=c1] (l01) at (12.8,-2.65) {زمان دوام مخزن};
+  \draw[cInkB, line width=0.5pt] (l00) -- (l01);
+  \node[lesson, draw=c1] (l02) at (12.8,-3.80) {جریان خفه};
+  \draw[cInkB, line width=0.5pt] (l01) -- (l02);
+  \node[lesson, draw=c1] (l03) at (12.8,-4.95) {آب در هوا};
+  \draw[cInkB, line width=0.5pt] (l02) -- (l03);
+  \node[extra, draw=c1] (l04) at (12.8,-6.10) {فیلترها};
+  \draw[cInkB, line width=0.5pt] (l03) -- (l04);
+  \node[extra, draw=c1] (l05) at (12.8,-7.25) {دو کمپرسور};
+  \draw[cInkB, line width=0.5pt] (l04) -- (l05);
+  \node[blkB, minimum width=28mm, text width=26mm] (h1) at (9.6,0) {کپسول در لوله};
+  \node[lesson, draw=c2] (l10) at (9.6,-1.50) {سرعت پایا};
+  \draw[cInkB, line width=0.5pt] (h1) -- (l10);
+  \node[lesson, draw=c2] (l11) at (9.6,-2.65) {زمان سفر};
+  \draw[cInkB, line width=0.5pt] (l10) -- (l11);
+  \node[extra, draw=c2] (l12) at (9.6,-3.80) {راه افتادن};
+  \draw[cInkB, line width=0.5pt] (l11) -- (l12);
+  \node[blkC, minimum width=28mm, text width=26mm] (h2) at (6.4,0) {گاز};
+  \node[lesson, draw=c3] (l20) at (6.4,-1.50) {مقدار گاز و حجم مرده};
+  \draw[cInkB, line width=0.5pt] (h2) -- (l20);
+  \node[lesson, draw=c3] (l21) at (6.4,-2.65) {پاک‌سازی};
+  \draw[cInkB, line width=0.5pt] (l20) -- (l21);
+  \node[lesson, draw=c3] (l22) at (6.4,-3.80) {هوای اتاق};
+  \draw[cInkB, line width=0.5pt] (l21) -- (l22);
+  \node[blkD, minimum width=28mm, text width=26mm] (h3) at (3.2,0) {بار بالای سر};
+  \node[lesson, draw=c4] (l30) at (3.2,-1.50) {ارتفاع};
+  \draw[cInkB, line width=0.5pt] (h3) -- (l30);
+  \node[lesson, draw=c4] (l31) at (3.2,-2.65) {طناب شل};
+  \draw[cInkB, line width=0.5pt] (l30) -- (l31);
+  \node[extra, draw=c4] (l32) at (3.2,-3.80) {سقوط در آب};
+  \draw[cInkB, line width=0.5pt] (l31) -- (l32);
+  \node[extra, draw=c4] (l33) at (3.2,-4.95) {جدول غربال};
+  \draw[cInkB, line width=0.5pt] (l32) -- (l33);
+  \node[blkWarn, minimum width=28mm, text width=26mm] (h4) at (0,0) {آزمایشگاه};
+  \node[extra, draw=c5] (l40) at (0,-1.50) {گاز یک سال};
+  \draw[cInkB, line width=0.5pt] (h4) -- (l40);
+  \node[extra, draw=c5] (l41) at (0,-2.65) {نشتی و خلوص};
+  \draw[cInkB, line width=0.5pt] (l40) -- (l41);
+  \node[extra, draw=c5] (l42) at (0,-3.80) {هیدروژن};
+  \draw[cInkB, line width=0.5pt] (l41) -- (l42);
+  \draw[flow, draw=cInkB] (h0) -- (h1);
+  \draw[flow, draw=cInkB] (h1) -- (h2);
+  \draw[flow, draw=cInkB] (h2) -- (h3);
+  \draw[flow, draw=cInkB] (h3) -- (h4);
+  \node[note] at (4.8,-7.2) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

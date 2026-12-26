@@ -1,0 +1,42 @@
+arrangement       J  Nx     Ex  Nx best  Nx worst  low found  high found
+-----------  ------  --  -----  -------  --------  ---------  ----------
+A            1440.7  71  10273       53        88         47         115
+B             966.0  54   5120       48        68         41          95
+C             841.4  66   4198       50        77         48         102
+D             843.1  68   5920       53        80         46         112
+(best/worst: 720 orders of choice; low/high found: local search over all
+    shortest routes, 2000 starts)
+
+shared corridor segments in C (greedy):
+  (0, 0)-(0, 1)  score 7  people,material,waste,maintenance
+  (0, 0)-(1, 0)  score 4  people,waste,maintenance
+  (0, 1)-(0, 2)  score 8  people,patients,waste,maintenance
+  (0, 2)-(1, 2)  score 3  people,material,product
+  (1, 0)-(1, 1)  score 3  people,material,product
+  (1, 0)-(2, 0)  score 4  people,waste,maintenance
+  (1, 1)-(2, 1)  score 12  people,material,product,waste
+  (1, 2)-(2, 2)  score 5  product,waste,maintenance
+  (2, 0)-(2, 1)  score 4  people,waste,maintenance
+  (2, 1)-(2, 2)  score 12  people,material,product,waste
+  (2, 1)-(3, 1)  score 4  material,waste,maintenance
+
+which flow pairs make up Nx of C (greedy): sum of K over shared edges
+  people      x waste         21
+  material    x waste         12
+  product     x waste          9
+  material    x product        8
+  waste       x maintenance    7
+  people      x product        4
+
+trips per flow on segment (1, 1)-(2, 1) of C and its Ex terms (K n_f n_g)
+  people         20 trips/d
+  material       24 trips/d
+  product         3 trips/d
+  waste           4 trips/d
+  people      x material    K=0  term       0
+  people      x product     K=1  term      60
+  people      x waste       K=3  term     240
+  material    x product     K=2  term     144
+  material    x waste       K=3  term     288
+  product     x waste       K=3  term      36
+Ex of this segment ............... 768

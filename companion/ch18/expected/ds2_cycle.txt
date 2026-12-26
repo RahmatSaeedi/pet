@@ -1,0 +1,38 @@
+DS-II task 6: cycle length and fuel use (owner Ch 14, 15)
+
+U-235 destroyed per MWd (Ch 14) .. 1.1639 g
+U-235 per standard element, fresh .. 390.0 g
+U-235 in the fresh core (23.957 eq.) .. 9343 g
+share of core U-235 per full-power day .. 0.1246 %
+teaching outage between cycles ... 7 d
+discharge burnup (DS-II basis) ... 50 %
+
+The CDR year on two cycle bases
+quantity                       5 % step  hot cycle
+-----------------------------  --------  ---------
+full-power days per cycle         40.14      33.01
+burnup step per cycle, %              5      4.113
+cycles per year                   7.749      9.128
+time fraction at power           0.8515     0.8251
+full-power days per year            311      301.4
+energy per year, MWd               3110       3014
+U-235 destroyed per year, g        3620       3507
+standard equivalents per year     18.56      17.99
+physical elements per year        19.37      18.77
+check: Ch 14 WE 14-5 equivalents/a .. 18.56
+check: Ch 14 WE 14-5 physical/a .. 19.37
+hot / 5 % step, energy per year .. 0.9690
+
+The same core by the k of seven laboratories (loss rate 48.4 for all)
+laboratory       k  rho pcm   days  cyc/yr  FPD/yr  MWd/yr  g/yr  elem/yr
+----------  ------  -------  -----  ------  ------  ------  ----  -------
+INTERATOM   1.0278     2705   45.9    6.91     317    3169  3688     19.7
+ANL         1.0213     2086   33.1    9.11     301    3014  3509     18.8
+EIR         1.0178     1749   26.1   11.03     288    2880  3352     17.9
+OSGAE       1.0320     3101   54.1    5.98     323    3234  3764     20.1
+CEA         1.0394     3791   68.3    4.85     331    3313  3856     20.6
+CNEA        1.0332     3213   56.4    5.76     325    3249  3782     20.2
+JAERI       1.0578     5464  102.9    3.32     342    3420  3980     21.3
+days: lowest, highest, ratio ..... 26.1, 102.9, 3.94
+days with each laboratory's own step (Ch 15) .. 29, 133
+g per year: lowest, highest, ratio .. 3352, 3980, 1.187

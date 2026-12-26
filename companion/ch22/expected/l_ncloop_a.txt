@@ -1,0 +1,13 @@
+Natural circulation in a simple teaching loop
+height between thermal centres H .. 3.0 m
+pipe D, length L, sum of K ....... 0.050 m, 12.0 m, 6.0
+flow area A ...................... 0.00196 m2
+cold-leg rho, cp; beta at Tc + 2.5 C .. 992.25, 4179, 4.035e-04
+hand iteration at P = 10 kW:
+  guess f = 0.03: K_total ........ 13.200
+  W from the cube-root formula ... 0.2537 kg/s
+  Re, then Blasius f ............. 9899, 0.0317
+  K_total again, W again ......... 13.603, 0.2512 kg/s
+  loop temperature rise P/(W cp) .. 9.53 K
+  velocity ....................... 0.1289 m/s
+exact balance (NIST densities, f(Re)) .. 0.2547 kg/s

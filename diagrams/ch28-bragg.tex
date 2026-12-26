@@ -1,0 +1,21 @@
+% Chapter 28: stopping power against depth for an 18 MeV proton in water,
+% PSTAR. Solid: one proton, layers of 1 % energy loss, down to 0.02 MeV (its
+% maximum, 826 at 0.08 MeV, is off the plot). Dashed: the mean of a beam,
+% averaged over the range straggling. Data: diagrams/data/ch28-bragg.csv and
+% ch28-bragg-beam.csv (companion/ch28/p_stopping.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=3.75, ymin=0, ymax=300, clip=true,
+      xlabel={عمق در آب (mm)}, ylabel={$S$ (MeV cm$^2$/g)},
+      xtick={0,1,2,3,3.52}, xticklabels={$0$,$1$,$2$,$3$,$3.52$}, ytick={0,50,100,150,200,250,300},
+      legend style={at={(0.03,0.97)}, anchor=north west}]
+    \addplot[s1] table[x expr=10*\thisrow{x_gcm2}, y=S, col sep=comma] {data/ch28-bragg.csv};
+    \addplot[s2] table[x expr=10*\thisrow{x_gcm2}, y=S, col sep=comma] {data/ch28-bragg-beam.csv};
+    \legend{{یک پروتون},{میانگین یک باریکه}}
+    \node[note, anchor=south west] at (axis cs:0.05,34) {$28.4$ در ورود};
+    \node[note, anchor=east, align=right] at (axis cs:3.38,270) {قله یک پروتون: $826$\\بیرون نمودار};
+    \node[note, anchor=east] at (axis cs:3.40,192) {قله باریکه: $185$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

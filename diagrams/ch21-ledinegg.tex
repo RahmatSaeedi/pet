@@ -1,0 +1,19 @@
+% Chapter 21: demand curve dp(G) of the HRR hot channel, homogeneous
+% equilibrium teaching model, for 1, 2.5 and 4 times the 10 MW hot-channel
+% mean heat flux. Horizontal line: a flat supply curve at the nominal dp.
+% Data: diagrams/data/ch21-ledinegg.csv (companion/ch21/lessons_fghi.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, clip=true, restrict y to domain=-50:400, xmin=0, xmax=1, ymin=0, ymax=60,
+      xlabel={کسر شار جرم اسمی $G/G_0$},
+      ylabel={افت فشار کانال (kPa)},
+      legend style={at={(0.5,-0.22)}, anchor=north}, legend columns=4]
+    \addplot[s1] table[x=G_over_G0, y=dp1, col sep=comma] {data/ch21-ledinegg.csv};
+    \addplot[s2] table[x=G_over_G0, y=dp25, col sep=comma] {data/ch21-ledinegg.csv};
+    \addplot[s3] table[x=G_over_G0, y=dp4, col sep=comma] {data/ch21-ledinegg.csv};
+    \addplot[sLimit] coordinates {(0,16.58) (1,16.58)};
+    \legend{شار اسمی, ۲٫۵ برابر شار اسمی, ۴ برابر شار اسمی, منحنی تأمین تخت}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

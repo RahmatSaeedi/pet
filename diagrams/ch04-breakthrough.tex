@@ -1,0 +1,16 @@
+% Chapter 4: parent breakthrough in a Ga-68 eluate. The ratio Ge-68/Ga-68 in
+% the vial grows as Ga-68 decays (the long-lived Ge-68 stays): x1.85 per
+% hour. Ratio / ratio at the moment of elution, log axis.
+% Data: diagrams/data/ch04-breakthrough.csv (companion/ch04).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=6, ymode=log, ymin=1, ymax=50, log basis y=10,
+      xlabel={زمان پس از شویش (h)}, ylabel={نسبت نشت / نسبت در لحظه شویش},
+      xtick={0,1,...,6}, ytick={1,2,5,10,20,50}, yticklabels={1,2,5,10,20,50},
+      log ticks with fixed point]
+    \addplot[s3] table[x=t, y=ge, col sep=comma] {data/ch04-breakthrough.csv};
+    \node[note, anchor=south east] at (axis cs:2.8,7.0) {هر ساعت $\times1.85$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

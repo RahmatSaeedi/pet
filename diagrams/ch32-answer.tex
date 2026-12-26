@@ -1,0 +1,20 @@
+% Chapter 32: the answer of the puzzle: rate and total (l_puzzle.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=66mm, width=78mm, ymode=log, xmin=0, xmax=180, ymin=0.1, ymax=5e5, clip=true, xlabel={زمان پس از خاموشی ($\mathrm{s}$)}, ylabel={آهنگ کرمای هوا ($\mathrm{\mu Gy/h}$)}]
+    \addplot[s1, domain=0:145, samples=40] {1.3302e5*exp(-0.09722*x)};
+    \addplot[s2, domain=0:180, samples=2] {115.9};
+    \addplot[only marks, mark=*, mark size=2pt, color=c5] coordinates {(72.5,115.9)};
+    \node[note, anchor=west] at (axis cs:30,2.0e4) {لوله};
+    \node[note, anchor=south] at (axis cs:135,155) {پیچ};
+    \node[note, anchor=north east] at (axis cs:70,75) {$72.5$ ثانیه};
+  \end{axis}
+  \begin{axis}[bookplot, at={(86mm,0)}, height=66mm, width=58mm, ymode=log, ybar, bar width=12mm, xmin=0.4, xmax=2.6, ymin=100, ymax=5e7, log origin=infty, xtick={1,2}, xticklabels={{لوله},{پیچ}}, x tick label style={font=\footnotesize, text=cInkB}, ylabel={کرمای کل پس از خاموشی ($\mathrm{\mu Gy}$)}]
+    \addplot[draw=c1, fill=c1!35, bar shift=0pt] coordinates {(1,380)};
+    \addplot[draw=c2, fill=c2!45, bar shift=0pt] coordinates {(2,6.26e6)};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:1,400) {$380$};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:2,6.7e6) {$6\,300\,000$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

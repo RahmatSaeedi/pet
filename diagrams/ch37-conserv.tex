@@ -1,0 +1,20 @@
+% Chapter 37: one input (film coefficient) and two outputs in the 1.35 dollar
+% ramp. Data: data/ch37-conserv.csv (companion/ch37/l_conserv.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=l, ybar, bar width=9mm, width=70mm, height=60mm, ymin=80, ymax=125,
+      xtick={0.8,1,1.2}, xmin=0.65, xmax=1.35, xticklabels={{$0.8$ برابر},{اسمی},{$1.2$ برابر}},
+      xticklabel style={text=cInk}, xlabel={ضریب انتقال گرما}, title={بیشینه دمای غلاف کانال داغ ($^\circ\mathrm{C}$)},
+      nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, /pgf/number format/fixed, /pgf/number format/precision=0}]
+    \addplot[draw=c1, fill=c1!55] table[x=x, y=clad, col sep=comma] {data/ch37-conserv.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(l.outer south east)}, anchor=outer south west, xshift=8mm, ybar, bar width=9mm,
+      width=70mm, height=60mm, ymin=0.8, ymax=1.5, xtick={0.8,1,1.2}, xmin=0.65, xmax=1.35,
+      xticklabels={{$0.8$ برابر},{اسمی},{$1.2$ برابر}}, xticklabel style={text=cInk}, xlabel={ضریب انتقال گرما},
+      title={بیشینه شار دیواره ($\mathrm{MW/m^2}$)},
+      nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, /pgf/number format/fixed, /pgf/number format/precision=2}]
+    \addplot[draw=c2, fill=c2!45] table[x=x, y=flux, col sep=comma] {data/ch37-conserv.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+concrete at the wall face, 1.5 m: point buildup against slab Monte Carlo
+source       mSv/a  B needed  buildup cm  slab MC cm
+-----------  -----  --------  ----------  ----------
+uptake room    6.0    1.0048         0.0         0.0
+uptake room    1.0    0.1675        20.2        16.0
+uptake room    0.3    0.0502        28.7        23.9
+scan room      6.0    1.3851         0.0         0.0
+scan room      1.0    0.2309        17.8        13.7
+scan room      0.3    0.0693        26.5        21.8
+waste store    6.0    0.0714        26.3        21.7
+waste store    1.0    0.0119        38.0        33.0
+waste store    0.3    0.0036        >=45        40.2
+
+campus tables with and without the trips of the reactor
+table       layout       J  J no R  above min  above min no R
+-----  -----------  ------  ------  ---------  --------------
+A      RCP/FTW/LMA  1440.7  1218.6      0.712           0.736
+B      ATF/RPC/WML   966.0   853.2      0.148           0.215
+C      MAT/RPF/WLC   841.4   711.7      0.000           0.014
+D      CAT/RPF/WML   843.1   715.4      0.002           0.019
+lowest J without R ............... MAT/CPF/RLW  702.0
+lowest zoned J without R ......... RAT/CPF/WML  703.9

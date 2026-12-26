@@ -1,0 +1,12 @@
+% Chapter 29: warm-up of the plate with and without cooling water.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=3.05, ymin=0, ymax=95, xlabel={زمان پس از روشن‌شدن باریکه (s)}, ylabel={بالارفتن دما (K)}, xtick={0,1,2,3}, ytick={0,20,40,60,80}, clip=false]
+    \addplot[s1] table[x=t, y=cooled, col sep=comma] {data/ch29-warm.csv};
+    \addplot[s2] table[x=t, y=un, col sep=comma] {data/ch29-warm.csv};
+    \node[note, anchor=south east] at (axis cs:2.4,72) {بی آب خنک‌کن};
+    \node[note, anchor=north] at (axis cs:2.3,47.5) {با آب خنک‌کن، روی محور};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

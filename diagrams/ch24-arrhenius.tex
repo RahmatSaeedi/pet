@@ -1,0 +1,16 @@
+% Chapter 24: jump rate of a vacancy in aluminium, Arrhenius plot; the two bold
+% points (40 and 100 C) fix the line. Data: diagrams/data/ch24-arrhenius.csv (lessons_j.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, ymode=log, xmin=2.5, xmax=3.4, ymin=100, ymax=100000, xtick={2.6,2.8,3.0,3.2,3.4},
+      xlabel={وارون دما $1000/T$ ($\mathrm{K^{-1}}$)؛ چپ گرم‌تر، راست سردتر}, ylabel={پرش در ثانیه}]
+    \addplot[s1] table[x=invT, y=rate, col sep=comma] {data/ch24-arrhenius.csv};
+    \addplot[only marks, mark=*, mark size=2.6pt, c5] coordinates {(3.1934,345.955) (2.6799,16635)};
+    \node[note, anchor=south west] at (axis cs:3.2,380) {۴۰ درجه: ۳۴۶};
+    \node[note, anchor=west] at (axis cs:2.7,20500) {۱۰۰ درجه: ۱۶٬۶۰۰};
+    \draw[densely dashed, draw=cInkB, line width=0.7pt] (axis cs:2.6799,16635) -- (axis cs:2.6799,345.955) -- (axis cs:3.1934,345.955);
+    \node[note, anchor=north] at (axis cs:2.93,330) {شیب: $-E_m/k$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

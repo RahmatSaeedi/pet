@@ -1,0 +1,28 @@
+Simulated slice: body 34 x 23 cm, true coincidences only (tag c)
+
+filtered image, uniform tissue: rms error .... 0.0648
+plain back-projection, value at 41 / at 21 mm .. 0.512
+  1/r predicts 21/41 ......................... 0.512
+
+scan      counts   mean  spread
+-------  -------  -----  ------
+full     1000259  0.971   0.147
+half      500432  0.980   0.225
+quarter   250258  0.964   0.311
+spread: standard deviation over uniform tissue in one image
+
+counts  noise at centre  ratio   sqrt
+------  ---------------  -----  -----
+1                0.1973  1.000  1.000
+1/2              0.2777  1.407  1.414
+1/4              0.3851  1.952  2.000
+uniform disc 30 cm, 80 repetitions, 1000000 counts for 1
+
+timing resolution / position blur ............ 214 ps / 32.1 mm
+noise at the centre, time thrown away ........ 0.3801
+noise at the centre, time used ............... 0.1637
+ratio of the two (simulation) ................ 2.32
+sqrt(D/(1.505 dx)), D = 300 mm ............... 2.49
+sqrt(D/dx) (Budinger) ........................ 3.06
+
+spheres drawn with FWHM F-18 3.22 mm, Ga-68 4.74 mm, Rb-82 8.30 mm

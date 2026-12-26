@@ -1,0 +1,12 @@
+% Chapter 34: the two offices of the puzzle, the chain side by side.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=25mm, minimum height=13mm, text width=23.5mm, font=\footnotesize}}
+  \foreach \y/\n/\t/\s/\b/\x in {0/دفتر سمت راست/{$T=1$}/{$2.15\ \mathrm{mSv/a}$}/{$B=0.0465$}/{$21.1\ \mathrm{mm}$},-1.9/دفتر سمت چپ/{$T=0.05$}/{$0.107\ \mathrm{mSv/a}$}/{$B=0.93$}/{$0.7\ \mathrm{mm}$}}{
+    \node[blk, st] (n) at (12.6,\y) {\n\\$2.5\ \mathrm{m}$}; \node[blkA, st] (t) at (9.45,\y) {ضریب اشغال\\\t};
+    \node[blkB, st] (s) at (6.3,\y) {بدون دیوار\\\s}; \node[blkC, st] (b) at (3.15,\y) {عبور لازم\\\b}; \node[blkD, st] (x) at (0,\y) {سرب\\\x};
+    \draw[flow] (n) -- (t); \draw[flow] (t) -- (s); \draw[flow] (s) -- (b); \draw[flow] (b) -- (x);}
+  \draw[c5, line width=1pt, rounded corners=3pt] (8.05,-2.75) rectangle (10.85,0.85);
+\end{tikzpicture}}
+\end{document}

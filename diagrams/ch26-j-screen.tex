@@ -1,0 +1,21 @@
+% Chapter 26: G and S of long cylinders in water against radius. Data: data/ch26-screen.csv (l_screen.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, xmin=0.09, xmax=5.5, ymin=0, ymax=1.05, xtick={0.1,0.25,0.5,1,2,5}, log ticks with fixed point, ytick={0,0.2,0.4,0.6,0.8,1},
+      xlabel={شعاع استوانه ($\mathrm{mm}$)}, ylabel={آهنگ بر آهنگ جایگاه خالی}]
+    \addplot[c2, line width=1.1pt, solid] coordinates {(0.1,0.957682) (0.25,0.901042) (0.5,0.819326) (1,0.689052) (2,0.511482) (5,0.268956)};
+    \addplot[c2, line width=1.1pt, densely dashed] coordinates {(0.1,0.954156) (0.25,0.883796) (0.5,0.771719) (1,0.585066) (2,0.353289) (5,0.128207)};
+    \node[note, anchor=west] at (axis cs:5.3,0.199) {کبالت};
+    \addplot[c1, line width=1.1pt, solid] coordinates {(0.1,0.995779) (0.25,0.989584) (0.5,0.979501) (1,0.959971) (2,0.922705) (5,0.82125)};
+    \addplot[c1, line width=1.1pt, densely dashed] coordinates {(0.1,0.995416) (0.25,0.987575) (0.5,0.972691) (1,0.937926) (2,0.856994) (5,0.62301)};
+    \node[note, anchor=west] at (axis cs:5.3,0.722) {مس طبیعی};
+    \addplot[c3, line width=1.1pt, solid] coordinates {(0.1,0.98363) (0.25,0.960344) (0.5,0.924079) (1,0.858883) (2,0.750041) (5,0.52958)};
+    \addplot[c3, line width=1.1pt, densely dashed] coordinates {(0.1,0.982238) (0.25,0.952938) (0.5,0.900662) (1,0.793219) (2,0.602271) (5,0.292954)};
+    \node[note, anchor=west] at (axis cs:5.3,0.411) {لوتسیم طبیعی};
+    \addplot[c4, line width=1.1pt, solid] coordinates {(0.1,0.72831) (0.25,0.502233) (0.5,0.31539) (1,0.17177) (2,0.0876608) (5,0.0352529)};
+    \addplot[c4, line width=1.1pt, densely dashed] coordinates {(0.1,0.711557) (0.25,0.460284) (0.5,0.263049) (1,0.125265) (2,0.0533532) (5,0.0159826)};
+    \node[note, anchor=west] at (axis cs:5.3,0.050) {لوتسیم ($80\,\%\ {}^{176}\mathrm{Lu}$)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

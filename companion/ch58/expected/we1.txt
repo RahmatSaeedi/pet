@@ -1,0 +1,13 @@
+WE 58-1: room schedule after adding a second dispensing line (A-1620)
+base: area ....................... 190.0 m2
+base: supply flow ................ 2.1917 m3/s
+added area ....................... 24.0 m2
+added flow, B ach 30 ............. 0.5000 m3/s
+new area ......................... 214.0 m2
+new supply flow, B ach 30 ........ 2.6917 m3/s
+area grows by .................... 12.63 %
+flow grows by .................... 22.81 %
+what-if: B ach ................... 20 1/h
+what-if: supply flow ............. 2.2000 m3/s
+what-if: flow over the 30 ach flow .. -18.27 %
+extra disp_room alone, ach 30 .... 0.4500 m3/s

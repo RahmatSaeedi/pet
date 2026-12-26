@@ -1,0 +1,28 @@
+lattice cell (pitch) x, y ........ 7.7 x 8.1 cm
+element outer box x, y ........... 7.6 x 8.05 cm
+active height .................... 60.0 cm
+cell volume 7.7 x 8.1 x 60 ....... 3742.2 cm3
+element-box volume 7.6 x 8.05 x 60 .. 3670.8 cm3
+difference (cell over box) ....... +1.95 %
+equal-area radius of the cell .... 4.456 cm
+
+guide-tube inner radius (Chapter 23: 10.05 mm) .. 1.005 cm
+guide tube outer radius (+ 1 mm wall) .. 1.105 cm
+centre spacing used for 2 x 2 and 3 x 3 .. 2.20 cm
+1 x 1 array: width incl. tubes ... 2.21 cm
+2 x 2 array: width incl. tubes ... 4.41 cm
+3 x 3 array: width incl. tubes ... 6.61 cm
+cell width 7.7 cm (x) and 8.1 cm (y): 3 x 3 leaves 1.09 cm in x
+
+Axial slots: cos(pi z / H_e), H_e = 76 cm; slot averages (20 cm slots)
+slot    z lo  z hi  mean cos  cos at far end
+------  ----  ----  --------  --------------
+middle   -10    10    0.9718          0.9158
+upper     10    30    0.6582          0.3247
+lower    -30   -10    0.6582          0.3247
+average over the whole 60 cm (Chapter 10: 0.7627 of midplane) .. 0.7627
+
+Capsule volume of the TeO2 teaching target (Chapter 23: 20 g, R 6 mm,
+relative density 0.7, crystal density 5.9 g/cm3)
+target volume .................... 4.843 cm3
+target length at R = 6 mm ........ 4.28 cm

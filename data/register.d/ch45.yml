@@ -1,0 +1,130 @@
+# Chapter 45 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group st (tag c unless marked): TEACHING values of Chapter 45
+# (structural and seismic analysis methods). Ledger ids A-880 ... A-899.
+#
+# PROVENANCE, stated once and plainly (D-937): NO value below was read from a
+# document, except published_frame (A-898) and published_elcentro (A-899), tag b,
+# which name the page read. ASCE/SEI 43-19, ASCE/SEI 4-16, IEC/IEEE 60980-344-2020 (which replaces
+# IEEE 344-2013), ACI 349, ASME Section III and every building code were NOT
+# opened by this chapter. Every number is a round value chosen so that the
+# arithmetic has a realistic order of magnitude (a concrete building with a
+# fundamental frequency of a few hertz, a skid of a few tonnes, a soil with a
+# shear-wave speed of a few hundred metres per second). None is recalled from a
+# named source and none may be attributed to one. They are teaching assumptions
+# (tag c), open items U-440 ... U-449 (not U-443). The only values this chapter
+# READS are the peak ground acceleration of Chapter 42 (seismic.pga_2475_a) and
+# the seismic quantities of Chapters 41 and 42 named in the text. Nothing here is
+# a limit, a set point, a design value or an adequacy claim.
+
+st:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۴۵ (روش‌های تحلیل سازه‌ای و لرزه‌ای)"
+  ground_motion:
+    {value: {seed: 45, duration_s: 20.0, dt_s: 0.005, n_comp: 300, f_lo_Hz: 0.4, f_hi_Hz: 30.0,
+             f_g_Hz: 2.5, zeta_g: 0.6, t_rise_s: 2.0, t_flat_s: 10.0},
+     unit: "-, s, Hz", tag: c,
+     name_fa: "شتاب‌نگاشت مصنوعی آموزشی: مجموع ۳۰۰ هماهنگ با فاز تصادفی، شکل طیف توان از نوع فیلتر خاک، و پوش سه‌تکه؛ مقیاس شتاب بیشینه از فصل ۴۲ خوانده می‌شود",
+     ledger: A-880, note: "a recipe for a synthetic record, not a recorded earthquake; its PGA is rescaled to the value read from Chapter 42"}
+  bldg2:
+    {value: {m_kg: [1.0e+5, 1.0e+5], k_N_m: [1.0e+8, 1.0e+8]},
+     unit: "kg, N/m", tag: c,
+     name_fa: "ساختمان دوطبقه آموزشی: جرم هر طبقه و سختی هر طبقه (مدل برشی)",
+     ledger: A-881, note: "round numbers so that the eigenproblem can be solved by hand"}
+  bldg3:
+    {value: {m_kg: [2.0e+5, 2.0e+5, 1.5e+5], k_N_m: [4.0e+8, 3.2e+8, 2.4e+8], storey_h_m: 4.5},
+     unit: "kg, N/m, m", tag: c,
+     name_fa: "ساختمان سه‌طبقه آموزشی: جرم و سختی طبقه‌ها و ارتفاع طبقه (مدل برشی)",
+     ledger: A-882, note: "generic shear building; not any building of the campus"}
+  damping:
+    {value: {zeta_struct: 0.05, zeta_equip: 0.03, zeta_levels: [0.02, 0.05, 0.10], zeta_rayleigh_pair_Hz: [3.0, 12.0]},
+     unit: "-, Hz", tag: c,
+     name_fa: "نسبت میرایی سازه، تجهیز، سه سطح برای مقایسه طیف‌ها و دو بسامد مرجع برای میرایی رایلی",
+     ledger: A-883, note: "the damping ratios are choices of the lesson; no standard value was read"}
+  soil:
+    {value: {rho_kg_m3: 2000.0, vs_cases_m_s: [200.0, 400.0, 800.0], nu: 0.35, radius_m: 10.0,
+             depth_m: 10.0, m_struct_kg: 5.0e+6, h_eff_m: 12.0, T_fixed_s: 0.25},
+     unit: "kg/m3, m/s, m, kg, s", tag: c,
+     name_fa: "خاک و پی آموزشی: چگالی، سه سرعت موج برشی، ضریب پواسون، شعاع پی، عمق ستون خاک، جرم و ارتفاع سازه هم‌ارز و تناوب پایه گیردار",
+     ledger: A-884, note: "concept level; a column-of-soil model, not an impedance function"}
+  loads:
+    {value: {D_mean_kN: 100.0, D_cov: 0.08, L_mean_kN: 60.0, L_sd_kN: 18.0, W_mean_kN: 30.0, W_sd_kN: 12.0,
+             R_cov: 0.10, beta_target: 3.0, nominal_k: 1.645, n_mc: 2000000, seed: 4501},
+     unit: "kN, -", tag: c,
+     name_fa: "آمار بارها برای ساختن ضریب ترکیب: بار مرده، زنده و دومتغیر دوم، مقاومت و شاخص قابلیت اطمینان هدف",
+     ledger: A-885, note: "normal loads on one member; the numbers show the mechanism, they are not load statistics of any facility"}
+  combos:
+    {value: {gD: [1.4, 1.2, 1.0, 0.9], gL: [0.0, 1.6, 1.0, 0.0], gW: [0.0, 0.5, 0.0, 0.0], gE: [0.0, 0.0, 1.0, 1.0]},
+     unit: "-", tag: c,
+     name_fa: "چهار ترکیب بار آموزشی (ضرایب بار مرده، زنده، دومتغیر دوم و لرزه)",
+     ledger: A-886, note: "invented set that has the shape of a combination table; not copied from or attributed to any code"}
+  skid:
+    {value: {mass_kg: 4000.0, width_m: 1.6, depth_m: 1.0, h_cg_m: 1.0, anchor_x_m: 1.4, anchor_y_m: 0.8,
+             mu_friction: 0.4, vert_over_horiz: 0.5, floor_index: 2},
+     unit: "kg, m, -", tag: c,
+     name_fa: "جعبه تجهیز عمومی روی کف: جرم، ابعاد پایه، ارتفاع مرکز جرم، فاصله مهارها، اصطکاک، نسبت شتاب قائم به افقی و طبقه‌ای که روی آن می‌نشیند",
+     ledger: A-887, note: "four anchors at the corners of a rectangle; a generic skid, not a campus item"}
+  anchors:
+    {value: {T_n_kN: 30.0, V_n_kN: 25.0, concrete_over_steel: 1.5},
+     unit: "kN, -", tag: c,
+     name_fa: "ظرفیت‌های فرضی هر مهار در کشش و برش و نسبت ظرفیت شکست بتن به ظرفیت فولاد (پایه ۱٫۵)",
+     ledger: A-888, note: "capacities of an imaginary anchor; real capacities come from the anchor's own qualification"}
+  qual:
+    {value: {seed: 4502, duration_s: 30.0, f_equip_Hz: 8.0, zeta_equip: 0.03, scale_levels: [0.5, 1.0, 1.5]},
+     unit: "-, s, Hz", tag: c,
+     name_fa: "ورودی میز لرزان مصنوعی، تجهیز آزمون با بسامد و میرایی و سه سطح مقیاس",
+     ledger: A-889, note: "a synthetic table motion; nothing about a real test programme"}
+  ductility:
+    {value: {R_values: [1.0, 2.0, 4.0, 6.0], periods_s: [0.1, 0.3, 1.0], zeta: 0.05},
+     unit: "-, s", tag: c,
+     name_fa: "نسبت کاهش مقاومت و دوره‌ها برای طیف ناکشسان آموزشی",
+     ledger: A-890, note: "elastic-perfectly-plastic oscillator; not a model of any member"}
+  categories:
+    {value: {names: [SC-A, SC-B, SC-C, SC-D], consequence: [low, moderate, high, very_high],
+             exceed_per_yr: [2.0e-3, 1.0e-3, 4.0e-4, 1.0e-4]},
+     unit: "-, 1/a", tag: c,
+     name_fa: "چهار رده لرزه‌ای آموزشی با پیامد و بسامد فراگذشت فرضی",
+     ledger: A-891, note: "invented categories; they are NOT the categories of ASCE 43 or any other document"}
+  hclpf:
+    {value: {Am_g: 1.90, beta_cases: [[0.25, 0.30], [0.25, 0.45], [0.35, 0.30]], target_fraction: 0.1,
+             n_draws: 20000, seed: 77},
+     unit: "g, -", tag: c,
+     name_fa: "ظرفیت میانه فرضی ۱٫۹ g، سه جفت پراکندگی تصادفی و معرفتی، هدف یک‌دهمِ بسامد طراحی و شمار نمونه‌های شبیه‌سازی HCLPF",
+     ledger: A-894, note: "an imaginary component; the dispersions are choices of the lesson, not read from any fragility study"}
+  floor:
+    {value: {f_equip_Hz: [2.0, 3.0, 4.0, 5.0, 6.0, 8.0, 10.0, 15.0, 20.0, 30.0], broaden_frac: 0.15},
+     unit: "Hz, -", tag: c,
+     name_fa: "بسامدهای تجهیز برای طیف طبقه و پهن‌سازی ±۱۵ درصد برای نااطمینانی سختی",
+     ledger: A-892, note: "frequency grid and the broadening fraction are choices of the lesson"}
+  close_modes:
+    {value: {m_kg: [1.0e+5, 5.0e+4], k_N_m: [1.0e+8, 5.3e+7], kc_N_m: 1.0e+6},
+     unit: "kg, N/m", tag: c,
+     name_fa: "دو جرم ضعیف‌جفت‌شده با بسامدهای نزدیک برای نشان دادن اثر مدهای نزدیک در قاعده ترکیب",
+     ledger: A-893, note: "tuned by the lesson so that the two frequencies differ by about 4 percent"}
+  we_item:
+    {value: {mass_kg: 8.0e+3, k_N_m: 8.0e+6},
+     unit: "kg, N/m", tag: c,
+     name_fa: "جرم و سختی تجهیز یک‌درجه‌آزادی در مثال حل‌شده ۴۵-۱",
+     ledger: A-895, note: "round values giving a frequency near 5 Hz; a generic item, not a campus item"}
+  we_soil_cases:
+    {value: {vs_m_s: [300.0, 400.0, 600.0]},
+     unit: "m/s", tag: c,
+     name_fa: "سه سرعت موج برشی خاک در مثال حل‌شده ۴۵-۶ (جدا از سه مقدار درس برهم‌کنش خاک و سازه)",
+     ledger: A-896, note: "choices of the example; the lesson uses 200, 400 and 800 m/s (A-884)"}
+  puzzle:
+    {value: {f_box_Hz: 4.0, zeta_box: 0.03, zeta_high: 0.10, f_stiff_Hz: 30.0, h_low_m: 0.5, n_records: 400, seed0: 5000, freq_scales: [0.85, 0.9, 1.0, 1.1, 1.15]},
+     unit: "Hz, -, m", tag: c,
+     name_fa: "معمای دو جعبه: بسامد و میرایی جعبه، میرایی بالاتر، جعبه سفت، مرکز جرم پایین و شمار رکوردهای تصادفی",
+     ledger: A-897, note: "the box is the skid of A-887 with an own frequency chosen by the lesson; ground scaled to seismic.pga_475_a of Chapter 42; vertical motion left out"}
+  published_frame:
+    {value: {m_kg: [1500.0, 3000.0, 3000.0, 4500.0], k_kN_m: [800.0, 1600.0, 2400.0, 3200.0], sa_m_s2: [4.13122, 3.21070, 2.36550],
+             w2: [117.8, 586.5, 1125.0], T_s: [0.5789, 0.2595, 0.1873], V_N: [39080.0, 5605.04, 1459.87], V_srss_N: 39510.0, V_abs_N: 46140.0},
+     unit: "kg, kN/m, m/s2, N", tag: b,
+     name_fa: "قاب چهارطبقه چاپ‌شده: جرم‌ها و سختی‌ها (از بام به پایین)، شتاب طیفی سه مد و نتیجه‌های چاپ‌شده",
+     source: "M. Austin, ALADDIN example: response spectrum analysis of a four-storey shear structure, University of Maryland, 1996 (web page opened 2026-12-24)",
+     ledger: A-898, note: "the storey stiffnesses are read off the printed stiffness matrix 800[[1,-1,0,0],[-1,3,-2,0],[0,-2,5,-3],[0,0,-3,7]] kN/m"}
+  published_elcentro:
+    {value: {sdof_T_s: 1.0, sdof_zeta: 0.02, sdof_u_m: 0.15163, m_kg: [5000.0, 2500.0], k_N_m: [394784.0, 197392.0], zeta: 0.02,
+             u_top_m: 0.202, V_kN: 40.72, u_srss_m: 0.2052, V_srss_kN: 41.08},
+     unit: "s, m, kN, kg, N/m", tag: b,
+     name_fa: "پاسخ‌های چاپ‌شده به رکورد ال‌سنترو ۱۹۴۰: یک نوسان‌گر و یک ساختمان دوطبقه",
+     source: "R. S. Jangid, Introduction to Earthquake Engineering, NPTEL (IIT Bombay), Examples 3.5, 3.6 and 4.4 (opened 2026-12-24); record file: vibrationdata.com elcentro.dat (opened 2026-12-24)",
+     ledger: A-899, note: "peak of the record file 0.31882 g; the file itself is not copied into the book"}

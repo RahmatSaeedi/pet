@@ -1,0 +1,28 @@
+Mo-99 half-life .................. 65.92 h
+Mo-98 atom fraction .............. 0.2429
+
+position trap: 1 g natural Mo, 7 d
+  capture rate per Mo-98 atom .... 6.6953e-11 1/s
+  rate / lambda(Mo-99) ........... 2.292e-05
+  Mo-99 activity at EOB .......... 84.63 GBq
+  specific activity .............. 0.08463 GBq/mg
+  SA / SA carrier-free ........... 4.759e-06
+
+position core: 1 g natural Mo, 7 d
+  capture rate per Mo-98 atom .... 4.3078e-11 1/s
+  rate / lambda(Mo-99) ........... 1.475e-05
+  Mo-99 activity at EOB .......... 54.45 GBq
+  specific activity .............. 0.05445 GBq/mg
+  SA / SA carrier-free ........... 3.062e-06
+
+Trap, 1 g Mo: activity at EOB against irradiation time
+T d    S(T)  A GBq
+---  ------  -----
+1    0.2230  22.77
+3    0.5309   54.2
+7    0.8291  84.63
+14   0.9708  99.09
+28   0.9991    102
+
+kept in 24 h to delivery ......... 0.7770
+Mo mass for 100 GBq delivered (7 d) .. 1.52 g

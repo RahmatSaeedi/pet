@@ -1,0 +1,25 @@
+D1 uptake room, 1 m, unshielded .. 13.436 mSv/a
+mu concrete 511 keV, no coherent (Ch 33, pairs with B) .. 0.2022 1/cm
+mu concrete 511 keV, total (Ch 34, narrow beam only) .. 0.2031 1/cm
+
+t cm   mu t     tau  r_ctrl m  r_sup m  r_pub m
+----  -----  ------  --------  -------  -------
+0     0.000  1.0000      1.50     3.67     6.69
+10    2.022  0.5588         -     2.74     5.00
+20    4.043  0.1709         -     1.52     2.77
+30    6.065  0.0413         -        -        -
+(-: the dose is below the threshold everywhere beyond the outer face at 1.5 m)
+
+tau(20 cm) / tau(0) .............. 0.1709
+r(20 cm)/r(0) controlled ......... 0.4134
+sqrt(tau(20 cm)) ................. 0.4134
+
+looseness: point buildup (here) against the slab Monte Carlo of Chapter 34
+supervised radius behind 20 cm with the slab value .. 1.11 m
+20 cm: uncollided part / buildup .. 0.0175 / 9.75
+ln 2 / mu, narrow beam ........... 3.43 cm
+t cm  tau point  tau slab MC  ratio  sqrt ratio
+----  ---------  -----------  -----  ----------
+10       0.5588       0.3814   1.47        1.21
+20       0.1709       0.0923   1.85        1.36
+30       0.0413       0.0194   2.12        1.46

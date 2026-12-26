@@ -1,0 +1,15 @@
+% Chapter 73: what has to be written down before the opening (written by companion/ch73/figdata.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{st/.style={blk, minimum width=33mm, text width=31mm, minimum height=13mm, font=\footnotesize, inner sep=1mm}}
+  \draw[flow, line width=1.1pt] (13.2,0) -- (-1.2,0);
+  \foreach \x/\t in {11.2/امروز: روی کاغذ, 5.8/روز گشایش, 0.8/یک سال بعد} {\fill[cInk] (\x,0) circle (0.9mm); \node[text=cInk, anchor=south, font=\small] at (\x,0.15) {\t};}
+  \node[st, draw=c1, fill=c1!9] at (11.2,-1.4) {پرسش، پایه، منطقه مقایسه و قاعده تصمیم};
+  \node[st, draw=c3, fill=c3!10] at (7.75,-3.0) {ثبت برای هر ارجاع، از پیش از گشایش};
+  \node[st, draw=c4, fill=c4!8] at (3.4,-1.4) {ادامه همان ثبت با همان تعریف‌ها};
+  \node[st, draw=c2, fill=c2!9] at (0.3,-3.0) {حساب، با همان قاعده};
+  \draw[boundary] (5.8,-0.2) -- (5.8,-3.9);
+  \node[note, anchor=north] at (5.8,-4.0) {آنچه پیش از روز گشایش ثبت نشده باشد، بعداً به دست نمی‌آید};
+\end{tikzpicture}}
+\end{document}

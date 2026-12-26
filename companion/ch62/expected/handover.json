@@ -1,0 +1,234 @@
+{
+ "chain.length_days": {
+  "value": 422.0,
+  "unit": "d",
+  "note": "forward-backward pass over the 18 activities of A-1220 (c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "chain.float_days.foundation": {
+  "value": 227.0,
+  "unit": "d",
+  "note": "total float of the site foundation: latest start minus earliest start on the A-1220 network (c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "chain.float_days.second_package": {
+  "value": 10.0,
+  "unit": "d",
+  "note": "float of the second package's receipt, shared by its four activities b_design to b_receive (A-1220, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "chain.days_recoverable_by_cutting_manufacture": {
+  "value": 10.0,
+  "unit": "d",
+  "note": "project length 422 d minus the length after cutting manufacture by 40 d (412 d): capped by the second package's float (A-1220, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "chain.mean_length_days_random_durations": {
+  "value": 452.90707187694704,
+  "unit": "d",
+  "note": "Monte Carlo mean, n = 20000, se 0.29 d, durations lognormal with log-sd 0.25 about the planned values (A-1220, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.p_all_in_by_due_date_independent": {
+  "value": 0.7288919036587308,
+  "unit": "fraction",
+  "note": "product of 6 lognormal distribution functions at T = 260 d (A-1222, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.p_all_in_by_due_date_shared_cause": {
+  "value": 0.6640062833451502,
+  "unit": "fraction",
+  "note": "mixture: shock probability 0.15, 45 d added to every item, T = 260 d (A-1222 c, A-1223 c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.p_product_of_marginals_shared_cause": {
+  "value": 0.6480806607158722,
+  "unit": "fraction",
+  "note": "product of the marginal probabilities that ignores the shared cause; BELOW the joint value (A-1222 c, A-1223 c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.p_two_or_more_late_shared_cause": {
+  "value": 0.05780010204356267,
+  "unit": "fraction",
+  "note": "from the late-count distribution under the shared shock, T = 260 d (A-1222 c, A-1223 c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.date_for_90_percent_independent": {
+  "value": 296.5301074942742,
+  "unit": "d",
+  "note": "date by which the whole package is in with probability 0.90, independent items, by bisection (A-1222, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "contract.best_contractor_share": {
+  "value": 0.6896551724137931,
+  "unit": "fraction",
+  "note": "1/(1 + k rho sigma^2) with k 0.2, rho 0.01, sigma 15.0 (A-1224, c); a property of a teaching model, not a contract term",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "contract.owner_cost_at_best_share": {
+  "value": 98.27586206896551,
+  "unit": "cu",
+  "note": "owner's expected payment at that share, C0 = 100 cu (A-1224, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "design.expected_undetected_errors_as_assigned": {
+  "value": 0.5184000000000001,
+  "unit": "count",
+  "note": "2 requirements with no owner and 3 with several; error probability 0.1, detection 0.6 per reviewer (A-1225, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "vendor_data.total_expected_cost": {
+  "value": 3.9281359262990634,
+  "unit": "cu",
+  "note": "sum over 10 documents of expected days late times cost per day (A-1226, c), normal delivery day",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "vendor_data.top_document_share": {
+  "value": 0.468420451997572,
+  "unit": "fraction",
+  "note": "share of the expected cost carried by the single worst document (A-1226, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "long_lead.break_even_change_probability.item_B": {
+  "value": 0.21369863013698626,
+  "unit": "fraction",
+  "note": "(gain - carry)/R for item_B: float at day-0 order 30 d, gain 7.20 cu, price 40 cu, R 30 cu (A-1221 c, A-1220 c); for this item ALONE: with the other items of the package also late, ordering it early gains nothing",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "bids.ratio_rule_gap_points": {
+  "value": 0.24780880484246381,
+  "unit": "points",
+  "note": "first minus second (Q and S) under the price-ratio rule, weights [0.4, 0.3, 0.2, 0.1] (A-1227, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "bids.price_weight_at_tie": {
+  "value": 0.38125576166509884,
+  "unit": "fraction",
+  "note": "price weight at which the top two tie, the others rescaled; base 0.4 (A-1227, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "bids.tco_tie_discount_rate": {
+  "value": 0.09814596959358823,
+  "unit": "1/a",
+  "note": "rate at which bids S and Q have equal total cost of ownership over 20 a; REAL rate; the years of operation begin at the opening, 302 d after the contract (A-1220, A-1227, A-1228, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "make_buy.break_even_quantity": {
+  "value": 16.880000000000003,
+  "unit": "units",
+  "note": "(F_make + penalty - F_buy)/(v_buy - v_make), penalty 7.20 cu (A-1229, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "make_buy.p_make_cheaper": {
+  "value": 0.24747859015931617,
+  "unit": "fraction",
+  "note": "P(Q > Q*) with Q lognormal, median 12, log-sd 0.5 (A-1229, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "qualification.p_unsuitable_given_pass": {
+  "value": 0.07692307692307693,
+  "unit": "fraction",
+  "note": "Bayes: prior 0.2, rejects an unsuitable supplier with 0.7, a suitable with 0.1 (A-1230, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "qualification.audit_break_even_cost": {
+  "value": 6.639999999999999,
+  "unit": "cu",
+  "note": "pi s F - (pi s + (1-pi) f) G with F 60 cu, G 8 cu (A-1230, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "lot.designed_plan_sample_size": {
+  "value": 65.0,
+  "unit": "count",
+  "note": "smallest n over c = 0, 1, 2, ...: alpha <= 0.05 at p1 = 0.02, beta <= 0.1 at p2 = 0.1 (A-1231, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "lot.designed_plan_acceptance_number": {
+  "value": 3.0,
+  "unit": "count",
+  "note": "the c belonging to that n (A-1231, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "lot.zero_defect_bound_45": {
+  "value": 0.06440428880775739,
+  "unit": "fraction",
+  "note": "1 - alpha^(1/n) at n = 45, alpha = 0.05; the Chapter 58 relation (A-1231, c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "interfaces.pairs_without_grouping": {
+  "value": 276.0,
+  "unit": "count",
+  "note": "N(N-1)/2 for the 24-package case of A-1232 (c)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "interfaces.pairs_with_best_grouping": {
+  "value": 51.0,
+  "unit": "count",
+  "note": "6 groups of 4, one lead each: 6 x 6 inside + 15 between (A-1232, c); continuous optimum G* = 6.604",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "spares.count_for_target": {
+  "value": 4.0,
+  "unit": "count",
+  "note": "smallest S with P(K < S) >= 0.95, K ~ Poisson(n lambda L = 1.080); n 12, lambda 0.12/a, L 0.75 a (A-1234, c; Chapter 66 basis)",
+  "tag": "m",
+  "source": "Chapter 62 teaching models (register group procure62, A-1220 ... A-1235, tag c)",
+  "retrieved": "2026-12-04"
+ }
+}

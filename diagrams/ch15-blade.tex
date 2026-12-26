@@ -1,0 +1,22 @@
+% Chapter 15: schematic (not to scale, not a drawing) of a control fuel element
+% of the benchmark core seen from above: 17 fuel plates, four aluminium guide
+% plates and the two absorber blades of the fork in the two water gaps.
+% Numbers: TECDOC-643 App. G-0.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!10] (0,0) rectangle (7.6,8.0);
+  \fill[cInkB!45] (0,0) rectangle (0.32,8.0); \fill[cInkB!45] (7.28,0) rectangle (7.6,8.0);
+  \foreach \i in {0,...,16} {\pgfmathsetmacro{\y}{1.62 + \i*0.291} \fill[c2!70] (0.32,\y) rectangle (7.28,\y+0.10);}
+  \foreach \y in {0.36,1.16,6.72,7.52} \fill[cInkB!75] (0.32,\y) rectangle (7.28,\y+0.09);
+  \fill[c5] (0.55,0.68) rectangle (7.05,0.94); \fill[c5] (0.55,6.99) rectangle (7.05,7.25);
+  \draw[cInk, line width=0.8pt] (0,0) rectangle (7.6,8.0);
+  \draw[flowinfo] (8.5,7.12) -- (7.1,7.12); \node[anchor=west] at (8.5,7.12) {پره جاذب};
+  \draw[flowinfo] (8.5,4.0) -- (7.1,4.0); \node[anchor=west] at (8.5,4.0) {$17$ صفحه سوخت};
+  \draw[flowinfo] (8.5,0.81) -- (7.1,0.81); \node[anchor=west] at (8.5,0.81) {پره جاذب};
+  \draw[flowinfo] (-0.9,6.76) -- (0.5,6.76); \node[anchor=east] at (-0.9,6.76) {صفحه راهنما};
+  \draw[flowinfo] (-0.9,4.0) -- (0.15,4.0); \node[anchor=east] at (-0.9,4.0) {صفحه کناری};
+  \draw[flowinfo] (-0.9,1.03) -- (0.5,1.03); \node[anchor=east] at (-0.9,1.03) {شکاف آب};
+  \draw[dimline] (0.55,-0.4) -- (7.05,-0.4) node[midway, below] {پهنای پره: $66\ \mathrm{mm}$، ضخامت: $3.18\ \mathrm{mm}$};
+\end{tikzpicture}}
+\end{document}

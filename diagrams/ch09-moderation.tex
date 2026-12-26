@@ -1,0 +1,23 @@
+% Chapter 9: the cell with more or less water: p up, f down, and k_inf over its
+% own maximum, from the four factors (curve, data/ch09-moderation.csv, maximum
+% 1.7327 at 3.5) and from the Monte Carlo (points, data/ch09-mc-water.csv,
+% maximum of the fitted parabola 1.6570 at 4.7); we4_moderation.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=16, ymin=0.74, ymax=1.03, height=74mm,
+      xlabel={حجم آب به حجم مغز، $V_W/V_F$}, ylabel={$p$، $f$، و $k_\infty$ نسبت به بیشینه آن},
+      xtick={0,2,4,6,8,10,12,14,16}, ytick={0.75,0.8,0.85,0.9,0.95,1.0}]
+    \draw[sLimit] (axis cs:4.776,0.74) -- (axis cs:4.776,1.03);
+    \addplot[s1] table[x=ratio, y=p, col sep=comma, restrict x to domain=0:16] {data/ch09-moderation.csv};
+    \addplot[s2] table[x=ratio, y=f, col sep=comma, restrict x to domain=0:16] {data/ch09-moderation.csv};
+    \addplot[sInk, line width=1.8pt] table[x=ratio, y expr=\thisrow{k}/1.73269, col sep=comma, restrict x to domain=0:16] {data/ch09-moderation.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c5] table[x=ratio, y expr=\thisrow{k}/1.65704, col sep=comma] {data/ch09-mc-water.csv};
+    \node[note, anchor=south west, text=cInk] at (axis cs:4.9,0.745) {محک};
+    \node[note, anchor=south, text=cInk] at (axis cs:13.8,0.972) {گریز از تشدید، $p$};
+    \node[note, anchor=north, text=cInk] at (axis cs:11.0,0.80) {بهره‌گیری حرارتی، $f$};
+    \node[note, anchor=north east, text=cInk] at (axis cs:11.4,0.928) {$k_\infty$، چهار عامل};
+    \node[note, anchor=west, text=c5] at (axis cs:8.5,0.995) {$k_\infty$، مونت‌کارلو};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

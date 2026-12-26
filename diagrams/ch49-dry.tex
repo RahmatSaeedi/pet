@@ -1,0 +1,11 @@
+% Chapter 49: cold water of the dry cooler and the wet tower
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=10, xmax=36, ymin=18, ymax=44, xlabel={دمای خشک هوا (درجه)؛ دمای تر $10$ کلوین کمتر}, ylabel={دمای آب سرد (درجه)}]
+    \addplot[s2, domain=10:34] {x+10}; \addplot[s1] coordinates {(20,23.38) (24,25.45) (28,27.66) (30,28.81) (32,30) (34,31.23) (36,32.50)};
+    \draw[s5] (axis cs:10,38) -- (axis cs:36,38); \node[note, text=cInk, anchor=south west] at (axis cs:10.3,38.1) {آب خنک مدار اول، $38$ درجه}; \node[note, text=cInk, anchor=east] at (axis cs:22.5,34) {خنک‌کن خشک}; \node[note, text=cInk, anchor=north west] at (axis cs:28.3,27) {برج تر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

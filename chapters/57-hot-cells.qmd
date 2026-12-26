@@ -1,0 +1,74 @@
+# سلول‌های داغ و تأسیسات پردازش ایزوتوپ {#sec-ch57}
+
+<!--
+  Chapter 57 (v5, readability standard). Companion: companion/ch57/. Log: outline/plans/ch57-rewrite.md.
+  Ids (ledger only, never in reader text): A-1120...A-1139, A-1600, A-1601 (register group cell57), U-560...U-569.
+  Scope: physics and arithmetic of one teaching cell; no separation chemistry, procedure, limit, set point, security detail
+  or statement that anything is enough. ISO 10648-2 named, NOT opened.
+-->
+
+{{< include /chapters/57/_57-a-goals.qmd >}}
+
+## نظریه {#sec-ch57-theory}
+
+{{< include /chapters/57/_57-b-map.qmd >}}
+
+{{< include /chapters/57/_57-c-roles.qmd >}}
+
+{{< include /chapters/57/_57-c-kinds.qmd >}}
+
+{{< include /chapters/57/_57-c-line.qmd >}}
+
+{{< include /chapters/57/_57-d-wall.qmd >}}
+
+{{< include /chapters/57/_57-d-box.qmd >}}
+
+{{< include /chapters/57/_57-d-pen.qmd >}}
+
+{{< include /chapters/57/_57-e-window.qmd >}}
+
+{{< include /chapters/57/_57-e-brown.qmd >}}
+
+{{< include /chapters/57/_57-e-manip.qmd >}}
+
+{{< include /chapters/57/_57-e-glove.qmd >}}
+
+{{< include /chapters/57/_57-f-leak.qmd >}}
+
+{{< include /chapters/57/_57-f-exhaust.qmd >}}
+
+{{< include /chapters/57/_57-f-filter.qmd >}}
+
+{{< include /chapters/57/_57-g-dpte.qmd >}}
+
+{{< include /chapters/57/_57-g-svc.qmd >}}
+
+{{< include /chapters/57/_57-h-access.qmd >}}
+
+{{< include /chapters/57/_57-h-avail.qmd >}}
+
+{{< include /chapters/57/_57-i-cap.qmd >}}
+
+{{< include /chapters/57/_57-i-queue.qmd >}}
+
+{{< include /chapters/57/_57-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch57-examples}
+
+{{< include /chapters/57/_57-m-examples.qmd >}}
+
+{{< include /chapters/57/_57-u-homayoun.qmd >}}
+
+{{< include /chapters/57/_57-w-pitfalls.qmd >}}
+
+{{< include /chapters/57/_57-w2-summary.qmd >}}
+
+{{< include /chapters/57/_57-x-exercises.qmd >}}
+
+{{< include /chapters/57/_57-v1-data.qmd >}}
+
+{{< include /chapters/57/_57-v-tools.qmd >}}
+
+{{< include /chapters/57/_57-y-references.qmd >}}
+
+{{< include /chapters/57/_57-z-scope.qmd >}}

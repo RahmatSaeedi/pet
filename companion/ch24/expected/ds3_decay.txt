@@ -1,0 +1,127 @@
+DS-III tasks 4-5: decay heat, coastdown, natural circulation,
+gamma heating of targets
+
+(a) Decay power after the Ch 14 cycle (Ch 22 summation, 10 MW)
+after shutdown     P/P0     kW
+--------------  -------  -----
+1 s             0.05581  558.1
+10 s            0.04319  431.9
+1 min           0.03133  313.3
+1 h             0.01110  111.0
+1 d             0.00321   32.1
+1 week          0.00141   14.1
+hand check at 1 h: 0.01110 x 10 MW .. 111.0 kW
+
+(b) Way-Wigner against the summation: percentage bases (D-915)
+Ch 22 history 40.14 FPD; WW/sum read from Ch 22
+t      WW/sum  WW vs sum, base sum %  sum vs WW, base WW %
+-----  ------  ---------------------  --------------------
+10 s    0.838                  -16.2                 +19.3
+100 s   0.770                  -23.0                 +29.9
+1 h     0.814                  -18.6                 +22.9
+1 d     1.047                   +4.7                  -4.5
+10 d    0.954                   -4.6                  +4.8
+Ch 23 history 30 d (Ch 22 l_ch23_a): total power and its gamma
+part, each with both bases
+t        sum/WW  WW<sum %  sum>WW %  g sum/WW  WW<sum %  sum>WW %
+-------  ------  --------  --------  --------  --------  --------
+10 s      1.194     -16.3     +19.4     1.282     -22.0     +28.2
+60 s      1.288     -22.4     +28.8     1.440     -30.6     +44.0
+600 s     1.346     -25.7     +34.6     1.536     -34.9     +53.6
+3600 s    1.233     -18.9     +23.3     1.421     -29.6     +42.1
+86400 s   0.950      +5.3      -5.0     1.142     -12.4     +14.2
+columns 3-4: total delayed power; 6-7: delayed gamma part
+sum at 1 h: 30 d history ......... 0.01091
+sum at 1 h: 40.14 d history ...... 0.01110
+30 d below 40.14 d, base 40.14 d .. -1.71 %
+
+(c) First minutes after a scram (Ch 22, -10 dollars)
+fission power falls below decay at .. 2.41 s
+fission energy in 600 s .......... 12.65 MJ
+decay energy in 600 s ............ 145.15 MJ
+decay share of the first 600 s ... 92.0 %
+
+(d) Loss-of-flow teaching reference (Ch 22; not a limit)
+initial power of THIS transient (not 10 MW) .. 12.0 MW
+trip at pump flow fraction 0.85 .. 4.063 s
+first fuel maximum ............... 61.19 C
+  at ............................. 4.26 s
+core flow passes zero ............ 85.9 s
+second fuel maximum .............. 62.79 C
+  at ............................. 89.7 s
+outlet maximum 2 Tc - Tin ........ 73.05 C
+most negative core flow .......... -3.539 kg/s
+second maximum above first, K .... 1.60 K
+friction loss, 551-channel bundle (Ch 22) .. 21.30 kPa
+friction loss, inner channel (Ch 20) .. 17.73 kPa
+bundle above inner channel, base inner .. +20.1 %
+Benchmark LOF at 12 MW (Ch 22 we7_lof) against ANL, in kelvin
+tau   fuel C   ANL  diff K  outlet C   ANL  diff K
+----  ------  ----  ------  --------  ----  ------
+1 s    100.9  90.3   +10.6      49.6  60.3   -10.7
+25 s   101.5  86.8   +14.7      49.9  58.8    -8.9
+
+(e) Natural circulation after the cycle (Ch 22 core model)
+after shutdown   P kW  W kg/s  rise K  Tw hot C
+--------------  -----  ------  ------  --------
+1 min           313.3   3.200   23.43      92.7
+10 min          191.1   2.483   18.42      78.3
+1 h             111.0   1.875   14.17      67.3
+1 d              32.1   0.992    7.74      52.6
+hand check 1 h: P/(W cp) ......... 14.17 K
+pool heat-up rate at 1 h (adiabatic) .. 0.495 K/h
+pool decay power at 1 h (Ch 22 l_pool) .. 114.2 kW
+pool water heat capacity M cp .... 830.0 MJ/K
+U-239 + Np-239 share of P0 at 1 h .. 0.00030
+  as power at 10 MW .............. 3.0 kW
+pool power minus core fission-product power .. 3.2 kW
+
+(f) Gamma heating of targets, trap centre midplane (Ch 23)
+target  gamma W/g  neutron    local  total W/g
+------  ---------  -------  -------  ---------
+TeO2        3.631   0.0619   0.0058      3.698
+MoO3        3.533   0.0998   0.3997      4.033
+Lu2O3       8.482   0.0370  13.0608     21.580
+Cu          3.325   0.0787   1.0163      4.420
+water: trap / core centre ........ 0.8134
+photon share of deposited energy .. 0.0822
+TeO2 capsule: target centre, He fill .. 163.84 C
+TeO2 capsule: u_T of the centre .. 42.30 K
+target mass ...................... 20.0 g
+target c_p (Dulong-Petit) ........ 0.469 J/(g K)
+Al wall mass ..................... 4.76 g
+heat capacity C of target + wall .. 13.64 J/K
+power P of target + wall ......... 87.85 W
+adiabatic rate q/c_p ............. 7.885 K/s
+property temperature used for screening (Ch 23) .. 733.0 C
+  its distance from the computed centre .. 569.2 K
+  screening indicator z = distance / u_T .. 13.5
+Lu2O3 target centre, He fill ..... 50.2 C
+capsule time constant ............ 11.14 s
+no cooling: centre reaches 733 C at .. 78.8 s
+  hand: (733 - mean)/rate, mean 111.7 C .. 78.8 s
+  wrong start: (733 - centre)/rate .. 72.2 s
+hand: 20.0 g x 3.698 + 4.76 g x 2.919 .. 87.85 W
+only the water gone, wall in contact: centre at 733 C after .. 97.7 s
+  hand: (733 - capacity-weighted mean)/(P/C) .. 99.7 s
+  that mean at the start ......... 90.7 C
+  P/C ............................ 6.44 K/s
+  the wall at that moment ........ 711 C
+target alone, heating 25 % higher, same start .. 63.0 s
+rise of the centre above the water .. 123.8 K
+  its uncertainty, base that rise .. 34 %
+
+(g) All decay heat, and the wall of our hot channel (Ch 22 method)
+after shutdown  fission products kW  all kW
+--------------  -------------------  ------
+1 min                         313.3   318.9
+1 h                           111.0   114.2
+1 d                            32.1    34.0
+1 h: rise of the mean channel .... 14.17 K
+1 h: film drop of the mean channel .. 2.17 K
+factors of our core: water, film .. 2.28
+  (film) ......................... 3.30
+1 h: hot wall, benchmark factors .. 67.3 C
+1 h: hot wall, our core .......... 77.5 C
+Way-Wigner history (Ch 14 teaching cycle) .. 40.14 d
+pool: rate at 1 h from M cp ...... 0.495 K/h

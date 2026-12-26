@@ -1,0 +1,50 @@
+{
+ "chain.gap_shift": {
+  "value": -2.04,
+  "unit": "min",
+  "note": "change of the free gap of the one-beam day, 1.12 to -0.92 min; activity per patient times 1.1 (250 MBq is a teaching value, c), 15 places corrected",
+  "tag": "m",
+  "source": "Chapter 70: the design studios' printed numbers read by name, and a rerun of the book's programs in a separate copy",
+  "retrieved": "2026-12-25"
+ },
+ "chain.gap_relative_change": {
+  "value": -1.8214285714285714,
+  "unit": "fraction",
+  "note": "base: today's gap 1.12 min; activity per patient times 1.1 (250 MBq is a teaching value, c), 15 places corrected",
+  "tag": "m",
+  "source": "Chapter 70: the design studios' printed numbers read by name, and a rerun of the book's programs in a separate copy",
+  "retrieved": "2026-12-25"
+ },
+ "chain.last_page_numbers_changed": {
+  "value": 2.0,
+  "unit": "count",
+  "note": "of eleven, one per report section as chosen here; activity per patient times 1.1 (250 MBq is a teaching value, c), 15 places corrected",
+  "tag": "m",
+  "source": "Chapter 70: the design studios' printed numbers read by name, and a rerun of the book's programs in a separate copy",
+  "retrieved": "2026-12-25"
+ },
+ "chain.places_of_the_input": {
+  "value": 15.0,
+  "unit": "count",
+  "note": "AT LEAST: nine typings of 250 MBq and two of results of it in the register files, one default inside the program of Chapter 35, found because the staff dose did not move, and three typed results in the studio programs of Chapters 31 and 61, found by a line-by-line comparison; they move no number of the last page",
+  "tag": "m",
+  "source": "Chapter 70: the design studios' printed numbers read by name, and a rerun of the book's programs in a separate copy",
+  "retrieved": "2026-12-25"
+ },
+ "chain.gap_elasticity": {
+  "value": -17.90436047121642,
+  "unit": "-",
+  "note": "first order, at A/A_sat = 0.1125, window 20 min, gap 1.12 min; Chapter 29 yield",
+  "tag": "m",
+  "source": "Chapter 70: the design studios' printed numbers read by name, and a rerun of the book's programs in a separate copy",
+  "retrieved": "2026-12-25"
+ },
+ "review.pairs_joined_by_a_read": {
+  "value": 27.0,
+  "unit": "count",
+  "note": "of 55 pairs of report sections; a studio opened an output or a helper program of the other Part, so an upper estimate",
+  "tag": "m",
+  "source": "Chapter 70: the design studios' printed numbers read by name, and a rerun of the book's programs in a separate copy",
+  "retrieved": "2026-12-25"
+ }
+}

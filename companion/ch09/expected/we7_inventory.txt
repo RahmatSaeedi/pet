@@ -1,0 +1,19 @@
+quantity                         HEU EOL  LEU EOL
+-------------------------------  -------  -------
+sum of all rows                  1.00000  1.00000
+leakage complement P_NL          0.91087  0.91510
+absorbed in fuel nuclides        0.49788  0.55723
+  of which U-238                 0.00273  0.05457
+  of which Pu isotopes           0.00232  0.04488
+absorbed in Xe, Sm, lumped FP    0.05041  0.05064
+absorbed in Al                   0.03737  0.02325
+H2O in fuel elements             0.08115  0.05460
+H2O outside (trap, reflector)    0.24336  0.22879
+graphite                         0.00070  0.00059
+fuel share of absorptions        0.54660  0.60893
+eta of the fuel (nu F / A_fuel)  2.01767  1.80295
+k = sum nu F                     1.00455  1.00466
+ANL k_eff (Table 10)             1.00038  1.00142
+
+HEU: k - k_ANL ................... +0.00417
+LEU: k - k_ANL ................... +0.00324

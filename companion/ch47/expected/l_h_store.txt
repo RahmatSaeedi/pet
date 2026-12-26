@@ -1,0 +1,19 @@
+peak inflow Qp (rational, apron, 10 min) .. 26.170 L/s
+base time tb ..................... 40.0 min
+inflow volume 0.5 Qp tb .......... 31.4039 m3
+
+constant release Qo: storage = 0.5 tb (Qp - Qo)^2 / Qp
+  Qo L/s   closed form m3   numeric (dt = 1 s)   fraction of inflow volume
+     0.0         31.4039            31.4039         1.0000
+     5.0         20.5503            20.5503         0.6544
+    10.0         11.9893            11.9893         0.3818
+    15.0          5.7211             5.7211         0.1822
+    20.0          1.7456             1.7456         0.0556
+    26.2          0.0000             0.0000         0.0000
+
+tank of 40 m2 plan with a 60 mm orifice at the floor (Cd = 0.60)
+peak depth, dt = 1 s ............. 0.57820 m
+peak depth, dt = 0.25 s .......... 0.57815 m
+peak outflow ..................... 5.7139 L/s
+peak stored volume ............... 23.1279 m3
+peak attenuation 1 - Qomax/Qp .... 0.7817

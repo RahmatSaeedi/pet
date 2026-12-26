@@ -1,0 +1,22 @@
+WE 28-1: frequency and radius vs energy (proton, B = 1.2 T)
+T MeV    gamma  f MHz fixed B  r fixed B m  r isochr. m
+-----  -------  -------------  -----------  -----------
+2      1.00213         18.255       0.1704       0.1700
+9      1.00959         18.120       0.3621       0.3587
+18     1.01918         17.950       0.5133       0.5037
+f(18)/f(2) in a fixed field ...... 0.98327
+B needed at 18 MeV for f(0) ...... 1.2230 T
+f(18)/f0 in a fixed field (f0 = f at T -> 0) .. 0.98118
+
+Step 3 by hand, T = 18 MeV (proton)
+T + 2 m_p c2 ..................... 1894.544 MeV
+pc = sqrt(T (T + 2 m_p c2)) ...... 184.67 MeV
+beta ............................. 0.1931
+
+Proton and H-minus are different masses (m_H- c2 = 939.294 MeV)
+R0 = c/omega0, proton ............ 2.6081 m
+R0 = c/omega0, H-minus ........... 2.6110 m
+r(18) = beta R0, proton .......... 0.5037 m
+r(18) = beta R0, H-minus ......... 0.5039 m
+f_rev, H-minus (isochronous, any energy) .. 18.274 MHz
+RF frequency, h = 4 .............. 73.10 MHz

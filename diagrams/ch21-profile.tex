@@ -1,0 +1,22 @@
+% Chapter 21: temperatures along the HRR hot channel at 10 MW (benchmark spec
+% factors, Ch 20 velocity and pressure); dashed: wall of the water-trap core
+% hot channel, wall and ONB (diagrams/data/ch21-profile-wt.csv). Inlet at z = 0 (top of the core).
+% Data: diagrams/data/ch21-profile.csv (companion/ch21/lessons_d.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=60, ymin=30, ymax=130,
+      xlabel={فاصله از ورودی کانال $z$ (cm)},
+      ylabel={دما ($^\circ$C)},
+      legend style={at={(0.5,-0.22)}, anchor=north}, legend columns=3]
+    \addplot[name path=onb, s5] table[x=z_cm, y=TONB, col sep=comma] {data/ch21-profile.csv};
+    \addplot[s4] table[x=z_cm, y=Tsat, col sep=comma] {data/ch21-profile.csv};
+    \addplot[name path=tw, s1] table[x=z_cm, y=Tw, col sep=comma] {data/ch21-profile.csv};
+    \addplot[s2] table[x=z_cm, y=Tb, col sep=comma] {data/ch21-profile.csv};
+    \addplot[s1, densely dashed] table[x=z_cm, y=Tw, col sep=comma] {data/ch21-profile-wt.csv};
+    \addplot[s5, densely dashed] table[x=z_cm, y=TONB, col sep=comma] {data/ch21-profile-wt.csv};
+    \addplot[fill=c5, fill opacity=0.12, draw=none] fill between[of=onb and tw];
+    \legend{دمای آغاز جوشش هسته‌ای $T_\mathrm{ONB}$, دمای اشباع $T_\mathrm{sat}$, دمای دیواره $T_w$, دمای توده آب $T_b$, {دمای دیواره، قلب ما}, {دمای آغاز جوشش، قلب ما}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

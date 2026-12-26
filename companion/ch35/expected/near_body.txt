@@ -1,0 +1,18 @@
+patient over bare point at the same distance from the body axis
+r (cm)     all      se  uncollided
+------  ------  ------  ----------
+30      0.3057  0.0009      0.1822
+40      0.3798  0.0013      0.2266
+50      0.4450  0.0007      0.2649
+70      0.5410  0.0023      0.3227
+100     0.6194  0.0028      0.3717
+150     0.6861  0.0042      0.4116
+200     0.7110  0.0028      0.4277
+Chapter 32 published value at 1 m .. 0.6211
+used at 0.5 m .................... 0.4450
+rate at 0.5 m over rate at 1 m ... 2.866
+the inverse-square law would give .. 4.0
+0.621 used at 0.5 m: too high by .. 1.396
+
+uncollided at 0.5 m, direct sum over the cylinder .. 0.2647
+uncollided at 0.5 m, Monte Carlo .. 0.2649

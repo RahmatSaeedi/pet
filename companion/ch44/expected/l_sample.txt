@@ -1,0 +1,32 @@
+k   P(found) homogeneous p=0.30   P(found) mixed p_j
+ 1      0.3000                     0.3400
+ 2      0.5100                     0.5130
+ 3      0.6570                     0.6115
+ 5      0.8319                     0.7188
+ 8      0.9424                     0.8010
+ 9      0.9596                     0.8195
+10      0.9718                     0.8352
+15      0.9953                     0.8889
+
+k for 95 % at p = 0.30 ........... 9
+same, exact real number .......... 8.399
+k for 95 % at p = 0.05 ........... 59
+mean of the mixed set ............ 0.340
+k for 95 % at homogeneous p = 0.34 .. 8
+k for 95 % of the mixed set ...... 28
+
+distinct problems found .......... 16
+Lincoln-Petersen n1 n2 / m ....... 21.600
+Chapman estimate of all problems .. 20.667
+estimated variance ............... 14.444
+standard deviation ............... 3.801
+estimated still undiscovered ..... 4.667
+
+simulation, N=21 equal p=0.55, 40000 trials, seed 44
+mean of Chapman estimates ........ 20.967
+standard error of that mean ...... 0.021
+spread of one estimate ........... 4.173
+simulation, N=21 with p_j in {0.1, 0.55, 0.95} (7 each)
+mean of Chapman estimates ........ 14.689
+standard error of that mean ...... 0.009
+bias against the true 21 ......... -6.311

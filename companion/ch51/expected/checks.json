@@ -1,0 +1,178 @@
+[
+ {
+  "name": "fan_q_retrofit",
+  "value": 1.0775952153959873,
+  "hand": 1.0775952153959873,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "literal numbers typed here, program reads the register"
+ },
+ {
+  "name": "room_recovery",
+  "value": 90.88364309005227,
+  "hand": 90.88364309005227,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "hand logarithm against program"
+ },
+ {
+  "name": "damper_approx_n2",
+  "value": 0.0032890000000000003,
+  "hand": 0.0032890000000000003,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "literal products against program"
+ },
+ {
+  "name": "damper_exact_n2",
+  "value": 0.003288133,
+  "hand": 0.003288133,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "literal products against program"
+ },
+ {
+  "name": "chain_pair_P",
+  "value": 0.00035232325031250004,
+  "hand": 0.00035232325031250004,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "literal numbers against register"
+ },
+ {
+  "name": "test_Nup",
+  "value": 566000000.0,
+  "hand": 566000000.0,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "literal numbers against register"
+ },
+ {
+  "name": "test_LD",
+  "value": 28.179098923990228,
+  "hand": 28.179098923990228,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "literal numbers against register"
+ },
+ {
+  "name": "mix_Ceq",
+  "value": 12500.0,
+  "hand": 12500.0,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "literal numbers against register"
+ },
+ {
+  "name": "net_leak_balance",
+  "value": 0.029999999999999992,
+  "hand": 0.03,
+  "rel_tol": 1e-09,
+  "ok": true,
+  "differs": "supply minus extract typed by hand; the solver never sees that sum"
+ },
+ {
+  "name": "ar_ratio_closed",
+  "value": 0.8484466411135767,
+  "hand": 0.8484474685713824,
+  "rel_tol": 1e-05,
+  "ok": true,
+  "differs": "Chapter 32 numerical integral against the closed form of the same geometry"
+ },
+ {
+  "name": "puzzle_cell_balance",
+  "value": 0.013796922735280416,
+  "hand": 0.013796922735280335,
+  "rel_tol": 0.002,
+  "ok": true,
+  "differs": "gap flows typed from the two pressures against the fan flow of the network solver"
+ },
+ {
+  "name": "puzzle_share",
+  "value": 0.6288672731643202,
+  "hand": 0.628867273164324,
+  "rel_tol": 0.005,
+  "ok": true,
+  "differs": "the same gap flows; share of the cell air that goes to the laboratory"
+ },
+ {
+  "name": "door_stop_flow",
+  "value": 0.5068693126292817,
+  "hand": 0.5068693126292817,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "literal numbers against register"
+ },
+ {
+  "name": "probe_ratio",
+  "value": 19.94888466012782,
+  "hand": 19.948863287022412,
+  "rel_tol": 0.0001,
+  "ok": true,
+  "differs": "leak and probe flow typed by hand"
+ },
+ {
+  "name": "random_10_margin_and_flow",
+  "value": 100.0,
+  "hand": 100.0,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "count over the random sets against 'always'"
+ },
+ {
+  "name": "random_25_margin_and_flow",
+  "value": 100.0,
+  "hand": 100.0,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "count over the random sets against 'always'"
+ },
+ {
+  "name": "random_50_margin_and_flow",
+  "value": 100.0,
+  "hand": 100.0,
+  "rel_tol": 1e-12,
+  "ok": true,
+  "differs": "count over the random sets against 'always'"
+ },
+ {
+  "name": "w2_fan_full_solve",
+  "value": 0.6908437951897308,
+  "hand": 0.69084,
+  "rel_tol": 0.0001,
+  "ok": true,
+  "differs": "closed-form quadratic with the fan curve scaled by s^2, against the printed l_f_drop value"
+ },
+ {
+  "name": "w2_n16_tube",
+  "value": 0.054124528696003725,
+  "hand": 0.054125,
+  "rel_tol": 0.0001,
+  "ok": true,
+  "differs": "exp(-lambda t) at 30 s against the printed l_e_n16 value"
+ },
+ {
+  "name": "w2_n16_mixed",
+  "value": 0.2553321132628202,
+  "hand": 0.25533,
+  "rel_tol": 0.0001,
+  "ok": true,
+  "differs": "1/(1+lambda tau) at 30 s against the printed l_e_n16 value"
+ },
+ {
+  "name": "w2_ratio_fan_full_over_naive_minus_1",
+  "value": -0.03475730147084066,
+  "hand": -0.034735224255973196,
+  "rel_tol": 0.002,
+  "ok": true,
+  "differs": "ratio typed from the two printed l_f_drop flows (-3.48 percent in prose) against the program's quadratic solve"
+ },
+ {
+  "name": "w2_ratio_mixed_over_tube",
+  "value": 4.717493517531038,
+  "hand": 4.717413394919169,
+  "rel_tol": 0.001,
+  "ok": true,
+  "differs": "ratio of the two printed l_e_n16 survivals at 30 s (factor 4.72 in prose) against the program's closed forms"
+ }
+]

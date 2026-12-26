@@ -1,0 +1,25 @@
+pattern    mean bu %        k       W4  trap 10 MW  max R  max RxL    at
+---------  ---------  -------  -------  ----------  -----  -------  ----
+benchmark       24.2  1.05821  -0.1447  1.6295e+14  1.286    1.876  r3c3
+reversed        25.8  1.08904  -0.1318  1.7716e+14  1.719    2.645  r3c4
+scatter         24.2  1.07665  -0.1358  1.7036e+14  1.527    2.578  r3c3
+
+substitution        model mk  ANL mk  radial  R x L
+------------------  --------  ------  ------  -----
+SFE-3 fresh (r3c4)     11.81   12.66   1.455  2.682
+SFE-1 fresh (r2c5)      2.01    2.04   1.090  1.505
+CFE-1 fresh (r3c5)      5.32    4.69   1.519  1.689
+phi2 phi2+ at SFE-3 / at SFE-1 ... 2.00
+worth ratio SFE-3 / SFE-1 (model) .. 5.88
+position weight at SFE-3 ......... 0.4359 cm
+  importance ratio gamma at SFE-3 .. 1.436
+  bracket, thermal constants, SFE-3 .. 0.0229 1/cm
+  first order, thermal constants, SFE-3 .. 0.00999
+  first order, all constants, SFE-3 .. 0.01224
+  thermal flux after / before, SFE-3 .. 0.957
+position weight at SFE-1 ......... 0.2181 cm
+  importance ratio gamma at SFE-1 .. 1.517
+  bracket, thermal constants, SFE-1 .. 0.0082 1/cm
+  first order, thermal constants, SFE-1 .. 0.00180
+  first order, all constants, SFE-1 .. 0.00190
+  thermal flux after / before, SFE-1 .. 1.058

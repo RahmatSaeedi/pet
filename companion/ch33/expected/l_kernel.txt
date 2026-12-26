@@ -1,0 +1,46 @@
+WE 33-1: F-18 10 GBq, 1 m, lead 2 cm + concrete 20 cm (511 keV)
+quantity                         value
+----------------------------  --------
+photon fluence rate cm-2 s-1  1.54e+05
+unshielded kerma mGy/h          1.3451
+mu t lead                        3.296
+mu t concrete                    4.043
+uncollided uGy/h                0.8731
+B lead at total mfp              1.929
+B concrete at total mfp         23.779
+B concrete at own mfp            9.734
+dose last-layer uGy/h            8.499
+dose low uGy/h                   1.684
+dose high uGy/h                  20.76
+
+WE 33-2: 2 m line, 1 GBq/m, unshielded: exact vs point approx.
+a m  exact uGy/h  point uGy/h   ratio
+---  -----------  -----------  ------
+0.5        595.7         1076  0.5536
+1.0        211.3          269  0.7854
+2.0        62.37        67.26  0.9273
+5.0        10.62        10.76  0.9870
+
+Disk R=20 cm on axis: exact, with shield b=2, log formula (b=0)
+h cm      b=0      b=2  log form
+----  -------  -------  --------
+10    0.40236  0.02338   0.40236
+30    0.09193  0.01030   0.09193
+100   0.00981  0.00130   0.00981
+Sphere R=10 cm water 511 keV, no shield: volume source vs point
+d cm     exact  point (self-abs. ignored)  exact/point
+----  --------  -------------------------  -----------
+30     0.20497                    0.37037       0.5534
+60    0.050265                   0.092593       0.5429
+120   0.012508                   0.023148       0.5403
+far away, closed form: y = mu R = 0.9577, f = 0.5395
+  f at y = 0.1, 1, 3, 10: 0.9288, 0.5273, 0.2364, 0.0746
+k_air(0.511 MeV) = E mu_en/rho (air) = 0.015148 MeV cm2/g
+
+Ch 23 kernel, water 1.25 MeV: mu 0.06320, mu_a 0.02965 per cm
+r cm   mu r  K23/K_mu  K_buildup/K_mu
+----  -----  --------  --------------
+4     0.253     1.144           1.214
+10    0.632     1.399           1.582
+20    1.264     1.956           2.335
+40    2.528     3.826           4.175

@@ -1,0 +1,170 @@
+{
+ "dry_bin.F18_concentration": {
+  "value": 28194.912121662896,
+  "unit": "Bq/g",
+  "note": "F-18 on arrival at the hot cell: 18.947 GBq a batch (Chapter 32 FDG batch, tag c), 5 batches a week; 0.02 of it in 67.2 kg, all counted at one moment (no decay inside the week)",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "dry_bin.F18_storage_time_d": {
+  "value": 1.1269069937405125,
+  "unit": "d",
+  "note": "half-life times log2(C/L), L = 1.0 Bq/g, an INVENTED level (tag c), not a clearance or discharge level",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "dry_bin.drums_per_year_compacted": {
+  "value": 61.76470588235294,
+  "unit": "1",
+  "note": "volume reduction 4; 14 bags of 60 L a week, 50 weeks; drums of 200 L filled to 0.85",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "dry_bin.drums_per_year_loose": {
+  "value": 247.05882352941177,
+  "unit": "1",
+  "note": "same inputs, no compaction",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "tank.hold_pulse_h": {
+  "value": 17.5006753267639,
+  "unit": "h",
+  "note": "F-18 on arrival at the hot cell: 18.947 GBq a batch (Chapter 32 FDG batch, tag c), 5 batches a week; 0.004 of it in 500 L, all arriving at the moment of closing; to 1000 Bq/L, an INVENTED level (tag c), not a clearance or discharge level; an upper bound on the hold for this activity, above the steady-inflow time by log2(lambda T_fill) half-lives",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "tank.hold_uniform_h": {
+  "value": 6.538125387073918,
+  "unit": "h",
+  "note": "same inputs, steady inflow through the week with decay meanwhile",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "generator.activity_at_disposal_GBq": {
+  "value": 0.45548429987326156,
+  "unit": "GBq",
+  "note": "Ge-68 left 18 months after a calibration of 1.85 GBq; Ga-68 stands at the same value beside it",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "generator.storage_to_placeholder_a": {
+  "value": 13.202213486559392,
+  "unit": "a",
+  "note": "to 1.0 Bq/g of the parent Ge-68, an INVENTED level (tag c), not a clearance or discharge level, averaged over 2.0 kg; Ga-68 is counted in the parent's level; not to one thousandth of the start (that is 7.4 a, Chapter 4)",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "resin.activity_at_replacement_MBq": {
+  "value": 122.05880333140111,
+  "unit": "MBq",
+  "note": "Co-60, Mn-54 and Zn-65 of one bed after 504 d at assumed pool-water concentrations (tag c); IF the reactor is built",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "resin.replacement_interval_d": {
+  "value": 503.99999999999994,
+  "unit": "d",
+  "note": "0.7 of 20 L x 1.8 eq/L over an assumed 0.05 eq/d; Chapter 50's middle load gives the interval of the next key",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "resin.replacement_interval_ch50_load_d": {
+  "value": 80.79406689722106,
+  "unit": "d",
+  "note": "Chapter 50 key resin.anion_front_time_middle_load, read by name",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "resin.volume_per_year_ch50_load_L": {
+  "value": 90.41505497294453,
+  "unit": "L/a",
+  "note": "beds a year at that interval times the bed volume",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "longlived.stock_10a_MBq": {
+  "value": 1282.7429266125464,
+  "unit": "MBq",
+  "note": "YEARLY MEAN in the store after 10 a, from a smooth inflow (single foils and generators swing around it, next keys): Ge-68, Co-57 and Co-58 of one window foil a year, Co-58 and F-18 of the bin, and the resin's Co-60, Mn-54, Zn-65; Ga-68, foil products other than Co-57 and Co-58, and spent fuel are not in it",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "longlived.stock_10a_without_reactor_MBq": {
+  "value": 1022.0011986074951,
+  "unit": "MBq",
+  "note": "the same yearly mean without the resin",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "longlived.stock_10a_without_reactor_highest_MBq": {
+  "value": 1902.8568987374028,
+  "unit": "MBq",
+  "note": "just after a foil and a generator came in together; one foil a year and one generator every 9 months, each counted singly, plus the bin's mean; without the resin; Ge-68, Co-57, Co-58 and F-18 only",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "longlived.stock_10a_without_reactor_lowest_MBq": {
+  "value": 581.3287502507309,
+  "unit": "MBq",
+  "note": "just before the next foil and the next generator; one foil a year and one generator every 9 months, each counted singly, plus the bin's mean; without the resin; Ge-68, Co-57, Co-58 and F-18 only",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "longlived.share_generators": {
+  "value": 0.5066499299178142,
+  "unit": "1",
+  "note": "Ge-68 share of longlived.stock_10a_MBq (yearly means)",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "foil.mixture_time_a": {
+  "value": 22.481441246482408,
+  "unit": "a",
+  "note": "Co-58 and Co-57 of Chapter 29's window foil after a year of beam, in 0.102 g, to 1.0 Bq/g, an INVENTED level (tag c), not a clearance or discharge level; a LOWER bound on the real time (products of iron and tungsten, Co-56 and Co-60 are missing), looseness not known",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "fuel.years_to_fill_rack": {
+  "value": 15.487867836861124,
+  "unit": "a",
+  "note": "rack of 300 (invented) over 19.37 elements a year printed by Chapter 14; IF the reactor is built",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "measurement.extra_half_lives": {
+  "value": 0.37468517865779977,
+  "unit": "1",
+  "note": "log2(1 + k u), k = 1.645, relative uncertainties 0.15 and 0.1 in quadrature",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "sensitivity.relative_spread_of_time": {
+  "value": 0.014476482730108396,
+  "unit": "1",
+  "note": "spread 0.2 of the start over ln(C0/L), C0/L = 1e6",
+  "tag": "m",
+  "source": "Chapter 55 teaching models (register group waste, A-1080 ... A-1099, tags c and b; half-lives tag a)",
+  "retrieved": "2026-12-24"
+ }
+}

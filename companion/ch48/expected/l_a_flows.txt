@@ -1,0 +1,6 @@
+Four coolant flows for one core: what each one counts
+flow                                 m3/h     kg/s   share   rise at 10 MW K
+loop, whole flow (benchmark)          1000.0   275.83   1.000     8.674
+Chapter 20, all fuel channels          977.1   269.52   0.977     8.877
+Chapter 19, 551 equal channels         901.1   248.55   0.901     9.626
+Chapter 32, benchmark channel speed    855.9   236.08   0.856    10.135

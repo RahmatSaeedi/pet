@@ -1,0 +1,13 @@
+LEU / HEU flux ratio at the same power (ANL, BOL)
+flux                          LEU/HEU
+----------------------------  -------
+core phi_1 (>5.53 keV)         1.0012
+core phi_2 (epithermal)        0.9632
+core phi_fast                  0.9888
+core phi_M (thermal group)     0.7065
+trap average phi_M             0.8909
+trap centre phi_M (axial)      0.9395
+trap centre phi_M (midplane)   0.9395
+
+U-235 per element, LEU / HEU ..... 1.3929
+estimate of core phi_M ratio ..... 0.7489

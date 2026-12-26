@@ -1,0 +1,21 @@
+Water constants of the thermal group (Chapter 10)
+D ................................ 0.16525 cm
+Sigma_a .......................... 0.017799 1/cm
+L = sqrt(D/Sigma_a) .............. 3.0470 cm
+transport mean free path 3 D ..... 0.4958 cm
+
+F_inc = 1/(1 + P r) of teaching bodies, 2200 m/s, against the Monte Carlo of
+the reversed problem (born inside, not absorbed inside); infinite cylinders
+body                      P       G       r   F_inc     G F      MC  F Robin
+-------------------  ------  ------  ------  ------  ------  ------  -------
+Au wire R 0.25 mm    0.2449  0.8407  0.1281  0.9696  0.8151  0.8143   1.0833
+Co wire R 0.5 mm     0.2770  0.8193  0.2227  0.9419  0.7717  0.7694   1.0525
+Cu rod R 1.5 mm      0.0906  0.9411  0.5256  0.9545  0.8983  0.8972   0.9810
+Lu2O3 60%, R 0.4 mm  0.7690  0.4505  0.1860  0.8748  0.3941  0.3949   1.2156
+Lu2O3 80%, R 0.4 mm  0.8456  0.3731  0.1860  0.8641  0.3224  0.3228   1.2423
+Lu2O3 80%, R 3 mm    0.9970  0.0586  0.8530  0.5404  0.0317  0.0321   0.6163
+Lu2O3 80%, R 6 mm    0.9991  0.0294  1.3426  0.4271  0.0126  0.0123   0.4594
+TeO2, R 6 mm         0.0831  0.9459  1.3426  0.8996  0.8509  0.8509   0.9108
+histories per body (standard error below 0.0011) .. 200000
+F Robin above 1 is impossible: a sink cannot raise the flux. Diffusion
+fails for bodies thinner than the transport mean free path.

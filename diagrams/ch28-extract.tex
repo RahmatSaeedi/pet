@@ -1,0 +1,16 @@
+% Chapter 28: kinetic energy of the extracted beam against the radius of the
+% stripping foil, T = mc^2 (1/sqrt(1-(r/R0)^2) - 1) for H-minus, B0 = 1.2 T.
+% Data: diagrams/data/ch28-extract.csv (companion/ch28/p_orbit.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0.25, xmax=0.55, ymin=0, ymax=22,
+      xlabel={شعاع ورقه لایه‌کن $r$ (m)}, ylabel={انرژی خارج‌سازی $T$ (MeV)},
+      xtick={0.3,0.4,0.5}, ytick={0,5,10,15,20}]
+    \addplot[s1] table[x=r_m, y=T_MeV, col sep=comma] {data/ch28-extract.csv};
+    \draw[sLimit] (axis cs:0.25,18) -- (axis cs:0.5039,18) -- (axis cs:0.5039,0);
+    \node[note, anchor=south west] at (axis cs:0.255,18.2) {$18\ \mathrm{MeV}$};
+    \node[note, anchor=west] at (axis cs:0.507,2) {$0.504\ \mathrm{m}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

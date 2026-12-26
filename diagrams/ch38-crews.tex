@@ -1,0 +1,13 @@
+% Chapter 38: three states of two repairable units; one or two crews.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkC, minimum width=26mm] (a) at (10,0) {هر دو سالم};
+  \node[blkB, minimum width=26mm] (b) at (5,0) {یکی خراب};
+  \node[blkWarn, minimum width=26mm] (c) at (0,0) {هر دو خراب};
+  \draw[flow] (a.155) to[bend right=18] node[midway, above, font=\footnotesize, text=cInk] {$2\lambda$} (b.25);
+  \draw[flow] (b.155) to[bend right=18] node[midway, above, font=\footnotesize, text=cInk] {$\lambda$} (c.25);
+  \draw[flow, draw=c1] (b.-25) to[bend right=18] node[midway, below, font=\footnotesize, text=cInk] {$\mu$} (a.-155);
+  \draw[flow, draw=c1] (c.-25) to[bend right=18] node[midway, below, note, text=cInk] {دو گروه: $2\mu$\\یک گروه: $\mu$} (b.-155);
+\end{tikzpicture}}
+\end{document}

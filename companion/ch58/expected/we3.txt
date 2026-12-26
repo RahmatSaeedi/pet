@@ -1,0 +1,36 @@
+WE 58-3: pressure order with a sink airlock (A-1620)
+Required 'above' relations (R1 clean above less clean;
+R2 contained room below its neighbour):
+  disp_room  above corridor   (R1)
+  disp_room  above synth_room (R1)
+  disp_room  above synth_room (R2)
+  corridor   above synth_room (R2)
+  qc_micro   above corridor   (R1)
+  corridor   above qc_micro   (R2)
+doors with opposite requirements .. [('corridor', 'qc_micro')]
+levels without a sink ............ None
+
+After replacing that door by a sink airlock:
+  corridor   level 1
+  disp_room  level 2
+  synth_room level 0
+  qc_micro   level 1
+  qc_sink    level 0
+distinct levels .................. 3
+span of the cascade (classroom step) .. 10.0 Pa
+flow through one gap at one step .. 25.981 L/s
+
+Doors that still exist, with their level difference and gap flow:
+  corridor  -disp_room  dlevel -1    5.0 Pa   25.98 L/s
+  disp_room -synth_room dlevel +2   10.0 Pa   36.74 L/s
+  synth_room-corridor   dlevel -1    5.0 Pa   25.98 L/s
+  qc_micro  -qc_sink    dlevel +1    5.0 Pa   25.98 L/s
+  corridor  -qc_sink    dlevel +1    5.0 Pa   25.98 L/s
+
+Net outflow a room's supply must exceed its extract by (out - in):
+  corridor   out  51.96  in  25.98  net  +25.98 L/s
+  disp_room  out  62.72  in   0.00  net  +62.72 L/s
+  synth_room out   0.00  in  62.72  net  -62.72 L/s
+  qc_micro   out  25.98  in   0.00  net  +25.98 L/s
+  qc_sink    out   0.00  in  51.96  net  -51.96 L/s
+sum of all nets (must be zero) ... 0.000000 L/s

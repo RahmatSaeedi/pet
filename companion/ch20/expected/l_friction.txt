@@ -1,0 +1,29 @@
+Lesson c-turbulent: friction factor of an HRR channel at v0, 38 C
+Re ............................... 21444
+Shah-London f Re (alpha) ......... 91.841
+laminar law (if it held) f ....... 0.00428
+Blasius 0.3164 Re^-0.25 .......... 0.02615
+Colebrook smooth ................. 0.02545
+Colebrook, eps 1.5 um ............ 0.02622
+eps/D_h .......................... 3.48e-04
+laminar-equivalent D_le/D_h = 64/fRe .. 0.6969
+Colebrook on Re_le ............... 0.02783
+ratio Blasius / laminar law ...... 6.105
+
+Friction loss over the 0.625 m channel (Pa)
+  laminar law .................... 3559
+  Blasius ........................ 21728
+  Colebrook ...................... 21146
+  rough 1.5 um ................... 21789
+  laminar-equiv. ................. 23130
+
+Colebrook fixed point x = 1/sqrt(f), start f = 0.02
+  x0 = 7.071068   f = 0.020000
+  x1 = 6.164299   f = 0.026317
+  x2 = 6.283502   f = 0.025328
+  x3 = 6.266866   f = 0.025462
+  x4 = 6.269169   f = 0.025444
+  x5 = 6.268849   f = 0.025446
+iterations to 1e-12 .............. 15
+
+1/7-power profile in a channel: u_max/v_mean = 8/7 = 1.1429

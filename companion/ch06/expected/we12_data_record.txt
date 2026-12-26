@@ -1,0 +1,24 @@
+Spread between evaluations (max - min) / min; B8 = ENDF/B-VIII.0,
+B7.1 = ENDF/B-VII.1, Std17 = standards 2017, rb = rebuilt here
+
+quantity                sources       v1       v2      v3  spread %
+-------------  ----------------  -------  -------  ------  --------
+U-235 sigma_a      B8 sum/Sears    686.1    680.9     nan      0.76
+U-235 sigma_f    B8/Std17/Atlas    586.7    587.3   582.6      0.81
+U-235 nu          B8/Std17/B7.1   2.4298    2.425  2.4367      0.48
+Lu-176 sigma0        Atlas/B7.1     2020     2097     nan      3.81
+Lu-176 I0            Atlas/B7.1     1087    920.9     nan     18.04
+Cd-113 sigma0        Atlas/B7.1    20620    19960     nan      3.31
+Al-27 I0             Atlas/B7.1     0.17   0.1308     nan     29.97
+Be-9 sigma0          Atlas/B7.1  0.00849  0.01003     nan     18.14
+O-16 sigma_s         Atlas/B7.1     3.76     3.85     nan      2.39
+Zr-96 sigma_s        Atlas/B7.1      6.6     5.71     nan     15.59
+Lu-176 g       Atlas/B7.1/B8 rb    1.758    1.713  1.7093      2.85
+
+Lu-176 g sigma0 at 38 C; g of each source scaled with g(T) of the levels
+pair          sigma0 b  g(38 C)  g sigma0 b  book/pair
+------------  --------  -------  ----------  ---------
+Atlas both        2020    1.880        3798     0.9723
+B7.1 both         2097    1.832        3842     0.9612
+book (mixed)      2020    1.828        3693     1.0000
+g spread, Atlas against B7.1 ..... 2.63 %

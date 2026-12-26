@@ -1,0 +1,14 @@
+% Chapter 35: kerma rate against time and the window 1 h to 3 h.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=9, ymin=0, ymax=36, xlabel={زمان پس از تزریق (ساعت)}, ylabel={آهنگ کرما ($\mathrm{\mu Gy/h}$)}]
+    \addplot[draw=none, fill=c2!30, domain=1:3, samples=40] {33.63*exp(-x/2.6394)} \closedcycle;
+    \addplot[s1, domain=0:9, samples=100] {33.63*exp(-x/2.6394)};
+    \node[note, text=cInk] at (axis cs:2,7) {$32.3\ \mathrm{\mu Gy}$};
+    \draw[sLimit] (axis cs:1,0) -- (axis cs:1,23.0);
+    \draw[sLimit] (axis cs:3,0) -- (axis cs:3,10.8);
+    \node[note, anchor=west] at (axis cs:4.2,20) {کرمای کل: $88.8\ \mathrm{\mu Gy}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

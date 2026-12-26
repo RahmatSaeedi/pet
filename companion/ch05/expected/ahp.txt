@@ -1,0 +1,21 @@
+criterion         base w  AHP w
+----------------  ------  -----
+reliability        0.220  0.243
+cost_per_dose      0.200  0.205
+product_breadth    0.180  0.177
+lifecycle_burden   0.120  0.108
+workforce          0.100  0.091
+regulatory         0.100  0.097
+strategic          0.080  0.079
+
+mu_max ........................... 7.090
+consistency index CI ............. 0.0150
+consistency ratio CR ............. 0.0113
+
+option  total, base w  total, AHP w
+------  -------------  ------------
+A                7.65          7.67
+B                6.69          6.78
+C                6.45          6.61
+first among all, AHP weights ..... A
+first among feasible, AHP weights .. B

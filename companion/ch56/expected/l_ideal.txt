@@ -1,0 +1,23 @@
+Target chamber (Chapter 29 gas_chamber) and the cylinder behind it
+chamber volume ................... 62.83 cm3
+fill pressure (absolute, U-556) .. 17.0 bar
+amount of gas n .................. 0.04382 mol
+mass of nitrogen ................. 1.2277 g
+free-air volume of one fill ...... 1.054 L
+ideal-gas density at 1 atm, 293.15 K .. 1.16458 mg/cm3
+NIST-based density (Chapter 29, tag b) .. 1.16528 mg/cm3
+difference ideal vs table ........ -0.060 %
+
+Z     n mol  free-air L  fills
+----  -----  ----------  -----
+0.95  431.9       10389   2061
+1.00  410.3        9869   1958
+1.05  390.7        9399   1865
+
+Z of N2 at 17 bar from NIST density .. 0.9966
+Z of N2 at 200 bar from NIST density .. 1.0518
+Z of He at 200 bar from NIST density .. 1.0952
+usable gas with NIST densities ... 338.6 mol
+fills per cylinder with NIST densities .. 1840
+fills per cylinder at Z = 1 ...... 1958
+days of use at 2 fills a day ..... 979

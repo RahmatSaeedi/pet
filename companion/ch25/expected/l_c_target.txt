@@ -1,0 +1,22 @@
+Target burn-up in 7 d (removal = capture rate, no product loss)
+target  position      R 1/s    R per d  burnt % 7 d  half-life d
+------  --------  ---------  ---------  -----------  -----------
+Lu-176      trap  5.941e-07  5.133e-02         30.2         13.5
+Lu-176      core  1.224e-07  1.057e-02         7.13        65.56
+Yb-176      trap  5.004e-10  4.324e-05       0.0303    1.603e+04
+Cu-63       trap  7.492e-10  6.473e-05       0.0453    1.071e+04
+Te-130      trap  3.377e-11  2.918e-06      0.00204    2.375e+05
+Mo-98       trap  6.695e-11  5.785e-06      0.00405    1.198e+05
+half-life of the target atoms = ln2 / R
+
+Lu-175 capture rate (trap) ....... 7.881e-09 1/s
+Lu-175 burnt in 7 d .............. 0.475 %
+share of Lu-175 captures to the Lu-176 isomer (ENSDF) .. 0.870
+rate Lu-175 -> ground-state Lu-176 .. 1.024e-09 1/s
+
+Lu-176 per initial Lu-176 atom at 7 d
+target    theta176  no ingrowth  with ingrowth  ingrowth gain %
+--------  --------  -----------  -------------  ---------------
+natural    0.02586       0.6981         0.7177             2.80
+enriched   0.60000       0.6981         0.6985             0.05
+gain = (with / without) - 1 : Lu-175 capture refills the target

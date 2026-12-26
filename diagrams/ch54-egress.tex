@@ -1,0 +1,18 @@
+% Chapter 54: time needed, part by part, against the time the layer reaches two metres
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xbar stacked, bar width=10pt, ymajorgrids=false, xmin=0, xmax=165, ymin=0.4, ymax=5.6, ytick={5,4,3,2}, yticklabels={زمان لازم,لایه: اتاق بسته,لایه: بادزن,لایه: کشش قوی}, xlabel={زمان از نخستین شعله (ثانیه)}]
+    \addplot[draw=cInkB, fill=c1!50] coordinates {(24.6,5) (0,4) (0,3) (0,2)};
+    \addplot[draw=cInkB, fill=c4!30] coordinates {(30,5) (0,4) (0,3) (0,2)};
+    \addplot[draw=cInkB, fill=c4!55] coordinates {(60,5) (0,4) (0,3) (0,2)};
+    \addplot[draw=cInkB, fill=c3!55] coordinates {(21.8,5) (0,4) (0,3) (0,2)};
+    \addplot[draw=c5, fill=c5!50] coordinates {(0,5) (77.5,4) (88.5,3) (149.5,2)};
+    \draw[sLimit] (axis cs:136.4,1.2) -- (axis cs:136.4,5.5);
+    \coordinate (e1) at (axis cs:12.3,5); \coordinate (e2) at (axis cs:39.6,5); \coordinate (e3) at (axis cs:84.6,5); \coordinate (e4) at (axis cs:125.5,5);
+    \node[note, text=cInk, anchor=west] at (axis cs:78.5,4) {$78$}; \node[note, text=cInk, anchor=west] at (axis cs:89.5,3) {$89$}; \node[note, text=cInk, anchor=west] at (axis cs:150.5,2) {$150$};
+    \node[note, text=cInk, anchor=north] at (axis cs:136.4,1.2) {$136$};
+  \end{axis}
+  \node[note, text=cInk] at (e1) {خبر}; \node[note, text=cInk] at (e2) {هشدار}; \node[note, text=cInk] at (e3) {پیش‌حرکت}; \node[note, text=cInk] at (e4) {حرکت};
+\end{tikzpicture}}
+\end{document}

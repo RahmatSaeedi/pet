@@ -1,0 +1,35 @@
+forecast from the first eight weeks (A-1290)
+observed weeks ................... 8
+arrivals seen .................... [23, 18, 13, 17, 13, 6, 8, 7]
+backlog at the end of week 8 ..... 33
+peak so far ...................... 39
+
+log-linear fit of ln(a_k) on k, weeks with a_k > 0
+slope ............................ -0.1782
+standard error of slope .......... 0.0358
+tau = -1/slope ................... 5.611 weeks
+
+Poisson maximum likelihood, a_k ~ Poisson(D w_k(tau))
+tau .............................. 5.708 weeks
+D (all discoveries) .............. 139.30
+already found in 8 weeks ......... 105
+expected still to come, D e^(-8/tau) .. 34.30
+true tau and D of the generator .. 5.0 and 120.0
+forecast: first week with backlog below 0.5 .. 15
+realised: first week the typed backlog is zero .. 13
+naive forecast, current backlog over (c - mean of last 3) .. 24.50
+
+calibration: 2000 simulated projects, true model, 8 weeks observed
+simulations ...................... 2000
+likelihood forecast: mean error (forecast minus realised) .. 0.257 weeks
+likelihood forecast: standard error of that mean .. 0.026
+likelihood forecast: sd of error .. 1.145 weeks
+likelihood forecast: share within 1 week .. 0.8630
+likelihood forecast: share forecasting too early .. 0.2330
+naive linear: mean error (forecast minus realised) .. 15.161 weeks
+naive linear: standard error of that mean .. 0.474
+naive linear: sd of error ........ 21.219 weeks
+naive linear: share within 1 week .. 0.1720
+naive linear: share forecasting too early .. 0.0350
+mean realised clearing week ...... 12.556
+5 % and 95 % points of the likelihood error .. -1.00 and 2.00

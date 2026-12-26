@@ -1,0 +1,48 @@
+Toy matrix M (row: zone of the child, column: zone of the parent)
+  centre: 0.90 0.30   edge: 0.20 0.30
+trace, determinant ............... 1.20, 0.2100
+dominant k ....................... 0.98730
+second eigenvalue ................ 0.21270
+ratio of the two eigenvalues ..... 0.2154
+population shape v (edge/centre) .. 0.2910
+importance u (edge/centre) ....... 0.4365
+
+One neutron at the start: descendants in each zone
+gen  C->centre  C->edge  E->centre  E->edge  E total/C total
+---  ---------  -------  ---------  -------  ---------------
+0       1.0000   0.0000     0.0000   1.0000           1.0000
+1       0.9000   0.2000     0.3000   0.3000           0.5455
+2       0.8700   0.2400     0.3600   0.1500           0.4595
+3       0.8550   0.2460     0.3690   0.1170           0.4414
+4       0.8433   0.2448     0.3672   0.1089           0.4376
+5       0.8324   0.2421     0.3632   0.1061           0.4367
+6       0.8218   0.2391     0.3587   0.1045           0.4365
+7       0.8114   0.2361     0.3541   0.1031           0.4365
+8       0.8010   0.2331     0.3496   0.1017           0.4365
+9       0.7909   0.2301     0.3452   0.1005           0.4365
+10      0.7808   0.2272     0.3408   0.0992           0.4365
+
+A small absorber removes 1 % of the children of one zone:
+zone     exact dk  first-order dk  v_j u_j
+------  ---------  --------------  -------
+centre  -0.008758       -0.008760   1.0000
+edge    -0.001110       -0.001113   0.1270
+
+Shape sequence: start from (1, 1), multiply, divide by the centre
+step  population edge/centre  importance edge/centre
+----  ----------------------  ----------------------
+0                     1.0000                  1.0000
+1                     0.4167                  0.5455
+2                     0.3171                  0.4595
+3                     0.2966                  0.4414
+4                     0.2922                  0.4376
+5                     0.2913                  0.4367
+
+Absorbers that remove 50 % of the children: drho
+absorber in       drho
+--------------  ------
+centre          -0.761
+edge            -0.053
+sum of the two  -0.814
+both together   -1.013
+together / sum ................... 1.24

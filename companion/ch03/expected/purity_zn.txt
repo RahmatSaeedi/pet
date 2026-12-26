@@ -1,0 +1,21 @@
+Cyclotron Ga-68: window 14 -> 9 MeV, irradiation 1 h
+
+isotope  natural  enriched
+-------  -------  --------
+Zn-64     0.4917    0.0121
+Zn-66     0.2773    0.0068
+Zn-67     0.0404    0.0010
+Zn-68     0.1845    0.9800
+Zn-70     0.0061    0.0001
+
+Ga-68 activity fraction after EOB; impurity/Ga-68 (enriched)
+t h  natural  enriched  Ga-67/68  Ga-66/68
+---  -------  --------  --------  --------
+0.0   0.8556   0.99750  1.74e-03  7.61e-04
+0.5   0.8187   0.99665  2.36e-03  9.97e-04
+1.0   0.7749   0.99552  3.19e-03  1.31e-03
+2.0   0.6667   0.99197  5.85e-03  2.25e-03
+3.0   0.5375   0.98563  1.07e-02  3.86e-03
+
+Ga-68 at EOB, enriched/natural ... 5.31
+Ga-67 share from Zn-68(p,2n), enriched .. 0.994

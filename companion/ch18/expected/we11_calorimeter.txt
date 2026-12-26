@@ -1,0 +1,23 @@
+Record A-354: q true 1.5 W/g, c_p 0.892 J/(g K)
+method              q W/g  q/q_true
+-----------------  ------  --------
+slope, 2 points    1.4186    0.9458
+slope, 4 points    1.2721    0.8481
+fit, whole record  1.4996    0.9997
+
+2000 noisy copies (noise 0.05 K): mean and sd of q (W/g)
+method               mean      sd   sd %
+-----------------  ------  ------  -----
+slope, 2 points    1.4188  0.0064  0.453
+slope, 4 points    1.2733  0.0020  0.154
+fit, whole record  1.5000  0.0004  0.026
+
+Heat loss doubled (h_L = 0.020 W/(g K)), noiseless record
+slope, 2 points .................. 0.8958 x q_true
+slope, 4 points .................. 0.7267 x q_true
+fit, whole record ................ 1.0000 x q_true
+plateau T_inf .................... 75.00 K
+
+Gamma thermometer reading 4.2 K (illustrative) in the same rod
+sensitivity rho l^2/(8k) ......... 2.9989 K per W/g
+q = Delta T / sensitivity ........ 1.4005 W/g

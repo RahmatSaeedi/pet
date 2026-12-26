@@ -1,0 +1,9 @@
+Decision record facts, campus centre, 15 FDG patients per day
+
+criterion                         one batch  two batches
+--------------------------------  ---------  -----------
+A_EOB total, GBq                       31.4         16.2
+largest batch, GBq                     31.4          9.0
+syntheses and QC runs per day             1            2
+hot-cell/QC busy time, min               75          150
+patients lost if one batch fails         15            8

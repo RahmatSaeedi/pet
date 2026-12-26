@@ -1,0 +1,16 @@
+WE 31-8: thickest iron plate for a 2 percent uncorrected bias
+Sigma_a of iron (1/cm) ........... 0.21737
+Sigma_s of iron (1/cm) ........... 0.9867
+G of the 0.05 cm standard ........ 0.97039
+thickest plate, absorption only (cm) .. 0.0934
+tau of that plate ................ 0.02031
+G of that plate .................. 0.95098
+G of that plate, scattering closure .. 0.96265
+bias vs standard, scattering closure % .. -1.522
+
+bias limit %  plate cm
+------------  --------
+1               0.0709
+2               0.0934
+5               0.1698
+base of the bias: response of the 0.05 cm standard

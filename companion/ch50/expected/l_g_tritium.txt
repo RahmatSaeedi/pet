@@ -1,0 +1,29 @@
+Lesson g3: tritium made in the water itself, and who removes it (A-992)
+hydrogen atoms per cm3 of water (1 g/cm3) .. 6.6857e+22
+deuterium atoms per hydrogen (A-992) .. 1.557e-04
+D(n,gamma)T cross section (book data) .. 0.000447 b
+tritium half-life ................ 12.320 a
+
+evaporation at 38 C (Chapter 48 code) .. 0.2023 m3/d
+
+volume    phi_eff    Ndot 1/s    k_evap 1/s  lambda 1/s  A_ss   C_ss Bq/m3
+register  1.22e+10 1.132e+10 1.170e-08  1.783e-09 1.50e+09 7.48e+06
+geometry  1.01e+10 1.132e+10 9.754e-09  1.783e-09 1.75e+09 7.29e+06
+
+register volume, first-year growth with and without the sink
+lambda t after one year .......... 0.05626
+activity after 1 year, no evaporation .. 6.191e+08 Bq
+activity after 1 year with evaporation .. 5.185e+08 Bq
+saturation without a sink (= Ndot) .. 1.132e+10 Bq
+saturation with evaporation as the sink .. 1.496e+09 Bq
+sink / decay  k_evap / lambda .... 6.565
+time constant 1/(lambda + k_evap) .. 2.349 a
+share of tritium removed by the bed (resin) .. 0.0
+
+adding a pool flux of the order of A-992 over the whole volume
+extra production ................. 9.304e+09 atoms/s
+total / loop-only production ..... 1.822
+
+what leaves with the vapour (not a release estimate)
+water concentration .............. 7.479e+06 Bq/m3
+tritium carried out per day ...... 1.513e+06 Bq/d

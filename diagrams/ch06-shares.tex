@@ -1,0 +1,19 @@
+% Chapter 6: outcome of 100 collisions of a 2200 m/s neutron with a free
+% nucleus. Data: data/ch06-shares.csv (companion/ch06/figs_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=66mm, xbar stacked, bar width=4.6mm,
+      xmin=0, xmax=100, ymin=-0.6, ymax=6.6, ymajorgrids=false, xmajorgrids=true,
+      xlabel={از هر ۱۰۰ برخورد}, xtick={0,20,40,60,80,100},
+      ytick={0,1,2,3,4,5,6},
+      yticklabels={$^{16}\mathrm{O}$,$^{1}\mathrm{H}$,$^{27}\mathrm{Al}$,$^{238}\mathrm{U}$,$^{197}\mathrm{Au}$,$^{10}\mathrm{B}$,$^{235}\mathrm{U}$},
+      yticklabel style={font=\small, text=cInk}, legend style={at={(0.5,-0.27)}}]
+    \addplot[fill=c1!45, draw=white, line width=0.6pt] table[x=scatter, y=i, col sep=comma] {data/ch06-shares.csv};
+    \addplot[fill=c2, draw=white, line width=0.6pt] table[x=capture, y=i, col sep=comma] {data/ch06-shares.csv};
+    \addplot[fill=c3, draw=white, line width=0.6pt] table[x=charged, y=i, col sep=comma] {data/ch06-shares.csv};
+    \addplot[fill=c4, draw=white, line width=0.6pt] table[x=fission, y=i, col sep=comma] {data/ch06-shares.csv};
+    \legend{{پراکندگی}, {گیراندازی}, {ذره باردار}, {شکافت}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

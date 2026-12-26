@@ -1,0 +1,22 @@
+% Chapter 15: axial power shape relative to its mean over the fuel, 1-D axial
+% two-group model with the four rods smeared over the core; rods 100, 67, 50
+% and 33 % withdrawn, entering from the top.
+% Data: diagrams/data/ch15-axial.csv (companion/ch15/lessons_d.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=88mm, height=104mm, ymin=0, ymax=60, xmin=0, xmax=1.8,
+      ytick={0,10,20,30,40,50,60}, xtick={0,0.5,1,1.5}, xmajorgrids=true,
+      ylabel={ارتفاع از پایین سوخت (سانتی‌متر)}, xlabel={توان نسبت به میانگین}]
+    \addplot[s1] table[x=p100, y=x, col sep=comma] {data/ch15-axial.csv};
+    \addplot[s3] table[x=p67, y=x, col sep=comma] {data/ch15-axial.csv};
+    \addplot[s2] table[x=p50, y=x, col sep=comma] {data/ch15-axial.csv};
+    \addplot[s4] table[x=p33, y=x, col sep=comma] {data/ch15-axial.csv};
+    \draw[s1] (axis cs:1.95,52) -- (axis cs:2.2,52); \node[anchor=west, text=cInk] at (axis cs:2.22,52) {کاملاً بیرون};
+    \draw[s3] (axis cs:1.95,46) -- (axis cs:2.2,46); \node[anchor=west, text=cInk] at (axis cs:2.22,46) {$67$ درصد بیرون};
+    \draw[s2] (axis cs:1.95,40) -- (axis cs:2.2,40); \node[anchor=west, text=cInk] at (axis cs:2.22,40) {$50$ درصد بیرون};
+    \draw[s4] (axis cs:1.95,34) -- (axis cs:2.2,34); \node[anchor=west, text=cInk] at (axis cs:2.22,34) {$33$ درصد بیرون};
+    \draw[flow, c5] (axis cs:1.95,22) -- (axis cs:1.95,8) node[midway, right, text=cInk] {بانک از بالا وارد می‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

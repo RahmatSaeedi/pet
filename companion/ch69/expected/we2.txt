@@ -1,0 +1,19 @@
+WE 69-2: tornado on availability and demand, cost per dose of option B
+annual fixed cost F .............. 3.6259 Mcu
+Chapter 66 availability, one crew .. 0.952679
+backup price (option A purchase) .. 320 cu/dose
+base cost per dose ............... 899.30 cu
+
+case               demand x  availability  cost per dose
+-----------------  --------  ------------  -------------
+demand low             0.60        0.9527        1460.15
+demand high            1.60        0.9527         583.82
+availability low       1.00        0.9000         913.78
+availability high      1.00        0.9800         891.78
+swing from demand ................ 876.34 cu
+swing from availability .......... 22.00 cu
+ratio of the two swings .......... 39.8
+range of demand multiplier ....... 1.00
+range of availability ............ 0.08
+swing per unit of input range, demand .. 876.3 cu
+swing per unit of input range, availability .. 275.0 cu

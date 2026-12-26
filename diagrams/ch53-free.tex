@@ -1,0 +1,13 @@
+% Chapter 53: chance of seeing no failure if the true probability is one in a thousand.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=5000, ymin=0, ymax=1.03, xlabel={تعداد نیازهای بی‌خرابی}, ylabel={احتمال ندیدن هیچ خرابی}]
+    \addplot[s1] table[x=n, y=p, col sep=comma] {data/ch53-free.csv};
+    \draw[sLimit] (axis cs:0,0.05) -- (axis cs:2995,0.05); \draw[cInkB, densely dotted] (axis cs:2995,0) -- (axis cs:2995,0.05);
+    \filldraw[cInk] (axis cs:2995,0.05) circle (1.3pt); \node[note, anchor=south west] at (axis cs:2995,0.08) {$2995$ نیاز، پنج درصد};
+    \filldraw[cInk] (axis cs:100,0.905) circle (1.3pt); \node[note, anchor=west] at (axis cs:200,0.92) {$100$ نیاز، $0.90$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

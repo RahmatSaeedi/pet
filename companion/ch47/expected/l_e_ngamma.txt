@@ -1,0 +1,25 @@
+weighty soil, strip footing on the surface: N_gamma upper bounds
+(c = 0, q = 0, associated flow; radii of the rays free)
+   n   N_gamma_UB (spiral radii)   N_gamma_UB (free radii)
+   1          33.7120                     30.8612
+   2          29.0869                     24.8997
+   4          27.4293                     22.5141
+   8          26.9079                     21.7079
+
+   n   decrease free(n/2) - free(n)   ratio of successive decreases
+   2         5.9616
+   4         2.3855        2.499
+   8         0.8062        2.959
+estimate of the n -> infinity bound (order 2 in 1/n) .. 21.439
+
+dependence on phi, n = 4, free radii
+  phi   N_gamma_UB   N_q (exact)   N_gamma/N_q
+   20        4.642        6.399       0.725
+   25       10.194       10.662       0.956
+   30       22.514       18.401       1.224
+   35       51.850       33.296       1.557
+   40      128.835       64.195       2.007
+
+d ln N_gamma / d phi, 30 -> 35 deg .. 0.1668 per deg
+d ln N_q / d phi, 30 -> 35 deg ... 0.1186 per deg
+N_gamma(35)/N_gamma(30) .......... 2.3030

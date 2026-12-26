@@ -1,0 +1,28 @@
+% Chapter 7, lesson d-validity: the parts of the paper core measured in
+% transport mean free paths, logarithmic ruler. Cladding, fuel plate and
+% water channel: thermal free path of water, 0.48 cm. Fuel assembly and core
+% radius: free path of the core mixture, 0.92 cm thermal, 4.34 cm fast.
+% The border at 5 is the radius below which most of a body lies within two
+% free paths of its surface. Numbers: companion/ch07/expected/validity.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[width=128mm, height=46mm, xmode=log, xmin=0.04, xmax=100, ymin=0, ymax=1.15,
+      axis y line=none, axis x line=bottom, axis line style={draw=cRule, line width=0.6pt, -},
+      tick style={draw=cRule}, tick align=outside, tick label style={font=\footnotesize, text=cMuted},
+      xtick={0.1,1,5,10,100}, xticklabels={$0.1$,$1$,$5$,$10$,$100$}, clip=false,
+      xlabel={اندازه، بر حسب پویش آزاد ترابرد}, label style={font=\small, text=cInkB}]
+    \fill[c5!10] (axis cs:0.04,0) rectangle (axis cs:5,1.1);
+    \fill[c3!10] (axis cs:5,0) rectangle (axis cs:100,1.1);
+    \node[note] at (axis cs:0.4,1.0) {نظریه پخش معتبر نیست}; \node[note] at (axis cs:22,1.0) {نظریه پخش معتبر است};
+    \pgfplotsinvokeforeach{0.08,0.26,0.46,8.4,24.7}{\draw[cInk, line width=0.8pt] (axis cs:#1,0) -- (axis cs:#1,0.16); \fill[c1] (axis cs:#1,0.16) circle (2pt);}
+    \draw[cInk, line width=0.8pt] (axis cs:5.2,0) -- (axis cs:5.2,0.16); \fill[c2] (axis cs:5.2,0.16) circle (2pt);
+    \node[note, anchor=south] at (axis cs:0.075,0.2) {غلاف};
+    \node[note, anchor=south] at (axis cs:0.235,0.2) {صفحه سوخت};
+    \node[note, anchor=south] at (axis cs:0.66,0.42) {کانال آب}; \draw[cInkB, line width=0.4pt] (axis cs:0.62,0.42) -- (axis cs:0.47,0.2);
+    \node[note, anchor=south east, text=c2] at (axis cs:4.6,0.2) {شعاع قلب، نوترون سریع};
+    \node[note, anchor=south] at (axis cs:11.5,0.52) {مجموعه سوخت}; \draw[cInkB, line width=0.4pt] (axis cs:10.4,0.52) -- (axis cs:8.5,0.2);
+    \node[note, anchor=south] at (axis cs:32,0.2) {شعاع قلب، نوترون حرارتی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

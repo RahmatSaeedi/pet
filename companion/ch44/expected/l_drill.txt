@@ -1,0 +1,43 @@
+proposal 3, the two readings:
+ten of the twenty are not shown, the cooling alarm still rings at 48 s: 357.0
+      s
+the fault itself makes only ten, 3 s apart, the cooling alarm rings at 24 s:
+      381.0 s
+
+two of the middle proposals together:
+half the time and half the alarms: 154.5 s
+half the time and two persons: 154.5 s
+half the alarms and two persons: 177.0 s
+
+what would just save each middle proposal (one change more):
+  2: 334.5 s, 11.5 % over; largest place in time 15; seconds per alarm 40.90 (
+      9.1 % less); deadline 11.5 % more
+  3: 357.0 s, 19.0 % over; largest place in time 14; seconds per alarm 38.65
+      (14.1 % less); deadline 19.0 % more
+  4: 357.0 s, 19.0 % over; largest place in time 14; seconds per alarm 38.65
+      (14.1 % less); deadline 19.0 % more
+
+where the important alarm stands, answered first when somebody is free:
+  smallest and largest over the 20 places: 45 87 s
+closed form for two persons against the event count: True
+lesson example, two persons, number 8 of 8, 5 s apart: 150 s
+
+all five inputs moved together, 20000 draws; per cent in time, proposals 1 to
+      5:
+   10 %     0.00   20.26   12.49   12.49  100.00
+   25 %     0.12   39.40   34.77   34.77  100.00
+   50 %    12.06   51.53   48.63   48.63  100.00
+
+service time drawn anew for every alarm, mean 45 s; per cent in time, 1 to 5:
+  lognormal, sd half the mean  inputs +- 0 %    0.00   23.85   20.38   18.87
+      99.99
+  lognormal, sd half the mean  inputs +-50 %   13.10   51.51   49.52   49.36
+      99.44
+  lognormal, sd equal to mean  inputs +- 0 %    0.03   39.70   38.00   39.08
+      98.50
+  lognormal, sd equal to mean  inputs +-50 %   15.15   53.06   52.27   52.91
+      96.67
+  exponential                  inputs +- 0 %    0.26   37.88   36.66   38.41
+      99.04
+  exponential                  inputs +-50 %   15.71   52.77   51.52   52.46
+      96.31

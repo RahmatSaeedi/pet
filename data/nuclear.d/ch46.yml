@@ -1,0 +1,9 @@
+# Chapter 46 nuclear-data overlay (adds keys only).
+# civil46: constants this chapter needs that no earlier overlay holds.
+civil46:
+  g_n:
+    value: 9.80665
+    unit: "m/s2"
+    source: "conventional standard acceleration of gravity, CGPM 1901 (exact by definition)"
+    retrieved: "2026-12-04"
+    tag: a

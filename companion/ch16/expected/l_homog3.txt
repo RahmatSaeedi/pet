@@ -1,0 +1,29 @@
+Homogenized cell, three groups, and its condensation to two
+flux shares G1, G2, G3 ........... 0.58516, 0.25247, 0.16237
+Sigma_a G1, G2, G3 ............... 0.001175, 0.017221, 0.127543
+nuSigma_f G1, G2, G3 ............. 0.001502, 0.016262, 0.234667
+weights of G1, G2 in group 1 ..... 0.69859, 0.30141
+Sigma_a1 ......................... 0.006012 1/cm
+plain mean of the two ............ 0.009198 1/cm
+Sigma_12 = w2 Sigma(G2->G3) ...... 0.024738 1/cm
+Sigma(G2->G3) .................... 0.08207 1/cm
+Sigma_tr G1, G2, G3 .............. 0.15731, 0.39593, 1.27985
+D1, D2 = 1/(3 Sigma_tr) .......... 1.4541, 0.2604 cm
+k-infinity from five of the seven constants (no upscatter):
+  this chain ..................... 1.67371
+  EIR ............................ 1.63644
+  EIR, Sigma_a2 + 1 % ............ 1.62232
+meat share of each region in Sigma_a2 (flux x width x Sigma_a):
+region  flux x width  Sigma_a   product
+------  ------------  -------  --------
+meat         0.02550  1.02941  0.026250
+clad         0.03868  0.00944  0.000365
+water        0.11882  0.01509  0.001793
+extra        0.04344  0.01089  0.000473
+thermal balance of the layers, same unit (1 = meat flux x 1 cm):
+region  from G2  absorbed  leaves the layer
+------  -------  --------  ----------------
+meat    0.00002   0.02625          -0.02623
+clad    0.00004   0.00037          -0.00032
+water   0.02636   0.00179          +0.02455
+extra   0.00247   0.00047          +0.00200

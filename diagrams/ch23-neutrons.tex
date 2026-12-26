@@ -1,0 +1,21 @@
+% Chapter 23: fate of the 2.43 neutrons of one fission in the HRR and the
+% capture-gamma energy of each fate. Data: companion/ch23/expected/
+% l_capture_balance.txt (l_capture.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, width=105mm, height=62mm, bar width=4.2mm,
+      xmin=0, xmax=1.25, ymin=0.4, ymax=6.6, ytick={1,...,6}, ymajorgrids=false, xmajorgrids=true,
+      yticklabels={{بیرون قلب، هیدروژن}, {آلومینیم، قلب}, {هیدروژن، قلب}, {اورانیم ۲۳۸}, {اورانیم ۲۳۵}, {شکافت بعدی}},
+      y tick label style={font=\footnotesize, text=cInk},
+      xlabel={نوترون در هر شکافت}]
+    \addplot[draw=c1, fill=c1!45] coordinates {(0.9224,1) (0.0426,2) (0.0754,3) (0.2200,4) (0.1694,5) (1.0,6)};
+    \node[anchor=west, font=\footnotesize, text=cInkB] at (axis cs:1.02,1) {$2.05$};
+    \node[anchor=west, font=\footnotesize, text=cInkB] at (axis cs:1.02,2) {$0.33$};
+    \node[anchor=west, font=\footnotesize, text=cInkB] at (axis cs:1.02,3) {$0.17$};
+    \node[anchor=west, font=\footnotesize, text=cInkB] at (axis cs:1.02,4) {$1.06$};
+    \node[anchor=west, font=\footnotesize, text=cInkB] at (axis cs:1.02,5) {$1.11$};
+    \node[anchor=west, font=\footnotesize\bfseries, text=cInk] at (axis cs:1.02,6.35) {فوتون، $\mathrm{MeV}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

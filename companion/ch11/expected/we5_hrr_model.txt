@@ -1,0 +1,49 @@
+cells x, y (12 per pitch) ........ 144 x 156
+unknowns (two groups) ............ 44928
+axial buckling (pi/(H+2 delta))^2 .. 1.7087e-03 1/cm2
+fission rate at 10 MW ............ 3.100e+17 1/s
+axial mean / midplane of c(z) .... 0.7627
+
+Mesh study; thermal flux of the trap centre and the trap mean over
+the fuel mean. Limit: error ~ h^2, from the two finest meshes
+cells per pitch        k  centre/fuel  mean/fuel
+---------------  -------  -----------  ---------
+2                1.03983        4.869      4.869
+4                1.05138        5.189      4.276
+6                1.05533        5.250      4.087
+8                1.05695        5.272      4.010
+12               1.05821        5.287      3.951
+24               1.05901        5.295      3.914
+limit            1.05927        5.298      3.901
+published centre/fuel: CNEA, ANL, EIR .... 5.70, 5.78, 6.19
+ANL DIF2D, LEU BOL, water trap ... 1.02127
+EIR, five groups, LEU BOL ........ 1.0178
+model (12 per pitch) - ANL, rho .. 0.0342
+model (12 per pitch) - EIR, rho .. 0.0375
+
+Fluxes at 10 MW, n/(cm2 s) (axial averages unless 'midplane'):
+quantity                    model         ANL  model/ANL
+---------------------  ----------  ----------  ---------
+core fast (>0.625 eV)  1.5235e+14  1.6571e+14      0.919
+core thermal           4.1244e+13  4.4719e+13      0.922
+trap thermal           1.6295e+14  1.9017e+14      0.857
+trap centre thermal    2.1804e+14  2.5852e+14      0.843
+trap centre, midplane  2.8588e+14  3.3896e+14      0.843
+trap/core thermal (model) ........ 3.95
+trap/core thermal (ANL) .......... 4.25
+
+Lambda, adjoint-weighted ......... 41.16 us
+Lambda, flux-weighted only ....... 63.55 us
+Lambda, ANL (TECDOC-643) ......... 43.74 us
+Lambda, one speed 2.48e5 cm/s .... 51.94 us
+Parts of the generation time, us (thermal group by material):
+weight      fast   fuel  water  graphite
+----------  ----  -----  -----  --------
+importance  3.03  22.74  11.36      4.03
+one         3.46  15.07  39.62      5.41
+
+point         phi2/phi1  phi2+/phi1+
+------------  ---------  -----------
+trap centre       1.553        0.823
+next element      0.334        1.402
+graphite          0.569        1.365

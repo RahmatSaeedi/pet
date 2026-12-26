@@ -1,0 +1,36 @@
+Physical delayed fraction beta = nu_d/nu (thermal; U-238 at 2 MeV)
+nuclide  nu_d VIII.0  nu_d IV      nu  beta VIII.0
+-------  -----------  -------  ------  -----------
+U-235        0.01585  0.01670  2.4298      0.00652
+U-238        0.04400  0.04400  2.6194      0.01680
+Pu-239       0.00645  0.00645  2.8780      0.00224
+Pu-241       0.01620  0.01620  2.9400      0.00551
+IV: U-235 and Pu-239 only; U-238 and Pu-241 repeat VIII.0
+
+plutonium share of all fissions, end of cycle .. 0.0651
+beta, fresh fuel (VIII.0) ........ 0.006578
+beta, end of cycle (VIII.0) ...... 0.006282
+change of beta with burnup ....... -0.045
+beta, end of cycle (IV) .......... 0.006603
+importance ratio in the report, 0.007275/beta(IV) .. 1.102
+importance ratio of the age model .. 1.145
+
+Factors on (estimate of WE 12-9) / (report)
+cause               factor
+------------------  ------
+plutonium left out   1.047
+library              0.951
+importance ratio     1.039
+product of the three ............. 1.035
+estimate / report ................ 1.035
+the same with IV yields .......... 1.088
+
+beta_eff HEU / LEU in the report .. 1.046
+beta HEU (U-235 alone) / LEU burned, IV .. 1.041
+the same core at four laboratories of the report (LEU)
+laboratory  beta_eff  Lambda us
+----------  --------  ---------
+ANL         0.007275      43.74
+INTERATOM   0.007320          -
+JAERI       0.007219      44.39
+JEN         0.007130      38.00

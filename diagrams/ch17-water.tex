@@ -1,0 +1,15 @@
+% Chapter 17: thermal utilization of the plate cell. Two methods fed with the
+% same wrong water constant agree; a calculation with its own data does not.
+% Values: Ch 16, lesson sec-ch16-j-codes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, height=52mm, xmin=0.888, xmax=0.914, xtick distance=0.004, ymin=0.3, ymax=4.7, ytick={1,2,3,4},
+      yticklabels={مونت‌کارلو با داده نقطه‌ای, برنامه ۱ با ثابت درست, برنامه ۲ با ثابت غلط, برنامه ۱ با ثابت غلط},
+      yticklabel style={font=\footnotesize, text=cInk}, xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=3}, xlabel={سهم مغز سوخت از جذب حرارتی}]
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c5] coordinates {(0.8929,4) (0.8929,3)};
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c1] coordinates {(0.9089,2)};
+    \addplot[only marks, mark=square*, mark size=2.6pt, color=c3] coordinates {(0.9063,1)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

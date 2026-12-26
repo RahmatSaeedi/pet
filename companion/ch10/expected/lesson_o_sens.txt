@@ -1,0 +1,12 @@
+Relative sensitivities to the water constants (trap and
+reflector together), central differences +-2 %, mesh 0.2 cm
+base ratio (centre / fuel phi2) .. 6.75640
+base k ........................... 1.18046
+constant  S(ratio)     S(k)
+--------  --------  -------
+D1         +0.2543  -0.0831
+D2         -0.4120  +0.0183
+Sa2        -0.2985  -0.0590
+S12        +0.6142  -0.0040
+first order, 5 % each: sd(ratio)/ratio .. 0.0419
+first order, 5 % each: sd(k)/k ... 0.00518

@@ -1,0 +1,27 @@
+% Chapter 5 map (v5): one telephone call, six stations, read right to left in
+% two rows; each station shows its question and the tool it leaves behind.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \tikzset{q/.style={font=\footnotesize, text=cInkB, align=center, text width=40mm},
+           st/.style={minimum width=38mm, minimum height=9mm, align=center, font=\small\bfseries}}
+  \node[blkWarn, minimum width=128mm, minimum height=10mm, font=\small] (top) at (6.2,2.0)
+    {ساعت ۵:۱۰ صبح: سیکلوترون روشن نمی‌شود. به چه کسی زنگ بزنیم؟};
+  \node[blkA, st] (a) at (10.7,0) {۱. فاصله};
+  \node[blkA, st] (b) at (6.2,0) {۲. فعالیت ویژه};
+  \node[blkB, st] (c) at (1.7,0) {۳. قابلیت اطمینان};
+  \node[blkB, st] (d) at (10.7,-3.0) {۴. هزینه};
+  \node[blkD, st] (e) at (6.2,-3.0) {۵. تصمیم};
+  \node[blkC, st] (f) at (1.7,-3.0) {۶. مسیر هر محصول};
+  \node[q] at (10.7,-1.05) {از چه فاصله‌ای می‌توان خرید؟};
+  \node[q] at (6.2,-1.05) {در یک گیگابکرل\\چقدر ماده هست؟};
+  \node[q] at (1.7,-1.05) {سالی چند روز خالی داریم؟};
+  \node[q] at (10.7,-4.05) {هر دوز چقدر تمام می‌شود؟\\چرا همین امروز؟};
+  \node[q] at (6.2,-4.05) {تغییر کدام وزن\\گزینه اول را عوض می‌کند؟};
+  \node[q] at (1.7,-4.05) {رآکتور، سیکلوترون،\\ژنراتور یا خرید؟};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+  \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+  \draw[flow] (c.south) ++(0,-0.95) -- ++(0,-0.35) -| (d.north);
+  \draw[flow] (top.south -| a) -- (a.north);
+\end{tikzpicture}}
+\end{document}

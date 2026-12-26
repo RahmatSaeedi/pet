@@ -1,0 +1,18 @@
+% Chapter 12: subcritical core with a constant source, in equilibrium at -1 $;
+% steps to -0.5 $ and to -0.1 $ (ANL groups). New levels 2 and 10.
+% Data: diagrams/data/ch12-sourcestep.csv (companion/ch12/l_story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=15, ymin=0, ymax=11, clip=true,
+      xlabel={زمان پس از پله (دقیقه)}, ylabel={توان نسبت به توان اول},
+      xtick={0,3,6,9,12,15}, ytick={0,1,2,4,6,8,10}]
+    \addplot[s1, line width=1.5pt] table[x expr=\thisrow{t}/60, y=m01, col sep=comma] {data/ch12-sourcestep.csv};
+    \addplot[s2, line width=1.5pt] table[x expr=\thisrow{t}/60, y=m05, col sep=comma] {data/ch12-sourcestep.csv};
+    \draw[sLimit] (axis cs:0,10) -- (axis cs:15,10);
+    \draw[sLimit] (axis cs:0,2) -- (axis cs:15,2);
+    \node[note, text=cInk, anchor=north west] at (axis cs:5.2,8.0) {پله به $-0.1$ دلار: توان ده برابر};
+    \node[note, text=cInk, anchor=north west] at (axis cs:5.2,1.85) {پله به $-0.5$ دلار: توان دو برابر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

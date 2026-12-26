@@ -1,0 +1,44 @@
+random weights around the base weights, Dirichlet (Chapter 5 form)
+P(go) = share of weight draws that clear the threshold (and the gates)
+kappa  case  P(sum ok)      se  P(go gated)
+-----  ----  ---------  ------  -----------
+50        A     0.9999  0.0001       0.9999
+50        B     1.0000  0.0000       0.0000
+10        A     0.9754  0.0011       0.9754
+10        B     0.9889  0.0007       0.0000
+draws per cell ................... 20000
+
+a threshold that moves: case A total and case B total against it
+threshold  A clears  B clears
+---------  --------  --------
+70             True      True
+75             True      True
+80             True      True
+85            False     False
+
+the gate removes compensation: one criterion at 40, all others at 90
+crit at 40  total  sum ok  gate ok  verdict
+----------  -----  ------  -------  -------
+SF          81.00    True    False    no-go
+RP          82.00    True    False    no-go
+VH          84.00    True     True       go
+QC          84.00    True     True       go
+DO          85.00    True     True       go
+ST          84.00    True     True       go
+PR          85.00    True     True       go
+OI          85.00    True     True       go
+
+single shortfalls the weighted sum alone accepts .. 8
+single shortfalls the gated rule accepts .. 6
+
+a gate minimum that moves: verdicts of A and B and single shortfalls accepted
+gate min  case A  case B  of 8 accepted
+--------  ------  ------  -------------
+50            go      go              6
+60            go      go              6
+61            go   no-go              6
+70            go   no-go              6
+80            go   no-go              6
+90            go   no-go              6
+91         no-go   no-go              0
+95         no-go   no-go              0

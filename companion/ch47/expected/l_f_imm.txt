@@ -1,0 +1,26 @@
+total stress at the raft base (3 m) .. 54.486 kPa
+net pressure = gross - sigma_v(3 m) .. 65.514 kPa
+constrained modulus M (E 25 MPa, nu 0.3) .. 33653.8 kPa
+M / E ............................ 1.3462
+M/E at nu = 0.49 (towards the incompressible limit) .. 17.11
+
+sand under the raft base, depth 3-6 m (z' = depth below the base 0-3 m)
+  z' m   stress under centre (kPa)   share of net
+  0.25        65.5137               1.0000
+  0.75        65.5005               0.9998
+  1.50        65.4061               0.9983
+  2.25        65.1603               0.9946
+  2.75        64.8848               0.9904
+
+settlement of the sand = sum of dsigma dz / M, midpoint rule with n slices
+  n =  1   S =    5.8305 mm
+  n =  2   S =    5.8237 mm
+  n =  4   S =    5.8221 mm
+  n =  8   S =    5.8217 mm
+  n = 16   S =    5.8216 mm
+  successive differences (mm): 0.0068, 0.0016, 0.0004, 0.0001
+n = 400, exact rectangle ......... 5.8216 mm
+n = 400, 2:1 spreading ........... 5.1921 mm
+ratio 2:1 / exact ................ 0.8919
+hand estimate: qnet * 3 / M (no decay) .. 5.8401 mm
+all the sand down to the clay (z' = 0-5 m) .. 9.6049 mm

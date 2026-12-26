@@ -1,0 +1,16 @@
+% Chapter 7, lesson g-multiplying: one generation of 100 neutrons in the
+% 300 cm bare slab of the U-235/graphite mixture (k = 0.980).
+% Numbers: companion/ch07/expected/bare_k.txt, row 300.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, n/.style={blk, text width=26mm}]
+  \node[n, draw=c3, fill=c3!10] (a) at (11,0) {تولید\\ \textbf{۱۰۰}};
+  \node[n] (b) at (6.8,0) {جذب در تیغه\\ \textbf{۸۵}};
+  \node[n, draw=c1, fill=c1!9] (c) at (2.6,0) {جذب در سوخت\\ \textbf{۴۷٫۵}};
+  \node[n, draw=c3, fill=c3!10] (d) at (-1.6,0) {تولید نسل بعد\\ \textbf{۹۸}};
+  \node[n, draw=c2, fill=c2!9] (l) at (8.9,-2.3) {نشت\\ \textbf{۱۵}};
+  \node[n, draw=c5, fill=c5!7] (g) at (4.7,-2.3) {جذب در گرافیت\\ \textbf{۳۸}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- node[note, above] {$\times\,2.065$} (d);
+  \draw[flow, draw=c2] (a.south) |- (l.east); \draw[flow, draw=c5] (b.south) |- (g.east);
+\end{tikzpicture}}
+\end{document}

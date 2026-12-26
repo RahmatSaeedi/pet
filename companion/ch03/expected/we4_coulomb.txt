@@ -1,0 +1,41 @@
+Coulomb barrier of a proton on Ni-64 and Y-89 (MeV)
+
+system     r0 fm  V_C cm  V_C lab
+---------  -----  ------  -------
+p + Ni-64   1.20   6.720    6.826
+p + Ni-64   1.25   6.451    6.553
+p + Ni-64   1.60   5.040    5.119
+p + Y-89    1.20   8.564    8.661
+p + Y-89    1.25   8.221    8.314
+p + Y-89    1.60   6.423    6.496
+
+(p,n) threshold vs barrier (r0 = 1.2 fm), lab MeV
+reaction          T_th  V_C lab  barrier/thr
+---------------  -----  -------  -----------
+Ni-64(p,n)Cu-64  2.496    6.826         2.73
+Y-89(p,n)Zr-89   3.657    8.661         2.37
+
+s-wave penetration at lab energy E (r0 = 1.2 fm): WKB through
+the barrier, and its low-energy limit exp(-2 pi eta)
+system     E MeV        WKB  exp(-2 pi eta)
+---------  -----  ---------  --------------
+p + Ni-64    3.0  2.801e-02       1.061e-07
+p + Ni-64    5.0  4.497e-01       3.961e-06
+p + Ni-64    6.0  8.100e-01       1.171e-05
+p + Ni-64    8.0  1.000e+00       5.360e-05
+p + Ni-64   12.0  1.000e+00       3.258e-04
+p + Y-89     4.2  2.682e-02       6.168e-09
+p + Y-89     5.0  9.460e-02       2.989e-08
+p + Y-89     6.0  2.808e-01       1.352e-07
+p + Y-89     8.0  8.821e-01       1.126e-06
+p + Y-89    12.0  1.000e+00       1.390e-05
+
+Y-89 barrier, r0 1.6 vs 1.2 ...... 0.750 (ratio)
+
+p + Ni-64 at 3 MeV lab (r0 = 1.2 fm): barrier geometry
+contact radius R ................. 6.00 fm
+outer turning point r_b .......... 13.65 fm
+forbidden width r_b - R .......... 7.65 fm
+r_b / R .......................... 2.28
+centrifugal term at R, l = 1 ..... 1.170 MeV
+centrifugal term at R, l = 2 ..... 3.511 MeV

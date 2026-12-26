@@ -1,0 +1,19 @@
+days until the first vial, every one of 128 sets of faults played to the end
+rule    at once  all seven  four after
+------  -------  ---------  ----------
+base       6.55       5.55        4.95
+crews2     6.55       4.05        3.95
+crews3     6.55       3.55        3.95
+crews7     6.55       2.55        3.45
+twice      6.55       6.60        5.55
+water      7.15       5.55        5.55
+water late, five tested alone .... 5.15 d
+drawn faults, 200000 campuses, seed 65
+  now: 6.550 +- 0.008
+  all: 5.550 +- 0.001
+  after: 4.950 +- 0.003
+  share after<now ................ 0.759
+  share after<all ................ 0.783
+  share all<now .................. 0.618
+  share after first of the three .. 0.595
+  first attempt good ............. 0.0822

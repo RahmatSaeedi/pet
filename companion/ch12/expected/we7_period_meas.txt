@@ -1,0 +1,13 @@
+Synthetic record: +0.20 $ step, HRR families
+true stable period ............... 34.919 s
+fit from 60 s: mean T ............ 34.900 s
+   standard deviation of T ....... 0.030 s
+fit from 10 s: mean T ............ 34.525 s
+   standard deviation of T ....... 0.029 s
+
+Fitted period (60 s wait) converted with each data set
+set                  rho pcm  book $   own $  1 sd cents
+-------------------  -------  ------  ------  ----------
+HRR (ANL, LEU)        145.55  0.2001  0.2001       0.011
+U-235 ENDF/B-VIII.0   117.92  0.1621  0.1808       0.009
+U-235 Keepin          134.66  0.1851  0.2071       0.010

@@ -1,0 +1,45 @@
+urinary fraction f ............... 0.20
+biological rate k (1/min) ........ 0.030
+physical rate lambda (1/min) ..... 0.00631
+
+first void (h)  A~ (Bq s/Bq)  relative
+--------------  ------------  --------
+1.0                    415.1      1.00
+2.0                    695.7      1.68
+3.0                    962.0      2.32
+4.0                   1152.6      2.78
+
+never void (A~ to 24 h) .......... 1569.7
+
+S upper bound, wall 50 g (Gy/Bq s) .. 7.7427e-13
+D upper bound, void 1 h (mGy/MBq) .. 0.321
+D upper bound, void 2 h (mGy/MBq) .. 0.539
+D upper bound, void 3 h (mGy/MBq) .. 0.745
+D upper bound, void 4 h (mGy/MBq) .. 0.892
+ICRP 128 bladder wall (mGy/MBq) .. 0.130
+published wall dose / model dose, void 1 h .. 0.404
+published wall dose / model dose, void 2 h .. 0.241
+published wall dose / model dose, void 3 h .. 0.175
+published wall dose / model dose, void 4 h .. 0.146
+
+on equal terms: voids at 3.5, 7, ... h (ICRP 128 as quoted by Kamp 2023)
+A~ (Bq s/Bq) ..................... 1066.0
+model dose, all positron energy in the wall (mGy/MBq) .. 0.825
+ICRP 128 / model ................. 0.158
+half the dose of 200 g of urine, S (Gy/Bq s) .. 9.678e-14
+S wall model / S half urine ...... 8.00
+inner face of the wall, every 3.5 h (mGy/MBq) .. 0.103
+two source organs for one target, first void 2 h (mGy/MBq)
+  from the urine ................. 0.0673
+  from the rest of the body (decays, dose) .. 8806  0.0045
+
+
+first cycle only (0 -> 1 h): sensitivity to the excretion rate k
+k (1/min)  A~ cycle (Bq s/Bq)
+---------  ------------------
+0.01                    140.1
+0.03                    306.3
+0.10                    486.6
+1.00                    587.4
+limit k -> infinity .............. 599.3
+k = 0.03 as share of the limit ... 0.511

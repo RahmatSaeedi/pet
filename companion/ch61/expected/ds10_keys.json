@@ -1,0 +1,74 @@
+{
+ "ds10.lost_before": {
+  "value": 0.0,
+  "unit": "count",
+  "note": "appointments lost, delay before the beam is switched on; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_beam": {
+  "value": 1.0,
+  "unit": "count",
+  "note": "appointments lost, delay middle of the bombardment, beam minutes not made up; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_cell": {
+  "value": 1.0,
+  "unit": "count",
+  "note": "appointments lost, delay synthesis, before the vials are filled; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_tests": {
+  "value": 3.0,
+  "unit": "count",
+  "note": "appointments lost, delay quality tests, after the vials are filled; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_road": {
+  "value": 1.0,
+  "unit": "count",
+  "note": "appointments lost, delay on the road, van of hospital B only; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_ward": {
+  "value": 1.0,
+  "unit": "count",
+  "note": "appointments lost, delay hospital B after three injections; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.exact_batch_GBq": {
+  "value": 46.31845787211724,
+  "unit": "GBq",
+  "note": "activity at end of bombardment that serves 18 patients with 15 % residue and NO margin (Chapters 58, 60, 61)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.margin_beam_min": {
+  "value": 1.3391192500930735,
+  "unit": "min",
+  "note": "more beam time for a margin of 10 min in every vial; one target, 50 uA, beam 19.2 min; covers one delay, and only if appointments slide",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.margin_activity": {
+  "value": 0.06518171749863222,
+  "unit": "fraction",
+  "note": "more activity for a margin of 10 min; base: the batch without margin",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ }
+}

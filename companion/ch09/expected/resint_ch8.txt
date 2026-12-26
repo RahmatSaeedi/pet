@@ -1,0 +1,10 @@
+Chapter 8 table (NR, 293.6 K) -> this table, one change per column
+A Ch 8 | B T = 293.15 K | C no interference | D no sqrt(Er/E) |
+E this chapter's lines (1/E = 1/Er, +-60 Gamma + closed wings) |
+F E + 1/v tail above 0.625 eV
+sigma_d       A       B       C       D       E       F
+-------  ------  ------  ------  ------  ------  ------
+10        10.69   10.68    9.13    8.56    8.44    9.52
+100       21.61   21.61   21.12   20.51   20.35   21.43
+1000      68.14   68.12   67.99   67.37   67.19   68.27
+dilute   269.98  269.98  269.98  269.35  269.15  270.23

@@ -1,0 +1,15 @@
+% Chapter 26: thermal flux along the middle of the trap. Data: data/ch26-trap-profile.csv (l_depression.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-4, xmax=4, ymin=0, ymax=1.6, xtick={-4,-3,-2,-1,0,1,2,3,4}, ytick={0,0.4,0.8,1.2,1.6},
+      xlabel={فاصله از مرکز تله شار ($\mathrm{cm}$)}, ylabel={شار بر میانگین تله شار خالی}]
+    \addplot[s1] table[x=x, y=empty, col sep=comma] {data/ch26-trap-profile.csv};
+    \addplot[s2] table[x=x, y=small, col sep=comma] {data/ch26-trap-profile.csv};
+    \addplot[s3] table[x=x, y=big, col sep=comma] {data/ch26-trap-profile.csv};
+    \node[note, anchor=south] at (axis cs:0,1.47) {خالی};
+    \draw[cInkB] (axis cs:0.45,1.07) -- (axis cs:2.2,1.42) node[right, note] {شعاع $1\ \mathrm{mm}$};
+    \draw[cInkB] (axis cs:0.9,0.45) -- (axis cs:1.7,0.28) node[right, note] {شعاع $6\ \mathrm{mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+HRR flux trap (teaching value): neutron density and rates
+conventional thermal flux n v0 ... 1.600e+14 1/(cm2 s)
+neutron density n = phi / v0 ..... 7.273e+08 1/cm3
+water molecules per cm3 (38 C) ... 3.319e+22 1/cm3
+water molecules per neutron ...... 4.56e+13
+
+Au atoms per cm3 (metal) ......... 5.9070e+22 1/cm3
+Sigma_gamma of gold at 2200 m/s .. 5.8272 1/cm
+capture rate density Sigma phi ... 9.324e+14 1/(cm3 s)
+capture rate per Au atom sigma phi .. 1.578e-08 1/s
+
+epithermal flux per lethargy phi/f .. 6.957e+12 1/(cm2 s)
+flux in one energy decade of 1/E .. 1.602e+13 1/(cm2 s)

@@ -1,0 +1,13 @@
+% Chapter 38: the opening puzzle: two channels, the product and the record.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blk, minimum width=34mm] (a) at (9.2,1.3) {کانال الف\\$120$ خرابی};
+  \node[blk, minimum width=34mm] (b) at (9.2,-0.7) {کانال ب\\$120$ خرابی};
+  \node[note] at (9.2,2.45) {$12\,000$ بار نیاز، هر دو کانال با هم};
+  \node[blkA, minimum width=52mm] (m) at (2.6,1.3) {ضرب مدیر: $0.01\times0.01$\\$1$ یا $2$ بار خرابی هر دو};
+  \node[blkWarn, minimum width=52mm] (r) at (2.6,-0.7) {پرونده\\$13$ بار خرابی هر دو};
+  \draw[flow] (a.west) -- (m.east); \draw[flow] (b.west) -- (m.east);
+  \draw[flow] (a.west) -- (r.east); \draw[flow] (b.west) -- (r.east);
+\end{tikzpicture}}
+\end{document}

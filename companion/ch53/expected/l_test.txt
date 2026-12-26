@@ -1,0 +1,44 @@
+lambda_DU ........................ 1.600e-06 1/h
+T_proof .......................... 4380 h
+x = lambda T ..................... 0.00701
+
+mean missed-trip probability over one interval (hidden failures only)
+koon          exact      leading      q_avg^j  naive/exact
+------  -----------  -----------  -----------  -----------
+1oo1     3.4958e-03   3.5040e-03   3.5040e-03       1.0023
+1oo2     1.6285e-05   1.6371e-05   1.2278e-05       0.7539
+2oo3     4.8684e-05   4.9112e-05   3.6834e-05       0.7566
+2oo4     3.3987e-07   3.4418e-07   1.7209e-07       0.5063
+leading = integral of the leading term; q_avg^j = product of means
+
+sampled check with EXAGGERATED lambda (x = 0.0876) so that pairs occur
+koon          exact      sampled   se(sampled)   (mc-ex)/se
+------  -----------  -----------  ------------  -----------
+1oo2     2.3965e-03   2.4085e-03      1.43e-05        +0.84
+2oo3     6.8867e-03   6.9050e-03      2.41e-05        +0.76
+2oo4     5.7510e-04   5.6703e-04      6.20e-06        -1.30
+histories per row ................ 6000000
+
+interval sweep: hidden part + test-downtime part
+1oo1: channel out for t_test every T: downtime term t_test / T
+2oo3, bypass REMOVES the tested channel (2oo2 left): term
+  (3 t_test / T) x P(miss | 2oo2) with P ~ lambda T (two channels, T/2 each)
+2oo3, bypass counts as TRIPPED (1oo2 left): term ~ (3 t_test/T)(lambda T/2)^2
+T (h)      1oo1 sum    2oo3 hid    dwn(rem)    2oo3 sum    dwn(trp)
+-------  ----------  ----------  ----------  ----------  ----------
+730       1.954e-03   1.362e-06   4.800e-06   6.162e-06   1.402e-09
+2190      2.209e-03   1.222e-05   4.800e-06   1.702e-05   4.205e-09
+4380      3.732e-03   4.868e-05   4.800e-06   5.348e-05   8.410e-09
+8760      7.122e-03   1.930e-04   4.800e-06   1.978e-04   1.682e-08
+17520     1.407e-02   7.588e-04   4.800e-06   7.636e-04   3.364e-08
+sum = hidden + downtime; dwn(rem) is independent of T: 3 lambda t_test
+3 lambda t_test .................. 4.800e-06
+
+optimum T, 1oo1: sqrt(2 t/lam) ... 1118.0 h
+1oo1 total at that T ............. 1.7889e-03
+1oo1 total at T_proof ............ 3.7323e-03
+relative saving, base T_proof total .. 0.5207
+
+Chapter 38 key standby.test_interval_opt_h (tag m), re-evaluated
+key value ........................ 1414.214 h
+sqrt(2 x 0.5 / 5e-7) ............. 1414.214 h

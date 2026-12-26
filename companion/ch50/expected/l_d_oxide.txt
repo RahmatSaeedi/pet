@@ -1,0 +1,28 @@
+Lesson d4: oxide growth against pH (Chapter 24 rows, read by name) and the
+Pilling-Bedworth check of the retained fraction
+Griess a, pH 5.0 (mil) ........... 443
+Griess a, pH 5.7-7.0 (mil) ....... 1200
+ratio of the two prefactors ...... 2.709
+time exponent p, activation temperature b .. 0.778, 4600 K
+
+illustration (an EXTRAPOLATION: Chapter 24 prints the validity ranges)
+t h    oxide pH 5.0 um    oxide pH 5.7-7.0 um    penetration um (pH 5.7-7)
+    100         0.331                0.896                   0.640
+   1000         1.983                5.371                   3.837
+  10000        11.893               32.217                  23.012
+surface temperature used: 55 C (classroom value; Chapter 24 has the range)
+
+corrosion current density this penetration would mean (lesson d3)
+penetration per 1 uA/cm2 ......... 10.899 um/a
+t h    mean penetration rate um/a    equivalent j uA/cm2    j / A-985
+  1000               33.63                  3.09          30.9
+ 10000               20.17                  1.85          18.5
+(an EXTRAPOLATION, as above; not the pool's heat flux or velocity)
+
+M(AlOOH) from the book atomic weights .. 59.988 g/mol
+Pilling-Bedworth ratio, boehmite .. 1.987
+retained fraction (Chapter 24, Griess) .. 0.70
+oxide per penetration if all retained .. 1.987
+PBR x retained fraction .......... 1.391
+Chapter 24 measured thickness/penetration .. 1.40
+for reference: PBR of Al2O3 (3.95 g/cm3 recalled) .. 1.291

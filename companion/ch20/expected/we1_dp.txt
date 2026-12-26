@@ -1,0 +1,26 @@
+WE 20-1: one standard assembly at its network flow
+element flow (m3/h) .............. 38.263
+velocities box / channel / nozzle (m/s) .. 1.985 / 3.064 / 3.203
+dynamic pressures box/ch/noz (Pa) .. 1954 / 4654 / 5085
+sigma plates, sigma nozzle ....... 0.6434 / 0.6199
+K_in, K_out (channel velocity) ... 0.1389 / 0.1272
+Re, f (Blasius) .................. 20935 / 0.02630
+nozzle K: entry, contr, fric, exit .. 0.1318 0.1541 0.0241 1.0000
+nozzle Re nominal / operating flow .. 345176 / 329631
+nozzle f Blasius nom / op, Colebrook op .. 0.01305 / 0.01320 / 0.01421
+nozzle friction change, Colebrook op (Pa) .. 10.8
+
+term                               dp (Pa)    share
+--------------------------------  --------  -------
+pool -> upper box entry                670   0.0262
+box -> plates contraction              646   0.0252
+friction in the channels             17728   0.6918
+plates -> lower box expansion          592   0.0231
+lower box -> nozzle contraction        783   0.0306
+nozzle friction                        123   0.0048
+nozzle exit to the plenum             5085   0.1984
+total irreversible loss (Pa) ..... 25628
+network core loss (Pa) ........... 25628
+share of the plate region ........ 0.7401
+share of the end fittings ........ 0.2599
+hydrostatic gain over the plates (Pa) .. 6076

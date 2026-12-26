@@ -1,0 +1,54 @@
+# واپاشی، زنجیره‌های واپاشی و ژنراتورهای رادیونوکلئیدی {#sec-ch04}
+
+<!--
+  Chapter 4 (v5, readability rewrite). Plan and status: outline/plans/ch04-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch04/.
+-->
+
+{{< include /chapters/04/_04-a-goals.qmd >}}
+
+## نظریه {#sec-ch04-theory}
+
+{{< include /chapters/04/_04-b-chains.qmd >}}
+
+{{< include /chapters/04/_04-d-two.qmd >}}
+
+{{< include /chapters/04/_04-e-equilibrium.qmd >}}
+
+{{< include /chapters/04/_04-c-feeding.qmd >}}
+
+{{< include /chapters/04/_04-f-chains.qmd >}}
+
+{{< include /chapters/04/_04-f2-matrix.qmd >}}
+
+{{< include /chapters/04/_04-g-generators.qmd >}}
+
+{{< include /chapters/04/_04-i-life.qmd >}}
+
+{{< include /chapters/04/_04-h-quality.qmd >}}
+
+{{< include /chapters/04/_04-j-reactor.qmd >}}
+
+{{< include /chapters/04/_04-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch04-examples}
+
+{{< include /chapters/04/_04-m-examples.qmd >}}
+
+{{< include /chapters/04/_04-n-examples-extra.qmd >}}
+
+{{< include /chapters/04/_04-u-homayoun.qmd >}}
+
+{{< include /chapters/04/_04-w-pitfalls.qmd >}}
+
+{{< include /chapters/04/_04-w2-summary.qmd >}}
+
+{{< include /chapters/04/_04-x-exercises.qmd >}}
+
+{{< include /chapters/04/_04-v1-data.qmd >}}
+
+{{< include /chapters/04/_04-v-tools.qmd >}}
+
+{{< include /chapters/04/_04-y-references.qmd >}}
+
+{{< include /chapters/04/_04-z-scope.qmd >}}

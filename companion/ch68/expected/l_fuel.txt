@@ -1,0 +1,91 @@
+Lesson e-fuel: decay power of one standard element and of the pool
+physical elements per year (Ch 14) .. 19.37
+storage time (Ch 14) ............. 10 a
+elements stored after it (Ch 14) .. 194
+rate x time (consistency) ........ 193.7
+
+after discharge  total W (Ch22)  photon W (Ch32)  photon/total
+---------------  --------------  ---------------  ------------
+1 d                      1771.3           966.67         0.546
+1 week                    931.1           521.78         0.560
+30 d                      475.2           242.60         0.511
+100 d                     216.4            93.25         0.431
+1 a                        56.0             9.24         0.165
+10 a                        4.8             1.44         0.300
+photon/total: base = Chapter 22 TOTAL decay power of one element
+(same ten-cycle history in both chapters)
+
+log-log slope 1 a to 10 a ........ -1.067
+log-log slope 100 d to 1 a ....... -1.044
+
+pool power at shutdown, exact power-law pieces .. 6028.8 W
+same, trapezoid on the log-log curve .. 6028.9 W
+trapezoid / exact - 1 ............ 1.44e-05
+all elements at the 10 a value ... 931.2 W
+
+a after shutdown  pool W (extended)  fraction of shutdown value
+----------------  -----------------  --------------------------
+0                            6028.8                       1.000
+5                            1031.0                       0.171
+10                            629.5                       0.104
+20                            354.9                       0.059
+ages beyond 10 a continue the 1 a to 10 a slope (an extension, not data)
+
+a after  pool W  extension share  slope -0.8  slope -0.5
+-------  ------  ---------------  ----------  ----------
+5        1031.0            0.361       1.020       1.045
+10        629.5            1.000       1.098       1.223
+20        354.9            1.000       1.271       1.665
+slope columns: pool power over base pool power, slope beyond 10 a replaced
+
+Chapter 22 model reproducing its own printed table (the route named)
+after discharge  printed W    model W  model/printed - 1
+---------------  ---------  ---------  -----------------
+1 d                 1771.3  1771.3177            1.0e-05
+1 week               931.1   931.1337            3.6e-05
+30 d                 475.2   475.2034            7.2e-06
+100 d                216.4   216.4326            1.5e-04
+1 a                   56.0    55.9822           -3.2e-04
+10 a                   4.8     4.7972           -5.8e-04
+
+Chapter 22 decay-heat fit range fit_t_max_s (A-420) .. 1e+09 s
+  the same in years .............. 31.7 a
+  life of this chapter over that range .. 1.26
+
+one element past the printed table: three routes
+age a  slope ext W  Ch22 model W  Cs-137 W  model/ext  Cs/model-1
+-----  -----------  ------------  --------  ---------  ----------
+10          4.8000        4.7972    4.8000      0.999      +0.001
+15          3.1143        4.1858    4.2776      1.344      +0.022
+20          2.2912        3.7045    3.8121      1.617      +0.029
+30          1.4865        2.9303    3.0275      1.971      +0.033
+40          1.0936        2.3389    2.4044      2.139      +0.028
+slope ext: the 1 a to 10 a slope continued past the table
+
+from age a  model slope over the next octave
+----------  --------------------------------
+10                                    -0.373
+15                                    -0.514
+20                                    -0.663
+30                                    -0.941
+
+a after  slope ext W  Ch22 model W  Cs-137 W  model/ext  of shutdown
+-------  -----------  ------------  --------  ---------  -----------
+0             6028.8        6028.8    6028.8      1.000       1.0000
+5             1031.0        1092.2    1098.0      1.059       0.1812
+10             629.5         814.0     829.6      1.293       0.1350
+15             454.2         719.1     739.4      1.583       0.1193
+20             354.9         638.3     658.6      1.798       0.1059
+30             246.1         507.1     522.9      2.061       0.0841
+base of model/ext: this chapter's slope-extension value at the same time
+
+the slope band of the table above against the model
+a after  test slope  band W  Ch22 model W  band/model
+-------  ----------  ------  ------------  ----------
+5              -0.8  1051.8        1092.2       0.963
+5              -0.5  1077.0        1092.2       0.986
+10             -0.8   691.0         814.0       0.849
+10             -0.5   770.0         814.0       0.946
+20             -0.8   450.9         638.3       0.706
+20             -0.5   590.8         638.3       0.926
+band/model below 1: the sensitivity band does NOT contain the model

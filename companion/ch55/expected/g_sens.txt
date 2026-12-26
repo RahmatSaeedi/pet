@@ -1,0 +1,12 @@
+g-sens: twenty per cent in the start, C0/L = 1e6
+sigma_t in half-lives ............ 0.2885
+relative spread of the time ...... 0.01448
+ln(C0/L) ......................... 13.8155
+F-18: time, sigma_t .............. 1.5194 0.022 d
+Co-58: time, sigma_t ............. 1412.4 20.45 d
+Ge-68: time, sigma_t ............. 5400.5 78.18 d
+sampled sigma_t, F-18 ............ 0.5334 h
+formula .......................... 0.5279 h
+standard error, samples .......... 0.0027 h, n = 20000
+Ge-68 half-life, relative uncertainty .. 5.91e-04
+Ge-68: time change from it ....... 3.19 d

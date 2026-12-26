@@ -1,0 +1,31 @@
+E_r .............................. 6.67428 eV
+Gamma_n, Gamma_gamma, Gamma ...... 1.4923, 22.711, 24.203 meV
+sigma_0 (peak total, 0 K) ........ 24260 b
+sigma_gamma,0 = sigma_0 Gg/G ..... 22764 b
+sigma_p = 4 pi R^2 ............... 11.293 b
+sigma_d per U-238 atom ........... 837.0 b
+beta = (sigma_p + sigma_d)/sigma_0 .. 0.03497
+I_inf = (pi/2) sigma_0 Gg/E_r .... 129.671 b
+I_NR closed form, 0 K ............ 23.835 b
+I_WR closed form, 0 K ............ 24.420 b
+I_NR, I_WR numeric, 0 K .......... 24.302, 24.869 b
+I_NR, I_WR numeric, 293.6 K ...... 29.434, 30.256 b
+
+practical width and the largest energy loss at E_r
+Gamma_p = Gamma sqrt(sigma_0/(sigma_p+sigma_d)) .. 0.1294 eV
+(1 - alpha) E_r on H-1 ........... 6.6743 eV
+(1 - alpha) E_r on O-16 .......... 1.4897 eV
+(1 - alpha) E_r on Al-27 ......... 0.9274 eV
+(1 - alpha) E_r on U-238 ......... 0.1122 eV
+
+inside the fuel meat (Chapter 6 densities; others = Al + U-235)
+N U-238, N Al in the meat ........ 8.9005e+21, 3.8173e+22
+sigma_d per U-238 in the meat .... 9.62 b
+Gamma_p in the meat .............. 0.824 eV
+Gamma_p(meat) / U-238 max loss ... 7.35
+mixture / meat dilution .......... 87
+
+a neutron scattered by U-238 at the peak: chance to land within
+half the natural width (G/2) ..... 0.108
+half the practical width (Gp/2) .. 0.577
+mean loss on U-238 (1-alpha)E/2 .. 0.0561 eV

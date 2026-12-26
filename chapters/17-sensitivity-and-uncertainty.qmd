@@ -1,0 +1,52 @@
+# تحلیل حساسیت و عدم قطعیت {#sec-ch17}
+
+<!--
+  Chapter 17 (v5, readability rewrite). Plan and log: outline/plans/ch17-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch17/.
+  Order of the theory files: b, c, d, e, f, h, g, i, k (h before g: the
+  limits use the samples of f; the experiments come after them).
+-->
+
+{{< include /chapters/17/_17-a-goals.qmd >}}
+
+## نظریه {#sec-ch17-theory}
+
+{{< include /chapters/17/_17-b-language.qmd >}}
+
+{{< include /chapters/17/_17-c-sandwich.qmd >}}
+
+{{< include /chapters/17/_17-d-data.qmd >}}
+
+{{< include /chapters/17/_17-e-adjoint.qmd >}}
+
+{{< include /chapters/17/_17-f-sampling.qmd >}}
+
+{{< include /chapters/17/_17-h-statistics.qmd >}}
+
+{{< include /chapters/17/_17-g-experiments.qmd >}}
+
+{{< include /chapters/17/_17-i-campus.qmd >}}
+
+{{< include /chapters/17/_17-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch17-examples}
+
+{{< include /chapters/17/_17-m-examples.qmd >}}
+
+{{< include /chapters/17/_17-n-examples-extra.qmd >}}
+
+{{< include /chapters/17/_17-u-homayoun.qmd >}}
+
+{{< include /chapters/17/_17-w-pitfalls.qmd >}}
+
+{{< include /chapters/17/_17-w2-summary.qmd >}}
+
+{{< include /chapters/17/_17-x-exercises.qmd >}}
+
+{{< include /chapters/17/_17-v1-data.qmd >}}
+
+{{< include /chapters/17/_17-v-tools.qmd >}}
+
+{{< include /chapters/17/_17-y-references.qmd >}}
+
+{{< include /chapters/17/_17-z-scope.qmd >}}

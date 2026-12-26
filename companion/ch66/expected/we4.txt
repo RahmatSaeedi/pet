@@ -1,0 +1,24 @@
+WE 66-4: the year's outages against weekly supply (A-1314)
+planned weeks, standard outages only .. 7.749 wk
+unplanned weekly unavailability (from Chapter 5's 0.80) .. 0.0599
+partner weekly outage probability (Chapter 27) .. 0.15
+
+long jobs  extra d/a  planned wk  reactor wk avail
+---------  ---------  ----------  ----------------
+none             0.0        7.75            0.8000
+every 4         40.7       13.56            0.6949
+every 2         81.4       19.37            0.5899
+every 1        162.7       31.00            0.3797
+long jobs  any:formula     sim      se  avoid:formula     sim      se
+---------  -----------  ------  ------  -------------  ------  ------
+none            1.5600  1.5579  0.0083         0.4673  0.4758  0.0049
+every 4         2.3795  2.3653  0.0102         0.4673  0.4643  0.0048
+every 2         3.1991  3.2010  0.0117         0.4673  0.4664  0.0048
+every 1         4.8381  4.8459  0.0143         0.4673  0.4707  0.0048
+years simulated per cell ......... 20000
+
+Reactor-only Mo-99 weeks lost per year = planned + unplanned weeks
+long jobs none ................... 10.40 wk
+long jobs every 4 ................ 15.86 wk
+long jobs every 2 ................ 21.33 wk
+long jobs every 1 ................ 32.25 wk

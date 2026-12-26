@@ -1,0 +1,16 @@
+Two routes to Ga-68
+reaction             Q MeV  T_th MeV  target abund.
+----------------  --------  --------  -------------
+Ga-69(p,2n)Ge-68  -11.2027    11.367              -
+Zn-68(p,n)Ga-68    -3.7034     3.759         0.1845
+
+Q_EC Ge-68 -> Ga-68 .............. 107.3 keV
+Q_EC Ga-68 -> Zn-68 .............. 2921.1 keV
+half-life Ge-68 .................. 270.95 d
+half-life Ga-68 .................. 67.71 min
+
+Saturation factor after an irradiation of t hours
+nuclide        1 h       24 h      720 h
+-------  ---------  ---------  ---------
+Ge-68    1.066e-04  2.555e-03  7.388e-02
+Ga-68    4.589e-01  1.000e+00  1.000e+00

@@ -1,0 +1,15 @@
+flux of the section .............. 57.77 W/cm2
+rise, meat centre above water .... 36.66 K
+what changes                            change K
+--------------------------------------  --------
+axial conduction (1.15e-4 of the flux)    -0.004
+source shape in the meat, eps 0.032       -0.008
+k of the meat with temperature            +0.021
+10 % of the heat born in the clad         -0.208
+plate share, lower bound, for 0.955       -4.046
+plate share, upper bound, for 0.955       +0.795
+meat k 10 instead of 50 W/mK              +5.893
+h 20 % larger                             -5.660
+h 20 % smaller                            +8.491
+oxide, end of life, Pawel                 +0.187
+oxide, end of life, Griess               +21.277

@@ -1,0 +1,27 @@
+Chapter 49, lesson d3: sizing at the design wet-bulb, then L/G
+design wet-bulb, dry-bulb ........ 22.0, 32.0 degC
+range ............................ 7.2095 K
+approach = 30 - wet-bulb ......... 8.000 K
+demand at L/G = 1  ->  c ......... 0.730288
+exponent n (assumed A-962) ....... 0.60
+air mass flow G = L/(L/G) ........ 331.89 kg/s
+KaV = c L (mass-transfer conductance) .. 242.38 kg/s
+
+fixed tower: supply c (L/G)^-n against demand to hold 30 C
+L/G   supply  demand@30C  cold water  approach
+----  ------  ----------  ----------  --------
+0.60  0.9922      0.6483      27.223     5.223
+0.80  0.8349      0.6862      28.689     6.689
+1.00  0.7303      0.7303      30.000     8.000
+1.20  0.6546      0.7825      31.191     9.191
+1.50  0.5726      0.8828      32.801    10.801
+2.00  0.4818      1.1657      35.132    13.132
+
+secondary flow trade (same duty, cold water 30 C, air fixed)
+flow m3/h  range K  KaV/L need   KaV/G
+---------  -------  ----------  ------
+600         14.419      0.9850  0.4925
+900          9.613      0.8359  0.6269
+1200         7.209      0.7303  0.7303
+1800         4.806      0.5891  0.8837
+2400         3.605      0.4975  0.9951

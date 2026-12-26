@@ -1,0 +1,22 @@
+Lesson j5: the patient chain, stage by stage
+A0 250 MBq, injection at t = 0; visits per year as seen by each
+stage            sees              visits/a  uSv/visit  mSv/a at 1 m
+uptake room      room neighbour         750    17.9143     13.436
+walk to scanner  corridor              4500     0.0161      0.072
+set-up and scan  scan-room neighbour   2250     4.3317      9.746
+walk back        corridor              4500     0.0133      0.060
+toilet, 3 min    toilet neighbour      4500     0.4819      2.168
+
+sum of the per-visit entries at 1 m (uSv) .. 22.757
+uptake room share of that sum .... 0.787
+walks (both ways) share of that sum .. 0.00129
+walks, per year, corridor person at 1 m (mSv/a) .. 0.132
+uptake room, per year, one room, at 1 m (mSv/a) .. 13.436
+walks: patients seen / uptake-room patients seen .. 6.0
+
+Where the activity is at each stage (MBq)
+injection        t=    0 min  A=  250.0
+end of uptake    t=   60 min  A=  171.2
+start of scan    t=   70 min  A=  160.7
+end of scan      t=   90 min  A=  141.6
+toilet           t=  100 min  A=  133.0

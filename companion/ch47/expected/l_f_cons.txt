@@ -1,0 +1,30 @@
+clay 8-14 m, Cc = 0.30, e0 = 1.05, net pressure 65.514 kPa
+Cc / (1 + e0) .................... 0.14634
+mid-depth sigma_v0' .............. 119.629 kPa
+mid-depth delta sigma (z' = 8 m below the base) .. 55.956 kPa
+delta sigma / net ................ 0.8541
+log10((s0 + ds)/s0) .............. 0.16665
+one-layer settlement ............. 0.14633 m
+
+sublayers: n equal slices, each at its own mid-depth
+   n   settlement mm   change from the previous
+   1       146.328
+   2       147.504         +1.176
+   3       147.722         +0.218
+   6       147.854         +0.131
+  12       147.887         +0.033
+  24       147.895         +0.008
+Richardson estimate (order 2) from n = 12, 24 .. 147.898 mm
+
+  net x 0.8  n = 12:   122.639 mm  (0.8293 of base)
+  net x 1.2  n = 12:   171.541 mm  (1.1599 of base)
+  Cc x 0.8   n = 12:   118.309 mm  (0.8000 of base)
+  Cc x 1.2   n = 12:   177.464 mm  (1.2000 of base)
+
+  z m    sigma_v0'    delta sigma   ratio
+    8.5     99.052       61.461    0.620
+    9.5    107.283       59.467    0.554
+   10.5    115.514       57.181    0.495
+   11.5    123.745       54.690    0.442
+   12.5    131.976       52.076    0.395
+   13.5    140.206       49.410    0.352

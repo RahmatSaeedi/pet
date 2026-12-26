@@ -1,0 +1,31 @@
+scalar adjustment: parameter fuel S12, experiment E2
+prior u_p (%) .................... 1.5811
+S of E2 to it .................... -0.7438
+measurement u, deviation d (%) ... 2.00  -3.00
+gain G = u_p^2 S / (S^2 u_p^2 + v) .. -0.34544
+adjusted change of fuel S12 (%) .. +1.0363
+posterior u_p (%) ................ 1.3629
+
+GLS with E1 and E2 (all thirteen inputs, Eq. gls):
+parameter              change %  prior u %  post u %
+---------------------  --------  ---------  --------
+fuel D1                 -0.7929      2.236     1.856
+fuel D2                 +0.8706      2.236     2.118
+fuel Sa1                -0.1282      2.000     1.873
+fuel Sa2                -0.0290      0.251     0.250
+fuel nSf1               +0.1088      1.874     1.749
+fuel nSf2               +0.0067      0.512     0.451
+fuel S12                +0.5206      1.581     1.391
+water D1                -0.8087      2.236     1.955
+water D2                +0.9335      2.236     2.102
+water Sa1               +0.0475      5.000     5.000
+water Sa2               +0.0089      0.210     0.210
+water S12               +0.3463      1.581     1.437
+nu-bar (fission rate)   +0.0242      0.454     0.394
+chi^2 of the prior (2 experiments) .. 1.689
+u of the predicted E1, E2 (%) .... 0.943  2.317
+E after adjustment: (E - C')/C' (%) .. +0.0047  -2.1886
+appl.  predicted change %  prior u %  post u %
+-----  ------------------  ---------  --------
+A1                +0.4160      0.873     0.215
+A2                -0.7547      1.130     0.883

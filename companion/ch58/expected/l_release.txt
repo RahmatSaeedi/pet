@@ -1,0 +1,19 @@
+Wait or release
+cost of 15 min ................... 0.0904
+break-even p ..................... 0.00095
+p       release   wait
+------  -------  -----
+0.0001    0.010  0.091
+0.0010    0.100  0.095
+0.0100    1.000  0.140
+L = 10: break-even ............... 9.513 per 1000
+L = 30: break-even ............... 3.171 per 1000
+L = 100: break-even .............. 0.951 per 1000
+L = 300: break-even .............. 0.317 per 1000
+L = 1000: break-even ............. 0.095 per 1000
+sterility test, 14 days, one unit: break-even .. 0.333
+break-even if 1 % of good batches are rejected .. 1.047 per 1000
+break-even if 5 % of good batches are rejected .. 1.430 per 1000
+same test in one minute .......... 0.00210
+our p, 14 steps .................. 0.0276
+5 min late answer: cost .......... 0.1186

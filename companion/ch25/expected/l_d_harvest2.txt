@@ -1,0 +1,13 @@
+Gain at the maximum for other irradiation lengths (burn-out on)
+T d   N_Yb177/N_Lu  t_best h    gain
+----  ------------  --------  ------
+0.5         0.3006      8.28  1.2430
+1.0         0.1368      6.47  1.0936
+2.0         0.0680      4.69  1.0347
+3.0         0.0470      3.72  1.0184
+7.0         0.0244      1.95  1.0039
+14.0        0.0168      0.93  1.0008
+
+1 d irradiation with burn-out switched off (the Chapter 4 model)
+t_best ........................... 6.45 h
+gain ............................. 1.0929

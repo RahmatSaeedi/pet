@@ -1,0 +1,31 @@
+% Chapter 3: the Q-value as mass bookkeeping for O-18(p,n)F-18. Left bar:
+% mass excesses before the reaction (O-18 + H-1) plus the kinetic energy
+% the projectile must supply (-Q); right bar: mass excesses after (F-18 and
+% n). Both bars end at the same height (energy conservation). Data:
+% diagrams/data/ch03-ledger.csv (companion/ch03/we1_o18pn.py), keV in the
+% file, drawn in MeV.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=95mm, height=72mm, ybar stacked, bar width=22mm,
+      xmin=0.4, xmax=2.6, ymin=0, ymax=10.5, xtick={1,2},
+      xticklabels={پیش از واکنش, پس از واکنش},
+      ylabel={اضافه جرم و انرژی (MeV)}, ytick={0,2,4,6,8,10},
+      xmajorgrids=false]
+    \addplot[draw=c1, fill=c1!25] table[x=k, y expr=\thisrow{heavy}/1000, col sep=comma] {data/ch03-ledger.csv};
+    \addplot[draw=c3, fill=c3!25] table[x=k, y expr=\thisrow{light}/1000, col sep=comma] {data/ch03-ledger.csv};
+    \addplot[draw=c5, fill=c5!20, postaction={pattern=north east lines}] table[x=k, y expr=\thisrow{ke}/1000, col sep=comma] {data/ch03-ledger.csv};
+    \coordinate (L1) at (axis cs:1,3.250);
+    \coordinate (L2) at (axis cs:1,7.725);
+    \coordinate (L3) at (axis cs:2,4.900);
+    \coordinate (L4) at (axis cs:2,1.000);
+    \coordinate (L5) at (axis cs:1.5,9.000);
+    \draw[sLimit] (axis cs:0.4,8.94443) -- (axis cs:2.6,8.94443);
+  \end{axis}
+  \node[note, align=center] at (L1) {$\Delta(^{18}\mathrm{O})+\Delta(^{1}\mathrm{H})$\\ $6.506\ \mathrm{MeV}$};
+  \node[note, align=center, fill=white, inner sep=1.5pt] at (L2) {$-Q$: انرژی جنبشی\\ $2.438\ \mathrm{MeV}$};
+  \node[note, align=center] at (L3) {$\Delta(n)$\\ $8.071\ \mathrm{MeV}$};
+  \node[note, anchor=south] at (L4) {$\Delta(^{18}\mathrm{F})=0.873\ \mathrm{MeV}$};
+  \node[note, anchor=south] at (L5) {انرژی کل برابر};
+\end{tikzpicture}}
+\end{document}

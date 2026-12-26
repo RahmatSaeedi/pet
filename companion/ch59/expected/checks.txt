@@ -1,0 +1,13 @@
+puzzle.argon   1.00116  1.00116        +1.15e-09
+wall.iter      202.861  202.861 cm     -7.11e-15
+air.balance    3.46536e+11  3.46536e+11        -7.65e-14
+air.plug       0.395564  0.395649        +2.15e-04
+neutron.mean   6  5.99664 MeV    -5.60e-04
+conc.daily     0.702188  0.699854 Bq/g   -3.32e-03
+conc.face      1  0.999988        -1.23e-05
+conc.integral  15  13.8356 cm     -7.76e-02
+line.exact     29.4977  29.4977 mGy/h  +4.66e-09
+line.buildup   9.58449  5.24163        -4.53e-01
+line.photon    28.686  30.197 cm     +5.27e-02
+water.spectrum 596642  176995 Bq/s   -7.03e-01
+maint.time     167.936  167.95 d      +8.41e-05

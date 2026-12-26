@@ -1,0 +1,9 @@
+% Chapter 57: hours lost per 2000 by part, repair alone
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=58mm, xbar, bar width=9pt, ymajorgrids=false, xmin=0, xmax=28, ymin=0.4, ymax=4.6, ytick={4,3,2,1}, yticklabel pos=right, yticklabel style={text=cInk}, yticklabels={دست‌افزار,در سلول,دستکش‌ها,تهویه}, xlabel={ساعت ازدست‌رفته در هر $2000$ ساعت برنامه}, nodes near coords={$\pgfmathprintnumber{\pgfplotspointmeta}$}, every node near coord/.append style={font=\footnotesize, text=cInk, anchor=west}]
+    \addplot[draw=c1, fill=c1!50] coordinates {(24,4) (8,3) (4,2) (3,1)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

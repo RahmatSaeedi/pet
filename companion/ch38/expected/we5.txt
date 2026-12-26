@@ -1,0 +1,15 @@
+P(both down) against time, all up at t = 0 (units: working days)
+t d   2 crews expm  2 crews ODE  1 crew expm  1 crew ODE
+----  ------------  -----------  -----------  ----------
+0.5     1.0330e-04   1.0330e-04   1.1756e-04  1.1756e-04
+1.0     2.8159e-04   2.8159e-04   3.5801e-04  3.5801e-04
+2.0     5.7089e-04   5.7089e-04   8.6099e-04  8.6099e-04
+5.0     8.2528e-04   8.2528e-04   1.5641e-03  1.5641e-03
+10.0    8.4802e-04   8.4802e-04   1.6912e-03  1.6912e-03
+30.0    8.4834e-04   8.4834e-04   1.6952e-03  1.6952e-03
+
+steady P(2 down), 2 crew(s) ...... 8.48336e-04
+steady P(2 down), 1 crew(s) ...... 1.69523e-03
+hand: pi2 = x^2/(1+x)^2, two crews .. 8.48336e-04
+hand: pi2 = 2x^2/(1+2x+2x^2), one crew .. 1.69523e-03
+largest |expm - ODE| in the table .. 5.9e-14

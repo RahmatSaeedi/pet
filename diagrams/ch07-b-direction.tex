@@ -1,0 +1,39 @@
+% Chapter 7, lesson b-angular: the unit direction vector Omega with the polar
+% axis along x (slab normal). theta is measured from the x axis (mu = cos
+% theta), the azimuth omega around x from the y axis. The dashed ellipse is
+% the circle of all directions with the same mu (a cone about x); the small
+% filled patch is d Omega = sin(theta) d theta d omega. Oblique projection:
+% screen = (x - 0.5 z, y - 0.375 z); coordinates computed for theta = 50 deg,
+% omega = 40 deg, radius 2.6 (geometry only, no data).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, scale=1.25]
+  % axes
+  \draw[->, cInkB, line width=0.6pt] (0,0) -- (3.4,0) node[right] {$x$};
+  \draw[->, cInkB, line width=0.6pt] (0,0) -- (0,2.9) node[above] {$y$};
+  \draw[->, cInkB, line width=0.6pt] (0,0) -- (-1.55,-1.16) node[below left] {$z$};
+  % circle of equal mu (cone about x)
+  \draw[c1, line width=0.6pt, dash pattern=on 3pt off 2pt, domain=0:360, samples=120, smooth]
+    plot ({1.671-0.996*sin(\x)}, {1.992*cos(\x)-0.747*sin(\x)});
+  \draw[cInkB, line width=0.5pt, densely dotted] (1.671,0) -- (1.031,1.046);
+  % d Omega patch on the sphere
+  \filldraw[fill=c3!40, draw=c3, line width=0.5pt]
+    (1.031,1.046) -- (0.761,1.132) -- (0.605,0.690) -- (0.887,0.638) -- cycle;
+  % direction vector
+  \draw[->, c2, line width=1.3pt] (0,0) -- (1.031,1.046) node[above left=-1pt] {$\boldsymbol{\Omega}$};
+  % projection onto the y-z plane and the azimuth
+  \draw[cInkB, line width=0.5pt, densely dashed] (0,0) -- (-0.640,1.046);
+  \draw[cInkB, line width=0.5pt, densely dashed] (-0.640,1.046) -- (1.031,1.046);
+  \draw[->, c4, line width=0.7pt] (0,0.75) arc[start angle=90, end angle=121.5, radius=0.75];
+  \node[c4] at (-0.30,0.95) {$\omega$};
+  % polar angle from the x axis
+  \draw[->, c4, line width=0.7pt] (0.75,0) arc[start angle=0, end angle=45.4, radius=0.75];
+  \node[c4] at (0.95,0.38) {$\theta$};
+  \draw[c3, line width=0.4pt] (0.70,0.95) -- (0.30,2.30);
+  \node[c3, anchor=south west] at (0.15,2.30) {$d\Omega=\sin\theta\,d\theta\,d\omega$};
+  % labels
+  \node[c1, anchor=west] at (2.70,1.75) {$\mu=\cos\theta$};
+  \node[c1, anchor=west] at (2.70,1.40) {ثابت};
+  \node[note, anchor=north] at (1.671,-0.15) {$\mu$};
+\end{tikzpicture}}
+\end{document}

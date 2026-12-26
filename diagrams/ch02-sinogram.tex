@@ -1,0 +1,36 @@
+% Chapter 2: address of a line, sinogram of two points, sinogram of the slice.
+% Images: diagrams/data/ch02-img-truth/sino/sino2.png (companion/ch02/imaging.py).
+% Sinogram: position s horizontal (-200..200 mm), angle upward (0..180 deg).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{t/.style={font=\footnotesize, text=cInkB}}
+  % ---- right: slice with a line. image 182 x 128 mm half... width 364 mm = 5.0 cm
+  \begin{scope}[shift={(11.2,2.0)}]
+    \node[inner sep=0] at (0,0) {\includegraphics[width=5.0cm]{data/ch02-img-truth.png}};
+    % scale: 5.0 cm / 364 mm = 0.013736 cm per mm ; lesion (-70,-18) -> (-0.962,-0.247)
+    \coordinate (P) at (-0.962,-0.247);
+    % line at theta = 35 deg: s = -70 cos35 -18 sin35 = -67.7 mm -> foot
+    \coordinate (F) at ({-67.7*0.013736*cos(35)},{-67.7*0.013736*sin(35)});
+    \draw[c5, line width=0.9pt] ($(F)+(125:2.2)$) -- ($(F)+(-55:2.0)$);
+    \draw[c1, line width=1pt] (0,0) -- (F);
+    \draw[c1, line width=0.7pt, densely dashed] (F) -- (215:1.75);
+    \fill[c1] (0,0) circle (1.6pt);
+    \draw[cInkB, line width=0.5pt, dashed] (0,0) -- (-2.3,0);
+    \node[text=c1, font=\small\bfseries] at (-0.32,-0.42) {$s$};
+    \draw[cInkB, line width=0.5pt] (-1.35,0) arc (180:215:1.35);
+    \node[text=cInk] at (-1.55,-0.36) {$\theta$};
+  \end{scope}
+  % ---- middle: two points
+  \node[inner sep=0, draw=cRule] at (5.6,2.0) {\includegraphics[width=4.2cm, height=4.2cm]{data/ch02-img-sino2.png}};
+  \node[inner sep=0, draw=cRule] at (0.4,2.0) {\includegraphics[width=4.2cm, height=4.2cm]{data/ch02-img-sino.png}};
+  \foreach \x in {5.6,0.4} {
+    \foreach \a/\y in {0/-0.1,90/2,180/4.1} \node[t, anchor=east] at (\x-2.15,\y) {$\a^\circ$};
+    \foreach \v/\d in {-200/-2.1,0/0,200/2.1} \node[t, anchor=north] at (\x+\d,-0.15) {$\v$};
+    \node[t, anchor=north] at (\x,-0.5) {فاصله $s$ ($\mathrm{mm}$)};
+  }
+  \node[text=cInk] at (11.2,4.5) {برش بدن و یک خط پاسخ};
+  \node[text=cInk] at (5.6,4.5) {سینوگرام دو نقطه};
+  \node[text=cInk] at (0.4,4.5) {سینوگرام برش};
+\end{tikzpicture}}
+\end{document}

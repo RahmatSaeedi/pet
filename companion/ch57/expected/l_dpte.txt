@@ -1,0 +1,20 @@
+Double-door port against a plain hatch: activity carried out (A-1132)
+door area ........................ 283.5 cm2
+surface smear per transfer ....... 28.35 Bq
+air carried in the gap per transfer .. 60.00 Bq
+DPTE-type transfer, total ........ 88.35 Bq
+plain hatch, one opening ......... 6000.0 Bq
+ratio hatch / port ............... 67.9
+transfers per year ............... 3000
+per year, port ................... 265.1 kBq
+per year, hatch .................. 18.00 MBq
+
+smear share  surface Bq  total Bq  surface %
+-----------  ----------  --------  ---------
+1e-05              2.84     62.84        4.5
+1e-04             28.35     88.35       32.1
+1e-03            283.53    343.53       82.5
+1e-02           2835.29   2895.29       97.9
+
+smear share at which surface = gap air .. 2.12e-04
+hatch at a cell concentration 100 times lower .. 60.0 Bq

@@ -1,0 +1,30 @@
+% Chapter 34: map of the chapter.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=31mm, text width=29mm, minimum height=9mm, align=center, font=\footnotesize},
+           extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}, hd/.style={minimum width=31mm, text width=29mm}}
+  \node[blkA, hd] (a) at (12,0) {هدف، آدم و بیمار\\$B$ لازم};
+  \node[blkB, hd] (b) at (8,0) {از $B$ تا ضخامت\\منحنی و دیوار};
+  \node[blkC, hd] (c) at (4,0) {اتاق سیکلوترون\\نوترون و راه‌های دیگر};
+  \node[blkD, hd] (d) at (0,0) {آزمایشگاه داغ\\و حاشیه حساب};
+  \foreach \i/\t in {1/هدف و ضخامت,2/{چه کسی، چند وقت؟},3/قدرت بیمار,4/یک ساعت واپاشی} \node[lesson, draw=c1] (a\i) at (12,-0.4-1.2*\i) {\t};
+  \node[lesson, draw=c2] (b1) at (8,-1.6) {منحنی عبور};
+  \node[lesson, draw=c2] (b2) at (8,-2.8) {دیوار اتاق جذب};
+  \node[lesson, draw=c2] (b3) at (8,-4.0) {کدام ورودی تعیین می‌کند؟};
+  \node[lesson, draw=c2] (b4) at (8,-5.2) {بیماری که راه می‌رود};
+  \node[extra, draw=c2] (b5) at (8,-6.4) {راه‌ها، ماده‌ها، دو لایه، جدول دز ویزیت};
+  \node[lesson, draw=c3] (c1) at (4,-1.6) {دیوار نوترون};
+  \node[lesson, draw=c3] (c2) at (4,-2.8) {پیچ‌راهه و درِ اتاق};
+  \node[extra, draw=c3] (c3) at (4,-4.0) {سیکلوترون خودحفاظ};
+  \node[extra, draw=c3] (c4) at (4,-5.2) {سقف و آسمان};
+  \node[extra, draw=c4] (d1) at (0,-1.6) {انگشت و سرنگ};
+  \node[extra, draw=c4] (d2) at (0,-2.8) {سلول داغ و ظرف ویال};
+  \node[extra, draw=c4] (d3) at (0,-4.0) {انبار پسماند};
+  \node[lesson, draw=c4] (d4) at (0,-5.2) {پشته محافظه‌کاری};
+  \foreach \h/\n in {a/a1,b/b1,c/c1,d/d1} \draw[flow, draw=cInkB] (\h) -- (\n);
+  \foreach \u/\v in {a1/a2,a2/a3,a3/a4,b1/b2,b2/b3,b3/b4,b4/b5,c1/c2,c2/c3,c3/c4,d1/d2,d2/d3,d3/d4} \draw[cInkB, line width=0.5pt] (\u) -- (\v);
+  \foreach \u/\v in {a/b,b/c,c/d} \draw[flow, draw=c5] (\u) -- (\v);
+  \node[note] at (2,-6.4) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

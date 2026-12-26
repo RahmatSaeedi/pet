@@ -1,0 +1,24 @@
+Lesson 1: Mo-99 from one megawatt of fission power
+fissions per second per MW ....... 3.100e+16 1/s
+Mo-99 cumulative yield (U-235) ... 0.061087
+Mo-99 decay constant ............. 2.9206e-06 1/s
+saturation activity F Y .......... 51181 Ci per MW
+
+T d  1-exp(-lam T)  A(T) Ci/MW
+---  -------------  ----------
+1           0.2230       11415
+3           0.5309       27174
+5           0.7168       36688
+7           0.8291       42432
+14          0.9708       49686
+28          0.9991       51138
+
+Mo-99 independent yield .......... 0.000428
+cumulative / independent ......... 142.7
+
+Mo-99 neutron burn-up: how large would sigma have to be?
+highest book flux, trap phi_th = n_th v0 .. 1.5887e+14 n/cm2/s
+sigma at which sigma*phi equals lambda .. 1.838e+04 b
+sigma that raises removal rate by 1 % .. 183.8 b
+Mo-98 sigma_a in the book data (comparison) .. 0.127 b
+removal-rate increase if sigma = 10 x Mo-98 .. 0.0069 %

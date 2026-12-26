@@ -1,0 +1,15 @@
+meat q''' (plate share), mean .... 899.1 W/cm3
+meat half-thickness a ............ 0.255 mm
+meat conductivity ................ 50.0 W/(m K)
+film coefficient h (Ch 21) ....... 17011 W/(m2 K)
+water temperature T_b (midplane) .. 42.81 C
+Biot number h a / k_m ............ 0.0868
+bare meat slab (no clad), mean source
+x / a     T C
+-----  ------
+0.00   56.875
+0.50   56.729
+1.00   56.290
+centre - surface ................. 0.585 K
+surface - water .................. 13.477 K
+mean of the parabola above surface .. 0.390 K

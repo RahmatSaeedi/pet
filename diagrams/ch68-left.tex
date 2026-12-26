@@ -1,0 +1,12 @@
+% Chapter 68: lesson c-why: activity in the five parts at the end and thirty years later, TBq (l_figs.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=66mm, ybar=2pt, bar width=6mm, ymode=log, log origin=infty, ymin=1, ymax=100000, xmin=-0.6, xmax=4.6, xtick={0,1,2,3,4}, xticklabels={تریتیم,آهن ۵۵,کبالت ۶۰,نیکل ۶۳,منگنز ۵۴}, ylabel={فعالیت (ترابکرل)}, legend style={at={(0.5,1.04)}, anchor=south, legend columns=2}]
+    \addplot[draw=c2, fill=c2!35] coordinates {(0,20420) (1,8595) (2,1673) (3,1019) (4,790)};
+    \addplot[draw=c1, fill=c1!35] coordinates {(0,3775) (1,4.396) (2,32.37) (3,828.7)};
+    \legend{پایان کار,سی سال بعد}
+    \node[note, text=cInk, anchor=south] at (axis cs:4.22,1.1) {ناچیز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+  f  5.4 Hz   T   4.93
+  f  5.5 Hz   T   5.71
+  f  5.6 Hz   T   6.73
+  f  5.7 Hz   T   8.11
+  f  5.8 Hz   T   9.89
+  f  5.9 Hz   T  11.76
+  f  6.0 Hz   T  12.54
+  f  6.1 Hz   T  11.40
+  f  6.2 Hz   T   9.39
+  f  6.3 Hz   T   7.57
+  f  6.4 Hz   T   6.19
+  f  6.5 Hz   T   5.17
+  f  6.6 Hz   T   4.41
+level 8.87  crossings 5.742 6.229 Hz  zeta 0.0405
+roof, f 6.0 Hz, zeta 0.04: 1.183 g  T 5.01  V 11.60 kN  linear 0.631
+roof, f 6.0 Hz, zeta 0.03: 1.220 g  T 5.50  V 11.97 kN  linear 0.662
+roof, f 3.2 Hz, zeta 0.04: 4.223 g  T 44.77  V 41.42 kN  linear 3.149

@@ -1,0 +1,11 @@
+% Chapter 59: dose rate of a warm part by groups of half-life (data/ch59-warm.csv); the mixture is invented
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, height=76mm, xmin=0.1, xmax=560, ymin=0, ymax=2050, xtick={0.1,1,10,100}, xticklabels={$0.1$,$1$,$10$,$100$}, xlabel={روز پس از پایان باریکه}, ylabel={آهنگ دز ($\mathrm{\mu Sv/h}$)}]
+    \addplot[sInk] table[x=d, y=all, col sep=comma] {data/ch59-warm.csv}; \addplot[s2] table[x=d, y=short, col sep=comma] {data/ch59-warm.csv}; \addplot[s3] table[x=d, y=week, col sep=comma] {data/ch59-warm.csv};
+    \addplot[s1] table[x=d, y=months, col sep=comma] {data/ch59-warm.csv}; \addplot[s4] table[x=d, y=years, col sep=comma] {data/ch59-warm.csv};
+    \legend{جمع همه, نیمه‌عمر کمتر از یک روز, چند روز, چند ماه, چند سال}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

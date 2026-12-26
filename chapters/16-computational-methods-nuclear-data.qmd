@@ -1,0 +1,74 @@
+# روش‌های محاسباتی: قطعی، گره‌ای و مونت‌کارلو؛ داده‌های هسته‌ای {#sec-ch16}
+
+<!--
+  Chapter 16 (v5, readability rewrite). Plan and log: outline/plans/ch16-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch16/.
+-->
+
+{{< include /chapters/16/_16-a-goals.qmd >}}
+
+## نظریه {#sec-ch16-theory}
+
+{{< include /chapters/16/_16-b-chain.qmd >}}
+
+{{< include /chapters/16/_16-c-data.qmd >}}
+
+{{< include /chapters/16/_16-d-processing.qmd >}}
+
+{{< include /chapters/16/_16-e-lattice.qmd >}}
+
+{{< include /chapters/16/_16-f-nodal.qmd >}}
+
+{{< include /chapters/16/_16-g-mc1.qmd >}}
+
+{{< include /chapters/16/_16-h-mc2.qmd >}}
+
+{{< include /chapters/16/_16-i-keff-depl.qmd >}}
+
+{{< include /chapters/16/_16-j-trust.qmd >}}
+
+{{< include /chapters/16/_16-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch16-examples}
+
+{{< include /chapters/16/_16-m-intro.qmd >}}
+
+{{< include /chapters/16/_16-m-we1.qmd >}}
+
+{{< include /chapters/16/_16-m-we2.qmd >}}
+
+{{< include /chapters/16/_16-m-we3.qmd >}}
+
+{{< include /chapters/16/_16-m-we4.qmd >}}
+
+{{< include /chapters/16/_16-m-we5.qmd >}}
+
+{{< include /chapters/16/_16-m-we6.qmd >}}
+
+{{< include /chapters/16/_16-n-intro.qmd >}}
+
+{{< include /chapters/16/_16-n-twonode.qmd >}}
+
+{{< include /chapters/16/_16-n-depletion.qmd >}}
+
+{{< include /chapters/16/_16-n-doppler.qmd >}}
+
+{{< include /chapters/16/_16-n-entropy.qmd >}}
+
+{{< include /chapters/16/_16-o-record.qmd >}}
+
+{{< include /chapters/16/_16-u-homayoun.qmd >}}
+
+{{< include /chapters/16/_16-w-pitfalls.qmd >}}
+
+{{< include /chapters/16/_16-w2-summary.qmd >}}
+
+{{< include /chapters/16/_16-x-exercises.qmd >}}
+
+{{< include /chapters/16/_16-v1-data.qmd >}}
+
+{{< include /chapters/16/_16-v-tools.qmd >}}
+
+{{< include /chapters/16/_16-y-references.qmd >}}
+
+{{< include /chapters/16/_16-z-scope.qmd >}}

@@ -1,0 +1,34 @@
+Yield per capsule at delivery (GBq) and per cycle
+cycle = 40.14 FPD + 7 d outage, 7.749 cycles/a (Chapter 14)
+isotope    Ch25   deliv       S   array  per cap  nb  slots*nb    GBq/cyc
+-------  ------  ------  ------  ------  -------  --  --------  ---------
+Lu-177   3839.1  3839.1  0.3038  0.9954   1372.0   5        60  8.232e+04
+I-131     297.1   239.4  0.8838  0.9405    199.0   6        72  1.433e+04
+Cu-64    2276.0  1640.4  0.9294  0.9959   1518.4  13       156  2.369e+05
+Ch25: EOB (Cu-64, I-131) or at delivery (Lu-177), scaled by mass to the Ch 25
+unit masses (10 mg Lu, 20 g TeO2, 500 mg Cu); I-131 ingrowth from Te-131m
+after EOB is NOT counted (this lowers the I-131 capacity)
+Lu per capsule if activity were proportional to the rate .. 1160.9 GBq
+  the two-step solution over it .. 1.1819
+  check: S = 1 gives Chapter 25's delivery value .. 3838.1 GBq
+  three axial slots, two-step in each, over 3 x mean .. 0.9974
+
+The same capsules with the place factor of the 2 x 2 layout on the thermal
+part (NOT contained in the capacity): 1.355 this model, 1.276 ANL peak
+isotope  epi share  per cap    GBq/cyc  gain %  per cap    GBq/cyc  gain %
+-------  ---------  -------  ---------  ------  -------  ---------  ------
+Lu-177       0.020   1802.8  1.082e+05   +31.4   1709.4  1.026e+05   +24.6
+I-131        0.082    263.9    1.9e+04   +32.6    249.5  1.797e+04   +25.4
+Cu-64        0.046   2032.7  3.171e+05   +33.9   1918.9  2.994e+05   +26.4
+first three: this model's peak; last three: ANL peak
+Te: epithermal part left unshaded, change .. +1.7 %
+Cu: epithermal part left unshaded, change .. +0.4 %
+
+Lu by hand (burn-out of Lu-177 left out): R t, lambda t, growth fraction
+R t without and with shielding ... 0.359, 0.109
+lambda t ......................... 0.730
+fraction without and with shielding .. 0.583, 0.668
+activity by hand ................. 1330 GBq
+
+batches = floor(40.14 / (t_irr + 1 d turnaround)); sites 4 x 3 axial slots
+axial weights 1.274 / 0.863 / 0.863 (cos shape; sum 3)

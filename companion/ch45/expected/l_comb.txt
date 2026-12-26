@@ -1,0 +1,33 @@
+correlation coefficient of two modal responses, zeta = 0.05 both
+w_j/w_i   closed form   white-noise integral   difference
+   1.00     1.000000           1.000000       0.00e+00
+   1.02     0.962217           0.962217      -5.94e-09
+   1.04     0.866500           0.866500      -2.06e-08
+   1.10     0.523215           0.523215      -6.91e-08
+   1.25     0.165635           0.165635      -1.05e-07
+   1.50     0.055460           0.055460      -9.90e-08
+   2.00     0.018486           0.018486      -7.79e-08
+   3.00     0.006447           0.006447      -5.51e-08
+
+effect of damping on rho at frequency ratio 1.10
+  zeta 0.01: rho = 0.0421
+  zeta 0.02: rho = 0.1495
+  zeta 0.05: rho = 0.5232
+  zeta 0.10: rho = 0.8139
+
+closely spaced pair f1 ........... 5.0511 Hz
+f2 ............................... 5.2370 Hz
+frequency ratio .................. 1.0368
+effective mass fractions ......... 0.8311
+mode 2 ........................... 0.1689
+rho_12 closed form ............... 0.8843
+rho_12 white-noise integral ...... 0.8843
+ground reaction (kN): mode 1, mode 2
+     925.70    237.26
+ABS .............................. 1162.96 kN
+ABS / history .................... 1.0045
+SRSS ............................. 955.62 kN
+SRSS / history ................... 0.8254
+CQC .............................. 1140.90 kN
+CQC / history .................... 0.9854
+history (exact superposition) .... 1157.76 kN

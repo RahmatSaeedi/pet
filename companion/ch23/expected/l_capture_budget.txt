@@ -1,0 +1,14 @@
+Photon balance per fission (source of the core)
+prompt fission gammas EGP ........ 7.281 MeV
+delayed fission gammas EGD ....... 6.330 MeV
+capture gammas in the core ....... 2.663 MeV
+Al-28 decay gamma (1.779 MeV x Al) .. 0.076 MeV
+photons born in the core ......... 16.350 MeV
+photons outside the core (H capture) .. 2.052 MeV
+deposited energy per fission ..... 198.921 MeV
+core photon share of deposited energy .. 0.0822
+prompt (EGP + capture) share ..... 0.0500
+delayed (EGD + Al-28) share ...... 0.0322
+benchmark energy per fission ..... 201.34 MeV
+deposited - benchmark ............ -2.42 MeV
+Al-28 beta (mean) per fission .... 0.053 MeV

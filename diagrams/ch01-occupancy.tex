@@ -1,0 +1,24 @@
+% Chapter 1: uptake rooms over the two-scanner day. Top: one bar per patient
+% (stay of one hour). Bottom: how many bars overlap, n(t). Same area.
+% Data: diagrams/data/ch01-stays.csv, ch01-occupancy.csv (figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=126mm, height=46mm, xmin=0, xmax=8, ymin=0, ymax=19, y dir=reverse,
+      ymajorgrids=false, xtick={0,...,8}, xticklabels={}, ytick={1,6,12,18}, ylabel={بیمار}]
+    \addplot[draw=none, forget plot] coordinates {(0,0)};
+    \pgfplotstableread[col sep=comma]{data/ch01-stays.csv}\stays
+    \pgfplotsinvokeforeach{0,...,17}{
+      \pgfplotstablegetelem{#1}{a}\of\stays \edef\xa{\pgfplotsretval}
+      \pgfplotstablegetelem{#1}{b}\of\stays \edef\xb{\pgfplotsretval}
+      \edef\tmp{\noexpand\fill[c1!70] (axis cs:\xa,\the\numexpr#1+1\relax-0.36) rectangle (axis cs:\xb,\the\numexpr#1+1\relax+0.36);}\tmp}
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:3.9,4) {هر نوار: یک بیمار، یک ساعت در اتاق};
+  \end{axis}
+  \begin{axis}[bookplot, width=126mm, height=32mm, at={(0,-29mm)}, xmin=0, xmax=8, ymin=0, ymax=3.9,
+      xtick={0,...,8}, xticklabels={$8$,$9$,$10$,$11$,$12$,$13$,$14$,$15$,$16$}, xlabel={ساعت}, ytick={0,1,2,3}, ylabel={اتاق پر}]
+    \addplot[draw=c1, fill=c1!22, line width=1pt] table[x=t, y=n, col sep=comma] {data/ch01-occupancy.csv} \closedcycle;
+    \draw[c2, line width=1.4pt] (axis cs:0,2.667) -- (axis cs:6.75,2.667);
+    \node[anchor=west, text=c2, font=\footnotesize\bfseries] at (axis cs:6.8,2.75) {$2.67$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

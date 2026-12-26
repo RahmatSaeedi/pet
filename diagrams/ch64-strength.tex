@@ -1,0 +1,13 @@
+% Chapter 64: lesson f-sigma: two mixes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=68mm, xmin=10, xmax=70, ymin=0, ymax=0.15, ytick=\empty, xlabel={مقاومت (مگاپاسکال)}, ylabel={چگالی احتمال}]
+    \addplot[draw=none, fill=c1!28, forget plot] table[col sep=comma, x=x, y expr={\thisrow{x}<=30 ? \thisrow{strong} : 0}] {data/ch64-strength.csv} \closedcycle;
+    \addplot[s1] table[col sep=comma, x=x, y=strong] {data/ch64-strength.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=weak] {data/ch64-strength.csv};
+    \draw[sLimit] (axis cs:30,0) -- (axis cs:30,0.14); \node[text=cInk, anchor=east] at (axis cs:29.5,0.13) {مقاومت لازم};
+    \legend{بتن اول,بتن دوم}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

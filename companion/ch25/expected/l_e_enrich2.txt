@@ -1,0 +1,12 @@
+Sensitivity of F (K = N_el lam p F) to sigma(Lu-177), 7 d
+sigma 1000 b: F (s), change in K .. 3.374e+05 s +0.0 %
+sigma 2000 b: F (s), change in K .. 3.229e+05 s -4.3 %
+sigma 500 b: F (s), change in K .. 3.449e+05 s +2.3 %
+
+Natural Lu, 7 d: Lu-175 ingrowth switched on and off
+A with ingrowth / A without, minus 1 .. 1.43 %
+
+A_EOB(theta) = K [theta + kappa (1 - theta)], 1 mg element Lu, 7 d
+K (theta = 1) .................... 830.3 GBq/mg
+K kappa (theta = 0, Lu-175 only) .. 0.3145 GBq/mg
+kappa ............................ 0.0003788

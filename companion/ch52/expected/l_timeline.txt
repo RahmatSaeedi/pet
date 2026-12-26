@@ -1,0 +1,32 @@
+events after the loss of the pump supply (Chapter 37 timeline)
+event                               time s     who must have power
+--------------------------------  --------  ----------------------
+flow reaches the trip level            2.6    protection (class 1)
+diesel on the bus (assumed)           10.0          class 2 starts
+flow at 15 %                          84.0              class 1, 2
+core flow passes zero                354.8              class 1, 2
+one hour                            3600.0         class 1, 2, (3)
+
+class 1 power .................... 44.7 kW
+class 1+2 power .................. 131.4 kW
+class 1+2+3 power ................ 383.9 kW
+energy the UPS battery must hold (2 h) .. 95.1 kWh
+class 1 rides on the UPS until the diesel is on the bus .. 10 s
+battery energy used before the diesel takes over .. 0.132 kWh
+share of the 2 h battery energy used in that time .. 0.14 %
+fuel for 24 h (classes 1-3) ...... 2488 L
+pool heat-up if nothing cools it, 10 MW .. 43.4 K/h
+decay power at 1 h (Chapter 37 printed line) .. 114.2 kW
+decay power as a fraction of 10 MW .. 1.142 %
+full-power figure scaled by that fraction .. 0.4953 K/h
+pool heat-up rate at 1 h (Chapter 37 printed line) .. 0.495 K/h
+full-power figure / 1 h figure (looseness of the bound) .. 87.6 x
+
+hand figures of the lesson, recomputed here (D-013)
+class 1, AC part behind the UPS .. 28.2 kW
+class 1, DC part ................. 16.5 kW
+battery energy, DC part not through inverter .. 93.0 kWh
+single-number estimate / split count .. 1.0226
+excess of the single number ...... 2.26 %
+fuel for 24 h, classes 1-2 only .. 852 L
+saving against classes 1-3 ....... 65.8 %

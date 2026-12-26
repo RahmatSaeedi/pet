@@ -1,0 +1,25 @@
+% Chapter 17: one- and two-sd ellipses of the relative changes of
+% nu Sigma_f2 and Sigma_a2 of the fuel, with the principal directions.
+% Data: diagrams/data/ch17-ellipse.csv, ch17-axes.csv (lessons_bc.py).
+\input{_preamble}
+\begin{document}
+\pgfplotstableread[col sep=comma]{data/ch17-axes.csv}\axtab
+\pgfplotstablegetelem{0}{x}\of\axtab \let\xa\pgfplotsretval
+\pgfplotstablegetelem{0}{y}\of\axtab \let\ya\pgfplotsretval
+\pgfplotstablegetelem{0}{xb}\of\axtab \let\xb\pgfplotsretval
+\pgfplotstablegetelem{0}{yb}\of\axtab \let\yb\pgfplotsretval
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, axis equal image, width=110mm, height=80mm,
+      xmin=-1.15, xmax=1.15, ymin=-0.62, ymax=0.62,
+      xtick={-1,-0.5,0,0.5,1}, ytick={-0.6,-0.3,0,0.3,0.6},
+      xlabel={$x_{\nu\Sigma_{f2}}$ (\%)}, ylabel={$x_{\Sigma_{a2}}$ (\%)}]
+    \addplot[s1, mark=none] table[x=x1, y=y1, col sep=comma] {data/ch17-ellipse.csv};
+    \addplot[s2, mark=none] table[x=x2, y=y2, col sep=comma] {data/ch17-ellipse.csv};
+    \legend{یک انحراف معیار, دو انحراف معیار}
+    \draw[cInk, line width=0.9pt] (axis cs:-\xa,-\ya) -- (axis cs:\xa,\ya);
+    \draw[cInk, line width=0.9pt] (axis cs:-\xb,-\yb) -- (axis cs:\xb,\yb);
+    \node[note, anchor=south west] at (axis cs:\xa,\ya) {$\mathbf q_1$};
+    \node[note, anchor=south east] at (axis cs:\xb,\yb) {$\mathbf q_2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

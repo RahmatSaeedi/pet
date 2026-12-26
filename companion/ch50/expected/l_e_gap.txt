@@ -1,0 +1,26 @@
+Lesson e5: why the front model (645 d) and Chapter 55 (504 d) differ
+empty-bed contact time ........... 14.40 s
+our mass-transfer time ........... 3.00 s
+t_mt implied by Chapter 55's 0.70 .. 8.64 s
+ratio implied / ours ............. 2.880
+difference in t_mt ............... 5.64 s
+slope d(life)/d(t_mt) ............ -25.000 d/s
+slope x difference ............... -141.00 d
+life, front model minus Chapter 55 .. 141.00 d
+life, front model ................ 645.00 d
+life, Chapter 55 ................. 504.00 d
+third reading: 70 % of the front-model life .. 451.50 d
+  that reading minus Chapter 55 .. -52.50 d
+
+the same ratio read as a flow: Q that gives u = 0.70 with t_mt = 3 s
+EBCT needed ...................... 5.00 s
+flow needed ...................... 14.40 m3/h
+ratio to the bypass flow ......... 2.880
+
+what the choice changes downstream (Chapter 55's three nuclides)
+                 life d   per year   kg/a   L/a    Co-60 MBq   total MBq
+Chapter 55       504.0    0.7247  10.15  14.49      49.78     122.06
+front model      645.0    0.5663   7.93  11.33      62.16     143.25
+activity at changeout, front / Chapter 55 .. 1.1736
+life, front / Chapter 55 ......... 1.2798
+activity removed per YEAR, front / Chapter 55 .. 0.9170

@@ -1,0 +1,22 @@
+% Chapter 39: sigma_z against distance for the classes. Data: ch39-sigz.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=100, xmax=10000, ymin=1, ymax=3000, xlabel={فاصله از چشمه (متر)}, ylabel={$\sigma_z$ (متر)}, height=76mm]
+    \addplot[s5] table[x=x, y=A, col sep=comma] {data/ch39-sigz.csv};
+    \addplot[s2] table[x=x, y=B, col sep=comma] {data/ch39-sigz.csv};
+    \addplot[s3] table[x=x, y=C, col sep=comma] {data/ch39-sigz.csv};
+    \addplot[s1] table[x=x, y=D, col sep=comma] {data/ch39-sigz.csv};
+    \addplot[s4] table[x=x, y=E, col sep=comma] {data/ch39-sigz.csv};
+    \addplot[sInk] table[x=x, y=F, col sep=comma] {data/ch39-sigz.csv};
+    \draw[sLimit] (axis cs:100,24) -- (axis cs:10000,24);
+    \node[note, anchor=west] at (axis cs:10300,22) {$H/\sqrt2$};
+    \node[note, text=cInk, anchor=west] at (axis cs:10300,2000) {A};
+    \node[note, text=cInk, anchor=west] at (axis cs:10300,1200) {B};
+    \node[note, text=cInk, anchor=west] at (axis cs:10300,462) {C};
+    \node[note, text=cInk, anchor=west] at (axis cs:10300,150) {D};
+    \node[note, text=cInk, anchor=west] at (axis cs:10300,75) {E};
+    \node[note, text=cInk, anchor=west] at (axis cs:10300,36) {F};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

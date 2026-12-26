@@ -1,0 +1,18 @@
+Decay in flight exp(-lam x / u), u = 5.896 m/s (stack-height wind, class D)
+nuclide    300 m     1 km     5 km    20 km
+-------  -------  -------  -------  -------
+Kr-88    0.99656  0.98857  0.94413  0.79455
+I-134    0.98887  0.96337  0.82977  0.47406
+I-135    0.99851  0.99504  0.97545  0.90537
+Xe-133   0.99992  0.99974  0.99870  0.99482
+Ar-41    0.99465  0.98228  0.91450  0.69941
+
+Depletion by dry deposition, class D, stack 30 m + rise 4 m, same u
+group    vd m/s    300 m     1 km     5 km
+-------  ------  -------  -------  -------
+halogen  0.0050  0.99983  0.99271  0.96002
+alkali   0.0020  0.99993  0.99708  0.98381
+depletion factor = Q(x)/Q0 remaining in the plume
+trapezoid with 500/1000/2000/4000 points (iodine, 5 km):
+  0.96002237  0.96002241  0.96002242  0.96002242
+successive differences: -3.61e-08  -8.99e-09  -2.25e-09  (ratios 4.01, 4.00)

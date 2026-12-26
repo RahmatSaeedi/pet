@@ -1,0 +1,25 @@
+# Chapter 26 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group ch26 (tag c): teaching values of Chapter 26 (irradiation
+# positions, self-shielding of targets, flux depression, pneumatic transit, capacity,
+# encapsulation objectives), ledger ids A-500 ... A-519.
+# Nothing here is a target or capsule design, a setting, a limit or a procedure:
+# every value is an illustrative planning number that makes a calculation possible.
+# Absolute HRR fluxes are NOT stored here: they are read from
+# companion/ch10/expected/trap_flux_handover.json (Chapter 10 owns them).
+
+ch26:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۲۶ (جایگاه‌های تابش و هدف)"
+  bodies:
+    {value: {au_foil_um: [25.0, 100.0], au_wire_radius_cm: 0.025, co_wire_radius_cm: 0.05, cu_wire_radius_cm: 0.15, lu_pellet_radius_cm: 0.04, lu_pellet_enrichment: 0.80, lu_rel_density: 0.60, mc_n: 200000, mc_seed: 26}, unit: "um, cm, -, count", tag: c, name_fa: "هندسه‌های آموزشی ورقه، سیم و استوانه برای ضریب خودحفاظی: ورقه طلا (۲۵ و ۱۰۰ میکرومتر؛ ۱۰۰ میکرومتر همان ورقه فصل ۱۸)، سیم طلا، سیم کبالت (قطر یک میلی‌متر مانند فصل ۱۸)، سیم مس (شعاع هدف مس فصل ۲۳)، استوانه اکسید لوتسیم (شعاع و چگالی نسبی فصل ۲۳، غنای فصل ۱۱) و تنظیم مونت‌کارلو", ledger: A-500, note: "geometries are illustrative bodies for the calculation, not target or capsule specifications"}
+  trap_fd:
+    {value: {h_cm: 0.05, mesh_study_cm: [0.2, 0.1, 0.05], domain_cm: [7.7, 8.1], edge_over_fuel_avg: 2.656, avg_over_fuel_avg: 4.891, big_domain_cm: 26.0}, unit: "cm, -", tag: c, name_fa: "مدل چندجمله‌ای بخش تله شار: شبکه مربعی، مستطیل گام شبکه (۷٫۷ در ۸٫۱ سانتی‌متر، گام و نه اندازه مجموعه سوخت)، شار لبه تله شار و میانگین تله شار نسبت به میانگین سوخت از فصل ۱۰، و دامنه بزرگ آزمون وارسی", ledger: A-501, note: "the domain is the lattice cell (pitch 77 x 81 mm), D-916; edge and average from Chapter 10 tbl-ch10-positions (model, fresh fuel)"}
+  layouts:
+    {value: {n: [1, 4, 9], spacing_cm: 2.2, radii_cm: [0.1, 0.3, 0.6]}, unit: "-, cm", tag: c, name_fa: "آرایش‌های آموزشی کپسول در تله شار: ۱ و ۴ (۲ در ۲) و ۹ (۳ در ۳) هدف با فاصله مرکزها و شعاع‌های هدف جاذب", ledger: A-502, note: "spacing 2.2 cm = twice the guide-tube outer radius of Chapter 23 (guide inner radius 10.05 mm + 1 mm wall); radius = absorbing target body, not the capsule"}
+  pneumatic:
+    {value: {t_in_s: 4.0, t_out_s: 6.0, ramp_fraction: 0.5, t_irr_s: [10.0, 60.0, 300.0, 1800.0], phi_th: 1.0e+13, f: 150.0, tube_diameter_cm: 2.5, nuclides: ["Al-28", "Mn-56"]}, unit: "s, -, n/(cm2 s)", tag: c, name_fa: "زمان‌های آموزشی جایگاه پنوماتیکی: رفتن، برگشت، کسر شار متوسط هنگام رفتن، مدت‌های تابش، شار و نسبت f (مقدار فصل ۶)، قطر لوله و دو نوکلئید نمونه", ledger: A-503, note: "transit times and tube are illustrative; phi_th and f are Chapter 6 A-100 (illustrative); no vendor or facility value"}
+  capacity:
+    {value: {capsule_sites_trap: 4, axial_slots: 3, i131_doses_per_week: 5, cu64_doses_per_week: 20, i131_dose_GBq: 3.7, cu64_dose_GBq: 0.148, lu_target: {radius_cm: 0.04}, i131_target: {radius_cm: 0.6}, cu_target: {radius_cm: 0.15}, lu_loss_processing: 0.80, i131_loss_processing: 0.80, cu_loss_processing: 0.80}, unit: "count, -", tag: c, name_fa: "فرض‌های آموزشی ظرفیت: جایگاه‌های کپسول جانبی و محوری تله شار و بازده فرایند پس از تابش (غیر از واپاشی)؛ تقاضای داروهای ید و مس به دوز در هفته", ledger: A-504, note: "target masses, Lu-176 enrichment and irradiation times are NOT stored here: Chapter 25 owns them and the program reads them by name (basis.* keys of its hand-over); demands of iodine and copper are planning numbers because no earlier chapter fixes the dose sizes (Cu-64 148 MBq is the Chapter 2 planning activity A-023); Chapter 5 fixes the lutetium demand (297 therapy doses per year of 7.4 GBq)"}
+  objectives:
+    {value: {wall_mm: 1.0, he_pressure_bar: 1.0, assembly_C: 20.0, wall_material: "Al", catalogue: ["containment", "heat path", "neutronic transparency", "chemical compatibility", "mechanical integrity", "identification and retrieval"]}, unit: "mm, bar, C", tag: c, name_fa: "ورودی‌های آموزشی درس هدف‌های کپسول: دیواره (همان کپسول فصل ۲۳)، فشار پرکننده هلیم، دمای سوار کردن و فهرست هدف‌ها", ledger: A-505, note: "objectives, not specifications; wall and gas follow Chapter 23 A-440 and A-445"}
+  puzzle:
+    {value: {masses_g: [1.0, 2.0], length_cm: 4.0, t_irr_h: 1.0, spacing_cm: 2.2, histories: 3000000, seed: 2026}, unit: "g, cm, h, cm, count", tag: c, name_fa: "معمای فصل: دو میله طلا با طول برابر و جرم یک و دو گرم، زمان تابش، فاصله دو میله یک‌گرمی و تنظیم مونت‌کارلو", ledger: A-506, note: "invented bodies on paper; gold because it has one isotope, one product and a well-known resonance; not a proposed irradiation"}

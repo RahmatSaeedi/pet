@@ -1,0 +1,17 @@
+Bare slab, flat start, symmetric half (only odd modes)
+a_ext cm   a/L       k1    k2/k1    k3/k1      obs  ln/ln  it FD
+--------  ----  -------  -------  -------  -------  -----  -----
+300        7.6  0.98018  0.69583  0.46175  0.46177     18     18
+600       15.2  1.10044  0.89072  0.75348  0.75349     49     42
+1200      30.4  1.13526  0.96933  0.92219  0.92219    171    131
+2400      60.9  1.14431  0.99209  0.97918  0.97918    657    436
+obs = observed error ratio of the last two iterations;
+ln/ln = ln(1e-6)/ln(k3/k1), iterations for a 1e-6 reduction
+
+Same slabs, whole width, first source in the left tenth
+a_ext cm    k2/k1      obs  it FD
+--------  -------  -------  -----
+300       0.69583  0.69584     38
+600       0.89072  0.89072    108
+1200      0.96933  0.96933    355
+2400      0.99209  0.99209   1216

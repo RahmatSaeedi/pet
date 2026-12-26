@@ -1,0 +1,24 @@
+Ar-41 atoms made per second (vault air, Chapter 32) .. 4.813e+07 1/s
+Ar-41 released per year if every atom leaves at once .. 2.739e+10 Bq
+chi/Q, D, 300 m; u; H ............ 1.132e-05; 5.90; 34.1
+nuclide       Bq/a   left    Bq s/m3    MeV  half space Gy  factor       Gy/a
+-------  ---------  -----  ---------  -----  -------------  ------  ---------
+C-11     3.500e+11  0.972  3.850e+05  1.020      2.609e-08   0.688  1.795e-08
+N-13     5.000e+10  0.943  5.337e+04  1.020      3.619e-09   0.688  2.489e-09
+F-18     1.200e+11  0.995  1.351e+05  0.989      8.881e-09   0.688  6.108e-09
+Ar-41    2.739e+10  0.995  3.085e+04  1.284      2.632e-09   0.585  1.539e-09
+sum, cloud ....................... 2.808e-08 Gy/a
+F-18 inhaled ..................... 45 Bq/a
+F-18 inhalation dose, low and high coefficient .. 1.26e-09, 2.66e-09 Sv/a
+C-11 inhaled; dose as carbon dioxide .. 128 Bq; 2.82e-10 Sv
+cloud sum / natural background 2.4 mSv .. 1.17e-05
+
+sector mean of the cloud kerma against the axis, 300 m, 0.5 MeV
+half width of the sector ......... 58.9 m
+11.25 degrees beside the axis / axis .. 0.472
+  finer grid ..................... 0.473
+mean over the own sector ......... 0.769
+mean over one neighbour .......... 0.222
+own + two neighbours, equal wind share .. 1.214
+all sixteen sectors, equal wind share .. 1.432
+ground concentration: sector mean / axis .. 0.503

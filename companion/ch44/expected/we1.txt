@@ -1,0 +1,38 @@
+slots: 0:(-1.00,0.55) 1:(-0.60,0.30) 2:(-0.20,0.10)
+       3:(+0.20,0.10) 4:(+0.60,0.30) 5:(+1.00,0.55)
+
+as built: slot of window 5, manip 3, port 0
+          assay 1, panel 4, log 2
+pair            w    d m    w*d
+window-manip    150  0.918   137.68
+manip-port       40  1.282    51.26
+window-port      18  2.000    36.00
+panel-log        18  0.825    14.84
+assay-panel       9  1.200    10.80
+window-panel     16  0.472     7.55
+total cost (all pairs) ........... 291.58
+
+best: slot of window 2, manip 3, port 4
+          assay 5, panel 1, log 0
+pair            w    d m    w*d
+window-manip    150  0.400    60.00
+assay-log        12  2.000    24.00
+manip-port       40  0.447    17.89
+window-port      18  0.825    14.84
+assay-panel       9  1.619    14.57
+panel-log        18  0.472     8.49
+total cost (all pairs) ........... 173.65
+
+as built / best .................. 1.6791
+saving ........................... 0.4044
+window-manip distance as built ... 0.9179 m
+window-manip distance best ....... 0.4000 m
+their share of the total saving .. 0.6587
+
+sensitivity: scale the window-manip weight (150) by f; best layout
+and the extra cost of keeping the f=1 best layout when the weight
+is really f*150
+  f 0.5: best  143.59 same layout False f=1 layout  143.65 regret 0.0004
+  f 0.8: best  161.65 same layout True  f=1 layout  161.65 regret 0.0000
+  f 1.2: best  185.65 same layout True  f=1 layout  185.65 regret 0.0000
+  f 2.0: best  233.65 same layout True  f=1 layout  233.65 regret 0.0000

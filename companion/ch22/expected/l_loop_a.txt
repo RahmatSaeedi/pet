@@ -1,0 +1,6 @@
+Loop momentum balance: fluid inertia against the pump
+loop L/A (teaching) .............. 1000 1/m
+pump pressure rise rho g H ....... 243.4 kPa
+nominal mass flow W0 ............. 275.83 kg/s
+fluid time constant (L/A) W0/(2 dp0) .. 0.567 s
+  check: L/A x Q0 / (2 g H) ...... 0.567 s

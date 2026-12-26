@@ -1,0 +1,99 @@
+# عبارت چشمه، پراکنش جوی و پیامدهای محیطی {#sec-ch39}
+
+<!--
+  Chapter 39 (v5, readability rewrite). Plan and log:
+  outline/plans/ch39-rewrite.md. Companion: companion/ch39/.
+  Ids of this chapter (ledger only, never in reader text): A-760...A-779, A-900; U-380...U-389, U-935, U-936.
+-->
+
+{{< include /chapters/39/_39-a-goals.qmd >}}
+
+## نظریه {#sec-ch39-theory}
+
+{{< include /chapters/39/_39-b-map.qmd >}}
+
+### چه چیزی در قلب هست؟ {#sec-ch39-c}
+
+{{< include /chapters/39/_39-c-source.qmd >}}
+
+{{< include /chapters/39/_39-c2-inventory.qmd >}}
+
+{{< include /chapters/39/_39-c3-decay.qmd >}}
+
+### از سوخت تا دودکش {#sec-ch39-d}
+
+{{< include /chapters/39/_39-d-barriers.qmd >}}
+
+{{< include /chapters/39/_39-d3-chem.qmd >}}
+
+{{< include /chapters/39/_39-d4-confine.qmd >}}
+
+{{< include /chapters/39/_39-d5-filter.qmd >}}
+
+### رهایش روزهای عادی {#sec-ch39-e}
+
+{{< include /chapters/39/_39-e-ar41.qmd >}}
+
+### باد و پخش {#sec-ch39-f}
+
+{{< include /chapters/39/_39-f-advdiff.qmd >}}
+
+{{< include /chapters/39/_39-f2-gauss.qmd >}}
+
+{{< include /chapters/39/_39-f3-plume.qmd >}}
+
+{{< include /chapters/39/_39-f4-sigma.qmd >}}
+
+{{< include /chapters/39/_39-f5-read.qmd >}}
+
+### آنچه ستون دود ساده را عوض می‌کند {#sec-ch39-g}
+
+{{< include /chapters/39/_39-g-rise.qmd >}}
+
+{{< include /chapters/39/_39-g2-wake.qmd >}}
+
+{{< include /chapters/39/_39-g3-deposit.qmd >}}
+
+{{< include /chapters/39/_39-g4-lid.qmd >}}
+
+### رهایش کوتاه، رهایش یک‌ساله {#sec-ch39-h}
+
+{{< include /chapters/39/_39-h-puff.qmd >}}
+
+{{< include /chapters/39/_39-h2-sector.qmd >}}
+
+### از هوا تا دز {#sec-ch39-i}
+
+{{< include /chapters/39/_39-i-inhal.qmd >}}
+
+{{< include /chapters/39/_39-i2-cloud.qmd >}}
+
+{{< include /chapters/39/_39-i3-ground.qmd >}}
+
+### از کجا می‌دانیم؟ {#sec-ch39-j}
+
+{{< include /chapters/39/_39-j-monitor.qmd >}}
+
+{{< include /chapters/39/_39-j2-uncert.qmd >}}
+
+{{< include /chapters/39/_39-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch39-examples}
+
+{{< include /chapters/39/_39-m-examples.qmd >}}
+
+{{< include /chapters/39/_39-u-homayoun.qmd >}}
+
+{{< include /chapters/39/_39-w-pitfalls.qmd >}}
+
+{{< include /chapters/39/_39-w2-summary.qmd >}}
+
+{{< include /chapters/39/_39-x-exercises.qmd >}}
+
+{{< include /chapters/39/_39-v1-data.qmd >}}
+
+{{< include /chapters/39/_39-v-tools.qmd >}}
+
+{{< include /chapters/39/_39-y-references.qmd >}}
+
+{{< include /chapters/39/_39-z-scope.qmd >}}

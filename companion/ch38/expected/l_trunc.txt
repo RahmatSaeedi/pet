@@ -1,0 +1,47 @@
+shutdown: 13 cut sets, rare-event total 1.301e-04
+rank  cut set    P(cut)  cum. share
+----  -------  --------  ----------
+1     CCF_ROD  1.00e-04      0.7686
+2       CCF_S  1.80e-05      0.9069
+3       CCF_L  7.20e-06      0.9623
+4     R1 . R2  8.10e-07      0.9685
+5     R1 . R3  8.10e-07      0.9747
+6     R1 . R4  8.10e-07      0.9809
+7     R2 . R3  8.10e-07      0.9872
+8     R2 . R4  8.10e-07      0.9934
+9     R3 . R4  8.10e-07      0.9996
+10    SA . SB  2.62e-08      0.9998
+11    LA . SB  1.05e-08      0.9999
+12    LB . SA  1.05e-08      1.0000
+13    LA . LB  4.20e-09      1.0000
+
+cutoff 1e-05: kept / lost share .. 2 / 0.0931
+cutoff 1e-06: kept / lost share .. 3 / 0.0377
+cutoff 1e-07: kept / lost share .. 9 / 0.0004
+cutoff 1e-08: kept / lost share .. 12 / 0.0000
+cutoff 1e-09: kept / lost share .. 13 / 0.0000
+cutoff 1e-10: kept / lost share .. 13 / 0.0000
+
+heat removal, power lost: 12 cut sets, rare-event total 8.130e-07
+rank                        cut set    P(cut)  cum. share
+----  -----------------------------  --------  ----------
+1                   CCF_SP . MAKEUP  4.44e-07      0.5456
+2     EDG_FTR . FLAP . NOREC . OPER  2.42e-07      0.8431
+3     EDG_FTS . FLAP . NOREC . OPER  1.02e-07      0.9685
+4                MAKEUP . SPA . SPB  1.34e-08      0.9849
+5                      BUS . MAKEUP  5.72e-09      0.9920
+6              CCF_PS . FLAP . OPER  5.04e-09      0.9982
+7              CCF_PR . FLAP . OPER  1.21e-09      0.9997
+8           FLAP . OPER . PAS . PBS  1.23e-10      0.9998
+9                 BUS . FLAP . OPER  8.07e-11      0.9999
+10          FLAP . OPER . PAR . PBS  2.94e-11      1.0000
+11          FLAP . OPER . PAS . PBR  2.94e-11      1.0000
+12          FLAP . OPER . PAR . PBR  7.06e-12      1.0000
+
+cutoff 1e-05: kept / lost share .. 0 / 1.0000
+cutoff 1e-06: kept / lost share .. 0 / 1.0000
+cutoff 1e-07: kept / lost share .. 3 / 0.0315
+cutoff 1e-08: kept / lost share .. 4 / 0.0151
+cutoff 1e-09: kept / lost share .. 7 / 0.0003
+cutoff 1e-10: kept / lost share .. 8 / 0.0002
+

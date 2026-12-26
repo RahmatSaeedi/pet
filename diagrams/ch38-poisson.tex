@@ -1,0 +1,13 @@
+% Chapter 38: probability of at least one event against the expected number. Data: ch38-poisson.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=60mm, xmin=0, xmax=3, ymin=0, ymax=1.55, xlabel={تعداد مورد انتظار $ft$}, ylabel={احتمال دست‌کم یک رخداد}]
+    \addplot[sLimit, domain=0:1.5] {x};
+    \addplot[s1] table[x=x, y=p, col sep=comma] {data/ch38-poisson.csv};
+    \fill[c5] (axis cs:0.2,0.1813) circle (1.8pt); \fill[c5] (axis cs:1,0.6321) circle (1.8pt);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.27,0.13) {یک سال: $0.18$}; \node[note, text=cInk, anchor=west] at (axis cs:1.05,0.58) {پنج سال: $0.63$};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.5,1.42) {$ft$، دیگر احتمال نیست}; \node[note, text=cInk] at (axis cs:2.45,0.80) {$1-e^{-ft}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

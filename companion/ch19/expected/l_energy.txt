@@ -1,0 +1,31 @@
+U-235 thermal fission: energy components (ENDF/B-VIII.0 MT458)
+component                   MeV  of E_R      stops in
+----------------------  -------  ------  ------------
+fragments (EFR)         169.130  0.8715   in the meat
+prompt neutrons (ENP)     4.828  0.0249         water
+delayed neutrons (END)    0.008  0.0000         water
+prompt gammas (EGP)       7.281  0.0375        spread
+delayed gammas (EGD)      6.330  0.0326        spread
+delayed betas (EB)        6.500  0.0335  mostly plate
+recoverable E_R (no neutrinos) ... 194.077 MeV
+neutrinos (ENU), lost ............ 8.75 MeV
+total ET ......................... 202.827 MeV
+plate share, fragments only ...... 0.8715
+plate share, all but neutron KE .. 0.9751
+with the capture gammas (Ch 23) .. 199.08 MeV
+plate share, fragments only, of this .. 0.8496
+plate share, all but neutron KE, of this .. 0.9757
+neutron KE, of this .............. 0.0243
+ANL assumption 1 - f_d ........... 0.9550
+ANL f_d in MeV per fission ....... 8.73 MeV
+gammas + betas, MeV .............. 20.11 MeV
+share of gamma+beta to water (ANL) .. 0.194
+electron range R = 0.412 E^n g/cm2, n = 1.265 - 0.0954 ln E
+E MeV   g/cm2  meat mm  Al mm  water mm
+-----  ------  -------  -----  --------
+0.5    0.1638    0.268  0.607      1.65
+1.0    0.4120    0.675  1.526      4.15
+2.0    0.9458    1.548  3.504      9.52
+0.6 MeV photon: mean free path Al .. 4.75 cm
+0.6 MeV photon: mean free path water .. 11.24 cm
+share interacting in one plate (normal) .. 0.0264

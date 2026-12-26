@@ -1,0 +1,15 @@
+Elastic kerma per gram over the fission spectrum (E > 0.1 MeV)
+mean energy of that part ......... 2.0267 MeV
+<sigma_s> H-1 .................... 3.808 b
+<sigma_s (1-alpha)/2 E> H-1 ...... 2.6543 b MeV
+<sigma_s> O-16 ................... 2.747 b
+<sigma_s (1-alpha)/2 E> O-16 ..... 0.4579 b MeV
+material  kerma MeV cm2/g   ratio
+--------  ---------------  ------
+water          1.9276e-01  1.0000
+TeO2           4.6458e-03  0.0241
+MoO3           7.4928e-03  0.0389
+Lu2O3          2.7781e-03  0.0144
+Al             6.1375e-03  0.0318
+Cu             5.9082e-03  0.0307
+Te, Mo, Lu, Cu: bound sigma_s .... 10.0 b

@@ -1,0 +1,56 @@
+# سینتیک نقطه‌ای رآکتور {#sec-ch12}
+
+<!--
+  Chapter 12 (v5, readability rewrite). Plan and log: outline/plans/ch12-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch12/.
+  Copy of this main file: outline/plans/ch12-main.qmd.keep (do not let a
+  stub regeneration overwrite it).
+-->
+
+{{< include /chapters/12/_12-a-goals.qmd >}}
+
+## نظریه {#sec-ch12-theory}
+
+{{< include /chapters/12/_12-c-time.qmd >}}
+
+{{< include /chapters/12/_12-b-delayed.qmd >}}
+
+{{< include /chapters/12/_12-d-equations.qmd >}}
+
+{{< include /chapters/12/_12-e-onegroup.qmd >}}
+
+{{< include /chapters/12/_12-f-inhour.qmd >}}
+
+{{< include /chapters/12/_12-g-prompt.qmd >}}
+
+{{< include /chapters/12/_12-h-ramps.qmd >}}
+
+{{< include /chapters/12/_12-i-source.qmd >}}
+
+{{< include /chapters/12/_12-j-numerics.qmd >}}
+
+{{< include /chapters/12/_12-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch12-examples}
+
+{{< include /chapters/12/_12-m-examples.qmd >}}
+
+{{< include /chapters/12/_12-n-examples-extra.qmd >}}
+
+{{< include /chapters/12/_12-o-examples-extra.qmd >}}
+
+{{< include /chapters/12/_12-u-homayoun.qmd >}}
+
+{{< include /chapters/12/_12-w-pitfalls.qmd >}}
+
+{{< include /chapters/12/_12-w2-summary.qmd >}}
+
+{{< include /chapters/12/_12-x-exercises.qmd >}}
+
+{{< include /chapters/12/_12-v1-data.qmd >}}
+
+{{< include /chapters/12/_12-v-tools.qmd >}}
+
+{{< include /chapters/12/_12-y-references.qmd >}}
+
+{{< include /chapters/12/_12-z-scope.qmd >}}

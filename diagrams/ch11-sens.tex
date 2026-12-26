@@ -1,0 +1,25 @@
+% Chapter 11, lesson i-sensitivity: sensitivity coefficient of k to twelve
+% group constants of the two-dimensional model, ordered by magnitude.
+% Data: diagrams/data/ch11-sens.csv; the order of the labels is printed in
+% companion/ch11/expected/figs_v5.txt ("Order of the bars in ch11-sens").
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=108mm, height=86mm, xbar, bar width=3.6mm, xmin=-1.1, xmax=1.15, ymin=0.3, ymax=12.7,
+      xmajorgrids=true, ymajorgrids=false, xtick={-1,-0.5,0,0.5,1}, ytick={1,...,12},
+      yticklabels={{گرافیت $D_2$},{آب $\Sigma_{12}$},{گرافیت $\Sigma_{12}$},{سوخت $D_2$},{آب $D_2$},{آب $\Sigma_{a2}$},{سوخت $\nu\Sigma_{f1}$},{سوخت $D_1$},{سوخت $\Sigma_{a1}$},{سوخت $\Sigma_{12}$},{سوخت $\Sigma_{a2}$},{سوخت $\nu\Sigma_{f2}$}},
+      yticklabel style={font=\footnotesize, text=cInk}, y axis line style={draw=none}, ytick style={draw=none},
+      xlabel={ضریب حساسیت $S_p$}]
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0.3) -- (axis cs:0,12.7);
+    \addplot[fill=c1, draw=none] table[x=s, y=i, col sep=comma] {data/ch11-sens.csv};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.92,12) {$+0.91$};
+    \node[note, anchor=east, text=cInk] at (axis cs:-0.88,11) {$-0.87$};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.26,10) {$+0.25$};
+    \node[note, anchor=east, text=cInk] at (axis cs:-0.145,9) {$-0.13$};
+    \node[note, anchor=east, text=cInk] at (axis cs:-0.12,8) {$-0.11$};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.10,7) {$+0.092$};
+    \node[note, anchor=east, text=cInk] at (axis cs:-0.07,6) {$-0.058$};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.02,5) {$+0.013$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

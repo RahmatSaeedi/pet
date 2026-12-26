@@ -1,0 +1,52 @@
+# نظریه ترابرد و پخش نوترون {#sec-ch07}
+
+<!--
+  Chapter 7 (v5, readability rewrite). Plan and status: outline/plans/ch07-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch07/.
+-->
+
+{{< include /chapters/07/_07-a-goals.qmd >}}
+
+## نظریه {#sec-ch07-theory}
+
+{{< include /chapters/07/_07-b-population.qmd >}}
+
+{{< include /chapters/07/_07-c-transport.qmd >}}
+
+{{< include /chapters/07/_07-d-fick.qmd >}}
+
+{{< include /chapters/07/_07-e-diffusion.qmd >}}
+
+{{< include /chapters/07/_07-f-boundaries.qmd >}}
+
+{{< include /chapters/07/_07-g-bare.qmd >}}
+
+{{< include /chapters/07/_07-h-critical.qmd >}}
+
+{{< include /chapters/07/_07-i-numerics.qmd >}}
+
+{{< include /chapters/07/_07-j-limits.qmd >}}
+
+{{< include /chapters/07/_07-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch07-examples}
+
+{{< include /chapters/07/_07-m-examples.qmd >}}
+
+{{< include /chapters/07/_07-n-examples-extra.qmd >}}
+
+{{< include /chapters/07/_07-u-homayoun.qmd >}}
+
+{{< include /chapters/07/_07-w-pitfalls.qmd >}}
+
+{{< include /chapters/07/_07-w2-summary.qmd >}}
+
+{{< include /chapters/07/_07-x-exercises.qmd >}}
+
+{{< include /chapters/07/_07-v1-data.qmd >}}
+
+{{< include /chapters/07/_07-v-tools.qmd >}}
+
+{{< include /chapters/07/_07-y-references.qmd >}}
+
+{{< include /chapters/07/_07-z-scope.qmd >}}

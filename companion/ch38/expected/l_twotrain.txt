@@ -1,0 +1,28 @@
+lambda T ......................... 0.01752
+one train, lambda T/2 ............ 0.00876
+one train, exact ................. 0.00871
+product of the means ............. 7.674e-05
+same day, (lambda T)^2/3 ......... 1.023e-04
+same day, integrated ............. 1.010e-04
+half an interval apart, 5(lambda T)^2/24 .. 6.395e-05
+half an interval apart, integrated .. 6.328e-05
+same day / product of the means .. 1.3333
+apart / product of the means ..... 0.8333
+worst moment, same day, (lambda T)^2 .. 3.070e-04
+worst moment, apart, (lambda T)^2/2 .. 1.535e-04
+
+test finds 90 %, overhaul every 10 a .. 0.01664
+  over the perfect test .......... 1.90
+
+with a common cause, beta = 0.1; N = 100000000 intervals per row
+common part, same day, beta lambda T/2 .. 8.760e-04
+common part, staggered, beta lambda T/4 .. 4.380e-04
+both down, same day, first order .. 9.589e-04
+  without the first-order step ... 9.573e-04
+  Monte Carlo .................... 9.544e-04
+  standard error ................. 2.5e-06
+both down, staggered, first order .. 4.898e-04
+  without the first-order step ... 4.925e-04
+  Monte Carlo .................... 4.906e-04
+  standard error ................. 1.8e-06
+staggered / same day ............. 0.511

@@ -1,0 +1,41 @@
+link weight w_ij = frequency x importance (upper triangle):
+        window  manip   port  assay  panel    log
+window       0    150     18      4     16      1
+manip        0      0     40      6      2      0
+port         0      0      0     15      4      1
+assay        0      0      0      0      9     12
+panel        0      0      0      0      0     18
+log          0      0      0      0      0      0
+sum of all pair weights .......... 296
+element strength (row sum): window 189, manip 198, port 78
+                          assay 46, panel 49, log 32
+
+mean slot-pair distance .......... 0.9817 m
+expected cost, random layout (sum w x dbar) .. 290.57
+number of arrangements ........... 720
+mean over all 720 (exact) ........ 290.57
+best cost ........................ 173.65
+worst cost ....................... 452.96
+as built cost .................... 291.58
+best / mean ...................... 0.5976
+as built / best .................. 1.6791
+best arrangement, slot of each element:
+   window->2 manip->3 port->4 assay->5 panel->1 log->0
+best with window fixed at slot 2 .. 173.65
+count of arrangements with window at slot 2 .. 120
+   -> window->2 manip->3 port->4 assay->5 panel->1 log->0
+share of arrangements within 5 % of best .. 0.0139
+median cost ...................... 285.01
+
+swap descent from as built: final cost .. 177.13
+swaps made ....................... 6
+reached the global optimum ....... no
+mirror image of best has equal cost .. True
+
+five heaviest links:
+   window-manip: 150
+   manip-port: 40
+   window-port: 18
+   panel-log: 18
+   window-panel: 16
+their share of the total weight .. 0.8176

@@ -1,0 +1,16 @@
+% Chapter 59: neutrons per thousand protons: main reaction and the whole water (Chapter 32, table of the target bands)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ybar stacked, bar width=17mm, height=74mm, width=100mm, ymin=0, ymax=6.2, ytick={0,1,2,3,4,5}, xtick={1,2}, xmin=0.4, xmax=2.6,
+      xticklabels={فقط واکنش اصلی, همه آب هدف}, x tick label style={font=\footnotesize, text=cInk}, ylabel={نوترون برای هر هزار پروتون}]
+    \addplot[fill=c1!75, draw=c1] coordinates {(1,0.76) (2,0.76)};
+    \addplot[fill=c3!45, draw=c3] coordinates {(1,0.53) (2,3.11)};
+    \addplot[fill=c2!35, draw=c2] coordinates {(1,0.02) (2,1.27)};
+    \node[note, text=cInk, anchor=south] at (axis cs:1,1.35) {$1.31$}; \node[note, text=cInk, anchor=south] at (axis cs:2,5.18) {$5.14$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.34,0.38) {بالای $5\ \mathrm{MeV}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.34,2.3) {$1$ تا $5\ \mathrm{MeV}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.34,4.5) {زیر $1\ \mathrm{MeV}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

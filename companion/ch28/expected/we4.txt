@@ -1,0 +1,11 @@
+WE 28-4: beam power and beam power flux on the foil
+P at 50 uA, 18.0 MeV ............. 900.0 W
+P at 50 uA, 17.6 MeV ............. 880.0 W
+P at 20 uA, 12.0 MeV ............. 240.0 W
+flux, spot 6 mm .................. 3183 W/cm2
+flux, spot 10 mm ................. 1146 W/cm2
+flux, spot 14 mm ................. 585 W/cm2
+foil: energy lost ................ 0.396 MeV
+foil: power ...................... 19.8 W
+foil: flux ....................... 25.2 W/cm2
+water target behind: power ....... 880 W

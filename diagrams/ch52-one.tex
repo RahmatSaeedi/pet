@@ -1,0 +1,14 @@
+% Chapter 52: One step: the energy is taken from the rotating mass.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=5, ymin=0, ymax=80, restrict x to domain=0:5, xlabel={زمان پس از وصل بادزن (ثانیه)}, ylabel={توان (کیلووات)}, legend cell align=right]
+    \addplot[s2, name path=L] table[x=t, y=load, col sep=comma] {data/ch52-one.csv};
+    \addplot[s1, name path=M] table[x=t, y=pm, col sep=comma] {data/ch52-one.csv};
+    \legend{بار, موتور دیزل}
+    \node[note, anchor=west] at (axis cs:0.75,12) {فاصله دو خط در آغاز:\\توانی که از انرژی چرخش می‌آید};
+    \draw[flowinfo] (axis cs:0.75,13) -- (axis cs:0.2,22);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

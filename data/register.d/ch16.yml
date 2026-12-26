@@ -1,0 +1,103 @@
+# Chapter 16 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Benchmark and published results (tag b) were read from the rendered pages of
+# IAEA-TECDOC-233 (https://www-pub.iaea.org/MTCD/Publications/PDF/te_233_web.pdf),
+# the ENDF/B-VIII.0 paper (Brown et al. 2018) and the ENDF/B-VIII.1 paper
+# (Nobre et al. 2026, arXiv:2511.03564v2), all accessed 2026-11-21
+# (research/ch16-notes.md). Teaching values (tag c) carry ledger ids
+# A-300 ... A-319 (CLAUDE.md "Parallel chapter writing").
+
+bench16:
+  title_fa: "نتیجه‌های منتشرشده برای مقایسه کد با کد و صحه‌گذاری (فصل ۱۶)"
+  labs:
+    {value: [INTERATOM, ANL, EIR, OSGAE, CEA, CNEA, JAERI], unit: "", tag: b, name_fa: "هفت آزمایشگاه محاسبه‌کننده محک ۱۰ مگاواتی", source: "IAEA-TECDOC-233 Table 2-16 p. 66 (column order as printed)"}
+  keff_leu_fresh:
+    {value: [1.1683, 1.1683, 1.1594, 1.1813, 1.187, 1.1815, 1.1834], unit: "", tag: b, name_fa: "ضریب تکثیر قلب تازه LEU از هفت مرکز", source: "IAEA-TECDOC-233 Table 2-16 p. 66"}
+  keff_leu_bol:
+    {value: [1.0278, 1.0213, 1.0178, 1.0320, 1.0394, 1.0332, 1.0578], unit: "", tag: b, name_fa: "ضریب تکثیر قلب آغاز چرخه LEU (سوختگی بر حسب درصد) از هفت مرکز", source: "IAEA-TECDOC-233 Table 2-16 p. 66"}
+  keff_leu_eol:
+    {value: [1.0091, 1.0014, 1.0000, 1.0120, 1.0191, 1.0130, 1.0412], unit: "", tag: b, name_fa: "ضریب تکثیر قلب پایان چرخه LEU (سوختگی بر حسب درصد) از هفت مرکز", source: "IAEA-TECDOC-233 Table 2-16 p. 66"}
+  keff_heu_fresh:
+    {value: [1.1888, 1.1834, 1.1939, 1.1966, 1.202, 1.2002, 1.1810], unit: "", tag: b, name_fa: "ضریب تکثیر قلب تازه HEU از هفت مرکز", source: "IAEA-TECDOC-233 Table 2-16 p. 66"}
+  keff_heu_bol:
+    {value: [1.0328, 1.0233, 1.0368, 1.0320, 1.0404, 1.0377, 1.0420], unit: "", tag: b, name_fa: "ضریب تکثیر قلب آغاز چرخه HEU از هفت مرکز", source: "IAEA-TECDOC-233 Table 2-16 p. 66", note: "EIR value smudged on the scan; 1.0368 confirmed by EIR Table 7 (1.036826)"}
+  keff_heu_eol:
+    {value: [1.0101, 1.0004, 1.0138, 1.0090, 1.0170, 1.0143, 1.0220], unit: "", tag: b, name_fa: "ضریب تکثیر قلب پایان چرخه HEU از هفت مرکز", source: "IAEA-TECDOC-233 Table 2-16 p. 66"}
+  lab_methods:
+    {value: ["INTERATOM: MONSTRA cell (MUFT 20 + SN 25 groups), IAMADY 2-D diffusion", "ANL: EPRI-CELL (GAM-I/THERMOS, ENDF/B-IV), 5 groups, DIF2D x-y diffusion", "EIR: WIMS-D1 69-group library, 5 groups, CODIFF x-y diffusion", "OSGAE: WIMS-D 69 groups, 5 groups, EXTERMINATOR-2 2-D diffusion", "CEA: APOLLO 99 groups (UKNDL + ENDF/B-IV), 4 groups, NEPTUNE finite-element diffusion", "CNEA: WIMS-D 69 groups, 3 core groups, EXTERMINATOR-II x-y", "JAERI: MGCL 137 groups (ENDF/B-IV), ANISN cell, 3 groups, ADC x-y diffusion"], unit: "", tag: b, name_fa: "کد سلول، کتابخانه، تعداد گروه و حل‌کننده قلب هر مرکز", source: "IAEA-TECDOC-233 App. F-1 ... F-7 (pages in research/ch16-notes.md sec. 1.2)"}
+  anl_mc_vs_diff:
+    {value: [[1.189, 0.0033, 1.18343], [1.168, 0.0033, 1.16830], [1.045, 0.0036, 1.03366], [1.048, 0.0034, 1.03934], [1.072, 0.0027, 1.06847]], unit: "k_MC, sigma, k_D", tag: b, name_fa: "مونت‌کارلو VIM در برابر پخش ANL: HEU تازه، LEU تازه، HEU پایان چرخه، LEU پایان چرخه، LEU تعادلی", source: "IAEA-TECDOC-233 Table 2-18 p. 67", note: "1e5 histories; EOL and EQ cases without lumped fission products"}
+  cell_kinf_leu:
+    {value: [1.65475, 1.63565, 1.657, 1.65257], unit: "ANL, EIR, OSGAE (no Xe), CNEA", tag: b, name_fa: "ضریب تکثیر بی‌نهایت سلول LEU تازه از چهار آزمایشگاه", source: "IAEA-TECDOC-233 App. F-1 Table 8, F-3 Table 5a, F-4 Table 3, F-7 Table IV", note: "xenon state stated only by OSGAE (value in parentheses there: without Xe)"}
+  icsbep_names:
+    {value: [LCT-001-001, LCT-001-002, LCT-002-001, LCT-002-002, LCT-006-001, LCT-006-002, LCT-007-001, LCT-007-002, LCT-008-001, LCT-009-001, LCT-039-001, LCT-042-001, LST-004-001, LST-007-001, LST-020-001, LST-021-001], unit: "", tag: b, name_fa: "شانزده آزمایش بحرانی اورانیم کم‌غنا (LCT ترکیبی، LST محلول)", source: "Nobre et al. 2026 (ENDF/B-VIII.1), arXiv:2511.03564v2 Table LIX pp. 210-214"}
+  icsbep_E:
+    {value: [0.99980, 0.99980, 0.99970, 0.99970, 1.00000, 1.00000, 1.00000, 1.00000, 1.00070, 1.00000, 1.00000, 1.00000, 0.99940, 0.99610, 0.99950, 0.99830], unit: "", tag: b, name_fa: "ضریب تکثیر مدل محک (E)", source: "Nobre et al. 2026 Table LIX"}
+  icsbep_uE:
+    {value: [0.00310, 0.00310, 0.00200, 0.00200, 0.00300, 0.00300, 0.00140, 0.00080, 0.00120, 0.00210, 0.00140, 0.00160, 0.00080, 0.00090, 0.00100, 0.00090], unit: "", tag: b, name_fa: "عدم قطعیت مدل محک (یک انحراف معیار)", source: "Nobre et al. 2026 Table LIX"}
+  icsbep_C81:
+    {value: [0.99987, 0.99916, 0.99882, 0.99999, 0.99979, 1.00042, 0.99736, 0.99913, 1.00104, 0.99963, 0.99699, 0.99860, 1.00139, 0.99546, 1.00014, 0.99837], unit: "", tag: b, name_fa: "ضریب تکثیر محاسبه‌شده با ENDF/B-VIII.1 (MCNP 6.3)", source: "Nobre et al. 2026 Table LIX"}
+  icsbep_uC81:
+    {value: [0.00009, 0.00009, 0.00011, 0.00011, 0.00010, 0.00010, 0.00011, 0.00011, 0.00009, 0.00010, 0.00011, 0.00010, 0.00009, 0.00010, 0.00008, 0.00009], unit: "", tag: b, name_fa: "انحراف معیار آماری همان محاسبه‌ها", source: "Nobre et al. 2026 Table LIX"}
+  icsbep_C80:
+    {value: [0.99986, 0.99894, 0.99835, 0.99980, 0.99948, 0.99968, 0.99685, 0.99900, 1.00067, 0.99946, 0.99632, 0.99765, 1.00077, 0.99531, 1.00005, 0.99782], unit: "", tag: b, name_fa: "ضریب تکثیر محاسبه‌شده با ENDF/B-VIII.0 (همان جدول)", source: "Nobre et al. 2026 Table LIX"}
+  icsbep_uC80:
+    {value: [0.00009, 0.00009, 0.00010, 0.00011, 0.00010, 0.00010, 0.00011, 0.00011, 0.00009, 0.00010, 0.00011, 0.00010, 0.00009, 0.00010, 0.00008, 0.00009], unit: "", tag: b, name_fa: "انحراف معیار آماری همان محاسبه‌ها", source: "Nobre et al. 2026 Table LIX"}
+  ce_table_leu:
+    {value: {file: ch16-table-lix-leu.csv, rows: 252, rods: 232, solutions: 20}, unit: "", tag: b, name_fa: "همه آزمایش‌های حرارتی کم‌غنای جدول LIX: ۲۳۲ شبکه میله‌ای و ۲۰ محلول", source: "Nobre et al. 2026, arXiv:2511.03564v2, Table LIX pp. 210-214, accessed 2026-12-11", note: "data/register.d/ch16-table-lix-leu.csv; every row was read in two ways and the two readings agree; no row left out"}
+  anl_groups_leu:
+    {value: {"10": 1.01585, "5": 1.02143}, unit: "energy groups: keff", tag: b, name_fa: "ضریب تکثیر قلب LEU آغاز چرخه (بلوک آلومینیمی در تله شار، آب ۰٫۹۹۳ گرم بر سانتی‌متر مکعب) با ده و با پنج گروه انرژی", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 5 (p. 20) and Table 8 (p. 24), page images read 2026-12-11", note: "both at water density 0.993 g/cm3; the report judges the 5-group void coefficients adequate (factor 1.016)"}
+  anl_mesh_peaking_heu:
+    {value: {"8x5": [1.284, 1.450], "8x10": [1.342, 1.435], "8x20": [1.382, 1.431]}, unit: "mesh in the fuelled region 6.3 x 8.1 cm2: largest local power factor in SFE-1 from the centres of the mesh intervals, from their edges", tag: b, name_fa: "ضریب قله موضعی توان در قلب HEU آغاز چرخه با سه شبکه‌بندی، در مرکز و در لبه خانه‌ها", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 p. 25 (unnumbered table), page image read 2026-12-11"}
+  lct_summary_e80:
+    {value: [247, 0.9992, 0.0027], unit: "count, mean C/E, population sd", tag: b, name_fa: "خلاصه ۲۴۷ آزمایش LCT با ENDF/B-VIII.0", source: "Brown et al. 2018 sec. XII.A p. 82", note: "ENDF/B-VII.1: 0.9995 +- 0.0026"}
+
+ch16:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۱۶ (روش‌های محاسباتی)"
+  cell_library:
+    {value: "3 groups (>5.53 keV, 0.625 eV-5.53 keV, <0.625 eV); meat U-235/U-238 sigma_a, sigma_f from ANL Table 7 (groups 1, 2), thermal group of Ch 9 (A-160); nu-bar ENDF/B-VIII.0 at 1 MeV, 1 eV, 0.0253 eV (U-235) and 2 MeV (U-238); Al and U fast scattering = free-atom potential values with (1 - 2/(3A)); slowing-down removal xi Sigma_s / Delta u; Al fast absorption from the Atlas I_g split into 1/v and resonance parts; water Sigma_tr = 1/(3D) and Sigma_a from ANL Table 9; water transfers from EIR five-group data (A-301); chi from the U-235 thermal PFNS", unit: "", tag: c, name_fa: "کتابخانه آموزشی سه‌گروهی سلول صفحه‌ای", ledger: A-300, note: "a library for learning the methods, mixing two laboratories' published group data; not a design library"}
+  water_collapse:
+    {value: "infinite water, EIR five-group Sigma_a and transfer matrix (upscatter kept), fission source split by the U-235 PFNS over the EIR bounds; groups 1+2 -> G1, 3 -> G2, 4+5 -> G3", unit: "", tag: c, name_fa: "فشرده‌سازی پنج‌گروهی آب به سه گروه", ledger: A-301}
+  core_row:
+    {value: [4.05, 16.2, 24.3, 5.0315e-3], unit: "cm, cm, cm, 1/cm2", tag: c, name_fa: "ردیف یک‌بعدی قلب از مرکز تله شار: نیمه تله شار پر از آب، سوخت، بازتابنده آب، کمانش هندسی عرضی", ledger: A-302, note: "trap = one 8.1 cm pitch; two fuel elements per side; water reflector 24.3 cm; B_perp^2 = (pi/76)^2 + (pi/54.5)^2 (height 60 + 2 x 8 cm, width 5 x 7.7 + 2 x 8 cm); EIR fresh LEU constants"}
+  mc_cell:
+    {value: [10000, 20, 200, 16001], unit: "histories per generation, inactive, active, seed", tag: c, name_fa: "تنظیم مونت‌کارلوی سلول", ledger: A-303}
+  mc_core:
+    {value: [10000, 40, 200, 16002], unit: "histories per generation, inactive, active, seed", tag: c, name_fa: "تنظیم مونت‌کارلوی ردیف قلب", ledger: A-303}
+  mc_generations:
+    {value: [1000, 40, 500, 8, 16020], unit: "histories per generation, inactive, active, chains, first seed", tag: c, name_fa: "تنظیم مونت‌کارلوی همبستگی نسل‌ها در ردیف قلب", ledger: A-303}
+  mc_sqrtn:
+    {value: [[100, 300, 1000, 3000, 10000, 30000, 100000, 300000, 1000000], 30, 16003], unit: "histories, repeats, seed", tag: c, name_fa: "تعداد تاریخچه‌ها و تکرارها در مثال همگرایی", ledger: A-303}
+  recon:
+    {value: [[1.0e-2, 3.0e-3, 1.0e-3, 3.0e-4, 1.0e-4], 1.0, 20.0, [293.6, 600.0, 1200.0]], unit: "tolerances, band eV (lo, hi), temperatures K", tag: c, name_fa: "رواداری‌های خطی‌سازی، بازه انرژی و دماهای پهن‌شدگی", ledger: A-304}
+  ptable:
+    {value: [100.0, 1000.0, [1, 2, 4, 8, 16, 32], [10.0, 50.0, 100.0, 1000.0, 1.0e+5]], unit: "band eV (lo, hi), bands, sigma0 values b", tag: c, name_fa: "بازه، تعداد نوار و سطح مقطع‌های رقت در درس جدول احتمال", ledger: A-304}
+  depletion:
+    {value: [100.0, [1, 2, 4, 10, 20, 50]], unit: "days, steps", tag: c, name_fa: "طول دوره و تعداد گام‌های سوختگی در مسئله آموزشی محاسبه سوختگی", ledger: A-305, note: "one standard element at the core-average power 10 MW / 25 elements; one-group U-235 sigma_a, sigma_f = ANL thermal group (Table 7)"}
+  get_demo:
+    {value: [7.0, 1.1, 0.05], unit: "fuel cm, water gap cm, reference mesh cm", tag: c, name_fa: "هندسه آموزشی همگن‌سازی هم‌ارز: هر گره سوخت با شکاف پر از آب", ledger: A-306}
+  shield:
+    {value: [30.0, 30, 500, 1000, 16004], unit: "water thickness cm, cells, histories per batch, batches, seed", tag: c, name_fa: "مسئله آموزشی کاهش واریانس: نفوذ نوترون‌های سریع در لایه آب", ledger: A-307, note: "two-group EIR water, monodirectional fast beam at the left face; eight independent chains of 125 batches with seeds 16004 to 16011"}
+  nodal_sizes:
+    {value: [8.1, 4.05, 2.025, 1.0125], unit: cm, tag: c, name_fa: "اندازه گره‌ها و خانه‌ها برای مقایسه گره‌ای و تفاضل محدود", ledger: A-308}
+  brute_mesh:
+    {value: [15, 77, 60, 1.0e+5, 288], unit: "x cells per plate, y cells, z cells, energy points, directions", tag: c, name_fa: "شبکه‌بندی فرضی محاسبه قلب با ریزترین جزئیات", ledger: A-311, note: "per plate 5 meat + 2 x 2 clad + 6 water cells; 1 mm in y over 77 mm, 1 cm in z over 60 cm; 1e5 energy points is an order of magnitude of a continuous-energy grid; S16 in 3-D has N(N+2) = 288 directions"}
+  nodal_axial:
+    {value: 24, unit: "axial nodes", tag: c, name_fa: "تعداد گره‌های محوری مدل گره‌ای مقایسه", ledger: A-311}
+  bondarenko_group:
+    {value: [3.0, 10.0], unit: eV, tag: c, name_fa: "گروه انرژی آموزشی دربرگیرنده تشدید ۶٫۶۷ الکترون‌ولت", ledger: A-304}
+  sigma0_test:
+    {value: 522.0, unit: b, tag: c, name_fa: "سطح مقطع رقت آزمون برای درون‌یابی جدول خودحفاظی (مقدار شبکه فصل ۹)", ledger: A-304, note: "Chapter 9 lattice dilution sigma_d 522 b"}
+  lcg_seed:
+    {value: 12345, unit: "", tag: c, name_fa: "دانه آموزشی مولد عدد تصادفی", ledger: A-309}
+  mms:
+    {value: [10.0, 1.0, 0.1, [10, 20, 40, 80, 160]], unit: "a cm, D cm, Sigma_a 1/cm, intervals", tag: c, name_fa: "مسئله جواب ساختگی برای راستی‌آزمایی تفاضل محدود", ledger: A-310}
+  tally_slab:
+    {value: [0.5, 4.0, 4, [0.0, 0.5], 10000, 20, 16005], unit: "Sigma_t 1/cm, thickness cm, cells, scattering ratios c, histories per batch, batches, seed", tag: c, name_fa: "تیغه آموزشی تک‌گروهی با باریکه عمود برای درس شمارش شار و مثال همگرایی", ledger: A-312, note: "beam normally incident on the left face; optical thickness 2"}
+  mc_entropy:
+    {value: [2000, 150, 20, 16006], unit: "histories per generation, generations, entropy bins, seed", tag: c, name_fa: "تنظیم مونت‌کارلوی آنتروپی شانون در ردیف قلب", ledger: A-313}
+  walk:
+    {value: [0.10, 14], unit: "start x cm (in the water), largest number of events", tag: c, name_fa: "نقطه شروع (در آب) و بیشینه رویدادهای تاریخچه دستی در نیم‌سلول (فقط گروه حرارتی)", ledger: A-314}
+  mc_core_implicit:
+    {value: [5000, 40, 100, 16007], unit: "histories per generation, inactive, active, seed", tag: c, name_fa: "تنظیم مونت‌کارلوی ردیف قلب با گیراندازی ضمنی", ledger: A-315}
+  mms_function:
+    {value: "phi_m(x) = u (1 - u) e^u with u = x/a, and the cubic x^2 (a - x)/a^2 as a counter-example; source S = -D phi_m'' + Sigma_a phi_m", unit: "", tag: c, name_fa: "تابع جواب ساختگی درس راستی‌آزمایی", ledger: A-310}

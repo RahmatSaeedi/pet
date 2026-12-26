@@ -1,0 +1,13 @@
+k (two groups) ................... 1.278447
+Ratios (fast flux and fast importance = 1 at the centre):
+point            x cm  phi2/phi1  phi2+/phi1+  phi2 phi2+
+--------------  -----  ---------  -----------  ----------
+centre           0.12      0.205        1.291       0.265
+core edge       19.88      0.553        1.167       0.142
+reflector peak  22.62      1.746        0.701       0.103
+
+Infinite fuel medium (no leakage), by hand:
+k_inf ............................ 1.46098
+phi2/phi1 = S12/Sa2 .............. 0.2066
+phi2+/phi1+ = nSf2/(k_inf Sa2) ... 1.1385
+  fuel: Sa1 0.00683, S12 0.02375, Sa2 0.11496, nSf1 0.00518, nSf2 0.19122

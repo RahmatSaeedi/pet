@@ -1,0 +1,138 @@
+{
+ "ledger.register.entries": {
+  "value": 1745.0,
+  "unit": "entries",
+  "note": "register entries with a tag, all chapters, snapshot 2026-12-24",
+  "tag": "m",
+  "source": "Chapter 40 programs reading data/register.d/*.yml (inputs tag b or c as entered)",
+  "retrieved": "2026-12-24"
+ },
+ "ledger.register.tag_c_share": {
+  "value": 0.6939828080229227,
+  "unit": "",
+  "note": "share of register entries tagged c (teaching assumption), same snapshot",
+  "tag": "m",
+  "source": "Chapter 40 programs reading data/register.d/*.yml (inputs tag b or c as entered)",
+  "retrieved": "2026-12-24"
+ },
+ "ledger.register.tag_c_share_parts_1_to_6": {
+  "value": 0.5734094616639478,
+  "unit": "",
+  "note": "the same share for Chapters 1 to 40 only (the later chapters are first drafts), same snapshot",
+  "tag": "m",
+  "source": "Chapter 40 programs reading data/register.d/*.yml (inputs tag b or c as entered)",
+  "retrieved": "2026-12-24"
+ },
+ "ledger.A.distinct_ids": {
+  "value": 704.0,
+  "unit": "ids",
+  "note": "distinct A-ids found in ledger fields of the register overlays",
+  "tag": "m",
+  "source": "Chapter 40 programs reading data/register.d/*.yml (inputs tag b or c as entered)",
+  "retrieved": "2026-12-24"
+ },
+ "ledger.U.declared": {
+  "value": 628.0,
+  "unit": "ids",
+  "note": "distinct U-ids declared in the ledger texts; description snippets only",
+  "tag": "m",
+  "source": "Chapter 40 programs reading chapter u-files, overlays and the project ledger",
+  "retrieved": "2026-12-24"
+ },
+ "ledger.U.reader_unclassified_share": {
+  "value": 0.5652866242038217,
+  "unit": "",
+  "note": "share of declared U-ids the keyword reader could not route; the reader agrees with a human in 6 of 13 readable sample ids (see checks.json)",
+  "tag": "m",
+  "source": "Chapter 40 programs reading chapter u-files, overlays and the project ledger",
+  "retrieved": "2026-12-24"
+ },
+ "ledger.U.route.unread_document": {
+  "value": 110.0,
+  "unit": "ids",
+  "note": "ids routed R (a document was not read) by the keyword reader",
+  "tag": "m",
+  "source": "Chapter 40 programs reading chapter u-files, overlays and the project ledger",
+  "retrieved": "2026-12-24"
+ },
+ "ledger.U.route.value_unverified": {
+  "value": 45.0,
+  "unit": "ids",
+  "note": "ids routed V (a value unverified) by the keyword reader",
+  "tag": "m",
+  "source": "Chapter 40 programs reading chapter u-files, overlays and the project ledger",
+  "retrieved": "2026-12-24"
+ },
+ "standards.register.rows": {
+  "value": 114.0,
+  "unit": "rows",
+  "note": "rows of research/source-register.md Part A tables; verification levels read as written there",
+  "tag": "m",
+  "source": "research/source-register.md (rows carry their own Y, Y(s), Partial levels)",
+  "retrieved": "2026-12-24"
+ },
+ "standards.register.reopen_before_print": {
+  "value": 44.0,
+  "unit": "rows",
+  "note": "rows whose verification level is Y(s), Partial or UNVERIFIED: to be re-opened before print",
+  "tag": "m",
+  "source": "research/source-register.md",
+  "retrieved": "2026-12-24"
+ },
+ "sar.map.verified_feeder_share": {
+  "value": 1.0,
+  "unit": "",
+  "note": "share of (SAR chapter, book chapter) links whose book chapter has status verified in the book chapter list; the SAR outline is the book's own teaching outline (A-786, tag c)",
+  "tag": "m",
+  "source": "the book chapter list and register group ch40",
+  "retrieved": "2026-12-24"
+ },
+ "evidence.chain.erosion.reference_case.product": {
+  "value": 0.5403600876626365,
+  "unit": "",
+  "note": "12 independent links, each confidence 0.95 (A-783, tag c; a teaching value, not a claim about any real link)",
+  "tag": "m",
+  "source": "Chapter 40 model",
+  "retrieved": "2026-12-24"
+ },
+ "evidence.chain.erosion.reference_case.bonferroni": {
+  "value": 0.39999999999999947,
+  "unit": "",
+  "note": "12 independent links, each confidence 0.95 (A-783, tag c; a teaching value, not a claim about any real link); lower bound valid for any dependence",
+  "tag": "m",
+  "source": "Chapter 40 model",
+  "retrieved": "2026-12-24"
+ },
+ "graded.rigor.ratio_H1000_to_H10": {
+  "value": 3.8613531161467862,
+  "unit": "",
+  "note": "d*(H)=ln(kH/c)/k with k=0.5, c=1.0 (A-784, tag c)",
+  "tag": "m",
+  "source": "Chapter 40 model",
+  "retrieved": "2026-12-24"
+ },
+ "psr.interval.reference_case.T_star": {
+  "value": 8.94427190999916,
+  "unit": "a",
+  "note": "sqrt(2R/(a lam)) with R=240, a=1.0, lam=6.0 (A-793, tag c); not a regulatory interval",
+  "tag": "m",
+  "source": "Chapter 40 model",
+  "retrieved": "2026-12-24"
+ },
+ "defence.common_cause.ratio_beta_0p1_to_independent": {
+  "value": 1000.7282710000618,
+  "unit": "",
+  "note": "q=0.01, n=3 levels, beta=0.10 (A-785, tag c)",
+  "tag": "m",
+  "source": "Chapter 40 model",
+  "retrieved": "2026-12-24"
+ },
+ "review.questions.total_over_first_round": {
+  "value": 1.5384615384615383,
+  "unit": "",
+  "note": "1/(1-rho) with rho=0.35 (A-789, tag c)",
+  "tag": "m",
+  "source": "Chapter 40 model",
+  "retrieved": "2026-12-24"
+ }
+}

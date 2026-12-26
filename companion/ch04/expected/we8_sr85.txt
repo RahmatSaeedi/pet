@@ -1,0 +1,25 @@
+lambda Sr-82 ..................... 0.02734 1/d
+lambda Sr-85 ..................... 0.01069 1/d
+growth rate of the ratio ......... 0.01665 1/d
+ratio doubling time .............. 41.6 d
+
+day  Rb-82 per elution  Sr-85/Sr-82  growth factor
+---  -----------------  -----------  -------------
+0                1.000        1.000          1.000
+15               0.664        1.284          1.284
+30               0.440        1.648          1.648
+45               0.292        2.116          2.116
+60               0.194        2.716          2.716
+(Rb-82 per elution relative to calibration; Sr-85/Sr-82 activity
+ ratio for the teaching value 1.0 at calibration)
+
+Breakthrough ratio at which strontium doubles the patient dose:
+Sr-82, kBq per MBq Rb-82 ......... 0.175
+Sr-85, kBq per MBq Rb-82 ......... 1.000
+
+Dose from Sr-85 / dose from Sr-82 in the same eluate:
+day 0 ............................ 0.175
+day 15 ........................... 0.224
+day 30 ........................... 0.288
+day 45 ........................... 0.369
+day 60 ........................... 0.474

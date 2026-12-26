@@ -1,0 +1,6 @@
+Beta-delayed neutron emission: energy window (AME2020 masses)
+precursor  Q_b MeV  S_n MeV  Q_b - S_n  max E_n MeV
+---------  -------  -------  ---------  -----------
+Br-87       6.8178   5.5152     1.3027       1.2877
+I-137       6.0271   4.0256     2.0016       1.9870
+max E_n: neutron share of the window (recoil takes 1/(A+1))

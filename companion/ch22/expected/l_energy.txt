@@ -1,0 +1,18 @@
+Decay energy released after the Ch 14 cycle (40.14 FPD, 10 MW)
+(fission products by the 34 groups + U-239 + Np-239)
+t          P/P0      E MJ   E WW MJ  mean P/P0
+------  -------  --------  --------  ---------
+10 s    0.04374      4.94      4.60    0.04942
+1 min   0.03189     22.96     18.73    0.03827
+10 min  0.01960    148.24    111.42    0.02471
+1 h     0.01142    576.74    434.02    0.01602
+1 d     0.00340   4722.64   4279.27    0.00547
+1 week  0.00145  15266.03  14601.93    0.00252
+30 d    0.00052  32049.90  30431.11    0.00124
+
+hand check of the Way-Wigner energy at 1 h:
+  t^0.8, (t+T)^0.8, T^0.8 ........ 699.9, 170778.6, 170636.9
+  1.25 x 0.0622 x P0 x bracket ... 434.02 MJ
+size of the finite-operation correction relative to t^0.8,
+0.8 (t/T)^0.2 (Way-Wigner, t << T limit):
+  10 s 0.062, 1 min 0.089, 1 h 0.202, 1 d 0.382, 1 week 0.564

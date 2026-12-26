@@ -1,0 +1,23 @@
+% Chapter 14: inventory of an average element at constant power.
+% Data: diagrams/data/ch14-inventory.csv (companion/ch14/l_numerics.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=72mm, height=64mm, xmin=0, xmax=50, ymin=0, ymax=400,
+      xtick={0,10,20,30,40,50}, ytick={0,100,200,300,400},
+      xlabel={سوختگی (درصد)}, ylabel={جرم در یک مجموعه ($\mathrm g$)}, name=left]
+    \addplot[s2, solid, restrict x to domain=0:50.4] table[x=B, y=u235, col sep=comma] {data/ch14-inventory.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:22,310) {اورانیم ۲۳۵};
+  \end{axis}
+  \begin{axis}[bookplot, width=72mm, height=64mm, xmin=0, xmax=50, ymin=0, ymax=36,
+      xtick={0,10,20,30,40,50}, ytick={0,10,20,30},
+      xlabel={سوختگی (درصد)}, at={(left.south east)}, anchor=south west, xshift=16mm]
+    \addplot[s1, restrict x to domain=0:50.4] table[x=B, y=u236, col sep=comma] {data/ch14-inventory.csv};
+    \addplot[s3, restrict x to domain=0:50.4] table[x=B, y=pu239, col sep=comma] {data/ch14-inventory.csv};
+    \addplot[s4, restrict x to domain=0:50.4] table[x=B, y=pu240, col sep=comma] {data/ch14-inventory.csv};
+    \node[note, text=cInk, anchor=south east] at (axis cs:38,25) {اورانیم ۲۳۶};
+    \node[note, text=cInk, anchor=north west] at (axis cs:30,8.4) {پلوتونیم ۲۳۹};
+    \node[note, text=cInk, anchor=south west] at (axis cs:31,1.0) {پلوتونیم ۲۴۰};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

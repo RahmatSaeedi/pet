@@ -1,0 +1,13 @@
+% Chapter 56: rope force over weight.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=100, ymin=0, ymax=6, xlabel={زمان پس از کشیده شدن طناب (میلی‌ثانیه)}, ylabel={نیروی طناب / وزن}]
+    \draw[sLimit] (axis cs:0,1) -- (axis cs:100,1);
+    \addplot[s5] table[x=t, y=b, col sep=comma] {data/ch56-rope.csv};
+    \addplot[s1] table[x=t, y=a, col sep=comma] {data/ch56-rope.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:58,5.2) {پنج سانتی‌متر شلی};
+    \node[note, text=cInk, anchor=south east] at (axis cs:99,1.25) {طناب کشیده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

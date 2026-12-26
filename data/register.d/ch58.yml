@@ -1,0 +1,97 @@
+# Chapter 58 overlay of the Homayoun register (adds keys only). Group rpharm58 (tag c throughout):
+# TEACHING values of Chapter 58 (radiopharmacy as a facility and a quality system, GMP as an
+# engineering requirement, the QC laboratory against a decaying product).
+# Ledger ids A-1140 ... A-1159 (primary block A-1140 ... A-1159, all twenty used; no overflow id).
+#
+# 2026-12-24 (readability rewrite): A-1621 ... A-1624 added; qc_count.batch_MBq_EOS removed (now
+# computed from batch_line); the cascade of we_inputs reduced to four rooms.  EU GMP Annex 1 (2022)
+# and Annex 3 (2008) were opened in part for the text; still NO value below comes from them.
+# `timeline` is the longer chain that Chapter 61 reads and that one exercise of this chapter uses.
+#
+# PROVENANCE, stated once and plainly: NO value below was read from a document. Every number is
+# an invented classroom number. No pharmacopoeial or guideline limit, no grade, no class limit and
+# no acceptance criterion is stored here or anywhere in the chapter; where a limit would be needed
+# the chapter does the arithmetic as a function of a number the READER supplies.
+# Decay constants and the F-18 kerma constant are NOT here: they are read by name from the book's
+# nuclear data (tag a) and from Chapter 32 (gammaK.F-18, tag m there).
+# Nothing below is a design value, an operating limit, a setpoint or an adequacy claim.
+#
+# Open items of this chapter (U-570 ... U-579, the whole block; no overflow id used):
+#   U-570  NARROWED 2026-12-24: EU GMP Annex 1 (2022) and Annex 3 (2008) were opened in part; the
+#          PIC/S guide and the national implementations are NAMED, never quoted; still no grade, no pressure step,
+#          no air-change rate, no class limit and no particle or microbial limit is stated
+#   U-571  ISO 14644 was not opened; the class law is Chapter 51's (its own recalled comparator)
+#   U-572  no pharmacopoeia was opened: sterility, endotoxin, radiochemical purity and
+#          radionuclidic purity tests are NAMED as kinds of test; no acceptance limit, no sample
+#          size and no incubation time of any pharmacopoeia appears
+#   U-573  CLOSED 2026-12-04: Chapter 51's recovery time is read as its own result and is now
+#          reconciled with this chapter's room (role B and Chapter 51's A-1019 share n = 30 per
+#          h, so tau = 120 s in both; 90.884 s = 0.7574 tau, a fall by 2.1326 = exp(0.7574),
+#          Chapter 51's own check). What stays Chapter 51's is the comparator level itself (U-571)
+#   U-574  incubation time, media-fill count, filter log-reduction values, disinfectant kill
+#          rates and the deposition velocity of the settle plate are classroom numbers
+#   U-575  the particle emission of a person, the gowning minutes and the room data are invented
+#   U-576  Chapter 57 (hot cells) was being written in parallel: nothing of it was read, so no
+#          cell, port or leak-tightness figure of Chapter 57 is used or reproduced here
+#   U-577  Chapter 60 (PET/CT suite) was not written when this chapter was: dispensing here stops
+#          at the syringe and says nothing about administration
+#   U-578  no data-integrity or electronic-record guidance was opened (EU Annex 11, US 21 CFR
+#          Part 11, PIC/S data-integrity guidance are NAMED only)
+#   U-579  the role names for the person who releases a batch differ between jurisdictions and
+#          none of them was opened; the chapter says «مرجع آزادسازی» and defines it by function
+
+rpharm58:
+  title_fa:
+    "مقدارهای آموزشی فصل ۵۸ (رادیوداروسازی، GMP و آزمایشگاه‌های کنترل کیفیت)"
+  batch_line:
+    {value: {A_eob_MBq: 45500.0, practical_yield: 0.60, stage_names: [transfer, synthesis, dispense, tests, pack], stage_min: [5.0, 30.0, 14.0, 26.0, 15.0], vial_mL: 10.0}, unit: "MBq, -, min, mL", tag: c, name_fa: "دسته بیمارستان در روز تمرین: فعالیت در پایان بمباران، بازده عملی سنتز، دقیقه پنج مرحله تا در پردیس و حجم محلول", ledger: A-1621, note: "invented; the hospital batch of the campus story (beam off 10:00, dispatch 11:30); dispense and tests together are the 40 min of the story, 26 min is the one-operator schedule of A-1141; the practical yield contains the decay during the 30 min of synthesis"}
+  settling:
+    {value: {opening_m2: 1.0e-4, open_s: 10.0, germ_share: 0.0075}, unit: "m2, s, -", tag: c, name_fa: "سطح دهانه باز، مدت باز ماندن و سهم ذره‌هایی که ریزاندامگان زنده دارند", ledger: A-1622, note: "invented; the share was chosen so that three working people give the 0.002 per step of A-1144; it is not a measured share"}
+  pore:
+    {value: {gamma_N_m: 0.072, d_um: [0.2, 0.5, 1.0, 5.0, 20.0]}, unit: "N/m, um", tag: c, name_fa: "کشش سطحی گردشده آب نزدیک دمای اتاق و قطر راه‌های مثال در فیلتر خیس", ledger: A-1623, note: "round classroom value; perfect wetting and round straight capillaries are assumed, a real membrane passes air earlier"}
+  imitation:
+    {value: {n_batches: 100}, unit: "count", tag: c, name_fa: "شمار دسته‌های شبیه‌سازی‌شده با محیط کشت در درس کران", ledger: A-1624, note: "invented; each imitation batch carries every hand step of a real batch"}
+  contamination_size:
+    {value: {units_per_event: 1, bad_day_units: [1, 10, 30, 100], doubling_min: 20.0, false_reject: [0.01, 0.05]}, unit: "count, count, min, -", tag: c, name_fa: "شمار باکتری در هر مداخله آلوده‌کننده؛ شمار باکتری در هر دسته روز بد؛ زمان دو برابر شدن؛ کسر دسته‌های سالم که آزمون به‌اشتباه رد می‌کند", ledger: A-1625, note: "invented; the answer of the puzzle depends on the first two; the doubling time is this chapter's assumption for fast growth and is not a measured value for any solution"}
+  timeline:
+    {value: {stage_names: [target_to_module, synthesis, dispense, release_tests, pack_handover, transport, receive_prepare], stage_min: [6.0, 32.0, 9.0, 18.0, 8.0, 35.0, 10.0], A_door_MBq: 400.0, process_eff: 0.55}, unit: "min, MBq, -", tag: c, name_fa: "مرحله‌های آموزشی یک دسته فرآورده از پایان تابش تا در مقصد (دقیقه)، فعالیت لازم در مقصد و بازده فرایند غیرواپاشی", ledger: A-1140, note: "invented; the stages are black boxes with a duration only, no process content; process_eff is the share of the activity that survives the process itself, apart from decay; the transport leg is a named placeholder, the campus delivery leg belongs to Chapter 43"}
+  qc_tasks:
+    {value: {n_sample_min: 3.0, sample_mL_total: 1.0, tasks: [[sample, op, 3.0, 0.0, []], [appearance, op, 2.0, 0.0, [sample]], [ph, op, 3.0, 0.05, [sample]], [rcp_prep, op, 4.0, 0.05, [sample]], [rcp_run, chrom, 14.0, 0.0, [rcp_prep]], [gc_prep, op, 3.0, 0.10, [sample]], [gc_run, gc, 12.0, 0.0, [gc_prep]], [endo_prep, op, 4.0, 0.10, [sample]], [endo_read, reader, 15.0, 0.0, [endo_prep]], [id_read1, dc, 2.0, 0.0, [sample]], [id_wait, free, 10.0, 0.0, [id_read1]], [id_read2, dc, 2.0, 0.0, [id_wait]], [filter_test, op, 4.0, 0.0, []]]}, unit: "min, mL", tag: c, name_fa: "کارهای کنترل کیفیت پیش از آزادسازی (نام، منبع، دقیقه، حجم نمونه، پیش‌نیازها) برای زمان‌بندی؛ منبع‌ها: اپراتور، کروماتوگراف، کروماتوگراف گازی، دستگاه خوانش آندوتوکسین، دزکالیبراتور و «آزاد» (انتظار بدون منبع)", ledger: A-1141, note: "invented names of KINDS of test and invented durations; id_wait is the interval between two readings that a half-life check needs; no method, no limit, no pharmacopoeial time"}
+  rooms:
+    {value: {names: [gown1, gown2, mat_lock, disp_room, synth_room, qc_chem, qc_micro, count_room, store, pack_dispatch, waste_hold, corridor, office_docs, wash], role: [S, B, B, B, S, S, B, S, S, S, S, S, U, S], area_m2: [6.0, 5.0, 4.0, 18.0, 30.0, 24.0, 14.0, 10.0, 8.0, 12.0, 6.0, 30.0, 15.0, 8.0], height_m: 3.0, ach_by_role: {U: 4.0, S: 10.0, B: 30.0}}, unit: "m2, m, 1/h", tag: c, name_fa: "فهرست آموزشی اتاق‌های ساختمان رادیوداروسازی با نقش، مساحت، ارتفاع و تعویض هوای هر نقش", ledger: A-1142, note: "invented; role letters are THIS book's teaching roles (U uncontrolled, S support, B background), not grades of any guideline; the air-change numbers are classroom values and are not Chapter 51's"}
+  people:
+    {value: {emit_work_per_s: 2.0e+4, emit_rest_per_s: 5.0e+3, C_target_per_m3: 2.0e+5, gown_min_per_stage: 4.0, gown_stages: 3, degown_min: 2.0, entries_per_shift: 6, shift_h: 8.0}, unit: "1/s, 1/m3, min, h", tag: c, name_fa: "گسیل ذره به‌ازای هر نفر (کار و استراحت)، غلظت هدف مثال، دقیقه لباس‌پوشی هر مرحله و تعداد مرحله، دقیقه درآوردن لباس و ورودهای هر شیفت", ledger: A-1143, note: "invented; the target concentration is a classroom target and not a class limit of any standard"}
+  interventions:
+    {value: {n_open: 14, n_closed: 3, p_per_intervention: 2.0e-3, batches_per_year: 700, q_common: 0.05, p_common: 0.02}, unit: "count, -, 1/a", tag: c, name_fa: "تعداد مداخله‌های دستی هر دسته در سامانه باز و بسته، احتمال آلودگی هر مداخله، شمار دسته‌ها در سال، و احتمال یک علت مشترک با احتمال بالاتر هر مداخله در حضور آن", ledger: A-1144, note: "invented; the per-intervention probability is exactly the number a facility must measure for itself; it is a placeholder for the reader's own data"}
+  exposure:
+    {value: {A_handled_MBq: 10000.0, d_open_m: 0.30, t_manip_s: 45.0, pot_Pb_mm: 10.0}, unit: "MBq, m, s, mm", tag: c, name_fa: "فعالیت دست‌ورزی‌شده، فاصله دست از ظرف در کار باز، زمان هر دست‌ورزی و ضخامت سرب ظرف کوچک", ledger: A-1145, note: "invented; the air kerma is an unshielded point-source figure with the Chapter 32 constant, an upper bound; the lead pot uses the narrow-beam coefficient of Chapter 34, a lower bound"}
+  isolator_test:
+    {value: {V_m3: 0.6, p_test_Pa: 250.0, hold_min: 10.0, resolution_Pa: 0.5, T_K: 293.15, p_atm_Pa: 101325.0, rho_air_kg_m3: 1.2, hole_um: [20.0, 50.0, 100.0, 200.0], ref_mismatch: 0.05, mu_air_Pa_s: 1.81e-5}, unit: "m3, Pa, min, K, kg/m3, um", tag: c, name_fa: "حجم محفظه، فشار آزمون پیمانه‌ای، زمان نگه‌داشتن و تفکیک حسگر فشار برای آزمون افت فشار", ledger: A-1146, note: "invented; the temperature drift and the discharge coefficient are NOT here: they are METHOD constants owned by Chapter 57 (cell57.pd_method, A-1600, c) and are read by name; the test is described only as an engineering relation between a hole and a pressure drop, not as a procedure"}
+  cleaning:
+    {value: {D_min: 3.0, contact_min: [1.0, 3.0, 6.0], deposit_per_m2_h: 20.0, interval_h: 8.0, logs_per_clean: [1.0, 2.0, 3.0]}, unit: "min, 1/(m2 h), h", tag: c, name_fa: "زمان کاهش ده‌برابر (D) یک گندزدا، زمان‌های تماس، آهنگ نشست ریزاندامگان بر سطح، فاصله دو پاک‌سازی و کاهش‌های لگاریتمی نمونه", ledger: A-1147, note: "invented kill-rate and deposition numbers; the first-order kill law is a teaching form"}
+  filter:
+    {value: {bioburden_per_mL: 50.0, V_mL: 10.0, LRV: [3.0, 5.0, 7.0], holdup_mL: 0.6}, unit: "CFU/mL, mL", tag: c, name_fa: "بار زیستی پیش از فیلتر، حجم گذشته از فیلتر، کاهش لگاریتمی نمونه و حجم باقی‌مانده فیلتر", ledger: A-1148, note: "invented; the log-reduction values are classroom numbers and say nothing about any filter; the hold-up volume is an activity loss, not a sterility parameter"}
+  sterility:
+    {value: {sample_mL: 0.3, batch_mL: 10.0, c_levels_per_mL: [0.01, 0.1, 1.0, 10.0], media_fill_units: [300, 1000, 3000, 10000], alpha: 0.05, incubation_d: 14.0}, unit: "mL, 1/mL, count, d", tag: c, name_fa: "حجم نمونه آزمون سترونی، حجم دسته، سطح‌های آلودگی نمونه، تعداد واحد در پر کردن محیط و ضریب خطا و مدت کشت آموزشی", ledger: A-1149, note: "invented; the incubation time is a classroom number chosen only for its magnitude (days, not minutes); it was not read from any pharmacopoeia and no test time is attributed to one; alpha is the confidence complement the reader chooses"}
+  monitoring:
+    {value: {flow_L_min: 100.0, run_min: 10.0, c_levels_per_m3: [0.1, 0.5, 1.0, 5.0, 10.0], plate_area_m2: 0.0064, v_dep_m_s: 0.002, plate_h: 4.0, mean_per_sample: 0.2}, unit: "L/min, min, 1/m3, m2, m/s, h", tag: c, name_fa: "دبی نمونه‌بردار هوا، زمان نمونه‌برداری، سطح‌های غلظت مثال، سطح و سرعت نشست طبق‌فرض صفحه ته‌نشینی و میانگین شمارش در هر نمونه", ledger: A-1150, note: "invented; the deposition velocity is a classroom number and depends on particle size in reality"}
+  frame:
+    {value: {req_n: 12, tests_n: 9, trace: [[1,0,0,0,0,0,0,0,0],[1,1,0,0,0,0,0,0,0],[0,1,0,0,0,0,0,0,0],[0,0,1,0,0,0,0,0,0],[0,0,1,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,0,1,0,0,0,0],[0,0,0,0,1,1,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,1,1,0,0],[0,0,0,0,0,0,1,0,0],[0,0,0,0,0,0,0,0,0]], changed: [2, 7]}, unit: "-", tag: c, name_fa: "ماتریس ردیابی آموزشی ۱۲ الزام در برابر ۹ آزمون و دو الزامی که در یک بازنگری سند عوض می‌شوند", ledger: A-1151, note: "invented; rows are requirements, columns tests, 1 means the test gives evidence for the requirement; indices count from zero; nothing is taken from a guideline"}
+  qualification:
+    {value: {n_runs: [1, 3, 5, 10, 30, 59, 100], alpha: 0.05, p_target: [0.1, 0.05, 0.01]}, unit: "count, -", tag: c, name_fa: "تعداد اجراهای موفق پیاپی نمونه، ضریب خطای اعتماد و نرخ‌های خرابی هدفِ مثال برای کران صفر معیوب", ledger: A-1152, note: "invented; the book does not say how many runs a protocol needs: it shows what n buys"}
+  records:
+    {value: {clock_err_s: [1.0, 15.0, 60.0, 300.0], docs_per_batch: 60, MB_per_doc: 3.0, batches_per_year: 700, years: 10.0, copies: 3, events_per_batch: 1500, bytes_per_event: 400.0}, unit: "s, count, MB, a, B", tag: c, name_fa: "خطای ساعت ثبت زمان، شمار سند هر دسته، حجم هر سند، دسته‌ها در سال، سال نگهداری، نسخه‌های پشتیبان و رویدادهای ردپای ممیزی", ledger: A-1153, note: "invented; the retention period is a classroom number and is not a regulatory period"}
+  qc_count:
+    {value: {eps: 0.25, sample_mL: 0.05, batch_mL: 10.0, a_max_Bq: 2.0e+5, count_s: 60.0, rho0_impurity: 1.0e-5, T_half_imp_d: 10.0, factor_wait: 1.0e+6}, unit: "-, mL, MBq, Bq, s, d", tag: c, name_fa: "بازده شمارنده، حجم نمونه، فعالیت بیشینه شمارنده بی‌اتلاف مرده‌زمان، زمان شمارش، نسبت ناخالصی بلندعمر آغازین و نیمه‌عمر آن", ledger: A-1154, note: "invented; the activity of the batch is computed from A-1621 and is not stored here; the impurity is generic and unnamed; a_max is the activity above which this classroom counter loses counts"}
+  lab_bg:
+    {value: {A_store_MBq: 50000.0, d_m: 4.0, T_wall: 0.01, K_bg_uGy_h: 0.10, frac_allowed: 0.10, bench_depth_m: 0.8, access_factor: 3.0, instr: [[radio_hplc, 0.9], [radio_tlc, 0.6], [gc, 0.7], [dose_calibrator, 0.5], [gamma_counter, 0.6], [ph_meter, 0.3], [endotoxin_reader, 0.4], [fume_hood, 1.5], [sterility_isolator, 1.2], [incubator, 0.6], [fridge, 0.6]]}, unit: "MBq, m, -, uGy/h", tag: c, name_fa: "فعالیت انبارشده در اتاق مجاور، فاصله، عبور دیوار، زمینه طبیعی و سهم افزایش مجاز مثال", ledger: A-1155, note: "invented; the wall transmission is a placeholder for Chapter 34's methods and the natural background is a round classroom number"}
+  release:
+    {value: {p_bad: [1.0e-4, 1.0e-3, 1.0e-2], s_detect: 0.95, loss_ratio: 100.0, tau_min: 15.0, latency_min: [0.0, 5.0, 20.0]}, unit: "-, min", tag: c, name_fa: "احتمال دسته بد، حساسیت آزمون سریع، نسبت زیان آزاد کردن دسته بد به ارزش دسته خوب، مدت آزمون و تأخیر تصمیم", ledger: A-1156, note: "invented; the probability of a bad batch is what a facility's own validation data must supply; no value here is acceptable or unacceptable"}
+  capacity:
+    {value: {modules: 2, module_min: 40.0, turnaround_min: 25.0, dispense_min: 12.0, qc_stations: 1, day_min: 600.0, batches: 8, qc_stations_alt: 2}, unit: "count, min", tag: c, name_fa: "تعداد ماژول سنتز، دقیقه اشغال و بازگشت به آماده، دقیقه جداسازی دوز، ایستگاه‌های QC، طول روز و شمار دسته‌های مثال", ledger: A-1157, note: "invented; the modules are black boxes with an occupancy time; the QC duration is computed from A-1141 and is not stored here"}
+  dispense:
+    {value: {vial_MBq_at_cal: 5000.0, vial_mL: 10.0, dose_MBq: 200.0, slot_min: 20.0, n_slots: 8, handling_min: 10.0, qc_sample_mL: 1.0}, unit: "MBq, mL, min", tag: c, name_fa: "فعالیت ویال در زمان مرجع، حجم ویال، فعالیت هر قسمت در زمان تحویل، فاصله برداشت‌ها، تعداد برداشت‌ها، زمان جابه‌جایی تا تحویل و نمونه QC", ledger: A-1158, note: "invented; the dose is a delivered activity per syringe and not a patient instruction; stops at the syringe"}
+  excursion:
+    {value: {hold_min: 30.0, events_per_year: 6.0, batches_per_day: 8, queue_batches: 1}, unit: "min, 1/a", tag: c, name_fa: "زمان ایست برای بررسی پس از انحراف، شمار انحراف در سال، دسته‌ها در روز و دسته‌های در صف", ledger: A-1159, note: "invented; the recovery time itself is Chapter 51's, read by name"}
+  we_inputs:
+    {value: {extra_rooms: [[disp_room_2, B, 18.0], [gown3, S, 6.0]], ach_B_whatif: 20.0, hold_min: [0.0, 15.0, 45.0], casc_rooms: [corridor, disp_room, synth_room, qc_micro], casc_rank: [1, 2, 1, 2], casc_contained: [0, 0, 1, 1], casc_doors: [[corridor, disp_room], [disp_room, synth_room], [synth_room, corridor], [qc_micro, corridor]], step_Pa: 5.0, gap_m2: 0.015, Cd: 0.6, rho: 1.2, qc_rooms: {qc_chem: [radio_hplc, radio_tlc, gc, fume_hood, ph_meter, endotoxin_reader], count_room: [dose_calibrator, gamma_counter], qc_micro: [sterility_isolator, incubator, fridge]}, day3: {modules: 3, module_min: 35.0, turnaround_min: 20.0, dispense_min: 10.0, batches: 9}, test_b: {tau_min: 8.0, s_detect: 0.80}}, unit: "mixed", tag: c, name_fa: "ورودی‌های مثال‌های حل‌شده فصل ۵۸: اتاق‌های افزوده، ترتیب فشار چهار اتاق با درها و رتبه‌ها، تخصیص دستگاه‌های QC به اتاق‌ها، روز سه‌ماژولی و آزمون دوم", ledger: A-1620, note: "invented; chosen to differ from the lesson inputs so each example is a new calculation; the cascade rank is THIS book's teaching rank (1 support, 2 background), the step and the gap are classroom values and are not Chapter 51's or Chapter 43's"}

@@ -1,0 +1,15 @@
+One-group reflector savings, slab problem, water (thermal
+constants of both regions; modified one-group buckling)
+k_inf,z (wide slab, axial leakage) .. 1.50874
+M_z^2 (with axial leakage) ....... 46.144 cm^2
+B = sqrt((k_inf,z - 1)/M_z^2) .... 0.10500 cm^-1
+Dc/Dr = D2(fuel)/D2(water) ....... 1.8572
+L_r = 1/kappa2 ................... 3.0231 cm
+x = (Dc/Dr) B L_r ................ 0.5895
+
+T cm  tanh(T/L_r)  delta exact  delta small-B
+----  -----------  -----------  -------------
+2.0        0.5794        3.135          3.253
+5.0        0.9294        4.774          5.218
+10.0       0.9973        5.062          5.599
+inf        1.0000        5.073          5.614

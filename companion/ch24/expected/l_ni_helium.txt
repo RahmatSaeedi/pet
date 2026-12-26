@@ -1,0 +1,23 @@
+Lesson h-helium: helium from the nickel two-step chain in 304L
+Ni atom fraction (nominal 304L) .. 0.0937
+Ni-58 atom fraction .............. 0.0638
+sigma Ni-58(n,g) ................. 4.37 b
+sigma Ni-59 total absorption ..... 91.55 b
+sigma Ni-59(n,alpha) ............. 12.41 b
+fluence  He appm  quadratic appm  quad/exact
+-------  -------  --------------  ----------
+1e+21       1.68            1.73       1.032
+1e+22     128.38          173.02       1.348
+1e+23    2782.11        17301.99       6.219
+Ni-59 burn fluence 1/sigma59 ..... 1.092e+22 n/cm2
+fast Ni-58(n,alpha) rate per Ni-58 .. 5.880e-13 1/s
+position               phi_th  fluence/a  He 1 a  He 20 a
+------------------  ---------  ---------  ------  -------
+flux trap           1.589e+14   4.14e+21  26.042   2322.7
+in-core             3.142e+13   8.18e+20   1.129    290.3
+graphite reflector  6.000e+13   1.56e+21   4.020    750.6
+fast He in core, 1 a (x58 r t) ... 0.977 appm
+mean atomic mass of the steel .... 55.013 g/mol
+B-10 atom fraction (10 wppm B) ... 1.003e-05
+He when all B-10 has burned ...... 10.03 appm
+B-10 burn time 1/(sigma phi), trap .. 18.95 d

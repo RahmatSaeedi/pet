@@ -1,0 +1,12 @@
+validation rows (rel = (route1 - route2) / route2)
+seismic_pf    +1.29e-12  same_exact_numeric
+margin_mc     -1.98e-03  same_exact_numeric  se 1.14e-03 n 400000
+sens_d        -6.55e-12  same_exact_numeric
+drain_ch37    +0.00e+00  rerun
+capture       -1.21e-03  independent         se 5.89e-04 n 20000
+scc           +0.00e+00  independent
+we1_sum       +1.14e-16  same_exact_numeric
+class_s4      +0.00e+00  rerun
+capture_het   +8.24e-04  same_exact_numeric  se 1.02e-03 n 20000
+wall_ch34     +0.00e+00  rerun
+quake_mc      -4.82e-03  same_exact_numeric  se 3.94e-03 n 200000

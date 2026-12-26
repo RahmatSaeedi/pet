@@ -1,0 +1,45 @@
+F-18, 1 MBq, point source in air, r = 1 m (hand case)
+photons per decay (511 keV line) .. 1.9346
+mu_en/rho of air at 0.511 MeV .... 0.02964 cm2/g
+photon flux at 1 m per MBq ....... 15.3951 1/(cm2 s)
+air kerma rate constant .......... 0.1345 uGy m2/(MBq h)
+
+nuclide      T1/2 s  photons/decay  keV/decay  Gamma_K
+-------  ----------  -------------  ---------  -------
+F-18         6586.2         1.9346      988.6   0.1345
+C-11         1223.1         1.9952     1019.5   0.1387
+Ga-68        4062.6         1.8186      950.4   0.1289
+Cu-64         45724         0.3567      186.3   0.0252
+Zr-89    2.8228e+05         0.4665      250.9   0.0337
+Tc-99m        21624         0.8902      125.1   0.0142
+Mo-99    2.3751e+05         0.2987      149.1   0.0196
+I-131    6.9338e+05         1.0136      380.5   0.0511
+Lu-177    5.743e+05         0.2261       33.0   0.0041
+Co-60    1.6634e+08         1.9983     2503.7   0.3056
+Na-24         53989         1.9992     4121.4   0.4309
+Ar-41        6576.6         0.9921     1283.6   0.1557
+N-16           7.13         0.7312     4493.2   0.3373
+Mn-56          9284         1.4267     1691.6   0.2022
+Al-28        134.48         0.9998     1778.5   0.1980
+
+Cs-137 (Ba-137m x 0.9470) ........ 0.0770 uGy m2/(MBq h)
+Gamma_K = sum y E (mu_en/rho)_air / (4 pi), uGy m2/(MBq h)
+
+completeness: line sum against the ENDF mean photon energy (keV)
+nuclide  sum y E  ENDF mean   ratio
+-------  -------  ---------  ------
+N-16      4493.2     4493.2  1.0000
+Ar-41     1283.6     1283.6  1.0000
+Co-60     2503.7     2503.8  1.0000
+Na-24     4121.4     4121.5  1.0000
+Ga-68      950.4      951.0  0.9994
+I-131      380.5      381.7  0.9968
+Lu-177      33.0       33.2  0.9964
+
+against NISTIR 7092, Table 3 (bare point source, photons above 30 keV);
+same formula there, but mu_tr in place of mu_en, and other line data
+nuclide     here     NIST  here / NIST - 1
+-------  -------  -------  ---------------
+Co-57    0.01334  0.01323           +0.82%
+Cs-137   0.07696  0.07728           -0.42%
+Co-60    0.30563  0.30690           -0.41%

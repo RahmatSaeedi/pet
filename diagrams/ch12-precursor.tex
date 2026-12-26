@@ -1,0 +1,46 @@
+% Chapter 12: one fission in time, with a real precursor. Upper row (right
+% to left): fission, prompt neutrons, fragment Br-87. Lower part: energy
+% levels of the decay Br-87 -> Kr-87 (Q_beta 6.818 MeV) with the neutron
+% separation energy of Kr-87 (5.515 MeV): a beta decay that feeds a level
+% in the window above S_n emits a neutron at once (P_n 2.6 %), leaving
+% Kr-86. Numbers: AME2020 masses and ENSDF via LiveChart (lesson_qwindow).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  % upper row: time line
+  \node[blkA, text width=30mm] (f) at (12,0) {شکافت $^{235}\mathrm{U}+n$\\ $t=0$};
+  \node[blkB, text width=34mm] (p) at (7.6,0) {دو پاره برانگیخته\\ گسیل نوترون‌های آنی\\ (کمتر از حدود $10^{-14}\ \mathrm{s}$)};
+  \node[blkC, text width=32mm] (b) at (3.2,0) {پاره پرنوترون $^{87}\mathrm{Br}$\\ نیمه‌عمر $55.68\ \mathrm{s}$};
+  \draw[flow] (f) -- (p);
+  \draw[flow] (p) -- (b);
+  % lower part: energy levels (y in MeV, scale 0.55 cm per MeV)
+  \begin{scope}[yshift=-6.6cm]
+    \def\s{0.55}
+    % Br-87 ground state
+    \draw[line width=1.2pt, c3] (3.6,6.818*\s) -- (5.6,6.818*\s);
+    \node[note, anchor=west] at (5.7,6.818*\s) {$^{87}\mathrm{Br}$};
+    % Kr-87 levels
+    \draw[line width=1.2pt, cInk] (0,0) -- (3,0);
+    \node[note, anchor=north] at (1.5,-0.05) {$^{87}\mathrm{Kr}$ حالت پایه};
+    \draw[line width=0.6pt, cInkB] (0,2.0*\s) -- (3,2.0*\s);
+    \draw[line width=0.6pt, cInkB] (0,3.6*\s) -- (3,3.6*\s);
+    \draw[line width=0.6pt, c2] (0,5.9*\s) -- (3,5.9*\s);
+    % S_n line and window
+    \draw[sLimit] (-0.4,5.515*\s) -- (3.4,5.515*\s);
+    \node[note, anchor=east] at (-0.45,5.515*\s) {$S_n=5.515\ \mathrm{MeV}$};
+    \fill[c2!12] (0,5.515*\s) rectangle (3,6.818*\s);
+    \draw[line width=0.6pt, c2] (0,5.9*\s) -- (3,5.9*\s);
+    \node[note, anchor=east] at (-0.45,6.4*\s) {پنجره $1.30\ \mathrm{MeV}$};
+    % beta decays
+    \draw[flow, c3] (4.2,6.818*\s) -- (2.4,5.9*\s);
+    \draw[flow, cInkB] (4.6,6.818*\s) -- (2.6,3.6*\s);
+    \draw[flow, cInkB] (5.0,6.818*\s) -- (2.8,0);
+    \node[note, anchor=west, text width=33mm] at (4.3,3.0*\s) {واپاشی $\beta^-$\\ \mbox{$Q_\beta=6.818\ \mathrm{MeV}$}\\ بیشتر واپاشی‌ها به حالت‌های زیر $S_n$};
+    % neutron emission
+    \draw[flow, c2] (0.3,5.9*\s) -- (-1.6,4.2*\s);
+    \node[note, anchor=north east, text width=34mm] at (-1.2,4.1*\s) {گسیل بی‌درنگ نوترون\\ ($P_n=2.6\%$ واپاشی‌ها)\\ $^{87}\mathrm{Kr}^{*}\to{}^{86}\mathrm{Kr}+n$};
+  \end{scope}
+  \draw[flowinfo] (b.south) -- (4.6,-2.75);
+  \node[note, anchor=west] at (4.7,-1.6) {پس از ثانیه‌ها تا دقیقه‌ها};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,54 @@
+Bethe formula, term by term: water (I = 78 eV)
+T MeV   beta^2  K Z/A/b2  ln term  S MeVcm2/g
+-----  -------  --------  -------  ----------
+1      0.00213     80.09    3.330      266.52
+3      0.00636     26.78    4.429      118.46
+10     0.02098      8.12    5.637       45.63
+18     0.03729      4.57    6.229       28.30
+100    0.18335      0.93    7.986        7.25
+
+Bethe against PSTAR (percent, Bethe base PSTAR)
+water
+T MeV   PSTAR   Bethe  diff %
+-----  ------  ------  ------
+3      117.20  118.46   +1.08
+5       79.11   79.49   +0.48
+8       54.60   54.63   +0.05
+12      39.43   39.36   -0.17
+18      28.40   28.30   -0.35
+copper
+T MeV  PSTAR  Bethe  diff %
+-----  -----  -----  ------
+3      61.99  66.17   +6.75
+5      44.18  46.56   +5.38
+8      31.81  33.11   +4.09
+12     23.71  24.44   +3.09
+18     17.53  17.94   +2.34
+
+Metals with no PSTAR table: Bethe x ratio interpolated in Z
+(neighbours Fe-Cu, Cu-Ge, Ge-Mo); 'Cu route' = first draft
+target   Bethe 12   S 12  Cu route 12  Bethe 9    S 9  Cu route 9
+-------  --------  -----  -----------  -------  -----  ----------
+nickel      25.75  25.02        24.98    31.98  30.88       30.83
+zinc        24.44  23.68        23.71    30.32  29.19       29.22
+yttrium     22.62  21.71        21.94    28.00  26.65       26.99
+
+Ratio PSTAR / Bethe of the elements with a table
+T MeV   water      Fe      Cu      Ge      Mo
+-----  ------  ------  ------  ------  ------
+3      0.9893  0.9481  0.9368  0.9317  0.9180
+6      0.9971  0.9607  0.9537  0.9492  0.9360
+10     1.0009  0.9709  0.9660  0.9629  0.9513
+18     1.0035  0.9805  0.9772  0.9755  0.9670
+Leave one out (percent, base PSTAR of the element left out)
+T MeV  Cu from Fe, Ge  Ge from Cu, Mo
+-----  --------------  --------------
+3               +0.33           +0.08
+6               +0.13           +0.04
+10              +0.09           -0.02
+18              +0.08           -0.07
+
+T_max for 18 MeV proton .......... 39.54 keV
+T_max / T ........................ 0.2197 %
+d ln S / d ln T at 3 MeV ......... -0.770
+d ln S / d ln T at 18 MeV ........ -0.815

@@ -1,0 +1,13 @@
+% Chapter 29: power per cubic centimetre of water on the axis of the beam, 50 uA, Gaussian spot.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=3.6, ymin=0, ymax=35, xlabel={عمق در آب (mm)}, ylabel={چگالی توان روی محور ($\mathrm{kW/cm^3}$)}, xtick={0,1,2,3}, ytick={0,10,20,30}, clip=false]
+    \addplot[draw=none, fill=c2!16] table[x=mm, y=w, col sep=comma] {data/ch29-depth.csv} \closedcycle;
+    \addplot[s2] table[x=mm, y=w, col sep=comma] {data/ch29-depth.csv};
+    \draw[flowinfo] (axis cs:1.0,8.4) -- (axis cs:0.05,4.2);
+    \node[note, anchor=south] at (axis cs:1.05,8.4) {ورود: تا $100$ درجه در $0.08$ ثانیه};
+    \node[note, anchor=east, align=center] at (axis cs:2.95,24) {پایان راه: تا $100$ درجه\\ در حدود یک‌صدم ثانیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

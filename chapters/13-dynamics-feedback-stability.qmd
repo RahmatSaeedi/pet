@@ -1,0 +1,54 @@
+# دینامیک رآکتور، پسخوراند واکنش‌پذیری و پایداری {#sec-ch13}
+
+<!--
+  Chapter 13 (v5, readability rewrite). Plan and log: outline/plans/ch13-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch13/.
+  Ids of this chapter (ledger only, never in reader text): A-240...A-259,
+  U-120...U-129, D-130...D-139.
+-->
+
+{{< include /chapters/13/_13-a-goals.qmd >}}
+
+## نظریه {#sec-ch13-theory}
+
+{{< include /chapters/13/_13-b-loop.qmd >}}
+
+{{< include /chapters/13/_13-c-origins.qmd >}}
+
+{{< include /chapters/13/_13-d-thermal.qmd >}}
+
+{{< include /chapters/13/_13-e-coupled.qmd >}}
+
+{{< include /chapters/13/_13-f-linear.qmd >}}
+
+{{< include /chapters/13/_13-g-stability.qmd >}}
+
+{{< include /chapters/13/_13-h-excursion.qmd >}}
+
+{{< include /chapters/13/_13-i-history.qmd >}}
+
+{{< include /chapters/13/_13-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch13-examples}
+
+{{< include /chapters/13/_13-m-examples.qmd >}}
+
+{{< include /chapters/13/_13-n-examples-extra.qmd >}}
+
+{{< include /chapters/13/_13-o-examples-extra.qmd >}}
+
+{{< include /chapters/13/_13-u-homayoun.qmd >}}
+
+{{< include /chapters/13/_13-w-pitfalls.qmd >}}
+
+{{< include /chapters/13/_13-w2-summary.qmd >}}
+
+{{< include /chapters/13/_13-x-exercises.qmd >}}
+
+{{< include /chapters/13/_13-v1-data.qmd >}}
+
+{{< include /chapters/13/_13-v-tools.qmd >}}
+
+{{< include /chapters/13/_13-y-references.qmd >}}
+
+{{< include /chapters/13/_13-z-scope.qmd >}}

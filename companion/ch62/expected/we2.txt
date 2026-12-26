@@ -1,0 +1,21 @@
+WE 62-2: vendor-data criticality schedule (A-1226)
+rank      document  float  P(late)    E[d]   E[cu]  cum share
+----  ------------  -----  -------  ------  ------  ---------
+1        mat_certs    -10   0.7475  12.267  1.8400     0.4684
+2     process_data      5   0.3694   3.814  1.3347     0.8082
+3      found_loads     12   0.1151   0.561  0.2805     0.8796
+4       embed_dwgs      5   0.2023   0.680  0.2719     0.9488
+5     lift_weights      5   0.1587   0.417  0.1875     0.9966
+6       elec_loads     20   0.0131   0.041  0.0083     0.9987
+7      arrangement     20   0.0062   0.016  0.0048     0.9999
+8        test_plan     60   0.0013   0.008  0.0004     1.0000
+9       interfaces     45   0.0001   0.000  0.0000     1.0000
+10         manuals    130   0.0000   0.000  0.0000     1.0000
+total expected cost .............. 3.9281 cu
+
+If every sd were HALVED (the vendor becomes more predictable):
+total expected cost .............. 1.9845 cu
+top document ..................... mat_certs
+
+If every promised day were 10 d EARLIER:
+total expected cost .............. 1.3654 cu

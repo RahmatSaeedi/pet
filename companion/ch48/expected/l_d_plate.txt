@@ -1,0 +1,24 @@
+WE 48-2: plate exchanger sized for the design rating
+required UA ...................... 1.1479 MW/K
+plates for UA = UA required (real) .. 246.2
+plates, rounded up ............... 247
+hot side at 42.3 C: v 1.496 m/s, Re 14211, Pr 4.14
+   Nu 259.2, h 27281 W/(m2 K), dp 49.3 kPa = 5.07 m
+cold side at 33.6 C: v 1.794 m/s, Re 14450, Pr 5.00
+   Nu 279.1, h 28830 W/(m2 K), dp 71.0 kPa = 7.28 m
+resistance shares of 1/U (m2 K/W):
+   hot film 1/h         3.666e-05    28.5 %
+   cold film 1/h        3.469e-05    26.9 %
+   fouling, two sides   2.000e-05    15.5 %
+   plate t/k            3.750e-05    29.1 %
+U ................................ 7761 W/(m2 K)
+area (plates x W x L) ............ 148.2 m2
+UA of the rounded unit ........... 1.1502 MW/K
+margin UA / UA required .......... 1.0021
+clean U (no fouling) ............. 9188 W/(m2 K)
+fouling cost in UA ............... 0.1552
+sensitivity of the plate count to the correlation coefficient C:
+   C x 0.50 ->   641.5 plates
+   C x 0.75 ->   335.2 plates
+   C x 1.00 ->   246.2 plates
+   C x 1.50 ->   184.2 plates

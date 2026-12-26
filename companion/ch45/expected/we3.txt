@@ -1,0 +1,14 @@
+modal floor accelerations Gamma_i phi_ji Sa_i (g)
+floor 1:   0.4179   0.2248   0.1151   SRSS  0.4883   history  0.5159
+floor 2:   0.8358   0.1518  -0.1065   SRSS  0.8561   history  0.8969
+floor 3:   1.1144  -0.2643   0.0489   SRSS  1.1464   history  1.0510
+
+item at 8 Hz, zeta 0.03, on floor 2
+  mode 1: f   3.183 Hz  r =  0.398  T(r) =   1.188  term  0.9929 g
+  mode 2: f   7.989 Hz  r =  0.999  T(r) =  16.701  term  2.5360 g
+  mode 3: f  11.344 Hz  r =  1.418  T(r) =   0.989  term  0.1053 g
+approximate floor-spectrum value .. 2.7255 g
+time-history value ............... 1.6442 g
+approximate / history ............ 1.6576
+amplification over ground PGA, history .. 3.9061
+amplification over floor-2 ZPA, history .. 1.8332

@@ -1,0 +1,38 @@
+FMEA of a generic cooling pump: eight modes (A-1303)
+pump failure-to-run rate (Chapter 38) .. 3.0e-05 per h
+sum of mode shares ............... 1.0000
+expected failures per pump-year (8760 h) .. 0.2628
+
+mode               S  O  D  RPN  rank  RPN(D^2)  rank2  per 1000 pump-a
+-----------------  -  -  -  ---  ----  --------  -----  ---------------
+bearing_wear       6  6  3  108     4       324      6             73.6
+shaft_seal_leak    5  7  2   70     8       140      8             65.7
+impeller_erosion   6  4  5  120     3       600      3             31.5
+coupling_failure   8  2  6   96     5       576      4             18.4
+motor_winding      7  3  7  147     2      1029      2             26.3
+motor_bearing      5  5  3   75     7       225      7             21.0
+lubrication_loss   7  3  4   84     6       336      5             13.1
+flow_sensor_drift  4  5  8  160     1      1280      1             13.1
+
+modes whose rank changes under D -> D^2 .. 3
+pairs whose ORDER flips .......... 2
+
+Severity-first: modes with S >= 7 come first, then by RPN
+  motor_winding (S=7, RPN=147)
+  coupling_failure (S=8, RPN=96)
+  lubrication_loss (S=7, RPN=84)
+  flow_sensor_drift (S=4, RPN=160)
+  impeller_erosion (S=6, RPN=120)
+  bearing_wear (S=6, RPN=108)
+  motor_bearing (S=5, RPN=75)
+  shaft_seal_leak (S=5, RPN=70)
+
+Rate that sits in the top three by RPN against by rate share
+share of rate in top three by RPN .. 0.27
+share of rate in top three by rate .. 0.65
+modes in both lists .............. 1
+
+Pump set: four pumps, any mode fails the pump
+failures per year, four pumps .... 1.0512
+mean time between pump failures, set .. 8333 h
+same in days ..................... 347.2 d

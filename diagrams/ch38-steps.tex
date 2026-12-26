@@ -1,0 +1,11 @@
+% Chapter 38: posterior of p after no failure in 2485 demands, in steps. Data: ch38-steps.csv, ch38-steps-line.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=60mm, xmin=0, xmax=2, ymin=0, ymax=55, xlabel={$p$ (ضربدر $10^{-3}$)}, ylabel={احتمال پسین هر دسته (درصد)}]
+    \addplot[ybar interval, draw=c1, fill=c1!18, line width=0.7pt] table[x=p, y=pct, col sep=comma] {data/ch38-steps.csv};
+    \addplot[s2] table[x=p, y=pct, col sep=comma] {data/ch38-steps-line.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.24,45) {دسته اول: $39$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+% Chapter 3: binding energy per nucleon of the most bound isobar of every A,
+% AME2020 masses vs the semi-empirical mass formula (Krane constants).
+% Data: diagrams/data/ch03-binding.csv (companion/ch03/stability.py), keV in
+% the file, drawn in MeV.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=280, ymin=6.8, ymax=9.0,
+      xlabel={عدد جرمی $A_\mathrm{m}$}, ylabel={انرژی بستگی هر نوکلئون (MeV)},
+      xtick={0,50,100,150,200,250},
+      ytick={7,7.5,8,8.5,9}, clip=true]
+    \addplot[s1] table[x=A, y expr=\thisrow{ame}/1000, col sep=comma] {data/ch03-binding.csv};
+    \addplot[s2] table[x=A, y expr=\thisrow{semf}/1000, col sep=comma] {data/ch03-binding.csv};
+    \legend{جرم‌های $\mathrm{AME2020}$, فرمول نیمه‌تجربی جرم}
+    \node[note, anchor=south] at (axis cs:62,8.810) {$^{62}\mathrm{Ni}$};
+    \draw[cInkB, line width=0.5pt] (axis cs:62,8.800) -- (axis cs:62,8.790);
+    \node[note, anchor=south west] at (axis cs:205,7.960) {$\mathrm{AME2020}$};
+    \node[note, anchor=north east] at (axis cs:185,7.840) {فرمول نیمه‌تجربی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

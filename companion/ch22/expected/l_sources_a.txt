@@ -1,0 +1,13 @@
+Where the energy of one U-235 fission goes (ENDF/B-VIII.0 MF1/MT458)
+part                           MeV
+-------------------------  -------
+fragments (EFR)            169.130
+prompt neutrons (ENP)        4.828
+prompt gammas (EGP)          7.281
+delayed betas (EB)           6.500
+delayed gammas (EGD)         6.330
+neutrinos (ENU, escape)      8.750
+total less neutrinos (ER)  194.077
+delayed beta + gamma ............. 12.83 MeV
+  share of ER .................... 0.0661
+  share of the benchmark Q ....... 0.0637

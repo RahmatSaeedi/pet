@@ -1,0 +1,153 @@
+[
+ {
+  "name": "Gamma F-18: log-log mu_en at 511 keV vs table value at 500 keV scaled to 511 keV photons",
+  "a": 0.1345109529951059,
+  "b": 0.13458177773540836,
+  "rel": 0.000526535116475104,
+  "cls": "consistency",
+  "note": "the same table, one entry instead of an interpolation; tests the interpolation only"
+ },
+ {
+  "name": "Gamma F-18: this chapter's re-computation vs Chapter 32 gammaK.F-18",
+  "a": 0.1345109529951059,
+  "b": 0.13451096583957625,
+  "rel": 9.549014457511172e-08,
+  "cls": "re-run",
+  "note": "same formula and same table (1.9346 photons per decay, NIST mu_en air); the only difference is the photon energy, 0.511 MeV in Chapter 32 against m_e c^2 = 0.51099895 MeV here (2e-6 relative), which the interpolation damps to 1e-7; a re-run, not a validation"
+ },
+ {
+  "name": "line source at 1.5 cm: closed form vs sum of 4000 point elements",
+  "a": 103942.80290100114,
+  "b": 103942.803618393,
+  "rel": 6.901794415531347e-09,
+  "cls": "same model, exact vs numerical",
+  "note": "analytic integral vs midpoint sum; the closed form IS the integral"
+ },
+ {
+  "name": "dose 1 h to 3 h at 1 m: closed form vs trapezoid",
+  "a": 32.28375400210799,
+  "b": 32.28375400596978,
+  "rel": 1.196203100536768e-10,
+  "cls": "same model, exact vs numerical",
+  "note": "analytic integral vs trapezoid, 20000 steps"
+ },
+ {
+  "name": "bladder cumulated activity: closed form vs RK4 of the two ODEs",
+  "a": 11.595556838078316,
+  "b": 11.595555467044958,
+  "rel": -1.182378196321716e-07,
+  "cls": "same model, exact vs numerical",
+  "note": "integrated formula vs step-by-step ODE solution with voiding resets"
+ },
+ {
+  "name": "optimal wall thickness: calculus vs grid search (step 0.0005 mm)",
+  "a": 1.1231391006449103,
+  "b": 1.123,
+  "rel": -0.00012384988184493167,
+  "cls": "same model, exact vs numerical",
+  "note": "derivative set to zero vs brute-force minimum"
+ },
+ {
+  "name": "P(annual dose > constraint): lognormal formula vs 400000 random draws",
+  "a": 0.08175407056232231,
+  "b": 0.08137,
+  "rel": -0.004697876933596003,
+  "cls": "same model, exact vs numerical",
+  "note": "closed form (erf) vs random sampling (seed 35) of the same lognormal; tests the code, not the lognormal assumption",
+  "se": 0.00043228729769679793,
+  "n": 400000,
+  "diff_over_se": -0.8884613643949753
+ },
+ {
+  "name": "P(recorded) at 0.05 mSv per month: formula vs 400000 simulated readings",
+  "a": 0.5488541780155043,
+  "b": 0.5486125,
+  "rel": -0.0004403319227306965,
+  "cls": "same model, exact vs numerical",
+  "note": "closed Gaussian formula vs simulated readings of the same noise model; tests the code, not the Gaussian assumption",
+  "se": 0.0007868240350353915,
+  "n": 400000,
+  "diff_over_se": -0.30715637136513285
+ },
+ {
+  "name": "whole-body dose, positron only, 250 MBq: this chapter vs Chapter 2 printed 1.23 mGy",
+  "a": 1.226174314342897,
+  "b": 1.23,
+  "rel": 0.0031200177759010024,
+  "cls": "re-run",
+  "note": "same formula as Chapter 2 (a stated re-run, not a validation)"
+ },
+ {
+  "name": "FDG coefficient (ICRP 128) vs geometric mean of the toy bounds, Sv/Bq",
+  "a": 1.9000000000000002e-11,
+  "b": 1.1066875912727697e-11,
+  "rel": -0.41753284669854235,
+  "cls": "independent",
+  "note": "published biokinetics and phantom vs uniform-body physical decay: agreement only to a factor, a plausibility check"
+ },
+ {
+  "name": "break-even alpha: total cost of A vs B evaluated at alpha*",
+  "a": 7806.172209633189,
+  "b": 7806.172209633188,
+  "rel": -1.165096896851146e-16,
+  "cls": "consistency",
+  "note": "substitution back into the definition of total cost"
+ },
+ {
+  "name": "bladder dose, 95th/5th percentile ratio: Monte Carlo vs first-order formula",
+  "a": 2.6547900367732877,
+  "b": 2.6991598369487555,
+  "rel": 0.0167131108527875,
+  "cls": "same model, exact vs expanded",
+  "note": "full nonlinear sampling vs linearisation in the logarithm of each input"
+ },
+ {
+  "name": "P(wall A meets the constraint): erf formula vs 200000 random draws",
+  "a": 0.8024793263135872,
+  "b": 0.80366,
+  "rel": 0.0014712823716426324,
+  "cls": "same model, exact vs numerical",
+  "note": "closed form vs sampling of the dose factor with its own seed; tests the code, not the lognormal assumption",
+  "se": 0.0008882302753227903,
+  "n": 200000,
+  "diff_over_se": 1.3292427867129046
+ },
+ {
+  "name": "effective dose per air kerma at 511 keV, from the front: table vs fluence table over our own kerma",
+  "a": 1.03,
+  "b": 1.0383091228750887,
+  "rel": 0.008067109587464729,
+  "cls": "consistency",
+  "note": "kerma per fluence from NIST mu_en here, from the publication there; the body calculation is the same"
+ },
+ {
+  "name": "yearly sum, below-threshold readings replaced by half the threshold: formula vs 20000 simulated years",
+  "a": 0.3595666657631344,
+  "b": 0.35954390735356967,
+  "rel": -6.329399171757275e-05,
+  "cls": "same model, exact vs numerical",
+  "note": "closed form vs simulated readings of the same noise model",
+  "se": 0.0003797272293971664,
+  "n": 20000,
+  "diff_over_se": -0.05993357284611127
+ },
+ {
+  "name": "P(twelve readings below the threshold) at the hidden-year dose: 0.05 vs 200000 simulated years",
+  "a": 0.05,
+  "b": 0.050175,
+  "rel": 0.003499999999999892,
+  "cls": "same model, exact vs numerical",
+  "note": "bisection on the closed form vs simulated years",
+  "se": 0.0004881468497030376,
+  "n": 200000,
+  "diff_over_se": 0.3584986774091756
+ },
+ {
+  "name": "patient at 0.5 m, uncollided part of f: sum over the cylinder vs Monte Carlo",
+  "a": 0.26466606449281715,
+  "b": 0.264883759124922,
+  "rel": 0.0008225256703084692,
+  "cls": "same model, exact vs numerical",
+  "note": "point-by-point attenuation and distance vs random photons; the body model is the same"
+ }
+]

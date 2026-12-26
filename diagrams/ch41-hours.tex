@@ -1,0 +1,13 @@
+% Chapter 41: lesson c-basis: wall against beam hours. Data: ch41-hours.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=64mm, xmode=log, xmin=10, xmax=5000, ymin=100, ymax=250, xtick={10,100,1000}, xticklabels={$10$,$100$,$1000$}, xlabel={ساعت باریکه در سال}, ylabel={ضخامت دیوار (سانتی‌متر)}]
+    \addplot[s1] table[x=h, y=t, col sep=comma] {data/ch41-hours.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, c5] coordinates {(18.64,150.7) (1000,202.9) (2000,212.0)};
+    \node[note, text=cInk, anchor=north west] at (axis cs:19.5,150) {نیاز امروز: $19$ ساعت، $151$ سانتی‌متر};
+    \node[note, text=cInk, anchor=south east] at (axis cs:950,205) {مبنا: $1000$ ساعت، $203$};
+    \node[note, text=cInk, anchor=south] at (axis cs:2100,215) {$2000$: $212$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,32 @@
+this chapter, 18O(p,n)18F only ... 8.201e+09 1/(s uA)
+  per proton ..................... 1.314e-03
+neutron separation energy of 18O .. 8.045 MeV
+threshold of 18O(p,pn)17O ........ 8.50 MeV
+code    n/proton     x p/s   printed  mean MeV  above 5  n/p above 5
+-----  ---------  --------  --------  --------  -------  -----------
+MCNP6  4.793e-03  2.99e+10  2.99e+10      2.92    0.163     7.80e-04
+FLUKA  5.140e-03  3.21e+10  3.21e+10      2.73    0.147     7.57e-04
+this chapter, share above 5 MeV .. 0.579
+this chapter, neutrons per proton above 5 MeV .. 7.61e-04
+
+published over this chapter
+  measured, near the 18F channel .. 1.36
+  measured, Hagiwara corrected ... 1.89
+  MCNP6 .......................... 3.65
+  FLUKA .......................... 3.91
+
+MeV   this chapter  MCNP6  FLUKA
+----  ------------  -----  -----
+0-1           0.02   0.91   1.27
+1-5           0.53   3.10   3.11
+5-30          0.76   0.78   0.76
+neutrons per 1000 protons
+
+slow flux of the room, phi = c S / A, with the measured c 1.33 to 2.80
+yield             S 1/s  c = 1.33  c = 2.80
+-------------  --------  --------  --------
+this chapter   8.20e+11   8.7e+05   1.8e+06
+measured low   1.12e+12   1.2e+06   2.5e+06
+measured high  1.55e+12   1.6e+06   3.4e+06
+MCNP6          2.99e+12   3.2e+06   6.6e+06
+FLUKA          3.21e+12   3.4e+06   7.1e+06

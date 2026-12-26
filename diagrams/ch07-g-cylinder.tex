@@ -1,0 +1,40 @@
+% Chapter 7, lesson g-cylinder: section of a bare finite cylinder through its
+% axis. Solid: physical surface (radius R, height H); dashed: extrapolated
+% surface (R~ = R + d, H~ = H + 2d) where the diffusion flux is set to zero.
+% Below: the radial shape J0(2.405 r/R~) at the midplane; right: the axial
+% shape cos(pi z/H~) on the axis. J0 is drawn from its power series (six
+% terms in u = (x/2)^2, error < 1e-5 on the plotted range); geometry not to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    declare function={jz(\u)=1-\u+\u^2/4-\u^3/36+\u^4/576-\u^5/14400;}]
+  % extrapolated surface
+  \draw[boundary, draw=c2] (-2.35,-2.95) rectangle (2.35,2.95);
+  % physical surface
+  \draw[line width=1pt, draw=c1, fill=c1!8] (-2.0,-2.6) rectangle (2.0,2.6);
+  % axis and midplane
+  \draw[densely dotted, draw=cInkB] (0,-3.3) -- (0,3.4) node[above] {$z$};
+  \draw[densely dotted, draw=cInkB] (-2.6,0) -- (2.6,0);
+  \draw[->, line width=0.6pt, draw=cInk] (0,0) -- (1.2,0) node[midway, above] {$r$};
+  % dimension lines
+  \draw[dimline] (0,1.9) -- (2.0,1.9) node[midway, above, note] {$R$};
+  \draw[dimline] (0,1.3) -- (2.35,1.3) node[midway, above, note] {$\tilde R$};
+  \draw[dimline] (-2.75,-2.6) -- (-2.75,2.6);
+  \node[note, anchor=east] at (-2.8,0.6) {$H$};
+  \draw[dimline] (-3.25,-2.95) -- (-3.25,2.95);
+  \node[note, anchor=east] at (-3.3,-0.6) {$\tilde H$};
+  \draw[dimline] (2.0,2.2) -- (2.35,2.2);
+  \node[note, anchor=south] at (2.45,2.25) {$d$};
+  % radial shape below the section
+  \draw[draw=cRule] (-2.35,-4.6) -- (2.35,-4.6);
+  \draw[s1, domain=-2.35:2.35, samples=80] plot (\x, {-4.6+1.0*jz((1.202413*\x/2.35)^2)});
+  \node[note, anchor=north] at (0,-4.65) {شکل شعاعی $J_0(2.405\,r/\tilde R)$};
+  % axial shape to the right
+  \draw[draw=cRule] (3.1,-2.95) -- (3.1,2.95);
+  \draw[s3, domain=-2.95:2.95, samples=60] plot ({3.1+1.0*cos(deg(pi*\x/5.9))}, \x);
+  \node[note, anchor=west] at (4.2,0) {شکل محوری\\ $\cos(\pi z/\tilde H)$};
+  % legend notes
+  \node[note, text=c1, anchor=west] at (-1.9,-2.25) {مرز ماده};
+  \node[note, text=c2, anchor=east] at (-0.12,3.25) {مرز برون‌یابی‌شده: $\phi=0$};
+\end{tikzpicture}}
+\end{document}

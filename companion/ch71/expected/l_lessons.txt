@@ -1,0 +1,133 @@
+base totals: buy, cyclotron, cyclotron and reactor
+totals ........................... 7.6509 6.6925 6.4525
+first place lost when ONE weight grows, the others in proportion
+row               weight  cyclotron passes at  reactor option at
+----------------  ------  -------------------  -----------------
+reliability         0.22                0.582              0.626
+cost_per_dose       0.20                  nan                nan
+product_breadth     0.18                0.446              0.317
+lifecycle_burden    0.12                  nan                nan
+workforce           0.10                  nan                nan
+regulatory          0.10                  nan                nan
+strategic           0.08                0.303              0.214
+weight of the five judged rows ... 0.58
+lead over the cyclotron .......... 0.9584
+lead over the reactor option ..... 1.1984
+points on all judged rows, cyclotron up only .. 1.652
+the same, cyclotron up and buy down .. 0.826
+points on all judged rows, reactor option up only .. 2.066
+the same, reactor option up and buy down .. 1.033
+points on breadth alone, cyclotron .. 5.324
+
+share s of the reactor's yearly bill charged to FDG
+s     per dose  cost score  total     buy     cyc  reactor
+----  --------  ----------  -----  ------  ------  -------
+0.00     886.4       5.793  6.453  0.7709  0.0084   0.2207
+0.01     974.1       5.271  6.348  0.7787  0.0090   0.2123
+0.05    1325.0       3.875  6.069  0.7970  0.0109   0.1921
+0.10    1763.6       2.911  5.876  0.8076  0.0126   0.1798
+0.25    3079.4       1.667  5.627  0.8186  0.0159   0.1655
+1.00    9658.5       0.532  5.400  0.8264  0.0201   0.1536
+slope, units per dose per unit share .. 8772.2
+share for one per cent more than the cyclotron .. 0.00101
+
+burden row from Chapters 59 and 68
+measure          ratio       rule  score    buy    cyc  reactor
+--------------  ------  ---------  -----  -----  -----  -------
+volume          0.0788    cyc = 6   0.47  7.651  6.693    6.269
+volume          0.0788  best = 10   0.79  7.651  7.173    6.307
+mass            0.1265    cyc = 6   0.76  7.651  6.693    6.304
+mass            0.1265  best = 10   1.26  7.651  7.173    6.364
+years           0.1212    cyc = 6   0.73  7.651  6.693    6.300
+years           0.1212  best = 10   1.21  7.651  7.173    6.358
+geometric mean  0.1065    cyc = 6   0.64  7.651  6.693    6.289
+geometric mean  0.1065  best = 10   1.07  7.651  7.173    6.340
+all weightings, reactor option scored 6 x mean ratio .. 0.7848 0.0137 0.2015
+
+supply: days without FDG and lost appointments (250 days, 17.24 a day)
+appointments a day ............... 17.238
+sources                                own d  common d    days    lost
+------------------------------------  ------  --------  ------  ------
+one supplier                          12.500     0.000  12.500  215.48
+two like suppliers, independent        0.625     0.000   0.625   10.77
+two like suppliers, beta 0.10          0.506     1.250   1.756   30.27
+two unlike suppliers, beta 0.02        0.600     0.250   0.850   14.66
+cyclotron and supplier, independent    0.375     0.000   0.375    6.46
+cyclotron and supplier, beta 0.02      0.360     0.150   0.510    8.79
+Ch 66 line and supplier, independent   0.592     0.000   0.592   10.20
+same, beta 0.02                        0.568     0.237   0.805   13.87
+cyclotron unavailability at the tie with two like suppliers .. 0.1405
+the same with beta 0.02 .......... 0.1255
+the same against two unlike suppliers, beta 0.02 .. 0.0500
+synthesis module added (Chapter 66), line .. 0.0629
+  with a supplier, lost .......... 17.33
+Lu-177: reactor needs weeks, no common cause .. 0.8757
+Lu-177: reactor needs weeks, beta 0.02 .. 0.8914
+Lu-177: Chapter 66 line with planned stops .. 0.7915
+no supplier left: score 4.0, lost 129, totals 5.44 5.20
+
+money per dose, rate 0.08
+fixed a year, A .................. 833659
+annuity factor, A ................ 0.1168
+variable per dose, A ............. 320
+fixed a year, B .................. 3625931
+annuity factor, B ................ 0.1019
+variable per dose, B ............. 45
+turning volume ................... 10153.7
+per dose at 4309.5 ............... 513.4 886.4
+per dose at 7809.5 ............... 426.7 509.3
+per dose at 10413.5 .............. 400.1 393.2
+totals with the cost row at the network volume .. 7.617 7.534 7.294
+all weightings, first place ...... 0.6519 0.0461 0.3020
+largest lead of the cyclotron there .. 0.545
+
+example 1: three storage rooms, rows walk / price / space
+largest lead of the third room, walk 5 .. -0.000
+largest lead of the third room, walk 6.5 .. 0.250
+mixture t = 0.4 .................. 5.4 6.6 6.0
+example 2: other weights
+totals ........................... 6.7892 6.3739 6.7739
+weight to the tie, buying and reactor option .. 0.0011
+example 3: two ways to a hospital, 300 days, 10 a day
+way 1, way 2, days ............... 1.589 0.931
+limit of the own machine ......... 0.1170
+example 4: rate 0.05
+turning volume ................... 9202.6
+per dose at 8000 ................. 419.1 460.4
+
+mixtures of two plans: is there ONE t good for every row?
+cyclotron ........................ none; lead 0.545
+  at weights 0.86 0.00 0.00 0.14 0.00 0.00 0.00
+(5.2, 5, 4) ...................... 0.5333 to 0.5714; lead -0.123
+  at weights 0.54 0.46 0.00
+(5.2, 5, 5.5) .................... none; lead 0.278
+  at weights 0.00 0.22 0.78
+(5, 6, 4) ........................ none; lead 0.500
+  at weights 0.50 0.50 0.00
+half mixture of the first case ... 5.00 5.50 5.00
+t = 0.55 ......................... 5.30 5.15 5.10
+w reliability from 1.105 w = 7 (1 - w) .. 0.864
+totals there ..................... 8.65 9.18 8.62
+cyclotron first: mean weights .... 0.48 0.03 0.08 0.09 0.09 0.09 0.14
+  smallest reliability plus burden .. 0.52
+
+the ways to lose the first place
+doses a year where the cyclotron passes buying .. 11085
+one burden row of weight 0.12 .... 7.31 6.87 7.57
+one burden row of weight 0.32 .... 7.65 6.69 6.45
+least weight moved: reactor option, cyclotron .. 0.086 0.133
+cap at ten, cyclotron: up; up and buying down .. 1.65 0.83
+cap at ten, reactor option: up; up and buying down .. 3.49 1.24
+all weights against buying, reactor option at .. 0.241
+the largest gain at +-1, reactor option .. 1.16
+breadth weight for the reactor option when doses pay all .. 0.404
+cyclotron with cost score 10, share of all weightings .. 0.145
+
+burden: factors
+all three larger by a factor until x = 2/3 .. 10.9
+volume alone, mass alone, years alone .. 23.4 13.8 5.5
+two points for every factor of ten: d, lead .. 1.95 -0.007
+highest flux of Chapter 59: t, a, x, lead by rule 1 .. 35.1 34.2 0.279 0.279
+
+the closed form of the section on 0.81 per cent
+A, B, C, value, first factor, product .. 3.715 2.905 2 0.0389 0.208 0.00810

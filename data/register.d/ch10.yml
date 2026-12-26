@@ -1,0 +1,146 @@
+# Chapter 10 additions to the Homayoun register (Appendix D).
+# Benchmark values (tag b) were read from the IAEA-TECDOC-233 PDF
+# (https://www-pub.iaea.org/MTCD/Publications/PDF/te_233_web.pdf, accessed
+# 2026-11-19; page images checked by eye, research/ch10-notes.md).
+# Teaching values (tag c) carry ledger ids A-180 ... A-199.
+
+hrr:
+  fuel_trap_radius_cm:
+    {value: 22.72, unit: cm, tag: b, name_fa: "شعاع استوانه هم‌مساحت ناحیه سوخت به‌علاوه تله شار", source: "IAEA-TECDOC-233 App. F-1 (ANL) p. F-1.2", note: "same area as the fuelled region plus the central flux trap (26 positions of 77 x 81 mm)"}
+  axial_reflector_savings_cm:
+    {value: 8, unit: cm, tag: b, name_fa: "صرفه‌جویی بازتابنده محوری (طول برون‌یابی قرارداد محک)", source: "IAEA-TECDOC-233 App. F-0 Table 1; F-1 p. F-1.2", note: "the cosine flux goes to zero 80 mm beyond the core top and bottom"}
+  anl_buckling_cm2:
+    {value: 7.8367e-3, unit: "cm^-2", tag: b, name_fa: "کمانش ورودی سلول در محاسبه ANL", source: "IAEA-TECDOC-233 App. F-1 p. F-1.2", note: "cylinder H = 60 cm, R = 22.72 cm, 8 cm reflector savings on top, bottom and radius"}
+  water_reflector_x_mm:
+    {value: 243, unit: mm, tag: b, name_fa: "پهنای بازتابنده آبی در راستای x تا مرز شار صفر", source: "IAEA-TECDOC-233 App. F-0 Fig. 1", note: "three element widths"}
+  water_reflector_y_mm:
+    {value: 231, unit: mm, tag: b, name_fa: "پهنای بازتابنده آبی در راستای y تا مرز شار صفر", source: "IAEA-TECDOC-233 App. F-0 Fig. 1", note: "three element widths, beyond the graphite row"}
+  trap_positions:
+    {value: 1, unit: "", tag: b, name_fa: "تعداد جایگاه‌های شبکه که تله شار پر از آب اشغال می‌کند", source: "IAEA-TECDOC-233 App. F-0 Fig. 1; F-1 p. F-1.2 (fuelled region plus trap = 26 positions)"}
+  water_temperature_benchmark:
+    {value: 20, unit: "C", tag: b, name_fa: "دمای آب و سوخت در مسئله ایستای محک", source: "IAEA-TECDOC-233 App. F-0 Table 1"}
+  fissions_per_joule:
+    {value: 3.1e+10, unit: "fission/J", tag: b, name_fa: "تعداد شکافت به ازای هر ژول در قرارداد محک", source: "IAEA-TECDOC-233 App. F-0 Table 1"}
+  bol_burnup_map_pct:
+    {value: [5, 25, 25, 5, 5, 25, 25, 5, 5, 25, 45, 45, 25, 5, 5, 25, 45, 45, 25, 5, 25, 45, 45, 45, 25], unit: "% U-235", tag: b, name_fa: "نقشه سوختگی ۲۵ جایگاه سوخت قلب آغاز چرخه (ردیف‌به‌ردیف)", source: "IAEA-TECDOC-233 App. F-0 Fig. 1 (BOL core, quarter map unfolded by symmetry)", note: "rows A,A (5 25 25 5: the 25 % elements stand beside the symmetry axis; corrected 2026-12-11 from the page image, p. 445), rows B,B (5 25 45 45 25 5; 25 = control elements), central row 25 45 45 25 plus two half cells of 45 % beside the half-water trap counted as one 45 % position; burnup = percentage loss of U-235 atoms (Fig. 1); mean 24.2 %"}
+  burnup_definition:
+    {value: "percentage loss of the number of U-235 atoms", unit: "", tag: b, name_fa: "تعریف سوختگی در محک: درصد کاهش تعداد اتم‌های اورانیم ۲۳۵", source: "IAEA-TECDOC-233 App. F-0 Fig. 1"}
+
+hrr_xs2g:
+  title_fa: "ثابت‌های دوگروهی محک (EIR، پیوست F-3 سند TECDOC-233)"
+  group_boundary_eV:
+    {value: 0.625, unit: eV, tag: b, name_fa: "مرز دو گروه انرژی (سریع بالای آن، حرارتی زیر آن)", source: "IAEA-TECDOC-233 App. F-3 (EIR) Table 1b"}
+  columns:
+    {value: "D1, D2, Sa1, Sa2, nuSf1, nuSf2, S12, kinf", unit: "cm, cm, 1/cm x5, -", tag: b, name_fa: "ترتیب ستون‌های ثابت‌های سوخت", source: "IAEA-TECDOC-233 App. F-3 Table 4"}
+  fuel_leu_bu0:
+    {value: [1.448, 0.3069, 6.935e-3, 1.241e-1, 6.448e-3, 2.287e-1, 2.374e-2, 1.635652], unit: "see columns", tag: b, name_fa: "سلول سوخت استاندارد LEU، سوختگی ۰ درصد", source: "IAEA-TECDOC-233 App. F-3 (EIR, Winkler and Zeis 1980) Table 4", note: "WIMS-D1 slab cell, homogenized meat; thermal flux about 4.1e13; EIR: two-group data only for rough estimations"}
+  fuel_leu_bu5:
+    {value: [1.449, 0.3074, 6.899e-3, 1.268e-1, 6.202e-3, 2.198e-1, 2.376e-2, 1.545050], unit: "see columns", tag: b, name_fa: "سلول سوخت استاندارد LEU، سوختگی ۵٫۰۰ درصد", source: "IAEA-TECDOC-233 App. F-3 Table 4"}
+  fuel_leu_bu10:
+    {value: [1.449, 0.3064, 6.871e-3, 1.243e-1, 5.955e-3, 2.134e-1, 2.377e-2, 1.525530], unit: "see columns", tag: b, name_fa: "سلول سوخت استاندارد LEU، سوختگی ۹٫۹۴ درصد", source: "IAEA-TECDOC-233 App. F-3 Table 4"}
+  fuel_leu_bu29:
+    {value: [1.451, 0.3021, 6.823e-3, 1.123e-1, 4.957e-3, 1.849e-1, 2.374e-2, 1.440267], unit: "see columns", tag: b, name_fa: "سلول سوخت استاندارد LEU، سوختگی ۲۹٫۲۹ درصد", source: "IAEA-TECDOC-233 App. F-3 Table 4"}
+  fuel_leu_bu48:
+    {value: [1.453, 0.2974, 6.746e-3, 9.726e-2, 3.909e-3, 1.512e-1, 2.374e-2, 1.338159], unit: "see columns", tag: b, name_fa: "سلول سوخت استاندارد LEU، سوختگی ۴۸٫۳۶ درصد", source: "IAEA-TECDOC-233 App. F-3 Table 4"}
+  burnups_pct:
+    {value: [0.0, 5.00, 9.94, 29.29, 48.36], unit: "% U-235", tag: b, name_fa: "سوختگی ردیف‌های جدول ثابت‌های سوخت LEU", source: "IAEA-TECDOC-233 App. F-3 Table 4"}
+  refl_columns:
+    {value: "D1, D2, Sa1, Sa2, S12", unit: "cm, cm, 1/cm x3", tag: b, name_fa: "ترتیب ستون‌های ثابت‌های بازتابنده", source: "IAEA-TECDOC-233 App. F-3 Table 4.1"}
+  water:
+    {value: [1.1518, 0.16525, 4.8763e-4, 1.7799e-2, 5.1658e-2], unit: "see refl_columns", tag: b, name_fa: "آب سبک (بازتابنده و تله شار)", source: "IAEA-TECDOC-233 App. F-3 Table 4.1 (two-group rows)"}
+  graphite:
+    {value: [1.4018, 0.88595, 5.857e-6, 1.9624e-4, 2.216e-2], unit: "see refl_columns", tag: b, name_fa: "گرافیت بازتابنده", source: "IAEA-TECDOC-233 App. F-3 Table 4.1 (two-group rows)"}
+  beryllium:
+    {value: [0.77028, 0.44790, -2.0302e-3, 5.5285e-4, 6.1550e-3], unit: "see refl_columns", tag: b, name_fa: "بریلیم فلزی (فقط برای مقایسه؛ در محک نیست)", source: "IAEA-TECDOC-233 App. F-3 Table 4.1 (two-group rows)", note: "negative fast absorption as published (net of (n,2n)); see U-092"}
+  five_group_bounds_eV:
+    {value: [1.0e+7, 8.21e+5, 5.53e+3, 0.625, 0.14, 0.0], unit: eV, tag: b, name_fa: "مرزهای پنج گروه انرژی EIR", source: "IAEA-TECDOC-233 App. F-3 Table 1a"}
+  water_5g_sa:
+    {value: [4.5922e-4, 2.2340e-7, 9.7135e-4, 6.9856e-3, 1.9285e-2], unit: "1/cm", tag: b, name_fa: "جذب پنج‌گروهی آب", source: "IAEA-TECDOC-233 App. F-3 Table 4.1"}
+  water_5g_scatter:
+    {value: [[1, 2, 1.099e-1], [1, 3, 6.831e-4], [2, 3, 1.546e-1], [2, 4, 1.258e-5], [2, 5, 2.588e-6], [3, 4, 1.203e-1], [3, 5, 2.394e-2], [4, 3, 2.237e-3], [4, 5, 7.262e-1], [5, 4, 3.971e-2]], unit: "1/cm", tag: b, name_fa: "ماتریس پراکندگی پنج‌گروهی آب", source: "IAEA-TECDOC-233 App. F-3 Table 4.1"}
+  graphite_5g_sa:
+    {value: [6.189e-6, 3.733e-9, 1.161e-5, 8.483e-5, 2.262e-4], unit: "1/cm", tag: b, name_fa: "جذب پنج‌گروهی گرافیت", source: "IAEA-TECDOC-233 App. F-3 Table 4.1"}
+  graphite_5g_scatter:
+    {value: [[1, 2, 2.1504e-2], [2, 3, 6.7808e-3], [3, 4, 6.1520e-3], [3, 5, 5.5400e-6], [4, 3, 1.0298e-3], [4, 5, 3.4275e-2], [5, 4, 3.7390e-3]], unit: "1/cm", tag: b, name_fa: "ماتریس پراکندگی پنج‌گروهی گرافیت", source: "IAEA-TECDOC-233 App. F-3 Table 4.1"}
+  beryllium_5g_sa:
+    {value: [-8.762e-3, 1.043e-7, 3.288e-4, 2.385e-4, 6.307e-4], unit: "1/cm", tag: b, name_fa: "جذب پنج‌گروهی بریلیم (منفی در گروه ۱ به‌خاطر (n,2n))", source: "IAEA-TECDOC-233 App. F-3 Table 4.1"}
+  beryllium_5g_scatter:
+    {value: [[1, 2, 6.743e-2], [2, 3, 1.8035e-2], [3, 4, 1.5964e-2], [3, 5, 6.0361e-6], [4, 3, 1.2691e-3], [4, 5, 8.3076e-2], [5, 4, 6.722e-3]], unit: "1/cm", tag: b, name_fa: "ماتریس پراکندگی پنج‌گروهی بریلیم", source: "IAEA-TECDOC-233 App. F-3 Table 4.1"}
+  anl_water_3g:
+    {value: [1.729, 0.569, 0.147, 2.271e-4, 1.002e-3, 1.901e-2], unit: "D1, D2, D3 (cm); Sa1, Sa2, Sa3 (1/cm)", tag: b, name_fa: "ثابت‌های سه‌گروهی آب در محاسبه ANL", source: "IAEA-TECDOC-233 App. F-1 (ANL) Table 9", note: "groups >5.531 keV, 0.625 eV-5.531 keV, <0.625 eV; no removal cross sections published"}
+  anl_graphite_3g:
+    {value: [1.334, 0.876, 0.842, 1.160e-5, 1.297e-5, 2.510e-4], unit: "D1, D2, D3 (cm); Sa1, Sa2, Sa3 (1/cm)", tag: b, name_fa: "ثابت‌های سه‌گروهی گرافیت در محاسبه ANL", source: "IAEA-TECDOC-233 App. F-1 Table 9"}
+  anl_kinf_leu_fresh:
+    {value: 1.65475, unit: "", tag: b, name_fa: "ضریب تکثیر بی‌نهایت سلول LEU تازه (EPRI-CELL)", source: "IAEA-TECDOC-233 App. F-1 Table 8"}
+
+hrr_anl:
+  title_fa: "نتیجه‌های منتشرشده ANL برای قلب LEU محک (برای مقایسه)"
+  keff_leu_fresh:
+    {value: 1.16830, unit: "", tag: b, name_fa: "ضریب تکثیر مؤثر قلب با همه سوخت‌های تازه (LEU)", source: "IAEA-TECDOC-233 App. F-1 Table 10 (DIF2D, x-y)"}
+  keff_leu_bol:
+    {value: 1.02127, unit: "", tag: b, name_fa: "ضریب تکثیر مؤثر قلب آغاز چرخه (LEU)", source: "IAEA-TECDOC-233 App. F-1 Table 10"}
+  keff_leu_eol:
+    {value: 1.00142, unit: "", tag: b, name_fa: "ضریب تکثیر مؤثر قلب پایان چرخه (LEU)", source: "IAEA-TECDOC-233 App. F-1 Table 10"}
+  flux_leu_bol:
+    {value: [1.1292e+14, 5.2788e+13, 1.6571e+14, 4.4719e+13, 1.9017e+14, 2.5852e+14, 3.3896e+14], unit: "n/(cm2 s)", tag: b, name_fa: "شارهای قلب و تله شار، آغاز چرخه (LEU)", source: "IAEA-TECDOC-233 App. F-1 Table 11", fields: [core_avg_g1_fast_above_5.531keV, core_avg_g2_epithermal_0.625eV_5.531keV, core_avg_fast_above_0.625eV, core_avg_thermal_below_0.625eV, trap_volume_avg_thermal_axial_avg, trap_centre_thermal_axial_avg, trap_centre_thermal_midplane], state: "start of cycle (BOL), mixed burnup map mean 24.2 %, not fresh fuel", note: "ANL group 2 (index 1) is EPITHERMAL; the book's two-group phi_2 is index 3 (thermal). core averages phi1 (>5.531 keV), phi2 (0.625 eV-5.531 keV), phi_f (>0.625 eV), thermal group (<0.625 eV, n vbar kind, D-904); trap average thermal group; trap centre axial average; trap centre midplane. Core = all regions containing fuel (TECDOC-233 p. F-1.4, read 2026-11-21); averages are over x-y and the chopped-cosine axial shape"}
+  flux_leu_eol:
+    {value: [1.1514e+14, 5.3835e+13, 1.6897e+14, 4.7048e+13, 1.9498e+14, 2.6352e+14, 3.4551e+14], unit: "n/(cm2 s)", tag: b, name_fa: "شارهای قلب و تله شار، پایان چرخه (LEU)", source: "IAEA-TECDOC-233 App. F-1 Table 11", fields: [core_avg_g1_fast_above_5.531keV, core_avg_g2_epithermal_0.625eV_5.531keV, core_avg_fast_above_0.625eV, core_avg_thermal_below_0.625eV, trap_volume_avg_thermal_axial_avg, trap_centre_thermal_axial_avg, trap_centre_thermal_midplane], state: "end of cycle (EOL)", note: "same layout as flux_leu_bol"}
+
+hrr_benchmark_labs:
+  title_fa: "نتیجه‌های منتشرشده EIR و CNEA برای همان قلب LEU (برای مقایسه با ANL و با مدل)"
+  eir_flux_leu_bol:
+    {value: [1.678e+14, 5.181e+13, 4.026e+13, 1.743e+14, 6.237e+13, 2.025e+14, 1.615e+14, 2.492e+14], unit: "n/(cm2 s)", tag: b, name_fa: "شارهای قلب و تله شار آغاز چرخه (LEU)، محاسبه EIR", source: "IAEA-TECDOC-233 App. F-3 Table 8, p. 498 (read 2026-12-11)", fields: [core_avg_fast_above_0.625eV, core_avg_0.625eV_5.53keV, core_avg_thermal_below_0.625eV, trap_avg_fast, trap_avg_0.625eV_5.53keV, trap_avg_thermal, trap_centre_fast, trap_centre_thermal], state: "start of cycle (BOL), mixed burnup map", note: "CODIFF, x-y diffusion, five groups condensed to three; 10 MW; axial averages, 'For mid plane flux multiply phi-values with 1,29' (p. 498). The ratio centre/average of the trap is 1.23 here and 1.36 to 1.37 in ANL and CNEA, so the definition or the mesh of the trap average differs; compare the centre"}
+  eir_flux_leu_eol:
+    {value: [1.707e+14, 5.268e+13, 4.224e+13, 1.763e+14, 6.313e+13, 2.068e+14, 1.633e+14, 2.537e+14], unit: "n/(cm2 s)", tag: b, name_fa: "شارهای قلب و تله شار پایان چرخه (LEU)، محاسبه EIR", source: "IAEA-TECDOC-233 App. F-3 Table 8, p. 498 (read 2026-12-11)", state: "end of cycle (EOL)", note: "same layout as eir_flux_leu_bol"}
+  cnea_flux_leu_bol:
+    {value: [1.1332e+14, 5.0669e+13, 1.6399e+14, 4.1533e+13, 1.7220e+14, 2.3668e+14, 3.1033e+14], unit: "n/(cm2 s)", tag: b, name_fa: "شارهای قلب و تله شار آغاز چرخه (LEU)، محاسبه CNEA", source: "IAEA-TECDOC-233 App. F-7 Table VI, p. 619 (read 2026-12-11)", fields: [core_avg_g1_fast_above_5.53keV, core_avg_g2_0.625eV_5.53keV, core_avg_fast_above_0.625eV, core_avg_thermal_below_0.625eV, trap_volume_avg_thermal_axial_avg, trap_centre_thermal_axial_avg, trap_centre_thermal_midplane], state: "start of cycle (BOL), mixed burnup map", note: "EXTERMINATOR-II, x-y diffusion, three groups, option 'pitch conservation' (pp. 610-611); 10 MW; core average over x-y and the chopped cosine"}
+  keff_leu_fresh:
+    {value: [1.16830, 1.15937, 1.18150], unit: "", tag: b, name_fa: "ضریب تکثیر قلب تازه در سه محاسبه منتشرشده: ANL، EIR و CNEA", source: "IAEA-TECDOC-233 App. F-1 Table 10 p. 462; App. F-3 Table 7 p. 496; App. F-7 Table V p. 617 (read 2026-12-11)", note: "x-y diffusion of one problem with three sets of cell constants"}
+  anl_monte_carlo_leu_fresh:
+    {value: [1.168, 0.0033], unit: "k, one standard deviation", tag: b, name_fa: "ضریب تکثیر قلب تازه با محاسبه مونت‌کارلو و انحراف معیار آن (ANL)", source: "IAEA-TECDOC-233 App. F-1 Table 15 p. 468 (read 2026-12-11)", note: "100,000 histories; the diffusion value beside it is 1.16830"}
+  eir_be_leu_eol:
+    {value: [0.999954, 1.029619, 2.537e+14, 2.427e+14], unit: "k, k, n/(cm2 s), n/(cm2 s)", tag: b, name_fa: "ضریب تکثیر و شار حرارتی مرکز تله شار در پایان چرخه با گرافیت و با بریلیم در دو وجه (EIR)", source: "IAEA-TECDOC-233 App. F-3 Tables 8, 11 and 12, pp. 498 and 502 (read 2026-12-11)", note: "the two graphite rows of the EOL core replaced by metallic beryllium elements 7.7 x 8.1 x 60 cm; LEU"}
+
+hrr_core_map:
+  title_fa: "جای گرافیت در نقشه قلب محک"
+  graphite_positions_per_face:
+    {value: 4, unit: "", tag: b, name_fa: "تعداد جایگاه‌های گرافیت در هر یک از دو وجه بلند قلب", source: "IAEA-TECDOC-233 App. F-0 Fig. 1, p. 445 (read 2026-12-11)", note: "the quarter map shows two graphite cells and one water cell in the row beyond the fuel, so four graphite positions and a water corner at each end of each long face"}
+
+ch10:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۱۰ (نظریه دوگروهی، بازتابنده و تله شار)"
+  slab_reflector_cm:
+    {value: [5, 10, 15, 20, 24.3, 30, 40], unit: cm, tag: c, name_fa: "ضخامت‌های بازتابنده در مسئله تیغه آموزشی", ledger: A-180, note: "24.3 cm = the benchmark water width in x"}
+  slab_test_halfwidth_cm:
+    {value: 15.0, unit: cm, tag: c, name_fa: "نیم‌ضخامت تیغه سوخت برای محاسبه k در مثال تیغه", ledger: A-180}
+  cyl_model:
+    {value: "1-D cylinder: water trap, fuel annulus of 25 standard elements (area kept), water reflector 24.3 cm, phi = 0 outside, axial leakage D B_z^2 with H = 60 + 2 x 8 cm", unit: "", tag: c, name_fa: "مدل استوانه یک‌بعدی هم‌ارز قلب رآکتور همایون", ledger: A-181, note: "control elements treated as standard; graphite faces ignored in the base case"}
+  mesh_cm:
+    {value: [1.0, 0.5, 0.25, 0.125, 0.0625], unit: cm, tag: c, name_fa: "گام‌های شبکه‌بندی تفاضل محدود برای مطالعه همگرایی", ledger: A-182}
+  mesh_base_cm:
+    {value: 0.1, unit: cm, tag: c, name_fa: "گام شبکه‌بندی پایه حل عددی", ledger: A-182}
+  tol_k:
+    {value: 1.0e-9, unit: "", tag: c, name_fa: "معیار همگرایی ضریب تکثیر در تکرار توانی", ledger: A-182}
+  trap_radius_cm:
+    {value: [0.0, 1.0, 2.0, 3.0, 4.456, 5.5, 6.5, 8.0, 10.0, 12.0], unit: cm, tag: c, name_fa: "شعاع‌های تله شار در مطالعه اندازه آن", ledger: A-183, note: "4.456 cm = one lattice position (77 x 81 mm) as an equal-area circle"}
+  gap_width_cm:
+    {value: [0.0, 1.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0], unit: cm, tag: c, name_fa: "پهنای شکاف پر از آب در شبکه سوخت", ledger: A-184}
+  lattice_halfwidth_cm:
+    {value: 40.0, unit: cm, tag: c, name_fa: "نیم‌پهنای شبکه سوخت با مرز بازتابی در مسئله شکاف پر از آب (آرایه تناوبی شکاف‌ها)", ledger: A-184}
+  gap_ref_distance_cm:
+    {value: 20.0, unit: cm, tag: c, name_fa: "فاصله سوخت مرجع محلی از لبه شکاف پر از آب", ledger: A-184}
+  target_dsa2:
+    {value: [0.0, 0.002, 0.005, 0.01, 0.02, 0.05], unit: "1/cm", tag: c, name_fa: "جذب حرارتی افزوده هدف همگن‌شده در تله شار", ledger: A-185}
+  xs_rel_unc:
+    {value: 0.05, unit: "", tag: c, name_fa: "عدم قطعیت نسبی فرضی هر ثابت آب (یک انحراف معیار)", ledger: A-186}
+  mc_samples:
+    {value: 400, unit: "", tag: c, name_fa: "تعداد نمونه مونت‌کارلو برای عدم قطعیت شار حرارتی تله شار", ledger: A-186}
+  trap_rho_budget_dollar:
+    {value: 3.0, unit: "$", tag: c, name_fa: "سقف آموزشی کاهش واکنش‌پذیری با تله شار، نسبت به قلب بدون تله شار (برای غربال گزینه‌ها؛ حد بهره‌برداری نیست)", ledger: A-187}
+  graphite_s12_corrected:
+    {value: 2.216e-3, unit: "1/cm", tag: c, name_fa: "سطح مقطع حذف سریع گرافیت با توان ده اصلاح‌شده (منتشرشده: 2.216e-2)", ledger: A-189, note: "the published two-group value disagrees by a factor of about 10 with a collapse of EIR's own five-group graphite data (WE 10-6); D-103; U-092"}
+  collapse_sources:
+    {value: [[1.0, 0.0, 0.0, 0.0, 0.0], [0.6, 0.4, 0.0, 0.0, 0.0]], unit: "", tag: c, name_fa: "دو منبع مرزی برای فشرده کردن پنج گروه به دو گروه در محیط بی‌نهایت (همه در گروه ۱؛ ۶۰/۴۰ در گروه‌های ۱ و ۲)", ledger: A-190, note: "brackets the unknown spectrum of neutrons entering a reflector"}
+  burned_ring_positions:
+    {value: 6, unit: "", tag: c, name_fa: "مساحت حلقه داخلی سوخت پیرامون تله شار (بر حسب جایگاه) در درس مدیریت قله توان", ledger: A-191, note: "the benchmark BOL map puts the most-burned elements next to the trap"}
+  graphite_faces_model:
+    {value: "graphite row 7.7 cm then water 23.1 cm all round; results weighted by the perimeter fraction of the two graphite faces", unit: "", tag: c, name_fa: "مدل‌سازی دو وجه گرافیتی در استوانه یک‌بعدی با وزن سهم گرافیت از پیرامون قلب", ledger: A-188, note: "crude: a 1-D model cannot hold two reflector types at once"}

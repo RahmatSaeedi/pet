@@ -1,0 +1,16 @@
+% Chapter 36: the teaching classification rule as a sequence of questions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{q/.style={blk, minimum width=50mm, text width=48mm, font=\footnotesize}, a/.style={blk, minimum width=16mm, font=\footnotesize}}
+  \node[q] (q1) at (6,0) {کارکرد ایمنی دارد، پیامد خرابی زیاد است\\و جانشین مستقلی ندارد؟};
+  \node[q] (q2) at (6,-1.7) {کارکرد ایمنی دارد،\\یا پیامد خرابی زیاد است؟};
+  \node[q] (q3) at (6,-3.4) {پیامد خرابی متوسط است؟};
+  \node[a, draw=c5, fill=c5!12] (a1) at (0,0) {رده ۱};
+  \node[a, draw=c2, fill=c2!12] (a2) at (0,-1.7) {رده ۲};
+  \node[a, draw=c1, fill=c1!12] (a3) at (0,-3.4) {رده ۳};
+  \node[a] (a4) at (6,-4.9) {بی‌رده};
+  \foreach \u/\v in {q1/a1,q2/a2,q3/a3} \draw[flow] (\u) -- (\v) node[midway, above, note] {بله};
+  \foreach \u/\v in {q1/q2,q2/q3,q3/a4} \draw[flow] (\u) -- (\v) node[midway, right, note] {نه};
+\end{tikzpicture}}
+\end{document}

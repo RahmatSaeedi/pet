@@ -1,0 +1,14 @@
+WE 64-6: how many of 120?
+at most bad in the wall  none found  one found
+-----------------------  ----------  ---------
+3                                63         90
+6                                41         62
+12                               24         37
+one plan: 41; if one is bad, on to 62; the sentence is then false with chance
+  at most
+  M = 3: 63, 90: 0.0792
+  M = 6: 41, 62: 0.0766
+  M = 12: 24, 37: 0.0726
+0 of 41, M = 7; 0 of 40 .......... 0.0487, 0.0534
+(80/120)^7 and (79/120)^7 ........ 0.0585, 0.0536
+lot of 1200, at most 60 bad, none found .. 57

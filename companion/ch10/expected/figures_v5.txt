@@ -1,0 +1,32 @@
+one-group, centre / fuel average .. 0.657
+two-group, centre / fuel average .. 6.756
+LEU bu0    L1   6.87  L2   1.57  M   7.05 cm  phi2/phi1(inf)    0.191
+water      L1   4.70  L2   3.05  M   5.60 cm  phi2/phi1(inf)    2.902
+Be         L1  13.67  L2  28.46  M  31.57 cm  phi2/phi1(inf)   11.133
+graphite   L1  25.12  L2  67.19  M  71.73 cm  phi2/phi1(inf)   11.292
+roots of det(k): 1.6364, 0.9893, 0.6739
+modes at k = 1: mu 0.1042, nu 0.6598, s_mu 0.1855, s_nu -2.640, 1/nu 1.52 cm
+bare: error ratio of steps 9 to 10 0.379
+trap+reflector: error ratio of steps 9 to 10 0.474
+large bare: error ratio of steps 9 to 10 0.664
+s_r 5.0068; G/F in the slab -4.4505; thermal flux at the face 0.5563
+face with zero thermal flux: maximum 0.773 at 3.7 cm
+water-reflected slab, roots of the determinant at k = 1: 6.11, 36.25 cm
+  a =  6.11 cm: mu a 0.637, lowest fast flux in the fuel +0.714 of the centre
+  a = 36.25 cm: mu a 3.778, lowest fast flux in the fuel -0.998 of the centre
+one-group slab: bare 14.96, reflected 9.89, savings 5.07 cm;
+  flux at the face 0.508 of the centre
+  water: one-group savings above two-group ones for T < 3.17 cm
+  water, T = 1 cm: two-group savings 1.30 cm
+  D of fuel / D of water: fast 1.26, thermal 1.86
+bare slab 15 cm: k = 0.99673
+layers: centre, highest water value of phi2 outside the fuel
+  step 1: k 0.98930, centre phi1 12.494, phi2 2.316, reflector peak nan
+  step 2: k 1.20151, centre phi1 6.889, phi2 1.295, reflector peak 2.313
+  step 3: k 1.18055, centre phi1 4.397, phi2 6.756, reflector peak 2.269
+  step 4: k 1.22284, centre phi1 4.445, phi2 6.832, reflector peak 1.425
+power trap: inner 2.502, min 0.797 at 19.2 cm, outer 1.271
+power notrap: inner 1.306, min 0.816 at 18.7 cm, outer 1.294
+burned ring: inner 1.906, ring edge r 11.79 cm, first fresh cell 1.154
+Be 24.3 cm, published: k 1.42728, over water +8930 pcm
+Be 24.3 cm, Sa1 = 0: k 1.40263, over water +7699 pcm

@@ -1,0 +1,47 @@
+## الف. «عنوانِ گروهِ درس‌ها» {#sec-chNN-a}
+
+<!--
+  One lesson = intuition -> definitions, symbols, units -> derivation with its
+  assumptions and limits -> worked example(s) -> common errors -> self-check.
+  Every number in the text comes from tested code: write the code first, print
+  its result to companion/chNN/expected/<name>.txt, and include that file. Write
+  the interpretation (تفسیر) only after reading the printed numbers - in the
+  first book, interpretation lines written from memory were wrong in almost
+  every chapter until they were computed from the output.
+-->
+
+### «عنوانِ درس» {#sec-chNN-a-topic}
+
+**ایده.** «شهودِ موضوع در دو یا سه جمله، پیش از ریاضیات.»
+
+**تعریف‌ها و نمادها.** «هر نماد با یکایش. اصطلاحِ انگلیسی یک بار، در دسترسِ واژه‌نامه: [term]{.ltr}. نماد پیش از استفاده در glossary/notation.md وارسی می‌شود.»
+
+$$
+P = \sqrt{3}\, U I \cos\varphi
+$$ {#eq-chNN-power}
+
+«فرض‌ها و حدِ اعتبارِ رابطه.»
+
+```{.python include="companion/chNN/examples_a.py" start="# [start: power]" end="# [end: power]"}
+```
+
+```{.text include="companion/chNN/expected/a_power.txt"}
+```
+
+::: {#exm-chNN-power}
+## «عنوانِ کوتاهِ مثال»
+
+**پرسش.** «پرسشی که خواننده بتواند با دست حل کند.»
+
+**پاسخ.** «عددها از خروجیِ بالا، با یکا: [12.4 kW]{.ltr}.»
+
+**تفسیر.** «معنیِ عدد برای تصمیم: چه چیزی را عوض می‌کند و تا کجا معتبر است. از خروجی خوانده شود، نه از حافظه.»
+:::
+
+**خطاهای رایج.** «یکا، علامت، فرضِ پنهان، حدِ ایمنی.»
+
+::: {.callout-tip}
+## خودآزمایی «الف»
+1. «پرسشِ مفهومی»
+2. «پرسشِ محاسباتی، با پاسخِ کوتاه در پایانِ فصل»
+:::

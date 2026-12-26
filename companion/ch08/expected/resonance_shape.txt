@@ -1,0 +1,30 @@
+E0 ............................... 6.67428 eV
+Gamma_n, Gamma_gamma ............. 1.4923, 22.711 meV
+sigma_0 (peak, 0 K) .............. 2.426e+04 b
+Doppler width Delta at 293.6 K ... 53.50 meV
+zeta = Gamma/Delta ............... 0.452
+potential scattering sigma_p ..... 11.293 b
+dilution sigma_d per U-238 atom .. 837.0 b
+largest energy loss on U-238 ..... 0.1122 eV
+practical width G*sqrt(s0/s_d) ... 0.1303 eV
+
+Flux per unit lethargy relative to the flux just above (10 eV)
+E (eV)  numeric      NR      WR
+------  -------  ------  ------
+6        0.9376  0.9958  0.9908
+6.5      0.8319  0.8746  0.8638
+6.6      0.3096  0.3099  0.3155
+6.65     0.1171  0.1152  0.1198
+6.6743   0.1018  0.0996  0.1042
+6.7      0.1194  0.1164  0.1223
+6.75     0.3197  0.3123  0.3285
+7        0.9590  0.9508  0.9632
+8        0.9975  0.9950  0.9979
+
+resonance integral (b)    value
+----------------------  -------
+infinite dilution       129.627
+NR                       28.928
+WR                       29.750
+numeric                  29.047
+escape probability across it ..... 0.96122

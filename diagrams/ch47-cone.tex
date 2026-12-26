@@ -1,0 +1,11 @@
+% Chapter 47: water table around the pumped pit (l_g_dewat).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{axis}[bookplot, width=110mm, height=58mm, xmin=0, xmax=160, ymin=0, ymax=7, xlabel={فاصله از مرکز گود (متر)}, ylabel={ارتفاع آب بالای رس (متر)}]
+ \addplot[s1] coordinates {(11.06,3.001) (13,3.268) (15,3.487) (20,3.891) (25,4.177) (35,4.575) (50,4.962) (75,5.369) (100,5.639) (125,5.841) (150,6.000)}; \addplot[sLimit] coordinates {(0,6) (160,6)};
+ \draw[cInkB, densely dotted] (axis cs:11.06,0) -- (axis cs:11.06,3); \node[note, text=cInk, anchor=west] at (axis cs:12,0.6) {لبه گود، $r_\mathrm e$}; \node[note, text=cInk, anchor=south] at (axis cs:80,6) {پیش از پمپاژ};
+ \fill[c5] (axis cs:50,4.962) circle (1.8pt); \node[note, text=cInk, anchor=north west] at (axis cs:51,4.9) {یک متر پایین‌تر، در $50$ متری};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

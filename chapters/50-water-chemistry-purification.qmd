@@ -1,0 +1,103 @@
+# شیمی آب و تصفیه {#sec-ch50}
+
+<!--
+  Chapter 50 (v5, readability rewrite). Plan and log: outline/plans/ch50-rewrite.md.
+  Companion: companion/ch50/. Ids of this chapter (ledger only, never in reader text):
+  A-980...A-994 (data/register.d/ch50.yml), U-490...U-499.
+-->
+
+{{< include /chapters/50/_50-a-goals.qmd >}}
+
+## نظریه {#sec-ch50-theory}
+
+{{< include /chapters/50/_50-b-map.qmd >}}
+
+### آب و یون‌هایش {#sec-ch50-c}
+
+{{< include /chapters/50/_50-c-ion.qmd >}}
+
+{{< include /chapters/50/_50-c2-cond.qmd >}}
+
+{{< include /chapters/50/_50-c3-meas.qmd >}}
+
+### آلومینیم در آب {#sec-ch50-d}
+
+{{< include /chapters/50/_50-d-film.qmd >}}
+
+{{< include /chapters/50/_50-d3-faraday.qmd >}}
+
+{{< include /chapters/50/_50-d2-pit.qmd >}}
+
+{{< include /chapters/50/_50-d6-settle.qmd >}}
+
+{{< include /chapters/50/_50-d4-oxide.qmd >}}
+
+{{< include /chapters/50/_50-d5-griess.qmd >}}
+
+### رزین و حلقه تصفیه {#sec-ch50-e}
+
+{{< include /chapters/50/_50-e-equil.qmd >}}
+
+{{< include /chapters/50/_50-e2-front.qmd >}}
+
+{{< include /chapters/50/_50-e3-loop.qmd >}}
+
+{{< include /chapters/50/_50-e4-load.qmd >}}
+
+{{< include /chapters/50/_50-e5-bracket.qmd >}}
+
+{{< include /chapters/50/_50-h3-gap.qmd >}}
+
+### فیلتر {#sec-ch50-f}
+
+{{< include /chapters/50/_50-f-filt.qmd >}}
+
+{{< include /chapters/50/_50-f2-dp.qmd >}}
+
+### آبی که پرتوزا می‌شود {#sec-ch50-g}
+
+{{< include /chapters/50/_50-g-act.qmd >}}
+
+{{< include /chapters/50/_50-g2-balance.qmd >}}
+
+{{< include /chapters/50/_50-g3-tritium.qmd >}}
+
+{{< include /chapters/50/_50-g4-source.qmd >}}
+
+### آنچه از آب می‌ماند {#sec-ch50-h}
+
+{{< include /chapters/50/_50-h2-evap.qmd >}}
+
+{{< include /chapters/50/_50-h-resin.qmd >}}
+
+{{< include /chapters/50/_50-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch50-examples}
+
+{{< include /chapters/50/_50-m-we1.qmd >}}
+
+{{< include /chapters/50/_50-n-we2.qmd >}}
+
+{{< include /chapters/50/_50-o-we3.qmd >}}
+
+{{< include /chapters/50/_50-p-we4.qmd >}}
+
+{{< include /chapters/50/_50-q-we5.qmd >}}
+
+{{< include /chapters/50/_50-r-we6.qmd >}}
+
+{{< include /chapters/50/_50-u-homayoun.qmd >}}
+
+{{< include /chapters/50/_50-w-pitfalls.qmd >}}
+
+{{< include /chapters/50/_50-w2-summary.qmd >}}
+
+{{< include /chapters/50/_50-x-exercises.qmd >}}
+
+{{< include /chapters/50/_50-v1-data.qmd >}}
+
+{{< include /chapters/50/_50-v-tools.qmd >}}
+
+{{< include /chapters/50/_50-y-references.qmd >}}
+
+{{< include /chapters/50/_50-z-scope.qmd >}}

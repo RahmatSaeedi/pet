@@ -1,0 +1,19 @@
+Published: 82 % Lu-176, 1.2e14, 21 d: 1108 +- 24 GBq/mg
+case                    R/(s0 phi)  GBq/mg left  vs measured %
+----------------------  ----------  -----------  -------------
+chapter, f = 23              1.851          883            -20
+chapter, f = 40              1.841          878            -21
+chapter, no epithermal       1.828          872            -21
+k = 2.0                      2.000          939            -15
+k = 2.5 (review)             2.500         1113             +0
+lutetium left, f = 23 ............ 0.690
+
+Lu-175: isomer share from 16.7 and 6.6 b .. 0.717
+natural: refill of Lu-176 / its loss, start .. 6.5 % -> 14.2 %
+natural: 7 d activity changes by .. +1.66 %
+60 %: refill of Lu-176 / its loss, start .. 0.1 % -> 0.3 %
+60 %: 7 d activity changes by .... +0.03 %
+
+Lu-177m: branch from 2.8 b / 2020 b .. 0.00139
+   7 d ratio with it ............. 8.54e-05
+   cross section equal to our calibrated branch .. 6.5 b

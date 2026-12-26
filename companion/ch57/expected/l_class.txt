@@ -1,0 +1,19 @@
+Leak bands and what a test pressure does to them (A-1139, A-1129)
+decade bands, %/h at the test pressure: A <= 0.05, B <= 0.5, C <= 5, D <= 50
+measured        at 100 Pa %/h  class as read  class at 100 Pa
+--------------  -------------  -------------  ---------------
+0.30 at 50 Pa           0.471              B                B
+0.35 at 50 Pa           0.549              B                C
+0.45 at 100 Pa          0.450              B                B
+0.55 at 100 Pa          0.550              C                C
+
+the cell of the lessons: %/h at 100 Pa .. 0.40
+its band ......................... B
+margin to the next band edge ..... 1.250
+flow permitted at each band edge, cell of 0.72 m3, at 100 Pa (L/h):
+  band A: 0.36 L/h
+  band B: 3.60 L/h
+  band C: 36.00 L/h
+  band D: 360.00 L/h
+apparent pressure change from dT in the test .. 34.6 Pa
+temperature steadiness needed for 1 % of the test dp .. 2.89 mK

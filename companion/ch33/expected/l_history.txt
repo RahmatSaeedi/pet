@@ -1,0 +1,7 @@
+wall 26.825 cm; collisions at depth 8.074 and 13.106 cm; left 13.719 cm
+flight   E MeV  mu 1/cm     u  -ln u    s cm
+------  ------  -------  ----  -----  ------
+1       1.0000  0.14912  0.30  1.204   8.074
+2       0.6357  0.18398  0.27  1.309   7.117
+3       0.4659  0.20997  0.04  3.219  15.330
+the third flight leaves the wall: True

@@ -1,0 +1,40 @@
+Gamma F-18, read from Chapter 32 .. 0.134511 uGy m2/(MBq h)
+source activity .................. 10000 MBq
+speed ............................ 1.20 m/s
+
+one pass, closed form pi G A /(b v) for an endless path, against the
+trapezoid sum over +-2000 m and the arctan form for the same limits:
+  b m   endless uGy   numeric   arctan    num/arctan-1   num/endless-1
+  1.0      0.9782     0.9779    0.9779   -1.7e-14      -3.18e-04
+  2.0      0.4891     0.4888    0.4888   +4.0e-15      -6.37e-04
+  3.0      0.3261     0.3258    0.3258   -1.2e-14      -9.55e-04
+  5.0      0.1956     0.1953    0.1953   +1.3e-14      -1.59e-03
+stop-time equivalent pi b / v: 2.62 s, 5.24 s, 7.85 s, 13.09 s
+
+the integral truncated to a finite path: fraction of the infinite-path dose
+collected within +-x of the closest point (x in units of b):
+  x =  0.50 b: 0.2952
+  x =  1.00 b: 0.5000
+  x =  2.00 b: 0.7048
+  x =  3.00 b: 0.7952
+  x =  6.31 b: 0.8999
+  x = 10.00 b: 0.9365
+  x = 30.00 b: 0.9788
+x/b holding 90 % of the dose ..... 6.314
+x/b holding 99 % of the dose ..... 63.66
+
+b=2: dose at v ................... 0.4891 uGy
+b=2: dose at 2v .................. 0.2445 uGy
+b: 1 -> 2 m: ratio of doses ...... 0.5000
+b: 1 -> 2 m: inverse-square ratio .. 0.2500
+standing 10 s at 1 m ............. 3.7364 uGy
+
+250 passes a year (collective over one person):
+  b=1.0 m:    244.55 uGy per year per person
+  b=2.0 m:    122.27 uGy per year per person
+  b=3.0 m:     81.52 uGy per year per person
+  b=5.0 m:     48.91 uGy per year per person
+route at 1 m ..................... 0.9782 uGy
+route at 3 m (20 m longer) ....... 0.3261 uGy
+walking time of the extra 20 m ... 16.67 s
+dose saved per pass .............. 0.6521 uGy

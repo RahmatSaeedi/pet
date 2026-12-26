@@ -1,0 +1,13 @@
+% Chapter 47: void ratio against log effective stress, Cc = 0.30 (l_f_cons).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{axis}[bookplot, width=100mm, height=62mm, xmode=log, xmin=40, xmax=260, ymin=0.92, ymax=1.2, xtick={50,100,200}, xticklabels={$50$,$100$,$200$}, xlabel={تنش مؤثر ($\mathrm{kPa}$)، محور لگاریتمی}, ylabel={نسبت تخلخل}]
+ \addplot[s1, domain=42:250, samples=2] {1.05-0.30*log10(x/119.6)};
+ \draw[cInkB, densely dotted] (axis cs:50,1.1636) -- (axis cs:100,1.1636) -- (axis cs:100,1.0733) -- (axis cs:200,1.0733) -- (axis cs:200,0.983);
+ \node[note, text=cInk, anchor=west] at (axis cs:101,1.125) {$0.09$}; \node[note, text=cInk, anchor=west] at (axis cs:202,1.03) {$0.09$};
+ \fill[c5] (axis cs:119.6,1.05) circle (1.8pt); \fill[c5] (axis cs:175.6,0.99996) circle (1.8pt);
+ \node[note, text=cInk, anchor=north east] at (axis cs:119,1.045) {امروز}; \node[note, text=cInk, anchor=north east] at (axis cs:174,0.995) {زیر ساختمان};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

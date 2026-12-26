@@ -1,0 +1,33 @@
+Hand example: G = 10540, B1 = 1310, B2 = 1150, n = 7, m = 5
+factor n/(2m) .................... 0.700
+background under the peak ........ 1722.0 counts
+net area N ....................... 8818.0 counts
+variance G + f^2 (B1+B2) ......... 11745.4
+u(N) ............................. 108.38 counts
+u(N)/N ........................... 1.23 %
+
+Monte Carlo, isolated peak at 400 keV, FWHM 1.287 keV
+true area ........................ 5000
+mean of N ........................ 5001.5
+empirical std of N ............... 83.2
+mean of the formula u ............ 82.4
+share within +-u (expect 0.683) .. 0.686
+
+Curved baseline: continuum 150 exp(-(E-400)/L), area 5000
+L keV  N mean   bias  bias/u
+-----  ------  -----  ------
+200    4999.2   -0.8   -0.01
+50     4987.1  -12.9   -0.16
+20     4919.3  -80.7   -0.98
+
+Doublet 400.5 / 402.5 keV (separation 2 keV), true areas 20000, 4000
+ROI of 13 channels: N (sum) ...... 24026
+ROI u(N) ......................... 169
+fit area line 1 .................. 20074
+fit u line 1 ..................... 147
+fit area line 2 .................. 3959
+fit u line 2 ..................... 73
+fit correlation of the two areas .. -0.080
+fit sum of areas ................. 24033
+fit u of the sum ................. 159
+chi2 / dof of the fit ............ 1.217

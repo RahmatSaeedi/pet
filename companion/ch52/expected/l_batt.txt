@@ -1,0 +1,20 @@
+AC load .......................... 28.20 kW
+DC power at the battery .......... 30.00 kW
+end-of-discharge voltage ......... 378 V
+current at end of discharge ...... 79.37 A
+net capacity (10 h rate) ......... 207.6 Ah
+design capacity (x 1.25 x 1.10) .. 285.4 Ah
+same without Peukert (I x t) ..... 158.7 Ah
+Peukert back-check: time at C_net .. 2.000 h
+energy delivered at nominal voltage .. 60.0 kWh
+
+DC bus load ...................... 16.50 kW
+DC end voltage ................... 105 V
+steady current ................... 157.1 A
+section 1 capacity (1 min, +60 A) .. 10.5 Ah
+section 2 capacity (whole 2 h) ... 412.1 Ah
+DC design capacity ............... 566.6 Ah
+
+hand figure of the lesson, recomputed here: ageing and margin removed
+UPS design capacity without ageing and margin .. 207.6 Ah
+saving against the design capacity .. 27.3 %

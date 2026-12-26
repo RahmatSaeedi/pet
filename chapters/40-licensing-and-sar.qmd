@@ -1,0 +1,94 @@
+# چارچوب مجوز، استانداردها و گزارش تحلیل ایمنی {#sec-ch40}
+
+<!--
+  Chapter 40 (v5, readability rewrite). Plan and log:
+  outline/plans/ch40-rewrite.md. Companion: companion/ch40/.
+  Ids of this chapter (ledger only, never in reader text): A-780...A-796, U-390...U-399.
+  Design studio VI is the file _40-zz-ds6.qmd.
+-->
+
+{{< include /chapters/40/_40-a-goals.qmd >}}
+
+## نظریه {#sec-ch40-theory}
+
+{{< include /chapters/40/_40-b-map.qmd >}}
+
+### چرا مجوز، و چه کسی تصمیم می‌گیرد؟ {#sec-ch40-c}
+
+{{< include /chapters/40/_40-c-law.qmd >}}
+
+{{< include /chapters/40/_40-c-roles.qmd >}}
+
+{{< include /chapters/40/_40-c-ladder.qmd >}}
+
+{{< include /chapters/40/_40-c-stages.qmd >}}
+
+### به کدام متن تکیه می‌کنیم؟ {#sec-ch40-d}
+
+{{< include /chapters/40/_40-d-hier.qmd >}}
+
+{{< include /chapters/40/_40-d-consensus.qmd >}}
+
+{{< include /chapters/40/_40-d-register.qmd >}}
+
+### از عدد تا ادعا {#sec-ch40-e}
+
+{{< include /chapters/40/_40-e-claim.qmd >}}
+
+{{< include /chapters/40/_40-e-chain.qmd >}}
+
+{{< include /chapters/40/_40-e-case.qmd >}}
+
+{{< include /chapters/40/_40-e-graded.qmd >}}
+
+### گزارش ایمنی و مرز کار {#sec-ch40-f}
+
+{{< include /chapters/40/_40-f-sar.qmd >}}
+
+{{< include /chapters/40/_40-f-olc.qmd >}}
+
+### بررسی، بازرسی و عدم انطباق {#sec-ch40-g}
+
+{{< include /chapters/40/_40-g-review.qmd >}}
+
+{{< include /chapters/40/_40-g-inspect.qmd >}}
+
+{{< include /chapters/40/_40-g-mgmt.qmd >}}
+
+### وقتی چیزی عوض می‌شود {#sec-ch40-h}
+
+{{< include /chapters/40/_40-h-mod.qmd >}}
+
+{{< include /chapters/40/_40-h-psr.qmd >}}
+
+{{< include /chapters/40/_40-h-interval.qmd >}}
+
+### عددهای خود کتاب {#sec-ch40-i}
+
+{{< include /chapters/40/_40-i-ledger.qmd >}}
+
+{{< include /chapters/40/_40-i-close.qmd >}}
+
+{{< include /chapters/40/_40-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch40-examples}
+
+{{< include /chapters/40/_40-m-examples.qmd >}}
+
+{{< include /chapters/40/_40-u-homayoun.qmd >}}
+
+{{< include /chapters/40/_40-w-pitfalls.qmd >}}
+
+{{< include /chapters/40/_40-w2-summary.qmd >}}
+
+{{< include /chapters/40/_40-x-exercises.qmd >}}
+
+{{< include /chapters/40/_40-v1-data.qmd >}}
+
+{{< include /chapters/40/_40-v-tools.qmd >}}
+
+{{< include /chapters/40/_40-y-references.qmd >}}
+
+{{< include /chapters/40/_40-z-scope.qmd >}}
+
+{{< include /chapters/40/_40-zz-ds6.qmd >}}

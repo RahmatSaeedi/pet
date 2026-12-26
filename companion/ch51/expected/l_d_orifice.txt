@@ -1,0 +1,6 @@
+jet speed sqrt(2 dP / rho) at 15 Pa .. 5.0000 m/s
+Q = Cd A v for the 0.02 m2 gap ... 0.06000 m3/s
+same, in m3/h .................... 216.00 m3/h
+same gap at 7.5 Pa (half the pressure) .. 0.04243 m3/s
+pressure needed for twice the flow .. 60.0 Pa
+pressure of the gap flow in mm of water (1 Pa = 0.10197 mm) .. 1.530 mm H2O

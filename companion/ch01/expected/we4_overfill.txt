@@ -1,0 +1,38 @@
+One batch, three hospitals; all leave at the same dispatch time
+
+dest   km  t_tr  pts  need GBq     G  alloc GBq  % need  % alloc
+----  ---  ----  ---  --------  ----  ---------  ------  -------
+h_a    30    40    8      5.42  1.29       6.97    52.2     40.0
+h_b   100    90    6      3.23  1.77       5.70    31.1     32.7
+h_c   200   160    4      1.73  2.75       4.75    16.7     27.3
+
+total at dispatch ................ 17.42 GBq
+total need at arrival ............ 10.37 GBq
+overall overfill ................. 1.68
+required A_EOB for this batch .... 45.5 GBq
+GBq at EOB per patient, nearest .. 2.28
+GBq at EOB per patient, farthest .. 3.10
+
+EOB cost of one patient injected t minutes after dispatch (GBq)
+dest  t first  first GBq  t extra  extra GBq
+----  -------  ---------  -------  ---------
+h_a        70       1.07      310       4.87
+h_b       120       1.47      300       4.57
+h_c       190       2.28      310       4.87
+
+Hospital C with 6 patients instead of 4 (GBq at EOB)
+constant of a(t) ................. 0.688 GBq
+t after dispatch  a(t)
+----------------  ----
+190               2.28
+220               2.76
+250               3.34
+280               4.03
+310               4.87
+340               5.89
+share of C today ................. 12.41 GBq
+added at the end of the list ..... 10.76 GBq
+  whole batch then ............... 56.3 GBq
+all in pairs, two every 30 min ... 16.76 GBq
+  added .......................... 4.35 GBq
+  whole batch then ............... 49.9 GBq

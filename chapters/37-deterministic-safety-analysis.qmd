@@ -1,0 +1,114 @@
+# تحلیل ایمنی قطعی: رویدادهای آغازگر و گذراها {#sec-ch37}
+
+<!--
+  Chapter 37 (v5, readability rewrite). Plan and log:
+  outline/plans/ch37-rewrite.md. Companion: companion/ch37/.
+  Ids of this chapter (ledger only, never in reader text): A-720...A-739,
+  U-360...U-369 (overflow: U-938, U-939), D-370...D-379.
+-->
+
+{{< include /chapters/37/_37-a-goals.qmd >}}
+
+## نظریه {#sec-ch37-theory}
+
+{{< include /chapters/37/_37-b-map.qmd >}}
+
+### مسابقه گرما و زمان {#sec-ch37-b}
+
+{{< include /chapters/37/_37-b-what.qmd >}}
+
+{{< include /chapters/37/_37-b-chain.qmd >}}
+
+### کدام رویداد را حساب کنیم؟ {#sec-ch37-c}
+
+{{< include /chapters/37/_37-c-build.qmd >}}
+
+{{< include /chapters/37/_37-c-class.qmd >}}
+
+### جواب را با چه بسنجیم؟ {#sec-ch37-d}
+
+{{< include /chapters/37/_37-d-criteria.qmd >}}
+
+{{< include /chapters/37/_37-d-conserv.qmd >}}
+
+{{< include /chapters/37/_37-d-sfc.qmd >}}
+
+{{< include /chapters/37/_37-d-codes.qmd >}}
+
+### واکنش‌پذیری ناخواسته {#sec-ch37-e}
+
+{{< include /chapters/37/_37-e-model.qmd >}}
+
+{{< include /chapters/37/_37-e-step.qmd >}}
+
+{{< include /chapters/37/_37-e-ramp.qmd >}}
+
+{{< include /chapters/37/_37-e-delay.qmd >}}
+
+{{< include /chapters/37/_37-e-cliff.qmd >}}
+
+{{< include /chapters/37/_37-e-ext.qmd >}}
+
+```{=latex}
+\bookneedspace{16\baselineskip}
+```
+
+### وقتی ورودی‌ها را دقیق نمی‌دانیم {#sec-ch37-f}
+
+{{< include /chapters/37/_37-f-wilks.qmd >}}
+
+{{< include /chapters/37/_37-f-bepu.qmd >}}
+
+### کاهش جریان {#sec-ch37-g}
+
+{{< include /chapters/37/_37-g-model.qmd >}}
+
+{{< include /chapters/37/_37-g-bench.qmd >}}
+
+{{< include /chapters/37/_37-g-tau.qmd >}}
+
+{{< include /chapters/37/_37-g-after.qmd >}}
+
+### وقتی آب می‌رود {#sec-ch37-h}
+
+{{< include /chapters/37/_37-h-drain.qmd >}}
+
+{{< include /chapters/37/_37-h-dry.qmd >}}
+
+### وقتی چاه گرما می‌رود {#sec-ch37-i}
+
+{{< include /chapters/37/_37-i-sink.qmd >}}
+
+{{< include /chapters/37/_37-i-sbo.qmd >}}
+
+### از عدد به ادعا {#sec-ch37-j}
+
+{{< include /chapters/37/_37-j-bdb.qmd >}}
+
+{{< include /chapters/37/_37-j-claims.qmd >}}
+
+{{< include /chapters/37/_37-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch37-examples}
+
+{{< include /chapters/37/_37-m-examples.qmd >}}
+
+{{< include /chapters/37/_37-n-examples.qmd >}}
+
+{{< include /chapters/37/_37-o-examples.qmd >}}
+
+{{< include /chapters/37/_37-u-homayoun.qmd >}}
+
+{{< include /chapters/37/_37-w-pitfalls.qmd >}}
+
+{{< include /chapters/37/_37-w2-summary.qmd >}}
+
+{{< include /chapters/37/_37-x-exercises.qmd >}}
+
+{{< include /chapters/37/_37-v1-data.qmd >}}
+
+{{< include /chapters/37/_37-v-tools.qmd >}}
+
+{{< include /chapters/37/_37-y-references.qmd >}}
+
+{{< include /chapters/37/_37-z-scope.qmd >}}

@@ -1,0 +1,28 @@
+% Chapter 10, lesson d-reflector: deep water reflector, fast flux 1 at the
+% face. Dotted: the particular solution s_r phi1 alone (not a physical case).
+% Three physical cases of the thermal flux: a face without net thermal current
+% (G = -3.28), the fuel of the reflected slab (G = -4.45), and a face with no
+% thermal flux (G = -s_r = -5.01).
+% Data: diagrams/data/ch10-reflector-parts.csv (companion/ch10/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=20, ymin=0, ymax=5.3,
+      xtick={0,5,10,15,20}, ytick={0,1,2,3,4,5},
+      xlabel={فاصله از رویه بازتابنده $y$ (cm)}, ylabel={نسبت به $\phi_1(0)$}]
+    \addplot[s1] table[x=y, y=f1, col sep=comma] {data/ch10-reflector-parts.csv};
+    \addplot[draw=c2, line width=0.8pt, dotted] table[x=y, y=forced, col sep=comma] {data/ch10-reflector-parts.csv};
+    \addplot[draw=c2, line width=0.9pt, dash pattern=on 7pt off 2pt on 1pt off 2pt] table[x=y, y=still, col sep=comma] {data/ch10-reflector-parts.csv};
+    \addplot[s2] table[x=y, y=slab, col sep=comma] {data/ch10-reflector-parts.csv};
+    \addplot[draw=c2, line width=0.8pt, dash pattern=on 2pt off 2pt] table[x=y, y=black, col sep=comma] {data/ch10-reflector-parts.csv};
+    \node[note, anchor=west] at (axis cs:2.6,3.6) {جمله (۱) به‌تنهایی، $s_\mathrm{r}\phi_1$};
+    \node[note, anchor=west] at (axis cs:6.4,2.55) {بدون جریان خالص حرارتی، $G=-3.28$};
+    \draw[cInkB, line width=0.4pt] (axis cs:6.5,2.4) -- (axis cs:3.4,1.48);
+    \node[note, anchor=west] at (axis cs:8.4,1.75) {کنار سوخت، $G=-4.45$};
+    \draw[cInkB, line width=0.4pt] (axis cs:8.5,1.6) -- (axis cs:5.0,0.89);
+    \node[note, anchor=west] at (axis cs:10.4,0.98) {شار حرارتی رویه صفر، $G=-5.01$};
+    \draw[cInkB, line width=0.4pt] (axis cs:10.5,0.86) -- (axis cs:8.2,0.5);
+    \node[note, anchor=north] at (axis cs:4.4,0.4) {$\phi_1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

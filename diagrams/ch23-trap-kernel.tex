@@ -1,0 +1,16 @@
+% Chapter 23: geometry factor G at the centre of a source-free water hole in
+% a water medium with a uniform source, sphere and infinite cylinder, at
+% 1.25 MeV. Data: ch23-trap-kernel.csv (l_core.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=10cm, height=6.5cm, xmin=0, xmax=12, ymin=0.3, ymax=1.02,
+      xlabel={شعاع حفره $a_\mathrm h$ ($\mathrm{cm}$)}, ylabel={ضریب هندسی $G$},
+      legend style={at={(0.5,-0.25)}, anchor=north, legend columns=2}]
+    \addplot[s1] table[x=a, y=sphere, col sep=comma] {data/ch23-trap-kernel.csv};
+    \addplot[s2] table[x=a, y=cyl, col sep=comma] {data/ch23-trap-kernel.csv};
+    \draw[sLimit] (axis cs:4.456,0.3) -- (axis cs:4.456,1.02);
+    \legend{{حفره کروی}, {حفره استوانه‌ای}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+Temperature chain of the TeO2 capsule (He, 50 um, 2 m/s)
+node                 T C  rise K
+----------------  ------  ------
+coolant bulk       40.00    0.00
+wall, water side   44.17    4.17
+wall, gap side     44.44    0.27
+target surface     59.64   15.20
+target centre     163.84  104.20
+total rise ....................... 123.84 K
+share of the target interior ..... 0.841
+share of the gap ................. 0.123

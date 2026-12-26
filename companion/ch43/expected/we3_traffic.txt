@@ -1,0 +1,18 @@
+cars per day (arrivals) .......... 85.1
+clinical movements per day ....... 170
+industrial arrivals per day ...... 19 (12 truck + 3 maint + 3 van + 1 pickup)
+industrial movements per day ..... 38
+movements per day, both .......... 208
+peak clinical movements per hour .. 34.0
+peak industrial movements per hour .. 12.7
+overlaps per peak hour at a shared gate .. 4.790
+overlaps per peak hour if exits also occupy the gate .. 19.158
+gate utilisation, arrivals only .. 0.4002
+gate utilisation, arrivals and exits .. 0.8003
+industrial share of movements .... 0.183
+
+vans: doses to ship .............. 18
+vans: capacity per van ........... 12
+vans needed ...................... 3
+vans needed if capacity were 6 ... 4
+sites within decay limit ......... 2

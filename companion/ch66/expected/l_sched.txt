@@ -1,0 +1,63 @@
+Annual calendar from the Chapter 14 cycle basis (read, not restated)
+full-power days per cycle ........ 40.14 d
+outage between cycles ............ 7.0 d
+cycles per year .................. 7.749
+planned outage days per year ..... 54.24 d
+same in weeks .................... 7.75 wk
+time fraction at power (Chapter 14) .. 0.8515
+
+Preventive jobs (crew-days), shared outage of 7 d
+jobs ............................. 9
+total work ....................... 63.5 crew-d
+jobs that fit inside one outage .. 6
+jobs longer than the outage ...... 3
+work in the jobs that fit ........ 21.5 crew-d
+crews needed (first-fit decreasing) .. 4
+lower bound  ceil(work / capacity) .. 4
+  crew 1: 6  = 6.0 d
+  crew 2: 5 + 2  = 7.0 d
+  crew 3: 4 + 3  = 7.0 d
+  crew 4: 1.5  = 1.5 d
+idle crew-days at 4 crews ........ 6.5
+
+Jobs that do not fit: run in an extended outage every n-th cycle
+job d  every n cycles  extra d each time  extra d per year
+-----  --------------  -----------------  ----------------
+21                  1               14.0            108.49
+21                  2               14.0             54.24
+21                  4               14.0             27.12
+12                  1                5.0             38.74
+12                  2                5.0             19.37
+12                  4                5.0              9.69
+9                   1                2.0             15.50
+9                   2                2.0              7.75
+9                   4                2.0              3.87
+sum of extra days per year, all long jobs every 2nd cycle .. 81.36 d
+
+Weekly supply continuity: reactor and one partner
+reactor weekly availability (Chapter 5) .. 0.80
+partner outage probability per week (Chapter 27) .. 0.15
+planned weeks per year ........... 7.749 wk
+planned share of the year ........ 0.1490
+implied unplanned weekly unavailability .. 0.0599
+P(both down), independent weeks .. 0.0300
+weeks without supply per year, independent .. 1.560 wk
+planned weeks avoid the partner's .. 0.467 wk
+
+policy                       weeks lost / a      se  years
+---------------------------  --------------  ------  -----
+planned weeks anywhere               1.5595  0.0059  40000
+planned weeks avoid partner          0.4642  0.0034  40000
+analytic, anywhere (independent weeks) .. 1.5600 wk
+(simulated - analytic) / se ...... -0.09
+analytic, avoid  q_u q_partner W .. 0.4673 wk
+(simulated - analytic) / se ...... -0.90
+weeks saved by aligning .......... 1.095 wk
+
+Weekly Mo-99 batches: one batch needs 6 d of irradiation
+share of a 7-day week used ....... 0.857
+batches lost per year, reactor outage weeks .. 7.75
+cyclotron service windows ........ 4
+days per window .................. 3 d
+share of weeks with a planned stop, windows apart .. 0.1770
+share if all windows sit inside the outage weeks .. 0.1490

@@ -1,0 +1,65 @@
+# Chapter 38 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group psa (tag c throughout): TEACHING values of Chapter 38
+# (probabilistic safety assessment and reliability). Ledger ids A-740 ... A-749.
+#
+# PROVENANCE, stated once and plainly (D-937): every value with tag c is a
+# plausible round number chosen for the lesson; none is attributed to a database
+# (open item U-370). The two keys iaea_te1922 and inl_ccf2020 (tag b, A-750, A-751)
+# hold counts read on 2026-12-24 from the open PDF files of the two reports; they
+# are used to show what a record looks like and never feed the teaching model.
+# Nothing here is a reliability target, a limit, a set point or an adequacy claim.
+# Open items: U-370 ... U-379 (see chapters/38/_38-u-homayoun.qmd).
+
+psa:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۳۸ (ارزیابی احتمالاتی ایمنی و قابلیت اطمینان)"
+  components:
+    {value: {rod_fti: 1.0e-3, pump_fts: 3.0e-3, pump_ftr_per_h: 3.0e-5, edg_fts: 1.0e-2, edg_ftr_per_h: 1.0e-3, bus_per_h: 2.0e-7, flap_fto: 1.0e-3, sensor_per_h: 5.0e-7, logic_per_h: 2.0e-7},
+     unit: "per demand (fti, fts, fto) or per hour (per_h)", tag: c,
+     name_fa: "نرخ خرابی و احتمال خرابی در تقاضای اجزای مدل آموزشی (میله، پمپ، دیزل اضطراری، شین، دریچه گردش طبیعی، حسگر، منطق)", ledger: A-740,
+     note: "plausible round numbers; recalled from no database and read from no document (U-370)"}
+  testing:
+    {value: {test_interval_h: 720.0, test_downtime_h: 0.5, mission_h: 24.0, mttr_h: 8.0},
+     unit: h, tag: c, name_fa: "فاصله آزمون، مدت از کار افتادن حین آزمون، زمان مأموریت و زمان تعمیر", ledger: A-741}
+  ccf_mgl_gamma:
+    {value: 0.5, unit: "", tag: c, name_fa: "ضریب گاما در مدل ضریب‌های چندگانه یونانی (سه ردیف)", ledger: A-742,
+     note: "beta itself is read by name from reliability.common_cause_beta (Chapter 5, A-083, 0.10)"}
+  initiating_events:
+    {value: {loop_per_a: 0.2, lof_per_a: 0.5, ria_per_a: 0.02}, unit: "1/a", tag: c,
+     name_fa: "بسامد رویدادهای آغازگر آموزشی: از دست رفتن برق بیرونی، افت جریان و درج واکنش‌پذیری", ledger: A-743,
+     note: "teaching values, not a survey of any operating experience (U-371)"}
+  recovery_and_hra:
+    {value: {offsite_tau_h: 4.0, offsite_window_h: 2.0, hra_median_min: 20.0, hra_sigma: 0.7, hra_window_min: 90.0, hra_exec: 1.0e-3},
+     unit: "h, min, -", tag: c,
+     name_fa: "بازیابی برق بیرونی (ثابت زمانی و بازه) و مدل زمان پاسخ اپراتور (میانه، پراکندگی لگاریتمی، بازه موجود، خطای اجرا)", ledger: A-744,
+     note: "no value is taken from a human-reliability method or handbook (U-372)"}
+  uncertainty:
+    {value: {ef_component: 3.0, ef_ie: 5.0, ef_hep: 5.0, mc_n: 200000, mc_seed: 3801},
+     unit: "-", tag: c, name_fa: "ضریب خطای لگ‌نرمال و تنظیم مونت‌کارلو", ledger: A-745,
+     note: "the point values above are treated as MEANS of lognormal distributions with these error factors"}
+  bayes:
+    {value: {prior_mean_per_h: 3.0e-5, prior_alpha: 1.5, hours: 40000.0, failures: 1, hours2: 50000.0, failures2: 0, demands: 200, demand_failures: 1},
+     unit: "h, count", tag: c, name_fa: "پیشین گاما و سوابق فرضی بهره‌برداری برای به‌روزرسانی بیزی", ledger: A-746,
+     note: "the operating records are invented for the lesson (they are not records of any facility)"}
+  bathtub:
+    {value: {infant_eta_h: 2000.0, infant_k: 0.5, infant_w: 0.002, flat_per_h: 2.0e-5, wear_eta_h: 60000.0, wear_k: 4.0, weibull_eta_h: 10000.0, weibull_k: 2.5},
+     unit: "h, -", tag: c, name_fa: "پارامترهای آموزشی منحنی وان‌حمامی و وایبول", ledger: A-747}
+  small_tree:
+    {value: {pump_q: 3.0e-3, valve_q: 1.0e-3, elec_q: 1.0e-4},
+     unit: "per demand", tag: c, name_fa: "مقدارهای درخت خطای کوچک (دو ردیف پمپ و شیر با برق مشترک)", ledger: A-748}
+  levels:
+    {value: {note: "Level 1/2/3 scope table of lesson j-levels; no numbers"},
+     unit: "", tag: c, name_fa: "یادداشت دامنه سطوح ارزیابی احتمالاتی", ledger: A-749}
+  iaea_te1922:
+    {value: {rod_cirus: {demands: 2485, failures: 0}, rod_apsara: {demands: 380, failures: 0}, rod_dhruva: {demands: 2780, failures: 3}, rod_nru: {demands: 210000, failures: 1}, diesel_hifar: {demands: 1450, failures: 11}, diesel_critical: {demands: 71, failures: 3}},
+     unit: "count", tag: b, name_fa: "شمارش خرابی میله خاموشی و دیزل در چند رآکتور پژوهشی", ledger: A-750, retrieved: "2026-12-24",
+     source: "IAEA-TECDOC-1922 (2020), Table VI-2, rows OCR, OCR01, OCS and DGA (failure to start)",
+     note: "column alignment of the PDF text checked by recomputing the printed point values and 95 % bounds (test_ch38_data.py); plants differ in design, age and testing"}
+  inl_ccf2020:
+    {value: {prior_a: 0.469, prior_b: 22.4, diesel_start: {independent: 153.4, common: 1}, trip_breaker: {independent: 7.1, common: 0}, generic_demand: {a: 12.01, b: 880.1, independent: 2188.9, common: 43}, events_per_year: [32.8, 21.2, 15.6, 8.8, 3.3]},
+     unit: "count; beta-distribution parameters of alpha2 for a group of two", tag: b, name_fa: "شمارش رویدادهای علت مشترک و توزیع پیشین سهم آن‌ها، نیروگاه‌های آمریکا ۲۰۰۶ تا ۲۰۲۰", ledger: A-751, retrieved: "2026-12-24",
+     source: "INL/EXT-21-62940 Rev. 1 (August 2022), Tables 1-1 and 1-3, sections 2.11.1.1, 2.15.1.1 and 3.1.1.1",
+     note: "commercial power plants, not research reactors; common events in generic_demand are partly weighted"}
+  paired_record:
+    {value: {demands: 12000, fail_a: 120, fail_b: 120, both: 13}, unit: count, tag: c,
+     name_fa: "پرونده ساختگی معمای فصل: دو کانال که با هم آزموده می‌شوند", ledger: A-752,
+     note: "invented; consistent with u = 0.01 and beta = 0.10 of Chapter 36"}

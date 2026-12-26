@@ -1,0 +1,17 @@
+Reflected cylinder at its critical k = 1.201531
+mu, nu ........................... 0.07428, 0.65634 cm^-1
+s_mu, s_nu ....................... 0.18794, -3.13116
+s_r (water) ...................... 5.0068
+
+Logarithmic slope Z'/Z of the reflector functions at r = R
+group      kappa  T = 24.3 cm   T = inf  slab -kappa
+-------  -------  -----------  --------  -----------
+fast     0.21675     -0.23783  -0.23782     -0.21675
+thermal  0.33078     -0.35214  -0.35214     -0.33078
+
+Matrix rows (unknowns A, C, F, G)
+row 1: +4.05107e-01  +1.00000e+00  -1.00000e+00  +0.00000e+00
+row 2: +7.61352e-02  -3.13116e+00  -5.00678e+00  -1.00000e+00
+row 3: +6.20633e-02  -9.17937e-01  -2.73933e-01  +0.00000e+00
+row 4: +2.47218e-03  +6.09181e-01  -1.96773e-01  -5.81913e-02
+determinant at the critical k .... -5.35e-16

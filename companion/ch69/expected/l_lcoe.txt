@@ -1,0 +1,28 @@
+Levelized cost of a dose, cyclotron facility (A-1366; Chapter 5 inputs)
+Chapter 5 capex B ................ 14.0 Mcu
+fixed opex B ..................... 2.2 Mcu/a
+variable cost B .................. 45.0 cu/dose
+life B ........................... 20 a
+doses per a (Chapter 1 need via Chapter 5) .. 4310
+
+rate  Ch5 closed  PV ratio  + build  + ramp  undisc. doses
+----  ----------  --------  -------  ------  -------------
+0.05      816.09    816.09   821.30  877.66         508.47
+0.07      862.05    862.05   870.64  940.16         449.51
+0.08      886.28    886.28   896.87  973.75         425.10
+
+fixed share of the Chapter 5 cost at 0.08 .. 0.9492
+capital part per dose at 0.08 .... 330.84 cu
+fixed opex part per dose ......... 510.44 cu
+variable part per dose ........... 45.00 cu
+
+Break-even price: the constant L with NPV = 0, ramped project (r = 0.08)
+levelized cost L ................. 973.7535 cu/dose
+NPV of (L x doses - costs) ....... 0.000000 cu
+   in units of PV of costs ....... 1.497e-17
+
+Toy by hand: capex 100 at t = 0, cost 20 a year, 10 units a year, r = 0.1
+PV of costs ...................... 163.3973
+PV of units ...................... 31.6987
+levelized cost per unit .......... 5.1547
+simple average (100 + 80)/40 ..... 4.5000

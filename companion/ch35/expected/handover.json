@@ -1,0 +1,130 @@
+{
+ "nist.mu_en_rho_air.0p5MeV": {
+  "value": 0.02966,
+  "unit": "cm2/g",
+  "note": "mass energy-absorption coefficient of dry air at 0.5 MeV, as printed",
+  "tag": "a",
+  "source": "NIST XrayMassCoef (Hubbell and Seltzer), table page read",
+  "retrieved": "2026-12-24"
+ },
+ "nist.mu_en_rho_air.0p6MeV": {
+  "value": 0.02953,
+  "unit": "cm2/g",
+  "note": "mass energy-absorption coefficient of dry air at 0.6 MeV, as printed",
+  "tag": "a",
+  "source": "NIST XrayMassCoef (Hubbell and Seltzer), table page read",
+  "retrieved": "2026-12-24"
+ },
+ "icrp103.limit.occupational_effective_avg5": {
+  "value": 20.0,
+  "unit": "mSv/a",
+  "note": "ICRP recommendation, averaged over 5 years, 50 mSv in any single year; the legal limit is a jurisdiction input and is not derived here",
+  "tag": "b",
+  "source": "ICRP Publication 103 (2007) Table 6, full text hosted by US NRC ML12338A682",
+  "retrieved": "2026-12-24"
+ },
+ "icrp103.limit.public_effective": {
+  "value": 1.0,
+  "unit": "mSv/a",
+  "note": "ICRP recommendation for the public in planned situations",
+  "tag": "b",
+  "source": "ICRP Publication 103 (2007) Table 6, full text hosted by US NRC ML12338A682",
+  "retrieved": "2026-12-24"
+ },
+ "icrp103.constraint.carer_per_episode": {
+  "value": 5.0,
+  "unit": "mSv/episode",
+  "note": "ICRP 103 para 351 (quoting ICRP 94): reasonable for carers and comforters of released patients",
+  "tag": "b",
+  "source": "ICRP Publication 103 (2007) para 351",
+  "retrieved": "2026-12-24"
+ },
+ "dose.workflow.technologist_per_patient.unshielded": {
+  "value": 8.737771264775697,
+  "unit": "uGy",
+  "note": "air kerma: one technologist, 7 patients/day, 250 days, 250 MBq per patient (A-008 (c)), distances and times (c), patient factor of Chapter 32's body model at the distance of each task (0.5 m: 0.445; 1 m: 0.621)",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.workflow.technologist_annual.unshielded": {
+  "value": 15.749832704758195,
+  "unit": "mSv/a",
+  "note": "one technologist, 7 patients/day, 250 days, 250 MBq per patient (A-008 (c)), distances and times (c), patient factor of Chapter 32's body model at the distance of each task (0.5 m: 0.445; 1 m: 0.621); effective dose = air kerma x 1.03 (ICRP 116, from the front (b))",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.workflow.technologist_annual.three_measures": {
+  "value": 2.445974904212346,
+  "unit": "mSv/a",
+  "note": "one technologist, 7 patients/day, 250 days, 250 MBq per patient (A-008 (c)), distances and times (c), patient factor of Chapter 32's body model at the distance of each task (0.5 m: 0.445; 1 m: 0.621); effective dose = air kerma x 1.03 (ICRP 116, from the front (b)); with syringe shield 0.1, patients at twice the distance and no assay task (all (c))",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "finger.photon_dose_per_GBq.unshielded_syringe": {
+  "value": 0.9239360257866768,
+  "unit": "mGy/GBq",
+  "note": "air kerma at the finger (not an equivalent dose), line source 4.0 cm at 1.5 cm, 8 s per 250 MBq syringe (all (c)); photon term only, positron skin dose NOT included (U-346)",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "family.episode.reference_case": {
+  "value": 48.61886304775959,
+  "unit": "uSv/episode",
+  "note": "250 MBq injected, released 100 min later, 1.0 m for the whole decay, no body, no room scatter; effective dose for a field from the front (ICRP 116, b)",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "intake.F18.toy_coefficient.low": {
+  "value": 4.9046972573715876e-12,
+  "unit": "Sv/Bq",
+  "note": "uniform whole body, 75 kg (c), physical decay only, positron energy only; NOT an ICRP OIR coefficient (U-340); for inhalation the published value is 2 to 4 times the high key",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "intake.F18.toy_coefficient.high": {
+  "value": 2.4971111577505784e-11,
+  "unit": "Sv/Bq",
+  "note": "as the low key but all annihilation-photon energy absorbed",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "alara.break_even_alpha.wall_A_to_wall_B": {
+  "value": 271047.64616781904,
+  "unit": "currency/person-Sv",
+  "note": "capital costs 60000 and 105000 (c), transmissions 0.20 and 0.05 (c, standing for the Chapter 34 barrier method, U-343), unshielded dose per person and group size from the register (c), CRF 0.06505 from rate and life (c)",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "bladder.cumulated_activity.first_void_2h": {
+  "value": 695.733410284699,
+  "unit": "Bq s per Bq",
+  "note": "urinary fraction 0.2 and rate 0.03/min (c), first void 2 h then every 3.0 h (c); toy, not ICRP 128 biokinetics",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "monitor.exceed_constraint.probability_one_person": {
+  "value": 0.08175407056232231,
+  "unit": "-",
+  "note": "lognormal annual dose, median 1.0 mSv, GSD 2.2 (c); constraint 3.0 mSv/a (c)",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ },
+ "monitor.detection_limit.one_badge_net": {
+  "value": 0.09305525240414966,
+  "unit": "mSv",
+  "note": "reading sigma 0.02 mSv (c), control subtracted, z = 1.645 both errors",
+  "tag": "m",
+  "source": "Chapter 35 model",
+  "retrieved": "2026-12-24"
+ }
+}

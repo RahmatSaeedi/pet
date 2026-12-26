@@ -1,0 +1,18 @@
+% Chapter 70: eleven report sections, one corrected input, the last page
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \node[blk, draw=c4, line width=1pt, minimum width=34mm, minimum height=12mm, align=center] (I) at (0,0) {فعالیت هر بیمار\\$250\to275$ مگابکرل};
+  \foreach \i/\n/\t in {0/۱/نیاز,1/۲/فیزیک,2/۳/گرما,3/۴/تولید,4/۵/پرتو,5/۶/ایمنی,6/۷/ساختگاه,7/۸/سازه,8/۹/سامانه‌ها,9/۱۰/کلینیک,10/۱۱/تحویل} {
+    \pgfmathsetmacro{\x}{3.1+1.02*\i}
+    \draw[cInkB, line width=0.6pt, fill=white] (\x,-0.95) rectangle (\x+0.88,0.95);
+    \node[text=cInk, font=\small\bfseries] at (\x+0.44,0.5) {\n};
+    \node[text=cInkB, font=\scriptsize] at (\x+0.44,-0.35) {\t};}
+  \draw[flow, draw=c4] (I.east) -- (3.0,0);
+  \node[text=c4] at (2.35,0.42) {کجا؟};
+  \draw[cInkB, line width=0.8pt, fill=cFill] (6.2,-3.7) rectangle (11.4,-2.1);
+  \node[text=cInk, font=\small\bfseries] at (8.8,-2.5) {صفحه آخر};
+  \node[text=cInkB] at (8.8,-3.15) {یازده عدد؛ کدام بیشتر عوض می‌شود؟};
+  \draw[flow, draw=cInkB] (8.8,-1.1) -- (8.8,-2.0);
+\end{tikzpicture}}
+\end{document}

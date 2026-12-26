@@ -1,0 +1,22 @@
+LESSON d-hold: pieces set on a slipped jig until it is found
+hold every  sure to find  finds with 0.7  holds per 120
+----------  ------------  --------------  -------------
+120                 60.5           111.9              1
+60                  30.5            56.2              2
+30                  15.5            28.4              4
+15                   8.0            14.4              8
+holds passed without finding, mean .. 0.429
+every 15, finds with 0.4 ......... 30.5
+left: one check before the cover, one after .. 0.40, 0.95
+checks after the cover equal to one before .. 18
+  if one after the cover finds with 0.2, 0.3, 0.5: checks for the same 5, 3, 2
+three checks, independent ........ 0.0600
+  in the common condition ........ 0.6136
+  mixture ........................ 0.1154
+  if nobody sees it in the common condition .. 0.1540
+checks of 0.5  independent  common condition blind
+-------------  -----------  ----------------------
+1                   0.5000                  0.5500
+3                   0.1250                  0.2125
+5                   0.0312                  0.1281
+10                  0.0010                  0.1009

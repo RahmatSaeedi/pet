@@ -1,0 +1,194 @@
+{
+ "balance.heat_to_reject": {
+  "value": 9999999.835520336,
+  "unit": "W",
+  "note": "loop mass flow x c_p x loop temperature rise, the first two read by name from the Chapter 48 hand-over (tag m), c_p from the NIST water table (tag a); it reproduces the 10 MW benchmark power (tag b)",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "secondary.range": {
+  "value": 7.20946624527392,
+  "unit": "K",
+  "note": "duty over (m cp) of the secondary stream: 1200 m3/h and the 30 C inlet are the Chapter 48 hx_secondary values (tag c, A-941); the range is set by duty and flow, never by climate",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "secondary.hot_water_temperature": {
+  "value": 37.20946624527392,
+  "unit": "degC",
+  "note": "cold water 30.0 C (Chapter 48, tag c) plus the range",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "air.design_inlet_enthalpy": {
+  "value": 64171.01611826649,
+  "unit": "J/kg",
+  "note": "enthalpy per kg of dry air at the design pair; design wet-bulb 22.0 C and dry-bulb 32.0 C are a teaching assumption (tag c, A-960): the book holds no site climate",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "tower.merkel_number_design": {
+  "value": 0.7302880824142473,
+  "unit": "1",
+  "note": "KaV/L at L/G = 1 that delivers 30 C at the design wet-bulb, four-point or 200-panel quadrature of the Merkel integral; design wet-bulb 22.0 C and dry-bulb 32.0 C are a teaching assumption (tag c, A-960): the book holds no site climate",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "tower.approach_design": {
+  "value": 8.0,
+  "unit": "K",
+  "note": "cold water 30.0 C minus the design wet-bulb 22.0 C (tag c); design wet-bulb 22.0 C and dry-bulb 32.0 C are a teaching assumption (tag c, A-960): the book holds no site climate",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "tower.air_mass_flow_design": {
+  "value": 331.8933333333333,
+  "unit": "kg/s",
+  "note": "secondary mass flow over L/G = 1.0 (tag c, A-962)",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "tower.max_liquid_to_gas_ratio": {
+  "value": 2.6653895644977816,
+  "unit": "1",
+  "note": "largest L/G before the air line touches the saturation curve, at the design pair; design wet-bulb 22.0 C and dry-bulb 32.0 C are a teaching assumption (tag c, A-960): the book holds no site climate",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "tower.fan_power_design": {
+  "value": 67539.05104111573,
+  "unit": "W",
+  "note": "air flow x pressure drop / (density x efficiency) with the assumed 150 Pa and 0.65 (tag c, A-962); a teaching result, not a fan rating",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "climate.cold_water_at_wetbulb_band_top": {
+  "value": 33.80057899556178,
+  "unit": "degC",
+  "note": "fixed tower sized at the design wet-bulb, wet-bulb 28 C (top of the assumed band, tag c, A-960), range unchanged",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "climate.cold_water_sensitivity_to_wetbulb": {
+  "value": 0.604489677225672,
+  "unit": "K/K",
+  "note": "central difference at the design wet-bulb 22.0 C (tag c); the fixed tower, L/G = 1",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "climate.exchanger_UA_ratio_at_wetbulb_band_top": {
+  "value": 1.779617591317841,
+  "unit": "1",
+  "note": "UA that the Chapter 48 plate exchanger would need (LMTD, same duty, same primary temperatures) if the tower returned the cold water at the band top, over the Chapter 48 UA key; wet-bulb 28 C (tag c)",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "cost.poppe_cold_water_excess_over_merkel": {
+  "value": 0.23905098734842056,
+  "unit": "K",
+  "note": "cold water of the marching model with evaporation in the water balance minus the Merkel cold water, same fill, same hot water, same water flow, Lewis factor 1; the hot water is given, the duty is not equal",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "dry.NTU_sizing": {
+  "value": 1.1246750833284576,
+  "unit": "1",
+  "note": "counterflow idealisation sized at dry-bulb 20.0 C (= 30 C minus the assumed 10 K approach) and air flow 3 x the wet tower's (tag c, A-963)",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "dry.cold_water_on_design_day_of_wet_tower": {
+  "value": 42.00000000000001,
+  "unit": "degC",
+  "note": "the same dry cooler at dry-bulb 32 C, the design dry-bulb of the wet tower (tag c, A-960): constant approach, so cold water = dry-bulb + approach",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "compare.conductance_ratio_dry_to_wet_at_dry_sizing_day": {
+  "value": 8.564018862842332,
+  "unit": "1",
+  "note": "UA/c_p of the dry cooler (k = 3) over KaV of the wet tower, both holding 30 C at dry-bulb 20 C, wet-bulb 10 C (tag c); a ratio of transfer units, equal conductance per unit surface is assumed (tag c, A-963)",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "water.evaporation": {
+  "value": 3.9322703792139464,
+  "unit": "kg/s",
+  "note": "water lost to evaporation in the marching model of the base tower, run with the duty held at ten megawatts (range held, make-up at the cold-water temperature)",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "water.evaporation_per_heat_rejected": {
+  "value": 1415.6173598010473,
+  "unit": "kg/MWh",
+  "note": "evaporation per MWh of heat rejected at the base tower; all-latent estimate would be larger by the sensible share 4.6 % of that estimate",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "water.blowdown_at_reference_cycles": {
+  "value": 1.2186832815416262,
+  "unit": "kg/s",
+  "note": "B = E/(C-1) - D at C = 4 (reference value of the lesson, tag c, A-964); a teaching row, not a recommendation",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "water.makeup_at_reference_cycles": {
+  "value": 5.243027172285261,
+  "unit": "kg/s",
+  "note": "M = E + D + B at C = 4 (tag c, A-964)",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "water.drift_with_eliminator": {
+  "value": 0.0920735115296893,
+  "unit": "kg/s",
+  "note": "carried-over fraction 0.5 % of the circulating water (tag c, A-964) times the mass the teaching eliminator lets through (tag c, A-966); an illustration, not a drift rate",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "drift.mass_fraction_removed": {
+  "value": 0.9445162030794898,
+  "unit": "1",
+  "note": "mass-weighted capture of the teaching droplet distribution by the teaching eliminator (tag c, A-966)",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "scale.primary_return_rise_for_reference_film": {
+  "value": 6.738687963608044,
+  "unit": "K",
+  "note": "rise of the Chapter 48 primary return temperature for a 0.10 mm secondary-side film of conductivity 1.0 W/(m K) (tag c, A-965), closed loop, Chapter 48 UA and flows",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ },
+ "legionella.growth_to_dilution_ratio_classroom": {
+  "value": 7.312916777756927,
+  "unit": "1",
+  "note": "classroom doubling time 2.0 h (tag c, A-967) over the dilution rate (blowdown + drift)/circuit water; NOT a statement about any organism or any limit",
+  "tag": "m",
+  "source": "Chapter 49 teaching models (register ch49, A-960 ... A-969; inputs read by name from Chapter 48)",
+  "retrieved": "2026-12-04"
+ }
+}

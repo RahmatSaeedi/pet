@@ -1,0 +1,24 @@
+% Chapter 5: the decision tree of the value of waiting, right to left. Yearly
+% cost in millions: companion/ch05/expected/lcod_curve.txt ("Thought experiment").
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \tikzset{ch/.style={circle, draw=cInkB, fill=white, minimum size=8mm, inner sep=0pt},
+           lf/.style={minimum width=25mm, minimum height=6.5mm, align=center, rounded corners=1.5pt},
+           win/.style={lf, draw=c3, fill=c3!14}, los/.style={lf, draw=cRule, fill=cFill}}
+  \node[draw=c1, fill=c1!10, minimum size=12mm, font=\small\bfseries] (d) at (12.6,-2.5) {امروز};
+  \node[ch] (b) at (8.1,0) {$\tfrac12$}; \node[ch] (a) at (8.1,-2.5) {$\tfrac12$}; \node[ch] (w) at (8.1,-5) {$\tfrac12$};
+  \draw[flow] (d) -- node[above, sloped, font=\footnotesize\bfseries] {بسازیم} (b);
+  \draw[flow] (d) -- node[above, font=\footnotesize\bfseries] {بخریم} (a);
+  \draw[flow] (d) -- node[below, sloped, font=\footnotesize\bfseries] {صبر کنیم} (w);
+  \node[los] (b1) at (4.0,0.5) {سیکلوترون: $3.82$}; \node[win] (b2) at (4.0,-0.5) {سیکلوترون: $4.30$};
+  \node[win] (a1) at (4.0,-2.0) {خرید: $2.21$}; \node[los] (a2) at (4.0,-3.0) {خرید: $5.63$};
+  \node[win] (w1) at (4.0,-4.5) {خرید: $2.21$}; \node[win] (w2) at (4.0,-5.5) {سیکلوترون: $4.30$};
+  \foreach \s/\u/\v in {b/b1/b2, a/a1/a2, w/w1/w2} {
+    \draw[flow] (\s) -- node[above, sloped, text=cInkB] {کم‌بیمار} (\u.east);
+    \draw[flow] (\s) -- node[below, sloped, text=cInkB] {پربیمار} (\v.east);}
+  \node[font=\small\bfseries] at (0.6,0) {میانگین $4.06$};
+  \node[font=\small\bfseries] at (0.6,-2.5) {میانگین $3.92$};
+  \node[font=\small\bfseries, text=c3!70!black] at (0.6,-5) {میانگین $3.26$};
+\end{tikzpicture}}
+\end{document}

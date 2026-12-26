@@ -1,0 +1,31 @@
+Steady speed in the line (A-1106; bore from Chapter 26 A-503)
+bore D ........................... 25.0 mm
+flow area ........................ 4.9087 cm2
+mean pressure in the line ........ 1.1832 bar
+mean air density ................. 1.4058 kg/m3
+available pressure difference .... 35000 Pa
+capsule friction as pressure ..... 1018.6 Pa
+net pressure for the line ........ 33981.4 Pa
+steady speed u ................... 31.115 m/s
+Reynolds number .................. 6.042e+04
+Blasius friction factor f ........ 0.02018
+f L / D .......................... 48.435
+steady travel time L/u ........... 1.928 s
+Mach number u / 343 m/s .......... 0.0907
+mass flux, incompressible rho u .. 43.742 kg/(m2 s)
+mass flux, isothermal compressible .. 43.742 kg/(m2 s)
+ratio compressible / incompressible .. 1.0000
+exit speed of the compressible line .. 36.333 m/s
+
+dp bar  rho kg/m3  u m/s  L/u s
+------  ---------  -----  -----
+0.10        1.257  15.31   3.92
+0.20        1.317  22.98   2.61
+0.35        1.406  31.12   1.93
+0.50        1.495  37.31   1.61
+0.70        1.614  43.86   1.37
+net pressure for twice the speed, times .. 4.66
+   if the density stayed the same .. 3.36
+speed at 0.70 bar over speed at 0.35 bar .. 1.41
+wall share of the loss, (f L/D)/(f L/D + K) .. 97 %
+smallest pressure that moves the capsule .. 1019 Pa

@@ -1,0 +1,13 @@
+% Chapter 41: summary: four ways for the wall with the same costs (values of l_wall, wall.four_ways).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=68mm, xbar stacked, bar width=6mm, xmin=0, xmax=132, ymin=-0.6, ymax=3.6, ymajorgrids=false, xmajorgrids=true, ytick={0,1,2,3}, yticklabels={{نقشه حالا، بتن پس از جواب},{$216$، همین حالا},{$230$، همین حالا},{$203$، همین حالا}}, xlabel={هزینه میانگین (روز کار)}, legend style={at={(0.5,1.04)}, anchor=south, legend columns=3}]
+    \addplot[draw=c5, fill=c5!30] coordinates {(8,0) (24,1) (0,2) (96,3)};
+    \addplot[draw=c1, fill=c1!30] coordinates {(40,0) (0,1) (0,2) (0,3)};
+    \addplot[draw=cInkB, fill=cRule] coordinates {(19.8,0) (43.2,1) (81,2) (19.8,3)};
+    \legend{کار دوباره,انتظار,بتن بیشتر}
+    \node[note, text=cInk, anchor=west] at (axis cs:117,3) {$116$}; \node[note, text=cInk, anchor=west] at (axis cs:82,2) {$81$}; \node[note, text=cInk, anchor=west] at (axis cs:68,1) {$67$}; \node[note, text=cInk, anchor=west] at (axis cs:69,0) {$68$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

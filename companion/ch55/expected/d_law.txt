@@ -1,0 +1,25 @@
+d-law: halvings from the bin to the invented level
+   0 half-lives   0.00 h  28195 Bq/g
+   2 half-lives   3.66 h  7048.7 Bq/g
+   4 half-lives   7.32 h  1762.2 Bq/g
+   6 half-lives  10.98 h  440.55 Bq/g
+   8 half-lives  14.64 h  110.14 Bq/g
+  10 half-lives  18.30 h  27.534 Bq/g
+  12 half-lives  21.95 h  6.8835 Bq/g
+  14 half-lives  25.61 h  1.7209 Bq/g
+  16 half-lives  29.27 h  0.43022 Bq/g
+after 15 ......................... 0.8604 Bq/g
+log2 ............................. 14.7831
+time ............................. 27.046 h
+nuclide      T d     time d     time a  10 % more, d
+-------  -------  ---------  ---------  ------------
+C-11     0.01414     0.2091  0.0005724       0.00194
+F-18     0.07623      1.127   0.003085        0.0105
+Cu-64     0.5292      7.823    0.02142        0.0728
+I-131      8.025      118.6     0.3248           1.1
+Co-58      70.86       1048      2.868          9.74
+Co-57      271.7       4017         11          37.4
+Ge-68      270.9       4005      10.97          37.3
+Co-60       1925  2.846e+04      77.92           265
+start 2 x: extra ................. 1.83 h
+start 1.1 x: extra half-lives .... 0.1375

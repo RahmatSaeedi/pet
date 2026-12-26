@@ -1,0 +1,21 @@
+% Chapter 36: one crew on both valves, or two crews.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{scope}
+    \node[blkWarn, minimum width=30mm] (g) at (2.4,2.2) {یک گروه، یک روز};
+    \node[blk] (v1) at (0.8,0) {شیر الف};
+    \node[blk] (v2) at (4.0,0) {شیر ب};
+    \draw[flow, draw=c5] (g) -- (v1); \draw[flow, draw=c5] (g) -- (v2);
+    \node[note, text=cInk] at (2.4,-1.3) {یک اشتباه به هر دو شیر می‌رسد};
+  \end{scope}
+  \begin{scope}[xshift=82mm]
+    \node[blkA, minimum width=27mm] (g1) at (0.6,2.2) {گروه اول، شنبه};
+    \node[blkC, minimum width=27mm] (g2) at (4.0,2.2) {گروه دوم، هفته بعد};
+    \node[blk] (w1) at (0.6,0) {شیر الف};
+    \node[blk] (w2) at (4.0,0) {شیر ب};
+    \draw[flow, draw=c1] (g1) -- (w1); \draw[flow, draw=c3] (g2) -- (w2);
+    \node[note, text=cInk] at (2.3,-1.3) {دو اشتباه جدا لازم است};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

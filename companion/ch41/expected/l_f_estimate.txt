@@ -1,0 +1,20 @@
+estimate class, maturity band, indicative range (secondary summary)
+
+class  maturity %    low %  high %  width %  mid maturity %
+    5     0-2        -50     100      150          1.0
+    4     1-15       -30      50       80          8.0
+    3    10-40       -20      30       50         25.0
+    2    30-75       -15      20       35         52.5
+    1    65-100      -10      15       25         82.5
+
+fit ln(width) = a + b ln(maturity): a .. 5.0937
+b ................................ -0.3942
+width at 10 % maturity (fit) ..... 65.8
+width at 50 % maturity (fit) ..... 34.9
+
+project of A-814: base estimate 40 M$ (teaching)
+gate            maturity %  class  range  M$
+                   1      5    20.0 ..   80.0
+                  12      4    28.0 ..   60.0
+                  35      3    32.0 ..   52.0
+                  55      2    34.0 ..   48.0

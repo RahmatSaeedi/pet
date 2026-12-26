@@ -1,0 +1,39 @@
+Scaling a cost with a power law (A-1362)
+size GBq/batch  quote Mcu  ln size  ln quote
+--------------  ---------  -------  --------
+50.0                0.810   3.9120   -0.2112
+100.0               1.249   4.6052    0.2223
+200.0               1.658   5.2983    0.5055
+400.0               2.403   5.9915    0.8766
+800.0               4.579   6.6846    1.5214
+1600.0              6.732   7.3778    1.9068
+
+fitted exponent n ................ 0.6125
+standard error of n .............. 0.0346
+true exponent of the generator ... 0.6200
+(fit - truth)/se ................. -0.218
+residual sd of ln C .............. 0.1004
+generator noise sd ............... 0.1200
+quotes ........................... 6
+
+Doubling the 400 GBq/batch module to 800 and extrapolating to 3200 (x8)
+exponent             n  x2 factor  C(800)  x8 factor  C(3200)
+--------------  ------  ---------  ------  ---------  -------
+rule 0.6        0.6000     1.5157   4.186     3.4822    9.617
+fit             0.6125     1.5289   4.222     3.5736    9.869
+fit - 2 se      0.5432     1.4572   4.024     3.0944    8.546
+fit + 2 se      0.6817     1.6040   4.430     4.1271   11.398
+range low 0.5   0.5000     1.4142   3.906     2.8284    7.811
+range high 0.8  0.8000     1.7411   4.808     5.2780   14.576
+
+fitted cost at 400 GBq/batch ..... 2.7617 Mcu
+se of ln C at 400 (mean line) .... 0.0427
+se of ln C at 3200 (mean line) ... 0.0935
+se of ln C at 100 ................ 0.0546
+ratio of the two (extrapolation) .. 2.188
+exponent-only share of the 3200 se .. 0.899
+
+Why 0 < n < 1: a vessel costs like its surface, capacity like volume
+surface over volume exponent ..... 0.6667
+fixed fraction 0.25 of cost at S0 (n=0), rest as surface .. 1.4406 x2 factor
+effective exponent of that mix ... 0.5266

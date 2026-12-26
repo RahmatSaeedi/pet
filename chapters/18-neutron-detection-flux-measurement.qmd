@@ -1,0 +1,53 @@
+# آشکارسازی نوترون و اندازه‌گیری شار {#sec-ch18}
+
+<!--
+  Chapter 18 (v5, readability rewrite). Plan and log: outline/plans/ch18-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch18/.
+  Ids of this chapter (ledger only, never in reader text): A-340...A-359,
+  U-170...U-181, D-180...D-189. DS-II (CDR section 2) is the last section,
+  _18-zz-ds2.qmd.
+-->
+
+{{< include /chapters/18/_18-a-goals.qmd >}}
+
+## نظریه {#sec-ch18-theory}
+
+{{< include /chapters/18/_18-b-signal.qmd >}}
+
+{{< include /chapters/18/_18-c-power.qmd >}}
+
+{{< include /chapters/18/_18-d-stats.qmd >}}
+
+{{< include /chapters/18/_18-e-foils.qmd >}}
+
+{{< include /chapters/18/_18-f-mapping.qmd >}}
+
+{{< include /chapters/18/_18-g-uncertainty.qmd >}}
+
+{{< include /chapters/18/_18-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch18-examples}
+
+{{< include /chapters/18/_18-m-examples.qmd >}}
+
+{{< include /chapters/18/_18-n-examples.qmd >}}
+
+{{< include /chapters/18/_18-o-examples-extra.qmd >}}
+
+{{< include /chapters/18/_18-u-homayoun.qmd >}}
+
+{{< include /chapters/18/_18-w-pitfalls.qmd >}}
+
+{{< include /chapters/18/_18-w2-summary.qmd >}}
+
+{{< include /chapters/18/_18-x-exercises.qmd >}}
+
+{{< include /chapters/18/_18-v1-data.qmd >}}
+
+{{< include /chapters/18/_18-v-tools.qmd >}}
+
+{{< include /chapters/18/_18-y-references.qmd >}}
+
+{{< include /chapters/18/_18-z-scope.qmd >}}
+
+{{< include /chapters/18/_18-zz-ds2.qmd >}}

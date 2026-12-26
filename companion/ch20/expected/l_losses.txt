@@ -1,0 +1,17 @@
+Lessons d-expansion, d-contraction: loss coefficients
+cell open fraction sigma_p ....... 0.6371
+Borda-Carnot K_e = (1-sigma)^2 ... 0.1317
+static pressure rise 2 sigma (1-sigma) .. 0.4624
+Weisbach mu at sigma_p ........... 0.7257
+contraction K_c = (1/mu - 1)^2 ... 0.1429
+K_c for sigma -> 0 ............... 0.3449
+sharp orifice in a wall 1/mu^2 (mu 0.63) .. 2.5195
+
+sigma       mu     K_c     K_e  K_e on v2
+------  ------  ------  ------  ---------
+0.1000  0.6304  0.3438  0.8100    81.0000
+0.3000  0.6400  0.3164  0.4900     5.4444
+0.5000  0.6763  0.2292  0.2500     1.0000
+0.6371  0.7257  0.1429  0.1317     0.3245
+0.8000  0.8194  0.0486  0.0400     0.0625
+0.9000  0.8997  0.0124  0.0100     0.0123

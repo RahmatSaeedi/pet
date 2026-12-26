@@ -1,0 +1,30 @@
+Lesson j-survey: samples and detection limit against the reference
+sample mass ...................... 100 g
+relative sd between samples ...... 0.60
+z (one-sided) .................... 1.645
+reference, Co-60 (A-1345) ........ 1.0 Bq/g
+
+n samples  upper limit / mean
+---------  ------------------
+1                      1.9870
+4                      1.4935
+16                     1.2468
+64                     1.1234
+
+true mean / ref  samples needed
+---------------  --------------
+0.10                          1
+0.25                          1
+0.50                          1
+0.75                          9
+0.90                         79
+threshold fraction used (A-1351) .. 0.50
+
+B counts     L_C     L_D  A_D Bq    Bq/g   / ref
+--------  ------  ------  ------  ------  ------
+25         11.63   25.97   0.722  0.0072  0.0072
+250        36.78   76.27   2.119  0.0212  0.0212
+2500      116.32  235.34   6.539  0.0654  0.0654
+
+L_D closed form 2.71 + 4.65 sqrt(B), B=250 .. 76.23
+efficiency, yield, live time (A-1351) .. 0.01, 0.9998, 3600 s

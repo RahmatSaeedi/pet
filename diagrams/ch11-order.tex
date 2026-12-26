@@ -1,0 +1,19 @@
+% Chapter 11, lesson e-first: error of the estimated worth of a thermal layer
+% at the centre of the reflected slab against its worth, for three weights.
+% Data: diagrams/data/ch11-order.csv (companion/ch11/figs_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=8, xmax=3000, ymin=0.07, ymax=200,
+      xtick={10,100,1000}, xticklabels={$10$,$100$,$1000$},
+      ytick={0.1,1,10,100}, yticklabels={$0.1$,$1$,$10$,$100$},
+      xlabel={ارزش دقیق لایه، \mbox{$\lvert\Delta\rho\rvert$} (pcm)}, ylabel={خطای برآورد (درصد)}]
+    \addplot[s2, mark=square*, mark size=1.4pt, mark options={solid}] table[x=worth, y=flux, col sep=comma] {data/ch11-order.csv};
+    \addplot[s3, mark=triangle*, mark size=1.8pt, mark options={solid}] table[x=worth, y=one, col sep=comma] {data/ch11-order.csv};
+    \addplot[s1, mark=*, mark size=1.5pt] table[x=worth, y=adj, col sep=comma] {data/ch11-order.csv};
+    \node[note, anchor=south, text=cInk] at (axis cs:40,90) {وزن شار $\boldsymbol\phi$};
+    \node[note, anchor=north, text=cInk] at (axis cs:40,31) {وزن یکسان، برابر یک};
+    \node[note, anchor=north west, text=cInk] at (axis cs:130,1.4) {وزن اهمیت $\boldsymbol\phi^\dagger$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

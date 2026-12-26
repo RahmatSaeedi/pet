@@ -1,0 +1,17 @@
+Drop in air: speed and energy (A-1113, A-1116)
+zone             yoke   plug   cask  drum
+--------------  -----  -----  -----  ----
+corridor         88.3   65.9   34.3   3.9
+bay             176.5  131.8   68.6   7.8
+over_equipment  326.6  243.8  127.0  14.5
+over_pool       264.8  197.7  103.0  11.8
+
+speed after a free fall of 1.0 m .. 4.429 m/s
+speed after a free fall of 3.7 m .. 8.519 m/s
+speed after a free fall of 7.5 m .. 12.128 m/s
+energy of 9 t from 1 m / energy of 400 kg from 1 m .. 22.500
+mass ratio ....................... 22.500
+height that gives 5 kJ to the drum .. 1.275 m
+height that gives 5 kJ to the yoke .. 0.0567 m
+height that gives 100 kJ to the plug .. 1.518 m
+hook height limit (Chapter 44) ... 7.5 m

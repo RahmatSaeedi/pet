@@ -1,0 +1,15 @@
+WE 21-1: h and wall superheat at the hottest wall point
+position z from the inlet ........ 33.8 cm
+bulk temperature T_b ............. 47.59 C
+heat flux through the clad ....... 567.7 kW/m2
+local pressure, T_sat ............ 1.6010 bar, 113.32 C
+rho, mu, k, cp ................... 989.12 5.7026e-04 0.6378 4180.6
+velocity, Re, Pr ................. 3.076  23024  3.738
+corr.  h W/m2K  film K  T_w C  T_w - T_sat
+-----  -------  ------  -----  -----------
+DB       17792   31.91  79.50       -33.82
+ST       20286   27.99  75.58       -37.74
+GN       19146   29.65  77.24       -36.07
+superheat needed for ONB here (BR) .. 8.07 K
+  T_ONB .......................... 121.39 C
+spread of T_w (max - min) ........ 3.92 K

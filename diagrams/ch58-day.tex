@@ -1,0 +1,55 @@
+% Chapter 58: time chart of nine batches in one day
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[fill=c1!25, draw=c1, line width=0.5pt] (0.000,-0.20) rectangle (1.260,0.20);
+  \draw[fill=c2!25, draw=c2, line width=0.5pt] (1.260,-0.20) rectangle (1.620,0.20);
+  \draw[fill=c3!25, draw=c3, line width=0.5pt] (1.620,-0.20) rectangle (2.556,0.20);
+  \node[text=cInk, anchor=west] at (10.3,-0.00) {دسته $1$};
+  \draw[fill=c1!25, draw=c1, line width=0.5pt] (0.000,-0.75) rectangle (1.260,-0.35);
+  \draw[fill=c2!25, draw=c2, line width=0.5pt] (1.620,-0.75) rectangle (1.980,-0.35);
+  \draw[fill=c3!25, draw=c3, line width=0.5pt] (2.556,-0.75) rectangle (3.492,-0.35);
+  \node[text=cInk, anchor=west] at (10.3,-0.55) {دسته $2$};
+  \draw[fill=c1!25, draw=c1, line width=0.5pt] (0.000,-1.30) rectangle (1.260,-0.90);
+  \draw[fill=c2!25, draw=c2, line width=0.5pt] (1.980,-1.30) rectangle (2.340,-0.90);
+  \draw[fill=c3!25, draw=c3, line width=0.5pt] (3.492,-1.30) rectangle (4.428,-0.90);
+  \node[text=cInk, anchor=west] at (10.3,-1.10) {دسته $3$};
+  \draw[fill=c1!25, draw=c1, line width=0.5pt] (1.980,-1.85) rectangle (3.240,-1.45);
+  \draw[fill=c2!25, draw=c2, line width=0.5pt] (3.240,-1.85) rectangle (3.600,-1.45);
+  \draw[fill=c3!25, draw=c3, line width=0.5pt] (4.428,-1.85) rectangle (5.364,-1.45);
+  \node[text=cInk, anchor=west] at (10.3,-1.65) {دسته $4$};
+  \draw[fill=c1!25, draw=c1, line width=0.5pt] (1.980,-2.40) rectangle (3.240,-2.00);
+  \draw[fill=c2!25, draw=c2, line width=0.5pt] (3.600,-2.40) rectangle (3.960,-2.00);
+  \draw[fill=c3!25, draw=c3, line width=0.5pt] (5.364,-2.40) rectangle (6.300,-2.00);
+  \node[text=cInk, anchor=west] at (10.3,-2.20) {دسته $5$};
+  \draw[fill=c1!25, draw=c1, line width=0.5pt] (1.980,-2.95) rectangle (3.240,-2.55);
+  \draw[fill=c2!25, draw=c2, line width=0.5pt] (3.960,-2.95) rectangle (4.320,-2.55);
+  \draw[fill=c3!25, draw=c3, line width=0.5pt] (6.300,-2.95) rectangle (7.236,-2.55);
+  \node[text=cInk, anchor=west] at (10.3,-2.75) {دسته $6$};
+  \draw[fill=c1!25, draw=c1, line width=0.5pt] (3.960,-3.50) rectangle (5.220,-3.10);
+  \draw[fill=c2!25, draw=c2, line width=0.5pt] (5.220,-3.50) rectangle (5.580,-3.10);
+  \draw[fill=c3!25, draw=c3, line width=0.5pt] (7.236,-3.50) rectangle (8.172,-3.10);
+  \node[text=cInk, anchor=west] at (10.3,-3.30) {دسته $7$};
+  \draw[fill=c1!25, draw=c1, line width=0.5pt] (3.960,-4.05) rectangle (5.220,-3.65);
+  \draw[fill=c2!25, draw=c2, line width=0.5pt] (5.580,-4.05) rectangle (5.940,-3.65);
+  \draw[fill=c3!25, draw=c3, line width=0.5pt] (8.172,-4.05) rectangle (9.108,-3.65);
+  \node[text=cInk, anchor=west] at (10.3,-3.85) {دسته $8$};
+  \draw[fill=c1!25, draw=c1, line width=0.5pt] (3.960,-4.60) rectangle (5.220,-4.20);
+  \draw[fill=c2!25, draw=c2, line width=0.5pt] (5.940,-4.60) rectangle (6.300,-4.20);
+  \draw[fill=c3!25, draw=c3, line width=0.5pt] (9.108,-4.60) rectangle (10.044,-4.20);
+  \node[text=cInk, anchor=west] at (10.3,-4.40) {دسته $9$};
+  \draw[cInkB] (0.000,-4.85) -- (0.000,-4.95) node[below, text=cInk] {$0$};
+  \draw[cInkB] (1.440,-4.85) -- (1.440,-4.95) node[below, text=cInk] {$40$};
+  \draw[cInkB] (2.880,-4.85) -- (2.880,-4.95) node[below, text=cInk] {$80$};
+  \draw[cInkB] (4.320,-4.85) -- (4.320,-4.95) node[below, text=cInk] {$120$};
+  \draw[cInkB] (5.760,-4.85) -- (5.760,-4.95) node[below, text=cInk] {$160$};
+  \draw[cInkB] (7.200,-4.85) -- (7.200,-4.95) node[below, text=cInk] {$200$};
+  \draw[cInkB] (8.640,-4.85) -- (8.640,-4.95) node[below, text=cInk] {$240$};
+  \draw[cInkB] (10.080,-4.85) -- (10.080,-4.95) node[below, text=cInk] {$280$};
+  \draw[cInkB] (0,-4.85) -- (10.1,-4.85); \node[text=cInk] at (5,-5.85) {دقیقه از آغاز روز};
+  \draw[fill=c1!25, draw=c1] (1.20,0.6) rectangle (1.70,0.95); \node[text=cInk, anchor=west] at (1.80,0.78) {سنتز};
+  \draw[fill=c2!25, draw=c2] (4.00,0.6) rectangle (4.50,0.95); \node[text=cInk, anchor=west] at (4.60,0.78) {تقسیم};
+  \draw[fill=c3!25, draw=c3] (6.80,0.6) rectangle (7.30,0.95); \node[text=cInk, anchor=west] at (7.40,0.78) {آزمون};
+
+\end{tikzpicture}}
+\end{document}

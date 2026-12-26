@@ -1,0 +1,24 @@
+Tallies in a one-group slab with a normal beam (Sigma_t = 0.50 /cm)
+thickness, cells ................. 4.0 cm, 4
+histories ........................ 10000 x 20 batches
+
+scattering ratio c = 0.0: cell-average flux per beam neutron
+cell cm    exact    track   R track  collision    R coll
+-------  -------  -------  --------  ---------  --------
+0-1      0.78694  0.78715  9.39e-04    0.78719  2.89e-03
+1-2      0.47730  0.47686  2.21e-03    0.47867  4.26e-03
+2-3      0.28950  0.28880  2.89e-03    0.28795  6.14e-03
+3-4      0.17559  0.17583  4.49e-03    0.17476  6.34e-03
+transmitted (right face) ......... 0.13572 +- 0.00089
+exact transmission e^-2 .......... 0.13534
+ratio of variances coll/track (mean) .. 4.93
+
+scattering ratio c = 0.5: cell-average flux per beam neutron
+cell cm  exact    track   R track  collision    R coll
+-------  -----  -------  --------  ---------  --------
+0-1          -  1.12801  1.59e-03    1.12342  3.19e-03
+1-2          -  0.80198  2.16e-03    0.80127  3.57e-03
+2-3          -  0.53323  3.44e-03    0.53602  5.61e-03
+3-4          -  0.32547  4.44e-03    0.32846  5.61e-03
+transmitted (right face) ......... 0.18828 +- 0.00087
+ratio of variances coll/track (mean) .. 2.76

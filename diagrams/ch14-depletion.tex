@@ -1,0 +1,24 @@
+% Chapter 14: remaining U-235 fraction N25/N25(0) of the average fresh HRR
+% element over 400 days, at constant flux (the flux of the fresh element) and
+% at constant power (all power from U-235, straight line), with the chain
+% model (Pu fissions share the power). Data: diagrams/data/ch14-depletion.csv
+% (l_depletion.py). Legend below the axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=400, ymin=0.45, ymax=1.0,
+      xlabel={زمان در توان کامل ($\mathrm{d}$)},
+      ylabel={$N_{25}(t)/N_{25}(0)$},
+      ytick={0.5,0.6,0.7,0.8,0.9,1.0},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1}]
+    \addplot[s1] table[x=day, y=flux, col sep=comma] {data/ch14-depletion.csv};
+    \addplot[s2] table[x=day, y=power, col sep=comma] {data/ch14-depletion.csv};
+    \addplot[s3] table[x=day, y=model, col sep=comma] {data/ch14-depletion.csv};
+    \legend{{شار ثابت}, {توان ثابت، فقط اورانیم ۲۳۵}, {توان ثابت، مدل زنجیره}}
+    \draw[sLimit] (axis cs:0,0.95) -- (axis cs:400,0.95);
+    \node[note, anchor=south west] at (axis cs:300,0.95) {سوختگی ۵ درصد};
+    \draw[sLimit] (axis cs:0,0.5) -- (axis cs:400,0.5);
+    \node[note, anchor=south west] at (axis cs:5,0.5) {سوختگی ۵۰ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+days with nobody waiting, 4 and 5 rooms .. 2.0, 85.2 %
+days with ten or more waiting, 4 rooms .. 27.5 %
+sd of the days, 4 rooms .......... 3.43
+ACH per kW ....................... 3.11
+rooms of the plan + 0: % waiting, 2 and 3 scanners .. 40.775, 36.399
+rooms of the plan + 1: % waiting, 2 and 3 scanners .. 1.561, 3.407
+rooms of the plan + 2: % waiting, 2 and 3 scanners .. 0.006, 0.066
+rooms of the plan + 3: % waiting, 2 and 3 scanners .. 0.000, 0.000
+3 scanners, 6 rooms: waiting per day, se .. 9.3362, 0.0245
+3 scanners, 7 rooms: waiting per day, se .. 0.8738, 0.0080
+3 scanners, 8 rooms: waiting per day, se .. 0.0170, 0.0009
+3 scanners, 9 rooms: waiting per day, se .. 0.0000, 0.0000
+1 scanner, 2 rooms: waiting per day .. 3.9676
+1 scanner, 3 rooms: waiting per day .. 0.0059
+3 scanners, 6 rooms, interval 45: waiting per day .. 9.34
+3 scanners, 6 rooms, interval 50: waiting per day .. 0.99
+3 scanners, 6 rooms, interval 55: waiting per day .. 0.01
+3 scanners, 6 rooms, interval 60: waiting per day .. 0.00
+our scan-room time: mean, sd, share > 1.4 mean .. 45.00, 6.34, 1.05 %
+our lateness: share late, mean of the late .. 50.0 %, 6.38 min

@@ -1,0 +1,43 @@
+Chapter 69 checks: what each pair of routes differs by
+rollup: -3.553e-15 Mcu  [consistency]
+    values 17.388 and 17.388
+band: +0.000e+00   [consistency]
+    values 1.3 and 1.3
+p80sum: +7.419e-03 Mcu  [same model, exact vs approximation]
+    n 200000, batch se 9.22e-03 (se of the sampled P80)
+sdsum: -8.773e-04 Mcu  [same model, exact vs approximation]
+    n 200000, batch se 1.74e-03 (se of the sampled sd)
+fit: -2.176e-01 se  [same model, exact vs approximation]
+    6 quotes, se of n 0.035
+annuity: +8.882e-15   [consistency]
+crf: +0.000e+00   [consistency]
+    values 0.0750091388736 and 0.0750091388736
+ch68pv: +0.000e+00   [consistency]
+    values 0.1420456823 and 0.1420456823
+ch68pay: +0.000e+00 1/a  [re-run]
+    values 0.00827816116603 and 0.00827816116603
+lcoe: -3.411e-13 cu  [consistency]
+ch5: +2.833e-01 cu  [re-run]
+    values 886.28327692 and 886
+npv0: +8.226e-17 (of PV of costs)  [consistency]
+decay: -7.269e-13   [same model, exact vs approximation]
+crr: +1.112e-04 Mcu  [same model, exact vs approximation]
+    n 800 steps (a discretisation, no sampling)
+ch62len: +0.000e+00 d  [re-run]
+    values 422 and 422
+ch62mc: +0.000e+00 d  [re-run]
+    n 20000; values 452.907071877 and 452.907071877
+mcmean: +7.675e-02 se  [re-run]
+    n 200000 (se 0.093 d) and n 20000 (se 0.295 d)
+merge: +1.333e-02 d  [same model, exact vs approximation]
+    n 200000, se 0.100 d (se of the sampled mean)
+dstar: +6.258e-01 d  [same model, exact vs approximation]
+    n 200000, batch se 0.135 d (se of the sample quantile)
+tree: +2.132e-14 Mcu  [consistency]
+alloc: +0.000e+00 Mcu/a  [consistency]
+    values 38.0043703882 and 38.0043703882
+nea0: +1.959e-08   [same model, exact vs approximation]
+disc0: +8.397e-12 per h  [same model, exact vs approximation]
+ch66: +0.000e+00   [re-run]
+    values 0.522647800457 and 0.522647800457
+irr: +6.731e-15 Mcu  [consistency]

@@ -1,0 +1,25 @@
+% Chapter 3: why the forward neutron is faster. In the CM system the
+% neutron has the same speed u in every direction (circle); the lab velocity
+% is V_cm + u. Schematic, V_cm exaggerated (for O-18(p,n) at 18 MeV,
+% u/c = 0.172 and V_cm/c = 0.0104; companion/ch03/expected/ejectile.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \coordinate (O) at (0,0);
+  \coordinate (C) at (1.2,0);
+  \draw[cRule, line width=0.6pt] (C) circle (2.6);
+  \draw[-{Stealth[length=2.4mm]}, line width=1.2pt, c2] (O) -- (C) node[pos=0.62, above] {$V_\mathrm{cm}$};
+  \draw[-{Stealth[length=2.4mm]}, line width=0.9pt, c1] (C) -- ++(2.6,0);
+  \draw[-{Stealth[length=2.4mm]}, line width=0.9pt, c1] (C) -- ++(0,2.6) node[midway, right] {$v^*$};
+  \draw[-{Stealth[length=2.4mm]}, line width=0.9pt, c1] (C) -- ++(-2.6,0);
+  \draw[-{Stealth[length=2.4mm]}, line width=1.0pt, cInk, densely dashed] (0,-0.4) -- (3.8,-0.4);
+  \draw[-{Stealth[length=2.4mm]}, line width=1.0pt, cInk, densely dashed] (O) -- (0,2.3065);
+  \draw[-{Stealth[length=2.4mm]}, line width=1.0pt, cInk, densely dashed] (0,-0.4) -- (-1.4,-0.4);
+  \fill[cInk] (O) circle (0.06);
+  \node[note, anchor=west] at (3.9,-0.4) {جلو: $V_\mathrm{cm}+v^*$};
+  \node[note, anchor=east] at (-1.5,-0.4) {عقب: $v^*-V_\mathrm{cm}$};
+  \node[note, anchor=south east, align=center] at (-0.15,2.35) {کنار، $90^\circ$ در آزمایشگاه:\\ $\sqrt{{v^*}^2-V_\mathrm{cm}^2}$};
+  \node[note, anchor=north] at (1.2,-2.75) {دایره: سرعت نوترون در دستگاه مرکز جرم (نه به مقیاس)};
+  \draw[-{Stealth[length=2mm]}, cInkB] (-3.4,-1.9) -- (-2.2,-1.9) node[midway, below, text=cInkB] {جهت پرتابه};
+\end{tikzpicture}}
+\end{document}

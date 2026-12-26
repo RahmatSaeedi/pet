@@ -1,0 +1,19 @@
+% Chapter 25: capture rate per target atom in the trap against f (phi_th kept),
+% relative to f = 23, for Lu-176 and Mo-98. Data: diagrams/data/ch25-mo99.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, restrict x to domain=10:40, xmin=10, xmax=40, ymin=0.6, ymax=2.0, xtick={10,13,16,23,30,35,40},
+      xlabel={نسبت شار $f=\phi_\mathrm{th}/\phi_\mathrm{epi}$}, ylabel={آهنگ تقسیم بر آهنگ در $f=23$}]
+    \addplot[s2] table[x=f, y=mo, col sep=comma] {data/ch25-mo99.csv};
+    \addplot[s1] table[x=f, y=lu, col sep=comma] {data/ch25-mo99.csv};
+    \draw[cInkB, densely dotted] (axis cs:23,0.6) -- (axis cs:23,2.0);
+    \draw[cInkB, densely dotted] (axis cs:35,0.6) -- (axis cs:35,2.0);
+    \node[note, anchor=north west] at (axis cs:23.3,1.98) {میانگین تله شار};
+    \node[note, anchor=north west] at (axis cs:35.3,1.98) {مرکز};
+    \node[note, anchor=south west] at (axis cs:13.5,1.55) {مولیبدن ۹۸};
+    \node[note, anchor=south, fill=white] at (axis cs:17,0.66) {$\phi_\mathrm{th}$ همه‌جا یکسان گرفته شده است};
+    \node[note, anchor=south] at (axis cs:15,1.02) {لوتسیم ۱۷۶};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

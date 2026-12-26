@@ -1,0 +1,12 @@
+four: argument - enumeration = +0.000e+00 [search]
+pair: (5/7)^10 - sampling = +3.116e-04, +0.8 se, n 200000 [sampling]
+absent: 21 (1-0.81)^2 - sampling = +9.300e-04, +0.3 se, n 100000 [sampling]
+split: closed form - steps of 0.05 = +5.513e-08 [search]
+factor: exp(z sigma) - search = +2.087e-03 [search]
+cycle: 12/216 - sampling = +3.056e-05, +0.0 se, n 40000 [sampling]
+meeting: binomial sums - sampling = -7.554e-04, -0.5 se, n 100000 [sampling]
+findings: f/(c(1-r)) - sampling = -2.967e-03, -0.2 se, n 4000 [sampling]
+findings_before: f/(c(1-r)) - f - sampling = -8.658e-03, -1.0 se, n 4000
+  [sampling]
+ch63: 1-c(1-r) - Chapter 63 = +0.000e+00 [re-run]
+valid: (1-exp(-x))/x - Simpson = -2.121e-14 [search]

@@ -1,0 +1,22 @@
+% Chapter 19: chopped cosine. H = 60 cm, H_e = 76 cm, peak/mean = 1.311,
+% edge/peak = 0.325. Horizontal axis: distance from the core midplane.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-41, xmax=41, ymin=0, ymax=1.55, width=115mm, height=64mm,
+      xtick={-38,-30,0,30,38}, ytick={0,1,1.311}, yticklabels={$0$,$1$,$1.31$},
+      xlabel={فاصله از میانه ارتفاع قلب ($\mathrm{cm}$)}, ylabel={نسبت شار گرما به میانگین}]
+    \addplot[draw=none, fill=c1!12, domain=-30:30, samples=61] {1.3111*cos(deg(pi*x/76))} \closedcycle;
+    \addplot[s1, domain=-30:30, samples=61] {1.3111*cos(deg(pi*x/76))};
+    \addplot[cInkB, line width=0.8pt, densely dashed, domain=30:38, samples=20] {1.3111*cos(deg(pi*x/76))};
+    \addplot[cInkB, line width=0.8pt, densely dashed, domain=-38:-30, samples=20] {1.3111*cos(deg(pi*x/76))};
+    \draw[c1] (axis cs:-30,0) -- (axis cs:-30,0.4257) (axis cs:30,0) -- (axis cs:30,0.4257);
+    \draw[s2] (axis cs:-30,1) -- (axis cs:30,1);
+    \node[note, text=cInk, anchor=south] at (axis cs:0,0.60) {ارتفاع سوخت، $H=60\ \mathrm{cm}$};
+    \draw[dimline] (axis cs:-30,0.56) -- (axis cs:30,0.56);
+    \node[note, text=cInk, anchor=south] at (axis cs:0,0.22) {ارتفاع برون‌یابی‌شده، $H_e=76\ \mathrm{cm}$};
+    \draw[dimline] (axis cs:-38,0.18) -- (axis cs:38,0.18);
+    \node[note, text=cInk, anchor=south west] at (axis cs:21,1.02) {میانگین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

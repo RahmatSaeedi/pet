@@ -1,0 +1,10 @@
+% Chapter 38: three levels of assessment.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lv/.style={blk, minimum width=38mm, minimum height=20mm, text width=36mm}}
+  \node[lv, blkA] (a) at (10,0) {\textbf{سطح ۱}\\از رویداد آغازگر\\تا آسیب سوخت}; \node[lv, blkB] (b) at (5,0) {\textbf{سطح ۲}\\از آسیب سوخت\\تا رهایش}; \node[lv, blkC] (c) at (0,0) {\textbf{سطح ۳}\\از رهایش\\تا پیامد برای مردم};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+  \node[note] at (10,-1.6) {بسامد در سال}; \node[note] at (5,-1.6) {بسامد و مقدار ماده}; \node[note] at (0,-1.6) {بسامد و اندازه پیامد};
+\end{tikzpicture}}
+\end{document}

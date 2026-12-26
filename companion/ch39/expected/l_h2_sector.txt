@@ -1,0 +1,22 @@
+wind-rose frequencies sum ........ 1.0000
+class shares sum ................. 1.0000
+Ar-41 release rate (lesson e) .... 3.8561e+04 Bq/s
+
+annual mean concentration and cloud-gamma kerma, busiest sector
+x m   C annual Bq/m3  uGy/a half space
+----  --------------  ----------------
+100        1.472e-04         3.960e-04
+200        1.718e-02         4.623e-02
+300        3.392e-02         9.129e-02
+500        3.449e-02         9.283e-02
+1000       1.942e-02         5.227e-02
+2000       8.951e-03         2.409e-02
+5000       2.768e-03         7.449e-03
+300 m, class D: centreline / sector mean .. 1.987
+500 m, class D: centreline / sector mean .. 2.007
+1000 m, class D: centreline / sector mean .. 2.054
+busiest sector frequency 0.10; 22.5 degree sector; classes B-F
+
+sector profile at 500 m (annual Bq/m3), sector 1..16
+  1.38e-02 1.72e-02 2.41e-02 3.10e-02 3.45e-02 2.76e-02 2.07e-02 1.72e-02
+  1.72e-02 2.07e-02 3.10e-02 3.45e-02 2.41e-02 1.38e-02 1.03e-02 6.90e-03

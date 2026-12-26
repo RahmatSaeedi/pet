@@ -1,0 +1,79 @@
+# Chapter 62 overlay of the Homayoun register (adds keys only). Group procure62 (tag c throughout):
+# TEACHING values of Chapter 62 (procurement, contracts and vendor integration as arithmetic:
+# critical path and float, random lead times and a common cause, contract risk sharing, bid scoring
+# and total cost of ownership, supplier qualification, lot acceptance sampling, interface counts
+# and spares).
+# Ledger ids A-1220 ... A-1239 (primary block; this file uses A-1220 ... A-1238;
+# A-1239 is unused and no overflow id was taken).
+#
+# PROVENANCE, stated once and plainly: NO value below was read from a document. Every number is an
+# invented classroom number, in a fictional currency unit (cu) with no exchange rate to any real
+# currency. No price, quotation, lead time, vendor name, contract clause, standard or acceptance
+# table was opened or is reproduced; where a real plan or contract term would be needed, the
+# chapter does the arithmetic as a function of a number the READER supplies. Several tables below
+# were CONSTRUCTED so that a ranking is fragile or two methods disagree; each note says so.
+# Nothing below is a design value, an operating limit, a setpoint, a procedure or an adequacy claim.
+#
+# Open items of this chapter (U-610 ... U-619, the whole block; no overflow id used):
+#   U-610  no contract form, standard conditions of contract or procurement regulation was opened;
+#          contract kinds are named only by who carries the cost overrun (lump sum, shared, cost plus)
+#   U-611  no management-system or supplier-qualification standard was opened (the IAEA safety
+#          requirements on management systems are NAMED in the source register and unread here)
+#   U-612  no acceptance-sampling standard or table was opened; the plans are the chapter's own
+#          binomial and hypergeometric arithmetic, and "AQL"-style tables are not reproduced
+#   U-613  the lognormal shape of a lead time and every median and spread are teaching assumptions;
+#          no vendor lead-time record was read
+#   U-614  the probability and size of a common delay (port, sub-supplier, shared raw material) are
+#          invented; Chapter 61's beta = 0.10 for a backup supplier is a different quantity
+#   U-615  the reliability basis (constant failure rate, Poisson demand) is the part of Chapter 66
+#          this chapter needs; Chapter 66 was not written when this chapter was and may state it
+#          differently; no failure-rate record was read
+#   U-616  the book holds discount rates 0.05 (Chapters 24 and 35), 0.07 (Chapter 43) and 0.08 (Chapter 5); this
+#          chapter sweeps a range and chooses none of them as the answer
+#   U-617  no price, quotation or vendor datasheet was read; every money figure is relative
+#   U-618  the package list and the interface network are fictional; the real list belongs to the
+#          design and to Chapters 63 and 64
+#   U-619  contract law, liability and insurance, customs and export control are outside the
+#          chapter and were not studied
+
+procure62:
+  title_fa:
+    "مقدارهای آموزشی فصل ۶۲ (تدارکات، قراردادها و یکپارچه‌سازی فروشندگان)"
+  chain:
+    {value: {tasks: [[spec, 30, []], [tender, 45, [spec]], [eval, 20, [tender]], [award, 25, [eval]], [vdesign, 60, [award]], [vdata_ok, 30, [vdesign]], [manufacture, 120, [vdata_ok]], [fat, 10, [manufacture]], [ship, 30, [fat]], [receive, 7, [ship]], [excavate, 60, []], [foundation, 90, [excavate]], [embeds, 25, [vdata_ok]], [b_design, 50, [award]], [b_make, 150, [b_design]], [b_ship, 40, [b_make]], [b_receive, 7, [b_ship]], [install, 45, [receive, foundation, embeds, b_receive]]], delay_cost_cu_per_day: 0.12, price_cu: 100.0, dur_logsd: 0.25, mc_n: 20000, mc_seed: 621}, unit: "d, cu/d, cu", tag: c, name_fa: "شبکه فعالیت‌های یک بسته تجهیز اصلی (نام، مدت به روز، پیش‌نیازها)، بهای هر روز تأخیر پروژه و بهای بسته", ledger: A-1220, note: "invented; the eighteen activities are black boxes with a duration only; excavate and foundation are the site civil work, embeds the embedded parts that need the vendor's data, and b_* a second package from another vendor that shares the award date; no real package is described"}
+  long_lead:
+    {value: {items: [[item_A, 100.0, 0.10, 6.0, 330.0], [item_B, 40.0, 0.25, 30.0, 310.0], [item_C, 60.0, 0.05, 3.0, 270.0], [item_D, 25.0, 0.30, 40.0, 330.0], [item_E, 80.0, 0.15, 12.0, 210.0]], need_day: 340.0, freeze_day: 90.0, carry_rate_per_year: 0.08}, unit: "cu, -, cu, d, d, 1/a", tag: c, name_fa: "پنج قلم نمونه برای تصمیم سفارش زودهنگام: بها، احتمال تغییر طراحی پس از سفارش، هزینه بازکار یا لغو و زمان تحویل؛ روز نیاز در محل، روز ثبوت طراحی و نرخ هزینه سرمایه", ledger: A-1221, note: "invented; each row is [name, price, q, R, lead time]; the float of an item ordered at day 0 is need_day - lead; ordered at the design freeze it is late by max(0, freeze_day - float); ordering at day 0 instead recovers at most freeze_day days; need_day corrected 2026-12-04 from 420 (at 420 no item was late and the early order saved nothing)"}
+  delivery:
+    {value: {items: [[A, 100.0, 0.20], [B, 130.0, 0.15], [C, 150.0, 0.25], [D, 170.0, 0.20], [E, 190.0, 0.30], [F, 210.0, 0.18]], due_days: 260.0, T_grid: [220.0, 240.0, 260.0, 280.0, 300.0, 330.0]}, unit: "d, -", tag: c, name_fa: "شش قلم یک بسته با میانه زمان تحویل و انحراف معیار لگاریتمی، و موعد مورد نیاز", ledger: A-1222, note: "invented; each row is [name, median lead time, log-sd]; the lognormal shape is a teaching assumption (U-613)"}
+  common_cause:
+    {value: {q_shock: 0.15, shock_days: 45.0, q_grid: [0.0, 0.05, 0.15, 0.30], mc_n: 200000, mc_seed: 62}, unit: "-, d", tag: c, name_fa: "احتمال رخداد مشترک، تأخیر افزوده‌اش به همه قلم‌ها و تنظیمات نمونه‌گیری", ledger: A-1223, note: "invented; one shared event (a port closure, a shared sub-supplier, a shared raw material) that adds the same days to every item"}
+  contract:
+    {value: {C0: 100.0, sigma: 15.0, k_effort: 0.2, rho_risk: 0.01, share_grid: [0.0, 0.25, 0.5, 0.75, 1.0]}, unit: "cu, cu, 1/cu, 1/cu", tag: c, name_fa: "هزینه مورد انتظار بدون کوشش افزوده، پراکندگی هزینه، انحنای هزینه کوشش، ریسک‌گریزی پیمانکار و شبکه سهم مالک", ledger: A-1224, note: "invented; the linear sharing contract with a variance penalty is a teaching model, not a contract form"}
+  responsibility:
+    {value: {requirements: [r01, r02, r03, r04, r05, r06, r07, r08, r09, r10, r11, r12], parties: [owner, vendor, integrator], matrix: [[1,0,0],[0,1,0],[0,1,0],[1,1,0],[0,0,0],[0,1,1],[1,0,0],[0,1,0],[0,0,0],[0,0,1],[1,1,1],[0,1,0]], p_error: 0.10, d_detect: 0.6}, unit: "-", tag: c, name_fa: "ماتریس مسئولیت طراحی (۱۲ الزام در برابر سه طرف)، احتمال خطا در هر الزام و احتمال آشکارسازی هر بازبین", ledger: A-1225, note: "invented; constructed so that two requirements have no owner and three have more than one"}
+  vendor_data:
+    {value: {docs: [[arrangement, 40.0, 60.0, 8.0, 0.30], [found_loads, 50.0, 62.0, 10.0, 0.50], [embed_dwgs, 55.0, 60.0, 6.0, 0.40], [interfaces, 45.0, 90.0, 12.0, 0.10], [process_data, 70.0, 75.0, 15.0, 0.35], [elec_loads, 60.0, 80.0, 9.0, 0.20], [test_plan, 100.0, 160.0, 20.0, 0.05], [manuals, 200.0, 330.0, 25.0, 0.02], [lift_weights, 65.0, 70.0, 5.0, 0.45], [mat_certs, 150.0, 140.0, 15.0, 0.15]]}, unit: "d, cu/d", tag: c, name_fa: "ده سند داده فروشنده با روز وعده‌شده، روز نیاز، انحراف معیار تحویل و بهای هر روز تأخیر در مصرف‌کننده پایین‌دست", ledger: A-1226, note: "invented; each row is [name, promised day, needed-by day, sd of the delivery day, cost per day late]; the last one is constructed to be promised AFTER it is needed"}
+  bids:
+    {value: {names: [P, Q, R, S], price: [100.0, 94.0, 88.0, 103.0], technical: [78.0, 82.0, 66.0, 84.0], delivery_days: [300.0, 330.0, 360.0, 290.0], record: [80.0, 70.0, 60.0, 70.0], weights: [0.40, 0.30, 0.20, 0.10], opex_per_year: [6.0, 5.2, 6.4, 4.6], spares_per_year: [0.8, 0.7, 1.0, 0.5], downtime_h_per_year: [35.0, 25.0, 60.0, 20.0], downtime_cu_per_h: 0.05, life_years: 20, r_base: 0.06, r_grid: [0.0, 0.03, 0.05, 0.06, 0.08, 0.10, 0.12, 0.15]}, unit: "cu, score, d, cu/a, h/a, a, 1/a", tag: c, name_fa: "چهار پیشنهاد با بها، امتیاز فنی، زمان تحویل، سابقه، وزن‌ها، هزینه بهره‌برداری و یدکی سالانه، ساعت از کارافتادگی، عمر و شبکه نرخ تنزیل", ledger: A-1227, note: "invented and CONSTRUCTED so that the ranking by price, by weighted score and by total cost of ownership differ and the weighted ranking is fragile; no real bidder is described"}
+  tco:
+    {value: {payment_milestones: [[0.0, 0.10], [0.5, 0.30], [1.0, 0.50], [1.2, 0.10]], horizon_years: 20, eaf_lives: [15, 20, 30]}, unit: "year, share", tag: c, name_fa: "نقطه‌های پرداخت بها (سال، سهم) و افق و عمرهای مقایسه هزینه سالانه معادل", ledger: A-1228, note: "invented; progress payments are shares of the price at year offsets after award"}
+  makebuy:
+    {value: {F_make: 40.0, v_make: 2.0, F_buy: 5.0, v_buy: 4.5, Q_base: 15.0, Q_median: 12.0, Q_logsd: 0.5, extra_days_make: 60.0, delay_cost_cu_per_day: 0.12}, unit: "cu, cu/unit, units, d", tag: c, name_fa: "هزینه ثابت و متغیر ساخت و خرید، شمار واحدهای مورد نیاز و توزیع آن، و روزهای افزوده به زمان‌بندی در حالت ساخت", ledger: A-1229, note: "invented; the make route needs a workshop set-up (fixed) and is cheaper per unit; the buy route has a small fixed cost"}
+  qualification:
+    {value: {pi_bad: 0.20, s_reject_bad: 0.70, f_reject_good: 0.10, F_failure: 60.0, G_fallback_premium: 8.0, audit_cost: 3.0, pi_grid: [0.02, 0.05, 0.10, 0.20, 0.40]}, unit: "-, cu", tag: c, name_fa: "سهم تأمین‌کننده ناکارآمد، توان ممیزی در ردکردن ناکارآمد، رد نادرست خوب، بهای شکست، حق‌بیمه جایگزین و بهای ممیزی", ledger: A-1230, note: "invented; the audit is a black box with two error rates; no audit method or standard is described"}
+  sampling:
+    {value: {N_lot: 400, plans: [[13, 0], [32, 1], [50, 2], [80, 4]], p1: 0.02, alpha: 0.05, p2: 0.10, beta: 0.10, icc_grid: [0.0, 0.05, 0.20], p_grid: [0.005, 0.01, 0.02, 0.04, 0.06, 0.08, 0.10, 0.15, 0.20], n_zero: [10, 22, 45, 90, 230]}, unit: "count, -", tag: c, name_fa: "اندازه محموله، چند طرح نمونه‌گیری (n، c)، دو نقطه طراحی (ریسک تولیدکننده و مصرف‌کننده)، همبستگی درون‌دسته‌ای و شبکه نرخ عیب", ledger: A-1231, note: "invented; no AQL or LTPD table of any standard is reproduced; p1, alpha, p2, beta are the reader's own choices"}
+  interfaces:
+    {value: {N_grid: [4, 6, 8, 12, 16, 24, 32], density: 0.35, effort_pd_per_interface: 12.0, p_defect_per_interface: 0.03, coordination_pd_per_pair_group: 3.0}, unit: "count, -, person-day", tag: c, name_fa: "شمار بسته‌ها، چگالی رابط‌ها، کار هر رابط، احتمال عیب هر رابط و کار هماهنگی هر جفت گروه", ledger: A-1232, note: "invented; density is the share of package pairs that really exchange something"}
+  icd_network:
+    {value: {nodes: [building, power, cooling, hvac, controls, machine, cell, transport], edges: [[building, power], [building, cooling], [building, hvac], [building, controls], [building, machine], [building, cell], [building, transport], [power, cooling], [power, hvac], [power, controls], [power, machine], [cooling, machine], [cooling, cell], [controls, machine], [controls, cell], [machine, cell], [hvac, cell]], changes_per_package_year: 1.5}, unit: "-, 1/a", tag: c, name_fa: "هشت بسته فرضی و فهرست رابط‌های میان آن‌ها، و بسامد تغییر هر بسته", ledger: A-1233, note: "invented; the node names are generic roles, not products"}
+  spares:
+    {value: {n_units: 12, lam_per_year: 0.12, lead_years: 0.75, horizon_years: 5.0, target: 0.95, target_hi: 0.99, p_batch_per_year: 0.02, batch_size: 3, s_grid: [0, 1, 2, 3, 4, 5, 6]}, unit: "count, 1/a, a", tag: c, name_fa: "شمار واحدهای مشابه، نرخ خرابی هر واحد، زمان تحویل یک یدکی، افق، هدف دسترس‌پذیری و رخداد گروهی", ledger: A-1234, note: "invented; constant failure rate and Poisson demand are the Chapter 66 basis used here (U-615); the batch event fails several units at once"}
+  we_inputs:
+    {value: {delay_manufacture_d: 40.0, delay_vdesign_d: 25.0, extra_bidder: [T, 80.0, 50.0, 400.0, 40.0], dir_alpha_conc: 60.0, mc_n: 20000, mc_seed: 620, lot_N: 250, lot_zero_n: 30, lifetimes_equal_check: 20}, unit: "d, -", tag: c, name_fa: "ورودی‌های مثال‌های حل‌شده: تأخیرهای فرضی، پیشنهاد افزوده، تمرکز وزن‌ها و محموله", ledger: A-1235, note: "invented; the extra bidder is constructed to reverse a ranking under one price-scoring rule"}
+  we_lot_plan:
+    {value: {p1: 0.01, alpha: 0.05, p2: 0.06, beta: 0.10}, unit: "-", tag: c, name_fa: "نقطه‌های طراحی طرح نمونه‌گیری در مثال حل‌شده پنجم (کیفیت قابل‌قبول، ریسک تولیدکننده، کیفیت غیرقابل‌قبول، ریسک مصرف‌کننده)", ledger: A-1236, note: "invented; the reader's own choices for worked example 62-5, deliberately different from the points of A-1231 so that two correct smallest plans can be compared"}
+  opening:
+    {value: {n_items: 10, p_on_time: 0.9, sd_days: 20.0, q_harbour: 0.05, harbour_days: 60.0, earlier_days: 21.0, vary: [0.10, 0.25, 0.50], vary_n: 2000, vary_seed: 6237}, unit: "count, -, d", tag: c, name_fa: "ده سفارش معمای آغاز فصل: سهم سابقه به‌موقع هر فروشنده، پراکندگی زمان رسیدن، احتمال بسته شدن بندر، روزهای افزوده آن و روزهایی که همه را زودتر سفارش می‌دهیم", ledger: A-1237, note: "invented; the on-time share is the observed record of each supplier and already contains the harbour years; arrival scatter is normal about the planned day; the closed harbour adds the same days to every item"}
+  own_reference:
+    {value: {price_cu: 100.0, delivery_days: 300.0}, unit: "cu, d", tag: c, name_fa: "مرجع ثابت امتیاز قیمت و زمان تحویل، از برآورد خود گروه پیش از رسیدن پیشنهادها", ledger: A-1238, note: "invented; a round own estimate, deliberately not the best values of the offers of A-1227; the lesson shows that this choice acts like a weight"}

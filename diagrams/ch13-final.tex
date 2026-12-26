@@ -1,0 +1,17 @@
+% Chapter 13: the same step (72.75 pcm from 10 MW) with three delayed-neutron
+% data sets: three paths, one final power. Data: data/ch13-final.csv, MW.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=400, ymin=9.5, ymax=16.5,
+      xlabel={زمان پس از پله ($\mathrm{s}$)}, ylabel={توان ($\mathrm{MW}$)},
+      xtick={0,100,200,300,400}, ytick={10,12,14,16}]
+    \addplot[s3] table[x=t, y=c, col sep=comma] {data/ch13-final.csv};
+    \addplot[s1] table[x=t, y=a, col sep=comma] {data/ch13-final.csv};
+    \addplot[s2] table[x=t, y=b, col sep=comma] {data/ch13-final.csv};
+    \draw[sLimit] (axis cs:0,15.439) -- (axis cs:400,15.439);
+    \legend{{$\lambda_i$ سه برابر}, {داده‌های \textsf{ANL}}, {$\beta_i$ دو برابر}}
+    \node[note, text=cInk, anchor=south east] at (axis cs:400,15.5) {$10+72.75/13.38=15.44\ \mathrm{MW}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

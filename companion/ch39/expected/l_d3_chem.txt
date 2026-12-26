@@ -1,0 +1,18 @@
+RC1 vented, 300 m, D: split of the two pathways by group
+group         Q (Bq)  cloud gamma Gy  thyroid Gy
+---------  ---------  --------------  ----------
+noble      6.499e+13       1.957e-05   0.000e+00
+halogen    2.661e+10       2.720e-08   1.080e-05
+alkali     6.019e+06       7.264e-12   0.000e+00
+tellurium  1.002e+06       4.181e-13   0.000e+00
+other      1.487e+06       4.907e-13   0.000e+00
+
+Sensitivity to the iodine pool retention DF (thyroid scales as 1/DF)
+DF halogen  thyroid Gy
+----------  ----------
+1            1.080e-03
+10           1.080e-04
+100          1.080e-05
+1000         1.080e-06
+cloud gamma does not move: 1.959e-05 Gy
+chi/Q at 300 m, class D, stack: 1.1322e-05 s/m3

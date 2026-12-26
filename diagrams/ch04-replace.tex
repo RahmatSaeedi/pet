@@ -1,0 +1,19 @@
+% Chapter 4: yearly cost of the large generator (two gallium days a week) against
+% the time between replacements. Data: diagrams/data/ch04-replace.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=66mm, xmin=3, xmax=18.6, ymin=0, ymax=600,
+      xlabel={زمان تعویض (ماه)}, ylabel={هزینه (هزار یورو در سال)},
+      xtick={3,6,9,12,15,18}, ytick={0,100,200,300,400,500,600}]
+    \addplot[s1] table[x=m, y=generator, col sep=comma] {data/ch04-replace.csv};
+    \addplot[s5] table[x=m, y=doses, col sep=comma] {data/ch04-replace.csv};
+    \addplot[sInk] table[x=m, y=total, col sep=comma] {data/ch04-replace.csv};
+    \fill[cInk] (axis cs:13,260.3) circle (2pt);
+    \node[note, anchor=south, text=cInk] at (axis cs:13,272) {کمینه: $13$ ماه};
+    \node[note, anchor=west, text=cInk] at (axis cs:5.2,420) {جمع، با هزینه سری‌ها};
+    \node[note, anchor=north east, text=cInk] at (axis cs:5.6,215) {خرید ژنراتور};
+    \node[note, anchor=south east, text=cInk] at (axis cs:14.2,36) {دوز خریداری‌شده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,27 @@
+WE 48-5: decay tank, residence time and the N-16 reduction
+hold-up time tau (assumed) ....... 60.0 s
+tank volume V = Q tau at 1000 m3/h .. 16.67 m3
+lambda tau ....................... 5.8329
+plug flow  exp(-lambda tau) ...... 2.9295e-03
+  by the Chapter 32 hold time .... 2.9295e-03
+one well-mixed tank 1/(1+lambda tau) .. 1.4635e-01
+8 equal cells in series .......... 1.2514e-02
+mixed / plug ..................... 50.0
+8 cells / plug ................... 4.27
+
+cells in series, same total volume (tau = 60 s):
+cells N   factor        factor / plug
+      1   1.4635e-01        49.96
+      2   6.5194e-02        22.25
+      4   2.7385e-02         9.35
+      8   1.2514e-02         4.27
+     16   6.9203e-03         2.36
+     64   3.7641e-03         1.28
+
+hold-up needed for a reduction by 100 and by 1000:
+reduction   plug tau s   plug V m3   mixed tau s   mixed V m3  8 cells tau s
+     100        47.4       13.16       1018.4        282.9          64.0
+    1000        71.1       19.74      10276.1       2854.5         112.9
+
+steady outlet of 8 integrated cells (Euler) .. 1.2514e-02
+closed form (1+lambda tau/N)^-N .. 1.2514e-02

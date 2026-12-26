@@ -1,0 +1,23 @@
+% Chapter 3: activity of 1 MBq of Cu-64 and of its three decay branches
+% against time (log scale). All four lines are parallel: every branch
+% decays with the total half-life (12.7 h). Data: diagrams/data/
+% ch03-branches.csv (companion/ch03/we3_cu64.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=48, ymin=0.01, ymax=1.2,
+      xlabel={زمان (h)}, ylabel={آهنگ واپاشی (MBq)}, xtick={0,12,24,36,48},
+      log basis y=10]
+    \addplot[sInk] table[x=t, y=total, col sep=comma] {data/ch03-branches.csv};
+    \addplot[s1] table[x=t, y=ec, col sep=comma] {data/ch03-branches.csv};
+    \addplot[s3] table[x=t, y=bm, col sep=comma] {data/ch03-branches.csv};
+    \addplot[s2] table[x=t, y=bp, col sep=comma] {data/ch03-branches.csv};
+    \legend{کل, $\mathrm{EC}$, $\beta^-$, $\beta^+$}
+    \node[note, anchor=south west] at (axis cs:30,0.22) {کل};
+    \node[note, anchor=south west] at (axis cs:2,0.47) {$\mathrm{EC}$};
+    \node[note, anchor=north east] at (axis cs:10,0.24) {$\beta^-$};
+    \node[note, anchor=north east] at (axis cs:10,0.10) {$\beta^+$};
+    \node[note, anchor=south west] at (axis cs:24,0.6) {همه خط‌ها موازی: نیمه‌عمر $12.7\ \mathrm{h}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

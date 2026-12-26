@@ -1,0 +1,26 @@
+Draining a generic pool through a breach (Torricelli, no siphon)
+free surface A ................... 24.0 m2
+depth H .......................... 10.0 m
+opening area a ................... 78.54 cm2
+discharge coefficient Cd ......... 0.62
+initial flow at the floor ........ 68.2 L/s
+equivalent mass flow ............. 68.1 kg/s
+decay-heat boil-off at 1 h (for scale) .. 0.051 kg/s
+
+z m  h0 m  top bare h  bottom bare h  final level m           core
+---  ----  ----------  -------------  -------------  -------------
+0.0  10.0        1.20           1.37            0.0  top uncovered
+1.0   9.0        1.42            nan            1.0  top uncovered
+3.0   7.0         nan            nan            3.0        covered
+5.0   5.0         nan            nan            5.0        covered
+(z = opening height above the pool floor; the level stops at z;
+ core top 1.5 m, core bottom 0.9 m above the floor; nan = never)
+
+Level against time for the opening at the floor (z = 0)
+t h  level m     core
+---  -------  -------
+0.5     5.54  covered
+1.0     2.39  covered
+1.2     1.49   partly
+2.0     0.00     bare
+3.0     0.00     bare

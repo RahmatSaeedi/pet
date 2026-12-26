@@ -1,0 +1,39 @@
+Peak-to-total and total efficiency at the teaching distance
+E keV     eps_p     P/T    eps_t
+------  -------  ------  -------
+511.0   0.00688  0.3005  0.02289
+1173.2  0.00327  0.2518  0.01298
+1332.5  0.00291  0.2508  0.01162
+
+Co-60 cascade 1173.2 -> 1332.5 keV: survival C = 1 - p eps_t
+closeness  C(1173)  C(1332)  loss1173 %  loss1332 %
+---------  -------  -------  ----------  ----------
+1           0.9884   0.9870        1.16        1.30
+2           0.9768   0.9741        2.32        2.59
+4           0.9535   0.9482        4.65        5.18
+8           0.9071   0.8963        9.29       10.37
+
+Sum peak of Co-60 at 2505.7 keV per decay, closeness 1 and 8
+A eps_p1 eps_p2 / A at x1 ........ 9.526e-06
+ratio sum peak / 1332 peak ....... 0.0033
+A eps_p1 eps_p2 / A at x8 ........ 6.097e-04
+ratio sum peak / 1332 peak ....... 0.0261
+
+F-18: 511 keV pair (independent-detection upper bound)
+511 keV photons per decay ........ 1.9346
+eps_t(511) x1 .................... 0.0229
+C(511) = 1 - eps_t ............... 0.9771
+eps_t(511) x8 .................... 0.1831
+C(511) = 1 - eps_t ............... 0.8169
+
+Dead time and random summing, tau = 8 us per pulse
+n true cps  m cps  live frac  dead %  pile-up %
+----------  -----  ---------  ------  ---------
+1000          992     0.9921    0.79       1.59
+5000         4808     0.9615    3.85       7.69
+20000       17241     0.8621   13.79      27.39
+50000       35714     0.7143   28.57      55.07
+
+Hand case n = 20000 cps, real time 1800 s
+n tau ............................ 0.160
+live time ........................ 1551.7 s

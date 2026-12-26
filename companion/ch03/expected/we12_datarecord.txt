@@ -1,0 +1,33 @@
+nuclear-data release ............. ND-2026.1
+retrieved ........................ 2026-11-19
+TENDL-2019 tables of this chapter .. 15
+
+Half-lives where NUBASE2020 differs from ENSDF
+nuclide   ENSDF  NUBASE2020  diff/sigma
+-------  ------  ----------  ----------
+F-18     109.77      109.73        -0.7
+C-11     20.364       20.34        -1.6
+Ga-68     67.71      67.842        +1.6
+Te-131m   33.25       32.48        -2.8
+Tb-161     6.89       6.948        +2.8
+Ga-66      9.49       9.304        -6.0
+
+TENDL-2019 header Q minus AME2020 Q (keV)
+table             offset keV
+----------------  ----------
+O-18(p,n)F-18          -80.8
+Ni-64(p,n)Cu-64         +0.2
+Ni-64(p,2n)Cu-63        +0.0
+Ni-64(p,a)Co-61         +0.0
+Ni-60(p,n)Cu-60         -0.0
+Ni-61(p,n)Cu-61         +0.1
+Ni-62(p,n)Cu-62         -0.0
+Ni-62(p,2n)Cu-61        +0.1
+Y-89(p,n)Zr-89          +0.4
+Y-89(p,2n)Zr-88         +2.8
+Zn-68(p,n)Ga-68         -0.0
+Zn-68(p,2n)Ga-67        -0.0
+Zn-66(p,n)Ga-66         -0.0
+Zn-67(p,n)Ga-67         -0.1
+Zn-67(p,2n)Ga-66        +0.0
+tables with |offset| > 10 keV .... O-18(p,n)F-18

@@ -1,0 +1,10 @@
+% Chapter 70: where the report stands in the life of the campus: before the order.  Stations as in _ch62-waybody.tex.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[way/.style={draw=cInkB, line width=0.6pt, rounded corners=2pt, minimum width=20mm, minimum height=12mm, text width=18mm, align=center, inner sep=1mm, font=\footnotesize, text=cInk}]
+  \node[way, draw=c4, line width=1.8pt, fill=c4!12] (wr) at (16.2,0) {گزارش\\این فصل};
+  \foreach \x/\k/\n/\t in {13.5/c1/wa/{سفارش},10.8/c4/wb/{بازبینی},8.1/c2/wc/{ساخت},5.4/c3/wd/{آزمون},2.7/c1/we/{بهره‌برداری},0/c5/wf/{پایان}}
+    \node[way, fill=\k!16, draw=\k, line width=0.9pt] (\n) at (\x,0) {\t};
+  \foreach \u/\v in {wr/wa, wa/wb, wb/wc, wc/wd, wd/we, we/wf} \draw[flow, draw=cInkB] (\u) -- (\v);
+\end{tikzpicture}}
+\end{document}

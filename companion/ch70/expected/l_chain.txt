@@ -1,0 +1,32 @@
+Chapter 70: the hand chain (teaching values A-1380) and the real path
+box       today     +10 %      pct    -10 %      pct  elast.  +1 % pct
+-----  --------  --------  -------  -------  -------  ------  --------
+flow      2.000     2.200   +10.00    1.800   -10.00    1.00    +1.000
+dp     1000.000  1210.000   +21.00  810.000   -19.00    2.00    +2.010
+fan       4.000     5.324   +33.10    2.916   -27.10    3.00    +3.030
+total    20.000    21.324    +6.62   18.916    -5.42    0.60    +0.606
+need    480.000   511.776    +6.62  453.984    -5.42    0.60    +0.606
+left     20.000   -11.776  -158.88   46.016  +130.08  -14.40   -14.544
+
+real path   today   +10 %     pct
+---------  ------  ------  ------
+eob4       45.554  50.110   +10.0
+beam4      18.903  20.924   +10.7
+gap4        1.117  -0.904  -180.9
+dose5       2.446   2.691   +10.0
+bare5y     15.750  17.325   +10.0
+office5     0.814   0.895   +10.0
+office5b    0.921   1.013   +10.0
+lead5      20.900  21.520    +3.0
+eob10      46.318  50.950   +10.0
+beam10     19.240  21.299   +10.7
+A/A_sat today .................... 0.1125
+elasticity of the beam time ...... 1.062
+elasticity of the gap ............ -18.0
+first order, ten per cent (pct) .. -180
+batch that fills the window, GBq .. 48.08
+  over today ..................... 1.0554
+five per cent less, gap (min) .... 2.12
+arrival 30 min before injection, MBq .. 302.1
+arrival 60 min before ............ 365.2
+lead for 46.3 over 31.4 GBq, cm .. 0.219

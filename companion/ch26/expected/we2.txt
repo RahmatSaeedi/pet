@@ -1,0 +1,18 @@
+WE 26-2: Lu2O3 pellet R 0.4 mm, relative density 0.6, trap spectrum
+theta176       x       G   F_inc       S  loss %  gain vs nat
+--------  ------  ------  ------  ------  ------  -----------
+0.02586   0.1011  0.8915  0.9713  0.8659    13.4         1.00
+0.2       0.5882  0.5637  0.9066  0.5110    48.9         4.56
+0.4       1.1477  0.3984  0.8801  0.3506    64.9         6.26
+0.6       1.7072  0.3059  0.8672  0.2653    73.5         7.11
+0.8       2.2666  0.2466  0.8602  0.2122    78.8         7.58
+0.99      2.7981  0.2075  0.8564  0.1777    82.2         7.86
+S = G F_inc, G = energy-dependent lump (thermal + resonance); 1/(1 + P r)
+with r = 0.186 inside the energy average
+loss = 1 - S; gain = theta S/(0.02586 S_nat): production per unit Lu mass
+relative to the natural pellet (first row)
+
+S of the natural pellet .......... 0.8659
+true gain at 0.60 vs natural ..... 7.11 x
+gain if shielding were ignored ... 23.20 x
+overstatement of the gain by ignoring S (true-gain base) .. 226.4 %

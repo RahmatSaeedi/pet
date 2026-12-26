@@ -1,0 +1,35 @@
+naa.k0_Au.Co-60                                                     1.3171 -
+naa.k0_Au.Mn-56                                                    0.50195 -
+naa.k0_Au.Mo-99                                                 8.3843e-05 -
+naa.k0_Au.Zn-65                                                  0.0062178 -
+naa.Q0.Au-197                                                       15.712 -
+naa.Q0.Co-59                                                        1.9903 -
+naa.Q0.Mn-55                                                         1.003 -
+naa.Q0.Mo-98                                                        51.538 -
+naa.Q0.Zn-64                                                        1.7342 -
+naa.bias_Co_over_Au.in-core.hogdahl                               0.044132 fraction
+naa.bias_Co_over_Au.in-core.hogdahl_rebuilt                       0.033211 fraction
+naa.bias_Co_over_Au.in-core.westcott                           -0.00066322 fraction
+ntd.N30_per_cm3                                                 1.5356e+21 cm-3
+ntd.P31_per_cm3_per_thermal_fluence                              0.0001643 cm-3 per (n cm-2)
+ntd.thermal_fluence.rho_100_ohm_cm.thermal_only                 2.8139e+17 n cm-2
+ntd.epi_factor.graphite_row                                         1.0185 -
+ntd.t_irr_h.rho_100_ohm_cm.graphite_row                             1.2791 h
+ntd.Si31_over_final_P_at_EOB.rho_100_ohm_cm.graphite_row           0.84841 -
+ntd.wait_h.rho_100_ohm_cm.graphite_row.residual_1em3                25.495 h
+ntd.diffusion_length_Si_cm                                           20.71 cm
+ntd.axis_over_surface.diameter_15_cm                                 0.968 -
+ntd.end_over_centre.length_40_cm                                   0.67728 -
+ntd.mean_over_centre.length_40_cm                                  0.88992 -
+ntd.Q0.Si-30                                                          1.11 -
+radiography.image_over_inlet.LD_100                               6.25e-06 -
+radiography.phi_image.LD_100.graphite_row                         3.75e+08 n cm-2 s-1
+radiography.unsharpness_mm.LD_100.gap_2_cm                             0.2 mm
+beam.Bi_filter.thermal_transmission_best.10_cm                     0.99055 -
+beam.Bi_filter.gamma_transmission.1_MeV.10_cm                   0.00088362 -
+alloc.per_position_cycle.NTD_kg.rho_30_ohm_cm.graphite_row          3019.9 kg
+alloc.per_position_cycle.NAA_batches.graphite_row                   137.62 batches
+alloc.trap_share_used_by_isotopes.ch5_demand_basis                0.015278 fraction
+alloc.shadow_price.position_cycle.baseline                            2800 value units
+alloc.break_even_weight.beam_tube_1.baseline                        2370.6 value units
+alloc.break_even_weight.beam_tube_2.baseline                        3019.9 value units

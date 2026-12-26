@@ -1,0 +1,13 @@
+heated length H .................. 0.60 m
+buoyancy at 10 MW, g (rho_in - rho_c) H .. 9.79 Pa
+  Boussinesq: g rho beta (Tc - Tin) H .. 9.79 Pa
+core pressure loss at nominal flow .. 25.63 kPa
+  Ch 20 hand-over dp_core ........ 25.63 kPa
+  ratio buoyancy / loss .......... 3.82e-04
+hydrostatic head of the channel water .. 5.83 kPa
+rise K  table Pa  Boussinesq Pa
+------  --------  -------------
+5           5.44           5.54
+10         11.36          11.35
+20         23.75          23.79
+40         51.47          51.80

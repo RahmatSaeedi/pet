@@ -1,0 +1,14 @@
+Tracer nuclides: half-life, beta+ per decay, t10 and supply class
+t10 = time to 10 % left; class: in-house < 1.5 h <= regional < 24 h
+
+nuclide        T1/2   b+ %   t10 h     class  generator
+-------  ----------  -----  ------  --------  ---------
+Rb-82    1.2575 min  95.40  0.0696  in-house      Sr-82
+O-15       122.24 s  99.90   0.113  in-house          -
+N-13     9.9584 min  99.80   0.551  in-house          -
+C-11     20.364 min  99.77    1.13  in-house          -
+Ga-68     67.71 min  88.91    3.75  regional      Ge-68
+F-18     109.77 min  96.73    6.08  regional          -
+Cu-64     12.7006 h  17.49    42.2  national          -
+Zr-89       78.41 h  22.74     260  national          -
+I-124       4.176 d  22.70     333  national          -

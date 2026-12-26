@@ -1,0 +1,13 @@
+% Chapter 24: fast flux behind a water layer relative to the core edge, removal model
+% with 0.0998 per cm. Data: diagrams/data/ch24-concrete.csv (lessons_j.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=150, ymin=1e-7, ymax=1, xlabel={ضخامت آب (سانتی‌متر)}, ylabel={شار سریع نسبت به لبه قلب}]
+    \addplot[s1] table[x=cm, y=ratio, col sep=comma] {data/ch24-concrete.csv};
+    \draw[densely dashed, draw=cInkB, line width=0.7pt] (axis cs:100,1e-7) -- (axis cs:100,4.64e-5) -- (axis cs:0,4.64e-5);
+    \addplot[only marks, mark=*, mark size=2.4pt, c5] coordinates {(100,4.64e-5)};
+    \node[note, anchor=south west] at (axis cs:101,6e-5) {یک متر آب};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

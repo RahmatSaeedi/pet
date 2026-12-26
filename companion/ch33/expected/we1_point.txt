@@ -1,0 +1,11 @@
+quantity                   value
+----------------------  --------
+fluence rate cm-2 s-1   1.54e+05
+unshielded kerma mGy/h    1.3451
+mu t lead                  3.296
+mu t concrete              4.043
+uncollided uGy/h          0.8731
+B concrete, own mfp        9.734
+dose last layer uGy/h      8.499
+dose lower bound uGy/h     1.684
+dose upper bound uGy/h     20.76

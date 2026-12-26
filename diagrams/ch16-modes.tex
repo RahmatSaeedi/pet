@@ -1,0 +1,17 @@
+% Chapter 16, lesson f-twogroup: the two modes of the fuel of the core row:
+% cos(mu x) with 1/mu = 13.204 cm, cosh(nu x) with 1/nu = 1.512 cm, in the
+% 16.2 cm of fuel (x from its middle), each scaled to 1 at its largest.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=110mm, height=62mm, xmin=-8.1, xmax=8.1, ymin=0, ymax=1.08,
+      xlabel={فاصله از میانه سوخت ($\mathrm{cm}$)}, ylabel={شکل مُد (بیشینه یک)}, xtick={-8,-4,0,4,8}, ytick={0,0.5,1}]
+    \addplot[s1, domain=-8.1:8.1, samples=80] {cos(deg(x/13.204))};
+    \addplot[s2, domain=-8.1:8.1, samples=160] {cosh(x/1.512)/cosh(8.1/1.512)};
+    \node[note, anchor=north, text=cInk] at (axis cs:0,0.97) {مُد بنیادی};
+    \node[note, anchor=south, text=cInk] at (axis cs:0,0.06) {مُد گذرا};
+    \draw[dimline] (axis cs:6.588,0.5) -- (axis cs:8.1,0.5);
+    \node[note, anchor=east, text=cInk] at (axis cs:6.5,0.5) {$1.5\ \mathrm{cm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,44 @@
+# =====================================================================
+#  Chapter 25 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Research note: research/ch25-notes.md.
+#  * atomic_weight: CIAAW standard atomic weights of Yb, Zn and Mn (needed
+#    for the mass of an element target); CIAAW 2021 table values as recalled
+#    by the writer, to be re-read before print (U-243).
+#  * nuclides: Yb-175 half-life and decay mode (ENSDF; value as recalled by
+#    the writer, NOT read from the evaluation in this session: U-243).
+#  * activation_ch25 (NEW top-level key; the Appendix C generator must print
+#    or skip it): thermal (2200 m/s) capture cross sections of the PRODUCTS
+#    and neighbours whose burn-out the chapter needs, and isomer branching.
+#    Every value here is either (b) literature data quoted with its source
+#    or (c) a labelled teaching value; none is an evaluated library value
+#    read in this session, so each carries an open item in `note`.
+# =====================================================================
+
+atomic_weight:
+  Yb:
+    {value: 173.045, unc: 0.010, source: "CIAAW standard atomic weight (2021 table; recalled, verify U-243)"}
+  Zn:
+    {value: 65.38, unc: 0.02, source: "CIAAW standard atomic weight (recalled, verify U-243)"}
+  Mn:
+    {value: 54.938043, unc: 0.000002, source: "CIAAW standard atomic weight (recalled, verify U-243)"}
+
+nuclides:
+  Yb-175:
+    half_life: {value: 4.185, unc: 0.001, unit: d, source: "ENSDF (value recalled by the writer, not re-read; U-243)"}
+    decay:
+      - {mode: B-, br: 100}
+
+activation_ch25:
+  title_fa: "داده‌های سوختن فراورده و شاخه‌بندی ایزومری (فصل ۲۵)"
+  sigma_lu177:
+    {value: 1000.0, unit: b, tag: c, name_fa: "سطح مقطع سوختن حرارتی (۲۲۰۰ متر بر ثانیه) لوتسیم ۱۷۷، تبدیل به لوتسیم ۱۷۸", source: "order of magnitude 1e3 b quoted in the Lu-177 production literature (Belier et al. 2006 measured the isomer, not the ground state, in the same work); NOT an evaluated value", note: "U-240: replace by an evaluated value before any design use; the chapter shows the effect of x0.5 and x2"}
+  sigma_yb174:
+    {value: 63.0, unit: b, tag: c, name_fa: "سطح مقطع گیراندازی حرارتی ایتربیم ۱۷۴ (برای حامل پایدار)", source: "Atlas of Neutron Resonances order of magnitude, recalled by the writer", note: "U-243: not re-read; used only to size the stable-carrier estimate"}
+  sigma_i131:
+    {value: 80.0, unit: b, tag: c, name_fa: "سطح مقطع گیراندازی حرارتی ید ۱۳۱", source: "recalled order of magnitude (about 80 b)", note: "U-244: enters only a check that burn-out of iodine-131 is about 1 percent; not an evaluated value"}
+  te131m_fraction:
+    {value: 0.054, unit: "", tag: b, name_fa: "کسر گیراندازی تلوریم ۱۳۰ که به تراز ایزومر تلوریم ۱۳۱ می‌رود", source: "isomeric ratio 0.054(2) of the 11/2- level at 182.31 keV (search summary of Nucl. Phys. A / PRC measurements, OSTI 21068108; definition of the ratio not re-read)", note: "U-242: whether 0.054 is sigma_m/sigma_total or sigma_m/sigma_g is not settled; the difference (5 percent of a 5 percent share) does not change any conclusion of the chapter"}
+  lu177m_formation_over_total:
+    {value: 0.0032425, unit: "", tag: c, name_fa: "کسر گیراندازی لوتسیم ۱۷۶ که به تراز ایزومر لوتسیم ۱۷۷ می‌رود (مقدار آموزشی واسنجی‌شده)", source: "calibrated so that A(177mLu)/A(177Lu) at the end of a 7 d irradiation in the trap is 2.0e-4 (target depletion and ingrowth included), the value of Chapter 4 (A-067), inside the published band 1e-4 to 2.5e-4 (activity ratio 4000 to 10000) of the EJNMMI Radiopharm. Chem. 2019 review", note: "U-241: calibration, not data. Dash, Pillai and Knapp 2015 (read 2026-12-23), Table 2, lists 2.8 b for Lu-176 to Lu-177m: branch 0.0014, 7 d ratio 0.85e-4; the calibrated branch corresponds to about 6.5 b"}
+  lu175_isomer_population:
+    {value: 0.870, unc: 0.025, unit: "", tag: a, name_fa: "کسر گیراندازی‌های لوتسیم ۱۷۵ که به ایزومر ۳٫۷ ساعته لوتسیم ۱۷۶ می‌رود (و با واپاشی بتا به هافنیم ۱۷۶ می‌رسد، نه به حالت پایه لوتسیم ۱۷۶)", source: "ENSDF dataset 175Lu(n,gamma) E=thermal, M. S. Basunia, evaluated September 2005, Nucl. Data Sheets 107, 791 (2006): 'fractional population to the J=1- isomer was found to be 87.0% 25 (1991Kl02)', in agreement with 88.6% 43 at kT = 25 keV (1991Zh12); NNDC ensnds/176/Lu/ng_E_thermal.pdf, read 2026-12-11", note: "only 1 - 0.870 = 0.130 of Lu-175 captures make the ground state Lu-176 that feeds Lu-177; the first draft of Chapter 25 sent every Lu-175 capture to Lu-176. The same fraction is assumed for epithermal captures (the 25 keV value agrees). The partial cross sections 16.7 b and 6.6 b of Dash et al. 2015 (Table 2, read 2026-12-23) give 0.717 instead. The beta branch of the 3.6 h isomer to Hf-176 is taken as 1 (its small IT branch was not read)"}

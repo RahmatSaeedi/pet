@@ -1,0 +1,55 @@
+True three-component in-core spectrum (teaching):
+phi_th ........................... 3.1000e+13 1/(cm2 s)
+phi_epi .......................... 5.7407e+12 1/(cm2 s)
+phi_f ............................ 2.0000e+13 1/(cm2 s)
+reaction       A_th cm2  A_epi cm2    A_f cm2      r true      r meas
+------------  ---------  ---------  ---------  ----------  ----------
+Au-197 bare   9.865e-23  1.550e-21  0.000e+00  1.1956e-08  1.2196e-08
+Au-197 Cd     0.000e+00  1.550e-21  0.000e+00  8.8981e-09  8.8361e-09
+Co-59 bare    3.718e-23  7.400e-23  0.000e+00  1.5774e-09  1.5640e-09
+Co-59 Cd      0.000e+00  7.400e-23  0.000e+00  4.2481e-10  4.1844e-10
+In-115(n,n')  0.000e+00  0.000e+00  1.878e-25  3.7560e-12  3.7535e-12
+Ni-58(n,p)    0.000e+00  0.000e+00  1.082e-25  2.1640e-12  2.0969e-12
+Al-27(n,a)    0.000e+00  0.000e+00  7.005e-28  1.4010e-14  1.4647e-14
+
+Au bare + Co bare only (2 x 2, phi_th and phi_epi)
+determinant (b^2) ................ -50328.9
+condition number, scaled matrix .. 9.95
+solution from true rates phi_th .. 3.1000e+13
+  phi_epi ........................ 5.7407e+12
+Co rate +3 %: phi_th ............. 3.2457e+13
+  phi_epi ........................ 5.6480e+12
+relative change phi_th ........... 4.70 %
+relative change phi_epi .......... -1.62 %
+Au bare + Au Cd: condition number .. 6.00
+
+Au bare + Au Cd + Ni(n,p), measured rates, exact 3 x 3 (by hand in the lesson)
+component        true     3 foils  3 foils/true
+---------  ----------  ----------  ------------
+phi_th     3.1000e+13  3.4057e+13        1.0986
+phi_epi    5.7407e+12  5.7007e+12        0.9930
+phi_f      2.0000e+13  1.9380e+13        0.9690
+measured / true rate: Au bare, Au Cd .. 1.0200, 0.9930
+
+Weighted least squares, 7 rates, no prior (eq-ch18-wls)
+component        true         WLS  u_rel %  WLS/true
+---------  ----------  ----------  -------  --------
+phi_th     3.1000e+13  3.1007e+13     4.04    1.0002
+phi_epi    5.7407e+12  5.7177e+12     1.94    0.9960
+phi_f      2.0000e+13  2.0053e+13     1.73    1.0026
+
+Under-determined: Au bare + Ni(n,p) only, prior 50 % (eq-ch18-prior)
+component        true       prior   posterior  u_rel %
+---------  ----------  ----------  ----------  -------
+phi_th     3.1000e+13  4.0300e+13  4.6087e+13     36.9
+phi_epi    5.7407e+12  4.0185e+12  4.9226e+12     22.2
+phi_f      2.0000e+13  3.0000e+13  1.9396e+13      3.0
+posterior correlation th-epi ..... -0.977
+Au bare rate rebuilt / measured .. 0.9984
+
+All 7 rates with the same prior
+component   posterior  u_rel %  post/true
+---------  ----------  -------  ---------
+phi_th     3.1060e+13     4.03     1.0019
+phi_epi    5.7116e+12     1.94     0.9949
+phi_f      2.0058e+13     1.73     1.0029

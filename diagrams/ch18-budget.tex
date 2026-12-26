@@ -1,0 +1,23 @@
+% Right: variance shares. Left: combined uncertainty now and after three improvements.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, at={(88mm,0)}, width=80mm, height=66mm, xbar, bar width=4.2mm, xmin=0, xmax=92, ymin=-0.6, ymax=4.6, ymajorgrids=false,
+      axis y line*=right, x dir=reverse, yticklabel pos=right,
+      ytick={0,1,2,3,4}, yticklabels={{شمارش قله}, {زمان‌ها و گاما}, {جرم ورقه}, {کسر جرمی طلا}, {بازده قله}},
+      yticklabel style={text=cInk, font=\footnotesize},
+      xlabel={سهم از واریانس (درصد)}]
+    \addplot[fill=c2!65, draw=c2] coordinates {(0.04,0) (1.5,1) (4.7,2) (18.8,3) (75,4)};
+    \node[note, anchor=east] at (axis cs:1.2,0) {$0.04$}; \node[note, anchor=east] at (axis cs:2.7,1) {$1.5$};
+    \node[note, anchor=east] at (axis cs:6,2) {$5$}; \node[note, anchor=east] at (axis cs:20,3) {$19$};
+    \node[note, anchor=east] at (axis cs:76,4) {$75$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(0,0)}, width=78mm, height=66mm, ybar, bar width=9mm, xmin=-0.6, xmax=3.6, ymin=0, ymax=2.7, x dir=reverse,
+      xtick={0,1,2,3}, xticklabels={{اکنون}, {شمارش\\ ده برابر}, {بقیه\\ بی‌خطا}, {خطای بازده\\ نصف}},
+      xticklabel style={align=center, text=cInk, font=\footnotesize}, ylabel={عدم قطعیت کل (درصد)}]
+    \addplot[fill=c1!50, draw=c1] coordinates {(0,2.31) (1,2.31) (2,2.00) (3,1.53)};
+    \node[note, anchor=south, text=cInk] at (axis cs:0,2.32) {$2.3$}; \node[note, anchor=south, text=cInk] at (axis cs:1,2.32) {$2.3$};
+    \node[note, anchor=south, text=cInk] at (axis cs:2,2.01) {$2.0$}; \node[note, anchor=south, text=cInk] at (axis cs:3,1.54) {$1.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

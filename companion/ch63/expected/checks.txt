@@ -1,0 +1,17 @@
+Chapter 63 checks: first route minus second route
+key         difference       n        se  in se
+----------  ----------  ------  --------  -----
+pz_left       9.40e-03   20000  1.29e-02  +0.73
+pz_other      4.95e-03   20000  1.15e-02  +0.43
+pz_swap      -3.80e-03   20000  1.39e-02  -0.27
+closure5      8.46e-03   20000  9.04e-03  +0.94
+stale_nc     -5.33e-05      20  6.67e-05  -0.80
+stale_cap     1.57e-05      20  1.87e-05  +0.84
+stale_k4     -6.02e-05      20  1.20e-04  -0.50
+baseline      0.00e+00
+graph_mean    6.83e-03  200000  3.90e-03  +1.75
+clash10      -1.98e-07
+tol_grid     -8.52e-06
+tol_normal   -6.54e-04
+merge         7.44e-03
+pairs         0.00e+00

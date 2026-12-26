@@ -1,0 +1,49 @@
+Chapter 62's package through Chapter 62's routine (re-run)
+project length of the procurement package .. 422 d
+
+commissioning network of A-1285 (days from accepted dossiers)
+activities ....................... 40
+systems .......................... 12
+length with both witness holds ... 116 d
+length with no holds ............. 91 d
+cost of the two holds ............ 25 d
+critical activities with holds ... 7
+critical activities without holds .. 13
+
+critical path with holds:
+  wait_DR > test_DR > rev_DR > test_IT > rev_IT > itest > irev
+critical path without holds:
+  pre_EL > test_EL > rev_EL > test_HV > rev_HV > test_RM > rev_RM > test_DR >
+  rev_DR > test_IT > rev_IT > itest > irev
+
+early start of the held tests, with and without the hold
+sys  ES no hold  ES hold  slot day  TF of slot
+---  ----------  -------  --------  ----------
+HV           23       46        46           2
+DR           50       75        75           0
+
+sweep of the HV witness slot, DR slot fixed at its value
+HV slot day  length d
+-----------  --------
+0                 116
+23                116
+30                116
+40                116
+46                116
+50                118
+60                128
+70                138
+
+sweep of the DR witness slot, HV slot fixed at its value
+DR slot day  length d
+-----------  --------
+0                 114
+50                114
+61                114
+70                114
+75                116
+80                121
+90                131
+
+length if every evidence review took 0 days (holds kept) .. 110 d
+length if every evidence review took 0 days (no holds) .. 74 d

@@ -1,0 +1,19 @@
+Dose-calibrator assay of F-18: relative standard uncertainties
+input   type       class  c_rel   c*u %  var share %
+------  ----  ----------  -----  ------  -----------
+repeat     A      random    1.0  0.1342         0.60
+bkg        B      random    1.0  0.1000         0.33
+ref        B  systematic    1.0  1.0000        33.19
+set        B  systematic    1.0  1.2000        47.79
+geo        B  systematic    1.0  0.6000        11.95
+lin        B  systematic    1.0  0.4000         5.31
+time       B  systematic    1.0  0.1579         0.83
+
+sum of squares (c u)^2 ........... 3.0129e-04
+u_c relative ..................... 1.7358 %
+U = 2 u_c ........................ 3.4716 %
+random subtotal .................. 0.1673 %
+systematic subtotal .............. 1.7277 %
+random share of variance ......... 0.93 %
+systematic share of variance ..... 99.07 %
+lambda dt: u(time) relative ...... 0.1579 %

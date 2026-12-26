@@ -1,0 +1,20 @@
+Response K = I/A and reading/true activity R/A for a setting
+(R/A = K_x / K_set; teaching chamber, source at the centre)
+
+nuclide  K pA/MBq  set Tc-99m  set F-18  set Co-57
+-------  --------  ----------  --------  ---------
+F-18      13.0006       5.341     1.000      4.544
+Ga-68     12.3719       5.082     0.952      4.324
+Cu-64      2.4258       0.997     0.187      0.848
+Zr-89     14.3333       5.888     1.103      5.010
+Tc-99m     2.4343       1.000     0.187      0.851
+Lu-177     0.5034       0.207     0.039      0.176
+Mo-99      1.7546       0.721     0.135      0.613
+Co-57      2.8610       1.175     0.220      1.000
+Cs-137     7.2973       2.998     0.561      2.551
+Sr-85      6.4877       2.665     0.499      2.268
+
+setting factor 1/K, Tc-99m ....... 0.4108 MBq/pA
+setting factor 1/K, F-18 ......... 0.0769 MBq/pA
+F-18 370 MBq, current ............ 4810.2 pA
+  shown with the Tc-99m setting .. 1976.1 MBq

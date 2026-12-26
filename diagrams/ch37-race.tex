@@ -1,0 +1,13 @@
+% Chapter 37: the heat balance as source, heat capacity and way out.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \node[blkWarn, minimum width=30mm, minimum height=16mm] (s) at (9.4,0) {چشمه گرما\\$P_\mathrm{in}$};
+  \node[blk, minimum width=34mm, minimum height=16mm] (c) at (4.7,0) {گرمای انباشته\\$C\,\Delta T$};
+  \node[blkA, minimum width=30mm, minimum height=16mm] (o) at (0,0) {راه خروج\\$P_\mathrm{out}$};
+  \draw[flow, draw=c5] (s) -- (c); \draw[flow, draw=c1] (c) -- (o);
+  \node[note, below=3mm of s] {شکافت یا\\گرمای واپاشی};
+  \node[note, below=3mm of c] {ظرفیت گرمایی $C$:\\صفحه‌ها یا آب استخر};
+  \node[note, below=3mm of o] {آب روان، گردش طبیعی\\یا هوا};
+\end{tikzpicture}}
+\end{document}

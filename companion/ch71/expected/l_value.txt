@@ -1,0 +1,52 @@
+margin per FDG exam (Chapter 43) .. 400
+therapy doses a year (Chapter 5 count) .. 297
+
+what the non-PET missions must bring per year for C to cost no more than B
+rate  share   Mcu/a  exams  x catch  x netw  per therapy
+----  -----  ------  -----  -------  ------  -----------
+ch68   0.00  31.152  77881     18.1     7.5       104890
+ch68   0.05  29.595  73987     17.2     7.1        99645
+ch43   0.00  35.502  88756     20.6     8.5       119537
+ch43   0.05  33.727  84318     19.6     8.1       113560
+ch5    0.00  37.804  94509     21.9     9.1       127285
+ch5    0.05  35.913  89784     20.8     8.6       120921
+
+requirement at rate ch5, share 0 .. 37.8036 Mcu/a
+catchment FDG margin at Chapter 43's figure .. 1.724 Mcu/a
+network (year 10) FDG margin ..... 4.165 Mcu/a
+requirement over the catchment FDG margin .. 21.9
+requirement over the network FDG margin .. 9.1
+per therapy dose if therapy alone paid .. 127285 cu
+that over the FDG margin per exam .. 318
+
+network FDG margin over the requirement .. 0.1102
+catchment FDG margin over the requirement .. 0.0456
+requirement at rate ch5, class 5 capex low corner .. 26.902 Mcu/a
+requirement at rate ch5, class 5 capex high corner .. 59.607 Mcu/a
+break-even probability p* = 1/m when the mission value is m x the need
+m        p*
+----  -----
+1.25  0.800
+1.50  0.667
+2.00  0.500
+3.00  0.333
+5.00  0.200
+
+requirement at rate ch68, share 0 .. 31.1523 Mcu/a
+the same at rate ch43 ............ 35.5024 Mcu/a
+high over low (rate alone) ....... 1.214
+
+decommissioning payment, ch68 rate, Mcu/a .. 0.4305
+share of the increment at that rate .. 0.0138
+
+Ch 62 delivery chain, planned length, d .. 422.0
+Ch 62 mean length, random durations, d .. 452.907
+Ch 66 headcount to keep one post present .. 3
+Ch 66 headcount for three present .. 6
+Ch 66 planned outage, d/a ........ 54.243
+Ch 66 FDG available, one crew .... 0.95268
+Ch 66 reactor product avail., one crew .. 0.93012
+Ch 68 container volume at shutdown, m3 .. 63.60
+Ch 68 mass at shutdown, t ........ 86.42
+Ch 68 years to gamma class C ..... 87.84
+Ch 43 maximum transit, min ....... 109.77

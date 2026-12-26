@@ -1,0 +1,12 @@
+n = ACH / 3600 ................... 0.003333 1/s
+time constant tau = 1/n .......... 300.0 s
+equilibrium concentration S/(V n) .. 12500.00 Bq/m3
+time to half of equilibrium ...... 207.94 s
+time to 99 % of equilibrium ...... 1381.55 s
+ACH for 99 % in 60 s ............. 276.31 1/h
+C(   60 s)/C_eq = 0.18127
+C(  150 s)/C_eq = 0.39347
+C(  300 s)/C_eq = 0.63212
+C(  600 s)/C_eq = 0.86466
+after source stops: time for C/C0 = 1e-3 .. 2072.33 s
+with mixing factor 0.5 the equilibrium concentration .. 25000.00 Bq/m3

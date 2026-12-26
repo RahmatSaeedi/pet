@@ -1,0 +1,24 @@
+% Chapter 20: sudden narrowing above the plates: the stream keeps narrowing after the edge (vena contracta) and widens again with eddies.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{pl/.style={fill=cInkB!35, draw=cInkB, line width=0.4pt}}
+  \fill[c1!10] (-2.6,2.4) rectangle (2.6,4.6);
+  \fill[c1!10] (-1.5,-2.4) rectangle (1.5,2.4);
+  \path[pl] (-2.6,-2.4) rectangle (-1.5,2.4); \path[pl] (1.5,-2.4) rectangle (2.6,2.4);
+  \fill[c1!38] (-2.2,4.6) .. controls (-2.1,3.0) and (-1.5,2.6) .. (-1.3,2.2) .. controls (-1.05,1.6) and (-1.05,1.3) .. (-1.05,1.1)
+     .. controls (-1.05,0.4) and (-1.45,-0.2) .. (-1.5,-0.9) -- (-1.5,-2.4) -- (1.5,-2.4) -- (1.5,-0.9)
+     .. controls (1.45,-0.2) and (1.05,0.4) .. (1.05,1.1) .. controls (1.05,1.3) and (1.05,1.6) .. (1.3,2.2)
+     .. controls (1.5,2.6) and (2.1,3.0) .. (2.2,4.6) -- cycle;
+  \foreach \x/\d in {-1.28/1, 1.28/-1} \draw[-{Stealth[length=1.5mm]}, draw=c5, line width=0.9pt] (\x,1.45) arc[start angle=90, end angle=90+280*\d, radius=0.17];
+  \foreach \x/\d in {-1.32/1, 1.32/-1} \draw[-{Stealth[length=1.5mm]}, draw=c5, line width=0.9pt] (\x,0.65) arc[start angle=90, end angle=90+280*\d, radius=0.13];
+  \foreach \x in {-0.9,0,0.9} \draw[flow, draw=c1] (\x*1.6,4.3) -- (\x*1.35,3.3);
+  \draw[flow, draw=c1, line width=1.5pt] (0,2.4) -- (0,0.2);
+  \draw[flow, draw=c1] (0,-1.0) -- (0,-2.1);
+  \draw[dimline, draw=c4] (-1.05,1.1) -- (1.05,1.1);
+  \draw[flowinfo] (3.4,1.1) -- (1.1,1.1); \node[anchor=west, text=cInk, align=right] at (3.45,1.1) {باریک‌ترین مقطع جریان: $C_cA_2$};
+  \draw[flowinfo] (3.4,-0.4) -- (1.45,0.45); \node[anchor=west, text=cInk] at (3.45,-0.4) {این‌جا انرژی به گردابه‌ها می‌رود};
+  \node[anchor=west, text=cInk] at (3.45,3.6) {جعبه: سطح مقطع $A_1$};
+  \node[anchor=west, text=cInk] at (3.45,-1.9) {کانال: سطح مقطع $A_2$، سرعت $v_2$};
+\end{tikzpicture}}
+\end{document}

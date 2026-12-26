@@ -1,0 +1,26 @@
+% Chapter 7: thermal one-group albedo of reflector slabs against physical
+% thickness (vacuum behind). WE 7-9. Data: diagrams/data/ch07-albedo.csv
+% (companion/ch07/we9_albedo.py). The curves start at 1 cm: at zero
+% thickness the diffusion formula with the 0.7104 distance still gives 0.03,
+% not 0.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, restrict x to domain=1:120, xmin=0, xmax=120, ymin=0, ymax=1.08,
+      xtick={0,20,...,120}, ytick={0,0.2,0.4,0.6,0.8,1.0},
+      xlabel={ضخامت بازتابنده (cm)}, ylabel={آلبدو $J_-/J_+$}]
+    \addplot[s1] table[x=t, y=h2o, col sep=comma] {data/ch07-albedo.csv};
+    \addplot[s2] table[x=t, y=c17, col sep=comma] {data/ch07-albedo.csv};
+    \addplot[s3] table[x=t, y=be, col sep=comma] {data/ch07-albedo.csv};
+    \addplot[s4] table[x=t, y=d2o, col sep=comma] {data/ch07-albedo.csv};
+    \node[note, anchor=north] at (axis cs:100,0.79) {آب سبک};
+    \node[note, anchor=north west] at (axis cs:22,0.62) {بریلیم};
+    \draw[-{Stealth[length=1.4mm]}, draw=cInkB, line width=0.4pt] (axis cs:23,0.62) -- (axis cs:15.5,0.85);
+    \node[note, anchor=north] at (axis cs:60,0.70) {گرافیت بازتابنده};
+    \draw[-{Stealth[length=1.4mm]}, draw=cInkB, line width=0.4pt] (axis cs:60,0.70) -- (axis cs:60,0.925);
+    \node[note, anchor=south] at (axis cs:95,0.99) {آب سنگین};
+    \draw[-{Stealth[length=1.4mm]}, draw=cInkB, line width=0.4pt] (axis cs:95,0.99) -- (axis cs:92,0.957);
+    \legend{آب سبک, گرافیت بازتابنده, بریلیم, آب سنگین}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

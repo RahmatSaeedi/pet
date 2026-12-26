@@ -1,0 +1,111 @@
+# =====================================================================
+#  Chapter 31 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). No ledger ids in reader text; ids live in HTML comments.
+#  * nuclide Si-31: half-life, decay mode and gamma line of ENSDF as served
+#    by the IAEA LiveChart API (fields ground_states and decay_rads; J. Chen
+#    and B. Singh, cut-off 24-Jun-2022), retrieved 2026-12-02. Zn-65 is
+#    already in data/nuclear-data.yml (same values re-read 2026-12-02).
+#  * abundance Si-30: ENSDF/IUPAC value served by LiveChart (3.0735 +- 0.0021 %),
+#    cut-off 31-May-2024, retrieved 2026-12-02. CIAAW 2024 gives the interval
+#    0.03037 to 0.03110 for normal terrestrial silicon (ciaaw.org/silicon.htm,
+#    retrieved 2026-12-02); the interval is the natural spread that limits the
+#    precision of a doping calculation.
+#  * density_Si: NIST ESTAR/PSTAR composition table for silicon (2.33 g/cm3),
+#    retrieved 2026-12-02.
+# =====================================================================
+
+nuclides:
+  Si-31:
+    half_life: {value: 157.24, unc: 0.20, unit: min, source: "ENSDF via LiveChart (Chen and Singh, cut-off 24-Jun-2022), retrieved 2026-12-02"}
+    decay:
+      - {mode: B-, br: 100}
+    gammas:
+      - {E_keV: 1266.1, I_pct: 0.0554, I_unc: 0.0007}
+    beta_minus: {endpoint_keV: 1491.5}
+
+abundance:
+  Si-30: {value: 3.0735, unc: 0.0021, source: "ENSDF/IUPAC via LiveChart (cut-off 31-May-2024), retrieved 2026-12-02; CIAAW 2024 interval 3.037 to 3.110 percent"}
+
+density:
+  Si: {value: 2.33, unit: "g/cm3", source: "NIST ESTAR/PSTAR material table, silicon (Z = 14), retrieved 2026-12-02"}
+
+# NEW top-level key (the Appendix C generator must print or skip it): bismuth,
+# the gamma-ray filter of a thermal beam tube. mu/rho and density from NIST
+# XrayMassCoef (table 1 and element table Z = 83), neutron cross sections
+# (coherent + incoherent scattering and absorption at 2200 m/s) from the NIST
+# NCNR neutron scattering table (Sears 1992 values), all retrieved 2026-12-02.
+beam_materials:
+  Bi:
+    density_g_cm3: {value: 9.747, source: "NIST XrayMassCoef table 1 (physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html), retrieved 2026-12-02"}
+    sigma_a_b: {value: 0.0338, source: "NIST NCNR n-lengths table (Sears 1992), retrieved 2026-12-02"}
+    sigma_s_b: {value: 9.156, source: "NIST NCNR n-lengths table (Sears 1992), coherent 9.148 + incoherent 0.0084, retrieved 2026-12-02"}
+    mu_rho_cm2_g: {energies_MeV: [1.0, 1.5, 2.0], values: [0.07214, 0.05285, 0.04659], source: "NIST XrayMassCoef element table Z = 83, retrieved 2026-12-02"}
+
+# Added 2026-12-23 (readability rewrite of Chapter 31), all read that day.
+# Fission-spectrum averaged cross sections of two threshold reactions:
+# IRDFF-II (Trkov et al., Nucl. Data Sheets 163 (2020) 1-108, arXiv:1909.03336)
+# Table 20, thermal-neutron induced U-235 fission neutron field, MEASURED value
+# with its relative uncertainty, and E50 (half of the reaction rate below it).
+# Abundances: CIAAW iron and nickel pages.
+threshold_reactions:
+  source: "IRDFF-II (Trkov et al. 2020), Table 20, U-235(nth,f) neutron field, measured values, retrieved 2026-12-23; abundances CIAAW, retrieved 2026-12-23"
+  Fe-56(n,p)Mn-56: {sigma_mb: 1.079, unc_pct: 1.54, E50_MeV: 7.362, target: Fe-56, element: Fe, abundance_pct: 91.754, analyte: Mn-55}
+  Ni-60(n,p)Co-60: {sigma_mb: 2.180, unc_pct: 4.77, E50_MeV: 6.811, target: Ni-60, element: Ni, abundance_pct: 26.2231, analyte: Co-59}
+
+# k0 and Q0 of the k0 Nuclear Data Sub-Committee data base, file
+# k0_database_2019_04_04.xls (kayzero.com, linked from k0naa.org). MEASURED
+# values: an independent check of the k0 this chapter builds from other data.
+# Si-30: the chapter uses the MEASURED Q0 1.11 of this file with the Atlas sigma0
+# 0.107 b. The sigma0 0.09 b of the file is not a separate measurement: it follows
+# from its k0 1.45e-7 with an old photon probability (0.07 percent); with the
+# present 0.0554 percent the same k0 gives 0.114 b. The Atlas Q0 0.63/0.107 = 5.89
+# (kept in data/nuclear.d/ch06.yml as what the Atlas prints) needs a
+# further strong resonance; n_TOF does not see the 2.35 keV one of JENDL-5 (si30_resonances below).
+k0_library:
+  source: "k0 Nuclear Data Sub-Committee, k0_database_2019_04_04.xls, retrieved 2026-12-23"
+  Co-60: {E_keV: 1332.5, k0: 1.32, unc_pct: 0.5, Q0: 1.993}
+  Mn-56: {E_keV: 846.8, k0: 0.496, unc_pct: 0.6, Q0: 1.053}
+  Mo-99: {E_keV: 739.5, k0: 8.46e-5, unc_pct: 0.7, Q0: 53.1}
+  Zn-65: {E_keV: 1115.5, k0: 5.72e-3, unc_pct: 0.4, Q0: 1.908}
+  Au-198: {E_keV: 411.8, k0: 1.0, unc_pct: 0.0, Q0: 15.7}
+  Si-30_capture: {sigma0_b: 0.09, Q0: 1.11, k0: 1.45e-7}
+
+# Resonance kernels g Gn Gg / G of Si-30 + n below 20 keV, read 2026-12-24 in
+# M. Spelta, PhD thesis, University of Trieste (2024/2025), Table 6.1 (n_TOF at
+# CERN; its text: the strong resonance near 2.35 keV of JENDL-5 "has not been
+# observed in this work, confirming the most recent ENDF/B-VIII.1 and JEFF-4").
+si30_resonances:
+  source: "Spelta, PhD thesis, University of Trieste (2025), Table 6.1, retrieved 2026-12-24"
+  E_keV: [4.9815, 15.1444]
+  kernel_eV: {n_TOF: [0.261, 0.141], "ENDF/B-VIII.1": [0.193, 0.094], "Boldeman 1975": [0.60, 0.17]}
+
+# Thermal capture of Zn-64, measured by activation at the Kyoto University
+# Research Reactor: Nakamura et al., J. Nucl. Sci. Technol. 61 (2024) 1415,
+# doi 10.1080/00223131.2024.2346347, abstract read 2026-12-24.
+zn64_capture_2024:
+  source: "Nakamura et al. (2024), abstract, retrieved 2026-12-24"
+  sigma0_b: 0.719
+  unc_b: 0.011
+
+# Threshold energy for displacing a silicon atom: density functional theory,
+# Holmstrom, Krasheninnikov and Nordlund (2009), doi 10.1557/PROC-1181-DD05-02,
+# abstract read 2026-12-23: minimum 13 eV, average over directions 36 eV.
+silicon_displacement:
+  source: "Holmstrom, Krasheninnikov, Nordlund, MRS Proc. 1181 (2009) 1181-DD05-02, abstract, retrieved 2026-12-23"
+  Ed_min_eV: 13.0
+  Ed_mean_eV: 36.0
+
+# NIST XrayMassCoef at 100 keV (cm2/g), read 2026-12-23; the 0.5 MeV row of the
+# book is in photon_attenuation (Chapter 2).
+photon_100keV:
+  source: "NIST XrayMassCoef (Hubbell and Seltzer), 0.1 MeV, retrieved 2026-12-23"
+  mu_rho_cm2_g: {water: 0.1707, Al: 0.1704, Fe: 0.3717, Cd: 1.524, Lu: 4.033, Pb: 5.549}
+
+# IAEA-TECDOC-1681 (2012), Tables 1 and 2: constant K of fluence x resistivity for
+# the 2200 m/s flux, and the spread of electron mobility in silicon at 300 K.
+ntd_reference:
+  source: "IAEA-TECDOC-1681 (2012), Tables 1, 2 and 3, retrieved 2026-12-23"
+  K_2200: 2.780e+19
+  K_maxwellian: 3.114e+19
+  K_in_use: [2.09e+19, 4.86e+19]
+  mobility_range_cm2_Vs: [1220.0, 1500.0]

@@ -1,0 +1,7 @@
+end-of-discharge voltage ......... 42.0 V
+  step current  119.05 A for  0.0028 h  ->  section capacity    1.29 Ah
+  step current   47.62 A for  1.0000 h  ->  section capacity   70.30 Ah
+  step current   11.90 A for  3.0000 h  ->  section capacity   91.27 Ah
+largest section .................. 91.27 Ah
+design capacity (x 1.25 x 1.10) .. 125.50 Ah
+sum of I x t (no Peukert) ........ 83.66 Ah

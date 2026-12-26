@@ -1,0 +1,9 @@
+% Chapter 63: summary: faults left after each remedy.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=66mm, xbar, bar width=5mm, xmin=0, xmax=8, ymin=-0.6, ymax=4.6, ymajorgrids=false, xmajorgrids=true, ytick={0,1,2,3,4}, yticklabels={افزودن یک بررسی دوبه‌دو,چهار تک‌به‌تک و یک دوبه‌دو,افزودن بازبین ششم,آموزش هر پنج نفر,بدون هیچ کاری}, xlabel={نقص‌های مانده از $100$}]
+    \addplot[draw=c1, fill=c1!30, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, anchor=west}, point meta=explicit symbolic] coordinates {(3.19,0)[$3.2$] (4.70,1)[$4.7$] (5.68,2)[$5.7$] (6.12,3)[$6.1$] (6.83,4)[$6.8$]};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

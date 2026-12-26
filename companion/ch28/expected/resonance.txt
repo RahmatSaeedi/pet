@@ -1,0 +1,24 @@
+Resonance: turns, pushes, time, path, tolerance, bunches
+turns to 18 MeV, 2 crossings of 40 kV .. 225
+gap crossings (pushes) ........... 450
+revolution time, H-minus ......... 54.72 ns
+time to 18 MeV ................... 12.31 us
+path length, sum of 2 pi r at mid-turn energy .. 478 m
+estimate 225 x 2 pi x (2/3) x 0.50 m .. 471 m
+turn separation at 18 MeV ........ 1.09 mm
+frequency tolerance 1/(4 h N) .... 2.78e-04
+field tolerance at 1.2 T ......... 0.33 mT
+charge per bunch, 50 uA .......... 6.840e-13 C
+ions per bunch ................... 4.269e+06
+ions in the machine (I x time / e) .. 3.842e+09
+magnetic force, 18 MeV proton in 1.2 T .. 1.113e-11 N
+weight of a proton ............... 1.640e-26 N
+ratio ............................ 6.79e+14
+power check: 450 x 50 uA x 40 kV .. 900 W
+crossing at a phase of 30 deg: turns .. 259.8
+  frequency tolerance 1/(4 h N) .. 2.41e-04
+electric field seen by the ion, gamma v B, 18 MeV .. 72.1 MV/m
+RF cycles inside the 45 deg dee .. 0.50
+RF cycles on the way round to it .. 3.50
+uniform field, gain x cos(phase): highest energy .. 2.45 MeV
+uniform field: energy after 450 crossings .. 0.00 MeV

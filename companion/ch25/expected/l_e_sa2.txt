@@ -1,0 +1,36 @@
+Direct route in the trap: lutetium LEFT at the end of T days
+target     T d  Lu left  N177/N0    x177  GBq/mg  /SA_free  per mg fresh
+-------  -----  -------  -------  ------  ------  --------  ------------
+natural   7.00   0.9933   0.0052  0.0053    21.9    0.0053          21.8
+60 %      3.00   0.9855   0.0716  0.0726   300.7    0.0732         297.4
+60 %      7.00   0.9377   0.1199  0.1279   529.4    0.1288         498.3
+60 %     12.48   0.8511   0.1371  0.1611   666.9    0.1623         569.8
+60 %     14.00   0.8262   0.1362  0.1649   682.7    0.1661         566.2
+60 %     17.20   0.7750   0.1300  0.1678   694.7    0.1690         540.3
+60 %     21.00   0.7183   0.1182  0.1645   681.3    0.1658         491.0
+60 %     28.00   0.6295   0.0926  0.1471   609.7    0.1484         384.9
+99 %      7.00   0.8999   0.1978  0.2198   907.3    0.2208         822.0
+100 %     7.00   0.8989   0.1998  0.2223   917.4    0.2232         830.3
+100 %    12.48   0.7568   0.2284  0.3018  1245.1    0.3030         949.1
+100 %    21.00   0.5390   0.1967  0.3649  1505.0    0.3662         817.4
+100 %    40.00   0.2224   0.0916  0.4118  1697.9    0.4132         380.7
+Lu left = (Lu-175 + Lu-176 + Lu-177 + Lu-177m) / atoms at the start;
+x177 and GBq/mg are for the lutetium that is LEFT;
+per mg fresh = per mg of the lutetium of the unirradiated target
+
+day of the largest ACTIVITY ...... 12.48 d
+day of the largest SPECIFIC activity, 60 % .. 17.18 d
+   its value ..................... 694.7 GBq/mg
+   its atom fraction ............. 0.1678
+day of the largest specific activity, 100 % .. 53.4 d
+   its atom fraction (with the isomer in the count) .. 0.4175
+two-step limit x -> p/(p+a-b), pure Lu-176 .. 0.4341
+rho = b/a ........................ 0.4349
+
+100 atoms of the 60 % target, after 7 d
+Lu-175 ........................... 39.81
+Lu-176 ........................... 41.91
+Lu-177 ........................... 11.99
+Lu-177m .......................... 0.06
+Lu-177 decayed to Hf-177 ......... 5.36
+Lu-177 burnt, now Hf-178 ......... 0.71

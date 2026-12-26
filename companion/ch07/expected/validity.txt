@@ -1,0 +1,22 @@
+lambda_tr = 3D, H2O .............. 0.48 cm
+lambda_tr = 3D, Al ............... 9.86 cm
+lambda_tr = 3D, C 1.7 ............ 2.37 cm
+
+Feature size in transport mean free paths
+feature        size cm  in H2O  in Al  in C 1.7
+-------------  -------  ------  -----  --------
+plate            0.127    0.26  0.013     0.054
+clad             0.038    0.08  0.004     0.016
+channel          0.223    0.46  0.023     0.094
+side plate       0.475    0.99  0.048     0.200
+active height   60.000  125.00  6.083    25.298
+pitch (77 mm)    7.700   16.04  0.781     3.247
+core radius     22.720   47.33  2.303     9.579
+
+The same in the core mixture (cell constants, two groups)
+lambda_tr = 3D, fast and thermal .. 4.34, 0.92 cm
+feature        fast  thermal
+-------------  ----  -------
+active height  13.8     65.2
+pitch (77 mm)   1.8      8.4
+core radius     5.2     24.7

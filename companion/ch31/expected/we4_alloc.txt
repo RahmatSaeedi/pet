@@ -1,0 +1,24 @@
+WE 31-4: allocation of 7 free positions
+NTD positions needed ............. 5.1279
+NAA positions needed ............. 0.3751
+tubes  NTD pos  NAA pos    value
+-----  -------  -------  -------
+0       5.1279   0.3751  17550.7
+1       5.1279   0.3751  20350.7
+2       4.6249   0.3751  21631.6
+best number of tubes ............. 2
+LP relaxation optimum ............ 21742.3
+LP shadow price of a position .... 2800.0
+relaxation gap (base: LP optimum) .. 0.00509
+
+beam weight  best tubes    value
+-----------  ----------  -------
+500.0                 1  18050.7
+1000.0                1  18550.7
+2000.0                2  20031.6
+3000.0                2  22031.6
+4000.0                2  24031.6
+value lost by silicon and analysis with 0 tubes .. 0.0
+value lost by silicon and analysis with 1 tubes .. 0.0
+value lost by silicon and analysis with 2 tubes .. 1519.0
+beam weight is a policy input

@@ -1,0 +1,27 @@
+% Chapter 11: neutron flow between the two energy groups (right panel) and
+% importance flow (left panel). In the forward problem neutrons go down in
+% energy by removal Sigma_12 and fission returns them to the fast group
+% (chi_1 = 1). In the adjoint problem every arrow is reversed: the thermal
+% importance feeds the fast importance through Sigma_12, and the fission
+% importance of both groups is the fast-group importance via nu Sigma_f,g.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{g/.style={minimum width=30mm, minimum height=10mm, align=center}}
+  % ---------------- forward (right) ----------------
+  \node[font=\small\bfseries] at (9,2.6) {معادله شار};
+  \node[blkA, g] (F1) at (9,1.3) {گروه سریع $\phi_1$};
+  \node[blkB, g] (F2) at (9,-1.3) {گروه حرارتی $\phi_2$};
+  \draw[flow] ([xshift=-6mm]F1.south) -- node[note, left, align=right] {کندشدن\\ $\Sigma_{12}\,\phi_1$} ([xshift=-6mm]F2.north);
+  \draw[flow] ([xshift=6mm]F2.north) -- node[note, right, align=left] {شکافت\\ $\nu\Sigma_{f2}\,\phi_2$} ([xshift=6mm]F1.south);
+  \draw[flow] (F1.east) to[out=0, in=0, looseness=3] node[note, right] {$\nu\Sigma_{f1}\,\phi_1$} ([yshift=3mm]F1.east);
+  % ---------------- adjoint (left) ----------------
+  \node[font=\small\bfseries] at (1.5,2.6) {معادله اهمیت};
+  \node[blkA, g] (A1) at (1.5,1.3) {اهمیت سریع $\phi_1^\dagger$};
+  \node[blkB, g] (A2) at (1.5,-1.3) {اهمیت حرارتی $\phi_2^\dagger$};
+  \draw[flow] ([xshift=-6mm]A2.north) -- node[note, left] {$\Sigma_{12}\,\phi_2^\dagger$} ([xshift=-6mm]A1.south);
+  \draw[flow] ([xshift=6mm]A1.south) -- node[note, right, align=left] {$\nu\Sigma_{f2}\,\phi_1^\dagger$} ([xshift=6mm]A2.north);
+  \draw[flow] (A1.west) to[out=180, in=180, looseness=3] node[note, left] {$\nu\Sigma_{f1}\phi_1^\dagger$} ([yshift=3mm]A1.west);
+  \draw[cRule, line width=0.5pt] (5.25,2.9) -- (5.25,-2.1);
+\end{tikzpicture}}
+\end{document}

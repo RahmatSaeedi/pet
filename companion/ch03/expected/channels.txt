@@ -1,0 +1,33 @@
+Reaction channels on campus examples
+(dZ, dN): change from target to product; exit barrier: CM
+Coulomb barrier of the charged ejectile, r0 = 1.2 fm
+
+type             reaction  dZ,dN    Q MeV    T_th  exit V_C  product side
+------  -----------------  -----  -------  ------  --------  ------------
+(n,g)     Cu-63(n,g)Cu-64  +0,+1   +7.916   0.000      0.00          both
+(n,g)     Mo-98(n,g)Mo-99  +0,+1   +5.925   0.000      0.00         beta-
+(n,g)   Lu-176(n,g)Lu-177  +0,+1   +7.073   0.000      0.00         beta-
+(n,g)   Yb-176(n,g)Yb-177  +0,+1   +5.566   0.000      0.00         beta-
+(n,g)   Te-130(n,g)Te-131  +0,+1   +5.929   0.000      0.00         beta-
+(n,p)     Zn-64(n,p)Cu-64  -1,+1   +0.203   0.000      6.96          both
+(n,p)     Ni-58(n,p)Co-58  -1,+1   +0.401   0.000      6.65          both
+(n,a)        Li-6(n,a)H-3  -2,-1   +4.783   0.000      0.79             -
+(p,n)       O-18(p,n)F-18  +1,-1   -2.438   2.575      0.00      EC/beta+
+(p,2n)   Zn-68(p,2n)Ga-67  +1,-2  -11.982  12.161      0.00      EC/beta+
+(p,a)       N-14(p,a)C-11  -1,-2   -2.922   3.133      3.78      EC/beta+
+(p,a)       O-16(p,a)N-13  -1,-2   -5.218   5.548      4.27      EC/beta+
+(d,n)       N-14(d,n)O-15  +1,+0   +5.072   0.000      0.00      EC/beta+
+(d,2n)    Y-89(d,2n)Zr-89  +1,-1   -5.840   5.973      0.00      EC/beta+
+
+(n,g) Q equals the neutron separation energy of the product
+S_n(Cu-64) ....................... 7.9159 MeV
+S_n(Mo-99) ....................... 5.9254 MeV
+S_n(Lu-177) ...................... 7.0729 MeV
+S_n(Yb-177) ...................... 5.5664 MeV
+S_n(Te-131) ...................... 5.9294 MeV
+
+One binary split of n + U-235 (masses only; no yields):
+n + U-235 -> Rb-93 + Cs-141 + 2n, Q .. 179.94 MeV
+Q per nucleon of the system ...... 0.762 MeV
+side of Rb-93 .................... beta-
+side of Cs-141 ................... beta-

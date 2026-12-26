@@ -1,0 +1,34 @@
+% Chapter 19: conductivity of aluminium (237) with particles (20 W/(m K)) against
+% the volume share of the particles: two bounds and Maxwell. The benchmark
+% values of the HEU and LEU meat are horizontal lines. Data: data/ch19-mix.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  % three arrangements, heat flows to the right
+  \begin{scope}[yshift=7.6cm]
+    \foreach \X in {0.2,4.3,8.4} \fill[cInkB!15] (\X,0) rectangle ++(2.6,1.5);
+    \foreach \y in {0.15,0.65,1.15} \fill[c2!70] (0.2,\y) rectangle ++(2.6,0.2);
+    \foreach \p/\q in {8.7/0.35,9.25/1.05,9.75/0.4,10.35/1.0,10.65/0.35,8.75/1.2,9.85/1.25} \fill[c2!70] (\p,\q) circle (0.17);
+    \foreach \x in {4.6,5.4,6.2} \fill[c2!70] (\x,0) rectangle ++(0.32,1.5);
+    \foreach \X in {0.2,4.3,8.4} \draw[flow, draw=c5] (\X-0.35,0.9) -- ++(0.55,0);
+    \node[note, text=cInk, anchor=north] at (1.5,-0.05) {لایه‌های موازی جریان گرما};
+    \node[note, text=cInk, anchor=north] at (5.6,-0.05) {لایه‌های پی‌درپی};
+    \node[note, text=cInk, anchor=north] at (9.7,-0.05) {کره‌های پراکنده};
+  \end{scope}
+  \begin{axis}[bookplot, xmin=0, xmax=1, ymin=0, ymax=250, width=115mm, height=74mm,
+      xtick={0,0.25,0.5,0.75,1}, ytick={0,50,100,150,200}, ymajorgrids=false,
+      xlabel={کسر حجمی ذره‌ها، $v$}, ylabel={رسانندگی مؤثر ($\mathrm{W/(m\,K)}$)}]
+    \addplot[name path=up, s1] table[x=v, y=parallel, col sep=comma] {data/ch19-mix.csv};
+    \addplot[name path=lo, s4] table[x=v, y=series, col sep=comma] {data/ch19-mix.csv};
+    \addplot[c1!8] fill between[of=up and lo];
+    \addplot[s2] table[x=v, y=maxwell, col sep=comma] {data/ch19-mix.csv};
+    \draw[cInkB, line width=0.6pt, densely dotted] (axis cs:0,158) -- (axis cs:0.285,158) (axis cs:0,50) -- (axis cs:0.812,50);
+    \addplot[only marks, mark=*, mark size=2.3pt, color=c5] coordinates {(0.285,158) (0.812,50)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.47,135) {کران موازی};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.03,52) {کران سری};
+    \node[note, text=cInk, anchor=north] at (axis cs:0.47,104) {ماکسول};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.13,158) {مغز پرغنا، $158$};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.60,50) {مغز کم‌غنا، $50$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

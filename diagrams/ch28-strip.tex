@@ -1,0 +1,16 @@
+% Chapter 28: stripping of H-minus on a thin foil: the charge flips, the curvature reverses.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[sLimit] (2,0) arc (0:70:2);
+  \draw[c1, line width=1.1pt] ({2*cos(-110)},{2*sin(-110)}) arc (-110:0:2);
+  \draw[c2, line width=1.1pt] (2,0) arc (180:95:2) ;
+  \draw[flow, c1] (1.2,-1.6) -- (1.55,-1.45);
+  \fill[cInk] (1.93,-0.1) rectangle (2.07,0.1);
+  \node[note, anchor=west] at (2.2,-0.4) {ورقه کربن $P$};
+  \node[note, anchor=north west, text=c1] at (1.0,-1.75) {$\mathrm{H}^-$};
+  \node[note, anchor=north west, text=c2] at (3.0,1.65) {$p$ (خارج می‌شود)};
+  \foreach \x/\y in {-1/0.6,0.2/0.2,-0.6/-0.6,1/0.9,3.6/-1.1,2.9/-1.6}{\fill[cInkB] (\x,\y) circle (0.05);}
+  \node[note] at (-1,1.3) {$\vec B$ بیرون از صفحه};
+\end{tikzpicture}}
+\end{document}

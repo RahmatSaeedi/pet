@@ -1,0 +1,59 @@
+Air ring over the weekend: one change at a time (invented numbers)
+store between 7 and 4.5 bar(g), free air .. 3454 L
+hole at the start ................ 0.592 L/min
+drain, while open ................ 8.88 L/s
+drain, one opening ............... 26.7 L
+drain, mean at the start ......... 0.888 L/min
+both ............................. 1.481 L/min
+time constant, both .............. 124.6 h
+ln(p1/p2) ........................ 0.3739
+straight-line time, both at the first flow .. 38.9 h
+time, drain as separate events ... 46.76 h
+flow that just lasts the weekend .. 1.131 L/min
+
+change                            L/min  hours to 4.5  bar(g) Monday
+--------------------------------  -----  ------------  -------------
+as it was                          1.48          46.6           3.90
+no hole                            0.89          77.7           4.96
+drain closed                       0.59         116.5           5.58
+tank twice as large                1.48          79.9           5.01
+10 L of water over the drain       0.59          50.5           4.05
+hall 8 C colder                    1.44          43.2           3.76
+only the cold, no hole, no drain   0.00           inf           6.78
+compressor in standby: starts every .. 16.6 h
+   each run ...................... 6.9 min
+   runs in the weekend ........... 3.6
+refill from 4.5 to 7 bar(g) ...... 17.2 min
+refill on Monday, from the pressure found .. 21.4 min
+
+Water over the drain, cold hall, Friday pressure, discharge coefficient
+water: first opening ............. 0.63 L
+water: openings that met water ... 16
+water: hours to 4.5 .............. 50.5 h
+water 5 L; 20 L: hours ........... 48.6 h
+   20 L .......................... 54.5 h
+cold hall with the hole only ..... 108 h
+cold hall with the drain only .... 72 h
+both, if Friday had stood at 6 bar(g) .. 30.0 h
+discharge coefficient above which both close it .. 0.611
+   above which the drain alone would .. 1.019
+both, Cd 0.81 (last measured point of the opened report) .. 46.0 h
+the 20 % leak as a real flow ..... 40.1 L/min
+   7 to 4.5 bar(g) with it, constant flow .. 86 min
+   the same, flow falling with pressure .. 103 min
+   fall in ten minutes ........... 0.29 bar
+one kelvin in the ring ........... 0.0273 bar
+share of ten-minute looks without an opening .. 67 %
+working day: condensate for each opening .. 40 g
+   and it leaves in .............. 0.19 s
+
+What the two measurements saw
+ten minutes, mean of both flows .. 0.0107 bar
+ten minutes, hole only ........... 0.0043 bar
+one opening of the drain ......... 0.0193 bar
+worst ten minutes: hole and one opening .. 0.0236 bar
+flow that moves the gauge one division in ten minutes .. 13.8 L/min
+that flow would empty the ring in .. 5.0 h
+minutes for one division with both flows .. 94 min
+both as a share of the compressor .. 0.74 %
+both as a share of the use ....... 1.15 %

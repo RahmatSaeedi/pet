@@ -1,0 +1,12 @@
+WE 22-3: forced-flow fraction against power fraction after a scram
+nominal rise P0/(W0 cp) .......... 8.68 K
+exp 25 s: W/W0 = P/P0 at ......... 86.3 s
+  both fractions there ........... 0.0316
+  at 129 s: ratio, rise .......... 4.926, 42.7 K
+hyp 14.78 s: W/W0 = P/P0 at ...... 820.9 s
+  both fractions there ........... 0.0177
+  at 1231 s: ratio, rise ......... 1.335, 11.6 K
+hand at 80 s: WW P/P0, exp(-t/25) .. 0.0228, 0.0408
+hand at 90 s: WW P/P0, exp(-t/25) .. 0.0222, 0.0273
+hand at 100 s: WW P/P0, exp(-t/25) .. 0.0217, 0.0183
+program P/P0 at 90 s (decay + fission) .. 0.0312

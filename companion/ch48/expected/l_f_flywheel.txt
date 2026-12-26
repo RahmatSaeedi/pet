@@ -1,0 +1,30 @@
+The flywheel of lesson f-coast as a solid steel disc
+required I ....................... 50.0 kg m2
+t/R chosen ....................... 0.25
+radius R ......................... 0.4385 m
+thickness t ...................... 0.1096 m
+mass ............................. 520.0 kg
+check I = m R^2 / 2 .............. 50.000 kg m2
+rim speed omega R ................ 67.97 m/s
+centre stress (3+nu)/8 rho w^2 R^2 .. 14.96 MPa
+edge stress (1-nu)/4 rho w^2 R^2 .. 6.35 MPa
+(a stress is a SCALE here; no allowable stress appears in this book)
+
+same inertia, different shape (thin-disc formula: keep t/R at 0.5 or less)
+t/R    R m     t m     mass kg   rim m/s   centre MPa
+0.05   0.605   0.030     273.1     93.78      28.48
+0.10   0.527   0.053     360.4     81.64      21.58
+0.25   0.439   0.110     520.0     67.97      14.96
+0.50   0.382   0.191     686.1     59.17      11.34
+
+stress scales as the speed squared (overspeed in the same disc):
+   n x 1.00   stress   14.96 MPa   energy    600.5 kJ
+   n x 1.10   stress   18.10 MPa   energy    726.6 kJ
+   n x 1.25   stress   23.37 MPa   energy    938.3 kJ
+   n x 1.50   stress   33.66 MPa   energy   1351.1 kJ
+   n x 2.00   stress   59.83 MPa   energy   2402.0 kJ
+
+energy per kilogram and the time constant it buys:
+E / mass (flywheel only) ......... 1.15 kJ/kg
+tau bought by the flywheel alone .. 14.208 s
+tau bought per tonne of steel .... 27.33 s/t

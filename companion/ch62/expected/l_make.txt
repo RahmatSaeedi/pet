@@ -1,0 +1,31 @@
+Make or buy (A-1229)
+make: fixed + per unit ........... 40 + 2.0 Q
+buy: fixed + per unit ............ 5 + 4.5 Q
+schedule penalty of making ....... 7.20 cu (60 d x 0.12)
+break-even Q*, cost alone ........ 14.0000
+break-even Q*, with the penalty .. 16.8800
+
+Q     make  make+pen     buy  cheaper
+--  ------  --------  ------  -------
+4    48.00     55.20   23.00      buy
+8    56.00     63.20   41.00      buy
+12   64.00     71.20   59.00      buy
+14   68.00     75.20   68.00      buy
+16   72.00     79.20   77.00      buy
+20   80.00     87.20   95.00     make
+30  100.00    107.20  140.00     make
+
+The need Q is uncertain: lognormal, median 12, log-sd 0.5
+mean need E[Q] ................... 13.5978
+P(Q > Q*), cost alone ............ 0.3789
+P(Q > Q*), with the penalty ...... 0.2475
+expected cost of making (with penalty) .. 74.396
+expected cost of buying .......... 66.190
+make minus buy at the MEDIAN need .. 12.200
+make minus buy at the MEAN need .. 8.206
+Monte Carlo n .................... 200000
+mean of (make - buy) ............. 8.183
+standard error of that mean ...... 0.041
+exact mean of (make - buy) ....... 8.206
+share of histories where making is cheaper .. 0.2472
+se of that share ................. 0.0010

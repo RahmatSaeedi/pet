@@ -1,0 +1,18 @@
+% Chapter 17: sample sd of k divided by the sandwich sd against the number
+% of samples, with the 95 % band of the sd. Data: diagrams/data/ch17-sdconv.csv
+% (companion/ch17/lessons_f.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, log basis x=10, xmin=4, xmax=5000, ymin=0.5, ymax=2.2,
+      xtick={5,10,30,100,300,1000,4000}, xticklabels={5,10,30,100,300,1000,4000},
+      xlabel={تعداد نمونه $N$},
+      ylabel={$s/\sigma_\mathrm{sandwich}$}]
+    \addplot[s3, mark=none, name path=lo] table[x=n, y=lo, col sep=comma] {data/ch17-sdconv.csv};
+    \addplot[s3, mark=none, name path=hi, restrict y to domain=0:2.2] table[x=n, y=hi, col sep=comma] {data/ch17-sdconv.csv};
+    \addplot[s1, mark=*, mark size=1.5pt] table[x=n, y=ratio, col sep=comma] {data/ch17-sdconv.csv};
+    \addplot[sInk, dashed, domain=4:5000, samples=2] {1};
+    \legend{بازه ۹۵ درصد, , نسبت $s$ به جواب قاعده ساندویچ}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+problem              k  k adjoint   asym A   asym F  |phi-phi+|
+------------  --------  ---------  -------  -------  ----------
+1g bare       1.219852   1.219852  0.0e+00  0.0e+00    0.00e+00
+1g reflected  1.323097   1.323097  0.0e+00  0.0e+00    0.00e+00
+2g reflected  1.278447   1.278447  9.3e-04  1.0e+00    8.41e-01
+
+Two groups, values relative to the core centre:
+point             x cm   phi2  phi2+  phi1+
+--------------  ------  -----  -----  -----
+core centre       0.12  1.000  1.000  1.000
+reflector peak  -22.62  2.136  0.183  0.337
+
+Hand integrals on [0, 50] cm, u = sin(pi x/a),
+  D = 1.2690 cm, Sa = 0.025345 1/cm:
+v         <u, L v>    <L u, v>  difference
+------  ----------  ----------  ----------
+x(a-x)  489.495986  489.495986    0.000000
+x        20.168869   24.155659   -3.986790
+analytic <u, L v>, v = x(a-x) .... 489.495986
+boundary term -D pi, v = x ....... -3.986790

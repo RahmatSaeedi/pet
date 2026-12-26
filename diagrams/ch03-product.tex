@@ -1,0 +1,17 @@
+% Chapter 3: reaction rate = n sigma v. Two neutrons of different speed, same
+% rate for a 1/v absorber (teaching sketch; numbers from sigma0 v0 = const).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1cm, y=1cm]
+  \foreach \y/\v/\L/\r/\t/\s in {2.6/{$2200$}/5.0/0.30/{کند}/{$4.5$}, 0/{$4400$}/10.0/0.212/{دو برابر تندتر}/{$2.25$}} {
+    \node[anchor=west, text=cInk] at (10.7,\y+0.18) {\t};
+    \node[anchor=west, font=\footnotesize, text=cInkB] at (10.7,\y-0.3) {\v\ متر بر ثانیه};
+    \fill[c1!16] (10.2-\L,\y-\r) rectangle (10.2,\y+\r);
+    \draw[c1, line width=0.7pt] (10.2-\L,\y-\r) rectangle (10.2,\y+\r);
+    \fill[c4] (10.2,\y) circle (1.1mm);
+    \draw[dimline] (10.2-\L,\y-0.62) -- (10.2,\y-0.62) node[midway, below, font=\footnotesize] {راه پیموده در یک ثانیه};
+    \node[font=\footnotesize, text=c1, anchor=south] at (10.2-\L/2,\y+0.36) {سطح مقطع: \s\ بارن};
+  }
+  \node[anchor=north, font=\small\bfseries, text=cInk] at (5.4,-1.35) {حجم جاروشده در یک ثانیه: در هر دو برابر};
+\end{tikzpicture}}
+\end{document}

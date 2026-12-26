@@ -1,0 +1,54 @@
+% Chapter 9: from the plate element to the one-dimensional half cell of the
+% ANL benchmark calculation (TECDOC-233 App. F-1 Fig. 2). Left: a few plates
+% of an element (not to scale). Right: the half cell from the meat centre
+% line to the cell edge; both ends are planes of symmetry (reflecting).
+% Widths in cm as published: meat 0.0255, clad 0.038, water 0.1115, extra 0.0402.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  % ---------------- left: plates of an element (schematic)
+  \foreach \i in {0,...,4} {
+    \pgfmathsetmacro{\y}{\i*0.9}
+    \fill[c4!25] (-7.0,\y) rectangle (-3.0,\y+0.34);
+    \fill[c1!55] (-6.6,\y+0.12) rectangle (-3.4,\y+0.22);
+  }
+  \foreach \i in {0,...,3} {
+    \pgfmathsetmacro{\y}{\i*0.9+0.34}
+    \fill[c3!14] (-7.0,\y) rectangle (-3.0,\y+0.56);
+  }
+  \draw[cInkB, line width=0.8pt] (-7.25,-0.2) rectangle (-2.75,4.0);
+  \node[note, anchor=south] at (-5.0,4.05) {چند صفحه از یک مجموعه سوخت (بدون مقیاس)};
+  \node[note, anchor=east] at (-7.3,0.17) {صفحه};
+  \node[note, anchor=east] at (-7.3,0.62) {کانال آب};
+  \draw[dimline] (-2.55,1.97) -- (-2.55,2.87) node[midway, right, note] {گام};
+  % highlight one half cell
+  \draw[c5, line width=0.9pt, dashed] (-6.9,0.17) rectangle (-3.1,0.62);
+  \draw[flowinfo] (-3.1,0.40) -- (-0.4,1.0);
+  % ---------------- right: the half cell (x from left to right)
+  \def\xa{0} \def\xb{1.02} \def\xc{2.54} \def\xd{7.0} \def\xe{8.6}
+  \fill[c1!55] (\xa,0) rectangle (\xb,2.6);
+  \fill[c4!25] (\xb,0) rectangle (\xc,2.6);
+  \fill[c3!14] (\xc,0) rectangle (\xd,2.6);
+  \fill[c2!18] (\xd,0) rectangle (\xe,2.6);
+  \draw[cInk, line width=0.6pt] (\xa,0) rectangle (\xe,2.6);
+  \foreach \x in {\xb,\xc,\xd} \draw[cInkB, line width=0.5pt] (\x,0) -- (\x,2.6);
+  \node[align=center] at ({(\xa+\xb)/2},1.3) {مغز};
+  \node[align=center] at ({(\xb+\xc)/2},1.3) {غلاف};
+  \node[align=center] at ({(\xc+\xd)/2},1.3) {آب};
+  \node[align=center] at ({(\xd+\xe)/2},1.3) {ناحیه\\ اضافی};
+  % widths
+  \draw[dimline] (\xa,-0.35) -- (\xb,-0.35) node[midway, below, note] {$0.0255$};
+  \draw[dimline] (\xb,-0.35) -- (\xc,-0.35) node[midway, below, note] {$0.038$};
+  \draw[dimline] (\xc,-0.35) -- (\xd,-0.35) node[midway, below, note] {$0.1115$};
+  \draw[dimline] (\xd,-0.35) -- (\xe,-0.35) node[midway, below, note] {$0.0402$};
+  \node[note, anchor=north] at ({(\xa+\xe)/2},-0.95) {پهنای لایه‌ها به سانتی‌متر (نیم‌سلول محک)};
+  % symmetry planes
+  \foreach \x in {\xa,\xe} {
+    \draw[c5, line width=1.2pt] (\x,-0.1) -- (\x,2.75);
+    \foreach \yy in {0.1,0.5,...,2.5} \draw[c5, line width=0.5pt] (\x,\yy) -- ++(-0.18,0.18);
+  }
+  \node[note, anchor=south] at (\xa,2.8) {صفحه تقارن\\ (میانه مغز)};
+  \node[note, anchor=south] at (\xe,2.8) {صفحه تقارن\\ (مرز سلول)};
+  \draw[flow] (\xa,3.85) -- (\xa+1.2,3.85) node[right, note] {$x$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Chapter 47: eight synthetic shear tests with the fitted line (l_c_tests).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{axis}[bookplot, width=105mm, height=62mm, xmin=0, xmax=650, ymin=0, ymax=370, xlabel={تنش عمودی مؤثر ($\mathrm{kPa}$)}, ylabel={تنش برشی ($\mathrm{kPa}$)}]
+ \addplot[s1, domain=0:640, samples=2] {-0.044+0.5359*x};
+ \addplot[only marks, mark=*, mark size=2pt, color=c2] coordinates {(50,29.9) (100,61.9) (150,74.5) (200,100.8) (300,157.6) (400,215.1) (500,268.7) (600,323.8)};
+ \draw[cInkB, densely dotted] (axis cs:287.5,0) -- (axis cs:287.5,154); \node[note, text=cInk, anchor=west] at (axis cs:295,30) {میانگین تنش‌ها: $287$};
+ \node[note, text=cInk, anchor=south east] at (axis cs:430,250) {شیب خط: $\tan28.2^\circ$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

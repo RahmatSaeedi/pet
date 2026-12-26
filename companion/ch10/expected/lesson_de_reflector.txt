@@ -1,0 +1,8 @@
+Reflector constants with the transverse leakage D B_z^2
+material        S_R1         Sa2    kappa1^2    kappa2^2       D2 dk2      s_r
+--------  ----------  ----------  ----------  ----------  -----------  -------
+water     5.4114e-02  1.8081e-02  4.6982e-02  1.0942e-01  +1.0318e-02  +5.0068
+graphite  4.6171e-03  1.7101e-03  3.2937e-03  1.9302e-03  -1.2080e-03  -1.8344
+S_R1 and Sa2 include D B_z^2; D2 dk2 = D2 (kappa2^2 - kappa1^2),
+the denominator of s_r
+graphite: D2 B_z^2 / Sa2 ......... 7.71

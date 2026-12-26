@@ -1,0 +1,24 @@
+% Chapter 9 map: eight stations, right to left, two rows; optional lessons on
+% the dashed line.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{st/.style={draw=#1, fill=#1!9, rounded corners=2pt, line width=0.8pt, minimum width=32mm, minimum height=19mm, align=center, inner sep=1.5mm},
+           dp/.style={draw=cInkB, densely dashed, fill=white, rounded corners=2pt, line width=0.6pt, minimum width=32mm, align=center, inner sep=1.2mm, font=\footnotesize, text=cInk}}
+  \node[st=c1] (a) at (11.7,0) {\textbf{ضریب تکثیر}\\[0.5mm] \footnotesize نسبت دو نسل و\\ \footnotesize ترازنامه نوترون};
+  \node[st=c1] (b) at (7.8,0) {\textbf{چهار عامل}\\[0.5mm] \footnotesize هزار نوترون در\\ \footnotesize مخلوط همگن};
+  \node[st=c2] (c) at (3.9,0) {\textbf{سلول صفحه‌ای}\\[0.5mm] \footnotesize افت شار حرارتی\\ \footnotesize در سوخت};
+  \node[st=c2] (d) at (0,0) {\textbf{خودحفاظی}\\[0.5mm] \footnotesize در تشدیدها؛ چرا\\ \footnotesize صفحه بهتر است};
+  \node[st=c3] (e) at (0,-3.0) {\textbf{همگن‌سازی}\\[0.5mm] \footnotesize ماده همگن با همان\\ \footnotesize آهنگ واکنش};
+  \node[st=c3] (f) at (3.9,-3.0) {\textbf{نشت}\\[0.5mm] \footnotesize شش عامل و\\ \footnotesize اندازه قلب};
+  \node[st=c1] (g) at (7.8,-3.0) {\textbf{نسبت آب به سوخت}\\[0.5mm] \footnotesize نسبت حجم‌ها و\\ \footnotesize چگالی آب};
+  \node[st=c4] (h) at (11.7,-3.0) {\textbf{سوخت کم‌غنا}\\[0.5mm] \footnotesize اثر اورانیم ۲۳۸\\ \footnotesize بر چهار عامل};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g); \draw[flow] (g) -- (h);
+  \node[dp] (c2) at (3.9,1.65) {نظریه پخش در سلول};
+  \node[dp] (d2) at (0,1.65) {نظریه هم‌ارزی};
+  \node[dp] (f2) at (3.9,-4.65) {تکرار توانی};
+  \draw[cInkB, densely dashed] (c) -- (c2); \draw[cInkB, densely dashed] (d) -- (d2); \draw[cInkB, densely dashed] (f) -- (f2);
+  \node[note, anchor=east] at (2.1,-4.65) {خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,134 @@
+"""Chapter 20 hand-over to Chapters 21 and 22 (WE 20-11 record; D-908: one
+owner per quantity, read by name).
+
+Outputs: companion/ch20/expected/handover.txt, handover.json,
+handover_ch21.json (the keys Chapter 21's common.ch20() reads) and the
+generated table chapters/20/_20-gen-handover.qmd (tbl-ch20-handover).
+Every value is a teaching result of the chapter's network model (A-380 ...
+A-388), not a design value.
+
+    python companion/ch20/handover.py
+"""
+from __future__ import annotations
+
+import json
+import os
+
+import common as c
+from common import model as m
+from homayoun.report import ROOT, Report
+import we4_gap
+
+
+def collect() -> dict:
+    base = c.core()
+    w = base["w"]
+    rho, mu = w["rho"], w["mu"]
+    s_in = base["std"].channels[0]
+    c_fu = base["ctl"].channels[0]
+    v_s = s_in.velocity(base["dpc_std"], rho, mu)
+    v_c = c_fu.velocity(base["dpc_ctl"], rho, mu)
+    dh = s_in.dh
+    re_s = m.reynolds(rho, v_s, dh, mu)
+    f_s = s_in.f(v_s, rho, mu)
+    dpf = f_s * s_in.L / dh * m.dyn(rho, v_s)
+    _, res, vr, qr, fb, _, _ = we4_gap.solve()
+    # pressure at the channel midplane (lesson j-pressure)
+    q_el = base["q_std"]
+    v_box = q_el / c.BOX_AREA
+    p_in = c.P_IN_BAR * 1e5
+    z = [0.0, 0.5 * c.L_CH, c.L_CH]
+    p = c.pressure_profile(v_s, w, base["sig_std"], v_box, p_in, z)
+    byp = sum(base["flows"][2:]) / base["q_tot"]
+    return {
+        "source": "Ch 20 hand-over (companion/ch20/handover.py)",
+        "basis": "1000 m3/h at the 38 C inlet density; properties at "
+                 f"{w['T']:.2f} C; blades withdrawn; teaching bypass paths",
+        "v_channel_m_s": v_s,
+        "v_ctl_fuel_channel_m_s": v_c,
+        "v_outer_channel_m_s": base["std"].channels[1].velocity(base["dpc_std"], rho, mu),
+        "v_551_estimate_m_s": c.Q_NOM_M3H / 3600.0 / (551 * c.WIDTH * c.GAP),
+        "q_std_element_m3_h": base["q_std"] * 3600.0,
+        "q_ctl_element_m3_h": base["q_ctl"] * 3600.0,
+        "bypass_fraction": byp,
+        "D_h_m": dh,
+        "Re_channel": re_s,
+        "f_darcy_channel": f_s,
+        "friction_model": "Blasius 0.3164 Re^-0.25 on D_h (TECDOC-233 App. A)",
+        "dp_friction_channel_Pa": dpf,
+        "dp_channel_Pa": base["dpc_std"],
+        "dp_core_Pa": base["dp"],
+        "gap_tolerance_mm": res["g_h"] * 1e3 - c.GAP * 1e3,
+        "velocity_ratio_hot": vr,
+        "flow_ratio_hot": qr,
+        "coolant_rise_factor_hot": fb,
+        "p_channel_inlet_Pa": p[0],
+        "p_midplane_Pa": p[1],
+        "p_channel_outlet_Pa": p[2],
+        "T_props_C": w["T"],
+    }
+
+
+ROWS = [
+    ("v_channel_m_s", "سرعت میانگین کانال درونی مجموعه استاندارد", "m/s", ".3f"),
+    ("v_ctl_fuel_channel_m_s", "سرعت کانال سوخت مجموعه کنترل", "m/s", ".3f"),
+    ("v_outer_channel_m_s", "سرعت کانال بیرونی مشترک", "m/s", ".3f"),
+    ("v_551_estimate_m_s", "برآورد با ۵۵۱ کانال یکسان، برای مقایسه", "m/s", ".3f"),
+    ("q_std_element_m3_h", "دبی هر مجموعه استاندارد", "m3/h", ".2f"),
+    ("q_ctl_element_m3_h", "دبی هر مجموعه کنترل", "m3/h", ".2f"),
+    ("bypass_fraction", "سهم جریان کنارگذر از دبی کل", "-", ".4f"),
+    ("D_h_m", "قطر هیدرولیکی کانال", "mm", ".4f"),
+    ("Re_channel", "عدد رینولدز کانال درونی", "-", ".0f"),
+    ("f_darcy_channel", "ضریب اصطکاک دارسی کانال", "-", ".5f"),
+    ("dp_friction_channel_Pa", "افت اصطکاکی کانال", "kPa", ".2f"),
+    ("dp_channel_Pa", "افت کانال با ورود و خروج", "kPa", ".2f"),
+    ("dp_core_Pa", "افت فشار قلب، بدون جمله ارتفاع", "kPa", ".2f"),
+    ("velocity_ratio_hot", "نسبت سرعت کانال ۰٫۱۰ میلی‌متر باریک‌تر", "-", ".4f"),
+    ("flow_ratio_hot", "نسبت دبی همان کانال", "-", ".4f"),
+    ("coolant_rise_factor_hot", "ضریب افزایش دمای آب همان کانال", "-", ".4f"),
+    ("gap_tolerance_mm", "اختلاف فاصله دو صفحه همان کانال با مقدار اسمی", "mm", ".3f"),
+    ("T_props_C", "دمای خاصیت‌های آب در شبکه", "C", ".2f"),
+    ("p_channel_inlet_Pa", "فشار مطلق در ورود کانال (بالای صفحه‌ها)", "bar", ".4f"),
+    ("p_midplane_Pa", "فشار مطلق در میانه کانال", "bar", ".4f"),
+    ("p_channel_outlet_Pa", "فشار مطلق در پایین کانال", "bar", ".4f"),
+]
+
+
+def tex_unit(unit):
+    if unit == "-":
+        return "—"
+    if unit == "C":
+        return r"$^\circ\mathrm{C}$"
+    return r"$\mathrm{" + unit.replace("m3/h", "m^3/h") + "}$"
+
+
+def scale(key, val):
+    if key.endswith("_Pa"):
+        return val / (1e5 if key.startswith("p_") else 1e3)
+    if key == "D_h_m":
+        return val * 1e3
+    return val
+
+
+if __name__ == "__main__":
+    h = collect()
+    out = os.path.join(ROOT, "companion/ch20/expected")
+    for name in ("handover.json", "handover_ch21.json"):
+        with open(os.path.join(out, name), "w", encoding="utf-8", newline="\n") as fh:
+            json.dump(h, fh, indent=1, ensure_ascii=False)
+    r = Report()
+    r.line("Chapter 20 hand-over (teaching results, not design values)")
+    for key, _, unit, spec in ROWS:
+        r.kv(f"{key} ({unit})", scale(key, h[key]), spec)
+    r.save("companion/ch20/expected/handover.txt")
+    lines = ["<!-- GENERATED by companion/ch20/handover.py; do not edit. -->", "",
+             "| کمیت | مقدار | یکا |",
+             "|:--------------------------------------------|:-----------|:-----------|"]
+    for key, fa, unit, spec in ROWS:
+        lines.append(f"| {fa} | ${format(scale(key, h[key]), spec)}$ | "
+                     f"{tex_unit(unit)} |")
+    lines += ["", ": عددهایی که فصل‌های ۲۱ و ۲۲ از این فصل می‌خوانند "
+              "(نتیجه آموزشی، نه مقدار طراحی) {#tbl-ch20-handover}", ""]
+    with open(os.path.join(ROOT, "chapters/20/_20-gen-handover.qmd"), "w",
+              encoding="utf-8", newline="\n") as fh:
+        fh.write("\n".join(lines))

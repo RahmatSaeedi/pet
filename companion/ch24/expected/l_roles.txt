@@ -1,0 +1,15 @@
+Lesson b-roles: thermal absorption of candidate cladding metals
+metal      rho g/cm3  Sigma_a 1/cm
+---------  ---------  ------------
+Al (pure)      2.699       0.01392
+6061           2.699       0.01418
+Zr (pure)      6.506       0.00795
+304L           8.030       0.26155
+cell fractions meat/clad/water ... 0.1457/0.2171/0.6371
+clad  f Sigma_a clad  clad share  meat share
+----  --------------  ----------  ----------
+Al           0.00302      0.0122      0.9308
+6061         0.00308      0.0125      0.9306
+Zr           0.00173      0.0070      0.9357
+304L         0.05678      0.1887      0.7645
+flat flux, thermal 2200 m/s values; meat and water from Chapter 6

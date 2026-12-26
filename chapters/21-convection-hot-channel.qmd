@@ -1,0 +1,54 @@
+# انتقال گرمای جابه‌جایی و تحلیل کانال داغ {#sec-ch21}
+
+<!--
+  Chapter 21 (v5, readability rewrite). Plan and log: outline/plans/ch21-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch21/.
+  Ids of this chapter (ledger only, never in reader text): A-400...A-419,
+  U-200...U-209, D-210...D-219.
+-->
+
+{{< include /chapters/21/_21-a-goals.qmd >}}
+
+## نظریه {#sec-ch21-theory}
+
+{{< include /chapters/21/_21-b-convection.qmd >}}
+
+{{< include /chapters/21/_21-c-singlephase.qmd >}}
+
+{{< include /chapters/21/_21-d-channel.qmd >}}
+
+{{< include /chapters/21/_21-e-boiling.qmd >}}
+
+{{< include /chapters/21/_21-f-ofi.qmd >}}
+
+{{< include /chapters/21/_21-g-chf.qmd >}}
+
+{{< include /chapters/21/_21-h-hotchannel.qmd >}}
+
+{{< include /chapters/21/_21-i-sensitivity.qmd >}}
+
+{{< include /chapters/21/_21-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch21-examples}
+
+{{< include /chapters/21/_21-m-examples.qmd >}}
+
+{{< include /chapters/21/_21-n-examples.qmd >}}
+
+{{< include /chapters/21/_21-u-homayoun.qmd >}}
+
+{{< include /chapters/21/_21-w-pitfalls.qmd >}}
+
+{{< include /chapters/21/_21-w2-summary.qmd >}}
+
+{{< include /chapters/21/_21-w3-answers.qmd >}}
+
+{{< include /chapters/21/_21-x-exercises.qmd >}}
+
+{{< include /chapters/21/_21-v1-data.qmd >}}
+
+{{< include /chapters/21/_21-v-tools.qmd >}}
+
+{{< include /chapters/21/_21-y-references.qmd >}}
+
+{{< include /chapters/21/_21-z-scope.qmd >}}

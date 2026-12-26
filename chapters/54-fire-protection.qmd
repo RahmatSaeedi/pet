@@ -1,0 +1,76 @@
+# حفاظت در برابر آتش {#sec-ch54}
+
+<!--
+  Chapter 54 (v5, readability standard). Companion: companion/ch54/. Log: outline/plans/ch54-rewrite.md.
+  Ids (ledger only, never in reader text): A-1060...A-1079 (register group fire), U-530...U-539.
+  Scope: physics and arithmetic of a fire in one sample room; never an instruction, a spacing, a density, a rating or a claim of
+  compliance (NFPA 801, 13, 72 and ISO 834 NOT read; see the z box).
+-->
+
+{{< include /chapters/54/_54-a-goals.qmd >}}
+
+## نظریه {#sec-ch54-theory}
+
+{{< include /chapters/54/_54-b-map.qmd >}}
+
+{{< include /chapters/54/_54-c-why.qmd >}}
+
+{{< include /chapters/54/_54-c-grow.qmd >}}
+
+{{< include /chapters/54/_54-d-load.qmd >}}
+
+{{< include /chapters/54/_54-d-vent.qmd >}}
+
+{{< include /chapters/54/_54-e-cond.qmd >}}
+
+{{< include /chapters/54/_54-e-rate.qmd >}}
+
+{{< include /chapters/54/_54-e-weak.qmd >}}
+
+{{< include /chapters/54/_54-f-plume.qmd >}}
+
+{{< include /chapters/54/_54-f-time.qmd >}}
+
+{{< include /chapters/54/_54-f-vote.qmd >}}
+
+{{< include /chapters/54/_54-h-layer.qmd >}}
+
+{{< include /chapters/54/_54-h-press.qmd >}}
+
+{{< include /chapters/54/_54-h-filter.qmd >}}
+
+{{< include /chapters/54/_54-i-egress.qmd >}}
+
+{{< include /chapters/54/_54-h-prio.qmd >}}
+
+{{< include /chapters/54/_54-g-water.qmd >}}
+
+{{< include /chapters/54/_54-i-contam.qmd >}}
+
+{{< include /chapters/54/_54-g-gas.qmd >}}
+
+{{< include /chapters/54/_54-g-where.qmd >}}
+
+{{< include /chapters/54/_54-j-nfpa.qmd >}}
+
+{{< include /chapters/54/_54-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch54-examples}
+
+{{< include /chapters/54/_54-m-examples.qmd >}}
+
+{{< include /chapters/54/_54-u-homayoun.qmd >}}
+
+{{< include /chapters/54/_54-w-pitfalls.qmd >}}
+
+{{< include /chapters/54/_54-w2-summary.qmd >}}
+
+{{< include /chapters/54/_54-x-exercises.qmd >}}
+
+{{< include /chapters/54/_54-v1-data.qmd >}}
+
+{{< include /chapters/54/_54-v-tools.qmd >}}
+
+{{< include /chapters/54/_54-y-references.qmd >}}
+
+{{< include /chapters/54/_54-z-scope.qmd >}}

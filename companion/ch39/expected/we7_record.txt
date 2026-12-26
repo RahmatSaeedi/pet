@@ -1,0 +1,13 @@
+case       x m  cloud Gy  thyroid Gy
+--------  ----  --------  ----------
+RC1 vent   300  1.15e-05    1.08e-05
+RC1 vent  1000  6.97e-06    1.19e-05
+RC1 isol   300  1.32e-05    2.40e-03
+RC1 isol  1000  4.39e-06    3.46e-04
+RC2 vent   300  3.84e-04    2.70e-04
+RC2 vent  1000  2.32e-04    2.97e-04
+RC2 isol   300  4.38e-04    5.99e-02
+RC2 isol  1000  1.45e-04    8.65e-03
+
+largest thyroid dose of the eight cases: RC2 isol at 300 m, 5.99e-02 Gy
+largest cloud dose of the eight cases:   RC2 isol

@@ -1,0 +1,10 @@
+% Chapter 49: three ways to run two cells
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=45mm, xbar, bar width=6mm, xmin=0, xmax=80, ytick={1,2,3}, yticklabels={دو بادزن، سرعت کامل,یک بادزن، سرعت کامل,دو بادزن، نصف سرعت}, ymin=0.4, ymax=3.6, y dir=reverse, ymajorgrids=false, xmajorgrids=true, xlabel={توان کل بادزن‌ها (کیلووات)}, nodes near coords, nodes near coords style={anchor=west, font=\footnotesize, /pgf/number format/fixed, /pgf/number format/precision=1}]
+    \addplot[fill=c4!30, draw=c4] coordinates {(67.5,1) (33.8,2) (8.4,3)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

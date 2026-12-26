@@ -1,0 +1,14 @@
+Transit: 4 s in (mean flux 50%), 6 s out
+Delivered activity / saturation activity of one shot
+nuclide  T1/2 s  t_irr s  1-e^-lt  e^-l t_out  delivered  d/full
+-------  ------  -------  -------  ----------  ---------  ------
+Al-28       135       10   0.0502      0.9696     0.0580  1.1566
+Al-28       135       60   0.2656      0.9696     0.2648  0.9969
+Al-28       135      300   0.7864      0.9696     0.7646  0.9723
+Al-28       135     1800   0.9999      0.9696     0.9695  0.9696
+Mn-56      9284       10   0.0007      0.9996     0.0009  1.1994
+Mn-56      9284       60   0.0045      0.9996     0.0046  1.0328
+Mn-56      9284      300   0.0221      0.9996     0.0223  1.0061
+Mn-56      9284     1800   0.1257      0.9996     0.1258  1.0006
+delivered = (1 - e^{-l t})e^{-l t_out} + ramp (1 - e^{-l t_in})
+e^{-l (t + t_out)}; 'd/full' = delivered / (activity at end of shot)

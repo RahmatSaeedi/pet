@@ -1,0 +1,21 @@
+% Chapter 16, lesson f-why: one coarse node. Flux cos(Bx) from the symmetry
+% plane to a zero at x = 1; finite differences read the slope at the face
+% from the node average (chord), the exact slope is the tangent.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=105mm, height=64mm, xmin=0, xmax=1.02, ymin=0, ymax=1.15, ymajorgrids=false,
+      xlabel={مکان در گره نسبت به پهنای آن، $x/h$}, ylabel={شار نسبت به مرکز}, xtick={0,0.5,1}, ytick={0,0.5,1}]
+    \addplot[s1, domain=0:1, samples=80] {cos(deg(1.570796*x))};
+    \addplot[s2, domain=0.5:1, samples=2] {0.63662*(1-x)/0.5};
+    \addplot[s5, domain=0.6:1, samples=2] {1.570796*(1-x)};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(0.5,0.63662)};
+    \node[note, anchor=east, text=cInk] at (axis cs:0.48,0.62) {شار میانگین گره: $0.637$};
+    \node[note, anchor=south west, text=cInk] at (axis cs:0.16,1.0) {شار واقعی};
+    \draw[cInkB, line width=0.4pt] (axis cs:0.86,0.18) -- (axis cs:0.74,0.10);
+    \node[note, anchor=east, text=cInk] at (axis cs:0.74,0.09) {وتر: شیب $1.27$};
+    \draw[cInkB, line width=0.4pt] (axis cs:0.68,0.503) -- (axis cs:0.80,0.72);
+    \node[note, anchor=south, text=cInk] at (axis cs:0.82,0.72) {مماس: شیب $1.57$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 11, lesson g-map: relative thermal flux against production per pcm
+% at the five teaching positions (Lu target), both relative to P1.
+% Data: diagrams/data/ch11-positions.csv (companion/ch11/figs_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=70mm, ymode=log, xmin=0, xmax=1.08, ymin=0.7, ymax=150,
+      xtick={0,0.25,0.5,0.75,1}, ytick={1,10,100}, yticklabels={$1$,$10$,$100$},
+      xlabel={شار حرارتی، نسبت به مرکز تله شار}, ylabel={تولید به ازای هر pcm، نسبی}]
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c1, restrict expr to domain={\thisrow{i}}{1:4}] table[x=flux, y=merit, col sep=comma] {data/ch11-positions.csv};
+    \addplot[only marks, mark=o, mark size=2.6pt, line width=0.9pt, color=c1, restrict expr to domain={\thisrow{i}}{5:5}] table[x=flux, y=merit, col sep=comma] {data/ch11-positions.csv};
+    \node[note, anchor=south, text=cInk] at (axis cs:0.95,1.12) {P1 مرکز تله شار};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.46,2.65) {P2 گوشه پر از آب};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.23,1.2) {P3 گرافیت};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.365,4.7) {P4 آب، گام اول};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.12,66) {P5 آب، گام دوم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

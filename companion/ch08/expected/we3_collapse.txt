@@ -1,0 +1,33 @@
+fine groups (incl. thermal) ...... 34
+k-inf, ultra-fine direct ......... 1.701784
+k-inf, two groups, true weights .. 1.701784
+k-inf, two groups, 1/E between groups .. 1.712150
+k-inf, two groups, true 1/E ...... 1.400432
+fast absorption rate, fine sum ... 1.732458e-01
+fast absorption rate, 2-group .... 1.732458e-01
+
+Two-group constants (1/cm, D in cm); EIR = IAEA benchmark LEU cell
+constant           true phi  1/E between   true 1/E       EIR
+----------------  ---------  -----------  ---------  --------
+Sigma_a1          0.0050426    0.0089884   0.021162  0.006935
+nuSigma_f1        0.0048783    0.0088524  0.0088619  0.006448
+Sigma_1->2         0.024064     0.045549   0.045632   0.02374
+Sigma_a2            0.17763      0.17763    0.17763    0.1241
+nuSigma_f2          0.32962      0.32962    0.32962    0.2287
+D1 = 1/(3 Str)       1.3212       1.0831      1.018     1.448
+D1 = <1/(3 Str)>     1.7507       1.4654     1.4677     1.448
+k-inf                1.7018       1.7122     1.4004    1.6357
+
+change against the mixture's own spectrum, %
+constant          1/E between  true 1/E
+----------------  -----------  --------
+Sigma_a1                +78.2    +319.7
+nuSigma_f1              +81.5     +81.7
+Sigma_1->2              +89.3     +89.6
+Sigma_a2                 +0.0      +0.0
+nuSigma_f2               +0.0      +0.0
+D1 = 1/(3 Str)          -18.0     -22.9
+D1 = <1/(3 Str)>        -16.3     -16.2
+k-inf                    +0.6     -17.7
+k error, 1/E between groups ...... +0.01037
+k error, true 1/E ................ -0.30135

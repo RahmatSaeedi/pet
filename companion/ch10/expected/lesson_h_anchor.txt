@@ -1,0 +1,14 @@
+Thermal-group flux phi_2 (n vbar kind) and phi_th = n_th v0
+Chapter 6: trap phi_th / phi_2 ... 0.8354
+Chapter 6: ANL trap average phi_th .. 1.5887e+14 n/cm2/s
+
+Anchor: model fuel-average phi_2 = ANL core-average thermal group
+ANL BOL fuel-region average phi_2 .. 4.4719e+13 n/cm2/s
+model (fresh) trap average / fuel average .. 4.8908
+model (fresh) trap centre / fuel average .. 6.7563
+model (fresh) trap average phi_2 .. 2.1871e+14 n/cm2/s
+ANL BOL trap average phi_2 ....... 1.9017e+14 n/cm2/s
+model / ANL, trap average ........ 1.1501
+model (fresh) trap average phi_th (x factor) .. 1.8271e+14 n/cm2/s
+axial average / midplane (H 60, H_ext 76) .. 0.7627
+model (fresh) trap centre phi_2, midplane .. 3.9614e+14 n/cm2/s

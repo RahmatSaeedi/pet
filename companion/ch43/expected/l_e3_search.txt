@@ -1,0 +1,35 @@
+assignments searched ............. 362880
+min J ............................ 841.42
+median J ......................... 1299.99
+max J ............................ 1800.90
+share of all assignments better than A .. 0.8191
+share of all assignments better than B .. 0.0118
+
+global optimum C: MAT / RPF / WLC   J = 841.42
+zoned optimum D : CAT / RPF / WML   J = 843.15
+zoned assignments ................ 864
+price of the zoning rule D/C - 1 .. 0.0021
+
+swap descent from A: TAM / FPR / CLW   J = 841.42  in 7 swaps
+
+sensitivity: scale one flow weight, re-run the whole search
+flow           x          optimum  regret of C
+-----------  ---  ---------------  -----------
+people       0.5  WAT / PLF / RMC       0.0201
+people       2.0  MAT / RPF / CLW       0.0146
+patients     0.5  MAT / RPF / WLC       0.0000
+patients     2.0  CTF / RAP / WML       0.0118
+material     0.5  MAT / RPF / WCL       0.0065
+material     2.0  CAT / RPF / MLW       0.0051
+product      0.5  MAT / RPF / CLW       0.0183
+product      2.0  MAT / RPF / WLC       0.0000
+waste        0.5  MAT / RPF / WLC       0.0000
+waste        2.0  MAT / RPF / CLW       0.0030
+maintenance  0.5  MAT / RPF / WLC       0.0000
+maintenance  2.0  CAT / RPF / WML       0.0114
+
+swap descent from 100 random starts (seed 43)
+reached the global minimum ....... 53 of 100
+mean final J ..................... 858.23
+worst final J .................... 915.69
+worst final J above the minimum .. 0.0883

@@ -1,0 +1,95 @@
+81 keys; each has six fields in handover.json (value, unit, note,
+tag, source, retrieved). Tags: c = a value the book chooses, b = a
+benchmark, m = a result this program computes (the note names its c input).
+73 keys are tag m; these 3 are tag b:
+  position.flux_trap_centre.phi2
+  position.flux_trap_average.phi2
+  position.in-core_fuel_avg.phi2
+and these 5 are tag c:
+  position.in-core_fuel_avg.f
+  position.graphite_row.phi_th
+  position.graphite_row.f
+  position.pneumatic_tube.phi_th
+  position.pneumatic_tube.f
+
+shield.Au_foil_25_um.G_th ................................ 0.96131 -
+shield.Au_foil_25_um.G_epi_trap .......................... 0.37167 -
+shield.Au_foil_25_um.G_total_trap ........................ 0.72722 -
+shield.Au_foil_25_um.G_epi_in-core ....................... 0.37167 -
+shield.Au_foil_25_um.G_total_in-core ..................... 0.53409 -
+shield.Au_foil_100_um.G_th ............................... 0.88824 -
+shield.Au_foil_100_um.G_epi_trap ......................... 0.20646 -
+shield.Au_foil_100_um.G_total_trap ....................... 0.61808 -
+shield.Au_foil_100_um.G_epi_in-core ...................... 0.20646 -
+shield.Au_foil_100_um.G_total_in-core .................... 0.39508 -
+shield.Au_wire_R_0_25_mm.G_th ............................ 0.83592 -
+shield.Au_wire_R_0_25_mm.G_epi_trap ...................... 0.14422 -
+shield.Au_wire_R_0_25_mm.G_total_trap .................... 0.56226 -
+shield.Au_wire_R_0_25_mm.G_epi_in-core ................... 0.14422 -
+shield.Au_wire_R_0_25_mm.G_total_in-core ................. 0.33636 -
+shield.Co_wire_R_0_5_mm.G_th ............................. 0.81491 -
+shield.Co_wire_R_0_5_mm.G_epi_trap ....................... 0.4818 -
+shield.Co_wire_R_0_5_mm.G_total_trap ..................... 0.79036 -
+shield.Co_wire_R_0_5_mm.G_epi_in-core .................... 0.4818 -
+shield.Co_wire_R_0_5_mm.G_total_in-core .................. 0.73502 -
+shield.Cu_rod_R_1_5_mm.G_th .............................. 0.93733 -
+shield.Lu2O3_pellet_natural_Lu.G_th ...................... 0.89092 -
+shield.Lu2O3_pellet_natural_Lu.G_th_1v_comparison_only ... 0.93448 -
+shield.Lu2O3_pellet_natural_Lu.G_epi_trap ................ 0.95735 -
+shield.Lu2O3_pellet_natural_Lu.G_total_trap .............. 0.89153 -
+shield.Lu2O3_pellet_natural_Lu.G_epi_in-core ............. 0.95735 -
+shield.Lu2O3_pellet_natural_Lu.G_total_in-core ........... 0.88789 -
+shield.Lu2O3_pellet_80_Lu-176.G_th ....................... 0.24397 -
+shield.Lu2O3_pellet_80_Lu-176.G_th_1v_comparison_only .... 0.39346 -
+shield.Lu2O3_pellet_80_Lu-176.G_epi_trap ................. 0.5353 -
+shield.Lu2O3_pellet_80_Lu-176.G_total_trap ............... 0.24665 -
+shield.Lu2O3_pellet_80_Lu-176.G_epi_in-core .............. 0.5353 -
+shield.Lu2O3_pellet_80_Lu-176.G_total_in-core ............ 0.24659 -
+target.Lu.G_th ........................................... 0.32206 -
+target.Lu.F_inc .......................................... 0.94325 -
+target.Lu.S .............................................. 0.30379 -
+target.Lu.array4 ......................................... 0.99541 -
+target.Te.G_th ........................................... 0.94833 -
+target.Te.F_inc .......................................... 0.93201 -
+target.Te.S .............................................. 0.88385 -
+target.Te.array4 ......................................... 0.94046 -
+target.Cu.G_th ........................................... 0.94632 -
+target.Cu.F_inc .......................................... 0.98212 -
+target.Cu.S .............................................. 0.92939 -
+target.Cu.array4 ......................................... 0.99594 -
+position.flux_trap_centre.phi_th ....................... 2.2035e+14 n/(cm2 s)
+position.flux_trap_centre.phi2 ......................... 2.5852e+14 n/(cm2 s)
+position.flux_trap_centre.f .............................. 35 -
+position.flux_trap_average.phi_th ...................... 1.5887e+14 n/(cm2 s)
+position.flux_trap_average.phi2 ........................ 1.9017e+14 n/(cm2 s)
+position.flux_trap_average.f ............................. 23 -
+position.in-core_fuel_avg.phi_th ....................... 3.1424e+13 n/(cm2 s)
+position.in-core_fuel_avg.phi2 ......................... 4.4719e+13 n/(cm2 s)
+position.in-core_fuel_avg.f .............................. 5.4 -
+position.graphite_row.phi_th ............................. 6e+13 n/(cm2 s)
+position.graphite_row.phi2 ............................. 6.3725e+13 n/(cm2 s)
+position.graphite_row.f .................................. 60 -
+position.reflector_pitch_4.phi2 ........................ 9.1799e+13 n/(cm2 s)
+position.reflector_pitch_5.phi2 ........................ 2.6015e+13 n/(cm2 s)
+position.pneumatic_tube.phi_th ........................... 1e+13 n/(cm2 s)
+position.pneumatic_tube.f ................................ 150 -
+capacity.Lu-177.per_capsule_GBq .......................... 1372 GBq
+capacity.Lu-177.per_cycle_GBq ............................ 82322 GBq
+capacity.I-131.per_capsule_GBq ........................... 199.03 GBq
+capacity.I-131.per_cycle_GBq ............................. 14330 GBq
+capacity.Cu-64.per_capsule_GBq ........................... 1518.4 GBq
+capacity.Cu-64.per_cycle_GBq ............................. 2.3687e+05 GBq
+capacity.place_2x2.this_model ............................ 1.355 -
+capacity.place_2x2.anl_peak .............................. 1.2765 -
+demand.Lu_Ch_5_basis.GBq_per_cycle ....................... 354.53 GBq
+demand.Lu_Ch_5_basis.share_of_trap ....................... 0.0043066 -
+demand.Lu_Ch_25_week.GBq_per_cycle ....................... 25251 GBq
+demand.Lu_Ch_25_week.share_of_trap ....................... 0.30674 -
+demand.I-131_Ch_5_basis.GBq_per_cycle .................... 155.71 GBq
+demand.I-131_Ch_5_basis.share_of_trap .................... 0.010866 -
+demand.I-131_Ch_25_week.GBq_per_cycle .................... 3366.8 GBq
+demand.I-131_Ch_25_week.share_of_trap .................... 0.23495 -
+demand.Cu-64_Ch_5_basis.GBq_per_cycle .................... 24.914 GBq
+demand.Cu-64_Ch_5_basis.share_of_trap .................... 0.00010518 -
+demand.Cu-64_Ch_25_week.GBq_per_cycle .................... 5050.2 GBq
+demand.Cu-64_Ch_25_week.share_of_trap .................... 0.02132 -

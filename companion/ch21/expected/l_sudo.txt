@@ -1,0 +1,22 @@
+Sudo-Kaminaga CHF scheme for the HRR hot channel (downward flow)
+Laplace length lambda ............ 2.4556 mm
+scale sqrt(lambda rho_v g drho) .. 4.7002 kg/(m2 s)
+mass flux G ...................... 3043 kg/(m2 s)
+G* ............................... 647.3
+A / A_h .......................... 0.00196
+W / lambda ....................... 27.08
+dT*_in, dT*_out .................. 0.1421  0.1112
+q*_1 (high flow) ................. 0.4851
+q*_2 (bulk saturation) ........... 0.1804
+q*_3 (flooding, low flow) ........ 0.00733
+G*_1 (boundary of region III) .... 1671
+region ........................... II' / I
+q*_CHF ........................... 0.1804
+q_CHF = q* h_fg scale ............ 1.879 MW/m2
+CHF ratio (Sudo-Kaminaga, vs peak) .. 3.252
+  vs hot-channel mean flux ....... 4.878
+  peak / mean flux of the hot channel (F_z) .. 1.5000
+c_p used: saturated liquid at 1.7 bar .. 4235.8 at 115.15 C J/(kg K)
+  mean c_p from T_in to T_sat(outlet) .. 4197.2 J/(kg K)
+  q_CHF with that mean c_p ....... 1.862 MW/m2
+flow fraction where S-K CHF = peak flux (10 MW) .. 0.3075

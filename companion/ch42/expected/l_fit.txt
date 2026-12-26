@@ -1,0 +1,49 @@
+record: n = 30 annual maxima [m], mean 4.319, sd 0.779, max 6.880
+
+Fisher information per observation (scale 1): numeric against closed form
+entry            numeric  closed form
+-------------  ---------  -----------
+I_loc,loc       1.000000     1.000000
+I_loc,scale    -0.422784    -0.422784
+I_scale,scale   1.823681     1.823681
+inverse (variance factors): 1.1087, 0.2570, 0.6079
+closed form 1.1087, 0.2570, 0.6079 = (6/pi^2) [(1-g)^2 + pi^2/6, 1-g, 1]
+
+route               loc   scale  x(100 a)  x(1e4 a)
+---------------  ------  ------  --------  --------
+moments          3.9688  0.6073     6.762     9.562
+max. likelihood  3.9875  0.5311     6.431     8.879
+LS weibull       3.9600  0.6701     7.043    10.132
+LS hazen         3.9734  0.6093     6.776     9.585
+LS cunnane       3.9703  0.6234     6.838     9.712
+LS gringorten    3.9715  0.6179     6.814     9.663
+truth of the generating GEV (xi = 0.08): x(100 a) = 7.058, x(1e4 a) = 11.489
+spread of the five routes: 0.612 m at 100 a, 1.253 m at 1e4 a
+scale by substitution, from the moments value: 0.607, 0.498, 0.546, 0.524,
+  0.534, 0.530, 0.532, 0.531 ... 0.5311; loc 3.9875
+largest value 6.88 m under the ML law: return period 232 a, probability of
+  one such year or more in 30: 0.121
+without it, x(1e4 a): line 8.92, ML 8.29 m, difference 0.62 m
+
+95 % band of the ML return level: delta method (Fisher) and parametric
+  bootstrap
+T        x_T  se delta  lo delta  hi delta  lo boot  hi boot  se boot
+-----  -----  --------  --------  --------  -------  -------  -------
+100    6.431     0.392     5.662     7.199    5.678    7.182    0.388
+10000  8.879     0.735     7.439    10.319    7.454   10.271    0.727
+bootstrap: B = 4000 resamples of n = 30; its own se of the band edge is of
+  order sd/sqrt(B)
+
+2000 repeated records from the TRUE GEV (xi = 0.08), Gumbel fit by ML each
+  time
+coverage of the nominal 95 % delta band: 0.702 at 100 a, 0.206 at 1e4 a
+mean error of the Gumbel level: -0.478 m at 100 a, -2.356 m at 1e4 a
+binomial se of a coverage near 0.95 with 2000 repeats: 0.0049
+T = 100 a: sd of x_T over the 2000 records 0.468 m, mean se_delta 0.409 m,
+  sd/se 1.14, corr(x_T, se_i) +0.978
+      pivot (x_T - truth)/se_i: mean -1.382, sd 1.382; normal on those
+     moments gives coverage 0.654 (observed 0.702)
+T = 10000 a: sd of x_T over the 2000 records 0.870 m, mean se_delta 0.766 m,
+  sd/se 1.14, corr(x_T, se_i) +0.994
+      pivot (x_T - truth)/se_i: mean -3.339, sd 1.697; normal on those
+     moments gives coverage 0.207 (observed 0.206)

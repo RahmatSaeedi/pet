@@ -1,0 +1,14 @@
+Carrier-added Lu-177, atom fraction 0.20 at the end of irradiation
+a = a_max x theta(t); NCA keeps a_max (decay product is Hf)
+
+day   theta  CA TBq/g  NCA TBq/g
+---  ------  --------  ---------
+0    0.2000     821.9     4109.4
+1    0.1838     755.4     4109.4
+2    0.1687     693.2     4109.4
+3    0.1546     635.2     4109.4
+5    0.1292     531.0     4109.4
+7    0.1075     441.8     4109.4
+10   0.0809     332.7     4109.4
+14   0.0548     225.4     4109.4
+CA specific activity day 7 / day 0 .. 0.537

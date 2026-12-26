@@ -1,0 +1,17 @@
+% Chapter 5: margin of the cyclotron option over the reactor option for 20 000 random sets of
+% weights (Dirichlet, kappa 50). Data: diagrams/data/ch05-committees.csv
+% (companion/ch05/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=2.35mm, width=118mm, height=66mm, xmin=-1.7, xmax=1.7, ymin=0, ymax=11.5,
+      xtick={-1.5,-1,-0.5,0,0.5,1,1.5}, ytick={0,5,10}, yticklabels={$0$,$5\%$,$10\%$},
+      xlabel={امتیاز سیکلوترون منهای امتیاز سیکلوترون و رآکتور}, ylabel={درصد هیئت‌ها در هر بازه}, clip=false]
+    \addplot[bar shift=0pt, draw=white, fill=c1!55, restrict x to domain=-1.7:0] table[x=x, y=pct, col sep=comma] {data/ch05-committees.csv};
+    \addplot[bar shift=0pt, draw=white, fill=c2!65, restrict x to domain=0:1.7] table[x=x, y=pct, col sep=comma] {data/ch05-committees.csv};
+    \draw[cInk, line width=0.9pt] (axis cs:0,0) -- (axis cs:0,11);
+    \node[font=\small\bfseries, anchor=south] at (axis cs:-1.0,5.4) {گزینه رآکتوردار جلوتر: ۲۸ درصد};
+    \node[font=\small\bfseries, anchor=south] at (axis cs:1.12,8.3) {سیکلوترون جلوتر: ۷۲ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

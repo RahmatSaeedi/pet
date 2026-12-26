@@ -1,0 +1,17 @@
+Lesson 9: the two published tables for the same six reactors
+reactor   NEA 7743  NDC 2023  difference
+--------  --------  --------  ----------
+BR2           8600      8600          +0
+SAFARI-1      6200      3000       +3200
+LVR-15        3200      3000        +200
+MARIA         3000      2200        +800
+HFR           3000      6200       -3200
+OPAL          2200      3200       -1000
+sum 7743 (six) ................... 26200
+sum 2023 (same six) .............. 26200
+reactor   2018  2023  2025
+--------  ----  ----  ----
+HFR       6200  6200  3000
+LVR-15    3000  3000  3200
+MARIA     2200  2200  3000
+SAFARI-1  3000  3000  6200

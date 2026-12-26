@@ -1,0 +1,44 @@
+inputs of the cycle length (step: every element 5 % more burned)
+core       fresh U-235 g  days step  step pcm  x f_r  pcm/d  W three
+---------  -------------  ---------  --------  -----  -----  -------
+compact             7393       31.8      1491   1977   62.2   0.1272
+benchmark           9343       40.1      1464   1941   48.4   0.0927
+larger             11293       48.5      1447   1918   39.5   0.0693
+graphite            7393       31.8      1445   1915   60.3   0.1250
+fresher             7393       31.8      1456   1930   60.8   0.1238
+
+hot spot of each core: R x L times the mean heat flux of THAT core
+core       plates  mean W/cm2  R x L  product W/cm2  trap/mean flux
+---------  ------  ----------  -----  -------------  --------------
+compact       436        30.3  1.789           54.3            3.83
+benchmark     551        24.0  1.876           45.0            3.95
+larger        666        19.9  1.957           38.9            4.07
+graphite      436        30.3  2.099           63.7            4.02
+fresher       436        30.3  2.047           62.1            3.92
+
+graphite in place of water at the edge: where does the power go?
+core           k  F_R rim  RxL rim  F_R inner  RxL inner
+--------  ------  -------  -------  ---------  ---------
+fresher   1.0525    0.929     1.32      1.093       2.05
+graphite  1.0643    0.902     1.19      1.122       2.10
+
+graphite core / benchmark, product .. 1.41
+wall hotter by, same film coefficient .. 19.3 K
+wall hotter by, same total flow, h ~ v^0.8 .. 8.7 K
+
+one more turn of the loop by the slopes of the second turn
+burnup taken off in turn two ..... 4.0 %
+per 1 % less burnup: days, R x L, trap .. 6.5, 0.065, -0.004
+graphite core with -0.7 % burnup .. 40.1 d, 2.14, 1.21
+graphite core with +1.0 % burnup .. 29.0 d, 2.03, 1.22
+
+cycle of the three cores with the k of another laboratory as reference, days
+laboratory  compact  benchmark  larger
+----------  -------  ---------  ------
+INTERATOM         2         46      93
+ANL              -8         33      77
+EIR             -14         26      69
+OSGAE             8         54     103
+CEA              19         68     121
+CNEA             10         56     106
+JAERI            46        103     163

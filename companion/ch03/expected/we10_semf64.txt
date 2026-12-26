@@ -1,0 +1,18 @@
+Single-beta steps on the A = 64 chain (MeV)
+Q(Z->Z+1) > 0: beta- possible; < 0: EC of Z+1 possible
+
+step            AME2020    SEMF  SEMF-AME
+--------------  -------  ------  --------
+Fe-64 -> Co-64   +4.823  +4.230    -0.593
+Co-64 -> Ni-64   +7.307  +7.005    -0.302
+Ni-64 -> Cu-64   -1.675  -2.240    -0.566
+Cu-64 -> Zn-64   +0.580  +0.535    -0.045
+Zn-64 -> Ga-64   -7.171  -8.710    -1.539
+Ga-64 -> Ge-64   -4.517  -5.935    -1.418
+
+pairing term ap A^(-3/4) ......... 1.503 MeV
+odd-odd above even-even (2 x pairing) .. 3.005 MeV
+Zmin of the chain (SEMF Z_min formula) .. 28.44
+mean |SEMF - AME| of the steps ... 0.744 MeV
+Cu-64 beta- Q, AME vs SEMF ....... 0.580 vs 0.535 MeV
+Cu-64 EC Q, AME vs SEMF .......... 1.675 vs 2.240 MeV

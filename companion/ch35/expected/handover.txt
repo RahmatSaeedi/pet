@@ -1,0 +1,33 @@
+Chapter 35 hand-over: tags a b m; source and date in the JSON
+nist.mu_en_rho_air.0p5MeV
+   0.02966 cm2/g (a)
+nist.mu_en_rho_air.0p6MeV
+   0.02953 cm2/g (a)
+icrp103.limit.occupational_effective_avg5
+   20 mSv/a (b)
+icrp103.limit.public_effective
+   1 mSv/a (b)
+icrp103.constraint.carer_per_episode
+   5 mSv/episode (b)
+dose.workflow.technologist_per_patient.unshielded
+   8.7378 uGy (m)
+dose.workflow.technologist_annual.unshielded
+   15.75 mSv/a (m)
+dose.workflow.technologist_annual.three_measures
+   2.446 mSv/a (m)
+finger.photon_dose_per_GBq.unshielded_syringe
+   0.92394 mGy/GBq (m)
+family.episode.reference_case
+   48.619 uSv/episode (m)
+intake.F18.toy_coefficient.low
+   4.9047e-12 Sv/Bq (m)
+intake.F18.toy_coefficient.high
+   2.4971e-11 Sv/Bq (m)
+alara.break_even_alpha.wall_A_to_wall_B
+   2.7105e+05 currency/person-Sv (m)
+bladder.cumulated_activity.first_void_2h
+   695.73 Bq s per Bq (m)
+monitor.exceed_constraint.probability_one_person
+   0.081754 - (m)
+monitor.detection_limit.one_badge_net
+   0.093055 mSv (m)

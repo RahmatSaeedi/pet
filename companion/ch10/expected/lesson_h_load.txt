@@ -1,0 +1,11 @@
+Flux depression by a homogenized target, phi/phi0 = 1/(1 + dSa2/S_eff)
+S_eff (least squares through 0) .. 0.0498 cm^-1
+water Sa2 + D2 B_z^2 in the trap .. 0.0181 cm^-1
+S_eff minus that (escape part) ... 0.0317 cm^-1
+dSa2 1/cm  phi/phi0 FV  1/(1+dSa2/S_eff)
+---------  -----------  ----------------
+0.002           0.9609            0.9614
+0.005           0.9078            0.9088
+0.010           0.8313            0.8328
+0.020           0.7119            0.7135
+0.050           0.4995            0.4990

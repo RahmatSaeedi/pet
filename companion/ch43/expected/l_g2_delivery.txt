@@ -1,0 +1,16 @@
+F-18 half-life ................... 109.77 min
+allowed decay factor ............. 2.0
+longest allowed transit .......... 109.77 min
+
+site   km  min  n  f_arr  f_last   GBq  <=limit
+----  ---  ---  -  -----  ------  ----  -------
+h_a    30   40  8  1.287   5.860  6.62      yes
+h_b   100   90  6  1.765   5.501  5.41      yes
+h_c   200  160  4  2.746   5.860  4.51       NO
+(f_arr at arrival; f_last at last injection; GBq at departure)
+
+vans needed (one per site) ....... 3
+vans available ................... 4
+external doses per day ........... 18
+vehicle trips at the gate, out + back .. 6
+total activity at departure ...... 16.54 GBq

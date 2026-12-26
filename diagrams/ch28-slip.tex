@@ -1,0 +1,20 @@
+% Chapter 28: cumulative phase slip in a uniform field, H- ion, harmonic 4,
+% 80 keV per turn, against turn number; the parabola of eq-ch28-slip-cum
+% dashed. Data: diagrams/data/ch28-slip.csv (companion/ch28/p_orbit.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=80, ymin=0, ymax=400,
+      xlabel={شماره دور $n$}, ylabel={لغزش فاز جمع‌شده (درجه)},
+      xtick={0,20,39,60,80}, ytick={0,90,180,270,360},
+      restrict x to domain=0:80]
+    \addplot[s1] table[x=turn, y=cum_deg, col sep=comma] {data/ch28-slip.csv};
+    \addplot[s2] table[x=turn, y=parab_deg, col sep=comma] {data/ch28-slip.csv};
+    \draw[sLimit] (axis cs:0,90) -- (axis cs:80,90);
+    \draw[cInkB, line width=0.5pt, densely dotted] (axis cs:39,0) -- (axis cs:39,90);
+    \node[note, anchor=south west] at (axis cs:1,92) {بهره انرژی صفر در $90^\circ$};
+    \node[note, anchor=north west] at (axis cs:40,80) {دور $39$، نزدیک $3.1\ \mathrm{MeV}$};
+    \legend{{جمع دور به دور},{سهمی}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

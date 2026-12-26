@@ -1,0 +1,11 @@
+Chapter 49, lesson g: how much water the tower evaporates
+circulating water L .............. 331.89 kg/s
+evaporation E (marching model) ... 3.9323 kg/s
+E if all heat were latent ........ 4.1206 kg/s
+share of heat leaving as sensible .. 4.57 % of latent-only E
+E / L ............................ 1.185 %
+E ................................ 14.218 m3/h
+E at full duty over a day ........ 341.2 m3/day
+E per MWh of heat rejected ....... 1.422 m3/MWh
+drift D (lesson h2) .............. 0.09207 kg/s
+D / E ............................ 2.341 %

@@ -1,0 +1,37 @@
+small tree: TOP = ELEC or CCF or (train A fails and train B fails)
+train X fails = pump X or valve X
+
+event                     meaning  probability
+-----  --------------------------  -----------
+PA     pump A independent failure    2.700e-03
+PB     pump B independent failure    2.700e-03
+VA                  valve A fails    1.000e-03
+VB                  valve B fails    1.000e-03
+CCF    common cause of both pumps    3.000e-04
+ELEC          shared supply fails    1.000e-04
+
+truth table (ELEC = CCF = 0): train A, train B, TOP
+PA VA  PB VB  train A  train B  TOP
+-----  -----  -------  -------  ---
+00        00        0        0    0
+00        01        0        1    0
+00        10        0        1    0
+00        11        0        1    0
+01        00        1        0    0
+01        01        1        1    1
+01        10        1        1    1
+01        11        1        1    1
+10        00        1        0    0
+10        01        1        1    1
+10        10        1        1    1
+10        11        1        1    1
+11        00        1        0    0
+11        01        1        1    1
+11        10        1        1    1
+11        11        1        1    1
+
+P(train A fails) ................. 3.6973e-03
+P(train B fails) ................. 3.6973e-03
+P(both trains fail) = product .... 1.3670e-05
+P(TOP), gate by gate ............. 4.1363e-04
+P(TOP), exact .................... 4.1363e-04

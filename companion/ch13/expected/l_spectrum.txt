@@ -1,0 +1,12 @@
+Thermal-leakage part of the water-temperature coefficient
+L2^2 = D2/Sa2 (EIR, fresh LEU) ... 2.4730 cm2
+ANL buckling B^2 ................. 7.8367e-03 1/cm2
+L2^2 B^2 ......................... 0.01938
+thermal non-leakage P_TNL ........ 0.98099
+mean water temperature ........... 317.15 K
+ANL slope 38-50 C (const. density) .. -8.070 pcm/C
+
+m in L2^2 ~ T^m  leakage pcm/C  rest pcm/C  leakage share
+---------------  -------------  ----------  -------------
+0.5                     -2.997      -5.073          0.371
+1.0                     -5.995      -2.075          0.743

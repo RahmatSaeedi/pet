@@ -1,0 +1,34 @@
+% Chapter 4: simplified Mo-99 -> Tc-99 level scheme (main paths only).
+% Energies and intensities: data/nuclear.d/ch04.yml (ENSDF, Browne & Tuli 2017).
+% Vertical scale is NOT proportional to energy.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{lab/.style={text=cInk, font=\footnotesize, fill=white, inner sep=1.5pt}}
+  % ---- Tc-99 levels; y positions are schematic
+  \foreach \y/\e in {0/0, 1.5/140.511, 2.4/142.684, 3.4/181.094, 5.0/509.125, 6.8/920.637}{
+    \draw[cInk, line width=0.8pt] (4,\y) -- (15,\y);
+    \node[anchor=west, text=cInkB, font=\footnotesize] at (15.1,\y) {$\e\ \mathrm{keV}$};
+  }
+  \draw[c3, line width=2.2pt] (4,2.4) -- (15,2.4);
+  \node[anchor=east, text=cInk, font=\footnotesize] at (3.9,2.4) {$^{99m}\mathrm{Tc}\ (6.0072\ \mathrm{h})$};
+  \node[anchor=east, text=cInk, font=\footnotesize] at (3.9,0) {$^{99}\mathrm{Tc}$};
+  % ---- parent
+  \draw[cInk, line width=0.8pt] (0,8.4) -- (3.2,8.4);
+  \node[anchor=south, font=\footnotesize] at (1.6,8.45) {$^{99}\mathrm{Mo}\ (65.924\ \mathrm{h})$};
+  % ---- beta branches
+  \draw[->, c1, line width=1.3pt] (2.4,8.4) -- (4.6,2.4) node[pos=0.55, anchor=east, lab] {$\beta^-\ 82.2\%$};
+  \draw[->, c1, line width=0.9pt] (3.0,8.4) -- (4.6,6.8) node[pos=0.45, anchor=south west, lab] {$16.4\%$};
+  \draw[->, c1, line width=0.7pt] (2.8,8.4) -- (4.6,5.0) node[pos=0.65, anchor=west, lab] {$1.16\%$};
+  % ---- gamma transitions (I(1+alpha) per 100 Mo-99 decays)
+  \draw[->, c2, line width=1.0pt] (6.5,6.8) -- (6.5,2.4) node[pos=0.3, anchor=west, lab] {$777.9\ (4.31)$};
+  \draw[->, c2, line width=1.0pt] (9.0,5.0) -- (9.0,2.4) node[pos=0.4, anchor=west, lab] {$366.4\ (1.21)$};
+  \draw[->, c5, line width=1.0pt, dash pattern=on 4pt off 2pt] (11.5,6.8) -- (11.5,3.4) node[pos=0.3, anchor=west, lab] {$739.5\ (12.2)$};
+  \draw[->, c5, line width=1.0pt, dash pattern=on 4pt off 2pt] (12.6,3.4) -- (12.6,1.5) node[pos=0.25, anchor=east, lab] {$40.6\ (4.90)$};
+  \draw[->, c5, line width=1.0pt, dash pattern=on 4pt off 2pt] (13.8,3.4) -- (13.8,0) node[pos=0.8, anchor=west, lab] {$181.1\ (6.95)$};
+  % ---- Tc-99m decay
+  \draw[->, c3, line width=1.0pt] (5.2,2.4) -- (5.2,1.5) node[midway, anchor=west, lab] {$2.17$};
+  \draw[->, c3, line width=1.0pt] (5.2,1.5) -- (5.2,0) node[midway, anchor=west, lab] {$140.5$};
+  \node[note, anchor=west] at (6.0,1.95) {گذار ایزومری خودش};
+\end{tikzpicture}}
+\end{document}

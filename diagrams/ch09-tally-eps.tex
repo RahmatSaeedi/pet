@@ -1,0 +1,25 @@
+% Chapter 9: the road of 1000 neutrons, first gate (fast fission). Below: who
+% makes 100 fissions in the fresh LEU benchmark core
+% (companion/ch09/expected/fission_split.txt).
+\input{_preamble}
+\input{_ch09-road}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \road{1}
+  \draw[c2, line width=0.8pt, densely dotted] (b1.south) -- (100.5mm,-14mm);
+  \begin{scope}[shift={(-11.5mm,-27mm)}, x=1.57mm, y=1mm]
+    \fill[c1!30] (0,0) rectangle (90.5,11);
+    \fill[c4!35] (90.5,0) rectangle (98.5,11);
+    \fill[c3!50] (98.5,0) rectangle (99.5,11);
+    \fill[c2] (99.5,0) rectangle (100,11);
+    \draw[cInkB] (0,0) rectangle (100,11);
+    \node[text=cInk] at (45,5.5) {۹۰ تا: اورانیم ۲۳۵، با نوترون حرارتی};
+    \node[text=cInk] at (94.5,5.5) {۸};
+    \node[note, anchor=north] at (80,-2.5) {با نوترون اپی‌ترمال};
+    \draw[cInkB, line width=0.4pt] (87,-5) -- (94,-5) -- (94,-0.3);
+    \node[note, anchor=north east] at (101,-8) {اورانیم ۲۳۵ با نوترون سریع: ۱ \quad اورانیم ۲۳۸: نیم};
+    \draw[cInkB, line width=0.4pt] (99.6,-8) -- (99.6,-0.3);
+    \node[note, anchor=south, text=cInk] at (50,12) {صد شکافت در قلب تازه، به تفکیک هسته و انرژی نوترون};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

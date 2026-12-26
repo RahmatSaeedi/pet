@@ -1,0 +1,22 @@
+WE 62-1: long-lead float analysis (A-1220, A-1235)
+planned project length ........... 422 d
+cost of a project day ............ 0.12 cu
+
+scenario                      slip d  cost cu
+----------------------------  ------  -------
+manufacture +40                   40     4.80
+vdesign +25                       25     3.00
+b_make +25                        15     1.80
+manufacture +40, vdesign +25      65     7.80
+b_make +25, b_design +6           21     2.52
+
+Buying days back on the critical activity manufacture (A-1220)
+cut d  new length  gained d  worth cu  if all counted
+-----  ----------  --------  --------  --------------
+5             417         5      0.60            0.60
+10            412        10      1.20            1.20
+15            412        10      1.20            1.80
+20            412        10      1.20            2.40
+40            412        10      1.20            4.80
+After cutting manufacture by 20 d the critical activities are:
+  spec tender eval award b_design b_make b_ship b_receive install

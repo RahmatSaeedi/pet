@@ -1,0 +1,12 @@
+% Chapter 62: lesson g-qual: 100 suppliers through an audit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blk] (a) at (12,0) {$100$ سازنده};
+  \node[blkC] (g) at (7.8,1.4) {$80$ توانا}; \node[blkWarn] (b) at (7.8,-1.4) {$20$ ناتوان};
+  \node[blkC] (gp) at (3.4,2.2) {$72$ پذیرفته}; \node[blk] (gr) at (3.4,0.7) {$8$ رد شده};
+  \node[blkWarn] (bp) at (3.4,-0.8) {$6$ پذیرفته}; \node[blk] (br) at (3.4,-2.3) {$14$ رد شده};
+  \draw[flow] (a.west) -- (g.east); \draw[flow] (a.west) -- (b.east); \draw[flow] (g.west) -- (gp.east); \draw[flow] (g.west) -- (gr.east); \draw[flow] (b.west) -- (bp.east); \draw[flow] (b.west) -- (br.east);
+  \node[note, text=cInk, anchor=east] at (1.7,0.7) {از $78$ سازنده پذیرفته\\$6$ تا ناتوان‌اند};
+\end{tikzpicture}}
+\end{document}

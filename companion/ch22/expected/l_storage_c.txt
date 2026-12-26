@@ -1,0 +1,9 @@
+Irradiated targets (teaching activities; P = A x E per decay)
+target  A TBq  keV/decay  P W at EOB  P W at 7 d
+------  -----  ---------  ----------  ----------
+Lu-177   20.0      181.3       0.581       0.280
+I-131    10.0      573.4       0.919       0.502
+fission target: 20 kW of fission for 6 d (teaching)
+  decay power at 1 h ............. 198.8 W
+  decay power at 1 d ............. 40.7 W
+  decay power at 1 week .......... 10.3 W

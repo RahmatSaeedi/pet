@@ -1,0 +1,12 @@
+% Chapter 63: lesson g-graph: documents and what each was made from.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{n/.style={blkA, minimum width=19mm, minimum height=9mm, font=\footnotesize, align=center, inner sep=1mm}}
+  \node[n] (src) at (11.4,2.2) {داده ورودی\\حفاظ}; \node[n] (shd) at (11.4,0) {محاسبه\\حفاظ}; \node[n, draw=c5, fill=c5!15] (wal) at (8.5,0) {نقشه دیوار};
+  \node[n] (str) at (6,2.2) {نقشه سازه}; \node[n] (fnd) at (8.5,2.2) {نقشه پی}; \node[n] (bim) at (2.6,0.5) {مدل\\سه‌بعدی}; \node[n] (duc) at (5.6,-1.4) {نقشه\\کانال هوا};
+  \node[n] (fan) at (5.6,-3.2) {محاسبه\\بادزن}; \node[n] (ele) at (2.6,-3.2) {نقشه برق}; \node[n] (doo) at (8.5,-4.7) {سفارش در}; \node[n] (tes) at (-0.2,2.2) {برنامه\\آزمون}; \node[n] (ab) at (-0.2,-0.6) {پرونده\\چون‌ساخت};
+  \foreach \a/\b in {src/shd,shd/wal,wal/str,wal/doo,wal/duc,wal/bim,str/fnd,str/bim,duc/fan,fan/ele,ele/bim,bim/tes,tes/ab,bim/ab} \draw[flow] (\a) -- (\b);
+  \draw[flow] (duc.west) to[bend left=18] (bim.south); \draw[flow] (bim.south east) to[bend left=12] (duc.north west); \draw[flow] (doo.west) -| (ele.south);
+\end{tikzpicture}}
+\end{document}

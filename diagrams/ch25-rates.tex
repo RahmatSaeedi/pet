@@ -1,0 +1,24 @@
+% Chapter 25: thermal and epithermal parts of the capture rate per target atom
+% in three positions, Lu-176 (left) and Mo-98 (right).
+% Data: diagrams/data/ch25-rates.csv (companion/ch25/l_b_rate.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=lu, width=72mm, height=64mm, ybar stacked, bar width=9mm,
+      xmin=0.4, xmax=3.6, ymin=0, xtick={1,2,3},
+      xticklabels={قلب, {تله شار\\(میانگین)}, {مرکز\\تله شار}}, xticklabel style={align=center},
+      ylabel={آهنگ هر اتم ($10^{-7}\ \mathrm{s^{-1}}$)}, title={لوتسیم ۱۷۶}]
+    \addplot[fill=c1!45, draw=c1] table[x expr=\coordindex+1, y=lu_th, col sep=comma] {data/ch25-rates.csv};
+    \addplot[fill=c2!45, draw=c2] table[x expr=\coordindex+1, y=lu_epi, col sep=comma] {data/ch25-rates.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(lu.east)}, anchor=west, xshift=22mm, width=72mm, height=64mm,
+      ybar stacked, bar width=9mm, xmin=0.4, xmax=3.6, ymin=0, xtick={1,2,3},
+      xticklabels={قلب, {تله شار\\(میانگین)}, {مرکز\\تله شار}}, xticklabel style={align=center},
+      ylabel={آهنگ هر اتم ($10^{-11}\ \mathrm{s^{-1}}$)}, title={مولیبدن ۹۸},
+      legend style={at={(-0.25,-0.3)}, anchor=north}]
+    \addplot[fill=c1!45, draw=c1] table[x expr=\coordindex+1, y=mo_th, col sep=comma] {data/ch25-rates.csv};
+    \addplot[fill=c2!45, draw=c2] table[x expr=\coordindex+1, y=mo_epi, col sep=comma] {data/ch25-rates.csv};
+    \legend{{بخش حرارتی $g\sigma_0\phi_\mathrm{th}$}, {بخش اپی‌ترمال $I_0\phi_\mathrm{th}/f$}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

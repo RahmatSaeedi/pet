@@ -1,0 +1,24 @@
+WE 62-4: scorings, a weight shift and a discount rate (A-1227, A-1228)
+bid  total score  TCO r=0.06  TCO r=0.12
+---  -----------  ----------  ----------
+P        85.9333      189.09      149.87
+Q        86.6226      168.04      134.84
+R        81.9111      197.83      151.44
+S        86.3748      165.18      135.96
+
+first and second by the ratio rule .. Q S
+margin ........................... 0.2478 points
+price weight at which they tie ... 0.3813
+relative change from 0.40 ........ -4.69 %
+TCO winner at r = 0.06 ........... S
+TCO winner at r = 0.12 ........... Q
+price winner ..................... R
+weighted-score winner (ratio rule) .. Q
+discount rate where S and Q tie .. 0.09815
+
+Winners of four questions:
+  price alone .................... R
+  weighted score ................. Q
+  TCO at 6 % ..................... S
+  TCO at 12 % .................... Q
+distinct winners among the four .. 3

@@ -1,0 +1,16 @@
+% Chapter 16, lesson d-groups: Bondarenko factor of U-238 capture, group
+% 3-10 eV, 293.6 K, against the dilution; the points are the stored table.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=110mm, height=66mm, xmode=log, xmin=10, xmax=100000, ymin=0, ymax=1,
+      xlabel={سطح مقطع رقت $\sigma_d$ ($\mathrm b$)}, ylabel={ضریب خودحفاظی $f$}, ytick={0,0.2,0.4,0.6,0.8,1}]
+    \addplot[s1] table[x=s, y=f, col sep=comma] {data/ch16-fgroup.csv};
+    \addplot[only marks, mark=*, mark size=1.9pt, color=cInk] table[x=s, y=f, col sep=comma] {data/ch16-fgroup-table.csv};
+    \draw[sLimit] (axis cs:522,0) -- (axis cs:522,0.1774) -- (axis cs:10,0.1774);
+    \node[note, anchor=west, text=cInk] at (axis cs:560,0.06) {سلول محک، $522$ بارن};
+    \node[note, anchor=south west, text=cInk] at (axis cs:11,0.185) {$f=0.177$};
+    \node[note, anchor=south east] at (axis cs:9000,0.71) {نقطه‌های جدول};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

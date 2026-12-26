@@ -1,0 +1,18 @@
+Lesson g-be: beryllium against water as a reflector (Ch 10 slab)
+Be density (Materion) ............ 1.85 g/cm3
+N(Be) ............................ 1.2362e+23 1/cm3
+water: D1, Sigma_a1 .............. 1.1518, 2.4557e-03
+water: Sigma_12, Sigma_a2 ........ 5.1658e-02, 1.8081e-02
+be: D1, Sigma_a1 ................. 0.7703, -7.1400e-04
+be: Sigma_12, Sigma_a2 ........... 6.1550e-03, 1.3182e-03
+slab k, water reflector .......... 1.26593
+slab k, Be reflector ............. 1.42728
+reactivity gained, Be vs water ... 8930 pcm
+depth cm  phi1 water  phi1 Be  phi2 water  phi2 Be
+--------  ----------  -------  ----------  -------
+0.00           0.608    0.875       1.596    1.451
+2.00           0.394    0.735       2.730    1.868
+3.85           0.264    0.624       2.671    2.092
+5.00           0.205    0.562       2.423    2.168
+10.00          0.070    0.350       1.178    2.072
+fluxes relative to the core averages of the same slab

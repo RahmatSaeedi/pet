@@ -1,0 +1,234 @@
+{
+ "grading.uniform_over_optimum_exposure": {
+  "value": 16.869042926796865,
+  "unit": "ratio",
+  "note": "what remains with an equal split over what remains with the best split, law exp(-e/tau); 3 to 70 when law and inputs vary; w = [1000.0, 30.0, 1.0], n = [2, 10, 60], tau = 10.0, E = 1500 effort units (A-1320, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "grading.effort_step_first_second": {
+  "value": 35.06557897319983,
+  "unit": "effort unit",
+  "note": "tau ln(w1/w2) per item with all three grades active; tau = 10.0, w1/w2 = 33.33 (A-1320, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "categ.decades_for_wrong_side_5pct": {
+  "value": 0.784794626321274,
+  "unit": "decades",
+  "note": "z(0.95) sigma_ln / ln 10, assessment uncertainty factor 3.0 (A-1321, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "categ.best_conservative_factor": {
+  "value": 6.0,
+  "unit": "ratio",
+  "note": "k minimising 20 P(under) + 1 P(over) over a log-uniform population on [0.01, 10000] among [1.0, 2.0, 3.0, 6.0, 10.0, 20.0] (A-1321, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "sets.graded_share_of_uniform": {
+  "value": 0.5486111111111112,
+  "unit": "fraction",
+  "note": "element instances with sets of sizes [8, 6, 4] over everyone at the top grade; counts [2, 10, 60] (A-1322, A-1320, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "assure.interval_for_target_mean": {
+  "value": 1.547375847929389,
+  "unit": "a",
+  "note": "longest interval with mean effectiveness >= 0.8; lambda = 0.3/a (A-1323, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "assure.best_interval_exact": {
+  "value": 1.313954958978937,
+  "unit": "a",
+  "note": "minimum of L(1 - m(T)) + c/T, m the mean share of valid entries; lambda = 0.3/a, c = 4.0, L = 20.0 (A-1323, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "interface.expected_conflicts": {
+  "value": 36.0,
+  "unit": "count",
+  "note": "n_S n_P q = 40 x 30 x 0.03 (A-1324, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "interface.left_after_joint_reviews": {
+  "value": 2.25,
+  "unit": "count",
+  "note": "E0 (1-r)^s, r = 0.5, s = 4 stages (A-1324, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "interface.left_after_separate_reviews": {
+  "value": 23.619600000000002,
+  "unit": "count",
+  "note": "E0 (1-r v)^s, r = 0.5, v = 0.2, s = 4 (A-1324, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "priority.ordered_share_of_tables": {
+  "value": 0.02197265625,
+  "unit": "fraction",
+  "note": "n!/2^(n(n-1)/2) with n = 6 classes (A-1325, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "change.unrouted_per_year_form_B": {
+  "value": 2.1600000000000006,
+  "unit": "count per a",
+  "note": "N phi (1-a)(1-c_board); N = 150, phi = 0.12, a = 0.6, board catch 0.7 (A-1326, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "epbasis.sum_of_sources": {
+  "value": 1.1,
+  "unit": "ratio",
+  "note": "sum of the indices of three documents, each below the border 1; [0.45, 0.35, 0.3] (A-1327, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "roster.p_all_filled_independent": {
+  "value": 0.9635640401798581,
+  "unit": "fraction",
+  "note": "a complete meeting: a = 0.85, duties 12 of which 3 need two of five, the rest one of three (A-1328, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "roster.p_all_filled_mixture": {
+  "value": 0.7228746027491092,
+  "unit": "fraction",
+  "note": "(1-q) P(all filled | a) + q P(all filled | a_low) with a = 0.85, a_low = 0.5, q = 0.3 (share of thin weeks), roles 12 of which 3 need two of five, the rest one of three (A-1328, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "notify.last_arrival_binary_tree": {
+  "value": 14.0,
+  "unit": "min",
+  "note": "copying of a document, each holder copies for two others in fixed order; not taught in the chapter; N = 24, tau = 2.0 min (A-1329, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "notify.last_arrival_dynamic": {
+  "value": 10.0,
+  "unit": "min",
+  "note": "copying of a document, every holder goes on copying; N = 24, tau = 2.0 min (A-1329, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "cover.fraction_functions_exercised": {
+  "value": 0.9,
+  "unit": "fraction",
+  "note": "10 duties of answering a letter, kinds of exercise per year [4, 2, 2, 1], 5 years (A-1330, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "calendar.peak_aligned": {
+  "value": 112.0,
+  "unit": "effort unit",
+  "note": "all obligations start together; periods [1, 4, 6, 8, 12, 20] quarters (A-1331, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "calendar.peak_levelled": {
+  "value": 62.0,
+  "unit": "effort unit",
+  "note": "best offsets (0, 0, 1, 1, 3, 2), periods [1, 4, 6, 8, 12, 20] quarters, effort [2.0, 12.0, 10.0, 8.0, 20.0, 60.0] (A-1331, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "learn.backlog_fixed_point": {
+  "value": 12.834224598930481,
+  "unit": "count",
+  "note": "open findings just after an exercise, f/(c(1-r)), f = 6.0, c = 0.55, r = 0.15 (A-1332, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "pairs.draft_matrix_implied_pairs_covered_share": {
+  "value": 0.6470588235294118,
+  "unit": "fraction",
+  "note": "11 of 17 pairs implied by the DRAFT authority matrix, which is deliberately faulty (functions [7, 8] do not have exactly one A), are covered by the 12 agreements (A-1333, A-1334, c); the repaired matrix (WE 67-1) gives 11 of 16 = 0.6875 and is NOT published",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "relay.p_intact_free_form": {
+  "value": 0.19371148445850087,
+  "unit": "fraction",
+  "note": "(1-l)^(m k), l = 0.05, m = 8, k = 4 (A-1335, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "relay.p_intact_standard_with_readback": {
+  "value": 0.9379448889735361,
+  "unit": "fraction",
+  "note": "(1-l(1-c_rb))^(m k), l = 0.01, c_rb = 0.8, m = 8, k = 4 (A-1335, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "command.share_cells_defined": {
+  "value": 0.4166666666666667,
+  "unit": "fraction",
+  "note": "15 of 36 state-event cells have a rule (A-1336, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "joint.minimum_exercises": {
+  "value": 4.0,
+  "unit": "count",
+  "note": "exact cover of 17 implied pairs by rooms of at most 4 organisations (A-1337, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "joint.exercises_all_pairs": {
+  "value": 5.0,
+  "unit": "count",
+  "note": "fewest exercises that bring every two of 7 organisations into one room of four at least once (A-1337, A-1338, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "joint.exercises_all_pairs_twice": {
+  "value": 7.0,
+  "unit": "count",
+  "note": "fewest exercises that bring every two of 7 organisations into one room of four at least twice: bound 42/6, attained (A-1337, A-1338, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "roster.p_all_filled_same_mean": {
+  "value": 0.8175866427961086,
+  "unit": "fraction",
+  "note": "independent absence with the mean attendance 0.745 of the mixture; this, not the key with a = 0.85, is the fair partner of the mixture (A-1328, c)",
+  "tag": "m",
+  "source": "Chapter 67 teaching models (register group govern67, A-1320 ... A-1339, tag c; no framework document was opened)",
+  "retrieved": "2026-12-24"
+ }
+}

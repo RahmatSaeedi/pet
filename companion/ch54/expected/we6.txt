@@ -1,0 +1,10 @@
+WE 54-6: the same matrix with other weights
+weights sum ...................... 1.00
+sprinkler water .................. 3.200
+water mist ....................... 3.800
+clean agent ...................... 3.600
+inert gas ........................ 3.300
+top: water mist
+gap clean agent - inert gas, A-1078 weights .. 0.000
+gap clean agent - inert gas, new weights .. 0.300
+gap water mist - clean agent, new weights .. 0.200

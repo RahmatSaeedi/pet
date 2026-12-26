@@ -1,0 +1,30 @@
+Second way for the money of the puzzle: no random numbers
+(sum of the ten items for a fixed cause by convolution, then the
+integral over the cause), against the simulation of l_eighty
+rho  integral  simulation  difference      se
+---  --------  ----------  ----------  ------
+0.0    0.9822      0.9823     +0.0001  0.0002
+0.3    0.8847      0.8846     -0.0001  0.0005
+0.6    0.8347      0.8338     -0.0009  0.0006
+0.9    0.8067      0.8057     -0.0010  0.0006
+1.0    0.8000      0.7989     -0.0011  0.0006
+rho 0.3 with cells half as wide .. 0.884683
+   and as above .................. 0.884683
+
+Second way for the contingency (Mcu)
+level  lines and risks  lines only  risks add
+-----  ---------------  ----------  ---------
+0.5              1.700       0.175      1.525
+0.6              2.387       0.782      1.605
+0.7              3.154       1.457      1.697
+0.8              4.095       2.281      1.813
+0.9              5.488       3.490      1.999
+0.8 with cells half as wide ...... 4.0947
+
+Is it the SHAPE of a task's duration?  Same mean and sd, lognormal
+each task             mean d  P(<= 422)       se  P80 d
+--------------------  ------  ---------  -------  -----
+pert                   456.3    0.02179  0.00033  472.2
+pert, lognormal twin   456.3    0.02116  0.00032  471.2
+tri                    486.7    0.00030  0.00004  507.0
+tri, lognormal twin    486.5    0.00068  0.00006  505.3

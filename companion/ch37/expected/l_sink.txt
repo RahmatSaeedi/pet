@@ -1,0 +1,45 @@
+Loss of heat sink: the teaching pool with no heat removal
+pool M cp ........................ 830.0 MJ/K
+heat of vaporisation at 100 C (Ch 22 table) .. 2256 kJ/kg
+heating rate at 10 MW, all heat in the pool .. 43.4 K/h
+energy to bring the pool to 100 C .. 51.46 GJ
+
+shutdown after min  rise at +1 d K  rise at +1 wk K  boil at day
+------------------  --------------  ---------------  -----------
+0                              5.7             18.4        121.4
+10                            12.9             25.6         78.9
+30                            27.4             40.1         33.3
+60                            49.1             61.8          7.2
+120                            nan              nan          nan
+(shutdown at the given time after the sink is lost; rise = the
+ adiabatic pool rise from the loss of sink, operating energy plus
+ decay energy since shutdown; day = days after shutdown, nan if the
+ operating energy alone already boils the pool)
+
+Time until the pool reaches 100 C, shutdown at once (Ch 36)
+core after one cycle ............. 121.3 d
+equilibrium core ................. 38.0 d
+equilibrium core and full rack ... 23.6 d
+
+day  adiabatic C  boiled t  UA 0.8 kW/K C  boiled t
+---  -----------  --------  -------------  --------
+1           43.7       0.0           43.5       0.0
+7           56.4       0.0           51.0       0.0
+30          76.6       0.0           47.6       0.0
+90          95.0       0.0           40.7       0.0
+120         99.8       0.0           39.9       0.0
+150        100.0       1.3           39.4       0.0
+200        100.0       2.8           38.9       0.0
+adiabatic pool first reaches 100 C (shutdown at 0) .. 121.4 d
+lossy pool maximum temperature ... 51.8 C
+lossy pool time of maximum ....... 11.3 d
+(one-cycle core; the loss is 0.8 kW for each kelvin above 38 C)
+the same pool in Chapter 36's program (owner of this case):
+  core after one cycle ........... 51.8 C on day 11.3
+  equilibrium core and full rack .. 61.6 C on day 17.5
+steady rise for the decay power of day 1 .. 43 K
+time constant M cp / UA .......... 12.0 d
+water above the core top (A x 8.5 m) .. 203 t
+boil-off rate at 90 d (adiabatic bound) .. 2.9 kg/h
+(boil-off gives the time scale of inventory loss from a hot pool;
+ the lossy pool rests on one assumed coefficient, U-364)

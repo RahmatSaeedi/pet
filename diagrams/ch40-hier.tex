@@ -1,0 +1,10 @@
+% Chapter 40: how a sentence becomes binding on the campus.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkA, minimum width=42mm] (a) at (10,1.4) {سند آژانس\\الزام یا راهنما}; \node[blkA, minimum width=42mm] (b) at (10,-1.4) {استاندارد مهندسی};
+  \node[blkD, minimum width=40mm, minimum height=20mm] (c) at (4.9,0) {قانون یا مقررات کشور،\\مجوز یا قرارداد پردیس}; \node[blkC, minimum width=30mm] (d) at (0,0) {پردیس};
+  \draw[flowinfo] (a.west) -- (c.north east); \draw[flowinfo] (b.west) -- (c.south east); \draw[flow] (c) -- node[note, above] {ملزم می‌کند} (d);
+  \node[note] at (6.4,1.6) {نامش را می‌برد}; \node[note] at (4.9,-2.7) {بدون چنین متنی، سند پردیس را ملزم نمی‌کند};
+\end{tikzpicture}}
+\end{document}

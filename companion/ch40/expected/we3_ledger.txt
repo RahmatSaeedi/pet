@@ -1,0 +1,31 @@
+closing the book's open items
+snapshot read 2026-12-24 (files grow; counts are of that day)
+
+U-ids declared ................... 628
+classified as closed (C) ......... 34
+classified as open, with a route (R V J G M D) .. 239
+not classified (X) ............... 355
+routes that BLOCK a claim (R V J) .. 165
+routes that allow a BOUNDED statement (G M D) .. 74
+
+hand check of the keyword reader, fixed sample of 15 ids
+snippet readable by a human ...... 13
+reader agrees with the human ..... 6
+agreement ........................ 0.46
+
+id   reader  hand
+30     X      G
+32     D      D
+59     X      ?
+130    G      G
+131    G      M
+177    G      V
+179    M      M
+200    G      V
+216    M      M
+220    X      M
+256    X      M
+328    M      M
+329    X      R
+901    C      C
+903    X      ?

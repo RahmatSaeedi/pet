@@ -1,0 +1,24 @@
+classification of generic campus SSCs (teaching decision function)
+id   class  seismic  quality   E (Gy/a)
+s1   SC-1   I        Q1         3.29e-04
+s2   SC-1   I        Q1         1.64e-04
+s3   SC-1   I        Q1         6.58e-05
+s4   SC-1   I        Q1         1.31e-05
+s5   SC-1   I        Q1         3.93e-06
+s6   SC-2   II       Q2         2.62e-07
+s7   SC-2   II       Q2         1.31e-07
+s8   SC-1   I        Q1         5.61e-06
+s9   SC-3   III      Q3         5.40e-09
+s10  SC-2   II       Q2         4.00e-07
+s11  SC-2   II       Q2         5.00e-07
+s12  SC-2   II       Q2         3.00e-08
+s13  NC     none     commercial 0.00e+00
+
+classes that change when every threshold is multiplied by:
+  x0.1   -> 5 of 13 SSCs change
+  x0.3   -> 3 of 13 SSCs change
+  x3     -> 0 of 13 SSCs change
+  x10    -> 3 of 13 SSCs change
+
+s8 with the catalogue frequency 0.0380 (E) .. 2.27e-03
+s8 class with that frequency ..... SC-1

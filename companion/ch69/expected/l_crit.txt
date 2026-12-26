@@ -1,0 +1,31 @@
+Criticality index and cruciality (A-1371)
+lognormal s = 0.25; histories n = 200000
+task         plan d  planned crit.      CI  cruciality  rank corr
+-----------  ------  -------------  ------  ----------  ---------
+b_make          150             no  0.4169      0.4955     0.4260
+manufacture     120            yes  0.5831      0.4928     0.4639
+install          45            yes  1.0000      0.2817     0.2708
+tender           45            yes  1.0000      0.2790     0.2706
+vdesign          60            yes  0.5831      0.2313     0.2204
+spec             30            yes  1.0000      0.1865     0.1814
+award            25            yes  1.0000      0.1582     0.1524
+b_design         50             no  0.4169      0.1404     0.1269
+eval             20            yes  1.0000      0.1252     0.1211
+ship             30            yes  0.5831      0.1144     0.1084
+b_ship           40             no  0.4169      0.1128     0.1026
+vdata_ok         30            yes  0.5831      0.1123     0.1091
+fat              10            yes  0.5831      0.0372     0.0360
+receive           7            yes  0.5831      0.0264     0.0264
+b_receive         7             no  0.4169      0.0188     0.0183
+excavate         60             no  0.0000     -0.0002     0.0000
+foundation       90             no  0.0000     -0.0006    -0.0008
+embeds           25             no  0.0000     -0.0026    -0.0022
+
+largest standard error of a criticality index .. 0.00112
+tasks critical in the plan ....... 11
+tasks whose CI is below 1 among those .. 6
+tasks not critical in the plan but critical in some history .. 4
+sum of cruciality-squared (linear share of variance) .. 0.8351
+float of the foundation path in the plan (Chapter 62) .. 227.0 d
+   criticality index of foundation .. 0.0000
+   criticality index of excavate .. 0.0000

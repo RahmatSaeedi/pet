@@ -1,0 +1,11 @@
+% Chapter 49: growth against wash-out
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=24, ymode=log, ymin=0.3, ymax=3000, xlabel={زمان (ساعت)}, ylabel={جمعیت، نسبت به آغاز}, ytick={1,10,100,1000}, yticklabels={$1$,$10$,$100$,$1000$}]
+    \addplot[s5, domain=0:24] {exp((0.34657-0.04739)*x)}; \addplot[s1, domain=0:24] {exp(-0.04739*x)}; \addplot[s2, domain=0:24] {exp((0.04621-0.04739)*x)};
+    \node[note, text=cInk, anchor=south east] at (axis cs:15,130) {دو برابر شدن در $2$ ساعت}; \node[note, text=cInk, anchor=south west] at (axis cs:11,1.1) {دو برابر شدن در $15$ ساعت}; \node[note, text=cInk, anchor=north east] at (axis cs:11,0.56) {بدون رشد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

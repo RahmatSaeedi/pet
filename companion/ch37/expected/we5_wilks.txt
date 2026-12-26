@@ -1,0 +1,15 @@
+WE 37-5: order-statistic coverage by simulation
+n for 95/95 first order .......... 59
+closed form coverage 1 - 0.95^n .. 0.95151
+draws   coverage       se  (MC-exact)/se
+------  --------  -------  -------------
+2000     0.95050  0.00485          -0.21
+20000    0.95030  0.00154          -0.78
+200000   0.95193  0.00048           0.89
+(independent of the closed form: sampling against counting the
+ binomial; agreement is within the quoted standard error)
+
+Second order (the second largest of n bounds the quantile)
+n for r = 2 ...................... 93
+confidence at n = 93 ............. 0.95002
+confidence at n = 92 ............. 0.94786

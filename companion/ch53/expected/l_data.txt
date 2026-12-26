@@ -1,0 +1,72 @@
+F-18 half-life (book data) ....... 109.7700 min
+decay constant ................... 6.314541e-03 1/min
+
+a wrong clock changes the decay-corrected activity
+clock error  0.5 min: relative error 0.3152 % ; of 50.0 GBq = 0.1576 GBq
+clock error  1.0 min: relative error 0.6295 % ; of 50.0 GBq = 0.3147 GBq
+clock error  2.0 min: relative error 1.2550 % ; of 50.0 GBq = 0.6275 GBq
+clock error  5.0 min: relative error 3.1079 % ; of 50.0 GBq = 1.5540 GBq
+first-order estimate ln2 dt / T .. 0.012629
+exact 1 - exp(-ln2 dt/T) ......... 0.012550
+
+activity balance of an invented lot (all times from EOB)
+EOB activity ..................... 50.00 GBq
+decay-corrected yield (assumed) .. 0.60
+product at calibration time (55 min) .. 21.1978 GBq
+dose    time (min)   share   A at dispensing
+-----  -----------  ------  ----------------
+1               70    0.28            5.3990
+2               85    0.22            3.8587
+3              100    0.18            2.8718
+4              115    0.14            2.0318
+5              130    0.10            1.3201
+6              145    0.08            0.9607
+sum of shares .................... 1.00
+sum of doses decayed back to t_cal .. 21.1978 GBq
+balance (product - sum) / product .. 0.00e+00
+planted: dose 4 recorded with the dispensing clock 2 min early
+sum with the wrong time on dose 4 .. 21.1606 GBq
+apparent shortfall ............... 1.7570e-03
+expected, share_4 x error ........ 1.7570e-03
+smallest single-dose clock error that a balance tolerance can see
+tol      dose   share   eps needed  clock (min)
+------  -----  ------  -----------  -----------
+0.01        4    0.14       0.0714        11.74
+0.01        1    0.28       0.0357         5.76
+0.01        6    0.08       0.1250        21.15
+0.02        4    0.14       0.1429        24.41
+
+hash chain of an audit log: 8 records, first 12 hex digits
+  1  bf40fd91d93b
+  2  e8507d679f5f
+  3  4effa6aafbe3
+  4  bca9112fbc56
+  5  d740c1f9b0b5
+  6  edc6071a245c
+  7  8b07f018e111
+  8  6056fdfd33b4
+record 3 altered: first differing link .. 3
+links that differ (3 .. 8) ....... 6
+
+genealogy of an invented lot: raw lots -> runs -> batches -> vials -> doses
+forward from WL1: 14 nodes, vials 6, sites S_a,S_b,S_c
+forward from KIT1: 12 nodes, vials 6, sites S_a,S_b,S_c
+forward from KIT2: 4 nodes, vials 2, sites S_d
+backward from V6: B3, KIT1, RUN2, WL1
+backward from V5: B2, KIT1, RUN2, WL1
+backward from V1: B1, KIT1, RUN1, WL1
+common upstream of V5 and V6: KIT1, RUN2, WL1
+common upstream of V1, V5, V6: KIT1, WL1
+share of the 8 vials reached from WL1: 0.750
+share of the 8 vials reached from WL2: 0.250
+share of the 8 vials reached from KIT1: 0.750
+share of the 8 vials reached from KIT2: 0.250
+vials with no upstream record (orphans): none
+
+backup interval: records lost at a failure that is uniform in time
+backup interval .................. 24 h
+batches per day (assumed) ........ 2.0
+records per batch (A-1046) ....... 120
+records created per day .......... 240
+worst-case records at risk ....... 240
+mean records at risk ............. 120

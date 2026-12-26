@@ -1,0 +1,21 @@
+% Chapter 24: which of the four mechanisms acts in which material. Filled circle:
+% taught with that material; open circle: present there too; dash: no contact with water.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x/\t in {9/آلومینیم غلاف, 6.6/مغز سوخت, 4.2/بریلیم, 1.8/فولاد}
+     \node[font=\small\bfseries, align=center, text width=21mm] at (\x,0.95) {\t};
+  \foreach \y/\c/\t/\s in {0/c5/جابه‌جا شدن اتم/جابه‌جایی اتم, -1.05/c4/تبدیل به عنصر دیگر/سیلیسیم و لیتیم و نیکل ۵۹,
+       -2.1/c2/به جا گذاشتن گاز/هلیم و کریپتون و زنون, -3.15/c1/خوردگی سطح/آب و فلز}
+     { \node[anchor=east, align=right] at (14.9,\y) {}; \fill[\c] (14.62,\y-0.12) rectangle (14.86,\y+0.12);
+       \node[anchor=east, text=cInk] at (14.45,\y) {\t};
+       \draw[draw=cGridline, line width=0.5pt] (0.5,\y-0.52) -- (14.9,\y-0.52); }
+  \draw[draw=cInkB, line width=0.7pt] (0.5,0.5) -- (14.9,0.5);
+  \tikzset{f/.style={circle, draw=#1, fill=#1, minimum size=4.2mm, inner sep=0pt},
+           o/.style={circle, draw=#1, line width=0.9pt, fill=white, minimum size=4.2mm, inner sep=0pt}}
+  \node[f=c5] at (9,0) {}; \node[o=c5] at (6.6,0) {}; \node[o=c5] at (4.2,0) {}; \node[o=c5] at (1.8,0) {};
+  \node[f=c4] at (9,-1.05) {}; \node[o=c4] at (6.6,-1.05) {}; \node[f=c4] at (4.2,-1.05) {}; \node[f=c4] at (1.8,-1.05) {};
+  \node[o=c2] at (9,-2.1) {}; \node[f=c2] at (6.6,-2.1) {}; \node[f=c2] at (4.2,-2.1) {}; \node[f=c2] at (1.8,-2.1) {};
+  \node[f=c1] at (9,-3.15) {}; \node[text=cMuted] at (6.6,-3.15) {--}; \node[o=c1] at (4.2,-3.15) {}; \node[o=c1] at (1.8,-3.15) {};
+\end{tikzpicture}}
+\end{document}

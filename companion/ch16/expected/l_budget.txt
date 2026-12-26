@@ -1,0 +1,10 @@
+One calculation, one budget: diffusion of the core row
+exact k of the diffusion equation (nodal) .. 1.060454
+k of the transport equation (Monte Carlo) .. 1.07099 +- 0.00111
+its relative standard error ...... 104 x 1e-5
+relative errors, in units of 1e-5, on the Monte Carlo value:
+h cm      k FD  mesh  diffusion  together
+----  --------  ----  ---------  --------
+0.50  1.059314  -106       -984     -1090
+0.25  1.060168   -27       -984     -1010
+halving the cells changes the sum by .. -7.3 %

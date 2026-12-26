@@ -1,0 +1,11 @@
+Equivalent cylinder with the benchmark trap, uniform burnup
+burnup %        k  excess $  centre/fuel  peaking
+--------  -------  --------  -----------  -------
+0.00      1.18055    +21.02        6.756    2.502
+5.00      1.11502    +14.18        6.872    2.516
+9.94      1.10047    +12.55        6.760    2.504
+29.29     1.03657     +4.85        6.231    2.443
+48.36     0.95867     -5.93        5.551    2.348
+
+ANL keff BOL (mixed burnup, Xe) .. 1.02127
+ANL keff EOL (mixed burnup, Xe) .. 1.00142

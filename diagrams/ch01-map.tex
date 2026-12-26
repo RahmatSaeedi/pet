@@ -1,0 +1,39 @@
+% Chapter 1 map. Top: the clock of one syringe (hospital B, WE 1-3), time to
+% the right, read from right to left, i.e. backwards. Bottom: from one patient
+% to the requirement. Times: companion/ch01/expected/we3_eob.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \tikzset{bar/.style={draw=white, line width=1pt},
+           q/.style={font=\footnotesize, text=cInkB, align=center},
+           st/.style={minimum width=23mm, minimum height=9mm, text width=21mm, align=center, font=\footnotesize\bfseries}}
+  % ---- the day of one syringe
+  \fill[c4!30, bar] (0,0) rectangle (0.27,0.62);
+  \fill[c4!30, bar] (0.27,0) rectangle (1.9,0.62);
+  \fill[c3!30, bar] (1.9,0) rectangle (4.06,0.62);
+  \fill[cRule!70, bar] (4.06,0) rectangle (4.88,0.62);
+  \fill[c2!32, bar] (4.88,0) rectangle (9.75,0.62);
+  \fill[cGridline, bar] (9.75,0) rectangle (13,0.62);
+  \node[text=cInk] at (1.0,0.31) {سنتز};
+  \node[text=cInk] at (2.98,0.31) {کنترل کیفیت};
+  \node[text=cInk] at (7.3,0.31) {جاده};
+  \node[text=cInk] at (11.4,0.31) {انتظار};
+  \foreach \x/\t in {0/10{:}00, 4.88/11{:}30, 9.75/13{:}00, 13/14{:}00}
+    {\draw[cInkB, line width=0.6pt] (\x,0) -- (\x,-0.14); \node[text=cInkB] at (\x,-0.42) {$\t$};}
+  \node[text=c5, font=\footnotesize\bfseries, align=center] at (0,1.12) {باریکه\\خاموش};
+  \node[text=c1, font=\footnotesize\bfseries, align=center] at (13,1.12) {تزریق};
+  \draw[flow, draw=c1, line width=1.4pt] (12.2,1.12) -- node[above, text=c1, font=\small\bfseries] {مسیر ما: رو به عقب} (0.95,1.12);
+  % ---- from one patient to a requirement (right to left)
+  \node[blkA, st] (a) at (12,-2.1) {یک بیمار};
+  \node[blkB, st] (b) at (9.1,-2.1) {یک روز};
+  \node[blkD, st] (c) at (6.2,-2.1) {یک سال\\تا ده سال};
+  \node[blkC, st] (d) at (3.3,-2.1) {ظرفیت};
+  \node[blkWarn, st] (e) at (0.4,-2.1) {الزام};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \node[q] at (12,-3.15) {چه ردیابی؟\\چقدر در ساعت ۱۰؟};
+  \node[q] at (9.1,-3.15) {یک سری ساخت\\یا دو تا؟};
+  \node[q] at (6.2,-3.15) {چند اسکن؟\\چقدر مطمئن؟};
+  \node[q] at (3.3,-3.15) {اول چه چیزی\\کم می‌آید؟};
+  \node[q] at (0.4,-3.15) {چطور بنویسیم\\که آزمودنی باشد؟};
+\end{tikzpicture}}
+\end{document}

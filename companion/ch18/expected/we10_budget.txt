@@ -1,0 +1,35 @@
+Foil-pair results (F_Cd = 1, G_th = 1; Hogdahl convention)
+r_bare ........................... 1.19586e-08 1/s
+r_cd ............................. 8.89227e-09 1/s
+phi_th ........................... 3.1083e+13 1/(cm2 s)
+phi_epi .......................... 5.7370e+12 1/(cm2 s)
+f = phi_th/phi_epi ............... 5.418
+
+Contributions c_i u_i / phi_th (percent), largest first
+input      type  u_rel %  contrib %
+---------  ----  -------  ---------
+eps           B   2.0000     2.0000
+m_bare        B   0.5000     1.9500
+F_cd          B   0.5000     1.4500
+m_cd          B   0.5000     1.4500
+w_au          B   1.0000     1.0000
+live_bare     B   0.2000     0.7800
+live_cd       B   0.2000     0.5800
+G_th          B   0.3000     0.3000
+t_irr         B   0.1925     0.1923
+C_bare        A   0.0467     0.1820
+
+Combined relative standard uncertainties (GUM)
+u_rel phi_th ..................... 3.762 %
+u_rel phi_epi .................... 2.974 %
+u_rel f .......................... 4.008 %
+
+Monte Carlo, 200000 samples: mean, u_rel and 95 % interval
+quantity        mean  u_rel %       2.5 %      97.5 %
+--------  ----------  -------  ----------  ----------
+phi_th    3.1096e+13    3.762  2.8839e+13  3.3419e+13
+phi_epi   5.7417e+12    2.976  5.4154e+12  6.0864e+12
+f         5.4187e+00    4.014  4.9968e+00  5.8509e+00
+GUM interval phi_th, k_cov = 2: low .. 2.8744e+13
+GUM interval phi_th, k_cov = 2: high .. 3.3421e+13
+true phi_th of the synthetic record .. 3.1000e+13

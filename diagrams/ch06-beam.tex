@@ -1,0 +1,20 @@
+% Chapter 6: distance to the first collision of a 1 eV neutron in water at
+% 38 C. Histogram of 200000 Monte Carlo flight distances x = -ln(1-xi)/Sigma_t
+% against the density Sigma_t exp(-Sigma_t x) (eq-ch06-first-pdf).
+% Data: diagrams/data/ch06-beam.csv (companion/ch06/lesson_mfp.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=2.72, ymin=0, ymax=1.6,
+      xlabel={فاصله تا نخستین برخورد $x$ ($\mathrm{cm}$)},
+      ylabel={چگالی احتمال ($\mathrm{cm^{-1}}$)},
+      xtick={0,0.5,1,1.5,2,2.5}, ytick={0,0.4,0.8,1.2,1.6}]
+    \addplot[s2, const plot mark mid] table[x=x, y=mc, col sep=comma] {data/ch06-beam.csv};
+    \addplot[s1] table[x=x, y=pdf, col sep=comma] {data/ch06-beam.csv};
+    \legend{{مونت‌کارلو ($200\,000$ نمونه)}, {$\Sigma_t e^{-\Sigma_t x}$}}
+    \draw[sLimit] (axis cs:0.6715,0) -- (axis cs:0.6715,1.45);
+    \node[note, anchor=south] at (axis cs:0.6715,1.45) {$\ell=1/\Sigma_t=0.67\ \mathrm{cm}$};
+    \node[note, anchor=south west] at (axis cs:1.2,0.45) {کسر نوترون‌ها با \mbox{$x>\ell$}: \mbox{$e^{-1}=0.37$}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,35 @@
+arrival and closure model, continuous form (A-1289)
+lambda0 .......................... 24.0 per week
+tau .............................. 5.0 weeks
+capacity c ....................... 9.0 per week
+total discoveries lambda0*tau .... 120.0
+peak time t* = tau ln(lambda0/c) .. 4.904 weeks
+peak backlog tau (lambda0 - c - c ln(lambda0/c)) .. 30.863
+N(t*) from the formula for N(t) .. 30.863
+clearing time, root of N(t) = 0 .. 12.162 weeks
+upper bound D / c ................ 13.333 weeks
+N at the clearing time ........... 1.42e-14
+
+sweep of the closure capacity
+c   t* wk  N peak  clear wk  D/c wk
+--  -----  ------  --------  ------
+6    6.93   48.41     19.60   20.00
+9    4.90   30.86     12.16   13.33
+12   3.47   18.41      7.97   10.00
+16   2.03    7.56      4.37    7.50
+20   0.91    1.77      1.88    6.00
+24   0.00    0.00      0.00    0.00
+
+sweep of tau at c = 9
+tau    D  N peak  clear wk
+---  ---  ------  --------
+3     72   18.52      7.30
+5    120   30.86     12.16
+8    192   49.38     19.46
+
+weekly accounting with the expected arrivals (no noise)
+peak backlog ..................... 30.854
+week of the peak ................. 5
+first week with backlog below 0.5 .. 13
+sum of expected arrivals over 60 weeks .. 119.999
+lambda0 tau (1 - e^(-60/tau)) .... 119.999

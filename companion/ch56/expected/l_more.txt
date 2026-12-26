@@ -1,0 +1,88 @@
+demand and pressure
+valves and dampers, 8 against 6 bar(g) .. 1.285
+whole use, 8 against 6 bar(g) .... 1.138
+dampers .......................... 19.0 L/min
+capacity with a leak share of 0.30 .. 229 L/min
+essential use .................... 70.6 L/min
+store with the leak, essential use .. 31.2 min
+store with the leak, all consumers .. 20.5 min
+cycle of 1 m3 at Q/Qc = 0.5 ...... 20 min
+cycle of 1 m3 at Q/Qc = 0.25 ..... 26 min
+cycle of 1 m3 at Q/Qc = 0.1 ...... 55 min
+
+water
+density of dry air, intake 30 C .. 1.13 kg/m3
+vapour pressure after pressing ... 20151 Pa
+RH of air with pdp 3 C in a pipe of 5 C .. 87 %
+winter air: share lost in the 5 C pipe .. 75 %
+
+filters and pair
+bypass 0.001, three filters: penetration .. 0.0010005
+   with a fourth filter of 0.001: smaller by .. 0.05 %
+three filters of 0.1 against ours .. 2000
+beta 0: hours a year ............. 22
+beta 0.05: hours a year .......... 42
+beta 0.1: hours a year ........... 62
+beta 0.2: hours a year ........... 102
+beta 1: hours a year ............. 438
+third compressor, beta 0.1 ....... 45 h
+   common part; separate part .... 44 h
+   separate part ................. 18 h
+sum against 1-(1-a)(1-b) ......... 0.14 %
+
+capsule: one input at a time
+change L90 ....................... +84.4 %
+change L30 ....................... -62.9 %
+change dp30 ...................... +8.4 %
+change F2 ........................ +4.9 %
+change m50 ....................... +1.6 %
+change K3 ........................ +1.5 %
+twice the length, f ~ u^(-1/4): 2^(11/7) .. 2.97
+6 m: closed form ................. 0.154 s
+   L/v + tau ln2 ................. 0.179 s
+free fall equal to 12.1 J of 25 g .. 49 m
+
+gas
+fills, line emptied to vacuum .... 1958
+fills, line vented to 1 atm ...... 2082
+fills, dead volume 50 cm3 ........ 4562
+fill through 0.5 mm from 50 bar, chamber .. 0.67 s
+   with the dead volume .......... 2.8 s
+no heat from the wall, after one tau: gas left .. 40 %
+   pressure left ................. 28 %
+cycles to 17 bar for 21 000 ...... 3.53
+   gas of four ................... 50 L
+   dilution by three ............. 4723
+one volume, continuous: left ..... 0.37
+3 mm at 200 bar: first flow times tau .. 9.87 m3
+
+loads
+half yoke against drum ........... 22.5
+added part at 2 m/min, stretch 2.5 mm .. 0.21
+added part at 2 m/min, stretch 5 mm .. 0.15
+added part at 2 m/min, stretch 10 mm .. 0.11
+period of the rope oscillation ... 0.14 s
+   a quarter of it ............... 0.035 s
+5 m above the water: potential energy to 8.5 m deep .. 1192 kJ
+   arrives ....................... 199 kJ
+   raised the displaced water .... 308 kJ
+   given to the water by drag .... 684 kJ
+no water at all: speed ........... 16.3 m/s
+buoyancy only .................... 14.0 m/s
+buoyancy and drag ................ 6.7 m/s
+narrow end first ................. 336 kJ
+terminal speed ................... 6.28 m/s
+half the drag coefficient: terminal speed times .. 1.41
+half yoke over the pool, 3 m: dry; at core depth .. 265 kJ
+   at core depth ................. 185 kJ
+
+laboratory gas
+one cylinder, 200 to 25 bar ...... 8636 L
+   200 to 50 bar ................. 7402 L
+cell cylinders if changed at 50 bar .. 142
+cell against carrier: flow ....... 33
+   time .......................... 4.4
+   product ....................... 146
+0.002 mL/min of air in a year .... 1.05 L
+hydrogen to 1 %: exact ........... 804 min
+leak guide: first flow over mean flow, 7 to 3.5 bar(g) .. 1.31

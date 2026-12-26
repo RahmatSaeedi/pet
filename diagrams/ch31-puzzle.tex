@@ -1,0 +1,24 @@
+% Chapter 31: the puzzle: one closed body, two beams. Data: expected/puzzle.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \foreach \y/\nm/\col/\ta/\tw in {0/{نوترون حرارتی}/c1/54/19, -3.8/{فوتون $0.5$ مگاالکترون‌ولت}/c2/25/25} {
+    \begin{scope}[yshift=\y cm]
+      \fill[cFill] (0,-1.05) rectangle (6,1.05);
+      \draw[cInkB, line width=0.6pt] (0,-1.05) rectangle (6,1.05);
+      \fill[c3!35] (2.85,-0.95) rectangle (3.15,0.0);
+      \node[note, anchor=south, text width=48mm] at (3,1.08) {\nm};
+      \foreach \yy in {0.55,-0.5} \draw[flow, draw=\col] (8.0,\yy) -- (6.1,\yy);
+      \draw[draw=\col, line width=0.8pt, dotted] (6,0.55) -- (0,0.55) (6,-0.5) -- (0,-0.5);
+      \draw[flow, draw=\col] (-0.1,0.55) -- (-1.7,0.55);
+      \draw[flow, draw=\col] (-0.1,-0.5) -- (-1.7,-0.5);
+      \node[note, anchor=east] at (-1.8,0.55) {$\ta\%$};
+      \node[note, anchor=east] at (-1.8,-0.5) {$\tw\%$};
+      \node[note, anchor=west] at (8.1,0.02) {$100\%$};
+    \end{scope}}
+  \node[note] (al) at (1.2,-1.65) {آلومینیم};
+  \node[note] (wa) at (4.6,-1.65) {لایه آب، $3$ میلی‌متر};
+  \draw[cInkB, line width=0.4pt] (wa.north) -- (3.05,-0.7);
+  \draw[cInkB, line width=0.4pt] (al.north) -- (1.2,-0.8);
+\end{tikzpicture}}
+\end{document}

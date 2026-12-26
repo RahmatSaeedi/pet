@@ -1,0 +1,19 @@
+% Chapter 4: Mo-99 and Tc-99m on a generator column eluted every 24 h
+% (activities per unit Mo-99 at t = 0; teaching elution efficiency).
+% Data: diagrams/data/ch04-mo-tc*.csv (companion/ch04/we1_mo_tc.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=168, ymin=0, ymax=1.05,
+      xlabel={زمان پس از نخستین شویش (h)}, ylabel={فعالیت روی ستون (نسبی)},
+      xtick={0,24,48,72,96,120,144,168}, ytick={0,0.2,0.4,0.6,0.8,1}]
+    \addplot[s1] table[x=t, y=A1, col sep=comma] {data/ch04-mo-tc.csv};
+    \addplot[s2] table[x=t, y=A2, col sep=comma] {data/ch04-mo-tc.csv};
+    \addplot[only marks, mark=*, mark size=1.6pt, color=c3]
+      table[x=t, y=E, col sep=comma] {data/ch04-mo-tc-eluted.csv};
+    \legend{$^{99}\mathrm{Mo}$, $^{99m}\mathrm{Tc}$ روی ستون, فعالیت شویه}
+    \node[note, anchor=south west] at (axis cs:100,0.37) {مادر};
+    \node[note, anchor=west] at (axis cs:25,0.655) {دختر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

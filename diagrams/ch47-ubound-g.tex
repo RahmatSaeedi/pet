@@ -1,0 +1,11 @@
+% Chapter 47: kinematic upper bounds of N_gamma and the published exact value, data ch47-ubound-g.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{axis}[bookplot, width=105mm, height=60mm, xmode=log, log basis x=2, xmin=0.85, xmax=10, ymin=12, ymax=32, xtick={1,2,4,8,16}, xticklabels={$1$,$2$,$4$,$8$,$16$}, xlabel={شمار بلوک‌ها در هر طرف}, ylabel={$N_\gamma$}]
+ \addplot[s1, mark=*, mark size=1.8pt] table[x=n, y=ub, col sep=comma] {data/ch47-ubound-g.csv};
+ \addplot[s2] coordinates {(1,14.75) (8,14.75)};
+ \node[note, text=cInk, anchor=west] at (axis cs:1.5,28.5) {کران بالا}; \node[note, text=cInk, anchor=south west] at (axis cs:1,14.9) {مقدار دقیق منتشرشده، بدون سربار: $14.75$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

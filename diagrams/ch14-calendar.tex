@@ -1,0 +1,20 @@
+% Chapter 14: Lu-177 targets (14 days each) in two cycles of 40.14 days with a
+% 7-day outage; deliveries at days 19, 26, 33, 40 and then 61, 68, 75, 82.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1.45mm, y=1mm, font=\small]
+  \fill[c1!10] (0,-4) rectangle (40.14,40); \fill[c1!10] (47.14,-4) rectangle (87.28,40);
+  \fill[cInkB!20] (40.14,-4) rectangle (47.14,40);
+  \node[rotate=90] at (43.64,18) {توقف، ۷ روز};
+  \node[note, anchor=north west] at (0.5,39.5) {چرخه اول}; \node[note, anchor=north west] at (47.6,39.5) {چرخه دوم};
+  \foreach \e/\y in {19/27, 26/20, 33/13, 40/6, 61/27, 68/20, 75/13, 82/6} {
+    \filldraw[fill=c2!35, draw=c2] (\e-14,\y) rectangle (\e,\y+4.4);
+    \fill[cInk] (\e,\y+2.2) circle (1.1mm);}
+  \draw[cInkB, line width=0.7pt] (0,-4) -- (88,-4);
+  \foreach \t in {0,10,20,30,40,50,60,70,80} {\draw[cInkB] (\t,-4) -- (\t,-5.2); \node[note, anchor=north] at (\t,-5.2) {$\t$};}
+  \node[note, anchor=north] at (44,-10) {روز};
+  \draw[dimline, cInk] (40,1.5) -- (61,1.5); \draw[cInk, line width=0.4pt] (61,27) -- (61,0.5);
+  \node[font=\small\bfseries, fill=white, inner sep=1pt] at (53.5,1.5) {۲۱ روز};
+  \node[note, anchor=north, align=center] at (44,-15) {نوار: چهارده روز تابش. نقطه: تحویل};
+\end{tikzpicture}}
+\end{document}

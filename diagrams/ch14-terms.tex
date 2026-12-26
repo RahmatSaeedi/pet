@@ -1,0 +1,20 @@
+% Chapter 14: the general balance of one nuclide; numbers are the terms of
+% eq-ch14-balance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1mm, y=1mm, inb/.style={minimum width=46mm, minimum height=11mm, text width=44mm}]
+  \node[blk, minimum width=30mm, minimum height=24mm, line width=1pt, draw=cInk, text width=28mm] (n) at (0,0) {تعداد اتم‌های\\ نوکلئید $j$\\ $N_j$};
+  \node[blkA, inb] (a) at (62,17) {نوکلئید دیگری نوترون\\ جذب می‌کند و $j$ می‌شود};
+  \node[blkC, inb] (b) at (62,0) {نوکلئید دیگری به $j$\\ واپاشی می‌کند};
+  \node[blkB, inb] (c) at (62,-17) {شکافت، $j$ را\\ مستقیم می‌سازد};
+  \draw[flow] (a.west) -- node[above, font=\footnotesize] {۱} (16,8);
+  \draw[flow] (b.west) -- node[above, font=\footnotesize] {۲} (16,0);
+  \draw[flow] (c.west) -- node[below, font=\footnotesize] {۳} (16,-8);
+  \node[blkA, inb, minimum width=36mm, text width=34mm, line width=1.4pt] (d) at (-54,10) {$j$ نوترون\\ جذب می‌کند};
+  \node[blkC, inb, minimum width=36mm, text width=34mm] (e) at (-54,-10) {$j$ خودش\\ واپاشی می‌کند};
+  \draw[flow, line width=1.4pt] (-16,5) -- node[above, font=\footnotesize] {۴} (d.east);
+  \draw[flow] (-16,-5) -- node[below, font=\footnotesize] {۴} (e.east);
+  \node[note] at (62,29) {ورود}; \node[note] at (-54,29) {خروج};
+  \node[note, anchor=north] at (-54,20.5) {برای اورانیم ۲۳۵ فقط این};
+\end{tikzpicture}}
+\end{document}

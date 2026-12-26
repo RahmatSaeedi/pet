@@ -1,0 +1,7 @@
+Fluxes in the fuel, equivalent cylinder with the trap (solver)
+(relative to the fuel-average phi_2)
+cell           r cm   phi1   phi2
+------------  -----  -----  -----
+inner edge     4.51  5.504  2.656
+outer edge    22.67  2.484  1.358
+fuel average      -  4.382  1.000

@@ -1,0 +1,11 @@
+% Chapter 60: visits per room, first free room against taking turns
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ybar, bar width=5mm, width=118mm, height=64mm, xmin=0.4, xmax=6.6, ymin=0, ymax=5, xtick={1,...,6}, xlabel={شماره اتاق}, ylabel={بیمار در روز}]
+    \addplot[draw=c1, fill=c1!35] coordinates {(1,4.15) (2,3.97) (3,3.68) (4,3.02) (5,2.12) (6,0.17)};
+    \addplot[sInk, sharp plot, dashed, line width=0.9pt] coordinates {(0.5,2.85) (6.5,2.85)};
+    \node[text=cInk, anchor=south] at (axis cs:5.75,2.87) {میانگین $2.85$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

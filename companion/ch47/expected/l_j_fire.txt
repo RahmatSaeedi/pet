@@ -1,0 +1,31 @@
+fire-water flow .................. 3000 L/min
+duration ......................... 120 min
+rainfall intensity for that duration .. 28.572 mm/h
+rainfall depth ................... 57.143 mm
+
+fire water ....................... 360.000 m3
+rain runoff from the catchment ... 77.143 m3
+spill and process inventory ...... 6.000 m3
+sum .............................. 443.143 m3
+with freeboard fraction 0.20 ..... 531.772 m3
+fire water share of the sum ...... 0.8124
+
+sensitivity: design volume (m3) against flow and duration
+  flow L/min    60 min   120 min   180 min
+      2000      224.8     387.8     543.7
+      3000      296.8     531.8     759.7
+      4000      368.8     675.8     975.7
+
+covering the catchment (roof over the apron): rain term -> 0
+design volume without rain ....... 439.200 m3
+saving ........................... 92.572 m3
+
+inventory washed in (F-18 example) .. 2000 MBq
+concentration in the retained volume .. 4.5132e+06 Bq/m3
+F-18 hold time to the reference .. 16.133 h
+volume needed to DILUTE to the reference .. 200000.0 m3
+ratio dilution volume / retained volume .. 451.32
+
+pump-out rate (teaching) ......... 10.0 m3/h
+time to empty the design volume .. 53.18 h
+plan area for 0.30 m depth ....... 1772.6 m2

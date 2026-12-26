@@ -1,0 +1,97 @@
+# سازه‌های استخر، بتن حفاظ و اثرات حرارتی و پرتویی {#sec-ch46}
+
+<!--
+  Chapter 46 (v5, readability rewrite). Plan and log: outline/plans/ch46-rewrite.md.
+  Companion: companion/ch46/. Ids of this chapter (ledger only, never in reader text):
+  A-1520...A-1537, U-450...U-455 (U-450 closed).
+-->
+
+{{< include /chapters/46/_46-a-goals.qmd >}}
+
+## نظریه {#sec-ch46-theory}
+
+{{< include /chapters/46/_46-b-map.qmd >}}
+
+### تنش از کجا می‌آید؟ {#sec-ch46-c}
+
+{{< include /chapters/46/_46-c-strain.qmd >}}
+
+{{< include /chapters/46/_46-c-bend.qmd >}}
+
+{{< include /chapters/46/_46-c-liner.qmd >}}
+
+### آب استخر، آرام و در زلزله {#sec-ch46-d}
+
+{{< include /chapters/46/_46-c2-hydro.qmd >}}
+
+{{< include /chapters/46/_46-d2-convective.qmd >}}
+
+{{< include /chapters/46/_46-d3-response.qmd >}}
+
+{{< include /chapters/46/_46-d-impulsive.qmd >}}
+
+{{< include /chapters/46/_46-d4-higher.qmd >}}
+
+### گرما در دیوار {#sec-ch46-e}
+
+{{< include /chapters/46/_46-e-conduction.qmd >}}
+
+{{< include /chapters/46/_46-e2-stress.qmd >}}
+
+{{< include /chapters/46/_46-e3-combine.qmd >}}
+
+{{< include /chapters/46/_46-e4-shock.qmd >}}
+
+### بتن جوان {#sec-ch46-i}
+
+{{< include /chapters/46/_46-i-hydration.qmd >}}
+
+{{< include /chapters/46/_46-i2-peak.qmd >}}
+
+{{< include /chapters/46/_46-i5-held.qmd >}}
+
+{{< include /chapters/46/_46-i6-cracks.qmd >}}
+
+{{< include /chapters/46/_46-i4-film.qmd >}}
+
+{{< include /chapters/46/_46-i3-numerics.qmd >}}
+
+### ترک و نشت {#sec-ch46-h}
+
+{{< include /chapters/46/_46-h-crack.qmd >}}
+
+{{< include /chapters/46/_46-h2-leakage.qmd >}}
+
+### تابش در دیوار {#sec-ch46-f}
+
+{{< include /chapters/46/_46-f-gamma.qmd >}}
+
+{{< include /chapters/46/_46-f2-temperature.qmd >}}
+
+{{< include /chapters/46/_46-f3-life.qmd >}}
+
+### بتن پرچگال {#sec-ch46-g}
+
+{{< include /chapters/46/_46-g-hdc.qmd >}}
+
+{{< include /chapters/46/_46-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch46-examples}
+
+{{< include /chapters/46/_46-m-examples.qmd >}}
+
+{{< include /chapters/46/_46-u-homayoun.qmd >}}
+
+{{< include /chapters/46/_46-w-pitfalls.qmd >}}
+
+{{< include /chapters/46/_46-w2-summary.qmd >}}
+
+{{< include /chapters/46/_46-x-exercises.qmd >}}
+
+{{< include /chapters/46/_46-v1-data.qmd >}}
+
+{{< include /chapters/46/_46-v-tools.qmd >}}
+
+{{< include /chapters/46/_46-y-references.qmd >}}
+
+{{< include /chapters/46/_46-z-scope.qmd >}}

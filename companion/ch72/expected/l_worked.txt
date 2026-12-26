@@ -1,0 +1,23 @@
+we1: z(0.75) = 0.6745; sd 53.37
+  request 5: left 31, z 0.581, confidence 0.7193
+  request 9: left 22, z 0.412, confidence 0.6599
+  request 4: left 18, z 0.337, confidence 0.6320
+  z(0.6) 0.2533; growth that leaves 0.6: 22.48; room after the three 4.48
+we2: sds [6, 3, 5, 2]: 8.602, squares [36, 9, 25, 4] sum 74
+  halve 1: 6.856
+  halve 2: 8.201
+  halve 3: 7.433
+  halve 4: 8.426
+  then 1: 6.344
+  then 2: 6.344
+  then 3: 5.315
+  then 4: 6.633
+  first one twice: 6.344; best pair (5.315072906367325, 3, 1)
+we3: [140.0, 116.0, 116.0]; saved 24.0; crew days 140.0, 232.0; extra 92.0;
+  break-even 0.2609; third crew saves 0.0; at 0.2: 5.60
+  lower bound of Chapter 65 for one crew 127 d: saved 11, extra 105 crew days,
+  break-even 0.1048; at 0.2: -10.00
+we4: Ga-68 67.71 min, q 1.2272: 1.000 2.227 3.733 5.581 7.850 10.633; full (4,
+  27.67987379428022); needed 1595 = 1.772
+  posterior from 0.3 with three alike 0.3; one asks (0.5): 0.1765; three
+  independent 0.0508

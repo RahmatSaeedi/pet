@@ -1,0 +1,57 @@
+Teaching catalogue of postulated initiating events
+events in the catalogue .......... 26
+class  events  sum of frequencies /a
+-----  ------  ---------------------
+AOO        13                    1.4
+DBA        12                 0.0111
+DEC         1                  1e-07
+(class cut-offs: AOO at or above 1e-2 per reactor-year, DBA at or
+ above 1e-6, DEC below; teaching bins, A-720)
+
+Events by category and class
+cat  AOO  DBA  DEC  all
+---  ---  ---  ---  ---
+A      4    1    0    5
+B      2    2    0    4
+C      1    3    0    4
+D      2    0    0    2
+E      1    1    0    2
+F      1    2    0    3
+G      1    1    0    2
+H      1    2    1    4
+
+Events by the safety function they challenge
+function               events  also challenge another
+---------------------  ------  ----------------------
+RC control reactivity      14                       9
+HR remove heat             19                      14
+CF confine                 12                      11
+
+Cells of the list: events of each category by function
+cat  RC  HR  CF
+---  --  --  --
+A     5   0   0
+B     0   4   0
+C     0   4   4
+D     0   2   1
+E     2   2   0
+F     2   2   2
+G     1   1   2
+H     4   4   3
+cells ............................ 24
+empty cells ...................... 7
+
+Families (one representative event per family is analysed)
+family      events    f max    f min
+----------  ------  -------  -------
+experiment       2  1.0e-02  5.0e-03
+flow             4  1.0e-01  1.0e-04
+handling         2  1.0e-03  1.0e-05
+hazard           4  1.0e-02  1.0e-07
+inventory        4  1.0e-02  1.0e-06
+loading          1  1.0e-02  1.0e-02
+power            2  1.0e+00  1.0e-03
+reactivity       5  1.0e-01  1.0e-03
+sink             2  5.0e-02  1.0e-02
+(f in per reactor-year; the representative must bound every
+ member of its family in the consequence that matters)

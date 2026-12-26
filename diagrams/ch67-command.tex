@@ -1,0 +1,55 @@
+% Chapter 67: life of a change request: 15 rules, 8 open questions
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \node[text=cInk, align=center] at (8.75,0.95) {درخواست\\تازه};
+  \node[text=cInk, align=center] at (7.00,0.95) {شروع\\بررسی};
+  \node[text=cInk, align=center] at (5.25,0.95) {ورود\\سازمان دیگر};
+  \node[text=cInk, align=center] at (3.50,0.95) {واگذاری\\پرونده};
+  \node[text=cInk, align=center] at (1.75,0.95) {پایان\\بررسی};
+  \node[text=cInk, align=center] at (0.00,0.95) {غیبت\\تصمیم‌گیرنده};
+  \node[note] at (13.55,0.95) {وضع پرونده}; \node[note] at (10.85,0.95) {تصمیم‌گیرنده};
+  \node[text=cInk] at (13.55,0.00) {$1$. پرونده‌ای نیست}; \node[text=cInk] at (10.85,0.00) {پردیس};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (8.75,0.00) {$2$};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (7.00,0.00) {$3$};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (5.25,0.00) {};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (3.50,0.00) {};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (1.75,0.00) {};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (0.00,0.00) {};
+  \node[text=cInk] at (13.55,-0.85) {$2$. در نوبت}; \node[text=cInk] at (10.85,-0.85) {پردیس};
+  \node[blkWarn, minimum width=16mm, minimum height=7mm, dash pattern=on 3pt off 2pt] at (8.75,-0.85) {؟};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (7.00,-0.85) {$3$};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (5.25,-0.85) {};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (3.50,-0.85) {};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (1.75,-0.85) {$1$};
+  \node[blkWarn, minimum width=16mm, minimum height=7mm, dash pattern=on 3pt off 2pt] at (0.00,-0.85) {؟};
+  \node[text=cInk] at (13.55,-1.70) {$3$. بررسی پردیس}; \node[text=cInk] at (10.85,-1.70) {پردیس};
+  \node[blkWarn, minimum width=16mm, minimum height=7mm, dash pattern=on 3pt off 2pt] at (8.75,-1.70) {؟};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (7.00,-1.70) {};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (5.25,-1.70) {$4$};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (3.50,-1.70) {$5$};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (1.75,-1.70) {$6$};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (0.00,-1.70) {$5$};
+  \node[text=cInk] at (13.55,-2.55) {$4$. بررسی مشترک}; \node[text=cInk] at (10.85,-2.55) {هیئت مشترک};
+  \node[blkWarn, minimum width=16mm, minimum height=7mm, dash pattern=on 3pt off 2pt] at (8.75,-2.55) {؟};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (7.00,-2.55) {};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (5.25,-2.55) {};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (3.50,-2.55) {$5$};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (1.75,-2.55) {$6$};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (0.00,-2.55) {$5$};
+  \node[text=cInk] at (13.55,-3.40) {$5$. بررسی ناظر}; \node[text=cInk] at (10.85,-3.40) {ناظر};
+  \node[blkWarn, minimum width=16mm, minimum height=7mm, dash pattern=on 3pt off 2pt] at (8.75,-3.40) {؟};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (7.00,-3.40) {};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (5.25,-3.40) {};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (3.50,-3.40) {$3$};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (1.75,-3.40) {$6$};
+  \node[blkWarn, minimum width=16mm, minimum height=7mm, dash pattern=on 3pt off 2pt] at (0.00,-3.40) {؟};
+  \node[text=cInk] at (13.55,-4.25) {$6$. پیگیری}; \node[text=cInk] at (10.85,-4.25) {پردیس};
+  \node[blkWarn, minimum width=16mm, minimum height=7mm, dash pattern=on 3pt off 2pt] at (8.75,-4.25) {؟};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (7.00,-4.25) {$3$};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (5.25,-4.25) {};
+  \node[blk, draw=cRule, fill=white, minimum width=16mm, minimum height=7mm] at (3.50,-4.25) {};
+  \node[blkA, minimum width=16mm, minimum height=7mm] at (1.75,-4.25) {$1$};
+  \node[blkWarn, minimum width=16mm, minimum height=7mm, dash pattern=on 3pt off 2pt] at (0.00,-4.25) {؟};
+\end{tikzpicture}}
+\end{document}

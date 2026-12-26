@@ -1,0 +1,19 @@
+% Chapter 21: distance to the onset of nucleate boiling (K) and the Mirshak
+% CHF ratio along the HRR hot channel at 10 MW. Two panels share the axial
+% axis. Data: diagrams/data/ch21-margins.csv (companion/ch21/lessons_fghi.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, clip=true, restrict y to domain=-50:400, name=a, width=7cm, xmin=0, xmax=60, ymin=30, ymax=80,
+      xlabel={فاصله از ورودی $z$ (cm)},
+      ylabel={$T_\mathrm{ONB}-T_w$ (K)}]
+    \addplot[s1] table[x=z_cm, y=gap_K, col sep=comma] {data/ch21-margins.csv};
+  \end{axis}
+  \begin{axis}[bookplot, clip=true, restrict y to domain=-50:400, at={(a.east)}, anchor=west, xshift=1.6cm, width=7cm,
+      xmin=0, xmax=60, ymin=0, ymax=30,
+      xlabel={فاصله از ورودی $z$ (cm)},
+      ylabel={نسبت شار گرمای بحرانی (میرشاک)}]
+    \addplot[s2] table[x=z_cm, y=chfr_m, col sep=comma] {data/ch21-margins.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 22: natural-circulation flow of the HRR core against the decay
+% power carried; log-log, with slope-1/2 and slope-1/3 guide lines through
+% the 100 kW point. Data: diagrams/data/ch22-ncflow.csv (lessons_g.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=3, xmax=800, ymin=0.2, ymax=6, log ticks with fixed point, ytick={0.2,0.5,1,2,5}, xtick={3,10,30,100,300},
+      xlabel={توان برده‌شده با آب ($\mathrm{kW}$)},
+      ylabel={دبی گردش طبیعی قلب ($\mathrm{kg/s}$)}, legend columns=3]
+    \addplot[s1] table[x=P_kW, y=W_core, col sep=comma] {data/ch22-ncflow.csv};
+    \addplot[s5, domain=3:800, samples=2] {1.52*(x/100)^0.5};
+    \addplot[s3, domain=3:800, samples=2] {1.52*(x/100)^(1/3)};
+    \legend{{مدل قلب}, {شیب $1/2$}, {شیب $1/3$}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

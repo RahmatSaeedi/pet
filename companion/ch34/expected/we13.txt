@@ -1,0 +1,7 @@
+WE 34-13: longer maze, legs 4 + 6 m, mouth 1.0 m2, wall to mouth 3 m
+alpha 0.30: factors 0.01061, 0.00597, 0.00265
+            door / first wall 1.68e-07; lesson maze / this 6.9
+alpha 0.15: factors 0.00531, 0.00298, 0.00133
+            door / first wall 2.10e-08; lesson maze / this 55.3
+ratio of the two albedos ......... 8.00
+the same from the lengths alone, (1.2/1.0)^3 (4 6 / 3 4)^2 .. 6.91

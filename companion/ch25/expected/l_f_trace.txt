@@ -1,0 +1,28 @@
+Lu-177 at EOB (10 mg Lu, 60 %, 7 d) .. 4983.0 GBq
+Lu-177 at delivery (+60 h) ....... 3839.1 GBq
+
+product  ppm    T1/2 d    EOB MBq  deliv MBq    kBq/GBq
+-------  ---  --------  ---------  ---------  ---------
+Co-60     10      1925  1.648e-02  1.646e-02  4.288e-03
+Zn-65     50     243.9  6.025e-03  5.982e-03  1.558e-03
+Mn-56     10    0.1075  2.425e+00  2.404e-07  6.263e-08
+Au-198   0.1     2.694  3.301e-02  1.735e-02  4.520e-03
+Al-28    500  0.001559  4.231e+00  0.000e+00  0.000e+00
+kBq of the impurity per GBq of Lu-177, both at delivery (60 h);
+ppm = mass fraction of the element in the target element
+
+Same impurities in the CORE position (3.1e13 phi_th, f = 5.4)
+product  core / trap
+-------  -----------
+Co-60         0.2495
+Zn-65         0.2430
+Mn-56         0.2250
+Au-198        0.7892
+Al-28         0.2178
+
+Au-198 burns: sigma 26 000 b (Bell, Graham, Yaffe 1955)
+lambda ........................... 2.978e-06 1/s
+sigma phi_th, trap ............... 4.131e-06 1/s
+sigma phi_th, core ............... 8.170e-07 1/s
+EOB with / without burn-up, trap .. 0.494
+EOB with / without burn-up, core .. 0.845

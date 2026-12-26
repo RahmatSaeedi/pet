@@ -1,0 +1,16 @@
+uncertainty budget of k of the teaching slab (relative, 1 sd):
+category                        kind    u %
+------------------------  ----------  -----
+nuclear data                    data  0.873
+U-235 mass, all elements  systematic  0.126
+water gap, all channels   systematic  0.657
+water temperature             random  0.046
+model (teaching)          systematic  1.500
+Monte Carlo statistics        random  0.030
+all in quadrature (%) ............ 1.861
+parts: random, data, systematic (%) .. 0.055  0.873  1.642
+without the model row (%) ........ 1.101
+S of k to the U-235 mass ......... +0.2519
+gap change as % void ............. 2.242
+void coefficient used (pcm/% void) .. -292.9
+isothermal coefficient (pcm/K) ... -22.94

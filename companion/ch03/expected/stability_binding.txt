@@ -1,0 +1,26 @@
+Binding energy per nucleon: AME2020 masses vs the SEMF
+(Krane constants: av 15.5, as 16.8, ac 0.72, asym 23, ap 34 MeV)
+
+nuclide  B/A AME keV  B/A SEMF keV  SEMF-AME keV
+-------  -----------  ------------  ------------
+H-2           1112.3       -7942.4       -9054.7
+He-4          7073.9        7695.1        +621.2
+C-12          7680.1        7815.2        +135.0
+O-16          7976.2        8098.5        +122.3
+O-18          7767.1        8167.1        +400.0
+F-18          7631.6        7774.5        +142.9
+Fe-56         8790.4        8836.8         +46.4
+Ni-62         8794.6        8846.5         +52.0
+Ni-64         8777.5        8837.9         +60.4
+Cu-64         8739.1        8790.6         +51.5
+Zr-89         8673.4        8675.4          +2.0
+Mo-99         8607.8        8633.2         +25.4
+I-131         8422.3        8371.9         -50.4
+Lu-177        8053.4        8007.8         -45.7
+U-235         7590.9        7537.7         -53.2
+
+mass numbers in the curve ........ 266
+most bound per nucleon ........... Ni-62 8794.6 keV
+rms SEMF-AME, A >= 20 ............ 80 keV/nucleon
+largest |SEMF-AME|, A >= 20 ...... A=22 +335 keV/nucleon
+largest |SEMF-AME|, A < 20 ....... A=2 -9055 keV/nucleon

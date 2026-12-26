@@ -1,0 +1,28 @@
+Consumers of reactivity in the HRR (teaching results)
+heat 20 -> 38 C, three ANL tables .. -0.00345
+power defect at 10 MW (Ch 13) .... -0.00134
+equilibrium xenon (Ch 14) ........ -0.02131
+xenon saturation y/nu (Ch 14) .... -0.02691
+core worth over share, W (Ch 14) .. 1.5
+xenon, worth in the core (Ch 14) .. -0.03197
+Pm-149 cumulative yield (U-235) .. 0.01082
+nu-bar (U-235 thermal) ........... 2.4298
+equilibrium samarium y/nu ........ -0.00445
+Chapter 14, with Pm burnout ...... -0.00441
+xenon peak after shutdown, extra (Ch 14) .. -0.01933
+time of that peak (Ch 14) ........ 8.4 h
+
+ANL BOL -> EOL (5 % step) ........ -0.01941
+fissions per MWd ................. 2.6784e+21
+U-235 fissioned per MWd (Ch 14) .. 1.0454 g
+destroyed, all U-235, alpha 0.1738 .. 1.2271 g
+destroyed, EOL balance (Ch 14) ... 1.1639 g
+fresh U-235 in 21 SFE + 4 CFE .... 9343.0 g
+U-235 lost in one 5 % step ....... 467.2 g
+full-power days of the step ...... 40.14 d
+same with the simple 1.2271 g .... 38.07 d
+burnup reactivity loss rate ...... 48.4 pcm/d
+
+Te target in the trap (Ch 11) .... -0.000145
+Lu target in the trap (Ch 11) .... -0.000036
+capsule displacing 10 cm3 (Ch 11) .. 0.000107

@@ -1,0 +1,17 @@
+% Chapter 30: impurity ratio rho = A_i/A_p against the impurity share of the
+% total activity f_i = rho/(1 + rho), log-log; they part above about 1e-2.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1e-5, xmax=10, ymin=1e-5, ymax=10,
+      xlabel={نسبت ناخالصی $\rho$}, ylabel={سهم از کل فعالیت $f_i$}]
+    \addplot[sLimit, domain=1e-5:10, samples=2] {x};
+    \addplot[s1, domain=1e-5:10, samples=120] {x/(1+x)};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c5] coordinates {(0.0204,0.02) (1,0.5)};
+    \node[note, anchor=north west] at (axis cs:0.025,0.018) {$\rho=0.0204$ و $f_i=0.02$};
+    \node[note, anchor=north west] at (axis cs:1.1,0.45) {$\rho=1$ و $f_i=0.5$};
+    \node[note, anchor=south east] at (axis cs:0.5,1.2) {$f_i=\rho$};
+    \legend{,$f_i=\rho/(1+\rho)$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 15: from the core average heat flux to the hot spot with the factors
+% of the benchmark specification. Numbers: companion/ch15/expected/l_defs.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=0.95mm, font=\small]
+  \draw[cRule, line width=0.6pt] (-3,0) -- (124,0);
+  \foreach \x/\h/\c in {0/24.0/c1, 33/33.6/c2, 66/50.4/c3, 99/60.5/c5} {\filldraw[fill=\c!35, draw=\c] (\x,0) rectangle (\x+20,\h); \node[anchor=south] at (\x+10,\h+0.4) {$\h$};}
+  \foreach \x/\a/\t in {21/14/$\times1.4$, 54/20/$\times1.5$, 87/27/$\times1.2$} {\draw[flow] (\x,\a) -- ++(11,0); \node[anchor=south] at (\x+5.5,\a+0.5) {\t};}
+  \node[anchor=north, align=center] at (10,-2) {میانگین\\ قلب};
+  \node[anchor=north, align=center] at (43,-2) {داغ‌ترین مجموعه\\ و نقطه آن};
+  \node[anchor=north, align=center] at (76,-2) {بیشینه\\ در ارتفاع};
+  \node[anchor=north, align=center] at (109,-2) {با خطای\\ ساخت};
+  \node[note, rotate=90] at (-8,31) {شار گرما ($\mathrm{W/cm^2}$)};
+\end{tikzpicture}}
+\end{document}

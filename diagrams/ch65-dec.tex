@@ -1,0 +1,13 @@
+% Chapter 65: loss of two choices against the chance of not being ready
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=0.32, ymin=0, ymax=0.32, xtick={0,0.1,0.2,0.3}, ytick={0,0.1,0.2,0.3}, xlabel={احتمال ناآماده بودن، $x$}, ylabel={زیان مورد انتظار}]
+    \addplot[s5, domain=0:0.32, samples=2] {x}; \node[text=cInk, anchor=south east] at (axis cs:0.262,0.27) {آغاز امروز};
+    \addplot[s1, domain=0:0.32, samples=2] {0.06+0.325*x}; \node[text=cInk, anchor=north, align=center] at (axis cs:0.262,0.136) {وارسی، و تعمیر\\اگر عیبی پیدا شد};
+    \draw[densely dotted, cInkB] (axis cs:0.0889,0) -- (axis cs:0.0889,0.0889); \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(0.0889,0.0889)};
+    \node[text=cInk, anchor=west] at (axis cs:0.095,0.018) {مرز: $0.09$};
+    \draw[densely dotted, cInkB] (axis cs:0.2,0) -- (axis cs:0.2,0.2); \node[text=cInk, anchor=south west] at (axis cs:0.202,0.002) {مثال: $0.20$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

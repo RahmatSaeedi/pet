@@ -1,0 +1,25 @@
+% Chapter 1: the service as a pipe of three segments; widths are patients per
+% day (staff 28, scanners 18); the tracer segment (719) is drawn cut.
+% Numbers: companion/ch01/expected/we6_constraints.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1cm, y=0.062cm]
+  \fill[c3!22] (0,-30) rectangle (3.4,30);
+  \draw[c3, line width=0.9pt] (0,-30) -- (3.4,-30) -- (3.4,-14) (0,30) -- (3.4,30) -- (3.4,14);
+  \draw[white, line width=2.2pt] (0.3,-31) -- (0.6,-29) (0.3,29) -- (0.6,31);
+  \fill[c1!22] (3.4,-14) rectangle (6.8,14);
+  \draw[c1, line width=0.9pt] (3.4,-14) -- (6.8,-14) -- (6.8,-9) (3.4,14) -- (6.8,14) -- (6.8,9);
+  \fill[c5!22] (6.8,-9) rectangle (10.2,9);
+  \draw[c5, line width=1.2pt] (6.8,-9) -- (10.2,-9) (6.8,9) -- (10.2,9);
+  \node[text=cInk, font=\small\bfseries] at (1.7,8) {ردیاب};
+  \node[text=cInk] at (1.7,-4) {حدود $700$ بیمار در روز};
+  \node[text=cInkB, font=\scriptsize] at (1.7,-15) {(بسیار پهن‌تر از شکل)};
+  \node[text=cInk, font=\small\bfseries] at (5.1,6) {کارکنان};
+  \node[text=cInk] at (5.1,-5) {$28$ بیمار در روز};
+  \node[text=cInk, font=\small\bfseries] at (8.5,4) {دو اسکنر};
+  \node[text=cInk] at (8.5,-4) {$18$ بیمار در روز};
+  \draw[-{Stealth[length=3mm]}, line width=1.6pt, draw=cInk] (10.4,0) -- (12.0,0);
+  \node[text=cInk, font=\small\bfseries] at (11.2,11) {$18$};
+  \node[text=c5] at (8.5,16) {گلوگاه: کمترین ظرفیت};
+\end{tikzpicture}}
+\end{document}

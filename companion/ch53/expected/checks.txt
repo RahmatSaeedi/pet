@@ -1,0 +1,12 @@
+shared       approx   -0.064        -0.0627428    +2.0e-02
+signs        numeric  0.500748      0.5           +1.5e-03  +0.95 se
+twooothree   cons     0.028         0.028         +0.0e+00
+mean1        approx   0.003504      0.00349583    +2.3e-03
+mc23         numeric  0.00690497    0.00688674    +2.6e-03  +0.76 se
+spur23       numeric  0.00011395    0.000113079   +7.7e-03  +0.64 se
+rss          numeric  0.0227622     0.0227501     +5.3e-04  +0.36 se
+loop         numeric  1             1             +2.2e-16
+free         numeric  0.050105      0.0499617     +2.9e-03  +0.42 se
+el           numeric  0.00010181    0.00010024    +1.6e-02  +2.20 se
+balance      cons     0.00175695    0.00175695    -7.6e-14
+wilks        cons     59            59            +0.0e+00

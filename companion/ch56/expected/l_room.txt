@@ -1,0 +1,27 @@
+Oxygen in a room after a nitrogen release (A-1110; ventilation is ours)
+room volume ...................... 80 m3
+ventilation Qv ................... 0.0889 m3/s
+initial release Qg (3 mm at 50 bar) .. 0.0564 m3/s
+Qg / Qv .......................... 0.634
+starting O2 fraction (renormalised) .. 0.20954
+steady O2 if the source were unlimited .. 0.12823
+cylinder emptying time constant .. 43.8 s
+initial release from the cylinder (3 mm at 200 bar) .. 0.2254 m3/s
+release integral Qg0 tau ......... 9.87 m3
+gas in a full cylinder (free air) .. 9.87 m3
+release / room volume ............ 0.1234
+inventory-limited, no ventilation: O2 .. 0.18522
+same, with ventilation (RK4): lowest O2 .. 0.18862
+time of the lowest value ......... 137.0 s
+ventilated minus unventilated minimum .. 0.00340
+instant release, then mixing: y0 V/(V+Vrel) .. 0.18652
+
+t s  unlimited  no vent
+---  ---------  -------
+10      0.2081   0.2081
+30      0.2052   0.2052
+60      0.2011   0.2009
+120     0.1936   0.1925
+300     0.1754   0.1696
+
+0.5 mm hole, unlimited source: steady O2 .. 0.20591

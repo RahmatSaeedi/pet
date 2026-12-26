@@ -1,0 +1,35 @@
+panel mean of rater scores (A-1292)
+noise sd ......................... 8.0 points
+personal bias sd ................. 4.0 points
+shared bias sd ................... 3.0 points
+threshold ........................ 75
+sd of one rater around the truth .. 8.944
+
+standard error of the panel mean (independent raters)
+raters     se  se + shared  se noise 4
+------  -----  -----------  ----------
+1       8.944        9.434       5.657
+3       5.164        5.972       3.266
+5       4.000        5.000       2.530
+9       2.981        4.230       1.886
+15      2.309        3.786       1.461
+
+P(panel mean >= 75) when the true score is below it
+true gap  1 rater  5 raters  5 + shared
+--------  -------  --------  ----------
+2          0.4115    0.3085      0.3446
+5          0.2881    0.1056      0.1587
+10         0.1318    0.0062      0.0228
+
+simulated P, gap 5, 5 raters, shared bias .. 0.1551
+histories ........................ 40000
+standard error of that share ..... 0.0018
+closed form for the same cell .... 0.1587
+
+raters needed so that P(pass | true gap 5) <= 0.05
+  noise sd 8, no shared bias ..... 9
+  noise sd 4, no shared bias ..... 4
+  with shared bias 3 and noise 8 .. 333
+  se floor of any panel (shared bias alone) .. 3.0 points
+  P at the floor (infinite panel) .. 0.0478
+  with shared bias 3 and gap 3, any panel at the floor .. 0.1587

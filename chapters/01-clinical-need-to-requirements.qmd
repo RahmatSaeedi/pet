@@ -1,0 +1,60 @@
+# از نیاز بالینی [PET]{.ltr} تا الزامات تولید رادیونوکلئید {#sec-ch01}
+
+<!--
+  Chapter 1 (v5, readability rewrite). Plan and status: outline/plans/ch01-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch01/.
+-->
+
+{{< include /chapters/01/_01-a-goals.qmd >}}
+
+## نظریه {#sec-ch01-theory}
+
+{{< include /chapters/01/_01-b-pathway.qmd >}}
+
+{{< include /chapters/01/_01-c1-decay.qmd >}}
+
+{{< include /chapters/01/_01-c-activity.qmd >}}
+
+{{< include /chapters/01/_01-d-tracers.qmd >}}
+
+{{< include /chapters/01/_01-e-chain.qmd >}}
+
+{{< include /chapters/01/_01-f-yield.qmd >}}
+
+{{< include /chapters/01/_01-e2-sens.qmd >}}
+
+{{< include /chapters/01/_01-g-day.qmd >}}
+
+{{< include /chapters/01/_01-h-demand.qmd >}}
+
+{{< include /chapters/01/_01-h-growth.qmd >}}
+
+{{< include /chapters/01/_01-i-capacity.qmd >}}
+
+{{< include /chapters/01/_01-j-requirements.qmd >}}
+
+{{< include /chapters/01/_01-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch01-examples}
+
+{{< include /chapters/01/_01-m-examples.qmd >}}
+
+{{< include /chapters/01/_01-n-examples.qmd >}}
+
+{{< include /chapters/01/_01-o-examples-extra.qmd >}}
+
+{{< include /chapters/01/_01-u-homayoun.qmd >}}
+
+{{< include /chapters/01/_01-w-pitfalls.qmd >}}
+
+{{< include /chapters/01/_01-w2-summary.qmd >}}
+
+{{< include /chapters/01/_01-x-exercises.qmd >}}
+
+{{< include /chapters/01/_01-v1-data.qmd >}}
+
+{{< include /chapters/01/_01-v-tools.qmd >}}
+
+{{< include /chapters/01/_01-y-references.qmd >}}
+
+{{< include /chapters/01/_01-z-scope.qmd >}}

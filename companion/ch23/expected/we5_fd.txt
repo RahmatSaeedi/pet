@@ -1,0 +1,13 @@
+WE 23-5: finite volumes of the whole stack, kappa(T), Ar gap
+cells  Picard it.  T centre C  change K
+-----  ----------  ----------  --------
+5              10     297.979       nan
+10              9     293.456    -4.523
+20              9     292.203    -1.253
+40              9     291.857    -0.345
+80              9     291.763    -0.094
+160             9     291.737    -0.026
+chain (Kirchhoff) centre, uniform source .. 291.696 C
+chain, source of the Monte Carlo .. 278.796 C
+with thermal expansion of the gap .. 262.171 C
+hot gap .......................... 42.64 um

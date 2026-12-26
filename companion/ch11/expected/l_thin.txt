@@ -1,0 +1,25 @@
+One-group bare slab a = 50 cm:
+  D = 1.2690 cm, Sa = 0.025345 1/cm, nSf = 0.037028 1/cm
+k without the sheet .............. 1.219848
+sheet strength s (base) .......... 0.0250
+gamma = 4 D / (a s) .............. 4.0609
+
+Fixed-point steps X = pi - arctan(gamma X), base sheet:
+step         X
+----  --------
+0     1.570796
+1     1.726298
+2     1.712487
+3     1.713614
+4     1.713521
+5     1.713529
+
+s        B 1/cm        k   exact drho  first order  first/exact  0.5 cm layer
+------  -------  -------  -----------  -----------  -----------  ------------
+0.0025  0.06345  1.21586  -2.6872e-03  -2.7006e-03        1.005   -2.6874e-03
+0.025   0.06854  1.18276  -2.5706e-02  -2.7006e-02        1.051   -2.5734e-02
+0.25    0.09498  1.00642  -1.7385e-01  -2.7006e-01        1.553   -1.7517e-01
+2.5     0.12078  0.84427  -3.6468e-01  -2.7006e+00        7.406   -3.6942e-01
+
+B without the sheet (pi/a) ....... 0.06283 1/cm
+first-order worth 5 cm from the face / at the centre .. 0.095

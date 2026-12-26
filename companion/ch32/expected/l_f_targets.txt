@@ -1,0 +1,42 @@
+EOB activity of one trap capsule (Ch 25 keys), photon rate, kerma at 1 m
+nuclide  A_EOB GBq  photons/s  Gy/h at 1 m
+-------  ---------  ---------  -----------
+Lu-177        4983  1.127e+12    2.032e-02
+I-131        14.86  1.506e+10    7.589e-04
+Cu-64        455.2  1.624e+11    1.149e-02
+Mo-99        423.1  1.264e+11    8.306e-03
+point source, no shield, no container: a SOURCE yardstick, not a dose
+
+decay of the same capsule after the end of irradiation (Gy/h at 1 m)
+nuclide       0 h       6 h      24 h      72 h     168 h
+-------  --------  --------  --------  --------  --------
+Lu-177   2.03e-02  1.98e-02  1.83e-02  1.49e-02  9.79e-03
+I-131    7.59e-04  7.43e-04  6.96e-04  5.86e-04  4.15e-04
+Cu-64    1.15e-02  8.28e-03  3.10e-03  2.26e-04  1.20e-06
+Mo-99    8.31e-03  7.80e-03  6.46e-03  3.90e-03  1.42e-03
+
+Mo-99 with its Tc-99m daughter (feeding fraction 0.8764, Ch 4)
+irradiation time of the capsule (Ch 25) .. 7.0 d
+Tc-99m / Mo-99 activity, end of irradiation .. 0.858
+Gamma_K Tc-99m ................... 0.0142
+capsule, the daughter made during irradiation is in it
+t h  Mo-99 Gy/h  Tc-99m Gy/h  total Gy/h
+---  ----------  -----------  ----------
+0     8.306e-03    5.145e-03   1.345e-02
+1     8.219e-03    5.154e-03   1.337e-02
+6     7.799e-03    5.109e-03   1.291e-02
+24    6.455e-03    4.452e-03   1.091e-02
+72    3.898e-03    2.713e-03   6.611e-03
+168   1.422e-03    9.894e-04   2.411e-03
+washed column, no daughter at time zero
+t h  Mo-99 Gy/h  Tc-99m Gy/h  total Gy/h
+---  ----------  -----------  ----------
+0     8.306e-03    0.000e+00   8.306e-03
+1     8.219e-03    5.695e-04   8.789e-03
+6     7.799e-03    2.535e-03   1.033e-02
+24    6.455e-03    4.129e-03   1.058e-02
+72    3.898e-03    2.711e-03   6.610e-03
+168   1.422e-03    9.894e-04   2.411e-03
+capsule, sum over molybdenum alone, time zero .. 1.619
+washed column, maximum after ..... 14.35 h
+  maximum / start ................ 1.326

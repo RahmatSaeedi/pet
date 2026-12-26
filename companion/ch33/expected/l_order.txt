@@ -1,0 +1,53 @@
+Layer constants (removal, slow diffusion, slow absorption)
+layer       Sigma_R 1/cm    D cm  Sigma_a2 1/cm
+----------  ------------  ------  -------------
+pe               0.12134  0.1307        0.02379
+borated pe       0.11797  0.1376        1.79511
+lead             0.11804  0.9207        0.00500
+
+Photon attenuation mu (1/cm) of the layers
+E MeV        pe     lead
+------  -------  -------
+0.4776  0.09512  1.82454
+2.2246  0.04491  0.50048
+
+Fast neutrons, 20 cm pe + 5 cm lead (both orders)
+  exp(-Sigma_R t): pe 0.0883  lead 0.5542  product 0.04895
+
+Hand model: local capture, normal photon path (plain pe)
+order  photons emitted  photons reach back
+-----  ---------------  ------------------
+pe-pb           0.9117             0.04147
+pb-pe           0.5053             0.28066
+  ratio lead-first / pe-first: 6.77
+  survival inside pe 0.5064, lead cut 0.0819, f_in(lead first) 0.5542
+
+Removal-diffusion, finite differences (per unit fast flux)
+layer    order   phot    normal        E1     kerma    J back  cap pe  cap Pb
+-------  -----  -----  --------  --------  --------  --------  ------  ------
+pe       pe-pb  0.668  3.25e-02  4.28e-03  2.16e-04  5.84e-02   0.668  0.0032
+pe       pb-pe  0.435  2.47e-01  1.21e-01  6.09e-03  1.94e-02   0.435  0.0210
+borated  pe-pb  0.835  5.53e-04  6.97e-05  3.46e-06  2.56e-02   0.890  0.0009
+borated  pb-pe  0.598  1.67e-01  5.93e-02  9.11e-04  1.74e-03   0.638  0.0089
+
+Scan of the lead thickness (20 cm pe), kerma index of photons
+  pe
+tPb        fast     idx A     idx B    B/A  B/A mir      Jb A      Jb B
+----  ---------  --------  --------  -----  -------  --------  --------
+2.5   6.575e-02  1.14e-03  7.69e-03    6.8      7.3  5.07e-02  2.61e-02
+5.0   4.895e-02  2.16e-04  6.09e-03   28.2     32.4  5.84e-02  1.94e-02
+10.0  2.713e-02  1.08e-05  3.98e-03  367.5    450.8  5.95e-02  1.08e-02
+  borated
+tPb        fast     idx A     idx B     B/A  B/A mir      Jb A      Jb B
+----  ---------  --------  --------  ------  -------  --------  --------
+2.5   7.033e-02  2.10e-05  1.16e-03    55.3     58.3  1.81e-02  2.34e-03
+5.0   5.236e-02  3.46e-06  9.11e-04   262.9    292.1  2.56e-02  1.74e-03
+10.0  2.902e-02  1.74e-07  5.70e-04  3273.8   4017.9  3.09e-02  9.65e-04
+
+Finite differences vs closed form, thick hydrogenous concrete
+x cm      FD  closed form
+----  ------  -----------
+10    2.3840       2.3778
+30    0.3972       0.3951
+60    0.0155       0.0154
+100   0.0002       0.0002

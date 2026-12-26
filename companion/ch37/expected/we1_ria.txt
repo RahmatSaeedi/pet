@@ -1,0 +1,31 @@
+WE 37-1: 1.50 $ in 0.5 s from 1 W, benchmark shutdown definition
+insertion ends at ................ 0.500 s
+12 MW reached (trip) at .......... 0.5723 s
+insertion of the shutdown starts at .. 0.5973 s
+net reactivity when it starts .... 1.4240 $
+shutdown insertion rate .......... 20.0 $/s
+prompt period Lambda/(rho - beta) with rho = 1.5 $ .. 12.02 ms
+smallest period of the model run .. 11.89 ms
+power when the insertion ends (0.5 s) .. 28.08 kW
+hand: 12 MW / exp((t_trip - 0.5)/tau) .. 29.31 kW
+
+Hand route: dt = (net at start - 0.99 $) / rate
+dt, shutdown insertion alone ..... 21.70 ms
+peak time, shutdown insertion alone .. 0.6190 s
+feedback rate at P = 100 MW: P(1-fd)/Cf |af|/beta .. 5.63 $/s
+dt with the feedback rate added .. 16.93 ms
+peak time by hand ................ 0.6143 s
+peak time, model ................. 0.6123 s
+net reactivity at the model peak .. 0.9914 $
+
+Peak and energy against the benchmark (ANL, PARET)
+quantity            model    ANL
+-----------------  ------  -----
+peak power MW       148.5  147.7
+time of peak s     0.6123  0.613
+energy to peak MJ   2.978   2.95
+trip time s        0.5723  0.573
+
+feedback reactivity at the peak .. -0.2082 $
+fuel node rise at the peak ....... 40.52 K
+energy to the trip (1 W start) ... 0.144 MJ

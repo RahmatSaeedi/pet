@@ -1,0 +1,31 @@
+neighbouring depot at 3.0 km, release 1e-03 per year
+the cloud must travel toward the site: fraction of hours with the wind in a
+  22.5 deg sector
+  record, sector toward the site: 0.1261
+    analytic mixture, wind from 270 deg: 0.1261 (record 0.1261); from 90
+    deg: 0.0301
+  ratio between the two sides of the depot: 4.18
+
+event                                init. [1/a]   cond.  freq [1/a]  /cutoff
+-----------------------------------  -----------  ------  ----------  -------
+depot release, wind toward site         1.00e-03  0.0126   1.261e-05    126.1
+depot release, site upwind side         1.00e-03  0.0030   3.013e-06     30.1
+road tanker explosion, > 5 kPa          2.13e-06  1.0000   2.132e-06     21.3
+aircraft impact (lesson g-aircraft)     7.04e-07  1.0000   7.045e-07      7.0
+cutoff 1e-07 per year is an ILLUSTRATION of screening, not a published
+  criterion
+
+probability over a life of 60 a of at least one occurrence of each
+hazard                                    annual rate  P over life
+----------------------------------------  -----------  -----------
+seismic level of the 1e4-a return period    1.000e-04   5.9820e-03
+flood level of the 1e4-a return period      1.000e-04   5.9820e-03
+wind speed of the 1e4-a return period       1.000e-04   5.9820e-03
+aircraft impact                             7.045e-07   4.2268e-05
+depot cloud toward the site                 1.261e-05   7.5623e-04
+any of the five: independent 1.8623e-02; sum bound 1.8745e-02; largest
+  single 5.9820e-03
+independence gives a value just under the sum; full dependence (one cause)
+  gives the largest single
+a common cause (an earthquake that causes a flood) makes the truth lie
+  between the two bounds

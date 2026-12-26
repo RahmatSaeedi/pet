@@ -1,0 +1,12 @@
+# =====================================================================
+#  Chapter 17 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Everything else Chapter 17 needs is reused: thermal
+#  cross sections and their uncertainties (Ch 6 neutron_xs, Atlas 2006 via
+#  PM2012; IAEA standards 2017 for U-235), Pu-239/Pu-241 nu-bar (Ch 9
+#  lattice_ch09), Lu-176 data (Ch 6). Research note: research/ch17-notes.md.
+#  NEW top-level key `uncertainty_ch17`: the Appendix C generator must print
+#  it (one row) or skip it.
+# =====================================================================
+uncertainty_ch17:
+  nubar_unrecognized_systematic:
+    {value: 0.004, unit: "relative", source: "IAEA Neutron Data Standards 2017, thermal neutron constants (Table 11 of Carlson et al., Nucl. Data Sheets 148 (2018) 143): 'The 0.4 % unrecognized systematic uncertainty is included in the uncertainties of the total neutron yields (nu-bar)'; https://www-nds.iaea.org/standards/std2017/Standards2017_TNC.txt, retrieved 2026-11-21", note: "the same 0.4 % is part of the nu-bar uncertainty of U-233, U-235, Pu-239 and Pu-241; read as a common component (teaching interpretation, U-163)"}

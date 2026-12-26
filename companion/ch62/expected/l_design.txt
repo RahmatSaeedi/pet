@@ -1,0 +1,40 @@
+Who owns each requirement? (A-1225)
+req  owner  vendor  integrator  row sum
+---  -----  ------  ----------  -------
+r01      1       0           0        1
+r02      0       1           0        1
+r03      0       1           0        1
+r04      1       1           0        2
+r05      0       0           0        0
+r06      0       1           1        2
+r07      1       0           0        1
+r08      0       1           0        1
+r09      0       0           0        0
+r10      0       0           1        1
+r11      1       1           1        3
+r12      0       1           0        1
+
+requirements ..................... 12
+gaps (row sum 0) ................. 2
+overlaps (row sum > 1) ........... 3
+owned exactly once ............... 7
+column sums (owner, vendor, integrator) .. 4  7  3
+gaps: r05, r09
+overlaps: r04, r06, r11
+
+error probability per requirement .. 0.10
+detection probability per responsible reviewer .. 0.60
+expected undetected errors, as assigned .. 0.5184
+  from the gaps .................. 0.2000
+  from the singly owned .......... 0.2800
+  from the overlaps .............. 0.0384
+every gap given ONE owner ........ 0.3984
+... and every overlap cut to ONE owner .. 0.4800
+all requirements owned by two reviewers .. 0.1920
+
+Chapter 40's cost ladder (A-791): relative cost of fixing one error by stage
+  design=1  procurement=5  construction=25  commissioning=100  operation=500
+expected undetected errors found at construction .. 0.5184
+their cost if found at construction (x25 of a design fix) .. 12.960
+their cost if found at procurement (x5) .. 2.592
+cost of leaving the 2 gaps ownerless, at construction .. 5.000

@@ -1,0 +1,29 @@
+cosine plates (rise in the channel x F_RL; flow of the mean channel)
+plate                F_RL    F_z     q0  T_out   s_w  T_w max   s_m  T_m max
+------------------  -----  -----  -----  -----  ----  -------  ----  -------
+mean plate          1.000  1.311  30.06  47.63  +6.8    61.20  +6.3    62.55
+spec hot plate      1.400  1.500  48.15  51.48  +4.7    73.84  +4.4    76.03
+ANL limiting plate  1.581  1.311  47.52  53.22  +6.8    74.68  +6.3    76.82
+trap, 12 cells      1.876  1.311  56.39  56.06  +6.8    81.53  +6.3    84.06
+trap, converged     2.100  1.311  63.12  58.22  +6.8    86.72  +6.3    89.56
+units: q0 W/cm2; s cm from the midplane along the flow; T C
+converged factor F_RL (Ch 15) .... 2.10
+wall with it: 38 + F (water + film) .. 86.72 C
+  water part, film part .......... 13.07, 35.66 K
+  h 20 % larger .................. -5.9 K
+  h 20 % smaller ................. +8.9 K
+  water factor 1.9, film factor 2.10 .. 85.5 C
+  water factor 1.9, film factor 2.30 .. 88.9 C
+rods half in, best value: 38 + rise x 1.15 .. 94.0 C
+  1.876 x (water + film) x 0.15 .. 6.5 K
+hottest plate of the water-trap core with Ch 15's axial shapes (rods % out)
+rods  peak/mean  z peak   z_w  T_w max   z_m  T_m max
+----  ---------  ------  ----  -------  ----  -------
+100       1.311    29.8  23.2    81.53  23.8    84.06
+50        1.622    19.2  15.8    90.39  15.8    93.58
+rods   z_w  upstream  T_b at z_w  f at z_w
+----  ----  --------  ----------  --------
+100   23.2    0.6456       49.66     1.260
+50    15.8    0.6729       50.15     1.591
+z cm above the bottom of the fuel; the water enters at z = 60; s = 30 - z
+upstream = share of the plate power made above z_w, on the way of the water

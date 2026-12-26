@@ -1,0 +1,13 @@
+% Chapter 43: lesson g2: decay factor against travel time.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, xmin=0, xmax=200, ymin=1, ymax=3.6, xlabel={زمان راه (دقیقه)}, ylabel={ضریب واپاشی $f$}]
+\addplot[s1] coordinates {(0,1) (10,1.0652) (20,1.1346) (30,1.2086) (40,1.2873) (50,1.3713) (60,1.4606) (70,1.5558) (80,1.6573) (90,1.7653) (100,1.8803) (110,2.0029) (120,2.1335) (130,2.2725) (140,2.4206) (150,2.5784) (160,2.7465) (170,2.9255) (180,3.1162) (190,3.3193) (200,3.5357)};
+\addplot[sLimit] coordinates {(0,2) (200,2)};
+\addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(40,1.287) (90,1.765) (160,2.746)};
+\node[note, text=cInk, anchor=north west] at (axis cs:41,1.27) {الف}; \node[note, text=cInk, anchor=north west] at (axis cs:91,1.74) {ب}; \node[note, text=cInk, anchor=north west] at (axis cs:161,2.72) {ج};
+\node[note, anchor=south west] at (axis cs:2,2) {سقف انتخاب‌شده، $2$}; \draw[cInkB, densely dotted] (axis cs:109.77,1) -- (axis cs:109.77,2) node[note, pos=0.3, anchor=west] {$109.8$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

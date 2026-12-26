@@ -1,0 +1,36 @@
+% Chapter 4: the "two tanks" picture of a parent/daughter pair. The water
+% level is the number of atoms; the outflow of a tank is proportional to its
+% level (lambda N). A splitter sends the fraction b of the parent's outflow
+% into the daughter tank and the rest to other paths. Conceptual, no scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{wall/.style={draw=cInk, line width=1.3pt, line cap=round, line join=round},
+           ml/.style={font=\small, text=cInk, inner sep=2pt},
+           sn/.style={font=\footnotesize, text=cInkB, align=center}}
+  % ---- parent tank (top)
+  \fill[c1!20] (-1.6,-2.0) rectangle (1.6,-0.75);
+  \draw[c1, line width=0.9pt] (-1.6,-0.75) -- (1.6,-0.75);
+  \draw[wall] (-1.6,0) -- (-1.6,-2.0) -- (-0.12,-2.0) (0.12,-2.0) -- (1.6,-2.0) -- (1.6,0);
+  \node[font=\small\bfseries, text=cInk] at (0,-0.38) {مادر};
+  \node[ml] at (0,-1.38) {$N_1$};
+  % outlet of the parent
+  \draw[flow] (0,-2.0) -- (0,-3.05) node[midway, right, ml] {$\lambda_1N_1$};
+  \node[sn, anchor=west] at (1.3,-2.55) {خروجی با سطح آب\\ متناسب است};
+  % splitter
+  \node[draw=cInkB, fill=cFill, circle, minimum size=4mm, inner sep=0pt] (sp) at (0,-3.25) {};
+  \draw[flow] (sp.west) -- (-3.0,-3.25) node[midway, above, ml] {$(1-b)\lambda_1N_1$};
+  \node[blk, anchor=east, minimum width=26mm] (oth) at (-3.0,-3.25) {شاخه‌های دیگر};
+  \draw[flow] (sp.south) -- (0,-4.45) node[midway, right, ml] {$b\lambda_1N_1$};
+  % ---- daughter tank (bottom)
+  \fill[c3!25] (-1.6,-6.25) rectangle (1.6,-5.25);
+  \draw[c3, line width=0.9pt] (-1.6,-5.25) -- (1.6,-5.25);
+  \draw[wall] (-1.6,-4.25) -- (-1.6,-6.25) -- (-0.12,-6.25) (0.12,-6.25) -- (1.6,-6.25) -- (1.6,-4.25);
+  \node[font=\small\bfseries, text=cInk] at (0,-4.78) {دختر};
+  \node[ml] at (0,-5.75) {$N_2$};
+  % outlet of the daughter
+  \draw[flow] (0,-6.25) -- (0,-7.35) node[midway, right, ml] {$\lambda_2N_2$};
+  \node[sn, anchor=west] at (1.3,-6.8) {خروجی با سطح آب\\ متناسب است};
+  \node[blk, anchor=north, minimum width=40mm] (gd) at (0,-7.35) {عضو بعدی زنجیره};
+\end{tikzpicture}}
+\end{document}

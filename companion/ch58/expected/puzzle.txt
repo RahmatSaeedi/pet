@@ -1,0 +1,85 @@
+The instant test, base case
+sampled share of the batch ....... 0.030
+contaminated per 1000, open work .. 27.6
+at the patient, after instant test .. 26.8
+contaminated per 1000, closed work .. 6.0
+factor of the process change ..... 4.62
+
+What the test sees when the batch holds N units
+N     seen  left of 1000, open+test
+---  -----  -----------------------
+1    0.030                    26.81
+2    0.059                    26.01
+5    0.141                    23.73
+10   0.263                    20.38
+20   0.456                    15.03
+50   0.782                     6.03
+100  0.952                     1.31
+200  0.998                     0.06
+N where test and process change tie .. 51
+
+Grid of the four inputs that can change the answer: 3^4 = 81 cases
+change    N     C1     C2
+------  ---  -----  -----
+10 %      1  81/81  81/81
+10 %      3  81/81  81/81
+10 %     10   0/81  81/81
+10 %     30   0/81  81/81
+10 %    100   0/81   0/81
+25 %      1  81/81  81/81
+25 %      3  54/81  81/81
+25 %     10   0/81  81/81
+25 %     30   0/81  78/81
+25 %    100   0/81   0/81
+50 %      1  81/81  81/81
+50 %      3  54/81  81/81
+50 %     10   0/81  78/81
+50 %     30   0/81  60/81
+50 %    100   0/81  12/81
+units per batch at the tie; range at 50 % .. 50.2; 7.2 to 155.0
+steps to remove before the plan beats the test .. 1
+contaminated per 1000 with 13 steps .. 25.69
+riskier new steps: tie with test, with today .. 4.51, 4.65
+
+Random test: f, n1, n2, p drawn; 20000 per cell, seed 20261224
+units        left   C2 10   C2 25   C2 50   C1 10   C1 25   C1 50
+----------  -----  ------  ------  ------  ------  ------  ------
+one         26.80  100.00  100.00  100.00  100.00  100.00  100.00
+mean3       25.26  100.00  100.00  100.00  100.00   84.44   67.81
+mean10      21.04  100.00  100.00  100.00    0.00    0.00    0.00
+mean50      10.77  100.00   99.23   89.44    0.00    0.00    0.00
+tenth_many  24.09  100.00  100.00  100.00    0.00    0.00    0.00
+half_many   13.32  100.00  100.00   96.36    0.00    0.00    0.00
+
+Bad days (5 % of days) that contaminate every batch, with 14 or 3 steps
+units  test  plan  both  test wins from %
+-----  ----  ----  ----  ----------------
+1      74.0  55.7  54.0              41.0
+10     62.3  55.7  42.4               7.3
+30     45.5  55.7  25.6               3.4
+100    27.8  55.7   7.9               2.1
+doublings from one to the tie; minutes .. 5.7; 113
+  a week of 13 batches, all contaminated; chance that at least one test grows:
+  1 units 0.327, 10 units 0.981, 100 units 1.000
+
+Changed forms
+  N = 10 in 1 clump(s): seen 0.030; independent 0.263
+  N = 10 in 3 clump(s): seen 0.087; independent 0.263
+  N = 50 in 1 clump(s): seen 0.030; independent 0.782
+  N = 50 in 5 clump(s): seen 0.141; independent 0.782
+  Monte Carlo, 3 clumps: 0.0871, se 0.0006, n = 200000
+  common cause: with chance q the day is dirty and p is p_c in every step
+  q 0.00 p_c 0.02: open   27.6 closed    6.0 per 1000, factor 4.62
+  q 0.05 p_c 0.02: open   38.6 closed    8.6 per 1000, factor 4.47
+  q 0.05 p_c 0.20: open   74.1 closed   30.1 per 1000, factor 2.46
+  q 0.05 p_c 0.90: open   76.3 closed   55.6 per 1000, factor 1.37
+  q 0.02 p_c 1.00: open   47.1 closed   25.9 per 1000, factor 1.82
+  random mixtures: closed <= open 20000/20000; beats test 19616/20000
+  biased sample, one unit, sampled place k times as likely; share seen:
+  k=0: 0.00, k=0.5: 0.01, k=1: 0.03, k=2: 0.06, k=3: 0.09, k=5: 0.15
+  test that grows only 7 of 10 units: 0.021 instead of 0.030
+
+What a year of evidence bounds (alpha = 0.05)
+700 clean tests: seen-rate bound .. 0.00427
+same, batches holding one unit ... 0.142
+media fill, 3000 whole units ..... 0.00100

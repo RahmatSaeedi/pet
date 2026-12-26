@@ -1,0 +1,22 @@
+From the pulse to an operating history (HRR mixture)
+fission rate at 10 MW ............ 3.1000e+17 1/s
+energy per fission Q ............. 201.34 MeV
+t      conv cycle  direct cycle  conv 1 d  direct 1 d
+-----  ----------  ------------  --------  ----------
+1 s       0.05578       0.05581   0.05258     0.05262
+1 min     0.03134       0.03133   0.02814     0.02814
+1 h       0.01111       0.01110   0.00797     0.00796
+1 d       0.00321       0.00321   0.00082     0.00082
+(conv: integral of the pulse table; direct: network driven by the
+ history, dh_core)
+
+Share of the infinite-operation value reached after T (t = 1 h)
+infinite operation at 1 h (direct) .. 0.01288
+T        P/P0 at 1 h  share of inf
+-------  -----------  ------------
+1 h          0.00251        0.1949
+1 d          0.00797        0.6185
+10 d         0.01008        0.7822
+40.14 d      0.01111        0.8621
+1 a          0.01212        0.9404
+10 a         0.01242        0.9642

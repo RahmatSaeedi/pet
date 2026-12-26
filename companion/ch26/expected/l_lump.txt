@@ -1,0 +1,24 @@
+Gold 4.9 eV resonance (ENDF/B-VIII.0 parameters, 38 C Doppler)
+peak capture cross section ....... 2.709e+04 b
+peak total cross section ......... 3.044e+04 b
+energy of the peak ............... 4.8993 eV
+
+Foil 25 um: tau(E) = N sigma_t(E) t across the resonance
+E eV    sigma_c b  sigma_t b    tau     P_c
+------  ---------  ---------  -----  ------
+3.981       200.9      206.8  0.031  0.0570
+4.800   1.214e+04  1.348e+04  1.991  0.9390
+4.900   2.709e+04  3.044e+04  4.495  0.9969
+4.999    1.19e+04  1.354e+04  2.000  0.9397
+5.994       115.5      161.8  0.024  0.0451
+10.000      4.477      18.86  0.003  0.0055
+
+Resonance region 0.5 eV - 10 keV: thin and shielded rate per atom
+flux phi_e/E, trap position (phi_e = phi_th / f)
+body               sigma_b b    thin 1/s  G lump  G NR-Wigner
+-----------------  ---------  ----------  ------  -----------
+Au foil 25 um           3386  1.0605e-08  0.3717       0.3287
+Au foil 100 um           846  1.0605e-08  0.2065       0.1826
+Au wire R 0.25 mm        339  1.0605e-08  0.1442       0.1222
+sigma_b = 1/(N l): escape cross section per absorber atom
+G NR-Wigner: weight sigma_b/(sigma_t + sigma_b) in the same integral

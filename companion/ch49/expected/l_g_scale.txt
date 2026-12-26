@@ -1,0 +1,14 @@
+Chapter 49, lesson g3: scale on the exchanger plates and the primary loop
+UA (Chapter 48 key) .............. 1.14786 MW/K
+plates (key) x plate area ........ 148.20 m2
+design U = UA/area (has allowance) .. 7745.4 W/(m2 K)
+fouling allowance both sides (A-940) .. 2.0e-05 m2 K/W
+loop return T at design (closed loop) .. 38.0000 degC
+
+scale mm  R_s m2K/W     U  UA/UA0  return T C  rise K
+--------  ---------  ----  ------  ----------  ------
+0.02       2.00e-05  6706  0.8659      39.347   1.347
+0.05       5.00e-05  5583  0.7208      41.368   3.368
+0.10       1.00e-04  4365  0.5635      44.739   6.739
+0.20       2.00e-04  3039  0.3923      51.483  13.483
+(scale of conductivity 1 W/(m K) on the secondary side only)

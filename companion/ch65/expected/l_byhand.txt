@@ -1,0 +1,167 @@
+the pump and the machine (bar, flows in 100 L/min)
+own test, open return ............ 100.0 L/min
+with the machine ................. 70.7 L/min
+machine and pipes need at 80 L/min .. 5.12 bar
+pump gives at 80 L/min ........... 3.44 bar
+largest machine loss coefficient for 80 L/min .. 3.375
+machine flow when the air cooler is open too .. 41.0 L/min
+
+campus: systems, feeds, pairs .... 12, 26, 66
+  all 26 interfaces good at 0.97 each .. 0.453
+  all 26 interfaces good at 0.99 each .. 0.770
+  p each for 90 % over all ....... 0.9960
+
+blame on the supplier, qs 0.1, qc 0.1 .. 0.5263
+blame on the supplier, qs 0.2, qc 0.05 .. 0.8333
+blame on the supplier, qs 0.05, qc 0.2 .. 0.2083
+with an interface fault 0.3: any fault .. 0.4330
+  exactly one of the three, given a failure .. 0.8522
+
+seven tests by hand
+longest chain .................... 24 d
+work ............................. 30 crew-days
+  tail incl. own duration: CW:17 HV:24 IL:18 CY:15 TL:7 HC:5 QC:4
+crews 1: rule / best / worst of 5040 lists .. 30 / 30 / 30
+   rule starts CW:9 HV:0 IL:6 CY:11 TL:19 HC:21 QC:26
+   worst starts CW:0 HV:2 IL:8 CY:11 TL:19 HC:21 QC:26
+crews 2: rule / best / worst of 5040 lists .. 24 / 24 / 26
+   rule starts CW:0 HV:0 IL:6 CY:9 TL:17 HC:19 QC:2
+   worst starts CW:0 HV:2 IL:8 CY:11 TL:19 HC:21 QC:0
+crews 3: rule / best / worst of 5040 lists .. 24 / 24 / 24
+   rule starts CW:0 HV:0 IL:6 CY:9 TL:17 HC:19 QC:0
+   worst starts CW:0 HV:0 IL:6 CY:9 TL:17 HC:19 QC:0
+twelve-system network, 1 crew(s), rule / day by day .. 140 / 140
+twelve-system network, 2 crew(s), rule / day by day .. 116 / 116
+twelve-system network, 3 crew(s), rule / day by day .. 116 / 116
+   one crew: test starts EL:8 CW:23 GS:31 CA:37 TT:44 HV:53 RM:70 HC:77 DR:89
+  FD:97 WS:103 IT:110 itest:125
+
+one test that may fail: d = 14, q = 0.3, repair half a test
+mean ............................. 23.00 d
+sd ............................... 16.43 d
+  0 failures: 14 d ............... 0.7000
+  1 failures: 35 d ............... 0.2100
+  2 failures: 56 d ............... 0.0630
+  3 failures: 77 d ............... 0.0189
+P(more than 40 d) ................ 0.090
+chain of five, planned ........... 24 d
+  chance none fails, q = 0.2 ..... 0.3277
+  mean ........................... 33.00 d
+  sd ............................. 9.85 d
+two side by side, mean of each ... 16.43 d
+two side by side, mean of the later one .. 21.37 d
+  closed form .................... 21.37 d
+  later test repeated at least k times: 0.510 0.172 0.053 0.016 0.005; sum
+  0.758
+seven of ten passed: chance to pass between .. 0.393 and 0.913
+chain simulated: mean ............ 33.014 d
+  se ............................. 0.022 d
+  chance not later than the mean .. 0.631
+  day reached in 90 % of the cases .. 46.5 d
+
+open items, expected numbers
+  week  1: new  21.8  closed  9.0  open  12.8
+  week  2: new  17.8  closed  9.0  open  21.6
+  week  3: new  14.6  closed  9.0  open  27.1
+  week  4: new  11.9  closed  9.0  open  30.1
+  week  5: new   9.8  closed  9.0  open  30.9
+  week  6: new   8.0  closed  9.0  open  29.9
+  week  7: new   6.6  closed  9.0  open  27.4
+  week  8: new   5.4  closed  9.0  open  23.8
+  week  9: new   4.4  closed  9.0  open  19.2
+  week 10: new   3.6  closed  9.0  open  13.8
+  week 11: new   2.9  closed  9.0  open   7.7
+  week 12: new   2.4  closed  9.0  open   1.1
+  week 13: new   2.0  closed  3.1  open   0.0
+  week 14: new   1.6  closed  1.6  open   0.0
+peak week / size ................. 4.90 / 30.86
+capacity 6: empty after / peak / N0/c .. 19.6 / 48.4 / 20.0
+capacity 9: empty after / peak / N0/c .. 12.2 / 30.9 / 13.3
+capacity 12: empty after / peak / N0/c .. 8.0 / 18.4 / 10.0
+capacity 18: empty after / peak / N0/c .. 3.0 / 4.1 / 6.7
+capacity doubled after week 4: list empty in week .. 7
+capacity doubled after week 8: list empty in week .. 10
+mean waiting of an item until the list is empty (area / items) .. 2.25 weeks
+  mean number open over that time .. 20.27
+  items found until then ......... 109.5
+
+missing points of eight equal rows .. 64
+lowest score a row of weight 0.050 can have at total 92 .. 0.0
+lowest score a row of weight 0.080 can have at total 92 .. 0.0
+lowest score a row of weight 0.125 can have at total 92 .. 36.0
+lowest score a row of weight 0.160 can have at total 92 .. 50.0
+gate at 80, one reading with sd 4
+  true 75: chance to be read >= 80 .. 0.106
+  true 78: chance to be read >= 80 .. 0.309
+  true 82: chance to be read >= 80 .. 0.691
+  true 85: chance to be read >= 80 .. 0.894
+  true 90: chance to be read >= 80 .. 0.994
+  1 gates, all true 85: turned back .. 0.106
+  2 gates, all true 85: turned back .. 0.200
+  4 gates, all true 85: turned back .. 0.360
+  8 gates, all true 85: turned back .. 0.591
+
+judges 1: se without / with shared error .. 8.94 / 9.43
+   true 70 passes 75, without / with .. 0.2881 / 0.4161
+judges 5: se without / with shared error .. 4.00 / 5.00
+   true 70 passes 75, without / with .. 0.1056 / 0.3446
+judges 20: se without / with shared error .. 2.00 / 3.61
+   true 70 passes 75, without / with .. 0.0062 / 0.2895
+judges 100: se without / with shared error .. 0.89 / 3.13
+   true 70 passes 75, without / with .. 0.0000 / 0.2615
+floor of the chance, any number .. 0.2525
+  the same if the shared error had mean zero .. 0.0478
+
+start now / look and repair what is found / repair without looking (units of a
+  premature start)
+losses ........................... 0.200 / 0.1250 / 0.180
+look, and start whatever it says .. 0.260
+chance of a clean look, readiness after it .. 0.850, 0.9412
+break-even chance of not being ready .. 0.0889
+second look after a clean first one .. 0.0791
+  against starting then .......... 0.0588
+  second look that sees only what the first saw .. 0.1188
+delay loss per week; break-even chance of not ready
+  0.005 .......................... 0.0222
+  0.01 ........................... 0.0444
+  0.02 ........................... 0.0889
+  0.05 ........................... 0.2222
+  0.1 ............................ 0.4444
+  0.2 ............................ 0.8889
+false alarm 0.10: look ........... 0.1330
+simulated: start now ............. 0.1988 +- 0.0009
+simulated: look first ............ 0.1250 +- 0.0005
+
+the only item of some requirement .. ['T1', 'T3', 'T5', 'T6']
+all requirements covered = these all valid .. 0.76334
+new common cause 0.05 on top ..... 0.72518
+same item chances, but 0.04 of each is common .. 0.8628
+one requirement, two items 0.1 each: uncovered, independent .. 0.0100
+  the same items, 0.04 common .... 0.0438
+
+three tests in one row: expected number out of date, all six orders
+  QC HV CY  ages 3 2 0  0.1426   linear 0.150
+  QC CY HV  ages 3 1 0  0.0494   linear 0.050
+  HV QC CY  ages 3 2 0  0.1845   linear 0.200
+  HV CY QC  ages 3 1 0  0.1845   linear 0.200
+  CY QC HV  ages 2 1 0  0.0492   linear 0.050
+  CY HV QC  ages 2 1 0  0.0974   linear 0.100
+ten weeks at 0.06 ................ 0.451
+weeks until 10 % ................. 1.76
+seven systems: order ............. EL CW CA HV DR HC RM
+  best / listed / reversed ....... 0.4424 / 0.4824 / 0.8619
+
+p 0.02: three good in a row / mean number of batches .. 0.941 / 3.12
+p 0.1: three good in a row / mean number of batches .. 0.729 / 3.72
+p 0.2: three good in a row / mean number of batches .. 0.512 / 4.77
+p 0.3: three good in a row / mean number of batches .. 0.343 / 6.38
+largest p that still gives three good with 5 % .. 0.6316
+bound 0.2: good batches needed ... 14
+bound 0.1: good batches needed ... 29
+bound 0.05: good batches needed .. 59
+59 batches at 3 a week ........... 19.67 weeks
+p 0.05 / 0.01: 59 good in a row .. 0.048 / 0.553
+p 0.63: three good in a row somewhere in 3 batches .. 0.051
+p 0.63: three good in a row somewhere in 10 batches .. 0.261
+p 0.63: three good in a row somewhere in 20 batches .. 0.486
+two independent statements at 5 %: at least one wrong .. 0.0975

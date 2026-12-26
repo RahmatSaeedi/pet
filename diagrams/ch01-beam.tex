@@ -1,0 +1,24 @@
+% Chapter 1: activity in the target while the beam is on (towards the ceiling)
+% and after the end of bombardment (decay only). Beam off after 2 h.
+% Data: diagrams/data/ch01-beam.csv (companion/ch01/beam_day.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=60mm, xmin=0, xmax=9, ymin=0, ymax=112,
+      xlabel={ساعت از روشن شدن باریکه}, ylabel={درصد از فعالیت اشباع},
+      xtick={0,1,2,4,6,8}, ytick={0,20,40,60,80,100}]
+    \fill[c4!12] (axis cs:0,0) rectangle (axis cs:2,112);
+    \draw[cMuted, dashed, line width=0.8pt] (axis cs:0,100) -- (axis cs:9,100);
+    \addplot[s4, dashed, line width=1pt] table[x=h, y=on, col sep=comma] {data/ch01-beam.csv};
+    \addplot[s1, line width=1.8pt] table[x=h, y=real, col sep=comma] {data/ch01-beam.csv};
+    \fill[cInk] (axis cs:1,31.5) circle (1.1mm); \fill[cInk] (axis cs:2,53.1) circle (1.1mm);
+    \node[anchor=south east, text=cInk, font=\footnotesize] at (axis cs:1.02,32) {$32$};
+    \node[anchor=south east, text=cInk, font=\footnotesize] at (axis cs:2.0,54) {$53$};
+    \node[anchor=south, text=c4, font=\footnotesize\bfseries] at (axis cs:1,84) {باریکه روشن};
+    \node[anchor=west, text=c5, font=\footnotesize\bfseries] at (axis cs:2.12,11) {پایان بمباران};
+    \node[anchor=south east, text=cInkB, font=\footnotesize] at (axis cs:8.95,73) {اگر باریکه روشن می‌ماند};
+    \node[anchor=west, text=c1, font=\footnotesize] at (axis cs:4.35,27) {فقط واپاشی};
+    \node[anchor=south west, text=cInkB, font=\footnotesize] at (axis cs:2.2,100) {فعالیت اشباع: آهنگ تولید = آهنگ واپاشی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

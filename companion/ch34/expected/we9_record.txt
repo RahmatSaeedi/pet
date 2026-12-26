@@ -1,0 +1,16 @@
+WE 34-9: design-basis record, uptake-room wall
+input                        value  tag                       owner
+------------------  --------------  ---  --------------------------
+goal P (zone b)          0.1 mSv/a    c       jurisdiction register
+occupancy T                      1    c       jurisdiction / client
+use factor U                     1    c          method (isotropic)
+distance d                   2.5 m    c          architect (layout)
+Gamma F-18                  0.1345    m         Ch 32 (gammaK.F-18)
+activity                   250 MBq    c                Ch 2 (A-008)
+uptake time                 60 min    b                 EANM (Ch 2)
+body factor f_b               0.64    b      TG-108, quoted (Ch 32)
+visits per room             750 /a    m             Ch 1-2 capacity
+D1                    13.436 mSv/a    m                this chapter
+B required                  0.0465    m                this chapter
+mu Pb, concrete      1.777, 0.2031    m  NIST table (a), interpolated
+transmission curve        MC curve    m  this chapter; TG-108 beside

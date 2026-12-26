@@ -1,0 +1,26 @@
+e-fill: one week in the tank
+F-18 to the drain in a week ...... 378.9 MBq
+steady inflow S .................. 626.6 Bq/s
+inflow in one half-life .......... 4.127 MBq
+ceiling S/lambda ................. 5.953 MBq
+mean life 1/lambda ............... 2.639 h
+lambda T_fill .................... 63.7
+after 1 half-lives ............... 2.977 MBq
+after 2 half-lives ............... 4.465 MBq
+after 3 half-lives ............... 5.209 MBq
+after 4 half-lives ............... 5.581 MBq
+after 7 half-lives ............... 5.907 MBq
+share of the week still there .... 0.0157
+arrival                              MBq       Bq/L  half-lives  hold h
+-----------------------------  ---------  ---------  ----------  ------
+steady                             5.953  1.191e+04       3.574    6.54
+five batches, closed at day 7  1.078e-10  2.156e-07       0.000    0.00
+just after the fifth batch          75.8  1.516e+05       7.244   13.25
+all at the last moment             378.9  7.579e+05       9.566   17.50
+Ge-68: 1 - e^-x over x, one week .. 0.9911
+one curve: share still there, (1 - e^-x) / x with x = lambda t
+  x = 0.1 ........................ 0.952
+  x = 1 .......................... 0.632
+  x = 5 .......................... 0.199
+  x = 63.7 ....................... 0.016
+five equal batches: shorter by ... 4.2 h

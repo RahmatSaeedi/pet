@@ -1,0 +1,20 @@
+ANL peak, scram, 1.50 $ (register) .. 147.7 MW
+model peak (Chapter 37 key ria.fast_1p50.peak_MW) .. 148.5 MW
+model / ANL (base: ANL) .......... 1.005
+
+delay ms  peak MW  peak / base  E peak MJ
+--------  -------  -----------  ---------
+12.5         74.3        0.500      1.567
+25.0        148.5        1.000      2.978
+50.0        300.4        2.023      6.561
+
+fb scale  peak MW  peak / base  E peak MJ
+--------  -------  -----------  ---------
+0.5         190.9        1.286      3.958
+1.0         148.5        1.000      2.978
+1.5         122.8        0.827      2.431
+
+scram $  peak MW  peak / base  E peak MJ
+-------  -------  -----------  ---------
+8.0        161.2        1.086      3.363
+10.0       148.5        1.000      2.978

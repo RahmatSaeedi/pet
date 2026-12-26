@@ -1,0 +1,17 @@
+Relative method, Mn-56 (position pneumatic_tube): uncertainty budget
+source                      rel unc %  share of variance %
+--------------------------  ---------  -------------------
+counting, sample               0.0780                 0.18
+counting, standard             0.2541                 1.94
+standard mass                  1.0000                30.09
+decay times (D ratio)          0.0528                 0.08
+flux ratio sample/standard     1.5000                67.70
+combined relative uncertainty, percent (quadrature) .. 1.823
+counting alone, percent .......... 0.266
+
+net peak counts per ug Mn in the sample (equal flux) .. 338659.9
+Currie L_C (counts), B = 400, rho = 0.5 .. 40.29
+Currie L_D (counts) .............. 83.29
+detectable Mn mass (ug) .......... 2.460e-04
+detectable Mn content (ug/g) in 0.200 g .. 1.230e-03
+timing error 60 s on one decay time, relative effect of D, percent .. 0.448

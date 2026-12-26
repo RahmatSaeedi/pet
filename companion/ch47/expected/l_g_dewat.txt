@@ -1,0 +1,30 @@
+saturated thickness before pumping H .. 6.00 m
+head to keep at the pit (pit depth + 0.5 m margin) .. 3.00 m
+drawdown s ....................... 3.00 m
+equivalent radius sqrt(A/pi) ..... 11.056 m
+Q = pi k (H^2 - h^2)/ln(R/re), R = 150 m .. 0.00325 m3/s
+same ............................. 11.710 m3/h
+
+radius of influence R against Q (everything else fixed)
+    R m    ln(R/re)   Q m3/h    Q/Q(150)
+      40     1.2859     23.747     2.0279
+      75     1.9145     15.950     1.3620
+     150     2.6077     11.710     1.0000
+     300     3.3008      9.251     0.7900
+     600     3.9940      7.646     0.6529
+    1200     4.6871      6.515     0.5563
+
+head profile h(r) for R = 150 m
+   r m    h m     drawdown m
+   11.06   3.000      3.000
+   15.00   3.487      2.513
+   25.00   4.177      1.823
+   50.00   4.962      1.038
+  100.00   5.639      0.361
+  150.00   6.000      0.000
+
+integrating the Dupuit ODE from re to R: h(R) .. 6.000000 m
+should equal H ................... 6.000000 m
+confined formula with D = H (comparison only) .. 15.614 m3/h
+Q ratio R = 1200 / R = 40 ........ 0.2744
+R ratio .......................... 30.0

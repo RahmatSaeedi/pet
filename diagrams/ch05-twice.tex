@@ -1,0 +1,23 @@
+% Chapter 5: the three totals when a value that was counted twice is counted
+% once. Rows: the group's table; breadth read as "reaches the patient"; the
+% three burden rows read as one. Data: diagrams/data/ch05-twice.csv
+% (companion/ch05/double_count.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=58mm, xmin=5.4, xmax=8.1, ymin=-0.65, ymax=2.5, y dir=reverse,
+      ytick={0,1,2}, yticklabels={{جدول گروه},{تنوع: آنچه به بیمار می‌رسد},{سه معیار بار در یک سطر}},
+      yticklabel style={text=cInk, font=\footnotesize}, xtick={5.5,6,6.5,7,7.5,8},
+      ymajorgrids=false, xmajorgrids=true, xlabel={امتیاز کل}, clip=false]
+    \foreach \y in {0,1,2} {\edef\tmp{\noexpand\draw[cRule, line width=0.7pt] (axis cs:5.4,\y) -- (axis cs:8.1,\y);}\tmp}
+    \draw[c1, line width=1.2pt, -{Stealth[length=2.6mm]}, shorten <=2mm, shorten >=2mm] (axis cs:6.45,0) -- (axis cs:5.73,1);
+    \draw[c1, line width=1.2pt, -{Stealth[length=2.6mm]}, shorten <=2mm, shorten >=2mm] (axis cs:5.73,1) -- (axis cs:7.57,2);
+    \addplot[only marks, mark=square*, mark size=2.6pt, draw=c4, fill=c4] table[x=A, y=y, col sep=comma] {data/ch05-twice.csv};
+    \addplot[only marks, mark=triangle*, mark size=3.6pt, draw=c2, fill=c2] table[x=B, y=y, col sep=comma] {data/ch05-twice.csv};
+    \addplot[only marks, mark=*, mark size=3pt, draw=c1, fill=c1] table[x=C, y=y, col sep=comma] {data/ch05-twice.csv};
+    \node[font=\footnotesize, anchor=south] at (axis cs:7.65,-0.12) {خرید};
+    \node[font=\footnotesize, anchor=south] at (axis cs:6.80,-0.12) {سیکلوترون};
+    \node[font=\footnotesize\bfseries, anchor=south] at (axis cs:6.2,-0.12) {گزینه رآکتوردار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

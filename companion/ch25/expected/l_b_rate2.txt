@@ -1,0 +1,44 @@
+position     target  sig0 b  I0 b      g      R 1/s  thermal
+-----------  ------  ------  ----  -----  ---------  -------
+trap         Lu-176    2020  1087  1.828  5.941e-07    0.987
+trap         Yb-176    2.85   6.9  1.000  5.004e-10    0.905
+trap          Cu-63     4.5  4.97  1.000  7.492e-10    0.954
+trap         Te-130   0.195   0.4  1.001  3.377e-11    0.918
+trap          Mo-98    0.13   6.7  1.001  6.695e-11    0.309
+trap_centre  Lu-176    2020  1087  1.828  8.205e-07    0.992
+trap_centre  Yb-176    2.85   6.9  1.000  6.715e-10    0.935
+trap_centre   Cu-63     4.5  4.97  1.000  1.023e-09    0.969
+trap_centre  Te-130   0.195   0.4  1.001  4.553e-11    0.945
+trap_centre   Mo-98    0.13   6.7  1.001  7.086e-11    0.405
+core         Lu-176    2020  1087  1.828  1.224e-07    0.948
+core         Yb-176    2.85   6.9  1.000  1.297e-10    0.690
+core          Cu-63     4.5  4.97  1.000  1.703e-10    0.830
+core         Te-130   0.195   0.4  1.001  8.462e-12    0.725
+core          Mo-98    0.13   6.7  1.001  4.308e-11    0.095
+R = g sig0 phi_th + I0 phi_epi, per target atom; thermal = share
+
+Lu-176 in the trap: pairings
+right: g sig0 phi_th + I0 phi_epi .. 5.9415e-07 1/s
+trap group flux phi_2 = n vbar ... 1.9017e+14 n/(cm2 s)
+wrong: 2200 m/s sig0 with phi_2 .. 7.1121e-07 1/s
+   change on the right value ..... +19.7 %
+wrong: g omitted ................. 3.2843e-07 1/s
+   change on the right value ..... -44.7 %
+Chapter 3 (thermal only, Westcott flux) .. 5.9849e-07 1/s
+   right value on Ch 3 base ...... -0.7 %
+
+Rates at other f with phi_th KEPT (an absorbing target lowers
+phi_th and f together, so phi_th/f does not rise)
+f     R Lu-176     R Mo-98
+--  ----------  ----------
+35  5.9157e-07  5.1086e-11
+30  5.9240e-07  5.6155e-11
+23  5.9415e-07  6.6953e-11
+20  5.9527e-07  7.3895e-11
+16  5.9743e-07  8.7201e-11
+13  5.9992e-07  1.0255e-10
+10  6.0391e-07  1.2712e-10
+
+Same phi_th, f from 23 (trap mean) to 5.4 (core)
+Lu-176: rate x ................... 1.04
+Mo-98: rate x .................... 3.25

@@ -1,0 +1,18 @@
+% Chapter 17: confidence that the m-th largest of N samples exceeds the
+% 95 % quantile, m = 1, 2, 3, against N; the 0.95 line marks the Wilks sizes.
+% Data: diagrams/data/ch17-wilks.csv (companion/ch17/lessons_h.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=200, ymin=0, ymax=1.02,
+      xtick={0,59,93,124,150,200},
+      xlabel={تعداد اجرا $N$},
+      ylabel={اطمینان $\beta$}]
+    \addplot[s1, mark=none] table[x=N, y=m1, col sep=comma] {data/ch17-wilks.csv};
+    \addplot[s2, mark=none] table[x=N, y=m2, col sep=comma] {data/ch17-wilks.csv};
+    \addplot[s3, mark=none] table[x=N, y=m3, col sep=comma] {data/ch17-wilks.csv};
+    \addplot[sLimit, mark=none, domain=0:200, samples=2] {0.95};
+    \legend{$m=1$, $m=2$, $m=3$, $0.95$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

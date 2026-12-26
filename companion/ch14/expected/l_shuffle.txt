@@ -1,0 +1,9 @@
+Three-batch core with teaching importance weights
+single-batch burnup B1 ........... 30.64 %
+pattern     w1 w2 w3   Bc %  cycle FPD   Bd %  peak/mean
+-------  -----------  -----  ---------  -----  ---------
+equal    1.0 1.0 1.0  15.32      123.0  45.95      1.181
+in-out   1.3 1.0 0.7  17.02      136.6  51.06      1.505
+out-in   0.7 1.0 1.3  13.93      111.8  41.78      1.126
+w_i: weight of the position of the batch in its i-th cycle
+peak/mean: w_i (1 - B_i/100) at BOC over its mean (proxy)

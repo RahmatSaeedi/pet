@@ -1,0 +1,69 @@
+# تدارکات، قراردادها و یکپارچه‌سازی فروشندگان {#sec-ch62}
+
+<!--
+  Chapter 62 (v5, readability rewrite). Plan and log: outline/plans/ch62-rewrite.md. Companion: companion/ch62/.
+  Ids of this chapter (ledger only, never in reader text): A-1220...A-1238, U-610...U-619.
+-->
+
+{{< include /chapters/62/_62-a-goals.qmd >}}
+
+## نظریه {#sec-ch62-theory}
+
+{{< include /chapters/62/_62-b-map.qmd >}}
+
+{{< include /chapters/62/_62-c-chain.qmd >}}
+
+{{< include /chapters/62/_62-c-slip.qmd >}}
+
+{{< include /chapters/62/_62-d-prob.qmd >}}
+
+{{< include /chapters/62/_62-d-common.qmd >}}
+
+{{< include /chapters/62/_62-f-longlead.qmd >}}
+
+{{< include /chapters/62/_62-f-vdata.qmd >}}
+
+{{< include /chapters/62/_62-e-contract.qmd >}}
+
+{{< include /chapters/62/_62-e-resp.qmd >}}
+
+{{< include /chapters/62/_62-f-bids.qmd >}}
+
+{{< include /chapters/62/_62-f-tco.qmd >}}
+
+{{< include /chapters/62/_62-f-make.qmd >}}
+
+{{< include /chapters/62/_62-g-qual.qmd >}}
+
+{{< include /chapters/62/_62-g-oc.qmd >}}
+
+{{< include /chapters/62/_62-g-plan.qmd >}}
+
+{{< include /chapters/62/_62-g-count.qmd >}}
+
+{{< include /chapters/62/_62-g-icd.qmd >}}
+
+{{< include /chapters/62/_62-h-spares.qmd >}}
+
+{{< include /chapters/62/_62-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch62-examples}
+
+{{< include /chapters/62/_62-m-examples.qmd >}}
+
+{{< include /chapters/62/_62-u-homayoun.qmd >}}
+
+{{< include /chapters/62/_62-w-pitfalls.qmd >}}
+
+{{< include /chapters/62/_62-w2-summary.qmd >}}
+
+{{< include /chapters/62/_62-x-exercises.qmd >}}
+
+{{< include /chapters/62/_62-v1-data.qmd >}}
+
+{{< include /chapters/62/_62-v-tools.qmd >}}
+
+{{< include /chapters/62/_62-y-references.qmd >}}
+
+{{< include /chapters/62/_62-z-scope.qmd >}}
+

@@ -1,0 +1,814 @@
+# =====================================================================
+#  Chapter 6 overlay of data/nuclear-data.yml: neutron data of Part II
+#  (merged by homayoun.data; adds keys only). Retrieved 2026-11-19.
+#  Research note: research/ch06-notes.md (URLs, extraction, checks).
+#  NEW top-level key `neutron_xs` (Appendix C generator must learn it):
+#    nuclides.<N>.sigma_g   (n,gamma) at 2200 m/s (0.0253 eV), barns
+#    nuclides.<N>.sigma_f   fission at 2200 m/s
+#    nuclides.<N>.sigma_a   absorption at 2200 m/s (Sears 1992)
+#    nuclides.<N>.sigma_s_free  elastic at 0.0253 eV, 0 K target (free atom)
+#    nuclides.<N>.sigma_s_bound total bound-atom scattering (Sears 1992)
+#    nuclides.<N>.g_g, g_f  Westcott factors at T = 293.6 K
+#    nuclides.<N>.I_g, I_f  resonance integrals above 0.5 eV (1/v tail incl.)
+#    elements.<El>          natural element, Sears 1992 (sigma_a, sigma_s_bound)
+#    fission.*              U-235 thermal fission constants and spectra
+#  Primary value rule: Atlas 2006 (Mughabghab) where it prints a value,
+#  else ENDF/B-VII.1; U-235 and U-238 thermal values from ENDF/B-VIII.0
+#  (Brown 2018). The other evaluation is kept as `endf71` / `atlas` for
+#  comparison. Book convention: 2200 m/s values, T0 = 293.6 K.
+# =====================================================================
+meta:
+  sources:
+    Sears1992: "V.F. Sears, Neutron scattering lengths and cross sections, Neutron News 3(3) 26-37 (1992); table at https://www.ncnr.nist.gov/resources/n-lengths/list.html (accessed 2026-11-19)"
+    PM2012: "B. Pritychenko and S.F. Mughabghab, Nucl. Data Sheets 113 (2012) 3120-3144, arXiv:1208.2879v3 (BNL report with full tables; accessed 2026-11-19 via ar5iv HTML)"
+    Atlas2006: "S.F. Mughabghab, Atlas of Neutron Resonances, 5th ed., Elsevier 2006 (values as reprinted in PM2012 Atlas columns)"
+    ENDF8: "ENDF/B-VIII.0, D.A. Brown et al., Nucl. Data Sheets 148 (2018) 1-142, doi:10.1016/j.nds.2018.02.001 (Tables XVIII, XXXIII, XLIII; accessed 2026-11-19)"
+    Std2017: "Neutron standards 2017 thermal constants, as printed in Brown 2018 Table XXXIII (Carlson et al., Nucl. Data Sheets 148 (2018) 143)"
+
+constants:
+  k_B_eV_per_K: {value: 8.617333262e-5, source: "CODATA 2018 (exact)"}
+  m_n_c2_MeV: {value: 939.56542052, source: "CODATA 2018"}
+
+neutron_xs:
+  conventions:
+    v0_m_per_s: {value: 2200, source: "2200 m/s convention (Westcott 1958; PM2012)"}
+    E0_eV: {value: 0.0253, source: "energy of a 2200 m/s neutron (PM2012 sec. III)"}
+    T0_K: {value: 293.6, source: "temperature with kT0 = 0.0253 eV (PM2012)"}
+    E_cd_eV: {value: 0.5, source: "lower limit of the resonance integrals in PM2012 and Atlas (Cd cut-off convention)"}
+  nuclides:
+    H-1:
+      role: "moderator"
+      sigma_g: {value: 0.3326, unc: 0.0007, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.332}
+      sigma_s_free: {value: 20.5, unc: 0.014, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 20.4}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.1492, unit: b, source: "ENDF/B-VII.1 via PM2012 Table X"}
+      sigma_a: {value: 0.3326, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 82.03, unit: b, source: "Sears1992"}
+    H-2:
+      role: "moderator"
+      sigma_g: {value: 0.000508, unc: 1.5e-5, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.0005057}
+      sigma_s_free: {value: 3.39, unc: 0.012, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 3.4}
+      g_g: {value: 1, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.000264, unit: b, source: "ENDF/B-VII.1 via PM2012 Table X"}
+      sigma_a: {value: 0.000519, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 7.64, unit: b, source: "Sears1992"}
+    Be-9:
+      role: "reflector"
+      sigma_g: {value: 0.00849, unc: 0.00034, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.01003}
+      sigma_s_free: {value: 6.15, unc: 0.005, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 6.15}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.0038, unc: 0.0002, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 0.004524}
+      sigma_a: {value: 0.0076, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+      sigma_s_bound: {value: 7.63, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+    B-10:
+      role: "absorber"
+      sigma_g: {value: 0.305, unc: 0.016, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.4999}
+      sigma_s_free: {value: 2.23, unc: 0.06, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 2.18}
+      g_g: {value: 1, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.2235, unit: b, source: "ENDF/B-VII.1 via PM2012 Table X"}
+      sigma_a: {value: 3835, unc: 9, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 3.1, unit: b, source: "Sears1992"}
+    C:
+      role: "reflector (graphite)"
+      sigma_g: {value: 0.0035, unc: 7.0e-5, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.00386}
+      sigma_s_free: {value: 4.74, unc: 0.005, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 4.74}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.00197, unit: b, source: "ENDF/B-VII.1 via PM2012 Table X"}
+      sigma_a: {value: 0.0035, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+      sigma_s_bound: {value: 5.551, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+    O-16:
+      role: "moderator"
+      sigma_g: {value: 0.00019, unc: 2.0e-5, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.00019}
+      sigma_s_free: {value: 3.76, unc: 0.006, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 3.85}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.00027, unc: 3.0e-5, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 0.000738}
+      sigma_a: {value: 0.00019, unit: b, source: "Sears1992, element O (natural oxygen, as in water)", note: "revised 2026-11-20 (review 1): Sears lists 0.0001 b for O-16 alone, below the Atlas O-16 capture 0.00019 b; the book uses the natural-oxygen value for water, 0.03 % of its absorption"}
+      sigma_s_bound: {value: 4.232, unit: b, source: "Sears1992"}
+    Al-27:
+      role: "structure, cladding"
+      sigma_g: {value: 0.231, unc: 0.003, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.2335}
+      sigma_s_free: {value: 1.41, unc: 0.001, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 1.43}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.17, unc: 0.01, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 0.1308}
+      sigma_a: {value: 0.231, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+      sigma_s_bound: {value: 1.503, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+    Si-30:
+      role: "target (NTD)"
+      sigma_g: {value: 0.107, unc: 0.002, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.1071}
+      sigma_s_free: {value: 2.49, unc: 0.04, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 2.46}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.63, unc: 0.03, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 0.5836}
+    Mn-55:
+      role: "monitor"
+      sigma_g: {value: 13.36, unc: 0.05, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 13.28}
+      sigma_s_free: {value: 2.06, unc: 0.03, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 2.1}
+      g_g: {value: 1, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 13.4, unc: 0.5, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 13.53}
+    Fe-56:
+      role: "structure"
+      sigma_g: {value: 2.59, unc: 0.14, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 2.589}
+      sigma_s_free: {value: 12.6, unc: 0.49, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 12.1}
+      g_g: {value: 1, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 1.36, unc: 0.15, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 1.346}
+    Co-59:
+      role: "monitor, target"
+      sigma_g: {value: 37.18, unc: 0.06, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 37.18}
+      sigma_s_free: {value: 6, unc: 0.07, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 5.98}
+      g_g: {value: 1, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 74, unc: 2, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 75.8}
+      sigma_a: {value: 37.18, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+      sigma_s_bound: {value: 5.6, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+    Cu-63:
+      role: "target (Cu-64)"
+      sigma_g: {value: 4.5, unc: 0.02, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 4.47}
+      sigma_s_free: {value: 5.1, unc: 0.2, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 5.1}
+      g_g: {value: 1, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 4.97, unc: 0.08, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 4.988}
+      sigma_a: {value: 4.5, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 5.2, unit: b, source: "Sears1992"}
+    Zn-64:
+      role: "target"
+      sigma_g: {value: 0.79, unc: 0.02, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.7875}
+      sigma_s_free: {value: 3.9, unc: 0.3, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 3.9}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 1.37, unc: 0.006, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 1.423}
+      sigma_a: {value: 0.93, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 3.42, unit: b, source: "Sears1992"}
+    Zr-94:
+      role: "monitor (k0)"
+      sigma_g: {value: 0.0494, unc: 0.0017, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.04988}
+      sigma_s_free: {value: 8.59, unc: 0.41, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 8.61}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.28, unc: 0.01, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 0.3211}
+    Zr-96:
+      role: "monitor (k0)"
+      sigma_g: {value: 0.0229, unc: 0.001, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.02285}
+      sigma_s_free: {value: 6.6, unc: 0.4, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 5.71}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 5.28, unc: 0.11, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 5.169}
+    Mo-98:
+      role: "target (Mo-99)"
+      sigma_g: {value: 0.13, unc: 0.006, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.13}
+      sigma_s_free: {value: 5.46, unc: 0.12, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 5.64}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 6.7, unc: 0.3, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 6.552}
+      sigma_a: {value: 0.127, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 5.44, unit: b, source: "Sears1992"}
+    Cd-113:
+      role: "absorber (Cd cover)"
+      sigma_g: {value: 20620, unc: 400, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 19960}
+      sigma_s_free: {value: 24.3, unit: b, source: "ENDF/B-VII.1 via PM2012 Table II, T = 0 K"}
+      g_g: {value: 1.34, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.336}
+      I_g: {value: 390, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 384.6}
+      sigma_a: {value: 20600, unc: 400, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 12.4, unit: b, source: "Sears1992"}
+    In-115:
+      role: "monitor"
+      sigma_g: {value: 202, unc: 2, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 202.3}
+      sigma_s_free: {value: 2.52, unc: 0.1, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 2.51}
+      g_g: {value: 1.02, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 3300, unc: 100, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 3224}
+      sigma_a: {value: 202, unc: 2, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 2.57, unit: b, source: "Sears1992"}
+    Te-130:
+      role: "target (I-131)"
+      sigma_g: {value: 0.195, unc: 0.01, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 0.1952}
+      sigma_s_free: {value: 4.59, unit: b, source: "ENDF/B-VII.1 via PM2012 Table II, T = 0 K"}
+      g_g: {value: 1.001, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 0.4, unc: 0.05, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 0.2647}
+      sigma_a: {value: 0.29, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 4.55, unit: b, source: "Sears1992"}
+    Xe-135:
+      role: "poison"
+      sigma_g: {value: 2.65e+6, unc: 110000, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 2.665e+6}
+      sigma_s_free: {value: 296000, unit: b, source: "ENDF/B-VII.1 via PM2012 Table II, T = 0 K"}
+      g_g: {value: 1.16, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.159}
+      I_g: {value: 7600, unc: 500, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 7599}
+    Sm-149:
+      role: "poison"
+      sigma_g: {value: 40140, unc: 600, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 40510}
+      sigma_s_free: {value: 180, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 183}
+      g_g: {value: 1.71, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.677}
+      I_g: {value: 3390, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 3433}
+      sigma_a: {value: 42080, unc: 400, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 200, unc: 5, unit: b, source: "Sears1992"}
+    Gd-157:
+      role: "absorber"
+      sigma_g: {value: 254000, unc: 815, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 252900}
+      sigma_s_free: {value: 1000, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 999}
+      g_g: {value: 0.8472, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 0.8528}
+      I_g: {value: 754, unc: 20, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 759.1}
+      sigma_a: {value: 259000, unc: 700, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 1044, unc: 8, unit: b, source: "Sears1992"}
+    Yb-176:
+      role: "target (indirect Lu-177)"
+      sigma_g: {value: 2.85, unc: 0.05, unit: b, source: "Atlas2006 via PM2012 Table IV"}
+      sigma_s_free: {value: 9.66, unc: 0.22, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K"}
+      I_g: {value: 6.9, unc: 0.6, unit: b, source: "Atlas2006 via PM2012 Table X"}
+      sigma_a: {value: 2.85, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 9.6, unit: b, source: "Sears1992"}
+    Lu-175:
+      role: "target impurity"
+      sigma_g: {value: 23.3, unc: 1.1, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 23.08}
+      sigma_s_free: {value: 6.7, unc: 0.4, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 6.42}
+      g_g: {value: 0.972, unc: 0.033, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.003}
+      I_g: {value: 620, unc: 50, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 621.6}
+      sigma_a: {value: 21, unc: 3, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 7.2, unit: b, source: "Sears1992"}
+    Lu-176:
+      role: "target (direct Lu-177)"
+      sigma_g: {value: 2020, unc: 70, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 2097}
+      sigma_s_free: {value: 5.6, unc: 0.3, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 2.51}
+      g_g: {value: 1.758, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.713}
+      I_g: {value: 1087, unc: 40, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 920.9}
+      sigma_a: {value: 2065, unc: 35, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 5.9, unit: b, source: "Sears1992"}
+    Au-197:
+      role: "monitor"
+      sigma_g: {value: 98.65, unc: 0.09, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 98.7}
+      sigma_s_free: {value: 7.9, unc: 0.13, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 7.91}
+      g_g: {value: 1.005, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.005}
+      I_g: {value: 1550, unc: 28, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 1571}
+      sigma_a: {value: 98.65, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+      sigma_s_bound: {value: 7.75, unit: b, source: "Sears1992 (natural element; mono-isotopic or main isotope)"}
+    U-235:
+      role: "fuel"
+      g_g: {value: 0.9956, unc: 0.0016, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 0.9913}
+      g_f: {value: 0.9771, unc: 0.0008, unit: "", source: "Atlas2006 via PM2012 Table VI", endf71: 0.9767}
+      I_g: {value: 146, unc: 6, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 140.4}
+      I_f: {value: 275, unc: 5, unit: b, source: "Atlas2006 via PM2012 Table IX", endf71: 276}
+      sigma_a: {value: 680.9, unc: 1.1, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 14, unit: b, source: "Sears1992"}
+      sigma_f: {value: 586.7, unit: b, source: "ENDF8 Brown 2018 Table XXXIII (bold) and XLIII", std2017: 587.3, std2017_unc: 1.4, atlas: 582.6, atlas_unc: 1.1, endf71: 585.0}
+      sigma_g: {value: 99.4, unit: b, source: "ENDF8 Brown 2018 Table XXXIII (bold); XLIII prints 99.38", std2017: 99.5, std2017_unc: 1.3, atlas: 98.8, atlas_unc: 0.8, endf71: 98.69}
+      sigma_s_free: {value: 14.11, unit: b, source: "ENDF8 Brown 2018 Table XXXIII (bold), elastic", std2017: 14.09, std2017_unc: 0.22, endf71: 15.1}
+    U-238:
+      role: "fuel"
+      g_g: {value: 1.001, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.002}
+      g_f: {value: 1.002, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VI"}
+      I_g: {value: 277, unc: 3, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 275.6}
+      I_f: {value: 0.00163, unc: 0.00016, unit: b, source: "Atlas2006 via PM2012 Table IX", endf71: 2.054}
+      sigma_a: {value: 2.68, unit: b, source: "Sears1992"}
+      sigma_s_bound: {value: 8.871, unit: b, source: "Sears1992"}
+      sigma_g: {value: 2.684, unit: b, source: "ENDF8 Brown 2018 Table XLIII", atlas: 2.68, atlas_unc: 0.019, endf71: 2.683}
+      sigma_f: {value: 1.852e-5, unit: b, source: "ENDF8 Brown 2018 Table XLIII", endf71: 1.68e-5}
+      sigma_s_free: {value: 9.08, unc: 0.015, unit: b, source: "Atlas2006 via PM2012 Table II, T = 0 K", endf71: 9.28}
+  elements:
+    H: {sigma_a: 0.3326, sigma_s_bound: 82.02, unit: b, source: "Sears1992"}
+    Be: {sigma_a: 0.0076, sigma_s_bound: 7.63, unit: b, source: "Sears1992"}
+    B: {sigma_a: 767, sigma_a_unc: 8, sigma_s_bound: 5.24, unit: b, source: "Sears1992"}
+    C: {sigma_a: 0.0035, sigma_s_bound: 5.551, unit: b, source: "Sears1992"}
+    O: {sigma_a: 0.00019, sigma_s_bound: 4.232, unit: b, source: "Sears1992"}
+    Mg: {sigma_a: 0.063, sigma_s_bound: 3.71, unit: b, source: "Sears1992"}
+    Al: {sigma_a: 0.231, sigma_s_bound: 1.503, unit: b, source: "Sears1992"}
+    Si: {sigma_a: 0.171, sigma_s_bound: 2.167, unit: b, source: "Sears1992"}
+    Fe: {sigma_a: 2.56, sigma_s_bound: 11.62, unit: b, source: "Sears1992"}
+    Ni: {sigma_a: 4.49, sigma_s_bound: 18.5, unit: b, source: "Sears1992"}
+    Cu: {sigma_a: 3.78, sigma_s_bound: 8.03, unit: b, source: "Sears1992"}
+    Zn: {sigma_a: 1.11, sigma_s_bound: 4.131, unit: b, source: "Sears1992"}
+    Zr: {sigma_a: 0.185, sigma_s_bound: 6.46, unit: b, source: "Sears1992"}
+    Mo: {sigma_a: 2.48, sigma_s_bound: 5.71, unit: b, source: "Sears1992"}
+    Ag: {sigma_a: 63.3, sigma_s_bound: 4.99, unit: b, source: "Sears1992"}
+    Cd: {sigma_a: 2520, sigma_a_unc: 50, sigma_s_bound: 6.5, unit: b, source: "Sears1992"}
+    In: {sigma_a: 193.8, sigma_a_unc: 1.5, sigma_s_bound: 2.62, unit: b, source: "Sears1992"}
+    Te: {sigma_a: 4.7, sigma_s_bound: 4.32, unit: b, source: "Sears1992"}
+    Sm: {sigma_a: 5922, sigma_a_unc: 56, sigma_s_bound: 39, unit: b, source: "Sears1992"}
+    Gd: {sigma_a: 49700, sigma_a_unc: 125, sigma_s_bound: 180, unit: b, source: "Sears1992"}
+    Yb: {sigma_a: 34.8, sigma_s_bound: 23.4, unit: b, source: "Sears1992"}
+    Lu: {sigma_a: 74, sigma_a_unc: 2, sigma_s_bound: 7.2, unit: b, source: "Sears1992"}
+    Hf: {sigma_a: 104.1, sigma_s_bound: 10.2, unit: b, source: "Sears1992"}
+    Au: {sigma_a: 98.65, sigma_s_bound: 7.75, unit: b, source: "Sears1992"}
+    U: {sigma_a: 7.57, sigma_s_bound: 8.908, unit: b, source: "Sears1992"}
+  fission:
+    U-235:
+      nu_bar_thermal: {value: 2.4298, unit: "", source: "ENDF8 Brown 2018 Table XXXIII (bold); MF1/MT452 file value 2.42985 at 1e-5 eV", std2017: 2.425, std2017_unc: 0.011, endf71: 2.4367}
+      energy_release_MeV:   # ENDF/B-VIII.0 n-092_U_235.endf MF1/MT458 (thermal, constant terms), MeV
+        EFR: {value: 169.13, note: "kinetic energy of fission fragments"}
+        ENP: {value: 4.82765, note: "prompt neutrons"}
+        END: {value: 0.00807427, note: "delayed neutrons"}
+        EGP: {value: 7.28125, note: "prompt gammas"}
+        EGD: {value: 6.33, unc: 0.05, note: "delayed gammas"}
+        EB: {value: 6.5, unc: 0.05, note: "delayed betas"}
+        ENU: {value: 8.75, unc: 0.07, note: "neutrinos"}
+        ER: {value: 194.077, note: "total less neutrinos"}
+        ET: {value: 202.827, note: "total energy release"}
+      energy_release_source: "ENDF/B-VIII.0 n-092_U_235.endf MF1/MT458, NNDC zips/ENDF-B-VIII.0_neutrons.zip (accessed 2026-11-19)"
+      pfns_thermal:   # prompt fission neutron spectrum, incident 1e-5 eV, lin-lin, normalised per eV
+        source: "ENDF/B-VIII.0 n-092_U_235.endf MF5/MT18 first incident energy (Capote et al. evaluation; mean 2.00 MeV per Brown 2018)"
+        mean_MeV_published: {value: 2.00, unc: 0.01, source: "Brown 2018 sec. on U-235 PFNS"}
+        E_eV: [
+          0, 1.0e-5, 1.5e-5, 2.0e-5, 3.5e-5, 5.0e-5, 7.5e-5, 0.0001, 0.00015, 0.0002, 0.00035,
+          0.0005, 0.00075, 0.001, 0.0015, 0.002, 0.0035, 0.005, 0.0075, 0.01, 0.015, 0.02,
+          0.035, 0.05, 0.075, 0.1, 0.15, 0.2, 0.35, 0.5, 0.75, 1, 1.5, 2, 3.5, 5, 7.5, 10, 15,
+          20, 35, 50, 75, 100, 150, 200, 350, 500, 750, 1000, 1500, 2000, 3500, 5000, 7500,
+          10000, 13750, 17500, 25000, 26204.1, 26827.7, 27466.1, 28119.8, 28789, 29474.1,
+          30175.6, 30893.7, 31628.9, 32381.6, 33152.3, 33941.2, 34749, 35576, 36422.6, 37289.4,
+          38176.8, 39085.4, 40015.6, 40967.9, 41942.8, 42941, 43962.9, 45009.2, 46080.3, 47177,
+          48299.7, 49449.2, 50626, 51830.8, 53064.3, 54327.1, 55620, 56943.7, 58298.8, 59686.3,
+          61106.7, 62560.9, 64049.8, 65574.1, 67134.6, 68732.3, 70368, 72042.7, 73757.2,
+          75512.5, 77309.6, 79149.4, 81033, 82961.5, 84935.8, 86957.2, 89026.6, 91145.3,
+          93314.4, 95535.2, 97808.7, 100136, 102520, 104959, 107457, 110014, 112633, 115313,
+          118057, 120867, 123743, 126688, 129703, 132790, 135950, 139186, 142498, 145889,
+          149361, 152916, 156555, 160281, 164095, 168000, 171998, 176092, 180282, 184573,
+          188965, 193462, 198066, 202780, 207606, 212547, 217605, 222784, 228085, 233514,
+          239071, 244760, 250585, 256549, 262654, 268905, 275304, 281856, 288564, 295431,
+          302462, 309660, 317030, 324574, 332299, 340207, 348303, 356592, 365079, 373767,
+          382662, 391769, 401092, 410638, 420410, 430415, 440658, 451145, 461882, 472874,
+          484127, 495649, 507445, 519521, 531885, 544543, 557502, 570770, 584353, 598260,
+          612497, 627074, 641997, 657276, 672918, 688932, 705327, 722113, 739298, 756892,
+          774905, 793347, 812227, 831557, 851346, 871607, 892350, 913586, 935328, 957588,
+          980377, 1.00371e+6, 1.02759e+6, 1.05205e+6, 1.07709e+6, 1.10272e+6, 1.12896e+6,
+          1.15583e+6, 1.18334e+6, 1.2115e+6, 1.24033e+6, 1.26985e+6, 1.30007e+6, 1.33101e+6,
+          1.36268e+6, 1.39511e+6, 1.42832e+6, 1.46231e+6, 1.49711e+6, 1.53274e+6, 1.56921e+6,
+          1.60656e+6, 1.64479e+6, 1.68393e+6, 1.72401e+6, 1.76504e+6, 1.80704e+6, 1.85005e+6,
+          1.89408e+6, 1.93915e+6, 1.9853e+6, 2.03255e+6, 2.08092e+6, 2.13044e+6, 2.18114e+6,
+          2.23305e+6, 2.28619e+6, 2.3406e+6, 2.3963e+6, 2.45333e+6, 2.51172e+6, 2.57149e+6,
+          2.63269e+6, 2.69534e+6, 2.75949e+6, 2.82516e+6, 2.89239e+6, 2.96123e+6, 3.0317e+6,
+          3.10385e+6, 3.17772e+6, 3.25334e+6, 3.33077e+6, 3.41003e+6, 3.49119e+6, 3.57427e+6,
+          3.65933e+6, 3.74642e+6, 3.83558e+6, 3.92686e+6, 4.02031e+6, 4.11599e+6, 4.21394e+6,
+          4.31423e+6, 4.4169e+6, 4.52201e+6, 4.62963e+6, 4.73981e+6, 4.85261e+6, 4.96809e+6,
+          5.08632e+6, 5.20737e+6, 5.3313e+6, 5.45817e+6, 5.58807e+6, 5.72106e+6, 5.85721e+6,
+          5.9966e+6, 6.13931e+6, 6.28541e+6, 6.435e+6, 6.58814e+6, 6.74493e+6, 6.90545e+6,
+          7.06978e+6, 7.23803e+6, 7.41029e+6, 7.58664e+6, 7.76719e+6, 7.95204e+6, 8.14128e+6,
+          8.33503e+6, 8.53339e+6, 8.73647e+6, 8.94439e+6, 9.15725e+6, 9.37518e+6, 9.59829e+6,
+          9.82671e+6, 9.9e+6, 1.01e+7, 1.03e+7, 1.05e+7, 1.07e+7, 1.09e+7, 1.11e+7, 1.13e+7,
+          1.15e+7, 1.17e+7, 1.19e+7, 1.21e+7, 1.23e+7, 1.25e+7, 1.27e+7, 1.29e+7, 1.31e+7,
+          1.32e+7, 1.34e+7, 1.35e+7, 1.37e+7, 1.39e+7, 1.41e+7, 1.42e+7, 1.44e+7, 1.46e+7,
+          1.495e+7, 1.53e+7, 1.565e+7, 1.6e+7, 1.635e+7, 1.67e+7, 1.705e+7, 1.74e+7, 1.775e+7,
+          1.81e+7, 1.845e+7, 1.88e+7, 1.915e+7, 1.95e+7, 1.975e+7, 2.0e+7, 2.025e+7, 2.05e+7,
+          2.075e+7, 2.1e+7, 2.125e+7, 2.15e+7, 2.175e+7, 2.2e+7, 2.225e+7, 2.25e+7, 2.275e+7,
+          2.3e+7, 2.325e+7, 2.35e+7, 2.375e+7, 2.4e+7, 2.425e+7, 2.45e+7, 2.475e+7, 2.5e+7,
+          2.525e+7, 2.55e+7, 2.575e+7, 2.6e+7, 2.625e+7, 2.65e+7, 2.675e+7, 2.7e+7, 2.725e+7,
+          2.75e+7, 2.775e+7, 2.8e+7, 2.825e+7, 2.85e+7, 2.875e+7, 2.9e+7, 2.925e+7, 2.95e+7,
+          2.975e+7, 3.0e+7]
+        chi_per_eV: [
+          0, 2.14993e-12, 2.63313e-12, 3.0405e-12, 4.02223e-12, 4.80754e-12, 5.888e-12,
+          6.79887e-12, 8.32689e-12, 9.61508e-12, 1.27195e-11, 1.52025e-11, 1.86191e-11,
+          2.14993e-11, 2.63313e-11, 3.0405e-11, 4.02223e-11, 4.80754e-11, 5.888e-11,
+          6.79887e-11, 8.32689e-11, 9.61508e-11, 1.27195e-10, 1.52025e-10, 1.86191e-10,
+          2.14993e-10, 2.63313e-10, 3.0405e-10, 4.02223e-10, 4.80754e-10, 5.888e-10,
+          6.79887e-10, 8.32689e-10, 9.61508e-10, 1.27196e-9, 1.52028e-9, 1.86195e-9,
+          2.14999e-9, 2.63318e-9, 3.04052e-9, 4.02218e-9, 4.80738e-9, 5.8877e-9, 6.7984e-9,
+          8.32599e-9, 9.61365e-9, 1.27162e-8, 1.51971e-8, 1.8609e-8, 2.14838e-8, 2.63022e-8,
+          3.03596e-8, 4.01163e-8, 4.78938e-8, 5.85467e-8, 6.7476e-8, 7.88982e-8, 8.87567e-8,
+          1.05483e-7, 1.07896e-7, 1.09128e-7, 1.10373e-7, 1.11631e-7, 1.12902e-7, 1.14187e-7,
+          1.15485e-7, 1.16796e-7, 1.18121e-7, 1.19459e-7, 1.20811e-7, 1.22177e-7, 1.23558e-7,
+          1.24952e-7, 1.2636e-7, 1.27782e-7, 1.29219e-7, 1.30669e-7, 1.32134e-7, 1.33615e-7,
+          1.35108e-7, 1.36617e-7, 1.38141e-7, 1.39679e-7, 1.41232e-7, 1.428e-7, 1.44384e-7,
+          1.45982e-7, 1.47595e-7, 1.49223e-7, 1.50866e-7, 1.52525e-7, 1.54198e-7, 1.55887e-7,
+          1.57591e-7, 1.59311e-7, 1.61045e-7, 1.62795e-7, 1.64559e-7, 1.66339e-7, 1.68135e-7,
+          1.69946e-7, 1.71772e-7, 1.73613e-7, 1.75469e-7, 1.7734e-7, 1.79227e-7, 1.81128e-7,
+          1.83044e-7, 1.84975e-7, 1.86921e-7, 1.88881e-7, 1.90856e-7, 1.92844e-7, 1.94847e-7,
+          1.96865e-7, 1.98896e-7, 2.00941e-7, 2.03e-7, 2.05072e-7, 2.07157e-7, 2.09255e-7,
+          2.11366e-7, 2.13489e-7, 2.15625e-7, 2.17772e-7, 2.19931e-7, 2.22101e-7, 2.24282e-7,
+          2.26474e-7, 2.28676e-7, 2.30888e-7, 2.33109e-7, 2.3534e-7, 2.37579e-7, 2.39825e-7,
+          2.4208e-7, 2.44342e-7, 2.4661e-7, 2.48884e-7, 2.51162e-7, 2.53446e-7, 2.55734e-7,
+          2.58026e-7, 2.6032e-7, 2.62616e-7, 2.64913e-7, 2.67211e-7, 2.69508e-7, 2.71805e-7,
+          2.74098e-7, 2.76389e-7, 2.78676e-7, 2.80957e-7, 2.83232e-7, 2.85501e-7, 2.87761e-7,
+          2.90012e-7, 2.92253e-7, 2.94481e-7, 2.96697e-7, 2.98899e-7, 3.01085e-7, 3.03253e-7,
+          3.05404e-7, 3.07534e-7, 3.09642e-7, 3.11729e-7, 3.1379e-7, 3.15826e-7, 3.17834e-7,
+          3.19812e-7, 3.21759e-7, 3.23673e-7, 3.25551e-7, 3.27393e-7, 3.29196e-7, 3.30959e-7,
+          3.32678e-7, 3.34352e-7, 3.35979e-7, 3.37557e-7, 3.39083e-7, 3.40556e-7, 3.41973e-7,
+          3.43331e-7, 3.44629e-7, 3.45864e-7, 3.47033e-7, 3.48134e-7, 3.49165e-7, 3.50123e-7,
+          3.51005e-7, 3.51809e-7, 3.52532e-7, 3.53172e-7, 3.53727e-7, 3.54192e-7, 3.54566e-7,
+          3.54847e-7, 3.55031e-7, 3.55116e-7, 3.55099e-7, 3.54978e-7, 3.5475e-7, 3.54413e-7,
+          3.53964e-7, 3.53401e-7, 3.52721e-7, 3.51922e-7, 3.51001e-7, 3.49957e-7, 3.48788e-7,
+          3.47491e-7, 3.46064e-7, 3.44505e-7, 3.42814e-7, 3.40988e-7, 3.39026e-7, 3.36927e-7,
+          3.34689e-7, 3.32311e-7, 3.29793e-7, 3.27134e-7, 3.24333e-7, 3.21391e-7, 3.18308e-7,
+          3.15083e-7, 3.11717e-7, 3.08212e-7, 3.04568e-7, 3.00786e-7, 2.96867e-7, 2.92814e-7,
+          2.88629e-7, 2.84315e-7, 2.79874e-7, 2.75308e-7, 2.70622e-7, 2.65818e-7, 2.60902e-7,
+          2.55878e-7, 2.50751e-7, 2.45524e-7, 2.40204e-7, 2.34796e-7, 2.29306e-7, 2.23741e-7,
+          2.18109e-7, 2.12413e-7, 2.06663e-7, 2.00865e-7, 1.95028e-7, 1.8916e-7, 1.83268e-7,
+          1.7736e-7, 1.71446e-7, 1.65533e-7, 1.59632e-7, 1.53749e-7, 1.47894e-7, 1.42075e-7,
+          1.36303e-7, 1.30586e-7, 1.24931e-7, 1.19347e-7, 1.13843e-7, 1.08427e-7, 1.03107e-7,
+          9.78916e-8, 9.27859e-8, 8.77975e-8, 8.29333e-8, 7.8199e-8, 7.36004e-8, 6.91426e-8,
+          6.48299e-8, 6.06665e-8, 5.6656e-8, 5.2801e-8, 4.91039e-8, 4.55664e-8, 4.21896e-8,
+          3.89737e-8, 3.59189e-8, 3.30241e-8, 3.02883e-8, 2.77093e-8, 2.52847e-8, 2.30117e-8,
+          2.08868e-8, 1.8906e-8, 1.7065e-8, 1.53591e-8, 1.37833e-8, 1.23322e-8, 1.10003e-8,
+          9.78191e-9, 8.67099e-9, 7.66157e-9, 6.74762e-9, 5.92307e-9, 5.18186e-9, 4.51807e-9,
+          3.92585e-9, 3.3995e-9, 2.93352e-9, 2.52263e-9, 2.16174e-9, 1.84606e-9, 1.57655e-9,
+          1.34254e-9, 1.13947e-9, 1.08116e-9, 9.36688e-10, 8.11493e-10, 7.00916e-10,
+          6.0541e-10, 5.22922e-10, 4.51665e-10, 3.90127e-10, 3.36969e-10, 2.9105e-10,
+          2.51391e-10, 2.17143e-10, 1.87554e-10, 1.61995e-10, 1.39925e-10, 1.20856e-10,
+          1.04386e-10, 9.70197e-11, 8.38002e-11, 7.78824e-11, 6.72697e-11, 5.8104e-11,
+          5.01863e-11, 4.66424e-11, 4.02866e-11, 3.47978e-11, 2.69327e-11, 2.08393e-11,
+          1.61293e-11, 1.24806e-11, 9.65969e-12, 7.47465e-12, 5.78506e-12, 4.47645e-12,
+          3.46458e-12, 2.68091e-12, 2.07487e-12, 1.60555e-12, 1.24261e-12, 9.61557e-13,
+          8.00705e-13, 6.66708e-13, 5.55174e-13, 4.62264e-13, 3.84936e-13, 3.20519e-13,
+          2.66898e-13, 2.22232e-13, 1.85054e-13, 1.54085e-13, 1.28308e-13, 1.06836e-13,
+          8.89662e-14, 7.40805e-14, 6.16872e-14, 5.13643e-14, 4.27713e-14, 3.56138e-14,
+          2.96558e-14, 2.46932e-14, 2.05622e-14, 1.71214e-14, 1.42572e-14, 1.18716e-14,
+          9.88553e-15, 8.23132e-15, 6.85426e-15, 5.70731e-15, 4.75251e-15, 3.95727e-15,
+          3.29522e-15, 2.74381e-15, 2.28476e-15, 1.90244e-15, 1.58415e-15, 1.31906e-15,
+          1.0984e-15, 9.14619e-16, 7.61601e-16, 6.34159e-16, 5.28066e-16, 4.39705e-16]
+  resonances:   # ENDF/B-VIII.0 MF2/MT151 resolved parameters, l = 0 only, E < 1 keV (and all bound levels)
+    source: "ENDF/B-VIII.0 neutron sublibrary files n-ZZZ_El_AAA.endf, NNDC zips/ENDF-B-VIII.0_neutrons.zip (accessed 2026-11-19)"
+    columns: [E_eV, J, Gn_eV, Gg_eV]
+    note: "Gn is the neutron width at |E0| (ENDF convention). LRF 3 = Reich-Moore, LRF 2 = MLBW; capture summed as single levels reproduces the thermal capture (research note sec. 4)."
+    U-238:
+      file: "n-092_U_238.endf"
+      formalism: "Reich-Moore (LRF 3)"
+      AWR: 236.0058
+      spin: 0
+      scattering_radius_fm: 9.48
+      resolved_upper_eV: 20000
+      n_rows: 65
+      rows:
+        - [-4405.25, 0.5, 139.35, 0.023]
+        - [-413.3, 0.5, 0.0521545, 0.023]
+        - [-393.3, 0.5, 0.0499389, 0.023]
+        - [-373.3, 0.5, 0.0476472, 0.023]
+        - [-353.3, 0.5, 0.0452735, 0.023]
+        - [-333.3, 0.5, 0.0428111, 0.023]
+        - [-313.3, 0.5, 0.0402535, 0.023]
+        - [-293.3, 0.5, 0.0375933, 0.023]
+        - [-273.3, 0.5, 0.0255145, 0.023]
+        - [-253.3, 0.5, 0.023972, 0.023]
+        - [-233.3, 0.5, 0.0223463, 0.023]
+        - [-213.3, 0.5, 0.0206268, 0.023]
+        - [-193.3, 0.5, 0.0187996, 0.023]
+        - [-173.3, 0.5, 0.0168516, 0.023]
+        - [-153.3, 0.5, 0.0147675, 0.023]
+        - [-133.3, 0.5, 0.0125362, 0.023]
+        - [-113.3, 0.5, 0.0101582, 0.023]
+        - [-93.3, 0.5, 0.00765843, 0.023]
+        - [-73.3, 0.5, 0.00508612, 0.023]
+        - [-53.3, 0.5, 0.00293296, 0.023]
+        - [-33.3, 0.5, 0.004808, 0.023]
+        - [-3.5, 0.5, 4.9e-5, 0.0261]
+        - [6.67428, 0.5, 0.0014923, 0.022711]
+        - [20.8718, 0.5, 0.010076, 0.022753]
+        - [36.6828, 0.5, 0.033592, 0.022264]
+        - [66.0302, 0.5, 0.024275, 0.022415]
+        - [80.7516, 0.5, 0.0018559, 0.0225]
+        - [102.563, 0.5, 0.070871, 0.023173]
+        - [116.903, 0.5, 0.02527, 0.021445]
+        - [145.666, 0.5, 0.00093059, 0.0225]
+        - [165.297, 0.5, 0.0034343, 0.0225]
+        - [189.675, 0.5, 0.17082, 0.021368]
+        - [208.523, 0.5, 0.050388, 0.02228]
+        - [237.399, 0.5, 0.026706, 0.023749]
+        - [273.67, 0.5, 0.025148, 0.021983]
+        - [291.009, 0.5, 0.01656, 0.022624]
+        - [311.321, 0.5, 0.0010574, 0.0225]
+        - [347.815, 0.5, 0.079997, 0.021098]
+        - [353.637, 0.5, 2.1669e-5, 0.0225]
+        - [376.934, 0.5, 0.0011288, 0.0225]
+        - [397.62, 0.5, 0.0062273, 0.0225]
+        - [410.249, 0.5, 0.019136, 0.02534]
+        - [434.078, 0.5, 0.010089, 0.0225]
+        - [463.17, 0.5, 0.0057007, 0.0225]
+        - [478.433, 0.5, 0.0041348, 0.0225]
+        - [518.382, 0.5, 0.048798, 0.022542]
+        - [535.319, 0.5, 0.043822, 0.023375]
+        - [580.126, 0.5, 0.038544, 0.024588]
+        - [595.069, 0.5, 0.086498, 0.022411]
+        - [619.986, 0.5, 0.028434, 0.023683]
+        - [628.533, 0.5, 0.0064076, 0.0225]
+        - [661.192, 0.5, 0.12641, 0.023189]
+        - [693.068, 0.5, 0.039545, 0.023069]
+        - [708.265, 0.5, 0.019377, 0.025701]
+        - [765.013, 0.5, 0.008215, 0.0225]
+        - [790.747, 0.5, 0.0066964, 0.0225]
+        - [821.536, 0.5, 0.064875, 0.02131]
+        - [851.067, 0.5, 0.060414, 0.023265]
+        - [856.166, 0.5, 0.086628, 0.023152]
+        - [866.461, 0.5, 0.0056718, 0.0225]
+        - [905.095, 0.5, 0.051507, 0.022976]
+        - [925.147, 0.5, 0.014604, 0.0225]
+        - [937.063, 0.5, 0.14856, 0.021557]
+        - [958.56, 0.5, 0.20373, 0.021457]
+        - [991.616, 0.5, 0.37809, 0.023783]
+    Au-197:
+      file: "n-079_Au_197.endf"
+      formalism: "Reich-Moore (LRF 3)"
+      AWR: 195.274
+      spin: 1.5
+      scattering_radius_fm: 9.668
+      resolved_upper_eV: 2000
+      n_rows: 66
+      rows:
+        - [-61.1, 1, 0.329, 0.1243]
+        - [-52.9659, 2, 0.365766, 0.127]
+        - [4.8997, 2, 0.01496, 0.1214]
+        - [46.669, 1, 0.00022, 0.127]
+        - [58.078, 1, 0.00431, 0.113]
+        - [60.2914, 2, 0.07066, 0.118]
+        - [78.5, 1, 0.017, 0.124]
+        - [107.033, 2, 0.00783, 0.123]
+        - [122.3, 2, 0.0009, 0.121]
+        - [144.41, 1, 0.00907, 0.121]
+        - [151.393, 2, 0.02226, 0.121]
+        - [163.068, 1, 0.05516, 0.129]
+        - [165.08, 2, 0.009983, 0.121]
+        - [190.031, 1, 0.04908, 0.121]
+        - [209.053, 1, 0.00086, 0.121]
+        - [240.611, 2, 0.074164, 0.121]
+        - [255.602, 1, 0.0005608, 0.124]
+        - [262.263, 1, 0.144, 0.129]
+        - [273.862, 2, 0.0048282, 0.121]
+        - [293.456, 2, 0.36398, 0.126]
+        - [329.387, 2, 0.046006, 0.137]
+        - [330.805, 1, 0.062183, 0.13]
+        - [355.546, 2, 0.04, 0.125]
+        - [371.136, 2, 0.08588, 0.121]
+        - [375.651, 1, 0.01392, 0.121]
+        - [382.012, 2, 0.06311, 0.121]
+        - [400.329, 2, 0.006828, 0.128]
+        - [401.577, 1, 0.02696, 0.14]
+        - [440.411, 1, 0.28729, 0.15004]
+        - [451.111, 2, 0.063502, 0.12859]
+        - [477.471, 2, 0.31699, 0.13711]
+        - [489.84, 1, 0.060831, 0.138]
+        - [493.945, 2, 0.028163, 0.121]
+        - [534.084, 1, 0.066009, 0.13]
+        - [548.566, 1, 0.062135, 0.121]
+        - [561.606, 2, 0.002947, 0.128]
+        - [579.118, 2, 0.35865, 0.15561]
+        - [581, 1, 0.14618, 0.11471]
+        - [586.804, 2, 0.02386, 0.134]
+        - [602.913, 2, 0.22736, 0.1195]
+        - [617.296, 1, 0.12826, 0.12747]
+        - [624.666, 2, 0.030857, 0.121]
+        - [628.351, 1, 0.050146, 0.121]
+        - [638.816, 2, 0.51064, 0.13207]
+        - [658.879, 2, 0.0048367, 0.097]
+        - [686.101, 1, 0.019889, 0.128]
+        - [695.928, 1, 0.71642, 0.15905]
+        - [699.151, 2, 0.69978, 0.1113]
+        - [715.783, 2, 0.11438, 0.121]
+        - [738.542, 1, 0.012077, 0.12]
+        - [760.091, 1, 0.41157, 0.119]
+        - [773.905, 1, 0.43192, 0.136]
+        - [784.465, 2, 0.11029, 0.14]
+        - [796.213, 2, 0.15783, 0.142]
+        - [813.499, 1, 0.024111, 0.128]
+        - [819.648, 2, 0.25393, 0.128]
+        - [825.136, 2, 0.52306, 0.1348]
+        - [859.271, 1, 0.00077679, 0.121]
+        - [864.278, 2, 0.02094, 0.121]
+        - [879.535, 2, 0.030921, 0.121]
+        - [932.482, 2, 0.42982, 0.13467]
+        - [956.394, 2, 0.0061806, 0.121]
+        - [961.301, 1, 0.13944, 0.15713]
+        - [984.357, 2, 0.32782, 0.11627]
+        - [988.622, 2, 0.12517, 0.121]
+        - [995.563, 2, 0.50501, 0.121]
+    In-115:
+      file: "n-049_In_115.endf"
+      formalism: "MLBW (LRF 2)"
+      AWR: 113.917
+      spin: 4.5
+      scattering_radius_fm: 6.53
+      resolved_upper_eV: 2000
+      n_rows: 79
+      rows:
+        - [1.457, 5, 0.00298182, 0.072]
+        - [3.85, 4, 0.000376667, 0.081]
+        - [9.07, 5, 0.00153636, 0.08]
+        - [12.04, 4, 0.000116667, 0.14]
+        - [22.73, 5, 0.000936364, 0.081]
+        - [39.61, 5, 0.00367273, 0.079]
+        - [46.39, 4, 0.000284445, 0.091]
+        - [48.16, 5, 0.000481818, 0.09]
+        - [62.99, 4, 0.0008, 0.095]
+        - [69.51, 5, 0.000290909, 0.178]
+        - [80.87, 4, 0.00155556, 0.075]
+        - [83.3, 5, 0.00607273, 0.073]
+        - [94.34, 5, 0.00254545, 0.084]
+        - [114.42, 4, 0.000148889, 0.178]
+        - [125.93, 4, 0.00387778, 0.079]
+        - [132.88, 5, 0.00371818, 0.155]
+        - [150.29, 5, 0.00316364, 0.085]
+        - [164.68, 4, 0.0188889, 0.086]
+        - [168.11, 5, 0.00163636, 0.1]
+        - [177.9, 4, 0.00266667, 0.087]
+        - [186.81, 4, 0.0218889, 0.098]
+        - [205.6, 5, 0.0258182, 0.074]
+        - [224, 5, 0.0218182, 0.075]
+        - [226.8, 4, 0.00188889, 0.178]
+        - [249, 4, 0.000888889, 0.083]
+        - [250.8, 4, 0.0383333, 0.072]
+        - [266.9, 5, 0.00401818, 0.097]
+        - [288.9, 4, 0.02, 0.131]
+        - [294.1, 4, 0.0334445, 0.178]
+        - [294.7, 5, 0.00763636, 0.178]
+        - [319.5, 4, 0.0155556, 0.178]
+        - [339.8, 5, 0.00172727, 0.178]
+        - [354.1, 5, 0.00581818, 0.178]
+        - [362.1, 4, 0.0122222, 0.178]
+        - [370.9, 5, 0.00627273, 0.178]
+        - [384.2, 4, 0.00653333, 0.178]
+        - [402.3, 5, 0.0284545, 0.178]
+        - [411.6, 4, 0.0348889, 0.178]
+        - [423, 5, 0.00936364, 0.178]
+        - [448.9, 5, 0.0115455, 0.178]
+        - [453.9, 5, 0.0190909, 0.178]
+        - [456.8, 4, 0.0211111, 0.178]
+        - [469.6, 4, 0.00577778, 0.178]
+        - [477.6, 5, 0.00286364, 0.178]
+        - [498.2, 4, 0.00327778, 0.178]
+        - [503.7, 4, 0.0278889, 0.178]
+        - [515.4, 5, 0.00309091, 0.178]
+        - [525.5, 4, 0.0155556, 0.178]
+        - [547.9, 4, 0.006, 0.178]
+        - [571.9, 4, 0.0388889, 0.178]
+        - [580.2, 5, 0.007, 0.178]
+        - [589.1, 5, 0.00618182, 0.178]
+        - [614.1, 5, 0.0345454, 0.178]
+        - [619.6, 5, 0.0154545, 0.178]
+        - [643.9, 5, 0.00436364, 0.178]
+        - [647.1, 4, 0.00411111, 0.178]
+        - [654.8, 4, 0.0100111, 0.178]
+        - [674, 4, 0.0122222, 0.178]
+        - [694.6, 5, 0.00381818, 0.178]
+        - [707.8, 4, 0.00655556, 0.178]
+        - [733.3, 4, 0.0134445, 0.178]
+        - [774, 4, 0.0233333, 0.178]
+        - [783.5, 4, 0.0177778, 0.178]
+        - [789.6, 4, 0.0188889, 0.178]
+        - [795.1, 5, 0.00509091, 0.178]
+        - [819.4, 5, 0.00781818, 0.178]
+        - [829.8, 4, 0.0122222, 0.178]
+        - [836.7, 5, 0.0163636, 0.178]
+        - [853.5, 4, 0.0644445, 0.178]
+        - [861.1, 5, 0.0209091, 0.178]
+        - [863.9, 4, 0.0211111, 0.178]
+        - [875.1, 5, 0.00627273, 0.178]
+        - [891.6, 5, 0.0145454, 0.178]
+        - [913.9, 4, 0.0155556, 0.178]
+        - [923.4, 4, 0.00677778, 0.178]
+        - [948.1, 5, 0.0472727, 0.178]
+        - [956.6, 4, 0.0355556, 0.178]
+        - [978, 4, 0.04, 0.178]
+        - [998, 4, 0.0377778, 0.178]
+    Lu-176:
+      file: "n-071_Lu_176.endf"
+      formalism: "MLBW (LRF 2)"
+      AWR: 174.43
+      spin: 7
+      scattering_radius_fm: 7.6
+      resolved_upper_eV: 102
+      n_rows: 59
+      rows:
+        - [0.1413, 6.5, 9.26786e-5, 0.0623]
+        - [1.565, 7.5, 0.000484687, 0.059]
+        - [4.36, 7.5, 0.000403125, 0.068]
+        - [6.13, 7.5, 0.00136875, 0.057]
+        - [8.14, 6.5, 3.075e-5, 0.177]
+        - [9.73, 7.5, 0.00128437, 0.09]
+        - [10.79, 6.5, 0.00171429, 0.072]
+        - [11.44, 7.5, 0.001005, 0.068]
+        - [11.88, 6.5, 0.000473571, 0.069]
+        - [16.9, 7.5, 4.875e-5, 0.277]
+        - [19.06, 6.5, 0.000148929, 0.129]
+        - [19.94, 7.5, 0.000384375, 0.086]
+        - [21.76, 6.5, 0.00147857, 0.074]
+        - [24.49, 7.5, 0.0033, 0.082]
+        - [27.15, 6.5, 0.0117857, 0.086]
+        - [29.34, 7.5, 0.00210938, 0.057]
+        - [29.53, 6.5, 0.00351429, 0.184]
+        - [31.83, 6.5, 0.00273214, 0.133]
+        - [32.66, 7.5, 0.000328125, 0.046]
+        - [33.25, 7.5, 0.00253125, 0.083]
+        - [36.97, 6.5, 0.00567857, 0.09]
+        - [38.3, 6.5, 0.00188571, 0.09]
+        - [42.06, 7.5, 0.00530625, 0.056]
+        - [42.55, 6.5, 0.00156429, 0.09]
+        - [45.13, 7.5, 0.00139687, 0.115]
+        - [46.22, 6.5, 0.00392143, 0.086]
+        - [47.8, 7.5, 7.5e-5, 0.09]
+        - [49.02, 7.5, 0.0105, 0.09]
+        - [50.13, 7.5, 0.0028125, 0.09]
+        - [51.35, 6.5, 0.000160714, 0.09]
+        - [52.13, 6.5, 0.00489643, 0.145]
+        - [55.98, 7.5, 0.0270937, 0.09]
+        - [58.54, 6.5, 0.000525, 0.09]
+        - [59.63, 7.5, 0.000253125, 0.09]
+        - [60.68, 6.5, 0.00717857, 0.09]
+        - [64.02, 7.5, 0.0031875, 0.09]
+        - [64.96, 6.5, 0.00492857, 0.09]
+        - [65.84, 7.5, 0.000121875, 0.09]
+        - [67.81, 6.5, 0.0128571, 0.09]
+        - [70.6, 7.5, 0.0179062, 0.09]
+        - [71.6, 6.5, 0.00889286, 0.09]
+        - [75.6, 7.5, 0.0128437, 0.09]
+        - [78.3, 7.5, 0.00815625, 0.09]
+        - [79.7, 7.5, 0.00178125, 0.09]
+        - [82.7, 6.5, 0.0175714, 0.09]
+        - [84.2, 7.5, 0.000496875, 0.09]
+        - [85.4, 6.5, 0.0423214, 0.09]
+        - [89.4, 6.5, 0.0143571, 0.09]
+        - [92.4, 7.5, 0.018, 0.09]
+        - [95.6, 6.5, 0.00535714, 0.09]
+        - [98.9, 6.5, 0.0107143, 0.09]
+        - [104.7, 7.5, 0.0103125, 0.09]
+        - [108.6, 6.5, 0.0225, 0.09]
+        - [112.6, 7.5, 0.0065625, 0.09]
+        - [122.2, 6.5, 0.00246429, 0.09]
+        - [124.1, 7.5, 0.0088125, 0.09]
+        - [126.4, 7.5, 0.00984375, 0.09]
+        - [133.5, 6.5, 0.144643, 0.09]
+        - [135.4, 7.5, 0.0553125, 0.09]
+    Cd-113:
+      file: "n-048_Cd_113.endf"
+      formalism: "MLBW (LRF 2)"
+      AWR: 111.93
+      spin: 0.5
+      scattering_radius_fm: 6.3
+      resolved_upper_eV: 5000
+      n_rows: 39
+      rows:
+        - [0.1787, 1, 0.000633619, 0.1135]
+        - [18.365, 1, 0.000188, 0.095]
+        - [63.7, 1, 0.00346667, 0.09]
+        - [84.91, 1, 0.0298667, 0.11]
+        - [108.33, 1, 0.01136, 0.09]
+        - [143.07, 0, 0.00936, 0.098]
+        - [158.76, 1, 0.00862667, 0.09]
+        - [192.85, 0, 0.1832, 0.11]
+        - [215.23, 1, 0.0269333, 0.11]
+        - [232.41, 0, 0.00424, 0.098]
+        - [261.07, 1, 0.0350667, 0.11]
+        - [269.35, 0, 0.07, 0.1]
+        - [281.83, 0, 0.001928, 0.098]
+        - [291.61, 1, 0.00586667, 0.098]
+        - [376.82, 1, 0.00110667, 0.098]
+        - [414.05, 1, 0.126, 0.1]
+        - [432.01, 1, 0.0244, 0.1]
+        - [447.11, 1, 0.0028, 0.098]
+        - [457.75, 0, 0.00648, 0.098]
+        - [495.08, 1, 0.00121333, 0.098]
+        - [501, 1, 0.0492, 0.1]
+        - [524.8, 1, 0.0348, 0.11]
+        - [551.9, 1, 0.105733, 0.11]
+        - [623.7, 1, 0.0205333, 0.098]
+        - [629.9, 1, 0.0016, 0.098]
+        - [662.9, 0, 0.00584, 0.098]
+        - [677.1, 1, 0.0198667, 0.098]
+        - [718.2, 1, 0.0154667, 0.098]
+        - [723.6, 1, 0.0196, 0.098]
+        - [759.3, 0, 0.01444, 0.098]
+        - [789.8, 1, 0.0192, 0.098]
+        - [824.6, 1, 0.00356, 0.098]
+        - [841.7, 1, 0.0766667, 0.098]
+        - [851.7, 1, 0.534667, 0.125]
+        - [901.4, 0, 0.0584, 0.098]
+        - [911.7, 0, 0.08, 0.098]
+        - [939.7, 0, 0.0204, 0.098]
+        - [965.5, 1, 0.0178667, 0.098]
+        - [976, 1, 0.0121333, 0.098]
+    Co-59:
+      file: "n-027_Co_059.endf"
+      formalism: "Reich-Moore (LRF 3)"
+      AWR: 58.4269
+      spin: 3.5
+      scattering_radius_fm: 6.672
+      resolved_upper_eV: 100000
+      note: "Co-59 rows kept up to 10 keV (the 4.3 keV level matters at thermal)"
+      n_rows: 11
+      rows:
+        - [-5000, 3, 557.68, 9.2151]
+        - [-5000, 4, 189.81, 0.18682]
+        - [-476.7, 4, 0.01949, 2.1489]
+        - [-225.88, 3, 9.1644, 0.052141]
+        - [132, 4, 5.2701, 0.47]
+        - [4323.1, 4, 104.14, 0.41737]
+        - [5016, 3, 678.96, 1.3322]
+        - [6389.7, 4, 1.6811, 0.31556]
+        - [8061.9, 3, 40.833, 0.4078]
+        - [8756.6, 4, 0.66596, 0.17524]
+        - [9696.2, 3, 1.5042, 0.89112]
+
+mass_excess:   # keV, AME2020 mass_1.mas20.txt (accessed 2026-11-19); keys not in earlier files
+  B-10: {value: 12050.611, unc: 0.015}
+  Zr-96: {value: -85438.860, unc: 0.114}
+  Xe-135: {value: -86413.365, unc: 3.668}
+  Lu-175: {value: -55165.678, unc: 1.207}
+  Au-197: {value: -31139.751, unc: 0.542}
+
+atomic_weight:   # g/mol. CIAAW standard atomic weights (https://www.ciaaw.org/atomic-weights.htm, accessed 2026-11-19); for elements with an interval the CIAAW abridged value (https://www.ciaaw.org/abridged-atomic-weights.htm)
+  H: {value: 1.0080, unc: 0.0002, source: "CIAAW abridged (interval element)"}
+  Be: {value: 9.0121831, unc: 0.0000005, source: "CIAAW standard"}
+  B: {value: 10.81, unc: 0.02, source: "CIAAW abridged (interval element)"}
+  C: {value: 12.011, unc: 0.002, source: "CIAAW abridged (interval element)"}
+  O: {value: 15.999, unc: 0.001, source: "CIAAW abridged (interval element)"}
+  Al: {value: 26.9815384, unc: 0.0000003, source: "CIAAW standard"}
+  Co: {value: 58.933194, unc: 0.000003, source: "CIAAW standard"}
+  Zr: {value: 91.222, unc: 0.003, source: "CIAAW standard"}
+  Cd: {value: 112.414, unc: 0.004, source: "CIAAW standard"}
+  In: {value: 114.818, unc: 0.001, source: "CIAAW standard"}
+  Lu: {value: 174.96669, unc: 0.00005, source: "CIAAW standard"}
+  Au: {value: 196.966570, unc: 0.000004, source: "CIAAW standard"}
+  U: {value: 238.02891, unc: 0.00003, source: "CIAAW standard (natural U; enriched U is computed from isotope masses)"}
+
+abundance:   # atom %, CIAAW 2024 representative isotopic composition (https://www.ciaaw.org/isotopic-abundances.htm, accessed 2026-11-19)
+  Cd-113: {value: 12.227, source: CIAAW2024}
+  In-113: {value: 4.281, source: CIAAW2024}
+  In-115: {value: 95.719, source: CIAAW2024}
+  Zr-90: {value: 51.47, source: CIAAW2024}
+  Zr-94: {value: 17.36, source: CIAAW2024}
+  Zr-96: {value: 2.78, source: CIAAW2024}
+  U-234: {value: 0.0054, source: CIAAW2024}
+  U-235: {value: 0.7204, source: CIAAW2024}
+  U-238: {value: 99.2742, source: CIAAW2024}

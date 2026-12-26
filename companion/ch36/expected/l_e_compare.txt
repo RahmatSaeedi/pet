@@ -1,0 +1,33 @@
+pool water per power ............. 19.9 t/MW
+pool heat capacity to 100 C ...... 5146 s of full power
+after shutdown  decay energy, s of full power
+--------------  -----------------------------
+1 min                                     2.3
+10 min                                   14.8
+1 h                                      57.7
+1 d                                     472.3
+7 d                                    1526.5
+30 d                                   3204.8
+121.4 d                                5145.8
+
+large power reactor, coolant per power (c) .. 0.10 t/MW
+same water ratio, pool over coolant .. 199
+38 to 100 C would take ........... 25.9 s of full power
+  reached after .................. 20 min
+boiling ALL of it takes, in addition .. 226 s of full power
+  heating and boiling all, reached after .. 8.9 h
+pool of the same t/MW at 3000 MW .. 59578 t
+local exponent of E(t), 1 to 30 d .. 0.563
+local exponent of E(t), 1 min to 1 d .. 0.732
+time ratio, pool over power reactor .. 8564
+
+published 5 MW pool (Park et al. 2013) against this balance
+S1 energy, 50 to 100 C ........... 5.66 GJ
+  this book, one cycle and equilibrium core .. 68.6, 54.2 h
+  30 years without a stop ........ 42.6 h
+  published ...................... 35.8 h
+  our 30-year heat at that hour / S1 energy .. 0.885
+S2 with constant spent-fuel heat .. 5.75 d
+  published ...................... 5.6 d
+L1 latent, one cycle and equilibrium core .. 19.3, 17.8 d
+  published ...................... 15 d

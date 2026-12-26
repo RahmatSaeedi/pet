@@ -1,0 +1,11 @@
+WE 20-8: ANL velocity series (TECDOC-233 Table A27), same chain
+v m/s     Re  Q calc  Q pub  dp bar    pub     diff
+-----  -----  ------  -----  ------  -----  -------
+2.97   22622   35.73   35.7  0.1956  0.193  +0.0135
+3.24   24679   38.98   39.0  0.2285  0.226  +0.0110
+3.59   27344   43.19   43.2  0.2745  0.272  +0.0091
+3.80   28944   45.71   45.7  0.3038  0.300  +0.0127
+exponent, published, end rows .... 1.7899
+exponent, chain, end rows ........ 1.7868
+exponent, published, 4-row fit ... 1.7935
+exponent, chain, 4-row fit ....... 1.7868

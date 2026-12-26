@@ -1,0 +1,16 @@
+% Chapter 20: the series of natural frequencies of the plate in water (one short line per number of half-waves) and the shedding line. Data: diagrams/data/ch20-freqs-{one,both,opposite}.csv (lessons_hij.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=125mm, height=62mm, xmin=0, xmax=700, ymin=0, ymax=3.6, grid=none,
+      xlabel={بسامد ($\mathrm{Hz}$)}, xtick={0,100,200,300,400,500,600,700},
+      ytick={0.45,1.45,2.45}, yticklabels={{همسایه‌ها در خلاف جهت},{آب هر دو کانال},{آب یک کانال}},
+      y tick label style={font=\footnotesize}, ytick style={draw=none}]
+    \addplot[only marks, mark=|, mark size=8pt, mark options={draw=c1, line width=1.6pt}] table[x=f, y expr=2.45, col sep=comma] {data/ch20-freqs-one.csv};
+    \addplot[only marks, mark=|, mark size=8pt, mark options={draw=c3, line width=1.6pt}] table[x=f, y expr=1.45, col sep=comma] {data/ch20-freqs-both.csv};
+    \addplot[only marks, mark=|, mark size=8pt, mark options={draw=c4, line width=1.6pt}] table[x=f, y expr=0.45, col sep=comma] {data/ch20-freqs-opposite.csv};
+    \draw[sLimit] (axis cs:482.5,0) -- (axis cs:482.5,3.05);
+    \node[note, text=cInk, anchor=south] at (axis cs:482.5,3.05) {ریزش گردابه: $482$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

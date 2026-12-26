@@ -1,0 +1,10 @@
+Laminar flow between two parallel plates (exact solution)
+Nu, uniform flux both walls, 140/17 .. 8.2353
+  same by numerical integration .. 8.2353
+Nu, one wall heated, 70/13 ....... 5.3846
+Darcy f Re (parallel plates) ..... 96
+h laminar, D_h = 2g, k at the mean .. 1166 W/(m2 K)
+  turbulent h at nominal flow .... 18485 W/(m2 K)
+  ratio turbulent / laminar ...... 15.9
+velocity at Re = 2300 (mean temp.) .. 0.337 m/s
+  as a fraction of nominal ....... 0.0990

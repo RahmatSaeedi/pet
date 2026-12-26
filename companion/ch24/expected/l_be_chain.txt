@@ -1,0 +1,36 @@
+Lesson g-chain: transmutation of beryllium (ENDF/B-VIII.0, ANL)
+(n,alpha) threshold .............. 0.667 MeV
+(n,2n) threshold ................. 1.749 MeV
+  its Q in the data (n + 2 He-4 breakup) .. -1.5728 MeV
+fission-averaged sigma(n,alpha) .. 36.5 mb
+fission-averaged sigma(n,2n) ..... 115.4 mb
+core average: rate (n,alpha)/atom .. 3.019e-12 1/s
+core average: rate (n,2n)/atom ... 9.548e-12 1/s
+Be position depth into reflector .. 3.85 cm
+phi1 there / core average ........ 0.624
+phi2 there / core average ........ 2.092
+reflector: rate (n,alpha)/atom ... 1.883e-12 1/s
+reflector: rate (n,2n)/atom ...... 5.955e-12 1/s
+  He-4 share from (n,2n), 2 x 2n / (a + 2 x 2n) .. 0.863
+  same, with the Li-6(n,t) alpha at equilibrium .. 0.760
+reflector thermal phi2 (n vbar) .. 9.355e+13 n/(cm2 s)
+reflector phi_th = 0.8609 phi2 ... 8.054e+13 n/(cm2 s)
+Li-6 burn rate sigma phi_th ...... 7.571e-08 1/s
+Li-6 time constant 1/(sigma phi) .. 152.9 d
+Li-6/Be at equilibrium (full power) .. 2.487e-05
+Li-6 at equilibrium .............. 3.075e+18 1/cm3
+He-3 burn rate sigma phi_th ...... 4.295e-07 1/s
+tritium decay constant ........... 1.783e-09 1/s
+He-4 per Be atom per s, core (a+2x2n) .. 2.212e-11 1/s
+He per cm3 per 1e22 (E>1 MeV) .... 4.769e+20 1/cm3
+same, cm3 at STP per cm3 ......... 17.8 cm3
+SAFARI paper (Beeston) ........... 22.0 cm3
+capacity factor (DS-II year) ..... 0.8252
+years  Li-6 /cm3   H-3 /cm3  He-3 /cm3  He-4 /cm3
+-----  ---------  ---------  ---------  ---------
+0.25   1.197e+18  3.181e+17  8.624e+14  1.142e+19
+0.50   1.928e+18  1.100e+18  4.044e+15  2.331e+19
+1.00   2.647e+18  3.401e+18  1.485e+16  4.782e+19
+2.00   3.015e+18  9.066e+18  4.295e+16  9.792e+19
+5.00   3.075e+18  2.710e+19  1.336e+17  2.493e+20
+10.00  3.075e+18  5.726e+19  2.853e+17  5.016e+20

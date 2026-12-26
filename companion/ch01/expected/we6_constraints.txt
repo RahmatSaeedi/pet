@@ -1,0 +1,24 @@
+Referrals (patients per day) from WE 1-5:
+  year         1     2     3     4     5     6     7     8     9    10
+  P50        7.4   9.8  12.4  14.7  16.8  18.4  19.7  20.7  21.5  22.1
+  P90        9.8  12.9  16.0  18.9  21.3  23.2  24.7  25.8  26.8  27.5
+
+EOB activity per FDG patient ..... 1.08 GBq
+
+Supply resources, no expansion: first year demand exceeds them
+resource      patients/d  P50 year  P90 year
+------------  ----------  --------  --------
+scanners (2)          18         6         4
+staff                 28     never     never
+tracer               719     never     never
+scanners (2) at planned rho* = 0.85 .. 15.3 patients/d
+  first year above it, P50 / P90 .. 5 / 3
+staff after one of them leaves ... 21 patients/d
+  first year demand above it, P50 / P90 .. 9 / 5
+
+Year 10 with 3 scanners: utilization rho = demand / capacity
+resource      rho P50  rho P90
+------------  -------  -------
+scanners (3)     0.82     1.02
+staff            0.79     0.98
+tracer           0.03     0.04

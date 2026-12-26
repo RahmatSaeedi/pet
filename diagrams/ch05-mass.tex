@@ -1,0 +1,25 @@
+% Chapter 5: mass of one gigabecquerel of each product, without carrier
+% (log axis). Data: diagrams/data/ch05-mass.csv (companion/ch05/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, xmode=log, log origin=infty, log basis x=10, y dir=reverse,
+      bar width=9pt, ymajorgrids=false, xmajorgrids=true, width=112mm, height=80mm,
+      xmin=0.01, xmax=1000, ymin=-0.6, ymax=7.6, ytick={0,...,7},
+      yticklabels={$^{11}\mathrm{C}$, $^{18}\mathrm{F}$, $^{68}\mathrm{Ga}$, $^{99m}\mathrm{Tc}$,
+                   $^{64}\mathrm{Cu}$, $^{89}\mathrm{Zr}$, $^{131}\mathrm{I}$, $^{177}\mathrm{Lu}$},
+      yticklabel style={text=cInk, font=\small},
+      xtick={0.01,0.1,1,10,100,1000}, xticklabels={$0.01$,$0.1$,$1$,$10$,$100$,$1000$},
+      xlabel={جرم یک گیگابکرل (نانوگرم)}, clip=false]
+    \addplot[draw=c1, fill=c1!40] table[x=ng, y=idx, col sep=comma] {data/ch05-mass.csv};
+    \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:0.036,0) {نیمه‌عمر ۲۰ دقیقه};
+    \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:0.32,1) {۱۱۰ دقیقه};
+    \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:0.74,2) {۶۸ دقیقه، ولی اتمی سنگین‌تر};
+    \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:5.8,3) {۶ ساعت};
+    \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:7.9,4) {۱۲٫۷ ساعت};
+    \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:68,5) {۳٫۳ روز};
+    \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:245,6) {۸ روز};
+    \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:275,7) {۶٫۶ روز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

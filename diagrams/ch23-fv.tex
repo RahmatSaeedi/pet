@@ -1,0 +1,16 @@
+% Chapter 23: error of the centre temperature of the finite-volume solution
+% against the number of rings, constant kappa, Robin boundary.
+% Data: companion/ch23/expected/l_numeric.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, width=100mm, height=62mm, xmin=3, xmax=90, ymin=0.02, ymax=10,
+      xtick={4,8,16,32,64}, xticklabels={$4$,$8$,$16$,$32$,$64$},
+      ytick={0.01,0.1,1,10}, yticklabels={$0.01$,$0.1$,$1$,$10$},
+      xlabel={شمار حلقه‌ها}, ylabel={خطای دمای مرکز ($\mathrm K$)}]
+    \addplot[s1, mark=*, mark size=2pt] coordinates {(4,6.18) (8,1.75) (16,0.490) (32,0.135) (64,0.0371)};
+    \addplot[sLimit] coordinates {(4,9.5) (64,0.0371)};
+    \node[note, anchor=south west] at (axis cs:16,1.0) {شیب مرتبه دوم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

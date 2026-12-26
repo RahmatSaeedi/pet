@@ -1,0 +1,26 @@
+WE 25-4: 1 g natural TeO2, 5 d in the trap
+Te-130 abundance ................. 0.3408
+molar mass TeO2 .................. 159.598 g/mol
+Te-130 atoms ..................... 1.2859e+21
+capture rate per atom ............ 3.3774e-11 1/s
+isomer fraction f ................ 0.054
+I-131 activity at EOB ............ 14.857 GBq
+hand model: p n0 (1-e^{-lam T}) (constant target) .. 15.231 GBq
+network / hand ................... 0.9755
+Te-131 + Te-131m atoms still to decay / I-131 .. 0.0311
+
+I-131 burn-out sigma phi / lambda .. 0.0127
+loss of I-131 from burn-out at 5 d .. 0.25 %
+
+T d  A EOB GBq  A deliv GBq  saturation GBq
+---  ---------  -----------  --------------
+3        9.561        7.974          41.884
+5       14.857       12.278          42.365
+7       19.336       15.900          42.619
+14      30.111       24.590          42.920
+28      39.129       31.857          42.955
+saturation = A_EOB / (1 - exp(-lam T)), the constant-target level
+
+core position: A at EOB .......... 3.730 GBq
+core / trap ...................... 0.2510
+T* of A/(T+tau), tau = 1 d ....... 4.501 d

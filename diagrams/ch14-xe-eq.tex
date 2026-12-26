@@ -1,0 +1,20 @@
+% Chapter 14: equilibrium xenon worth (one group) against the thermal-group
+% flux, with the saturation limit gamma/nu and the HRR BOL core-average flux.
+% Data: diagrams/data/ch14-xe-eq.csv (companion/ch14/l_xenon.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, xmin=1e11, xmax=1e15, ymin=0, ymax=30,
+      xlabel={شار گروه حرارتی $\phi$ ($\mathrm{cm^{-2}\,s^{-1}}$)},
+      ylabel={سهم زنون از هر هزار نوترون}]
+    \addplot[s1] table[x=phi, y expr=\thisrow{rho}/100, col sep=comma] {data/ch14-xe-eq.csv};
+    \addplot[sLimit] table[x=phi, y expr=\thisrow{lim}/100, col sep=comma] {data/ch14-xe-eq.csv};
+    \legend{{زنون تعادلی}, {مقدار حدی $\gamma/\bar\nu$}}
+    \draw[sInk, densely dotted] (axis cs:1.1745e13,0) -- (axis cs:1.1745e13,13.455);
+    \node[note, text=cInk, anchor=south east] at (axis cs:1.05e13,13.6) {نیمی از سقف، در $\phi_X$};
+    \draw[sInk, densely dotted] (axis cs:4.4719e13,0) -- (axis cs:4.4719e13,21.312);
+    \node[note, anchor=south east] at (axis cs:4.2e13,21.8) {قلب رآکتور همایون};
+    \fill[c1] (axis cs:4.4719e13,21.312) circle (1.6pt);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

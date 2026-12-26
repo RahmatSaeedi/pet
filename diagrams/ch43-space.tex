@@ -1,0 +1,12 @@
+% Chapter 43: lesson h1: from net area to land (l_h1_space).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, width=105mm, height=52mm, xbar, bar width=4.5mm, xmin=0, xmax=48, ymin=-0.6, ymax=3.6, ymajorgrids=false, xmajorgrids=true, ytick={0,1,2,3}, yticklabels={{زمین},{ردپا},{ناخالص},{خالص}}, yticklabel style={text=cInk}, xlabel={هزار متر مربع}]
+\addplot[draw=c3, fill=c3!30, bar shift=0pt] coordinates {(42.1,0)}; \node[note, text=cInk, anchor=west] at (axis cs:42.1,0) {$42.1$};
+\addplot[draw=cInkB, fill=cInkB!30, bar shift=0pt] coordinates {(12.0,1)}; \node[note, text=cInk, anchor=west] at (axis cs:12.0,1) {$12.0$};
+\addplot[draw=c2, fill=c2!30, bar shift=0pt] coordinates {(13.9,2)}; \node[note, text=cInk, anchor=west] at (axis cs:13.9,2) {$13.9$};
+\addplot[draw=c1, fill=c1!30, bar shift=0pt] coordinates {(8.8,3)}; \node[note, text=cInk, anchor=west] at (axis cs:8.8,3) {$8.8$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

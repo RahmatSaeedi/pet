@@ -1,0 +1,9 @@
+WE 21-3: deterministic vs statistical hot-channel factors
+(see l_factors.txt for the PLTEMP check and l_combine.txt for the table)
+method       Fq  Fbulk  Ffilm  Tw max  gap K    ONB
+--------  -----  -----  -----  ------  -----  -----
+spec 1.2  1.200  1.200  1.200   79.50  41.86  2.248
+det       1.400  1.394  1.913   99.53  22.55  1.433
+stat      1.168  1.154  1.276   81.28  40.02  2.130
+mixed     1.219  1.254  1.546   89.04  32.46  1.764
+ONB ratio det / stat ............. 0.673

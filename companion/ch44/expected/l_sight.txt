@@ -1,0 +1,47 @@
+minimum character height for 20 arcmin at distance d:
+  d= 0.5 m: h =   2.909 mm  (small-angle   2.909)
+  d= 0.8 m: h =   4.654 mm  (small-angle   4.654)
+  d= 1.5 m: h =   8.727 mm  (small-angle   8.727)
+  d= 3.0 m: h =  17.453 mm  (small-angle  17.453)
+  d= 6.0 m: h =  34.907 mm  (small-angle  34.907)
+visual angle of a 5 mm character:
+  d=0.5 m:  34.38 arcmin
+  d=1.0 m:  17.19 arcmin
+  d=2.0 m:   8.59 arcmin
+
+window: width .................... 0.60 m
+window: thickness ................ 0.30 m
+eye to near face ................. 0.25 m
+full field of view ............... 57.22 deg
+same, thin glass t=0.05 .......... 90.00 deg
+same, t=0.60 ..................... 38.88 deg
+  eye at 0.10 m:  73.74 deg
+  eye at 0.25 m:  57.22 deg
+  eye at 0.50 m:  41.11 deg
+width for a 60 deg field at a=0.25, t=0.30 .. 0.635 m
+  visible width at depth 1.0 m from eye: 1.091 m
+  visible width at depth 1.5 m from eye: 1.636 m
+  visible width at depth 2.0 m from eye: 2.182 m
+
+console edge 1.05 m high, 0.45 m in front of the eye (horizontal);
+display wall at D=1.5 m; lowest visible height on the wall:
+  women P5 : eye 1.081 m -> lowest visible  0.978 m
+  women P50: eye 1.181 m -> lowest visible  0.744 m
+  women P95: eye 1.281 m -> lowest visible  0.510 m
+  men   P5 : eye 1.252 m -> lowest visible  0.579 m
+  men   P50: eye 1.334 m -> lowest visible  0.387 m
+  men   P95: eye 1.416 m -> lowest visible  0.195 m
+eye height needed to see down to the lowest row .. 1.157 m
+that is above the seat ........... 707.1 mm
+mixed users who do not see it .... 0.1740
+   women ......................... 0.3479
+   men ........................... 0.0002
+lowest row raised by 0.10 m: eye above the seat .. 664.3 mm
+   mixed users who do not see it .. 0.0685
+
+tilt: eye 1.15 m high, displays 0.8 m away; foreshortening cos:
+  z=1.35: depr -14.04 deg, tilt 104.04, flat cos 0.9701
+  z=1.15: depr   0.00 deg, tilt  90.00, flat cos 1.0000
+  z=0.95: depr  14.04 deg, tilt  75.96, flat cos 0.9701
+  z=0.75: depr  26.57 deg, tilt  63.43, flat cos 0.8944
+  z=0.55: depr  36.87 deg, tilt  53.13, flat cos 0.8000

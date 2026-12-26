@@ -1,0 +1,19 @@
+% Chapter 23: mass energy-absorption coefficient of water, Al, Cu and three
+% target oxides, 0.1-10 MeV (NIST; oxides by the mixture rule). Data:
+% ch23-mu-en.csv (l_deposit.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{loglogaxis}[bookplot, width=11cm, height=7cm, xmin=0.1, xmax=10, ymin=0.012, ymax=2.5,
+      xlabel={انرژی فوتون ($\mathrm{MeV}$)}, ylabel={$\mu_\mathrm{en}/\rho$ ($\mathrm{cm^2/g}$)},
+      legend style={at={(0.5,-0.25)}, anchor=north, legend columns=6}]
+    \addplot[s1] table[x=E, y=water, col sep=comma] {data/ch23-mu-en.csv};
+    \addplot[s2] table[x=E, y=Al, col sep=comma] {data/ch23-mu-en.csv};
+    \addplot[s3] table[x=E, y=Cu, col sep=comma] {data/ch23-mu-en.csv};
+    \addplot[s4] table[x=E, y=MoO3, col sep=comma] {data/ch23-mu-en.csv};
+    \addplot[s5] table[x=E, y=TeO2, col sep=comma] {data/ch23-mu-en.csv};
+    \addplot[color=cInkB, line width=1.1pt] table[x=E, y=Lu2O3, col sep=comma] {data/ch23-mu-en.csv};
+    \legend{{آب}, {$\mathrm{Al}$}, {$\mathrm{Cu}$}, {$\mathrm{MoO_3}$}, {$\mathrm{TeO_2}$}, {$\mathrm{Lu_2O_3}$}}
+  \end{loglogaxis}
+\end{tikzpicture}}
+\end{document}

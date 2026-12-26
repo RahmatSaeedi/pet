@@ -1,0 +1,32 @@
+HPGe: carriers and the Fano width at 661.657 keV
+pairs n = E / w .................. 223533
+sigma_n (Poisson) sqrt(n) ........ 472.8
+sigma_n (Fano) sqrt(F n) ......... 149.5
+relative sigma, Fano ............. 6.689e-04
+FWHM statistical ................. 1.0421 keV
+FWHM total (noise 1.0 keV) ....... 1.4443 keV
+sigma = FWHM / 2.3548 ............ 0.6133 keV
+
+Width of the line, keV (F = 0.10; NaI 7 % at 662 keV)
+line         E   HPGe    NaI  NaI/HPGe  NaI %
+------  ------  -----  -----  --------  -----
+Am-241    59.5  1.048  13.89      13.3  23.33
+Co-57    122.1  1.096  19.89      18.2  16.30
+Lu-177   208.4  1.158  25.99      22.4  12.47
+Cs-137   661.7  1.444  46.32      32.1   7.00
+Co-60   1332.5  1.785  65.73      36.8   4.93
+
+Range of the Fano factor at 1332.492 keV (statistical part)
+F = 0.06  FWHM total ............. 1.521 keV
+F = 0.10  FWHM total ............. 1.785 keV
+F = 0.13  FWHM total ............. 1.960 keV
+
+NaI photoelectrons at 662 keV .... 1132
+HPGe pairs / NaI photoelectrons .. 198
+
+Dip between two lines (valley / lower peak; 1.00 = no dip)
+pair                     sep  FWHM_Ge  dip_Ge  FWHM_NaI  dip_NaI
+---------------------  -----  -------  ------  --------  -------
+Lu 208.37 / 228.48      20.1     1.17   0.000      26.6    1.300
+Na 1274.5 / Co 1332.5   58.0     1.77   0.000      65.0    1.038
+Co 1173.2 / 1332.5     159.3     1.75   0.000      63.7    0.026

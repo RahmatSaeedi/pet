@@ -1,0 +1,37 @@
+Fragility of the ratio-rule ranking: Q first, S second
+margin ........................... 0.2478 points
+
+criterion  base w  tie w*  change %
+---------  ------  ------  --------
+price       0.400  0.3813     -4.69
+technical   0.300  0.3772     25.72
+delivery    0.200  0.2160      8.01
+record      0.100     nan       nan
+  tie w*: the weight at which the two top bids score equally (others rescaled)
+
+A relative change of each weight by +-5 %, the others rescaled:
+criterion  shift   new w  winner    Q - S
+---------  -----  ------  ------  -------
+price       -5 %  0.3800       S  -0.0166
+price       +5 %  0.4200       Q   0.5122
+technical   -5 %  0.2850       Q   0.2960
+technical   +5 %  0.3150       Q   0.1996
+delivery    -5 %  0.1900       Q   0.4024
+delivery    +5 %  0.2100       Q   0.0932
+record      -5 %  0.0950       Q   0.2492
+record      +5 %  0.1050       Q   0.2464
+
+Weights drawn from Dirichlet(concentration 60 x base weights), n = 20000
+bid  P(first)      se
+---  --------  ------
+P      0.0668  0.0018
+Q      0.5815  0.0035
+R      0.0000  0.0000
+S      0.3518  0.0034
+Spread of the drawn weights: sd = sqrt(w (1 - w)/(conc + 1))
+criterion  base w      sd  sd / w
+---------  ------  ------  ------
+price        0.40  0.0627   0.157
+technical    0.30  0.0587   0.196
+delivery     0.20  0.0512   0.256
+record       0.10  0.0384   0.384

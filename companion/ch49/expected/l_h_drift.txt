@@ -1,0 +1,23 @@
+Chapter 49, lesson h2: a teaching drift eliminator (first-order model)
+air speed U ...................... 2.00 m/s
+gap w, bend radius R, bends ...... 15 mm, 30 mm, 3
+bend angle ....................... 90 deg
+carried-over fraction of L ....... 0.50 %
+
+d um   tau ms  shift mm  1 bend  3 bends  life s
+----  -------  --------  ------  -------  ------
+5       0.075     0.235  0.0157   0.0462   0.006
+10      0.299     0.939  0.0626   0.1763   0.025
+20      1.196     3.757  0.2505   0.5790   0.101
+50      7.475    23.484  1.0000   1.0000   0.633
+100    29.900    93.935  1.0000   1.0000   2.533
+200   119.601   375.738  1.0000   1.0000  10.133
+(life = time to evaporate fully in air at RH 41.8 %, d-squared law)
+
+mass removed by the eliminator ... 94.452 %
+mass escaping .................... 5.548 %
+of the escaping mass: d <= 20 um .. 100.00 %
+drift without eliminator ......... 1.6595 kg/s
+drift with eliminator ............ 0.09207 kg/s
+drift / circulating water ........ 0.02774 %
+removal with one more bend ....... 95.308 %

@@ -1,0 +1,18 @@
+four invented scenarios: frequency f, dose C, risk f x C
+f (1/a)  C (mSv)  f x C (mSv/a)
+-------  -------  -------------
+1e-01      1e-03        1.0e-04
+1e-02      1e-01        1.0e-03
+1e-04      1e+01        1.0e-03
+1e-06      1e+03        1.0e-03
+
+equal-risk line through scenario 2: R = 1.0e-03 mSv/a
+C (mSv)  f needed (1/a)
+-------  --------------
+1e-03           1.0e+00
+1e-01           1.0e-02
+1e+01           1.0e-04
+1e+03           1.0e-06
+
+ratio of the largest to the smallest C .. 1e+06
+ratio of the smallest to the largest f .. 1e-05

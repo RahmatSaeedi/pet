@@ -1,0 +1,17 @@
+initiator: loss of power, f = 0.2 /a; q(SD) = 1.3010e-04
+q(DHR | SD ok, loss of power) = 8.1047e-07
+
+sequence          end  frequency /a
+----------------  ---  ------------
+SD ok, DHR ok      OK    1.9997e-01
+SD ok, DHR fails   LH    1.6207e-07
+SD fails           UT    2.6020e-05
+
+sum of the frequencies ........... 0.2000000000 /a
+initiator frequency .............. 0.2000000000 /a
+difference ....................... 0.0e+00
+
+what 'success = 1' would give for the OK sequence
+OK with (1-q) factors ............ 0.199974
+OK with success set to 1 ......... 0.200000
+relative difference .............. 1.31e-04

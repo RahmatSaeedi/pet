@@ -1,0 +1,282 @@
+{
+ "inventory.grid.Co-60_Bq_per_g": {
+  "value": 1038793668.8080367,
+  "unit": "Bq/g",
+  "note": "mass-averaged activity of the grid (304L) at final shutdown; position in-core thermal flux 6.200e+12 n/(cm2 s) (flux factor 0.2 of A-1341); 310 cycles of 40.14 d with 7 d outage between them (Chapter 14); the target is used up during the life and this is counted; C-14 comes from N-14 and C-13; the invented trace contents of A-1342 enter linearly (c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: half-lives and Co-59 cross sections of the book data (a); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m); Chapter 24 pool-wall exposure life 40 a (A-474, c) reused here as the operating life; 304L nominal composition (A-468, c); nickel thermal cross sections materials24.ni_thermal (b)",
+  "retrieved": "2026-12-05"
+ },
+ "inventory.grid.Fe-55_Bq_per_g": {
+  "value": 5103649898.520274,
+  "unit": "Bq/g",
+  "note": "mass-averaged activity of the grid (304L) at final shutdown; position in-core thermal flux 6.200e+12 n/(cm2 s) (flux factor 0.2 of A-1341); 310 cycles of 40.14 d with 7 d outage between them (Chapter 14); the target is used up during the life and this is counted; C-14 comes from N-14 and C-13; the invented trace contents of A-1342 enter linearly (c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: half-lives and Co-59 cross sections of the book data (a); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m); Chapter 24 pool-wall exposure life 40 a (A-474, c) reused here as the operating life; 304L nominal composition (A-468, c); nickel thermal cross sections materials24.ni_thermal (b)",
+  "retrieved": "2026-12-05"
+ },
+ "inventory.grid.Mn-54_Bq_per_g": {
+  "value": 545042951.1146536,
+  "unit": "Bq/g",
+  "note": "mass-averaged activity of the grid (304L) at final shutdown; position in-core thermal flux 6.200e+12 n/(cm2 s) (flux factor 0.2 of A-1341); 310 cycles of 40.14 d with 7 d outage between them (Chapter 14); the target is used up during the life and this is counted; C-14 comes from N-14 and C-13; the invented trace contents of A-1342 enter linearly (c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: half-lives and Co-59 cross sections of the book data (a); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m); Chapter 24 pool-wall exposure life 40 a (A-474, c) reused here as the operating life; 304L nominal composition (A-468, c); nickel thermal cross sections materials24.ni_thermal (b)",
+  "retrieved": "2026-12-05"
+ },
+ "inventory.grid.Ni-63_Bq_per_g": {
+  "value": 604177633.7827873,
+  "unit": "Bq/g",
+  "note": "mass-averaged activity of the grid (304L) at final shutdown; position in-core thermal flux 6.200e+12 n/(cm2 s) (flux factor 0.2 of A-1341); 310 cycles of 40.14 d with 7 d outage between them (Chapter 14); the target is used up during the life and this is counted; C-14 comes from N-14 and C-13; the invented trace contents of A-1342 enter linearly (c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: half-lives and Co-59 cross sections of the book data (a); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m); Chapter 24 pool-wall exposure life 40 a (A-474, c) reused here as the operating life; 304L nominal composition (A-468, c); nickel thermal cross sections materials24.ni_thermal (b)",
+  "retrieved": "2026-12-05"
+ },
+ "inventory.grid.Ni-59_Bq_per_g": {
+  "value": 4400777.072904837,
+  "unit": "Bq/g",
+  "note": "mass-averaged activity of the grid (304L) at final shutdown; position in-core thermal flux 6.200e+12 n/(cm2 s) (flux factor 0.2 of A-1341); 310 cycles of 40.14 d with 7 d outage between them (Chapter 14); the target is used up during the life and this is counted; C-14 comes from N-14 and C-13; the invented trace contents of A-1342 enter linearly (c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: half-lives and Co-59 cross sections of the book data (a); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m); Chapter 24 pool-wall exposure life 40 a (A-474, c) reused here as the operating life; 304L nominal composition (A-468, c); nickel thermal cross sections materials24.ni_thermal (b)",
+  "retrieved": "2026-12-05"
+ },
+ "inventory.tubes.Co-60_Bq_per_g": {
+  "value": 816898818.622631,
+  "unit": "Bq/g",
+  "note": "mass-averaged activity of the tubes (304L) at final shutdown; position graphite reflector thermal flux 6.000e+12 n/(cm2 s) (flux factor 0.1 of A-1341); 310 cycles of 40.14 d with 7 d outage between them (Chapter 14); the target is used up during the life and this is counted; C-14 comes from N-14 and C-13; the invented trace contents of A-1342 enter linearly (c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: half-lives and Co-59 cross sections of the book data (a); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m); Chapter 24 pool-wall exposure life 40 a (A-474, c) reused here as the operating life; 304L nominal composition (A-468, c); nickel thermal cross sections materials24.ni_thermal (b)",
+  "retrieved": "2026-12-05"
+ },
+ "inventory.reflbox.Co-60_Bq_per_g": {
+  "value": 29882830.099620476,
+  "unit": "Bq/g",
+  "note": "mass-averaged activity of the reflbox (Al6061) at final shutdown; position graphite reflector thermal flux 6.000e+13 n/(cm2 s) (flux factor 1.0 of A-1341); 310 cycles of 40.14 d with 7 d outage between them (Chapter 14); the target is used up during the life and this is counted; C-14 comes from N-14 and C-13; the invented trace contents of A-1342 enter linearly (c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: half-lives and Co-59 cross sections of the book data (a); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m); Chapter 24 pool-wall exposure life 40 a (A-474, c) reused here as the operating life; 304L nominal composition (A-468, c); nickel thermal cross sections materials24.ni_thermal (b)",
+  "retrieved": "2026-12-05"
+ },
+ "inventory.graphite.C-14_Bq_per_g": {
+  "value": 547227.720123617,
+  "unit": "Bq/g",
+  "note": "mass-averaged activity of the graphite (graphite) at final shutdown; position graphite reflector thermal flux 6.000e+13 n/(cm2 s) (flux factor 1.0 of A-1341); 310 cycles of 40.14 d with 7 d outage between them (Chapter 14); the target is used up during the life and this is counted; C-14 comes from N-14 and C-13; the invented trace contents of A-1342 enter linearly (c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: half-lives and Co-59 cross sections of the book data (a); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m); Chapter 24 pool-wall exposure life 40 a (A-474, c) reused here as the operating life; 304L nominal composition (A-468, c); nickel thermal cross sections materials24.ni_thermal (b)",
+  "retrieved": "2026-12-05"
+ },
+ "inventory.beryllium.H-3_Bq_per_g": {
+  "value": 55181106073.603935,
+  "unit": "Bq/g",
+  "note": "mass-averaged activity of the beryllium (Be) at final shutdown; position graphite reflector thermal flux 6.000e+13 n/(cm2 s) (flux factor 1.0 of A-1341); tritium read from the Chapter 24 table at 10 a (m), NOT recomputed, and that table STOPS at 10 a while this chapter's life is 40 a, so this value is a LOWER BOUND: continuing Chapter 24's own 5 a and 10 a rows at constant production gives 1.324e+20 /cm3 at 40 a against 5.726e+19 /cm3 at 10 a, i.e. the bound is low by about 2.31x (U-673); the target is used up during the life and this is counted; C-14 comes from N-14 and C-13; the invented trace contents of A-1342 enter linearly (c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); Chapter 24 tritium table l_be_chain (m); half-lives and Co-59 cross sections of the book data (a)",
+  "retrieved": "2026-12-05"
+ },
+ "inventory.total_TBq_at_shutdown": {
+  "value": 32502.01970029142,
+  "unit": "TBq",
+  "note": "sum over the five component types and all products; beryllium tritium is 0.628 of it. This total is a LOWER BOUND, because the tritium term is the 10 a row of Chapter 24's table against a 40 a life (see inventory.beryllium.H-3_Bq_per_g): with that term raised by its own 2.31x extension the total would be 1.82x this value (U-673)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); half-lives and Co-59 cross sections of the book data (a); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m)",
+  "retrieved": "2026-12-05"
+ },
+ "clock.grid.years_to_gamma_class_C": {
+  "value": 87.84099672902462,
+  "unit": "a",
+  "note": "deferral at which the gamma sum of fractions of the grid falls to 10000 (class D to C boundary of A-1345); reference concentrations are teaching values, not limits",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1345 reference concentrations (c); half-lives and Co-59 cross sections of the book data (a); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b)",
+  "retrieved": "2026-12-05"
+ },
+ "clock.grid.years_Ni-63_alone_to_class_C": {
+  "value": 931.2739599044917,
+  "unit": "a",
+  "note": "Ni-63 alone: half-lives from its shutdown sum of fractions down to the class D to C boundary times its half-life (a)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1345 reference concentrations (c); half-lives and Co-59 cross sections of the book data (a)",
+  "retrieved": "2026-12-05"
+ },
+ "concrete.face.Co-60_Bq_per_g": {
+  "value": 14862.30031098714,
+  "unit": "Bq/g",
+  "note": "pool-wall face behind 100 cm of water, kappa 1.0 thermal over fast (A-1344, c); fast flux 4.399e+09 from Chapter 24 attenuation; trace Co 1e-05 (Chapter 59, c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: Chapter 24 fast flux at the core edge and water relaxation length (m); A-1344 (c); Chapter 59 traces and activity_after (c, m)",
+  "retrieved": "2026-12-05"
+ },
+ "concrete.face.Eu-152_Bq_per_g": {
+  "value": 36966.78932454969,
+  "unit": "Bq/g",
+  "note": "same face; Eu trace 1e-06 (Chapter 59, c), Eu-151 sigma 5900 b (Chapter 59, c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: Chapter 24 fast flux (m); A-1344 (c); Chapter 59 Eu-152 constants (c)",
+  "retrieved": "2026-12-05"
+ },
+ "concrete.removal_depth_cm.base": {
+  "value": 119.41277531258251,
+  "unit": "cm",
+  "note": "depth at which the sum of fractions falls to 1 with a 1/e length of 11.00 cm (A-1344; round value beside 10.8 cm in NUREG/CR-3474 Table 5.4 and 1/Sigma_R of Chapter 33); this is the depth used in the waste, cost and design lessons since 2026-12-24",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: concrete face (m); A-1345 (c); A-1344 (c)",
+  "retrieved": "2026-12-05"
+ },
+ "concrete.removal_depth_cm.ch24_lo": {
+  "value": 56.57488296764448,
+  "unit": "cm",
+  "note": "depth at which the sum of fractions falls to 1 with a 1/e length of 5.21 cm (12 cm per decade of the FAST flux, Chapter 24): comparison only, the base of the first draft",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: concrete face (m); A-1345 (c); Chapter 24 concrete decade (b)",
+  "retrieved": "2026-12-05"
+ },
+ "concrete.removal_depth_cm.ch59": {
+  "value": 162.83560269897615,
+  "unit": "cm",
+  "note": "depth at which the sum of fractions falls to 1 with a 1/e length of 15.00 cm (the teaching length of Chapter 59): comparison only",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: concrete face (m); A-1345 (c); Chapter 59 activation_profile (c)",
+  "retrieved": "2026-12-05"
+ },
+ "waste.container_volume_total_m3.shutdown": {
+  "value": 63.59725984853331,
+  "unit": "m3",
+  "note": "sum of mass / (density x bulk fill) over the six streams; fills of A-1346 are invented",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1346 packing (c); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); densities, all (b): 304L and Be from Chapter 24, Al-6061 from the Chapter 23 overlay, graphite from the main register, concrete from the Chapter 34 NIST overlay",
+  "retrieved": "2026-12-05"
+ },
+ "waste.mass_total_t.shutdown": {
+  "value": 86.42481496568193,
+  "unit": "t",
+  "note": "metal and moderator masses of A-1341 plus the concrete above the invented reference with a 1/e length of 11 cm (5.21 cm in the first draft: 32.3 t)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); A-1344 (c)",
+  "retrieved": "2026-12-05"
+ },
+ "cut.piece_activity_MBq.shutdown": {
+  "value": 103879366.88080367,
+  "unit": "MBq",
+  "note": "100 kg of grid steel, Co-60 only",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b); half-lives and Co-59 cross sections of the book data (a); position fluxes spectra06 (Chapter 6, c); Chapter 14 cycle, outage and cycles per year (m)",
+  "retrieved": "2026-12-05"
+ },
+ "cut.water_depth_model_m.1MeV.shutdown": {
+  "value": 2.3415948094076136,
+  "unit": "m",
+  "note": "smallest water depth that brings the piece to 10 uGy/h (A-1350, c) with gammaK.Co-60 (0.30563) of Chapter 32 and the water mu and G-P buildup of Chapter 33 at 1 MeV (mu 0.07066/cm, no coherent scattering, SAME producer); buildup held at its 10 mfp value beyond 10 mfp (Chapter 33 tabulates to 10 mfp), so the depth is low with respect to buildup; absorption in the piece itself is ignored and acts the other way, so this is no bound (each factor 2 in the source is 10 to 14 cm of water); the 1.17 and 1.33 MeV lines lie between 1 and 2 MeV",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: gammaK.Co-60 (Chapter 32, m); attenuation.water mu_per_cm_no_coherent (Chapter 33, m); gp.water buildup parameters (Chapter 33, m); A-1350 (c)",
+  "retrieved": "2026-12-05"
+ },
+ "cut.water_depth_model_m.2MeV.shutdown": {
+  "value": 3.0976908527433302,
+  "unit": "m",
+  "note": "smallest water depth that brings the piece to 10 uGy/h (A-1350, c) with gammaK.Co-60 (0.30563) of Chapter 32 and the water mu and G-P buildup of Chapter 33 at 2 MeV (mu 0.04940/cm, no coherent scattering, SAME producer); buildup held at its 10 mfp value beyond 10 mfp (Chapter 33 tabulates to 10 mfp), so the depth is low with respect to buildup; absorption in the piece itself is ignored and acts the other way, so this is no bound (each factor 2 in the source is 10 to 14 cm of water); the 1.17 and 1.33 MeV lines lie between 1 and 2 MeV",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: gammaK.Co-60 (Chapter 32, m); attenuation.water mu_per_cm_no_coherent (Chapter 33, m); gp.water buildup parameters (Chapter 33, m); A-1350 (c)",
+  "retrieved": "2026-12-05"
+ },
+ "pool.decay_power_W.at_shutdown": {
+  "value": 6028.83630356815,
+  "unit": "W",
+  "note": "19.37 elements per year discharged uniformly over 10 a (Chapter 14), power per element from the Chapter 22 table (log-log pieces between its six rows); TOTAL decay power, not photon power",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: Chapter 14 elements per year and storage time (m); Chapter 22 l_storage_a table (m)",
+  "retrieved": "2026-12-05"
+ },
+ "pool.photon_over_total.at_10a": {
+  "value": 0.3,
+  "unit": "-",
+  "note": "photon power of one element (Chapter 32) divided by its TOTAL decay power (Chapter 22) after 10 a of cooling; the percentage base is the Chapter 22 total. The age is in the key NAME, not 'the last row of the table': the Chapter 22 table could be extended without changing what this key is about",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: spent.photon_power_per_element.cooling_10_a (Chapter 32, m); Chapter 22 table (m)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.work_relative_units.immediate": {
+  "value": 140290.5968667974,
+  "unit": "relative units",
+  "note": "labour plus disposal times (1 + 0.25); hours and disposal grow with a power of the sum of fractions, no classes (main form since 2026-12-24); RELATIVE units, not an estimate; estimating belongs to Chapter 69",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1347 cost parameters (c); A-1345 (c); A-1346 (c); A-1341 components, A-1342 impurities, A-1343 thermal cross sections (b)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.work_over_immediate.deferral_30a": {
+  "value": 0.43930317243125827,
+  "unit": "-",
+  "note": "deferral 30 a (on the A-1340 grid): cost of dismantling at that deferral over the immediate cost, form without classes; surveillance not included. The deferral itself is in the key NAME, not an index into the grid: editing the grid must not change what this key is about",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1347 (c); A-1345 (c); A-1340 deferral grid (c); half-lives and Co-59 cross sections of the book data (a)",
+  "retrieved": "2026-12-05"
+ },
+ "fund.payment_over_liability_per_a.base_rate": {
+  "value": 0.008278161166034984,
+  "unit": "1/a",
+  "note": "level end-of-year payment over a 40 a horizon at r = 0.05, as a fraction of the liability. BASIS: r = 0.05 and T = 40 a, so (1+r)^T = 7.0400 and the present-value factor (1+r)^-T of the same r and T is 0.142046; it is printed in l_fund.txt and is NOT a published key of this chapter, because Chapter 69 owns the discounting machinery and publishes the factor at all three of the book's rates",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: Chapter 24 pool-wall exposure life 40 a (A-474, c), reused here as the FUND HORIZON, and Chapter 24's own discount rate 0.05 (A-476, c)",
+  "retrieved": "2026-12-05"
+ },
+ "fund.shortfall_over_liability.low_realised_rate": {
+  "value": 0.37581621980565716,
+  "unit": "-",
+  "note": "payments set at 0.05 then earning 0.03 (an input of this lesson, c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: Chapter 24 pool-wall exposure life 40 a (A-474, c), reused here as the FUND HORIZON, and Chapter 24's own discount rate 0.05 (A-476, c)",
+  "retrieved": "2026-12-05"
+ },
+ "records.p95_over_median.no_records": {
+  "value": 2.968547062147312,
+  "unit": "-",
+  "note": "exact quantile of a log-uniform content between 229 and 2570 ppm, the range of eight measured 304 steels (A-1349, b); the shape is an assumption (c); normal approximation in ln: 3.153",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1349 records (c)",
+  "retrieved": "2026-12-05"
+ },
+ "records.p95_over_median.certificate": {
+  "value": 1.3895778555876106,
+  "unit": "-",
+  "note": "certificate spread 0.2 (A-1349, c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1349 records (c)",
+  "retrieved": "2026-12-05"
+ },
+ "survey.detection_limit_Bq_per_g.middle_background": {
+  "value": 0.02119108862320883,
+  "unit": "Bq/g",
+  "note": "Chapter 30 Currie L_D at background 250 counts / (efficiency 0.01 x yield x 3600 s) / 100 g (A-1351, c)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: Chapter 30 currie (m); A-1351 (c)",
+  "retrieved": "2026-12-05"
+ },
+ "waiting.pool_wall.depth_left_over_depth_today.30a": {
+  "value": 0.8306387458755282,
+  "unit": "-",
+  "note": "share of the pool-wall depth above the invented reference that is left after 30 a; does not depend on the 1/e length",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: concrete face (m); A-1345 (c); half-lives and Co-59 cross sections of the book data (a)",
+  "retrieved": "2026-12-05"
+ },
+ "waiting.bill_over_today.both.30a": {
+  "value": 0.1631346513311003,
+  "unit": "-",
+  "note": "money needed today for the work after 30 a at a real rate of 0.05, guard included, over the work of today; relative units, invented cost table, form without classes",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1347 (c); A-1353 (c)",
+  "retrieved": "2026-12-05"
+ },
+ "waiting.bill_over_today.interest_alone.30a": {
+  "value": 0.29286725276338926,
+  "unit": "-",
+  "note": "the same for work that does not become smaller at all (a wall of stone)",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: A-1347 (c); A-1353 (c)",
+  "retrieved": "2026-12-05"
+ },
+ "design.concrete_traces_tenth.equal_waiting_a": {
+  "value": 38.71672036279107,
+  "unit": "a",
+  "note": "years of waiting that bring the pool wall to the index it would have today with a tenth of cobalt and europium",
+  "tag": "m",
+  "source": "Chapter 68 teaching model; inputs: concrete face (m); half-lives and Co-59 cross sections of the book data (a)",
+  "retrieved": "2026-12-05"
+ }
+}

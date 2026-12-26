@@ -1,0 +1,54 @@
+# گرمای واپاشی، گردش طبیعی و گذرای از دست رفتن جریان {#sec-ch22}
+
+<!--
+  Chapter 22 (v5 readability rewrite). Plan and log:
+  outline/plans/ch22-rewrite.md. Companion: companion/ch22/.
+  Ids of this chapter (ledger only): A-420...A-439, U-210...U-219,
+  D-220...D-229. Order: heat, flow, loss of flow, pool.
+-->
+
+{{< include /chapters/22/_22-a-goals.qmd >}}
+
+## نظریه {#sec-ch22-theory}
+
+{{< include /chapters/22/_22-b-heat.qmd >}}
+
+{{< include /chapters/22/_22-c-models.qmd >}}
+
+{{< include /chapters/22/_22-e-coast.qmd >}}
+
+{{< include /chapters/22/_22-f-buoyancy.qmd >}}
+
+{{< include /chapters/22/_22-g-nc.qmd >}}
+
+{{< include /chapters/22/_22-h-lof.qmd >}}
+
+{{< include /chapters/22/_22-i-pool.qmd >}}
+
+{{< include /chapters/22/_22-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch22-examples}
+
+{{< include /chapters/22/_22-m-examples.qmd >}}
+
+{{< include /chapters/22/_22-n-examples.qmd >}}
+
+{{< include /chapters/22/_22-o-examples.qmd >}}
+
+{{< include /chapters/22/_22-u-homayoun.qmd >}}
+
+{{< include /chapters/22/_22-w-pitfalls.qmd >}}
+
+{{< include /chapters/22/_22-w2-summary.qmd >}}
+
+{{< include /chapters/22/_22-w3-answers.qmd >}}
+
+{{< include /chapters/22/_22-x-exercises.qmd >}}
+
+{{< include /chapters/22/_22-v1-data.qmd >}}
+
+{{< include /chapters/22/_22-v-tools.qmd >}}
+
+{{< include /chapters/22/_22-y-references.qmd >}}
+
+{{< include /chapters/22/_22-z-scope.qmd >}}

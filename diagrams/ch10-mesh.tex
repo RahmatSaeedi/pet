@@ -1,0 +1,19 @@
+% Chapter 10: verification of the finite-volume solver: |k_FV - k_exact|
+% against the mesh size for three analytic problems, log-log.
+% Data: diagrams/data/ch10-mesh.csv (companion/ch10/verify.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=0.05, xmax=1.2, ymin=3e-7, ymax=3e-3,
+      xtick={0.0625,0.125,0.25,0.5,1}, xticklabels={0.0625,0.125,0.25,0.5,1},
+      xlabel={پهنای سلول $h$ (cm)}, ylabel={خطای $k$}]
+    \addplot[s1, mark=*, mark size=1.3pt] table[x=h, y=ea, col sep=comma] {data/ch10-mesh.csv};
+    \addplot[s2, mark=square*, mark size=1.3pt] table[x=h, y=eb, col sep=comma] {data/ch10-mesh.csv};
+    \addplot[s3, mark=triangle*, mark size=1.5pt] table[x=h, y=ec, col sep=comma] {data/ch10-mesh.csv};
+    \legend{استوانه برهنه، دو گروه, تیغه با بازتابنده، دو گروه, استوانه با بازتابنده، یک گروه}
+    \node[note] at (axis cs:0.18,2.0e-4) {شیب ۲};
+    \draw[cInkB, line width=0.5pt] (axis cs:0.1,1e-5) -- (axis cs:0.4,1.6e-4);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

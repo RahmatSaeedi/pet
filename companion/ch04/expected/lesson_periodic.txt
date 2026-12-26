@@ -1,0 +1,26 @@
+Mo-99/Tc-99m, elution every 24 h, eta = 0.85:
+K = b l2/(l2 - l1) ............... 0.9643
+q = exp(-(l2 - l1) tau) .......... 0.08071
+r_k = A2/A1 on the column just before elution k (clean at t=0)
+k      r_k  eluted eta r_k
+-  -------  --------------
+1  0.88644         0.75347
+2  0.89717         0.76260
+3  0.89730         0.76271
+4  0.89730         0.76271
+5  0.89730         0.76271
+fixed point r* ................... 0.89730
+convergence factor (1 - eta) q ... 0.01211
+
+Ge-68/Ga-68, eta = 0.65: eluted per elution / A1
+tau h      r*  eluted  eluted per day
+-----  ------  ------  --------------
+1      0.5662  0.3680           8.833
+2      0.7881  0.5122           6.147
+3      0.8911  0.5792           4.634
+4      0.9427  0.6128           3.677
+6      0.9837  0.6394           2.558
+24     1.0002  0.6501           0.650
+limit tau -> 0 (all production), per day .. 14.741
+Ga 2 h: (1 - eta) q .............. 0.1025
+Ga 2 h: elutions until (1-eta)^n q^n < 0.01 .. 3

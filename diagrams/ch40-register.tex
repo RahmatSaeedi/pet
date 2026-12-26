@@ -1,0 +1,9 @@
+% Chapter 40: a row of the register between a text and a calculation.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkD, minimum width=36mm] (a) at (9.8,0) {متن بیرونی\\ویرایش، بند}; \node[blkA, minimum width=36mm] (b) at (4.9,0) {سطر ثبت الزامات\\مقدار، نام، تاریخ}; \node[blkC, minimum width=36mm] (c) at (0,0) {محاسبه\\عدد را به کار می‌برد};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+  \node[note] at (7.35,1.1) {کسی متن را دیده است}; \node[note] at (2.45,1.1) {محاسبه به سطر ارجاع می‌دهد};
+\end{tikzpicture}}
+\end{document}

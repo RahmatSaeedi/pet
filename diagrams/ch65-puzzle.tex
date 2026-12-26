@@ -1,0 +1,13 @@
+% Chapter 65: eight systems, ten interfaces; dashed = tested with a stand-in only
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{s/.style={blk, minimum width=25mm, minimum height=11mm, font=\footnotesize}, ok/.style={-{Stealth[length=2.2mm]}, line width=1pt, draw=c3}, no/.style={-{Stealth[length=2.2mm]}, line width=1pt, draw=c5, dash pattern=on 4pt off 2.5pt}}
+  \node[s] (CY) at (11.7,0) {سیکلوترون\\$96$}; \node[s] (TL) at (7.8,0) {خط انتقال\\$95$}; \node[s] (HC) at (3.9,0) {سلول داغ\\$88$}; \node[s] (QC) at (0,0) {آزمایشگاه کیفیت\\$85$};
+  \node[s] (IL) at (11.7,2.4) {هم‌بندی ایمنی\\$98$}; \node[s] (HV) at (5.8,2.4) {تهویه\\$90$}; \node[s] (CW) at (11.7,-2.4) {آب خنک\\$94$}; \node[s] (ST) at (5.8,-2.4) {کارکنان\\$90$};
+  \draw[no] (CW) -- (CY); \draw[no] (IL) -- (CY); \draw[no] (HV) -- (IL); \draw[no] (CY) -- (TL); \draw[no] (TL) -- (HC); \draw[no] (HC) -- (QC); \draw[no] (ST) -- (HC);
+  \draw[ok] (HV) -- (HC); \draw[ok] (ST) -- (CY); \draw[ok] (ST) -- (QC);
+  \draw[ok] (10.2,-3.8) -- (9.0,-3.8); \node[note, anchor=east] at (8.9,-3.8) {آزمون با همسایه واقعی: ۳ واسط};
+  \draw[no] (3.9,-3.8) -- (2.7,-3.8); \node[note, anchor=east] at (2.6,-3.8) {آزمون فقط با جانشین: ۷ واسط};
+\end{tikzpicture}}
+\end{document}

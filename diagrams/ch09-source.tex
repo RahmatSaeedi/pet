@@ -1,0 +1,16 @@
+% Chapter 9: neutrons present when a source adds one per generation, the sum
+% 1 + k + ... + k^(i-1) = (1-k^i)/(1-k), for k = 0.90, 0.95 and 1.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=100, ymin=0, ymax=50, height=62mm,
+      xlabel={نسل‌های گذشته از روشن شدن چشمه}, ylabel={جمعیت نوترون، وقتی چشمه\\ در هر نسل یک نوترون می‌افزاید}, ylabel style={align=center}, xtick={0,20,40,60,80,100}, ytick={0,10,20,30,40,50}]
+    \addplot[s5, domain=0:50, samples=2] {x};
+    \addplot[s1, domain=0:100, samples=70] {(1-0.95^x)/0.05};
+    \addplot[s2, domain=0:100, samples=70] {(1-0.90^x)/0.10};
+    \node[note, anchor=west, text=cInk] at (axis cs:52,48) {$k=1$: بی‌حد};
+    \node[note, anchor=west, text=cInk] at (axis cs:101,19.9) {$k=0.95$};
+    \node[note, anchor=west, text=cInk] at (axis cs:101,10) {$k=0.90$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

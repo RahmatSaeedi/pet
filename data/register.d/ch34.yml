@@ -1,0 +1,48 @@
+# Chapter 34 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group ch34 (tag c, or b where stated): teaching values of
+# Chapter 34 (shielding METHOD for the PET/CT suite, hot lab, cyclotron vault),
+# ledger ids A-660 ... A-679.
+# NOTHING here is a design goal, a limit or an adequacy criterion of any
+# regulator. The two "goal" numbers of A-660 belong to a FICTIONAL jurisdiction
+# register used only so that a calculation can run; every worked example says
+# so and shows the result for other goals too.
+# Ledger ids in use: A-660 ... A-674.
+# Rewrite of 2026-12-24: the source strength and the broad-beam parameters are no longer placeholders
+# (U-331, U-332, U-333 closed through read sources; open items are listed in outline/plans/ch34-rewrite.md).
+
+ch34:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۳۴ (روش حفاظ‌گذاری بخش PET/CT، آزمایشگاه داغ و اتاق سیکلوترون)"
+  goals_fictional:
+    {value: {p_zone_a_mSv_per_a: 1.0, p_zone_b_mSv_per_a: 0.1, name: "teaching register J-0"}, unit: "mSv/a", tag: c, name_fa: "دو هدف طراحی دلخواه از «ثبت الزامات حوزه قضایی» آموزشی J-0 (ناحیه الف و ب)؛ در واقعیت نهاد نظارتی ملی و مالک تصمیم می‌گیرند (فصل ۴۰)", ledger: A-660, note: "fictional jurisdiction register of the teaching examples; not the value of any regulator; every example also shows other goals"}
+  occupancy:
+    {value: {office: 1.0, corridor: 0.2, waiting: 0.25, toilet: 0.05, outdoor: 0.025}, unit: "-", tag: c, name_fa: "ضریب اشغال آموزشی برای پنج نوع فضای مجاور", ledger: A-661, note: "illustrative fractions of the operating time; a real design takes them from its jurisdiction register or measures them"}
+  uptake_room:
+    {value: {rooms: 6, scanners_now: 2, scanners_expanded: 3, patients_per_scanner_day: 9, days_per_year: 250, uptake_min: 60.0, scan_min: 20.0, setup_min: 10.0, activity_MBq: 250.0}, unit: "-, d, min, MBq", tag: c, name_fa: "کار بخش جذب: شش اتاق جذب (دو اسکنر)، ۹ بیمار برای هر اسکنر در روز، ۲۵۰ روز، جذب ۶۰ و اسکن ۲۰ و آماده‌سازی ۱۰ دقیقه، ۲۵۰ مگابکرل؛ بر پایه A-005 و A-007 و A-008", ledger: A-662, note: "rooms 6 is a teaching choice inside the IAEA 3-4 places per scanner range (epi_benchmarks.iaea_uptake_places_per_scanner)"}
+  geometry:
+    {value: {d_wall_m: 2.5, d_far_m: 4.0, beyond_wall_m: 0.3}, unit: m, tag: c, name_fa: "فاصله آموزشی چشمه تا نقطه مرجع پشت دیوار: ۲٫۵ متر (نزدیک) و ۴ متر (دور)؛ ۰٫۳ متر پشت سطح دیوار", ledger: A-663, note: "a design takes the actual layout; the point sits 0.3 m beyond the barrier surface by convention of the method"}
+  body:
+    {value: {self_shield: 0.64, bladder_void: 0.85}, unit: "-", tag: c, name_fa: "ضریب خودحفاظی بدن بیمار (۰٫۶۴) و ضریب ادرار خالی‌کردن پیش از اسکن (۰٫۸۵)", ledger: A-664, note: "self_shield 0.64 is the body factor of AAPM TG-108 as quoted by Alfuraih et al. 2021 (Chapter 32 key patient.self_shield_factor.tg108_quoted, tag b); Chapter 32's own Monte Carlo gives 0.621 at 1 m from the axis (air kerma, all photons) and 0.745 far away; bladder_void 0.85 is a teaching value (U-942)"}
+  archer_recalled:
+    {value: {Pb: [1.543, -0.4406, 2.133], concrete: [0.1539, -0.1161, 2.076]}, unit: "1/cm, 1/cm, -", tag: b, name_fa: "پارامترهای شکل آرچر (آلفا، بتا، گاما) برای ۵۱۱ کیلوالکترون‌ولت، سرب و بتن، چنان‌که مقاله اومانو و همکاران از گزارش TG-108 چاپ کرده است", ledger: A-665, source: "Oumano et al., J Appl Clin Med Phys 26(5) e70084 (2025), Table 2, printing the AAPM TG-108 parameters; read 2026-12-24", note: "the key keeps its old name; until 2026-12-24 the values were recalled from memory. TG-108 itself was not opened; U-331 closes through this secondary source"}
+  cyclotron_source:
+    {value: {yield_n_per_p: 5.143e-3, h_pSv_cm2: 400.0, lambda_cm: 14.0, r_in_m: 2.0, beam_hours_per_year: 1000.0, occ_goal_zone: 1.0}, unit: "n/p, pSv cm2, cm, m, h", tag: c, name_fa: "چشمه نوترونی سیکلوترون ۱۸ مگاالکترون‌ولت: بازده کل هدف آب، ضریب دز، طول تضعیف مؤثر دز در بتن، فاصله هدف تا دیوار، ساعات پرتو در سال", ledger: A-666, note: "yield = Chapter 32 key cyclotron.neutron_yield.whole_water_target.simulated_high, 3.21e10 per s and uA (b), over 6.2415e12 protons per s and uA: water alone, no foil, body or collimator. h = 391 to 397 from the ICRP 74 table folded with the published spectrum, rounded. lambda is a declared teaching value (c) for neutrons and capture gammas together. The published lengths (nuclear.d/ch34.yml concrete_neutron_layers) belong to other proton energies, densities and quantities; the measured one is 14.7 to 15.2 cm when scaled to density 2.3, so 14 is not an upper bound. Distance and hours are teaching values. Until 2026-12-24: 1.0e-3 and 15 cm"}
+  self_shielded:
+    {value: {leak_uSv_per_h_at_1m: 5.0, r_to_point_m: 2.0, gamma_share: 0.0}, unit: "uSv/h, m", tag: c, name_fa: "نشت آموزشی یک سیکلوترون خودحفاظ: آهنگ دز در ۱ متری سطح، و فاصله تا نقطه پشت دیوار", ledger: A-667, note: "illustrates how a vendor leakage figure enters; a real unit is specified by its manufacturer, U-334"}
+  dispensing:
+    {value: {doses_per_day: 15, syringe_MBq: 250.0, finger_distance_cm: 2.0, handling_s: 30.0, shield_w_mm: [0.0, 3.0, 6.0], days_per_year: 250}, unit: "-, MBq, cm, s, mm", tag: c, name_fa: "آماده‌سازی آموزشی دوز بیمار: ۱۵ دوز در روز، ۲۵۰ مگابکرل، انگشت در ۲ سانتی‌متری مرکز، ۳۰ ثانیه دست‌کاری، ضخامت‌های تنگستن", ledger: A-668, note: "15 patients per day is the campus FDG count of Chapter 1; hand distance and time are teaching values"}
+  transport:
+    {value: {speed_m_s: 0.8, d_corridor_m: 1.0, elevator_s: 30.0, d_elevator_m: 0.8, passes_per_patient: 2, wait_before_move_min: 60.0}, unit: "m/s, m, s", tag: c, name_fa: "جابه‌جایی بیمار: سرعت ۰٫۸ متر بر ثانیه، فاصله ۱ متری ناظر، آسانسور ۳۰ ثانیه، فاصله ۰٫۸ متر، دو عبور (رفت و برگشت)", ledger: A-669, note: "illustrative"}
+  waste_store:
+    {value: {f18_deposit_GBq_per_day: 2.0, cu64_deposit_GBq_per_week: 0.5, d_m: 1.5, store_wall_goal_zone: "b"}, unit: "GBq, m", tag: c, name_fa: "انبار پسماند آموزشی: ۲ گیگابکرل F-18 در روز و ۰٫۵ گیگابکرل Cu-64 در هفته، فاصله ۱٫۵ متر تا نقطه", ledger: A-670, note: "Cu-64 with the air-kerma-rate constant of Chapter 32 (all lines, 1346 keV included)"}
+  realistic:
+    {value: {utilization: 0.8075, occupancy_factor_office: 0.5, d_average_m: 3.2, void_credit: 0.85, rounded_up_lead_mm: 1.6}, unit: "-, m, mm", tag: c, name_fa: "مقدارهای «واقع‌بینانه» آموزشی برای سنجش حاشیه انباشته: سهم بیمارهای برنامه که می‌آیند ۰٫۸۵×۰٫۹۵، اشغال ۰٫۵، فاصله متوسط ۳٫۲ متر", ledger: A-671, note: "utilization = pet.availability x (1 - pet.cancellation_rate) from A-007 and A-015; the others are teaching values"}
+  mc_settings:
+    {value: {histories: 200000, seed: 34, e_cut_pb_MeV: 0.1, e_cut_concrete_MeV: 0.05}, unit: "-", tag: c, name_fa: "تنظیم‌های مونت‌کارلوی دیوار: ۲۰۰ هزار تاریخچه، دانه ۳۴", ledger: A-672, note: "Chapter 33's plane-wall program with a weight window; coherent scattering, fluorescence and bremsstrahlung left out. The two cut-off energies belong to the old analog program, kept for the comparison of lesson j6"}
+  floors:
+    {value: {storey_height_m: 3.5, source_height_m: 1.0, point_above_m: 1.7, point_below_m: 1.7, slab_concrete_cm: 20.0, wall_concrete_cm: 10.0, occ_above: 1.0, occ_below: 0.25}, unit: "m, cm, -", tag: c, name_fa: "هندسه کف و سقف آموزشی: ارتفاع طبقه ۳٫۵ متر، بیمار ۱ متر بالای کف، نقطه‌های مرجع ۱٫۷ متر بالای کف طبقه خودشان، دال بتنی ۲۰ و دیوار بتنی موجود ۱۰ سانتی‌متر، اشغال بالا ۱ و پایین ۰٫۲۵", ledger: A-673, note: "illustrative layout; a real design takes heights and slab thickness from the structural drawings and the occupancy from the jurisdiction register"}
+  maze_door:
+    {value: {leg1_m: 3.0, leg2_m: 4.0, mouth_area_m2: 1.2, albedo_per_leg: 0.3, r_target_to_mouth_m: 3.0, poly_density_g_cm3: 0.95, capture_gamma_to_neutron_dose: 1.0, door_goal_zone: "b", door_occupancy: 0.25}, unit: "m, m2, -, g/cm3", tag: c, name_fa: "پیچ‌راهه و در آموزشی اتاق سیکلوترون: دو ساق ۳ و ۴ متر، سطح ۱٫۲ مترمربع، آلبدوی کل دز هر بازتاب ۰٫۳، چگالی پلی‌اتیلن ۰٫۹۵، نسبت دز گامای گیراندازی به نوترون ۱ (دو عدد آخر دیگر در فصل به کار نمی‌روند)", ledger: A-674, note: "ALL values are teaching placeholders: the neutron albedo per leg and the capture-gamma ratio are not taken from any document (U-337); the albedo is the TOTAL returned share, spread by the cosine law, so each reflection carries alpha/pi per steradian; the chapter prints ratios only; Chapter 33 owns the photon albedo and the removal cross section, read by name"}
+  roof_site:
+    {value: {point_above_m: 1.7, roof_distance_m: 3.0, site_d_m: [100.0, 200.0, 300.0], escape_photons_per_s: 1.0e+9, public_hours_per_year: 1000.0}, unit: "m, 1/s, h", tag: c, name_fa: "سقف و مرز سایت آموزشی: نقطه بالای سقف، فاصله هدف تا سقف ۳ متر، فاصله ۱۰۰ و ۲۰۰ و ۳۰۰ متر، نرخ فوتون خروجی ۱ میلیارد بر ثانیه، ۱۰۰۰ ساعت در سال", ledger: A-675, note: "the escape photon rate is a placeholder (U-338); the skyshine response is read from Chapter 33's published table"}
+  hot_cell:
+    {value: {activity_MBq: 100000.0, d_m: 0.6, hours_per_year: 500.0, occupancy: 1.0}, unit: "MBq, m, h", tag: c, name_fa: "سلول داغ آموزشی: ۱۰۰ گیگابکرل F-18 در یک بار، اپراتور در ۰٫۶ متری، ۵۰۰ ساعت در سال", ledger: A-676, note: "illustrative loading and working hours; Chapter 32 finds 71.9 GBq at the peak of its teaching week; the real figures come from the synthesis and dispensing schedule of Chapter 32 and the operating plan"}

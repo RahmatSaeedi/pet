@@ -1,0 +1,24 @@
+first-free rule, 6 rooms, 4000 days, seed 60
+room  patients/day  visits/year  dose at 1 m mSv/a
+----  ------------  -----------  -----------------
+1            4.153         1038              18.60
+2            3.971          993              17.78
+3            3.680          920              16.48
+4            3.015          754              13.50
+5            2.116          529               9.48
+6            0.167           42               0.75
+
+scanned per day (mean) ........... 17.102
+average per room ................. 2.850 patients/day
+busiest room ..................... 4.153 patients/day
+busiest / average ................ 1.457
+busiest / visits of the wall of Chapter 34 .. 1.384
+Chapter 34 visits per room-year .. 750
+busiest room visits per year ..... 1038
+Chapter 34 dose per visit at 1 m .. 17.914 uSv
+Chapter 34 annual at 1 m (average) .. 13.436 mSv/a
+busiest room annual at 1 m ....... 18.601 mSv/a
+concrete TVL (Chapter 34, narrow) .. 11.336 cm
+extra concrete, first order ...... 1.60 cm
+lead mu (Chapter 34, total) ...... 1.7765 1/cm
+extra lead, first order .......... 1.83 mm

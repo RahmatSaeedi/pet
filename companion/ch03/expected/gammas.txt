@@ -1,0 +1,17 @@
+Strongest gamma line of each decay (ENSDF) and recoil energy
+decay   emitter  E_g keV    I %  recoil eV
+------  -------  -------  -----  ---------
+Tc-99m    Tc-99   140.51     89      0.107
+I-131    Xe-131   364.49   81.5      0.545
+Zr-89      Y-89   909.15     99      4.990
+I-124    Te-124   602.73   62.9      1.574
+Cu-64     Ni-64  1345.77  0.472     15.207
+Lu-177   Hf-177   208.37   10.4      0.132
+Mo-99     Tc-99   739.50   12.2      2.968
+
+Isomers (ENSDF): level energy, half-life and decay modes
+isomer    E keV      T1/2                modes %
+-------  ------  --------  ---------------------
+Tc-99m   142.68  6.0072 h  IT 99.9963, B- 0.0037
+Te-131m  182.26   33.25 h       B- 74.1, IT 25.9
+Lu-177m  970.18   160.4 d       B- 77.3, IT 22.7

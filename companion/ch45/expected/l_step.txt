@@ -1,0 +1,32 @@
+m 4 kg, k 400 N/m, start 10 cm, step 0.05 s; speed kept at mid-step
+  t s     x cm    force N    a m/s2   v (next half) m/s   exact x cm
+ 0.00   10.000    -40.00   -10.000      -0.2500            10.000
+ 0.05    8.750    -35.00    -8.750      -0.6875             8.776
+ 0.10    5.313    -21.25    -5.313      -0.9531             5.403
+ 0.15    0.547     -2.19    -0.547      -0.9805             0.707
+ 0.20   -4.355     17.42     4.355      -0.7627            -4.161
+ 0.25   -8.169     32.68     8.169      -0.3542            -8.011
+ 0.30   -9.940     39.76     9.940       0.1428            -9.900
+ 0.35   -9.226     36.91     9.226       0.6041            -9.365
+ 0.40   -6.206     24.82     6.206       0.9144            -6.536
+ 0.45   -1.634      6.54     1.634       0.9961            -2.108
+ 0.50    3.346    -13.39    -3.346       0.8288             2.837
+ 0.55    7.490    -29.96    -7.490       0.4543             7.087
+ 0.60    9.761    -39.05    -9.761      -0.0338             9.602
+ 0.65    9.592    -38.37    -9.592      -0.5134             9.766
+period 2 pi sqrt(m/k) ............ 0.6283 s
+
+harmonic support: absolute acceleration of the box over that of the support
+  support 3.183 Hz, box  0.5 Hz: T =   0.027
+  support 3.183 Hz, box  1.0 Hz: T =   0.111
+  support 3.183 Hz, box  2.0 Hz: T =   0.654
+  support 3.183 Hz, box  3.0 Hz: T =   7.107
+  support 3.183 Hz, box  4.0 Hz: T =   2.707
+  support 3.183 Hz, box  8.0 Hz: T =   1.188
+growth at resonance: share of steady value after n cycles, 1-exp(-2 pi z n)
+  zeta 0.03: n=1: 0.172  n=2: 0.314  n=5: 0.610  n=10: 0.848  n=20: 0.977
+  zeta 0.05: n=1: 0.270  n=2: 0.467  n=5: 0.792  n=10: 0.957  n=20: 0.998
+  zeta 0.10: n=1: 0.467  n=2: 0.715  n=5: 0.957  n=10: 0.998  n=20: 1.000
+
+step load on an undamped spring: peak / static, exact 2
+stepping ......................... 1.999999

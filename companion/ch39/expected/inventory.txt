@@ -1,0 +1,14 @@
+Inventory of the HRR core at shutdown (Chapter 22 network)
+nuclides in the network .......... 923
+fission rate at 10 MW ............ 3.1e+17 1/s
+cycles x full-power days ......... 7 x 40.14
+total activity at shutdown ....... 1.7661e+18 Bq
+
+activity by chemical group (all nuclides of the group)
+group        n     A (Bq)  share
+---------  ---  ---------  -----
+noble       38  1.824e+17  0.103
+halogen     50  1.475e+17  0.083
+alkali      46  1.766e+17  0.100
+tellurium   23  8.450e+16  0.048
+other      766  1.175e+18  0.665

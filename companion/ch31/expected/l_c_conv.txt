@@ -1,0 +1,38 @@
+Chapter 6 composite spectra, T = 311.15 K
+differences are on the DIRECT-integral base
+position                f  nuclide    g(T)     Q0  Hog %  Hog+g %  West %
+------------------  -----  -------  ------  -----  -----  -------  ------
+pneumatic           150.0   Au-197  1.0057  15.57   -0.8     -0.3    -0.0
+pneumatic           150.0    Co-59  1.0002   2.03   -0.3     -0.3    -0.0
+pneumatic           150.0   Lu-176  1.8280   0.41  -45.6     -0.6    -0.2
+graphite reflector   60.0   Au-197  1.0057  15.57   -1.1     -0.6    -0.1
+graphite reflector   60.0    Co-59  1.0002   2.03   -0.7     -0.7    -0.0
+graphite reflector   60.0   Lu-176  1.8280   0.41  -46.0     -1.5    -0.5
+flux trap            23.0   Au-197  1.0057  15.57   -1.5     -1.2    -0.1
+flux trap            23.0    Co-59  1.0002   2.03   -1.7     -1.7    -0.0
+flux trap            23.0   Lu-176  1.8280   0.41  -47.0     -3.9    -1.4
+in-core               5.4   Au-197  1.0057  15.57   -2.3     -2.2    -0.2
+in-core               5.4    Co-59  1.0002   2.03   -5.4     -5.4    -0.1
+in-core               5.4   Lu-176  1.8280   0.41  -51.6    -14.3    -5.1
+
+rate ratio Co-59 / Au-197 (a k0-type ratio), four routes
+position             direct  Hogdahl  Westcott
+------------------  -------  -------  --------
+pneumatic           0.34377  0.34547   0.34384
+graphite reflector  0.30773  0.30883   0.30786
+flux trap           0.24460  0.24417   0.24477
+in-core             0.13775  0.13332   0.13784
+
+bias of the ratio on the direct base, percent
+position            Hogdahl  Westcott
+------------------  -------  --------
+pneumatic             +0.49     +0.02
+graphite reflector    +0.36     +0.04
+flux trap             -0.18     +0.07
+in-core               -3.21     +0.07
+
+Q0(alpha), Chapter 6 I0(alpha), E_Cd = 0.5 eV
+nuclide  E_r eff eV  alpha 0    0.03    0.06   -0.03
+-------  ----------  -------  ------  ------  ------
+Au-197         5.68   15.712  14.920  14.170  16.548
+Co-59        133.60    1.990   1.763   1.567   2.253

@@ -1,0 +1,27 @@
+response at damping 0.02 over 0.05, mean over T 0.2 .. 1 s, 12 records each
+  record    20 s: 1.380
+  record    60 s: 1.396
+  record   300 s: 1.419
+square root of 2.5 ............... 1.581
+
+example 3: 8 Hz box on floor 2, fed by one mode of the floor at a time
+  mode 1: floor 0.8397 g   steady 0.998 g   time stepping 0.960 g
+  mode 2: floor 0.1523 g   steady 2.543 g   time stepping 1.207 g
+  mode 3: floor 0.1074 g   steady 0.106 g   time stepping 0.260 g
+root of squares, steady values ... 2.734 g
+root of squares, time stepping ... 1.564 g
+full time stepping ............... 1.644 g
+
+ductility demand: the two simple rules and the program
+   T s   R   mu=R   (R^2+1)/2   program
+   0.1    2    2.0       2.5       9.35
+   0.1    4    4.0       8.5      29.46
+   0.3    2    2.0       2.5       2.05
+   0.3    4    4.0       8.5       5.17
+   1.0    2    2.0       2.5       2.55
+   1.0    4    4.0       8.5       4.64
+
+largest pseudo-acceleration, velocity, displacement; damping 0.05
+  Sa: 1.039 at T 0.26 s
+  Sv: 0.821 at T 0.59 s
+  Sd: 0.218 at T 2.24 s

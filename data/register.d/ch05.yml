@@ -1,0 +1,171 @@
+# Chapter 5 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# All values are teaching values (tag c) unless a source is given; ledger ids
+# A-080..A-099 (CLAUDE.md "Parallel chapter writing").
+
+route:
+  title_fa: "انتخاب مسیر تولید (فصل ۵)"
+  road_speed_kmh:
+    {value: 60, unit: "km/h", tag: c, name_fa: "سرعت مؤثر حمل جاده‌ای", ledger: A-080}
+  wait_before_injection_min:
+    {value: 30, unit: min, tag: c, name_fa: "انتظار در مقصد پیش از نخستین تزریق", ledger: A-080}
+  process_to_dispatch_min:
+    {value: {F-18: 90, C-11: 40, N-13: 25, Ga-68: 60, Cu-64: 360, Zr-89: 480, I-124: 480},
+     unit: min, tag: c, name_fa: "زمان از پایان بمباران تا ارسال، برای هر هسته", ledger: A-081,
+     note: "F-18 = transfer 5 + synthesis 30 + QC 40 + dispatch 15 (A-009)"}
+  overfill_limits:
+    {value: [2.0, 3.0, 5.0], unit: "", tag: c, name_fa: "سقف‌های ضریب فعالیت مازاد برای شعاع تحویل", ledger: A-082}
+  air_hours:
+    {value: 2.0, unit: h, tag: b, name_fa: "زمان پرواز عملی", source: "IAEA HHS No. 11 (2010) sec. 7.1: a feasible flying time is generally 2 h or less"}
+  road_hours_max:
+    {value: 4.0, unit: h, tag: b, name_fa: "حد زمان حمل برای تأمین از دور", source: "IAEA HHS No. 11 (2010) sec. 7.1.1: PET/CT up to 4 h away from a cyclotron"}
+
+reliability:
+  title_fa: "دسترس‌پذیری منبع‌های تأمین (فصل ۵)"
+  daily_availability:
+    {value: {regional_supplier: 0.95, onsite_cyclotron: 0.97, second_regional_supplier: 0.93, generator: 0.995, research_reactor_week: 0.80},
+     unit: "probability per delivery day (reactor: per week)", tag: c, name_fa: "دسترس‌پذیری روزانه هر منبع", ledger: A-083}
+  common_cause_beta:
+    {value: 0.10, unit: "", tag: c, name_fa: "کسر خرابی با علت مشترک (مدل بتا)", ledger: A-083}
+  diverse_beta:
+    {value: 0.02, unit: "", tag: c, name_fa: "کسر علت مشترک میان دو منبع ناهم‌نوع (سیکلوترون و تأمین‌کننده؛ یا دو تأمین‌کننده با جاده، حمل و آب غنی‌شده جدا)", ledger: A-083,
+     note: "shared causes that remain: O-18 water supplier, regional grid"}
+  nea_orc_margin:
+    {value: 0.35, unit: "", tag: b, name_fa: "ظرفیت ذخیره برای توقف نسبت به تقاضا (OECD-NEA)", source: "NEA/SEN/HLGMR(2019)1 ch. 2; NEA/NDC/R(2023)1 ch. 2: demand +35 % ORC"}
+  nea_mo99_weekly_demand:
+    {value: 10000, unit: "6-day Ci per week (end-2022)", tag: b, name_fa: "تقاضای جهانی هفتگی Mo-99", source: "NEA/NDC/R(2023)1 ch. 2 p. 12"}
+
+mcda:
+  title_fa: "تحلیل تصمیم چندمعیاره (فصل ۵)"
+  options:
+    {value: ["A purchased FDG from two regional suppliers + generators", "B on-site cyclotron + regional backup + generators", "C reactor + cyclotron campus"],
+     unit: "", tag: c, name_fa: "سه گزینه تأمین، هر کدام در بهترین شکل خود", ledger: A-084,
+     note: "v4: option A defined at its best (two suppliers, closes U-044); v3 used one supplier"}
+  reliability_scale:
+    {value: {worst: "one regional supplier", best: 0}, unit: "patients without FDG per year", tag: c,
+     name_fa: "سطح‌های مرجع مقیاس فاصله‌ای معیار قابلیت اطمینان", ledger: A-084}
+  must_have:
+    {value: "every product of the provisional list (A-003) can be delivered", unit: "", tag: c,
+     name_fa: "شرط غربال پیش از امتیازدهی", ledger: A-084}
+  criteria:
+    {value: [reliability, cost_per_dose, product_breadth, lifecycle_burden, workforce, regulatory, strategic],
+     unit: "", tag: c, name_fa: "معیارها", ledger: A-084}
+  weights:
+    {value: [0.22, 0.20, 0.18, 0.12, 0.10, 0.10, 0.08], unit: "sum 1", tag: c, name_fa: "وزن‌های پایه", ledger: A-084}
+  scores_A:
+    {value: [null, null, 4, 9, 9, 9, 2], unit: "0-10; null = computed", tag: c, name_fa: "امتیازهای گزینه الف", ledger: A-084}
+  scores_B:
+    {value: [null, null, 6, 6, 6, 6, 5], unit: "0-10; null = computed", tag: c, name_fa: "امتیازهای گزینه ب", ledger: A-084}
+  scores_C:
+    {value: [null, null, 10, 2, 2, 2, 9], unit: "0-10; null = computed", tag: c, name_fa: "امتیازهای گزینه ج", ledger: A-084}
+
+costs:
+  title_fa: "غربال هزینه ترازشده (فصل ۵؛ واحد پولی حسابداری فرضی)"
+  discount_rate:
+    {value: 0.08, unit: "1/a", tag: c, name_fa: "نرخ تنزیل", ledger: A-085}
+  lifetime_a:
+    {value: {A: 15, B: 20, C: 40}, unit: a, tag: c, name_fa: "عمر اقتصادی", ledger: A-085}
+  capex_M:
+    {value: {A: 2.0, B: 14.0, C: 260.0}, unit: "million currency units", tag: c, name_fa: "هزینه سرمایه‌ای", ledger: A-085, note: "order of magnitude only"}
+  fixed_opex_M:
+    {value: {A: 0.6, B: 2.2, C: 16.0}, unit: "million per year", tag: c, name_fa: "هزینه ثابت سالانه", ledger: A-085}
+  fixed_split:
+    {value: {people: {A: 6, B: 18}, per_person_M: 0.07, service_share_of_capex: 0.05, other_M: {A: 0.08, B: 0.24}}, unit: "persons; million per year; share per year; million per year", tag: c, name_fa: "تفکیک نمایشی هزینه ثابت سالانه: آدم‌ها، سرویس و قطعه، برق و بیمه", ledger: A-085,
+     note: "illustrative split; people + service + other reproduce fixed_opex_M of A and B (checked in companion/ch05/cost_breakdown.py); the reactor is not split"}
+  variable_per_dose:
+    {value: {A: 320.0, B: 45.0, C: 45.0}, unit: "per FDG dose", tag: c, name_fa: "هزینه متغیر هر دوز (A: خرید)", ledger: A-085}
+  reactor_share_for_pet:
+    {value: 0.0, unit: "", tag: c, name_fa: "سهم هزینه رآکتور که به PET نسبت داده می‌شود", ledger: A-085,
+     note: "the reactor is justified by therapy products and multipurpose use, not by FDG (framing statement 2)"}
+  ga68_generator:
+    {value: {price: 90000, life_months: 12, doses_per_elution: 2, elutions_per_week: 4}, unit: "currency units; counts", tag: c, name_fa: "ژنراتور Ge-68/Ga-68 برای مقایسه (کنار گذاشته‌شده)", ledger: A-086,
+     note: "retired in v4: the Ga-68 cost lesson uses Chapter 4's model and prices (econ04, A-064); kept only for history"}
+  ga68_cyclotron_variable:
+    {value: 600.0, unit: "per Ga-68 dose (target material, chemistry, QC)", tag: c, name_fa: "هزینه متغیر Ga-68 سیکلوترونی", ledger: A-086}
+
+  therapy_share:
+    {value: 0.25, unit: "", tag: c, name_fa: "کسر بیماران تصویربرداری PSMA و گیرنده سوماتوستاتین که درمان می‌گیرند", ledger: A-088}
+  doses_per_course:
+    {value: 4, unit: "", tag: c, name_fa: "تعداد دوز در هر دوره درمان", ledger: A-088}
+
+receptor:
+  title_fa: "مثال جرم لیگاند و فعالیت ویژه (فصل ۵)"
+  therapy_activity_GBq:
+    {value: 7.4, unit: GBq, tag: c, name_fa: "فعالیت یک دوز درمانی Lu-177 (مثال)", ledger: A-087}
+  ligand_mass_ug:
+    {value: 100, unit: ug, tag: c, name_fa: "جرم لیگاند در یک دوز (مثال)", ledger: A-087}
+  ligand_molar_mass:
+    {value: 1000, unit: "g/mol", tag: c, name_fa: "جرم مولی لیگاند (مثال گرد)", ledger: A-087}
+  ca_lu177_atom_fraction:
+    {value: 0.20, unit: "", tag: c, name_fa: "کسر اتم‌های Lu-177 در لوتسیم با حامل (مثال)", ledger: A-087, note: "Ch 25 computes it from irradiation"}
+  lu_irradiation_d:
+    {value: 1.0, unit: d, tag: c, name_fa: "مدت تابش لوتسیم طبیعی در تخمین مرتبه بزرگی کسر اتمی", ledger: A-087}
+  kd_nM:
+    {value: 1.0, unit: nM, tag: c, name_fa: "ثابت تفکیک لیگاند و گیرنده (فقط برای نمایش روش)", ledger: A-099,
+     note: "illustrative; not a property of any named agent"}
+  distribution_volume_L:
+    {value: 15.0, unit: L, tag: c, name_fa: "حجم توزیع ساده‌شده لیگاند آزاد (یک محفظه)", ledger: A-099}
+  receptor_conc_nM:
+    {value: 0.01, unit: nM, tag: c, name_fa: "غلظت نمایشی گیرنده‌ها در همان حجم (فقط برای وارسی فرض لیگاند آزاد)", ledger: A-099}
+  occupancy_max:
+    {value: 0.10, unit: "", tag: c, name_fa: "سقف آموزشی کسر گیرنده‌های اشغال‌شده برای حفظ اصل ردیاب", ledger: A-099,
+     note: "teaching threshold, not a regulatory or clinical limit"}
+
+supply_market:
+  title_fa: "بازار جهانی Mo-99 و شبکه منطقه‌ای (فصل ۵)"
+  mo99_reactor_capacity:
+    {value: {BR2: 8600, SAFARI-1: 6200, LVR-15: 3200, MARIA: 3000, HFR: 3000, OPAL: 2200},
+     unit: "6-day Ci per week", tag: b, name_fa: "ظرفیت هفتگی رآکتورهای اصلی تولید Mo-99",
+     source: "NEA No. 7743 (2025) sec. 2 Table 2; about 95 % of global supply comes from these reactors"}
+  region_area_km2:
+    {value: 120000, unit: km2, tag: c, name_fa: "مساحت منطقه برای مثال شبکه هاب", ledger: A-090}
+  hub_packing_factor:
+    {value: 1.3, unit: "", tag: c, name_fa: "ضریب پوشش ناقص دایره‌ها در شبکه هاب", ledger: A-090}
+  supplier_week_availability:
+    {value: 0.97, unit: "per week", tag: c, name_fa: "دسترس‌پذیری هفتگی تأمین‌کننده Lu-177", ledger: A-091}
+  supply_risks:
+    {value: {"C-11/N-13 no backup": [3, 3], "regional FDG supplier CCF": [2, 4], "Ge-68 generator delivery": [2, 2], "road closure to hospital C": [3, 2], "Lu-177 supplier outage": [2, 4], "cyclotron target failure": [3, 3]},
+     unit: "likelihood 1-5, consequence 1-5", tag: c, name_fa: "ریسک‌های تأمین (احتمال، پیامد)", ledger: A-092}
+  delivery_records:
+    {value: [500, 21], unit: "deliveries, late or missed (synthetic)", tag: c, name_fa: "سوابق ساختگی تحویل یک تأمین‌کننده", ledger: A-097}
+  air_ground_legs_min:
+    {value: 120, unit: min, tag: c, name_fa: "زمان زمینی دو سر پرواز (تحویل، فرودگاه، توزیع)", ledger: A-098}
+
+ahp:
+  title_fa: "مقایسه زوجی معیارها (فصل ۵)"
+  pairwise_upper:
+    {value: [[1, 1, 2, 2, 3, 2, 3], [1, 1, 1, 2, 2, 2, 3], [0.5, 1, 1, 2, 2, 2, 2], [0.5, 0.5, 0.5, 1, 1, 1, 2], [0.333, 0.5, 0.5, 1, 1, 1, 1], [0.5, 0.5, 0.5, 1, 1, 1, 1], [0.333, 0.333, 0.5, 0.5, 1, 1, 1]],
+     unit: "Saaty 1-9 scale, row criterion over column criterion", tag: c, name_fa: "ماتریس مقایسه زوجی هفت معیار", ledger: A-089}
+  random_index_7:
+    {value: 1.32, unit: "", tag: b, name_fa: "شاخص تصادفی سازگاری برای ۷ معیار", source: "Saaty, The Analytic Hierarchy Process, McGraw-Hill (1980)"}
+  random_index_3:
+    {value: 0.58, unit: "", tag: b, name_fa: "شاخص تصادفی سازگاری برای ۳ معیار", source: "Saaty, The Analytic Hierarchy Process, McGraw-Hill (1980)"}
+
+ram:
+  title_fa: "خرابی و تعمیر سیکلوترون (فصل ۵)"
+  cyclotron_mtbf_d:
+    {value: 40, unit: d, tag: c, name_fa: "میانگین زمان کار میان دو خرابی زنجیره FDG در محل (سیکلوترون، هدف، سنتز، کنترل کیفیت)", ledger: A-093,
+     note: "v4: whole on-site chain; with the central MTTR it gives 0.971, the 0.97 of reliability.daily_availability.onsite_cyclotron"}
+  cyclotron_mttr_d:
+    {value: [0.5, 1.2, 3.0], unit: "d (low, central, high)", tag: c, name_fa: "میانگین زمان تعمیر سیکلوترون", ledger: A-093}
+
+mcda_uncertainty:
+  title_fa: "عدم قطعیت امتیازها (فصل ۵)"
+  judged_score_halfwidth:
+    {value: 1.0, unit: "score points (uniform +/-)", tag: c, name_fa: "نیم‌پهنای عدم قطعیت امتیازهای داوری", ledger: A-094}
+  dirichlet_concentration:
+    {value: 50, unit: "", tag: c, name_fa: "تمرکز توزیع دیریکله وزن‌ها", ledger: A-094}
+
+imaging_agents:
+  title_fa: "عوامل تصویربرداری گیرنده‌محور برای مقایسه (فصل ۵)"
+  ga68_psma_activity_MBq:
+    {value: 185, unit: MBq, tag: c, name_fa: "فعالیت برنامه‌ریزی یک دوز تصویربرداری 68Ga (آموزشی؛ بدون نام دارو)", ledger: A-095,
+     note: "planning value only (Ch 2 planning activity, A-023); no product label is quoted (scope)"}
+  cu64_dotatate_activity_MBq:
+    {value: 148, unit: MBq, tag: c, name_fa: "فعالیت برنامه‌ریزی یک دوز تصویربرداری 64Cu (آموزشی؛ بدون نام دارو)", ledger: A-095,
+     note: "v4: planning value only; no product label is quoted (scope)"}
+  imaging_ligand_mass_ug:
+    {value: 20, unit: ug, tag: c, name_fa: "جرم لیگاند یک دوز تصویربرداری (مثال)", ledger: A-095}
+  backup_lead_time_min:
+    {value: 180, unit: min, tag: c, name_fa: "زمان آماده‌سازی و حمل سری ساخت پشتیبان منطقه‌ای", ledger: A-096}
+  backup_transport_min:
+    {value: 120, unit: min, tag: c, name_fa: "زمان حمل سری ساخت پشتیبان تا پردیس", ledger: A-096}

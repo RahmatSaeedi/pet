@@ -1,0 +1,17 @@
+WE 31-3: neutron radiograph of water in aluminium
+L/D with U_g = b ................. 500.0
+image-plane flux (n/cm2/s) ....... 1.5000e+07
+exposure time for 1e7 n/cm2 (s) .. 0.6667
+total blur sqrt(U_g^2 + b^2) (mm) .. 0.1414
+incident neutrons per pixel ...... 1000.0
+counts behind Al only ............ 732.8
+counts behind Al with water layer .. 374.1
+contrast of the water layer (base: Al only) .. 0.4895
+SNR .............................. 10.78
+
+case             flux  U_g mm  blur mm  t_exp s
+----------  ---------  ------  -------  -------
+L/D = 200   9.375e+07   0.250    0.269   0.1067
+L/D = 500   1.500e+07   0.100    0.141   0.6667
+L/D = 1000  3.750e+06   0.050    0.112   2.6667
+the flux falls 4x for each doubling of L/D

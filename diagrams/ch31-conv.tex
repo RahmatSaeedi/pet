@@ -1,0 +1,17 @@
+% Chapter 31: error of three flux conventions for three nuclides, in-core and flux trap. Data: chapters/31/_31-gen-conv.qmd.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, width=100mm, height=66mm, bar width=2.6mm, xmin=-58, xmax=6,
+      ytick={0,1,2}, yticklabels={طلا, کبالت, لوتسیم ۱۷۶}, enlarge y limits=0.28, y dir=reverse,
+      xmajorgrids=true, ymajorgrids=false, xlabel={خطای آهنگ گیراندازی درون قلب (درصد)},
+      nodes near coords, nodes near coords style={font=\scriptsize, text=cInkB, anchor=east},
+      every node near coord/.append style={/pgf/number format/fixed, /pgf/number format/precision=1},
+      axis y line*=right, yticklabel pos=right, reverse legend=false]
+    \addplot[draw=c2, fill=c2!45] coordinates {(-2.3,0)(-5.4,1)(-51.6,2)};
+    \addplot[draw=c4, fill=c4!35] coordinates {(-2.2,0)(-5.4,1)(-14.3,2)};
+    \addplot[draw=c1, fill=c1!45] coordinates {(-0.2,0)(-0.1,1)(-5.1,2)};
+    \legend{هوگدال, هوگدال گسترش‌یافته, وستکات}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

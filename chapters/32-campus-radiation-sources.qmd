@@ -1,0 +1,98 @@
+# چشمه‌های پرتو در پردیس {#sec-ch32}
+
+<!--
+  Chapter 32 (v5, readability rewrite). Plan and log:
+  outline/plans/ch32-rewrite.md. Companion: companion/ch32/.
+  Ids of this chapter (ledger only, never in reader text): A-620...A-639,
+  U-310...U-319, D-320...D-329.
+-->
+
+{{< include /chapters/32/_32-a-goals.qmd >}}
+
+## نظریه {#sec-ch32-theory}
+
+{{< include /chapters/32/_32-b-map.qmd >}}
+
+### یک مقیاس برای همه چشمه‌ها {#sec-ch32-c}
+
+{{< include /chapters/32/_32-c-yardstick.qmd >}}
+
+{{< include /chapters/32/_32-c2-lines.qmd >}}
+
+### قلب، آب و هوای کنار آن {#sec-ch32-d}
+
+{{< include /chapters/32/_32-d-core.qmd >}}
+
+{{< include /chapters/32/_32-e-n16.qmd >}}
+
+{{< include /chapters/32/_32-e2-pipe.qmd >}}
+
+{{< include /chapters/32/_32-f-ar41.qmd >}}
+
+{{< include /chapters/32/_32-f2-bound.qmd >}}
+
+{{< include /chapters/32/_32-f3-hall.qmd >}}
+
+### ماده‌ای که در شار مانده است {#sec-ch32-g}
+
+{{< include /chapters/32/_32-g-struct.qmd >}}
+
+{{< include /chapters/32/_32-h-targets.qmd >}}
+
+{{< include /chapters/32/_32-h2-timeline.qmd >}}
+
+### سوخت مصرف‌شده {#sec-ch32-i}
+
+{{< include /chapters/32/_32-i-spent.qmd >}}
+
+{{< include /chapters/32/_32-g2-carriers.qmd >}}
+
+{{< include /chapters/32/_32-g3-chain.qmd >}}
+
+{{< include /chapters/32/_32-g4-photoneutron.qmd >}}
+
+### سیکلوترون {#sec-ch32-j}
+
+{{< include /chapters/32/_32-j-cyc.qmd >}}
+
+### سلول داغ {#sec-ch32-k}
+
+{{< include /chapters/32/_32-k-hotcell.qmd >}}
+
+### بیمار {#sec-ch32-l}
+
+{{< include /chapters/32/_32-l-patient.qmd >}}
+
+### همه چشمه‌ها روی یک نمودار {#sec-ch32-m}
+
+{{< include /chapters/32/_32-m0-chart.qmd >}}
+
+{{< include /chapters/32/_32-j2-sens.qmd >}}
+
+{{< include /chapters/32/_32-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch32-examples}
+
+{{< include /chapters/32/_32-m-we1.qmd >}}
+
+{{< include /chapters/32/_32-n-we4.qmd >}}
+
+{{< include /chapters/32/_32-o-we6.qmd >}}
+
+{{< include /chapters/32/_32-o2-we8.qmd >}}
+
+{{< include /chapters/32/_32-u-homayoun.qmd >}}
+
+{{< include /chapters/32/_32-w-pitfalls.qmd >}}
+
+{{< include /chapters/32/_32-w2-summary.qmd >}}
+
+{{< include /chapters/32/_32-x-exercises.qmd >}}
+
+{{< include /chapters/32/_32-v1-data.qmd >}}
+
+{{< include /chapters/32/_32-v-tools.qmd >}}
+
+{{< include /chapters/32/_32-y-references.qmd >}}
+
+{{< include /chapters/32/_32-z-scope.qmd >}}

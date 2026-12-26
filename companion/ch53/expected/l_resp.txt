@@ -1,0 +1,29 @@
+response chain (register A-1044, tag c): each part, seconds
+sensor ........................... 0.300 s
+trip unit ........................ 0.050 s
+logic cycle ...................... 0.100 s
+actuator ......................... 0.250 s
+sum (worst-case stacking) ........ 0.700 s
+root-sum-square .................. 0.406 s
+RSS / sum ........................ 0.5803
+tolerance of each part +-10 percent (assumed): combine by RSS
+RSS of the tolerances ............ 0.0406 s
+nominal sum + RSS of tolerances .. 0.7406 s
+nominal sum + linear sum of tolerances .. 0.7700 s
+
+ramp rate (A-1043) ............... 0.50 a.u./s
+dynamic allowance r x D, sum ..... 0.3500 a.u.
+dynamic allowance r x D, RSS ..... 0.2031 a.u.
+
+a sampled logic adds between 0 and one cycle to the delay
+worst-case sampling delay ........ 0.100 s
+mean sampling delay Tc/2 ......... 0.050 s
+
+Chapter 37 (tag m, read by name): peak power against shutdown delay
+delay 12.5 ms, peak .............. 74.28 MW
+delay 25 ms, peak ................ 148.50 MW
+delay 100 ms, peak ............... 305.95 MW
+peak ratio for a doubled delay ... 1.9992
+peak ratio for a quadrupled delay .. 2.0603
+log-log slope 12.5 -> 25 ms ...... 0.9994
+log-log slope 25 -> 100 ms ....... 0.5214

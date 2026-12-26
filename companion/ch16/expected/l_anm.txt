@@ -1,0 +1,26 @@
+One-group bare slab (Chapter 11 constants), symmetric half
+D, Sigma_a, nuSigma_f ............ 1.2690 cm, 0.025345, 0.037028 1/cm
+slab thickness a, half ........... 50.0, 25.0 cm
+exact B = pi/a ................... 0.062832 1/cm
+exact leakage D B^2 .............. 5.009948e-03 1/cm
+exact k .......................... 1.219848
+
+One node of width a/2 at the exact k: theta = B h/2 = pi/4
+theta ............................ 0.785398
+g_a = B theta / sin^2 theta ...... 0.098696 1/cm
+g_b = B cot theta ................ 0.062832 1/cm
+D g_a / h (node leakage per flux) .. 5.009948e-03 1/cm
+nodal k, 1 node .................. 1.219848
+nodal k, 2 nodes ................. 1.219848
+
+FD cells     h cm      k FD  dk/k 1e-5
+--------  -------  --------  ---------
+1         25.0000  1.259217    +3227.4
+2         12.5000  1.230072     +838.1
+4          6.2500  1.222427     +211.5
+8          3.1250  1.220494      +53.0
+16         1.5625  1.220010      +13.3
+32         0.7812  1.219888       +3.3
+FD 1 cell leakage 2D/h^2 ......... 4.060910e-03 1/cm
+  relative to the exact leakage .. 0.8106
+  (sin theta/theta)^2, mean-value chord .. 0.8106

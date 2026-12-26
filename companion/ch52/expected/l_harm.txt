@@ -1,0 +1,26 @@
+fundamental amplitude, 4 sqrt3 / (2 pi) .. 1.10259 pu of I_dc
+analytic 2 sqrt 3 / pi ........... 1.10266
+
+h   numeric / fund      1/h  12-pulse / fund
+--  --------------  -------  ---------------
+1          1.00000  1.00000          1.00000
+5          0.20007  0.20000          0.00006
+7          0.14281  0.14286          0.00006
+11         0.09098  0.09091          0.09091
+13         0.07687  0.07692          0.07692
+17         0.05889  0.05882          0.00006
+19         0.05257  0.05263          0.00006
+23         0.04354  0.04348          0.04348
+25         0.03994  0.04000          0.04000
+THD six-pulse (to h = 49) ........ 30.02 %
+THD twelve-pulse (to h = 49) ..... 14.17 %
+limit sqrt(sum 1/h^2), h = 6k+-1 .. 0.3108 (infinite series)
+
+rectifier active power ........... 27.0 kW
+fundamental line current ......... 41.0 A
+source reactance at the bus ...... 6.542 mohm
+V_5 / V_phase .................... 0.116 %
+V_7 / V_phase .................... 0.116 %
+V_11 / V_phase ................... 0.116 %
+V_13 / V_phase ................... 0.116 %
+THD of voltage (RMS sum, h <= 49) .. 0.465 %

@@ -1,0 +1,31 @@
+Lesson c2: conductivity as a sum over ions (Kohlrausch)
+--- 25 C
+  lambda S cm2/eq: H 349.6  OH 197.9  Na 49.9  Cl 76.3  HCO3 44.3  SO4 80.4
+  pure water ..................... 0.0551 uS/cm
+  K_H, Ka1 ....................... 3.4028e-02 mol/(L atm), 4.4477e-07 mol/L
+  dissolved CO2 .................. 1.429e-05 mol/L
+  [H+], [HCO3-], [OH-] ........... 2.523e-06, 2.519e-06, 4.02e-09 mol/L
+  share of CO2 that ionised ...... 0.176
+  pH ............................. 5.598
+  conductivity ................... 0.9946 uS/cm
+    of which H+ .................. 0.8822 uS/cm
+    of which HCO3- ............... 0.1116 uS/cm
+  with 0.5 ueq/L of NaCl ......... 1.0578 uS/cm
+--- 38 C
+  lambda S cm2/eq: H 390.3  OH 232.1  Na 64.3  Cl 93.0  HCO3 57.9  SO4 99.6
+  pure water ..................... 0.0996 uS/cm
+  K_H, Ka1 ....................... 2.4762e-02 mol/(L atm), 4.9900e-07 mol/L
+  dissolved CO2 .................. 1.040e-05 mol/L
+  [H+], [HCO3-], [OH-] ........... 2.284e-06, 2.272e-06, 1.12e-08 mol/L
+  share of CO2 that ionised ...... 0.219
+  pH ............................. 5.641
+  conductivity ................... 1.0256 uS/cm
+    of which H+ .................. 0.8913 uS/cm
+    of which HCO3- ............... 0.1317 uS/cm
+  with 0.5 ueq/L of NaCl ......... 1.1043 uS/cm
+chloride of 0.5 ueq/L ............ 17.73 ug/L
+pool water read at 38 C, referred to 25 C (2 %/K) .. 0.8140 uS/cm
+
+how much of one salt or acid gives 1 uS/cm more, 25 C, in ueq/L and ug/L
+  NaCl:   7.92 ueq/L    462.7 ug/L
+  HCl:   2.35 ueq/L     85.6 ug/L

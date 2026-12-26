@@ -1,0 +1,29 @@
+Element depletion model vs ANL LEU EOL balance (Table 12)
+EOL map classes (B %/count/weight):
+  10/8/1.000, 30/6/1.000, 50/7/1.000, 30/4/0.739
+Share of fissions
+nuclide    model      ANL
+-------  -------  -------
+U-235    0.94730  0.92871
+U-238    0.00671  0.00606
+Pu-239   0.04361  0.06027
+Pu-241   0.00238  0.00478
+Pu-239/U-235 fissions, model ..... 0.0460
+Pu-239/U-235 fissions, ANL ....... 0.0649
+Absorptions relative to U-235 absorption
+nuclide    model      ANL
+-------  -------  -------
+U-238    0.12722  0.12004
+Pu-239   0.05375  0.08118
+U-236    0.00836  0.00695
+Pu-240   0.00786  0.01170
+Pu-241   0.00283  0.00574
+alpha of U-235, model (BOL shape) .. 0.2005
+alpha of U-235, ANL EOL .......... 0.1988
+
+Sensitivity: Pu-239 and Pu-241 thermal-group sigma x factor
+factor  Pu9/U5 fis  Pu9/U5 abs  Pu-241 fis
+------  ----------  ----------  ----------
+1.0         0.0460      0.0537     0.00238
+1.5         0.0576      0.0670     0.00384
+2.0         0.0659      0.0766     0.00518

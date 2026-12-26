@@ -1,0 +1,14 @@
+Two costs of one manipulation
+kerma rate at 0.30 m ............. 14946 uGy/h
+one step of 45 s, bare ........... 186.8 uGy
+uncollided through 10 mm Pb ...... 0.1692
+one step, pot, uncollided only ... 31.6 uGy
+way             steps  mGy per batch  per 1000
+--------------  -----  -------------  --------
+bare, 14 steps     14          2.615     27.64
+pot, 14 steps      14          0.443     27.64
+half the area      14          2.615     13.91
+bare, 3 steps       3          0.560      5.99
+pot, 3 steps        3          0.095      5.99
+pot, 18 steps      18          0.569     35.39
+0.6 m instead of 0.3 m, one step .. 46.7 uGy

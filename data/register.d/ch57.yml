@@ -1,0 +1,78 @@
+# Chapter 57 overlay of the Homayoun register (adds keys only). Group cell57 (tag c throughout):
+# TEACHING values of Chapter 57 (hot cells and isotope-processing facilities).
+# Ledger ids A-1120 ... A-1139 (primary block A-1120 ... A-1139; overflow A-1600 and A-1601 used).
+#
+# PROVENANCE, stated once and plainly: NO value below was read from a document. Every number is an
+# invented classroom value or a recalled order of magnitude, hence tag c. The decay data, the
+# air-kerma constants, the attenuation coefficients and the line list are NOT here: they are read by
+# name from Chapters 32 and 33 (and the decontamination factors from Chapter 44, the cell pressure
+# and filter keys from Chapter 51). ISO 10648-2 is NAMED (designation and edition from the source
+# register) but its class limits were never read, so the leak-class bands below are the book's own
+# decade bands and are not the standard's.
+# Nothing below is a design value, an operating limit, a setpoint or an adequacy claim.
+#
+# Open items of this chapter (U-560 ... U-569, the whole block; no overflow id used):
+#   U-560  ISO 10648-2 class limits were not read: the four leak bands are teaching decade bands
+#   U-561  no hot-cell vendor datum, window datasheet, manipulator rating or transfer-port drawing
+#          was read: every facility dimension, mass and rating is invented
+#   U-562  glass darkening kinetics (the exponential law and its coefficient) is a teaching model,
+#          not a datasheet; stabilised glasses are named in words only
+#   U-563  CLOSED 2026-12-24: buildup behind lead for every line computed (companion/ch57/wall_mc.py); the wall
+#          with scattered photons is published beside the narrow-beam one (I-131 34.6 against 28.2 mm)
+#   U-564  Chapter 33's lead table starts at 0.10 MeV: lines below it are dropped, not interpolated
+#   U-565  Chapter 56's keys (compressed air, gases) were read while that chapter was in its fix round
+#   U-566  Chapter 32's weekly batch activity is used as ONE simultaneous source, a deliberately large scale
+#   U-567  failure and repair data (MTBF, repair time, glove failure rate) are invented
+#   U-568  Chapter 51 owns the power-law leak and the cell pressure: this chapter reads them
+#   U-569  RETIRED 2026-12-04: it claimed the book holds no airborne fraction, and Chapter 51 publishes one
+#          (vent51.hotcell.airborne_fraction, A-1009, 1e-3); this chapter now reads it by name. The sweep
+#          that missed it searched for four pieces of EQUIPMENT, not for the QUANTITIES assumed (D-944).
+#          That fraction is invented in Chapter 51 too (its U-502): no measured value is read anywhere.
+
+cell57:
+  title_fa:
+    "مقدارهای آموزشی فصل ۵۷ (سلول‌های داغ)"
+  reference:
+    {value: {d_op_m: 0.8, P_target_uGy_h: 10.0, E_cut_MeV: 0.10}, unit: "m, uGy/h, MeV", tag: c, name_fa: "فاصله چشمه تا اپراتور، هدف آهنگ کرما در جای اپراتور (مقدار آموزشی، نه حد) و انرژی بریدن خط‌های فوتون زیر دامنه جدول سرب", ledger: A-1120, note: "the target is a classroom value used to turn a transmission into a thickness; it is not a limit and not a dose constraint; 0.10 MeV is the lowest energy of Chapter 33's lead table"}
+  puzzle:
+    {value: {source_to_inner_face_m: 0.40, wall_mm: 35.0, hole_radius_mm: 30.0, hole_offset_m: 0.35, front_out_m: 0.80, desk_out_m: 1.80, desk_lateral_m: 1.50, body_half_width_m: 0.20, seed: 57, n_random: 4000}, unit: "m, mm, 1", tag: c, name_fa: "معمای فصل: فاصله چشمه تا روی درونی دیوار، ضخامت سرب، شعاع سوراخ و فاصله محور آن از چشمه، جای دو نفر نسبت به چشمه (رو به بیرون و به پهلو؛ نفر اول روبه‌روی محور سوراخ) و نیم‌پهنای بدن", ledger: A-1601, note: "invented geometry of the opening puzzle; no drawing of any cell"}
+  kinds:
+    {value: {iso_max_Pb_mm: 3.0, mini_max_Pb_mm: 30.0, activities_GBq: [0.1, 1.0, 10.0, 100.0, 1000.0]}, unit: "mm, GBq", tag: c, name_fa: "دو آستانه جانشین ضخامت سرب برای جداکردن جداساز، مینی‌سلول و سلول سنگین، و فعالیت‌های مقایسه", ledger: A-1121, note: "invented thresholds: they only organise the comparison, no catalogue was read"}
+  line:
+    {value: {station_names: [receive, process, dispense, qc], station_min: [8.0, 12.0, 6.0, 10.0], transfer_min: [1.5, 2.0, 1.5], extra_transfer_min: 12.0}, unit: "min", tag: c, name_fa: "خط آموزشی چهار ایستگاهی: زمان هر ایستگاه، زمان انتقال بین ایستگاه‌ها و زمان انتقال اضافه اگر ایستگاه‌ها دور باشند", ledger: A-1122, note: "invented; stations are abstract boxes, no process step or parameter is implied"}
+  box:
+    {value: {inner_W_m: 1.0, inner_D_m: 0.8, inner_H_m: 0.9, liner_mm: 3.0, slab_scale_kN_m2: 20.0}, unit: "m, mm, kN/m2", tag: c, name_fa: "ابعاد داخلی یک سلول آموزشی، ضخامت پوشش فولادی و یک مقیاس فرضی بار کف برای مقایسه نسبت‌ها", ledger: A-1123, note: "invented; slab_scale is only a ratio denominator, never a capacity of any slab"}
+  penetration:
+    {value: {bore_radius_mm: 30.0, wall_mm: 100.0, tilt_deg: [0.0, 20.0, 30.0, 35.0, 40.0, 45.0, 60.0]}, unit: "mm, deg", tag: c, name_fa: "شعاع سوراخ لوله دست‌افزار، ضخامت دیوار در محل لوله و زاویه‌های پرتو با محور سوراخ برای محاسبه هندسی خط دید", ledger: A-1124, note: "invented geometry for a straight-line argument only"}
+  window:
+    {value: {aperture_W_m: 0.6, aperture_H_m: 0.4, eye_distance_m: 0.5, frame_mass_share: 0.25, n_panes: 3, taper_deg: 8.0}, unit: "m, -", tag: c, name_fa: "پنجره آموزشی: پهنا و بلندی پنجره، فاصله چشم، سهم جرم قاب و شمار شیشه‌های روی هم", ledger: A-1125, note: "invented; no datasheet read"}
+  browning:
+    {value: {kappa_per_Gy: 0.002, dose_distance_m: 0.4, hours_per_week: 6.0, weeks_per_year: 50.0}, unit: "1/Gy, m, h, 1", tag: c, name_fa: "ضریب تیره‌شدن شیشه (مدل نمایی)، فاصله سطح داخلی از چشمه، ساعت کار در هفته و هفته در سال", ledger: A-1126, note: "teaching law T = exp(-kappa D); kappa is invented (U-562); the dose to glass is read as the air kerma at the inner face"}
+  manipulator:
+    {value: {reach_m: 0.9, wall_mm: 100.0, tube_height_m: 1.3, payload_kg: 5.0, payload_at_reach_m: 0.6, boot_life_months: 12.0}, unit: "m, mm, kg, months", tag: c, name_fa: "دست‌افزار مفروض: طول، ضخامت دیوار در محل لوله، بلندی لوله، بار در فاصله مرجع و عمر آستین", ledger: A-1127, note: "invented; the payload at reach is a number of the classroom arm, not a rating"}
+  gloves:
+    {value: {n_gloves: 4, failure_per_glove_per_month: 0.02, hole_mm2: 1.0, replace_months: [1.0, 3.0, 6.0, 12.0, 24.0], weibull_shape: 3.0, isolator_dp_Pa: 50.0}, unit: "1, 1/month, mm2, months, 1", tag: c, name_fa: "دستکش‌های یک جداساز: شمار، نرخ خرابی هر دستکش در ماه، مساحت سوراخ، دوره‌های تعویض و نمای توزیع وایبول برای حالت فرسایشی", ledger: A-1128, note: "invented failure rate (U-567); holes arise as a Poisson process"}
+  cellair:
+    {value: {V_m3: 0.72, test_dp_Pa: 100.0, leak_pct_per_h_at_test: 0.4, alt_test_dp_Pa: 50.0}, unit: "m3, Pa, %/h, Pa", tag: c, name_fa: "حجم هوای سلول، فشار آزمون نشتی، نشتی اندازه‌گیری‌شده فرضی، فشار آزمون دوم", ledger: A-1129, note: "the exponent of the power law and the air change of the cell are NOT here: Chapter 51 owns them (vent51.hall.leak_exponent, hot.cell_changes_per_s) and this chapter reads them; the leak figure is invented; the temperature drift and the discharge coefficient of the method are the group pd_method (A-1600)"}
+  pd_method:
+    {value: {dT_K: 0.1, Cd: 0.6}, unit: "K, 1", tag: c, name_fa: "ثابت‌های روش آزمون افت فشار یک محفظه: رانش دمای هوا در زمان آزمون و ضریب تخلیه روزنه تیزلبه", ledger: A-1600, note: "METHOD constants, owned by Chapter 57 (also read by Chapter 58's isolator test at its own pressure and volume); both invented: the drift is a classroom value, the discharge coefficient a sharp-edged-orifice textbook figure recalled, not read"}
+  services:
+    {value: {electric_W: 350.0, rho_air: 1.2, cp_air_J_kgK: 1005.0, dT_allow_K: 5.0, penetrations: 6, leak_per_penetration_pct_per_h: 0.01, cell_actuators: 8, actuator_cycles_per_h: 20.0}, unit: "W, kg/m3, J/(kg K), K, 1", tag: c, name_fa: "گرمای تجهیزات درون سلول، چگالی و گرمای ویژه هوا، افزایش دمای مثال و شمار گذرگاه‌ها", ledger: A-1130, note: "air properties recalled (tag c); the allowed rise is a classroom comparator, not a limit"}
+  filter:
+    {value: {years: 5.0, weeks_per_year: 50.0, housing_distance_m: 1.0}, unit: "a, 1, m", tag: c, name_fa: "سال‌های کار بستر، هفته در سال و فاصله جعبه فیلتر تا نقطه ایستادن (کسر هوابرد شدن را فصل ۵۱ دارد، ثبت A-1009)", ledger: A-1131, note: "the airborne fraction is NOT here: Chapter 51 owns it (vent51.hotcell.airborne_fraction = 1e-3, A-1009, tag c, invented there too, U-502); the bed's decontamination factor is Chapter 51's key. This chapter first assumed 1e-4 (a recalled order of magnitude, U-569) and retired that value on finding A-1009: the earlier value survives only as the 1e-4 row of the lesson's sweep"}
+  transfer_port:
+    {value: {door_diameter_mm: 190.0, smear_share: 0.0001, surface_Bq_cm2: 1000.0, transfers_per_day: 12.0, open_port_area_cm2: 120.0, open_time_s: 10.0, gap_volume_mL: 60.0, air_conc_Bq_m3: 1.0e+6, v_exchange_m_s: 0.05, days_per_year: 250.0}, unit: "mm, 1, Bq/cm2, 1/d, cm2, s, mL, Bq/m3, m/s", tag: c, name_fa: "درگاه انتقال دودرِ: قطر در، سهم لکه روی سطح بیرونی هنگام جدایی، آلودگی سطح درون سلول، شمار انتقال در روز، مساحت و زمان دریچه ساده، حجم شکاف و غلظت هوای سلول", ledger: A-1132, note: "invented; the smear share and the surface level are teaching numbers (U-561)"}
+  hatch:
+    {value: {vial_GBq: 7.4, container_Pb_mm: [0.0, 10.0, 20.0, 30.0], hand_distance_m: 0.3, carry_time_s: 20.0, transfers_per_week: 5.0}, unit: "GBq, mm, m, s, 1/week", tag: c, name_fa: "یک ظرف دارو، ضخامت‌های سرب ظرف حمل، فاصله دست، زمان حمل و شمار انتقال هفتگی", ledger: A-1133, note: "invented; the vial activity is a classroom scale, not a dose of any patient"}
+  decon:
+    {value: {surface_Bq_cm2: 10000.0, area_m2: 0.7, distance_m: 1.0}, unit: "Bq/cm2, m2, m", tag: c, name_fa: "آلودگی سطح باقی‌مانده پیش از پاک‌سازی، مساحت آلوده و فاصله کارگر برای مقدار نقطه‌ای", ledger: A-1134, note: "invented; the point-source stand-in for a small area is checked against distance in the lesson"}
+  access:
+    {value: {entry_target_uGy_h: 5.0, stay_h: 2.0, residual_GBq: 2.0, distance_m: 0.6}, unit: "uGy/h, h, GBq, m", tag: c, name_fa: "آهنگ کرمای مثال برای ورود، مدت ماندن، فعالیت باقی‌مانده درون سلول و فاصله کارگر", ledger: A-1135, note: "classroom comparator for turning decay into a waiting time; not an entry limit"}
+  reliability:
+    {value: {names: [manipulator, door_port, ventilation, glove_set], mtbf_h: [3000.0, 6000.0, 8000.0, 2000.0], mttr_h: [36.0, 24.0, 12.0, 4.0], spare_cells: 1, needs_entry: [0.3, 0.5, 0.1, 0.0]}, unit: "h, 1", tag: c, name_fa: "چهار قطعه یک سلول با میانگین زمان میان خرابی و زمان تعمیر (فرضی) و شمار سلول یدک", ledger: A-1136, note: "invented (U-567); exponential failure and repair assumed"}
+  capacity:
+    {value: {products: [F-18, Lu-177, I-131, Cu-64], batches_per_week: [5.0, 1.0, 1.0, 1.0], occupancy_h: [3.0, 6.0, 8.0, 5.0], turnaround_h: [0.5, 1.5, 1.5, 1.0], week_hours: 40.0, util_max: 0.8}, unit: "1/week, h", tag: c, name_fa: "چهار محصول مثال: شمار دسته در هفته، زمان اشغال سلول هر دسته، زمان بازگردانی بین دسته‌ها و ساعت کاری هفته", ledger: A-1137, note: "product names follow Chapter 32's product list, not its schedule; every duration is invented"}
+  queue:
+    {value: {cells: [1, 2, 3, 4], cv_service: 1.0}, unit: "1", tag: c, name_fa: "شمار سلول برای مقایسه صف و ضریب تغییر زمان سرویس (۱ یعنی نمایی)", ledger: A-1138, note: "Erlang-C needs exponential service: cv 1.0 is the model, not a measurement"}
+  classes:
+    {value: {band_names: [A, B, C, D], upper_pct_per_h: [0.05, 0.5, 5.0, 50.0]}, unit: "%/h", tag: c, name_fa: "چهار نوار آموزشی نشتی بر حسب درصد حجم در ساعت در فشار آزمون (نوارهای دهدهی، نه رده‌های استاندارد)", ledger: A-1139, note: "decade bands invented by this book; ISO 10648-2 limits were not read (U-560)"}

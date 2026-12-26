@@ -1,0 +1,22 @@
+% Chapter 16, lesson 16-d-doppler: U-238 capture of the 6.674 eV level at 0 K,
+% 293.6 K and 1200 K broadened with the exact free-gas kernel, and the psi
+% approximation at 1200 K (dashed). Data: diagrams/data/ch16-doppler.csv
+% (p_data.py, out_doppler).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=6.2, xmax=7.15, ymin=10, ymax=40000,
+      xtick={6.2,6.4,6.6,6.8,7.0},
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1},
+      xlabel={انرژی نوترون $E$ ($\mathrm{eV}$)}, ylabel={گیراندازی $\sigma_\gamma$ ($\mathrm{b}$)}]
+    \addplot[sInk] table[x=E, y=s0, col sep=comma] {data/ch16-doppler.csv};
+    \addplot[s1] table[x=E, y=s294, col sep=comma] {data/ch16-doppler.csv};
+    \addplot[s3] table[x=E, y=s1200, col sep=comma] {data/ch16-doppler.csv};
+    \addplot[s2] table[x=E, y=psi1200, col sep=comma] {data/ch16-doppler.csv};
+    \legend{{$0\ \mathrm{K}$}, {$293.6\ \mathrm{K}$}, {$1200\ \mathrm{K}$}, {تقریب $\psi$ در $1200\ \mathrm{K}$}}
+    \node[note, anchor=west] at (axis cs:6.69,22000) {$0\ \mathrm{K}$};
+    \node[note, anchor=west] at (axis cs:6.74,6500) {$293.6\ \mathrm{K}$};
+    \node[note, anchor=east] at (axis cs:6.60,3200) {$1200\ \mathrm{K}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

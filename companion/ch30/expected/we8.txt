@@ -1,0 +1,11 @@
+A dose calibrator ................ 297.27 MBq
+u (k = 1) ........................ 5.160 MBq
+A HPGe ........................... 292.00 MBq
+u (k = 1) ........................ 3.650 MBq
+511 keV budget without the emission probability (relative u in %):
+  count 0.100, eps 0.472, geo 1.000, sum 0.500, dead 0.200, time 0.210
+  u_c of that budget ............. 1.252 %
+r if a 1 % reference is shared ... 0.461
+z with correlation 0.00 .......... +0.834
+z with correlation 0.46 .......... +1.109
+relative difference (base: HPGe) .. +0.0180

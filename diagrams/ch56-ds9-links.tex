@@ -1,0 +1,21 @@
+% Chapter 56, design studio DS-IX: the two supplies on which the hot-laboratory ventilation waits.
+% Times: companion/ch56/expected/ds9_night.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, every node/.append style={font=\small}]
+  \node[blk, minimum width=20mm] (grid) at (0,0) {شبکه برق};
+  \node[blkA] (dg) at (-3.6,1.5) {دیزل\\\footnotesize پس از $10$ ثانیه};
+  \node[blkA] (fan) at (-7.4,1.5) {بادزن‌ها\\\footnotesize نیاز: برق};
+  \node[blkWarn] (cmp) at (-3.6,-1.5) {کمپرسور، رده ۴\\\footnotesize از دیزل برق نمی‌گیرد};
+  \node[blkWarn] (dmp) at (-7.4,-1.5) {دریچه‌های باز\\\footnotesize نیاز: فشار هوا};
+  \node[blk] (v) at (-11.0,0) {تهویه\\آزمایشگاه داغ};
+  \draw[flow, densely dashed] (grid) |- (dg);
+  \node[note, anchor=south west] at (-1.75,1.62) {با قطع شبکه راه می‌افتد};
+  \draw[flow] (grid) |- (cmp);
+  \draw[flow] (dg) -- (fan);
+  \draw[flow] (cmp) -- (dmp);
+  \node[note] at (-5.5,-2.35) {زمان دوام هوا: $31$ تا $49$ دقیقه};
+  \draw[flow] (fan) -| (v);
+  \draw[flow] (dmp) -| (v);
+\end{tikzpicture}}
+\end{document}

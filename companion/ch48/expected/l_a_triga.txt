@@ -1,0 +1,6 @@
+Decay tank of a 3 MW TRIGA (Hoq et al. 2018): 4.46e5 Bq/cm3 in, 143.18 s
+   plug flow        factor 9.191e-07   out 0.41 Bq/cm3
+   8 equal cells    factor 3.171e-04   out 141 Bq/cm3
+   one mixed tank   factor 6.711e-02   out 2.99e+04 Bq/cm3
+the paper prints 0.414 Bq/cm3: its calculation is plug flow, not a measurement
+3 MW in 13230 L/min: rise ........ 3.29 K

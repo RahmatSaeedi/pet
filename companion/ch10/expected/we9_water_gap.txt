@@ -1,0 +1,13 @@
+Water gap of width w in an infinite fresh-LEU slab lattice
+gap centre and first fuel cell against fuel 20 cm from the gap
+face (local) and against the fuel at the boundary (far)
+w cm        k  rho pcm  phi2 gap/loc  power edge/loc  edge/far
+----  -------  -------  ------------  --------------  --------
+0.0   1.50874       +0         1.000           1.000     1.000
+1.0   1.50949      +33         1.764           1.501     1.505
+2.0   1.50640     -103         2.613           1.850     1.838
+4.0   1.49222     -734         3.862           2.054     1.956
+6.0   1.47633    -1455         4.183           1.865     1.690
+8.0   1.46428    -2013         3.924           1.598     1.392
+10.0  1.45632    -2386         3.463           1.378     1.168
+12.0  1.45126    -2625         2.977           1.220     1.016

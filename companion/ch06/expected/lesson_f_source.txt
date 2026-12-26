@@ -1,0 +1,7 @@
+1/E law with q = average fission source density of the HRR core
+fuelled volume (25 positions) .... 9.3555e+04 cm3
+neutron source density S ......... 8.353e+12 1/(cm3 s)
+moderating power of water xi Sigma_s .. 1.3833 1/cm
+phi_epi = S / (xi Sigma_s), pure water .. 6.038e+12 1/(cm2 s)
+phi_epi from the ANL middle group .. 5.808e+12 1/(cm2 s)
+ratio estimate / benchmark ....... 1.040

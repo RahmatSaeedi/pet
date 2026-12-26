@@ -1,0 +1,15 @@
+% Chapter 41: lesson e-req: from the need to the requirement.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkA, minimum width=30mm] (a) at (11.4,0) {نیاز\\$18$ بیمار در روز};
+  \node[blk, minimum width=30mm] (b) at (5.7,0) {به بیماران\\$4.5$ گیگابکرل};
+  \node[blk, minimum width=34mm] (c) at (0,0) {در نخستین تزریق\\$8.0$ گیگابکرل};
+  \node[blkWarn, minimum width=44mm] (d) at (0,-3) {الزام: پایان بمباران\\$22.7$ گیگابکرل در روز};
+  \draw[flow] (a) -- node[note, above] {$250$ مگابکرل\\برای هر نفر} (b);
+  \draw[flow] (b) -- node[note, above] {صف\\سه‌ساعته} (c);
+  \draw[flow] (c) -- node[note, right] {افت‌های راه: $0.352$} (d);
+  \node[blk, minimum width=40mm] (e) at (8.4,-3) {سیکلوترون، دیوار، در، پی};
+  \draw[flowinfo] (d) -- (e);
+\end{tikzpicture}}
+\end{document}

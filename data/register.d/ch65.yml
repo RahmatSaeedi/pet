@@ -1,0 +1,79 @@
+# Chapter 65 overlay of the Homayoun register (adds keys only). Group ready65 (tag c throughout):
+# TEACHING values of Chapter 65 (verification, commissioning and readiness, taught as the arithmetic of a
+# network of tests, of the evidence they leave, of the open items they find and of the review that decides).
+# Ledger ids A-1280 ... A-1299 (primary block; all used).
+#
+# PROVENANCE, stated once and plainly: NO standard, guide, regulation, commissioning plan or project record
+# was read while this chapter was written. Every statement about what a regulator, a code or a practice asks
+# for is RECALLED, so it is (c) (D-937), and it is worded as the shape of a method, never as a number. NO
+# acceptance criterion, NO test limit, NO sampling plan, NO start-up or first-criticality step, NO setpoint
+# and NO readiness threshold of any facility is stored here or anywhere in the chapter. Durations, failure
+# probabilities, counts, weights and scores below are INVENTED round numbers; they are not measurements and
+# are not taken from any project. Nothing below is a design value, an operating limit or an adequacy claim.
+#
+# Open items of this chapter (U-640 ... U-649; no overflow id used):
+#   U-640  no commissioning standard, plant commissioning programme or regulator guide was opened; the six
+#          milestones are NAMED from this book's own structure and the shape of the practice is recalled
+#   U-641  the twelve systems, their supplier-consumer edges and every duration of the commissioning network
+#          are invented; no real sequence of the Homayoun campus is meant (the campus systems are generic)
+#   U-642  test failure probabilities, rework times and change rates are invented; no commissioning record
+#          was read
+#   U-643  the open-item counts (the weekly series) are SIMULATED by the book from its own arrival and
+#          closure model with a fixed seed and then typed in; they are not a project's punch list
+#   U-644  readiness criteria, weights, scores, gates and the panel scatter are invented; no readiness-review
+#          checklist (of an operator, a regulator or a standard) was read
+#   U-645  the loss ratio of the go/no-go lesson is a classroom value; the real consequences of a premature
+#          launch or of a delay belong to the owner and to Chapter 69
+#   U-646  the demonstration-batch lesson uses this book's own bounds; the number of validation batches that
+#          a pharmaceutical or radiopharmaceutical quality system asks for was NOT read (Chapter 58 names
+#          the topic)
+#   U-647  first approach to criticality, fuel loading and start-up testing of a reactor are outside this
+#          book (scope boundary, item ch65-x1); nothing in this group refers to them
+#   U-648  the equipment-supply contract terms that make a site test a contractual event were not read
+#          (Chapter 62 owns the contract; its text is linked, not rebuilt)
+#   U-649  the resource-constrained schedule uses a greedy list rule; no optimal solver or project
+#          scheduling software was used
+
+ready65:
+  title_fa:
+    "مقدارهای آموزشی فصل ۶۵ (صحه‌گذاری، راه‌اندازی و آمادگی)"
+  stages:
+    {value: {ids: [CC, SV, CM, QL, AU, CL], needs: {SV: [CC], CM: [SV], QL: [CM], AU: [CM], CL: [QL, AU]}, weeks: {CC: 0, SV: 6, CM: 10, QL: 8, AU: 12, CL: 2}, evidence_items: {CC: 40, SV: 120, CM: 85, QL: 30, AU: 25, CL: 12}}, unit: "-, weeks, count", tag: c, name_fa: "شش نقطه عطف (اتمام ساخت، راستی‌آزمایی سیستم، راه‌اندازی، احراز صلاحیت، مجوز، آغاز بالینی)، پیش‌نیاز هر یک، مدت فرضی هر مرحله و شمار فرضی اقلام شواهد", ledger: A-1280, note: "invented; the chain of claims is this book's own and is not a regulator's list of stages (U-640); qualification and authorization both need commissioning and both are needed for launch"}
+  systems:
+    {value: {ids: [EL, HV, CW, CA, GS, RM, FD, TT, DR, HC, WS, IT], fa: ["برق", "تهویه", "آب خنک", "هوای فشرده", "گاز فرایند", "پایش پرتو", "آشکارسازی آتش", "انتقال هدف", "درهای حفاظ و قفل‌ها", "سلول داغ", "مخازن پسماند", "کنترل و سوابق"], supplies: [[EL, HV], [EL, CW], [EL, CA], [EL, GS], [EL, RM], [EL, FD], [EL, TT], [EL, DR], [EL, HC], [EL, WS], [EL, IT], [HV, HC], [HV, RM], [HV, FD], [HV, DR], [CW, TT], [CA, TT], [CA, HC], [GS, TT], [GS, HC], [TT, HC], [HC, WS], [RM, DR], [RM, IT], [DR, IT], [FD, IT]]}, unit: "-", tag: c, name_fa: "دوازده سیستم عمومی و یال‌های «تأمین‌کننده به مصرف‌کننده» که ترتیب آزمون کارکردی را می‌سازند", ledger: A-1281, note: "invented generic systems; an edge [X, Y] means Y's functional test needs X's functional test passed first (U-641)"}
+  evidence:
+    {value: {reqs: 10, items: {T1: 0.04, T2: 0.06, T3: 0.05, T4: 0.08, T5: 0.10, T6: 0.07}, covers: {R1: [T1], R2: [T1, T2], R3: [T2, T3], R4: [T3], R5: [T3, T4], R6: [T4, T5], R7: [T5], R8: [T5, T6], R9: [T6], R10: [T1, T3, T6]}, q_shared: 0.05}, unit: "-", tag: c, name_fa: "ده الزام، شش مورد شواهد، احتمال نامعتبر بودن هر مورد شواهد در تاریخ بازبینی (کهنه، تغییرکرده، ناقص) و احتمال شرط مشترک (یک پیکربندی مبنا یا یک ابزار اندازه) که همه موردها را با هم بی‌اعتبار می‌کند", ledger: A-1282, note: "invented; an evidence item invalid with probability e means the test was done but a later change, an expired calibration or a missing record leaves it unable to support the claim (U-642)"}
+  validity:
+    {value: {change_rate_per_week: {EL: 0.010, HV: 0.060, CW: 0.020, CA: 0.010, RM: 0.050, DR: 0.040, HC: 0.080}, duration_days: {EL: 5, HV: 8, CW: 4, CA: 2, RM: 3, DR: 4, HC: 6}, readiness_week: 20}, unit: "1/week, days, week", tag: c, name_fa: "نرخ تغییر مهندسی هر سیستم که شواهد آزمون پیشین را بی‌اعتبار می‌کند، مدت آزمون هر سیستم در یک خط آزمون و هفته بازبینی آمادگی", ledger: A-1283, note: "invented; a change at rate r invalidates a finished test with probability 1-exp(-r*age), the same law as Chapter 63's stale document (U-642)"}
+  demo:
+    {value: {conf: 0.95, p_fail_good: 0.02, p_fail_poor: 0.20, prior_good: 0.70, run_length: 3, p_fail_scan: [0.02, 0.05, 0.10, 0.20, 0.30], bounds: [0.10, 0.05], target_p: 0.10, beta_prior: [1.0, 19.0]}, unit: "-, -, -, -, count, -, -, -", tag: c, name_fa: "آزمون نمایشی با دسته‌های پی‌درپی: اطمینان، احتمال شکست یک دسته برای فرایند خوب و بد، سهم فرایند خوب در جمعیت فرایندها، طول رشته موفق لازم، احتمال‌های شکست برای مرور، کران‌های هدف و پیشین بتای حاصل از دسته‌های توسعه", ledger: A-1284, note: "invented; no real number of validation batches was read (U-646); the Beta(1, 19) prior says development batches suggested a failure fraction near 0.05"}
+  network:
+    {value: {pre_days: {EL: 8, HV: 10, CW: 6, CA: 4, GS: 5, RM: 5, FD: 4, TT: 7, DR: 5, HC: 9, WS: 5, IT: 8}, test_days: {EL: 10, HV: 14, CW: 8, CA: 5, GS: 6, RM: 7, FD: 6, TT: 9, DR: 8, HC: 12, WS: 7, IT: 12}, review_days: {EL: 5, HV: 3, CW: 3, CA: 2, GS: 2, RM: 3, FD: 2, TT: 3, DR: 3, HC: 4, WS: 2, IT: 3}, witness_slot_day: {HV: 46, DR: 75}, integrated_test_days: 10, integrated_review_days: 5}, unit: "days", tag: c, name_fa: "مدت فرضی بازرسی پیش از راه‌اندازی، آزمون کارکردی و بازبینی گزارش هر سیستم، روز آزادشدن دو نقطه توقف با شاهد مستقل، و مدت آزمون یکپارچه و بازبینی آن", ledger: A-1285, note: "invented; times in working days from the day the turnover dossiers of Chapter 64 are accepted (U-641)"}
+  retest:
+    {value: {q_fail: {EL: 0.05, HV: 0.30, CW: 0.15, CA: 0.05, GS: 0.10, RM: 0.20, FD: 0.10, TT: 0.25, DR: 0.20, HC: 0.25, WS: 0.10, IT: 0.30}, rework_fraction: 0.5, max_attempts: 4}, unit: "-, fraction of test duration, count", tag: c, name_fa: "احتمال ردشدن آزمون کارکردی هر سیستم در هر تلاش، زمان اصلاح به‌صورت کسری از مدت آزمون، و سقف تلاش پیش از ارجاع به بازنگری طرح", ledger: A-1286, note: "invented; the same failure probability applies to every attempt and attempts are independent (U-642)"}
+  crews:
+    {value: {crews: [1, 2, 3, 4], n_random_lists: 4000}, unit: "count", tag: c, name_fa: "شمار گروه‌های آزمون هم‌زمان و شمار فهرست‌های اولویت تصادفی برای سنجش شکاف روش حریصانه", ledger: A-1287, note: "invented; one crew runs one functional test at a time"}
+  oitems:
+    {value: {classes: [A, B, C], fa: ["مانع مرحله بعد", "مانع آغاز بالینی", "بدون مانع"], share_found: [0.15, 0.35, 0.50], age_weeks_open: [[1, 2, 3, 4, 5], [2, 3, 6, 9], [4, 8, 12, 12, 20, 26]], p_bite: [0.30, 0.05, 0.005]}, unit: "-, -, weeks, -", tag: c, name_fa: "رده‌بندی بند باز به سه رده، سهم فرضی هر رده از بندهای یافته‌شده، عمر فرضی چند بند باز نمونه در هر رده و احتمال فرضی اینکه یک بند باز همان رده در بهره‌برداری پیامد بدهد", ledger: A-1288, note: "invented; the classes are this book's own and not a standard's category letters (U-643)"}
+  flow:
+    {value: {lambda0_per_week: 24.0, tau_weeks: 5.0, capacity_per_week: 9, threshold_open: 5}, unit: "1/week, weeks, 1/week, count", tag: c, name_fa: "نرخ آغازین یافتن بند تازه، ثابت زمانی کاهش آن، ظرفیت بستن در هفته و تعداد باز مجاز برای پایان", ledger: A-1289, note: "invented; the discovery rate falls as e^(-t/tau) because testing runs out of untested functions; closure capacity is fixed (U-643)"}
+  series:
+    {value: {arrivals: [23, 18, 13, 17, 13, 6, 8, 7, 4, 1, 2, 2, 1, 4, 2, 0, 0, 0, 0, 1, 0, 1, 0, 0], closures: [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 7, 4, 2, 0, 0, 0, 0, 1, 0, 1, 0, 0], observed_weeks: 8, generator_seed: 65}, unit: "count per week", tag: c, name_fa: "سری هفتگی فرضی بندهای تازه و بندهای بسته‌شده (۲۴ هفته که ۸ هفته نخست برای پیش‌بینی دیده می‌شود)", ledger: A-1290, note: "SIMULATED by this book from Poisson arrivals with mean lambda0*tau*(e^(-(k-1)/tau)-e^(-k/tau)) and closures min(capacity, backlog), seed 65, then typed in (U-643); not a project's punch list"}
+  criteria:
+    {value: {ids: [SF, RP, VH, QC, DO, ST, PR, OI], fa: ["سیستم‌های ایمنی راستی‌آزمایی‌شده", "حفاظت پرتویی", "تهویه و حبس", "آزمایشگاه کنترل کیفیت", "مستندات و تحویل", "کارکنان آموزش‌دیده", "رویه‌های تأییدشده", "بندهای باز"], weights: [0.18, 0.16, 0.12, 0.12, 0.10, 0.12, 0.10, 0.10], scores_case_a: [92, 90, 85, 88, 80, 74, 70, 60], scores_case_b: [92, 60, 85, 88, 90, 90, 90, 90], gate_ids: [SF, RP], gate_min: 80, go_threshold: 75}, unit: "-, points 0-100", tag: c, name_fa: "هشت معیار آمادگی، وزن‌ها، نمره دو وضعیت فرضی، معیارهای دروازه‌ای و حداقل دروازه و آستانه نمره وزنی", ledger: A-1291, note: "invented; the weights and scores are a teaching case, not a review checklist of any operator or regulator (U-644); the threshold is a classroom value"}
+  panel:
+    {value: {raters: 5, sigma_rater: 8.0, sigma_bias: 4.0, sigma_shared: 3.0, shared_mean: 3.0, true_gap_points: [2, 5, 10], threshold: 75, mc_n: 40000, scan_raters: [1, 3, 5, 9, 15], scan_sigma: [8.0, 4.0]}, unit: "count, points", tag: c, name_fa: "گروه داوران: شمار داوران، پراکندگی نمره‌دهی هر داور حول مقدار واقعی، پراکندگی سوگیری ثابت هر داور، خطای مشترک همه داوران (گزارش یکسان) با انحراف معیار و میانگین آن، فاصله فرضی نمره واقعی تا آستانه و شمارهای مرور", ledger: A-1292, note: "invented; each judge's score is truth plus a personal bias plus noise plus an error common to all, on average too high by shared_mean, because what the report leaves out is seen by nobody (U-644)"}
+  decision:
+    {value: {loss_ratio_per_week: 0.02, cycle_weeks: 3, p_ready_now: 0.80, p_ready_after: [0.84, 0.88, 0.93], open_b_p_bite: [0.05, 0.05, 0.03, 0.02, 0.01]}, unit: "-, weeks, -", tag: c, name_fa: "نسبت زیان تأخیر یک هفته به زیان آغاز نابهنگام، طول یک دور بازبینی تازه، احتمال آمادگی فعلی و پس از دور تازه، و احتمال پیامد بندهای باز رده ب", ledger: A-1293, note: "invented classroom ratio; the money consequences are not computed here and belong to the owner and to Chapter 69 (U-645)"}
+  ramp:
+    {value: {stages_fa: ["دسته‌های آزمایشی", "کاربرد محدود", "کاربرد معمول"], stage_bounds: [0.20, 0.10, 0.05], batches_per_week: 3, conf: 0.95}, unit: "-, -, batches/week, -", tag: c, name_fa: "پلکان آغاز بالینی: کران بالای مجاز نرخ شکست در هر پله، دسته در هفته و اطمینان", ledger: A-1294, note: "invented; the real staged approval of a radiopharmaceutical is set by its authorization and by the quality system (U-646)"}
+  puzzle:
+    {value: {systems: [CW, HV, IL, CY, TL, HC, QC, ST], fa: ["آب خنک", "تهویه", "هم‌بندی ایمنی", "سیکلوترون", "خط انتقال", "سلول داغ", "آزمایشگاه کیفیت", "کارکنان"], scores: [94, 90, 98, 96, 95, 88, 85, 90], interfaces: [[CW, CY, sub, before], [IL, CY, sub, before], [HV, IL, sub, before], [HV, HC, real, before], [CY, TL, sub, after], [TL, HC, sub, after], [HC, QC, sub, after], [ST, CY, real, before], [ST, HC, sub, after], [ST, QC, real, after]], p_fault: 0.3, lost_before_d: 1, lost_after_d: 3, test_d: 0.5, repair_d: 0.5, good_run_d: 1, score_work_d: 3, threshold: 75, mc_n: 20000}, unit: "-, points, -, fraction, days", tag: c, name_fa: "معمای فصل: هشت سیستم و امتیاز آزمون هر کدام، ده واسط (آزموده با همسایه واقعی یا فقط با جانشین؛ پیش یا پس از باریکه)، سهم واسط‌های معیوب، و روزهایی که هر کار می‌برد", ledger: A-1296, note: "invented for the opening puzzle; no commissioning record was read (U-642)"}
+  joint:
+    {value: {p0_bar: 6, pump_a: 4, pipe_a: 2, machine_a: 6, need_l_min: 80, cooler_a: 4, unit_flow_l_min: 100}, unit: "bar, bar at 100 L/min, L/min", tag: c, name_fa: "واسط آب خنک و سیکلوترون: فشار پمپ در دبی صفر، افت درون پمپ، افت لوله‌ها و افت کانال‌های دستگاه در صد لیتر بر دقیقه، دبی لازم، و افت شاخه دوم (سرمایش هوا)", ledger: A-1297, note: "invented round numbers; quadratic losses as in Chapter 48 (U-641)"}
+  small:
+    {value: {days: {CW: 2, HV: 6, IL: 3, CY: 8, TL: 2, HC: 5, QC: 4}, needs: {IL: [HV], CY: [CW, IL], TL: [CY], HC: [HV, TL], QC: []}, crews: [1, 2, 3]}, unit: "days", tag: c, name_fa: "هفت آزمون سیستم‌های معما: مدت و پیش‌نیاز، برای زمان‌بندی دستی با یک، دو و سه گروه", ledger: A-1298, note: "invented (U-641); not the twelve-system network of A-1285"}
+  look:
+    {value: {p_ready: 0.80, sensitivity: 0.75, false_alarm: 0.0, repair_loss: 0.10, blind_after: 0.88, hist_n: 200000}, unit: "-", tag: c, name_fa: "یک دور وارسی: احتمال آمادگی پیش از آن، سهم پردیس‌های ناآماده که آزمون نشان می‌دهد، هشدار نادرست، زیان اصلاح پس از پیدا شدن مشکل، و احتمال آمادگی پس از دوری که بی‌آزمون اصلاح می‌کند", ledger: A-1299, note: "invented; losses in units of the loss of a premature start, which is only a unit (U-645)"}
+  mc:
+    {value: {seed: 65, n: 20000, n_big: 200000}, unit: "-", tag: c, name_fa: "بذر و تعداد نمونه‌ها برای شبیه‌سازی‌های فصل", ledger: A-1295, note: "numerical settings, not data"}

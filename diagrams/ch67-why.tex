@@ -1,0 +1,13 @@
+% Chapter 67: six hours of review, three ways
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, width=120mm, height=62mm, bar width=14mm, xmin=0.4, xmax=3.6, ymin=0, ymax=20, xtick={1,2,3}, xticklabels={دو ساعت برای هر سند,همه برای سند اول,هر ساعت به بیشترین سود}, ybar stacked, ylabel={اهمیت باقی‌مانده}, legend image code/.code={\draw[#1] (0,-0.8mm) rectangle (4mm,0.8mm);}]
+    \addplot[draw=c1, fill=c1!45] coordinates {(1,16) (2,1) (3,2)};
+    \addplot[draw=c2, fill=c2!55] coordinates {(1,2) (2,8) (3,4)};
+    \addplot[draw=c3, fill=c3!45] coordinates {(1,0.25) (2,1) (3,1)};
+    \legend{سند اول,سند دوم,سند سوم}
+    \node[note, text=cInk, anchor=south] at (axis cs:1,18.25) {$18.25$}; \node[note, text=cInk, anchor=south] at (axis cs:2,10) {$10$}; \node[note, text=cInk, anchor=south] at (axis cs:3,7) {$7$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

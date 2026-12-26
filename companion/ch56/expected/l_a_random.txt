@@ -1,0 +1,49 @@
+20000 random sets for each range, seed 5656; shares in percent of the sets
++/-10 %: 20000 sets with p1 > p2
+   fail .......................... 88.8 %
+   hole .......................... 99.5 %
+   drain ......................... 80.5 %
+   pair .......................... 69.3 %
+   blind ......................... 100.0 %
+   small ......................... 100.0 %
+   store ......................... 84.8 %
+   closed on Monday, and pair .... 78.1 %
+   closed on Monday, and hole .... 99.4 %
+   closed on Monday, and blind ... 100.0 %
++/-25 %: 19833 sets with p1 > p2
+   fail .......................... 69.7 %
+   hole .......................... 80.6 %
+   drain ......................... 62.1 %
+   pair .......................... 30.1 %
+   blind ......................... 100.0 %
+   small ......................... 100.0 %
+   store ......................... 64.4 %
+   closed on Monday, and pair .... 43.2 %
+   closed on Monday, and hole .... 72.1 %
+   closed on Monday, and blind ... 100.0 %
++/-50 %: 16641 sets with p1 > p2
+   fail .......................... 55.7 %
+   hole .......................... 76.9 %
+   drain ......................... 63.9 %
+   pair .......................... 14.4 %
+   blind ......................... 96.5 %
+   small ......................... 94.7 %
+   store ......................... 64.2 %
+   closed on Monday, and pair .... 25.8 %
+   closed on Monday, and hole .... 58.5 %
+   closed on Monday, and blind ... 94.4 %
+
+one input at a time: fails with both AND lasts with each alone?
+input    x0.5  x0.75  x0.9  x1.1  x1.25  x1.5
+-------  ----  -----  ----  ----  -----  ----
+V          no     no   yes   yes    yes    no
+p1         no     no    no   yes     no    no
+p2         no     no   yes   yes     no    no
+t_off      no     no   yes   yes    yes    no
+hole       no    yes   yes   yes    yes    no
+drain      no     no   yes   yes     no    no
+open_s     no    yes   yes   yes    yes    no
+every      no     no   yes   yes    yes   yes
+Cd         no     no   yes   yes    yes    no
+minutes   yes    yes   yes   yes    yes   yes
+div       yes    yes   yes   yes    yes   yes

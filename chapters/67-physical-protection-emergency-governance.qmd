@@ -1,0 +1,65 @@
+# حفاظت فیزیکی و آمادگی اضطراری (فقط سطح حاکمیتی) {#sec-ch67}
+
+<!--
+  Chapter 67 (v5, readability rewrite). GOVERNANCE LEVEL ONLY. Plan and log: outline/plans/ch67-rewrite.md.
+  Companion: companion/ch67/. Ids of this chapter (ledger only, never in reader text): A-1320...A-1339, U-660...U-669.
+  The chapter states no layout, barrier, sensor, guard, detection, delay, response, weak point, threshold or
+  emergency action, and says nothing on whether a programme is adequate.
+-->
+
+{{< include /chapters/67/_67-a-goals.qmd >}}
+
+## نظریه {#sec-ch67-theory}
+
+{{< include /chapters/67/_67-b-map.qmd >}}
+
+{{< include /chapters/67/_67-c-why.qmd >}}
+
+{{< include /chapters/67/_67-c-categ.qmd >}}
+
+{{< include /chapters/67/_67-d-conflict.qmd >}}
+
+{{< include /chapters/67/_67-d-priority.qmd >}}
+
+{{< include /chapters/67/_67-d-change.qmd >}}
+
+{{< include /chapters/67/_67-f-command.qmd >}}
+
+{{< include /chapters/67/_67-f-pairs.qmd >}}
+
+{{< include /chapters/67/_67-e-roster.qmd >}}
+
+{{< include /chapters/67/_67-e-calendar.qmd >}}
+
+{{< include /chapters/67/_67-e-cover.qmd >}}
+
+{{< include /chapters/67/_67-f-joint.qmd >}}
+
+{{< include /chapters/67/_67-e-learn.qmd >}}
+
+{{< include /chapters/67/_67-c-assure.qmd >}}
+
+{{< include /chapters/67/_67-f-relay.qmd >}}
+
+{{< include /chapters/67/_67-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch67-examples}
+
+{{< include /chapters/67/_67-m-examples.qmd >}}
+
+{{< include /chapters/67/_67-u-homayoun.qmd >}}
+
+{{< include /chapters/67/_67-w-pitfalls.qmd >}}
+
+{{< include /chapters/67/_67-w2-summary.qmd >}}
+
+{{< include /chapters/67/_67-x-exercises.qmd >}}
+
+{{< include /chapters/67/_67-v1-data.qmd >}}
+
+{{< include /chapters/67/_67-v-tools.qmd >}}
+
+{{< include /chapters/67/_67-y-references.qmd >}}
+
+{{< include /chapters/67/_67-z-scope.qmd >}}
+

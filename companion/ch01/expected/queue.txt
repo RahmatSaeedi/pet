@@ -1,0 +1,14 @@
+Endless day: mean wait before the scanner (min), slot = 45 min
+c_s^2 = 0.1; walk-in c_a^2 = 1; booked c_a^2 = 0.25
+
+rho   walk-in  booked
+----  -------  ------
+0.50     24.8     7.9
+0.70     57.7    18.4
+0.80     99.0    31.5
+0.85    140.2    44.6
+0.90    222.8    70.9
+0.95    470.2   149.6
+
+booked, wait at 0.95 / wait at 0.80 .. 4.7
+rho = 0.9, c_a^2 = 0.1 (self-test) .. 40.5 min

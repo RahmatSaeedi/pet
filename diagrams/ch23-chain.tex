@@ -1,0 +1,18 @@
+% Chapter 23: temperature chain of the two capsules, water to target centre.
+% Data: ch23-chain.csv (l_puzzle.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=110mm, height=66mm, xmin=-0.2, xmax=4.4, ymin=0, ymax=300,
+      xtick={0,1,2,3,4}, xticklabels={{آب}, {سطح بیرونی دیواره}, {سطح درونی دیواره}, {سطح هدف}, {مرکز هدف}},
+      x tick label style={font=\footnotesize, text=cInk, text width=17mm, align=center},
+      ylabel={دما ($^\circ\mathrm C$)}]
+    \addplot[s2, mark=*, mark size=1.8pt] table[x=i, y=Ar, col sep=comma] {data/ch23-chain.csv};
+    \addplot[s1, mark=*, mark size=1.8pt] table[x=i, y=He, col sep=comma] {data/ch23-chain.csv};
+    \node[anchor=west, font=\footnotesize, text=c2] at (axis cs:4.05,279) {$279$};
+    \node[anchor=west, font=\footnotesize, text=c1] at (axis cs:4.05,164) {$164$};
+    \node[note, align=center] at (axis cs:2.5,230) {شکاف\\ دو خط را جدا می‌کند};
+    \legend{{آرگون}, {هلیم}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

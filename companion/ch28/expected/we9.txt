@@ -1,0 +1,14 @@
+WE 28-9: three foil thicknesses (energy, power, activity)
+foil um  E after MeV  P in foil W  A_EOB 1h GBq
+-------  -----------  -----------  ------------
+15            17.763         11.8         130.1
+25            17.604         19.8         129.3
+50            17.201         40.0         127.4
+
+By hand for 25 um: one step with S(18), then the midpoint step
+rho x ............................ 22.40 mg/cm2
+S(18) copper PSTAR ............... 17.53 MeV cm2/g
+first-order loss S(18) rho x ..... 0.3927 MeV
+midpoint loss .................... 0.3961 MeV
+foil power 50 uA x loss .......... 19.8 W
+foil flux, 10 mm uniform spot .... 25.22 W/cm2

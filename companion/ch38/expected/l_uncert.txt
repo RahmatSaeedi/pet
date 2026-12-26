@@ -1,0 +1,39 @@
+lognormal inputs (means = point values), N = 200000 samples per row
+
+heat removal | loss of power, independent
+  point estimate (means in) ...... 8.1302e-07
+  MC mean ........................ 8.1416e-07
+  standard error of the MC mean .. 3.0e-09
+  analytic mean (same model) ..... 8.1302e-07
+  (MC - analytic) / standard error .. 0.37
+  5 % / 50 % / 95 % .............. 9.22e-08 / 4.59e-07 / 2.59e-06
+  95 % / 5 % ratio ............... 28.1
+heat removal | loss of power, identical share a draw
+  point estimate (means in) ...... 8.1302e-07
+  MC mean ........................ 8.2166e-07
+  standard error of the MC mean .. 3.0e-09
+  analytic mean (same model) ..... 8.2061e-07
+  (MC - analytic) / standard error .. 0.34
+  5 % / 50 % / 95 % .............. 9.36e-08 / 4.65e-07 / 2.62e-06
+  95 % / 5 % ratio ............... 28.0
+shutdown, independent
+  point estimate (means in) ...... 1.3011e-04
+  MC mean ........................ 1.3025e-04
+  standard error of the MC mean .. 2.9e-07
+  analytic mean (same model) ..... 1.3011e-04
+  (MC - analytic) / standard error .. 0.48
+  5 % / 50 % / 95 % .............. 3.28e-05 / 9.38e-05 / 3.45e-04
+  95 % / 5 % ratio ............... 10.5
+shutdown, identical share a draw
+  point estimate (means in) ...... 1.3011e-04
+  MC mean ........................ 1.3304e-04
+  standard error of the MC mean .. 2.9e-07
+  analytic mean (same model) ..... 1.3286e-04
+  (MC - analytic) / standard error .. 0.62
+  5 % / 50 % / 95 % .............. 3.29e-05 / 9.66e-05 / 3.50e-04
+  95 % / 5 % ratio ............... 10.6
+
+heat removal, power lost: every input at its own 95th percentile
+  sum of the cut sets ............ 1.08e-05
+  95 % value of the samples ...... 2.59e-06
+  ratio .......................... 4.2

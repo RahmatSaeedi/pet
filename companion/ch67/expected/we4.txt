@@ -1,0 +1,8 @@
+periods 4, 9: common factor 1, starts of the second that keep them apart []
+periods 6, 9: common factor 3, starts of the second that keep them apart [1,
+  2, 4, 5, 7, 8]
+periods 4, 10: common factor 2, starts of the second that keep them apart [1,
+  3, 5, 7, 9]
+periods 4, 8: common factor 4, starts of the second that keep them apart [1,
+  2, 3, 5, 6, 7]
+4 and 9, starts 0 and 1: together in quarter index [28]

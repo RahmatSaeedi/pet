@@ -1,0 +1,17 @@
+% Chapter 36: the answer. Both bars end when the water level reaches the core top. Numbers: l_e_second, INL/EXT-19-53556.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[width=140mm, height=54mm, xmode=log, xmin=0.4, xmax=40000, ymin=0, ymax=3, axis y line=none, axis x line=bottom,
+     axis line style={draw=cRule}, tick label style={font=\footnotesize, text=cInkB},
+     xtick={1,24,168,720,8760}, xticklabels={یک ساعت, یک روز, یک هفته, یک ماه, یک سال}, xminorticks=false, clip=false]
+    \draw[c5, line width=3pt] (axis cs:0.4,2.05) -- (axis cs:1.7,2.05);
+    \draw[c1, line width=3pt] (axis cs:0.4,0.65) -- (axis cs:17016,0.65);
+    \fill[white, draw=c1, line width=1pt] (axis cs:566,0.65) circle[radius=2pt];
+    \node[note, text=cInk, anchor=west] at (axis cs:1.9,2.05) {رآکتور قدرت، شبیه‌سازی منتشرشده: $1$ ساعت و $42$ دقیقه};
+    \node[note, text=cInk, anchor=south, align=center] at (axis cs:566,0.85) {آغاز جوش\\$23.6$ روز};
+    \node[note, text=cInk, anchor=south] at (axis cs:17016,0.85) {حدود $700$ روز};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.42,0.85) {استخر همایون، بدون نشت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

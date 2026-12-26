@@ -1,0 +1,9 @@
+WE 34-20: rounding a vault wall to whole pours (P_B, T = 1)
+computed thickness (cm) .......... 233.2
+built cm   annual mSv   share of P_B   cm per decade
+  233.2       0.1000        1.000         32.2
+  230.0       0.1274        1.274         32.2
+  235.0       0.0873        0.873         32.2
+  240.0       0.0598        0.598         32.2
+  250.0       0.0280        0.280         32.2
+exp(-10/lambda): margin of 10 cm extra .. 0.490

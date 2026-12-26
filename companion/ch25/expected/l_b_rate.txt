@@ -1,0 +1,10 @@
+Flux positions (Chapter 10 hand-over, ANL BOL)
+position         phi_th     f    phi_epi
+-----------  ----------  ----  ---------
+trap         1.5887e+14  23.0  6.907e+12
+core         3.1424e+13   5.4  5.819e+12
+trap_centre  2.2035e+14  35.0  6.296e+12
+phi_th = n_th v0, n/(cm2 s); phi_epi = phi_th/f per unit lethargy
+
+Lu-176 Westcott g at 311.15 K .... 1.8280
+Mo-98, Te-130 g (tabulated, ENDF/B-VII.1) .. 1.001

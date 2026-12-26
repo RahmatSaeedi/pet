@@ -1,0 +1,45 @@
+Puzzle: person in front of the hole, person at a desk to the side (I-131)
+transmission of the whole wall, perpendicular .. 0.193 %
+front: distance .................. 0.873 m
+front: lead on the line, with and without the hole .. 38.2, 38.2 mm
+front: kerma at the middle, with and without the hole .. 2.346, 2.346 uGy/h
+front: body, largest and mean .... 3.743, 2.381 uGy/h
+desk: distance ................... 2.343 m
+desk: lead on the line, with and without the hole .. -0.0, 45.6 mm
+desk: kerma at the middle, with and without the hole .. 250.774, 0.130 uGy/h
+desk: body, largest and mean ..... 259.099, 94.403 uGy/h
+desk / front, middle of the body .. 106.9
+desk / front, most irradiated point .. 69.2
+open rays, slope x/z ............. 0.800 to 0.874
+open spot at the depth of the desk, x .. 1.440 to 1.572 m
+open spot at the depth of the person in front, x .. 0.640 to 0.699 m
+
+change                            front uGy/h  desk uGy/h
+--------------------------------  -----------  ----------
+as drawn                                3.743     259.099
+hole closed                             3.743       0.195
+hole in front of the source          2151.172       0.195
+desk moved 0.5 m along the wall         3.743       0.068
+desk moved 0.5 m back, same side        3.743       0.455
+wall twice as thick                     0.046     259.099
+wall 100 mm                             0.012       1.543
+
+desk / front when one input alone is multiplied by:
+input              0.5   0.75    0.9     1.1    1.25     1.5
+---------------  -----  -----  -----  ------  ------  ------
+source to wall    0.05   0.05  63.42   57.93    0.01    0.00
+wall              6.28  22.05  44.06  108.34  211.10  636.50
+hole radius      66.64  67.74  68.48   69.60   70.36   71.51
+hole offset       0.00   0.00  71.28   67.15    0.06    0.08
+front depth        nan   0.11  18.49   82.17  103.94  146.45
+desk depth        0.01   0.04  85.26   57.04    0.18    0.05
+desk side         0.17   0.10  69.23   68.85    0.10    0.01
+body half width  83.90  75.37  71.20   67.17   64.74    0.20
+mu                6.28  22.05  44.06  108.34  211.10  636.50
+
+all inputs together; open = a clear line reaches the desk, none the front
+width  runs  desk more %  open %  desk more, when open %
+-----  ----  -----------  ------  ----------------------
+10 %   4000         87.5    83.6                   98.32
+25 %   4000         38.0    32.5                   98.00
+50 %   4000         17.1    13.2                   97.35

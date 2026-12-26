@@ -1,0 +1,30 @@
+0 K capture at 0.0253 eV rebuilt from the stored l = 0 levels
+(ENDF/B-VIII.0) against the data file value and ENDF/B-VII.1
+
+nuclide  rebuilt b  data b  diff %  VII.1 b  diff %
+-------  ---------  ------  ------  -------  ------
+Au-197      98.595   98.65   -0.06     98.7   -0.11
+Co-59       37.116   37.18   -0.17    37.18   -0.17
+U-238       2.6725   2.684   -0.43    2.683   -0.39
+In-115      202.11     202   +0.06    202.3   -0.09
+Cd-113       19860   20620   -3.68    19960   -0.50
+Lu-176      2086.5    2020   +3.29     2097   -0.50
+
+1/v test: sigma(E) sqrt(E) / (sigma0 sqrt(E0)) at E (eV)
+nuclide  0.001   0.01  0.0253    0.1    0.3
+-------  -----  -----  ------  -----  -----
+Au-197   0.991  0.994   1.000  1.028  1.111
+Co-59    1.000  1.000   1.000  1.001  1.003
+U-238    0.997  0.998   1.000  1.009  1.035
+In-115   0.967  0.979   1.000  1.112  1.524
+Cd-113   0.769  0.845   1.000  2.835  1.489
+Lu-176   0.702  0.795   1.000  5.325  0.563
+
+Thermal capture by level group
+capture at 0.0253 eV (b) from the first positive level, the other
+positive levels and the bound levels (E_r < 0)
+nuclide  n bound  first  other pos  bound   total
+-------  -------  -----  ---------  -----  ------
+U-238         22  1.225      1.059  0.389  2.6725
+Au-197         2  89.22      1.327  8.045  98.595
+Co-59          4  29.48       1.03  6.607  37.116

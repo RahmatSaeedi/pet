@@ -1,0 +1,19 @@
+% Chapter 23: gas conductance of the gap against its width, helium and argon
+% at 500 K, with the temperature jump (solid) and without it (dashed, k/delta).
+% Data: ch23-hgas.csv (l_gap.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, width=105mm, height=64mm, xmin=2, xmax=200, ymin=100, ymax=120000,
+      xtick={2,5,10,20,50,100,200}, xticklabels={$2$,$5$,$10$,$20$,$50$,$100$,$200$},
+      ytick={100,1000,10000,100000}, yticklabels={$10^2$,$10^3$,$10^4$,$10^5$},
+      xlabel={پهنای شکاف ($\mu\mathrm m$)}, ylabel={$h_\mathrm{gas}$ ($\mathrm{W/(m^2\,K)}$)},
+      legend columns=2]
+    \addplot[s1] table[x=delta_um, y=He, col sep=comma] {data/ch23-hgas.csv};
+    \addplot[s1, dashed, line width=0.6pt] table[x=delta_um, y=He0, col sep=comma] {data/ch23-hgas.csv};
+    \addplot[s2] table[x=delta_um, y=Ar, col sep=comma] {data/ch23-hgas.csv};
+    \addplot[color=c2, line width=0.6pt, dotted] table[x=delta_um, y=Ar0, col sep=comma] {data/ch23-hgas.csv};
+    \legend{{هلیم}, {هلیم، بی پرش}, {آرگون}, {آرگون، بی پرش}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

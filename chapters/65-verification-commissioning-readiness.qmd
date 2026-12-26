@@ -1,0 +1,60 @@
+# صحه‌گذاری، راه‌اندازی و آمادگی {#sec-ch65}
+
+<!--
+  Chapter 65 (v5, readability rewrite). Plan and log: outline/plans/ch65-rewrite.md. Companion: companion/ch65/.
+  Ids of this chapter (ledger only, never in reader text): A-1280...A-1299, U-640...U-649.
+-->
+
+{{< include /chapters/65/_65-a-goals.qmd >}}
+
+## نظریه {#sec-ch65-theory}
+
+{{< include /chapters/65/_65-b-map.qmd >}}
+
+{{< include /chapters/65/_65-c-claims.qmd >}}
+
+{{< include /chapters/65/_65-c-system.qmd >}}
+
+{{< include /chapters/65/_65-c-blame.qmd >}}
+
+{{< include /chapters/65/_65-d-try.qmd >}}
+
+{{< include /chapters/65/_65-d-valid.qmd >}}
+
+{{< include /chapters/65/_65-e-crews.qmd >}}
+
+{{< include /chapters/65/_65-e-loop.qmd >}}
+
+{{< include /chapters/65/_65-f-open.qmd >}}
+
+{{< include /chapters/65/_65-g-score.qmd >}}
+
+{{< include /chapters/65/_65-g-raters.qmd >}}
+
+{{< include /chapters/65/_65-h-dec.qmd >}}
+
+{{< include /chapters/65/_65-d-cover.qmd >}}
+
+{{< include /chapters/65/_65-d-demo.qmd >}}
+
+{{< include /chapters/65/_65-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch65-examples}
+
+{{< include /chapters/65/_65-m-examples.qmd >}}
+
+{{< include /chapters/65/_65-u-homayoun.qmd >}}
+
+{{< include /chapters/65/_65-w-pitfalls.qmd >}}
+
+{{< include /chapters/65/_65-w2-summary.qmd >}}
+
+{{< include /chapters/65/_65-x-exercises.qmd >}}
+
+{{< include /chapters/65/_65-v1-data.qmd >}}
+
+{{< include /chapters/65/_65-v-tools.qmd >}}
+
+{{< include /chapters/65/_65-y-references.qmd >}}
+
+{{< include /chapters/65/_65-z-scope.qmd >}}

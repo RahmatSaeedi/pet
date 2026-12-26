@@ -1,0 +1,4 @@
+WE 57-5: better arm or smaller source (wait in programme hours, 40 of 168)
+as it is: wait 267 h; 0.9627, 0.9744, 0.9952, 0.9980; cell 0.932
+arm twice as good: wait 267 h; 0.9810, 0.9744, 0.9952, 0.9980; cell 0.949
+1/32 of the source: wait 38 h; 0.9845, 0.9929, 0.9980, 0.9980; cell 0.974

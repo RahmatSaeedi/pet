@@ -1,0 +1,16 @@
+the book's Monte Carlo of the same core (research/ch17-montecarlo):
+phi2 centre of the trap, statistical error .. 2.4802e+14  6.2e+11
+mean of the three published centres .. 2.4813e+14
+factor, centre ................... 0.9995
+phi2 mean over the trap, statistical error .. 1.7902e+14  1.8e+11
+mean of ANL and CNEA, trap mean .. 1.8118e+14
+factor, trap mean ................ 0.9881
+centre / trap mean: ANL, EIR, CNEA .. 1.359  1.231  1.374
+centre (2 x 2 cm) / trap mean, Monte Carlo .. 1.363
+ratio centre/fuel: Monte Carlo, mean of three, factor .. 6.189  5.890  1.0509
+parts of the uncertainty of the factor (%):
+  composition .................... 1.8
+  energy_per_fission ............. 0.9
+  statistics ..................... 0.3
+together (%), taken (%) .......... 2.03  3.0
+n v0 / phi2 of the trap mean: thermal, all energies .. 0.8310  0.8456

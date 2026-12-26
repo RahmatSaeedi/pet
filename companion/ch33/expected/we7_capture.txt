@@ -1,0 +1,21 @@
+quantity                             value
+----------------------------------  ------
+absorbed in 1 cm layer              0.8681
+photon MeV per capture, layer       0.4699
+photon MeV per neutron, bare        2.2246
+photon MeV per neutron, with layer  0.7014
+energy ratio with/bare              0.3153
+kerma-weighted ratio                0.3683
+
+Sensitivity (one input changed at a time):
+case      energy ratio  kerma ratio
+--------  ------------  -----------
+base            0.3153       0.3683
+thick05         0.4977       0.5366
+thick2          0.2249       0.2850
+branch1         0.3269       0.3835
+branch09        0.3085       0.3594
+b10lo           0.3392       0.3904
+
+k_air(0.4776 MeV) = E mu_en/rho (air) = 0.014149 MeV cm2/g
+k_air(2.2246 MeV) = E mu_en/rho (air) = 0.050403 MeV cm2/g

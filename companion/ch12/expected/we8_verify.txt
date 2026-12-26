@@ -1,0 +1,22 @@
++0.5 $ step, HRR families: n(10 s) by four routes
+route                     n(10 s)  rel. diff
+------------------  -------------  ---------
+inhour residues     17.2271522332   0.00e+00
+matrix exponential  17.2271522332  -1.85e-14
+scipy Radau         17.2271522332   1.60e-14
+scipy BDF           17.2271522484   8.84e-10
+
+Own theta methods: relative error of n(10 s) and observed order
+h s       backward Euler  order  Crank-Nicolson  order
+--------  --------------  -----  --------------  -----
+0.1            1.793e-02      -       5.467e-05      -
+0.05           8.868e-03  1.015       1.367e-05  2.000
+0.025          4.410e-03  1.008       3.416e-06  2.000
+0.0125         2.199e-03  1.004       8.541e-07  2.000
+0.00625        1.098e-03  1.002       2.135e-07  2.000
+0.003125       5.488e-04  1.001       5.338e-08  2.000
+
+Ramp 0.1 $/s, n(5 s): Radau against Crank-Nicolson, h = 0.1 ms
+Radau ............................ 3.2843022212
+Crank-Nicolson ................... 3.2843022217
+relative difference .............. 1.31e-10

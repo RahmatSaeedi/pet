@@ -1,0 +1,92 @@
+# =====================================================================
+#  Chapter 4 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+#  adds keys only). Tag c = teaching value with a ledger id A-060..A-079
+#  (CLAUDE.md "Parallel chapter writing"); tag b = sourced value with its source.
+#  Research note with access dates: research/ch04-notes.md.
+# =====================================================================
+
+gen_ge68:
+  title_fa: "ژنراتور ۶۸Ge/۶۸Ga پردیس همایون (فصل ۴)"
+  strengths_GBq:
+    {value: [1.11, 3.70], unit: GBq, tag: b, name_fa: "بازه قدرت‌های اسمی یک ژنراتور تجاری در زمان کالیبراسیون", source: "GalliaPharm EU SmPC (EU/1/24/1836), sec. 1; accessed 2026-11-19"}
+  a_cal_GBq:
+    {value: 1.85, unit: GBq, tag: c, name_fa: "فعالیت 68Ge ژنراتور پایه در زمان کالیبراسیون", ledger: A-060, note: "inside the SmPC range 1.11-3.70 GBq"}
+  a_cal_large_GBq:
+    {value: 3.70, unit: GBq, tag: c, name_fa: "فعالیت 68Ge گزینه ژنراتور بزرگ", ledger: A-060}
+  eta_el:
+    {value: 0.65, unit: "", tag: c, name_fa: "بازده شویش 68Ga (ثابت در طول عمر)", ledger: A-060, note: "SmPC sec. 2: more than 60 % of the 68Ga present can be eluted at equilibrium"}
+  smpc_eluted_start_end_GBq:
+    {value: [1.11, 0.27], unit: "GBq (1.85 GBq generator)", tag: b, name_fa: "کمینه فعالیت شویش‌شده در آغاز و پایان عمر قفسه‌ای (برچسب)", source: "GalliaPharm EU SmPC sec. 2 Table 2; accessed 2026-11-19", note: "cited as a check of the model only; not a design value"}
+  shelf_life_months:
+    {value: 18, unit: month, tag: b, name_fa: "عمر قفسه‌ای از تاریخ کالیبراسیون (برچسب)", source: "GalliaPharm EU SmPC sec. 6.3; accessed 2026-11-19"}
+  breakthrough_teaching:
+    {value: 2.0e-4, unit: "A(Ge-68)/A(Ga-68) in the eluate at elution", tag: c, name_fa: "نسبت نشت آموزشی در لحظه شویش (برای نشان دادن رشد نسبت؛ حد نیست)", ledger: A-071, note: "inside the 100-300 ppm measured after months of use (Sudbrock 2014); NOT a pharmacopoeia or label value"}
+  regrowth_h:
+    {value: 7, unit: h, tag: b, name_fa: "زمان لازم برای بازده تقریباً کامل پس از شویش (برچسب)", source: "GalliaPharm EU SmPC sec. 12; accessed 2026-11-19"}
+
+ga68:
+  title_fa: "زنجیره نشان‌دارسازی و روزهای 68Ga (فصل ۴)"
+  elution_to_release_min:
+    {value: [5, 20, 15], unit: "min (elution, labelling, QC to release)", tag: c, name_fa: "مدت شویش، نشان‌دارسازی و کنترل کیفیت تا آزادسازی", ledger: A-061}
+  labelling_yield_dc:
+    {value: 0.90, unit: "", tag: c, name_fa: "بازده نشان‌دارسازی تصحیح‌شده برای واپاشی", ledger: A-061}
+  post_release_eff:
+    {value: 0.95, unit: "", tag: c, name_fa: "کسر فعالیت آزادشده که به بیمار می‌رسد (نمونه و سرنگ)", ledger: A-061}
+  admin_activity_MBq:
+    {value: 150, unit: MBq, tag: c, name_fa: "فعالیت تجویزی میانگین برنامه‌ریزی ردیاب‌های 68Ga", ledger: A-062, note: "planning mean only; labels: [68Ga]Ga-DOTA-TATE 2 MBq/kg up to 200 MBq (NETSPOT PI); [68Ga]Ga-PSMA-11 111-259 MBq (ILLUCCIX PI)"}
+  days_per_week:
+    {value: 2, unit: "d/week", tag: c, name_fa: "روزهای 68Ga در هفته (بیماران در این روزها گروه می‌شوند)", ledger: A-063}
+  weeks_per_year:
+    {value: 50, unit: "week/a", tag: c, name_fa: "هفته‌های کاری سال (۲۵۰ روز / ۵)", ledger: A-063}
+  injection_interval_min:
+    {value: 45, unit: min, tag: c, name_fa: "فاصله تزریق بیماران 68Ga روی یک اسکنر", ledger: A-063, note: "equal to pet.slot_min (A-007)"}
+  earliest_elution:
+    {value: "06:30", unit: "", tag: c, name_fa: "زودترین زمان شویش در روز 68Ga", ledger: A-063}
+
+econ04:
+  title_fa: "قیمت‌های فرضی آموزشی ژنراتور (فصل ۴؛ قیمت بازار نیستند)"
+  price_generator_EUR:
+    {value: 75000, unit: EUR, tag: c, name_fa: "قیمت ژنراتور ۱٫۸۵ گیگابکرلی", ledger: A-064, note: "illustrative; not a market price (U-030)"}
+  price_generator_large_EUR:
+    {value: 110000, unit: EUR, tag: c, name_fa: "قیمت ژنراتور ۳٫۷ گیگابکرلی", ledger: A-064, note: "illustrative; not a market price (U-030)"}
+  cost_per_batch_EUR:
+    {value: 500, unit: EUR, tag: c, name_fa: "هزینه هر سری نشان‌دارسازی (کیت، مواد، کنترل کیفیت)", ledger: A-064}
+  price_external_dose_EUR:
+    {value: 900, unit: EUR, tag: c, name_fa: "قیمت یک دوز 68Ga خریداری‌شده از بیرون (جایگزین بیمار تأمین‌نشده)", ledger: A-064}
+
+gen_mo99:
+  title_fa: "ژنراتور ۹۹Mo/۹۹mTc (فصل ۴؛ فقط مثال درسی)"
+  eta_el:
+    {value: 0.85, unit: "", tag: c, name_fa: "بازده شویش 99mTc (آموزشی؛ مقدار تأییدشده باز است)", ledger: A-065, note: "typical value UNVERIFIED (U-004)"}
+  elution_interval_h:
+    {value: 24, unit: h, tag: c, name_fa: "فاصله شویش‌های روزانه", ledger: A-065}
+  label_regrowth_pct:
+    {value: [[1, 10], [2, 19], [3, 27], [4, 35], [5, 41], [6, 47]], unit: "h, % of first elution", tag: b, name_fa: "جدول بازرشد برچسب یک ژنراتور تجاری", source: "Ultra-TechneKow V4 US PI (NDA 017243), openFDA set_id 98947d99-5be5-461e-ad36-7425d3646389, effective 2024-10-16; accessed 2026-11-19"}
+
+gen_sr82:
+  title_fa: "ژنراتور ۸۲Sr/۸۲Rb (فصل ۴)"
+  a_cal_range_MBq:
+    {value: [3330, 5550], unit: MBq, tag: b, name_fa: "بازه فعالیت 82Sr در زمان کالیبراسیون (برچسب)", source: "CardioGen-82 US PI (NDA 019414) sec. 16; accessed 2026-11-19"}
+  sr85_ratio_cal:
+    {value: 1.0, unit: "A(Sr-85)/A(Sr-82) at calibration", tag: c, name_fa: "نسبت فعالیت 85Sr به 82Sr در کالیبراسیون", ledger: A-066, note: "results are reported relative to this value (U-032)"}
+  transit_s:
+    {value: 30, unit: s, tag: c, name_fa: "زمان گذر شویه از ستون تا بیمار", ledger: A-066}
+  removal_rate_per_min:
+    {value: 1.0, unit: 1/min, tag: c, name_fa: "ثابت برداشت 82Rb از ستون در شویش پیوسته (مدل یک‌محفظه‌ای)", ledger: A-070, note: "single well-mixed column model; illustrative"}
+  removal_rate_scan_per_min:
+    {value: [0.5, 1.0, 2.0, 5.0], unit: 1/min, tag: c, name_fa: "بازه پویش ثابت برداشت در شویش پیوسته", ledger: A-070}
+  dose_coeff_uSv:
+    {value: [1.1, 6.3, 1.1], unit: "uSv per MBq Rb-82; uSv per kBq Sr-82; uSv per kBq Sr-85 (adult effective dose)", tag: b, name_fa: "ضریب دز مؤثر بزرگسال: 82Rb، 82Sr و 85Sr", source: "RUBY-FILL US PI (NDA 202153) sec. 2 Table 4, openFDA set_id b3c0cc0c-2f4b-4e08-8a84-3cb77473c2e8; Rb-82 value = ICRP 128; accessed 2026-11-19"}
+  label_expiry_days:
+    {value: 60, unit: d, tag: b, name_fa: "عمر برچسب پس از تاریخ کالیبراسیون (یکی از چند حد انقضا)", source: "CardioGen-82 and RUBY-FILL US PIs sec. 2; accessed 2026-11-19", note: "cited; the labels also set volume and breakthrough limits, not copied here"}
+
+chains04:
+  title_fa: "زنجیره‌های پیش‌نمایش (فصل ۴)"
+  lu177m_ratio_eob:
+    {value: 2.0e-4, unit: "A(Lu-177m)/A(Lu-177) at EOB, direct route", tag: c, name_fa: "نسبت فعالیت 177mLu به 177Lu در پایان پرتودهی (مسیر مستقیم)", ledger: A-067, note: "order of magnitude only; Ch 25 computes it from cross sections (U-031)"}
+  storage_fraction:
+    {value: 1.0e-3, unit: "", tag: c, name_fa: "کسر هدف فعالیت در نگهداری برای واپاشی (آموزشی)", ledger: A-068, note: "not a clearance level; Ch 55 uses the regulatory values"}
+  irradiation_h:
+    {value: 24, unit: h, tag: c, name_fa: "مدت پرتودهی نمونه برای زنجیره‌های Yb-176 و Te-130 (نرخ تولید بهنجار)", ledger: A-069, note: "production rate normalised to 1; Ch 25 computes real rates"}
+  lu177_use_days:
+    {value: 14, unit: d, tag: c, name_fa: "فاصله پایان پرتودهی تا مصرف یا انقضای محصول 177Lu", ledger: A-067}

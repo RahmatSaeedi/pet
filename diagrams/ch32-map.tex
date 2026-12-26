@@ -1,0 +1,36 @@
+% Chapter 32: map. Four columns of sources, then the chart that joins them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=31mm, text width=29mm, minimum height=9mm, align=center, font=\footnotesize},
+           extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blk, fill=white, minimum width=151mm, text width=147mm] (t) at (6,1.75) {مقیاس مشترک: آهنگ کرمای هوا در یک متری، بدون حفاظ};
+  \node[blkA, minimum width=31mm, text width=29mm] (a) at (12,0) {قلب و\\آب و هوای کنار آن};
+  \node[blkB, minimum width=31mm, text width=29mm] (b) at (8,0) {ماده‌ای که\\در شار مانده است};
+  \node[blkC, minimum width=31mm, text width=29mm] (c) at (4,0) {سیکلوترون\\و اتاق آن};
+  \node[blkD, minimum width=31mm, text width=29mm] (d) at (0,0) {دارو\\و بیمار};
+  \node[lesson, draw=c1] (a1) at (12,-1.6) {قلب رآکتور};
+  \node[lesson, draw=c1] (a2) at (12,-2.8) {نیتروژن ۱۶ و لوله آن};
+  \node[lesson, draw=c1] (a3) at (12,-4.0) {آرگون ۴۱ و هوای تالار};
+  \node[extra, draw=c1] (a4) at (12,-5.2) {کران بالا و میانگین مقطع};
+  \node[lesson, draw=c2] (b1) at (8,-1.6) {پیچ فعال‌شده};
+  \node[lesson, draw=c2] (b2) at (8,-2.8) {کپسول‌ها و کرمای کل};
+  \node[lesson, draw=c2] (b3) at (8,-4.0) {سوخت مصرف‌شده};
+  \node[extra, draw=c2] (b4) at (8,-5.2) {نوکلئیدها، زنجیره، فوتونوترون};
+  \node[lesson, draw=c3] (c1) at (4,-1.6) {نوترون هدف};
+  \node[lesson, draw=c3] (c2) at (4,-2.8) {شار کند اتاق};
+  \node[lesson, draw=c3] (c3) at (4,-4.0) {پس از پایان بمباران};
+  \node[extra, draw=c3] (c4) at (4,-5.2) {حساسیت};
+  \node[lesson, draw=c4] (d1) at (0,-1.6) {سلول داغ};
+  \node[lesson, draw=c4] (d2) at (0,-2.8) {بیمار};
+  \foreach \h in {a,b,c,d} \draw[cInkB, line width=0.5pt] (\h |- t.south) -- (\h);
+  \foreach \h/\n in {a/a1,b/b1,c/c1,d/d1} \draw[flow, draw=cInkB] (\h) -- (\n);
+  \foreach \u/\v in {a1/a2,a2/a3,a3/a4,b1/b2,b2/b3,b3/b4,c1/c2,c2/c3,c3/c4,d1/d2} \draw[cInkB, line width=0.5pt] (\u) -- (\v);
+  \node[blk, fill=white, draw=c5, minimum width=151mm, text width=147mm] (z) at (6,-6.7) {نمودار زمان: هر چشمه با چه آهنگ کرمایی، تا کی؟};
+  \draw[flow, draw=c5] (a4.south) -- (a4.south |- z.north);
+  \draw[flow, draw=c5] (b4.south) -- (b4.south |- z.north);
+  \draw[flow, draw=c5] (c4.south) -- (c4.south |- z.north);
+  \draw[flow, draw=c5] (d2.south) -- (d2.south |- z.north);
+  \node[note, anchor=north] at (6,-7.4) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

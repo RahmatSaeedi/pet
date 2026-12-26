@@ -1,0 +1,16 @@
+% Chapter 29: ratio of the (p,2n) to the (p,n) cross section for three metals; the rule stops at 0.10.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, clip=true, ymode=log, xmin=10, xmax=16, ymin=.01, ymax=6, xlabel={انرژی ورود پروتون (MeV)}, ylabel={نسبت کانال $m(E)$}, xtick={10,11,12,13,14,15,16}, ytick={.01,.1,1}, yticklabels={$0.01$,$0.1$,$1$}]
+    \addplot[s1] table[x=E, y=r, col sep=comma] {data/ch29-ratio-Ni.csv};
+    \addplot[s2] table[x=E, y=r, col sep=comma] {data/ch29-ratio-Zn.csv};
+    \addplot[s4] table[x=E, y=r, col sep=comma] {data/ch29-ratio-Y.csv};
+    \draw[sLimit] (axis cs:10,.1) -- (axis cs:16,.1);
+    \node[note, anchor=north east] at (axis cs:16.0,.097) {سقف نسبت کانال: $0.10$};
+    \node[note, anchor=south east] at (axis cs:11.6,.32) {نیکل ۶۴};
+    \node[note, anchor=south east] at (axis cs:14.2,.5) {روی ۶۸};
+    \node[note, anchor=north west] at (axis cs:14.6,.28) {ایتریم ۸۹};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,32 @@
+DS-VI task 6: the claim on the pool and its leaves
+leaf                   today
+------------------  --------
+rods fall              empty
+decay heat          evidence
+no leak afterwards     empty
+one temperature        empty
+condition, written in the claim .. history and rack
+condition, written in the claim .. water at the start
+condition, written in the claim .. start temperature
+bound ............................ no heat leaves the pool
+leaves / without evidence ........ 4 / 3
+all at 0.95: product ............. 0.815
+all at 0.95: lower bound ......... 0.80
+with an empty leaf ............... between 0 and 0.95
+claim on the mean temperature: leaves / empty .. 3 / 2
+  product, lower bound ........... 0.857, 0.85
+six leaves, eight leaves: product and bound .. 0.74 0.70; 0.66 0.60
+
+DS-VI task 7: pairs of numbers and the kind of cause
+row                kind  one input changed here
+-----------  ----------  ----------------------
+frequency         basis                      no
+iodine            basis                      no
+boiling           basis                     yes
+two sources       basis                     yes
+volume       definition                      no
+window       definition                     yes
+assumption   definition                     yes
+route        definition                      no
+same               none                      no
+hand               open                      no

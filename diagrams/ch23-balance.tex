@@ -1,0 +1,26 @@
+% Chapter 23: energy balance of a large uniform medium. Each inner cell sends
+% out as many photons as it receives; edge cells have no neighbour outside.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \foreach \i in {0,...,6} \foreach \j in {0,...,3} {
+    \pgfmathsetmacro{\edge}{(\i==0 || \j==0 || \i==6 || \j==3) ? 1 : 0}
+    \ifdim\edge pt>0.5pt \fill[c2!14] (\i*1.1,\j*1.1) rectangle ++(1.1,1.1);
+    \else \fill[c1!14] (\i*1.1,\j*1.1) rectangle ++(1.1,1.1); \fi
+    \draw[cRule] (\i*1.1,\j*1.1) rectangle ++(1.1,1.1);
+  }
+  \draw[cInkB, line width=0.8pt] (0,0) rectangle (7.7,4.4);
+  % one inner cell
+  \draw[c1, line width=1.1pt] (3.3,1.1) rectangle ++(1.1,1.1);
+  \foreach \a in {0,90,180,270} {
+    \draw[flow, draw=c1] ($(3.85,1.65)+(\a:0.25)$) -- ($(3.85,1.65)+(\a:0.85)$);
+    \draw[flow, draw=c3] ($(3.85,1.65)+(\a+20:1.3)$) -- ($(3.85,1.65)+(\a+20:0.6)$);
+  }
+  % an edge cell
+  \draw[c2, line width=1.1pt] (0,2.2) rectangle ++(1.1,1.1);
+  \draw[flow, draw=c2] (0.3,2.75) -- (-0.7,2.75);
+  \node[note, anchor=east] at (-0.8,2.75) {می‌گریزد};
+  \node[note, anchor=west, align=left] at (8.0,1.65) {حجم کوچک درونی:\\ ورودی برابر خروجی};
+  \node[note, anchor=west, align=left] at (8.0,3.6) {حجم کوچک لبه:\\ ورودی کمتر};
+\end{tikzpicture}}
+\end{document}

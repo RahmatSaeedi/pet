@@ -1,0 +1,24 @@
+% Chapter 10, lesson b-why: radial flux of the equivalent HRR cylinder from
+% one-group theory (thermal constants, same k_inf) and the thermal flux of
+% two-group theory, each relative to its fuel average.
+% Data: diagrams/data/ch10-onetwo.csv (companion/ch10/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=35, ymin=0, ymax=7.4,
+      xtick={0,5,...,35}, ytick={0,1,...,7},
+      xlabel={فاصله از محور قلب $r$ (cm)}, ylabel={نسبت به میانگین در سوخت}]
+    \fill[c1!12] (axis cs:0,0) rectangle (axis cs:4.456,7.4);
+    \fill[c4!8] (axis cs:4.456,0) rectangle (axis cs:22.72,7.4);
+    \fill[c1!12] (axis cs:22.72,0) rectangle (axis cs:35,7.4);
+    \addplot[sInk, restrict x to domain=0:35] table[x=r, y=one, col sep=comma] {data/ch10-onetwo.csv};
+    \addplot[s2, restrict x to domain=0:35] table[x=r, y=two, col sep=comma] {data/ch10-onetwo.csv};
+    \node[note, anchor=south] at (axis cs:2.23,7.4) {آب};
+    \node[note, anchor=south] at (axis cs:13.6,7.4) {سوخت};
+    \node[note, anchor=south] at (axis cs:29,7.4) {آب};
+    \node[note, anchor=west, text=cInk] at (axis cs:5.0,5.6) {شار حرارتی، نظریه دوگروهی};
+    \node[note, anchor=west, text=cInk] at (axis cs:8.2,2.0) {شار، نظریه تک‌گروهی};
+    \draw[cInkB, line width=0.4pt] (axis cs:5.0,5.55) -- (axis cs:2.6,5.3);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

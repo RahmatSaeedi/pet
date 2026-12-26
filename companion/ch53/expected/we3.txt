@@ -1,0 +1,15 @@
+WL1   reaches 6 of 8 vials (0.750), sites S_a,S_b,S_c
+WL2   reaches 2 of 8 vials (0.250), sites S_d
+KIT1  reaches 6 of 8 vials (0.750), sites S_a,S_b,S_c
+KIT2  reaches 2 of 8 vials (0.250), sites S_d
+RUN2  reaches 4 of 8 vials (0.500), sites S_b,S_c
+backward V5 ...................... B2,KIT1,RUN2,WL1
+backward V6 ...................... B3,KIT1,RUN2,WL1
+common to V5 and V6 .............. KIT1,RUN2,WL1
+common to V1, V5, V6 ............. KIT1,WL1
+nodes and edges .................. 23, 27
+clock error ...................... 2.0 min
+decay-correction error 1-exp(-ln2 dt/T) .. 0.01255
+first order ln2 dt/T ............. 0.01263
+links that differ after altering record 3 .. 6
+clock error that makes 3 percent .. 4.82 min

@@ -1,0 +1,23 @@
+% Chapter 27: the A = 99 chain from fission to Mo-99, with what fission puts in at every station (atoms per 10 000 fissions, ENDF/B-VIII.0, thermal U-235).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{n/.style={minimum width=27mm, minimum height=12mm, align=center},
+           feed/.style={-{Stealth[length=2mm]}, line width=0.8pt, draw=c5}}
+  \node[blkB, n] (zr) at (12.6,0) {زیرکونیم ۹۹\\ $2.1\ \mathrm s$};
+  \node[blkA, n] (nbm) at (7.2,1.5) {نیوبیم ۹۹m\\ $2.5\ \mathrm{min}$};
+  \node[blkA, n] (nb) at (7.2,-1.5) {نیوبیم ۹۹\\ $15\ \mathrm s$};
+  \node[blkC, n, line width=1.4pt] (mo) at (0,0) {مولیبدن ۹۹\\ $65.924\ \mathrm h$};
+  \draw[flow] (zr) -- node[above right, note] {$36\%$} (nbm.east);
+  \draw[flow] (zr) -- node[below right, note] {$64\%$} (nb.east);
+  \draw[flow] (nbm.west) -- (mo);
+  \draw[flow] (nb.west) -- (mo);
+  \draw[flowinfo] (nbm) -- node[right, note] {$2\%$} (nb);
+  \draw[feed] (12.6,2.6) -- node[right, note, pos=0.2] {$562.9$} (zr);
+  \draw[feed] (7.2,3.6) -- node[right, note, pos=0.2] {$40.7$} (nbm);
+  \draw[feed] (7.2,-3.6) -- node[right, note, pos=0.2] {$3.0$} (nb);
+  \draw[feed] (0,2.6) -- node[right, note, pos=0.2] {$4.3$} (mo);
+  \node[note, text=c5] at (3.3,3.2) {پیکان‌های سرخ: اتم‌هایی که\\ ده هزار شکافت می‌دهد};
+  \node[note] at (0,-1.6) {جمع: $610.9$ اتم};
+\end{tikzpicture}}
+\end{document}

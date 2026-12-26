@@ -1,0 +1,35 @@
+FDG patients per day: 15; injections every 22 min, 08:00 to 13:15
+administered activity ............ 250 MBq
+post-EOS efficiency (QC x syringe) .. 0.931
+
+one batch
+batch            EOB    EOS  A_EOS GBq  A_EOB GBq
+-------------  -----  -----  ---------  ---------
+patients 1-15  06:40  07:15       17.4       31.4
+  total activity at EOB .......... 31.4 GBq
+
+two batches
+batch            EOB    EOS  A_EOS GBq  A_EOB GBq
+-------------  -----  -----  ---------  ---------
+patients 1-8   06:40  07:15        4.9        9.0
+patients 9-15  09:40  10:15        4.0        7.2
+  total activity at EOB .......... 16.2 GBq
+
+last / first patient (one batch) .. 7.31
+sum of injected activity ......... 3.75 GBq
+EOB total, one / two batches ..... 1.94
+largest single EOB (run cap 333 GBq) .. 31.4 GBq
+
+The day with three scanners: 23.2, so 23 FDG patients, every 15 min,
+08:00 to 13:30; q = 1.0993
+batches  patients    EOB  sum of q^j  A_EOB GBq
+-------  --------  -----  ----------  ---------
+1            1-23  06:40       78.85      50.93
+2            1-12  06:40       21.30      13.76
+2           13-23  09:40       18.47      11.93
+3             1-8  06:40       11.41       7.37
+3            9-16  08:40       11.41       7.37
+3           17-23  10:40        9.47       6.12
+totals for 1 / 2 / 3 batches ..... 50.9 / 25.7 / 20.9 GBq
+two batches, per patient ......... 1.12 GBq
+two batches, over the two-scanner day .. 1.59

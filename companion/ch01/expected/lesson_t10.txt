@@ -1,0 +1,17 @@
+Time until a fraction p of the activity is left: t_p = T log2(1/p)
+log2(10) ......................... 3.3219
+nuclide  T1/2 min  p=1/2  p=1/4  p=1/10
+-------  --------  -----  -----  ------
+C-11       20.364   20.4   40.7    67.6
+Ga-68      67.710   67.7  135.4   224.9
+F-18      109.770  109.8  219.5   364.6
+
+Reactor products and generator daughters (sec-ch01-d-class)
+nuclide  T1/2 h  t10 h  t10 d
+-------  ------  -----  -----
+Tc-99m     6.01   20.0    0.8
+Mo-99     65.92  219.0    9.1
+I-131    192.60  639.8   26.7
+Lu-177   159.46  529.7   22.1
+Lu-177 left after 10 h ........... 95.7 %
+C-11 left after 2 h .............. 1.7 %

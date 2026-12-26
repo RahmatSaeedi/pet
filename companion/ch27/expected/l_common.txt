@@ -1,0 +1,81 @@
+Units 5, 4, 3; need 6; q = 0.2; one event, c = 0.05, stops 5 and 4 together
+independent part q' of units 5 and 4 .. 0.1579
+  no event: 5 and 4 out .......... 0.0199
+  no event: 5 and 3 out .......... 0.0266
+  no event: 4 and 3 out .......... 0.0266
+  no event: all out .............. 0.0050
+P(short | no event) .............. 0.0781
+P(short | event) ................. 1.0000
+P(short), shared cause ........... 0.1242
+P(short), all independent ........ 0.1040
+
+============================================================
+ten published units
+Shared causes and planned weeks
+European units, weekly sum ....... 20000
+the other units, weekly sum ...... 10590
+P(rest < 10 000 | Europe out) .... 0.4232
+P(rest < 13 500 | Europe out) .... 1.0000
+
+c       P(< D)  ratio  P(< 1.35 D)  ratio
+-----  -------  -----  -----------  -----
+0.000  0.00269   1.00      0.01397   1.00
+0.005  0.00461   1.71      0.01806   1.29
+0.010  0.00654   2.43      0.02218   1.59
+0.020  0.01042   3.87      0.03051   2.18
+0.050  0.02225   8.26      0.05625   4.03
+P_no for c = 0.01 ................ 0.00233
+c = probability of the common event in a week; q of every unit stays 0.15
+
+unit        weeks  planned-off share
+----------  -----  -----------------
+BR-2           29              0.442
+HFR            38              0.269
+LVR-15         30              0.423
+MARIA          36              0.308
+MURR           52              0.000
+OPAL           44              0.154
+RA-3/RA-10     46              0.115
+SAFARI-1       44              0.154
+RIAR           50              0.038
+KARPOV         48              0.077
+capacity-weighted planned-off share .. 0.277
+random calendar: P(< D) .......... 0.0166
+random calendar: P(< 1.35 D) ..... 0.0795
+  weeks per year (< D) ........... 0.9
+  weeks per year (< 1.35 D) ...... 4.1
+
+============================================================
+without MURR
+Shared causes and planned weeks
+European units, weekly sum ....... 20000
+the other units, weekly sum ...... 7590
+P(rest < 10 000 | Europe out) .... 1.0000
+P(rest < 13 500 | Europe out) .... 1.0000
+
+c       P(< D)  ratio  P(< 1.35 D)  ratio
+-----  -------  -----  -----------  -----
+0.000  0.00937   1.00      0.03417   1.00
+0.005  0.01373   1.47      0.03720   1.09
+0.010  0.01812   1.93      0.04027   1.18
+0.020  0.02695   2.88      0.04656   1.36
+0.050  0.05403   5.77      0.06670   1.95
+P_no for c = 0.01 ................ 0.00820
+c = probability of the common event in a week; q of every unit stays 0.15
+
+unit        weeks  planned-off share
+----------  -----  -----------------
+BR-2           29              0.442
+HFR            38              0.269
+LVR-15         30              0.423
+MARIA          36              0.308
+OPAL           44              0.154
+RA-3/RA-10     46              0.115
+SAFARI-1       44              0.154
+RIAR           50              0.038
+KARPOV         48              0.077
+capacity-weighted planned-off share .. 0.307
+random calendar: P(< D) .......... 0.0740
+random calendar: P(< 1.35 D) ..... 0.1792
+  weeks per year (< D) ........... 3.8
+  weeks per year (< 1.35 D) ...... 9.3

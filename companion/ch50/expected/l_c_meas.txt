@@ -1,0 +1,21 @@
+Lesson c3: the Nernst slope and the conductivity cell
+slope RT ln10/F at 0 C ........... 54.199 mV/pH
+slope RT ln10/F at 25 C .......... 59.159 mV/pH
+slope RT ln10/F at 38 C .......... 61.739 mV/pH
+slope RT ln10/F at 50 C .......... 64.120 mV/pH
+
+one-point calibration at pH 7.00; true slope at 38 C, meter assumes 25 C
+true pH   pH shown   error
+   7.00      7.000   +0.000
+   6.00      5.956   -0.044
+   5.60      5.539   -0.061
+   5.00      4.913   -0.087
+   4.00      3.869   -0.131
+
+cell constant K = L/A: kappa = K G
+K   0.1 /cm  kappa    1.0 uS/cm  G 1.00e-05 S  R 1.00e+05 ohm
+K   0.1 /cm  kappa  100.0 uS/cm  G 1.00e-03 S  R 1.00e+03 ohm
+K   1.0 /cm  kappa    1.0 uS/cm  G 1.00e-06 S  R 1.00e+06 ohm
+K   1.0 /cm  kappa  100.0 uS/cm  G 1.00e-04 S  R 1.00e+04 ohm
+K  10.0 /cm  kappa    1.0 uS/cm  G 1.00e-07 S  R 1.00e+07 ohm
+K  10.0 /cm  kappa  100.0 uS/cm  G 1.00e-05 S  R 1.00e+05 ohm

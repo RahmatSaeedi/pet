@@ -1,0 +1,29 @@
+Ten items, log-sd 0.35, each budget and each date safe at 0.8; n = 400000
+rho  money suffices      se  all dates (sample)  all dates (exact)
+---  --------------  ------  ------------------  -----------------
+0.0          0.9823  0.0002              0.1075             0.1074
+0.3          0.8846  0.0005              0.2743             0.2754
+0.6          0.8338  0.0006              0.4389             0.4411
+0.9          0.8057  0.0006              0.6417             0.6435
+1.0          0.7989  0.0006              0.7989             0.8000
+
+0.8 to the tenth ................. 0.1074
+largest se of the table .......... 0.00063
+
+Pencil version: two items, 8 with 0.8, 'high' with 0.2; budget 10 each
+high  common cause  money  dates
+----  ------------  -----  -----
+11     independent   0.96   0.64
+11       one cause   0.80   0.80
+13     independent   0.64   0.64
+13       one cause   0.80   0.80
+
+Number of items (independent / rho 0.3), money and dates
+k   money 0  dates 0  money 0.3  dates 0.3
+--  -------  -------  ---------  ---------
+2     0.853    0.640      0.830      0.666
+3     0.891    0.512      0.848      0.570
+5     0.936    0.328      0.865      0.440
+10    0.982    0.107      0.883      0.275
+20    0.998    0.012      0.892      0.151
+40    1.000    0.000      0.898      0.074

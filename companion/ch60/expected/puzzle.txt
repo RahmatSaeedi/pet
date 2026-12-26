@@ -1,0 +1,170 @@
+mean rooms in the full hours ..... 3.911
+rooms of the timetable, all on time .. 4
+
+plan with 4 rooms, 40000 days, seed 60; patients without a free room
+case     per day     se  days %  >5 min  min each  min/day
+-------  -------  -----  ------  ------  --------  -------
+base       6.973  0.017    98.0   4.751       9.6     66.6
+ontime     4.862  0.017    90.3   2.891       8.1     39.5
+fast       4.902  0.014    96.5   2.390       5.8     28.2
+room       0.267  0.004    14.8   0.099       4.9      1.3
+slow       0.970  0.006    52.6   0.295       4.0      3.9
+both       0.557  0.005    30.0   0.141       3.5      2.0
+filled4   16.512  0.009   100.0  16.078      43.2    713.3
+filled6    1.197  0.010    44.4   0.494       5.4      6.5
+noshow0    9.798  0.011   100.0   7.086      10.5    102.7
+both: on time and faster scanner; filled: slot 35 min, 11 patients per scanner
+filled: mean rooms, patients who come .. 5.03, 20.9
+free minutes of a room, 4 and 5 rooms .. 2.0, 24.5
+lateness: mean, sd; scan room: sd .. 3.19, 4.67, 6.34 min
+
+rooms, base inputs
+rooms  per day      se  days %  >5 min/d  min each  per year
+-----  -------  ------  ------  --------  --------  --------
+3      13.7415  0.0078  100.00   13.6003      54.3    3435.4
+4       6.9726  0.0171   98.04    4.7512       9.6    1743.1
+5       0.2669  0.0040   14.85    0.0991       4.9      66.7
+6       0.0010  0.0002    0.08    0.0001       3.0       0.2
+7       0.0000  0.0000    0.00    0.0000       0.0       0.0
+days per row ..................... 40000
+
+four rooms: which scatter makes the wait
+scatter              4 rooms  5 rooms  6 rooms
+-------------------  -------  -------  -------
+both                   6.973   0.2669   0.0010
+only late patients     6.193   0.0089   0.0000
+only scan-room time    4.862   0.1151   0.0002
+none                   0.000   0.0000   0.0000
+of those who wait, came on time .. 60.2 %
+of all who came, came on time .... 50.0 %
+rooms full in the full hours, simulated .. 3.930
+mean stay in the room, simulated .. 94.30 min
+
+one input alone: rooms of the plan, then waiting per day in the five cases
+input           x  plan  fill  base  ontime  fast  room  slow
+-----------  ----  ----  ----  ----  ------  ----  ----  ----
+acq          0.50     6  0.84  1.20    0.61  0.20  0.03  0.00
+acq          0.75     5  0.88  2.49    1.41  0.63  0.05  0.02
+acq          0.90     5  0.82  0.65    0.33  0.05  0.01  0.00
+acq          1.10     4  0.94  3.89    2.29  1.86  0.06  0.31
+acq          1.25     4  0.88  1.88    1.03  0.43  0.01  0.06
+acq          1.50     4  0.80  0.27    0.13  0.02  0.00  0.00
+overhead     0.50     6  0.90  3.42    0.89  0.98  0.03  0.00
+overhead     0.75     5  0.91  3.45    1.58  1.09  0.05  0.04
+overhead     0.90     5  0.83  0.71    0.31  0.07  0.00  0.00
+overhead     1.10     4  0.93  3.55    2.19  1.59  0.06  0.28
+overhead     1.25     4  0.86  1.12    0.70  0.23  0.01  0.05
+overhead     1.50     4  0.77  0.28    0.19  0.01  0.00  0.01
+prep         0.50     4  0.89  3.29    1.98  1.03  0.07  0.15
+prep         0.75     4  0.94  4.99    3.16  2.42  0.14  0.40
+prep         0.90     4  0.96  6.14    4.14  3.76  0.21  0.68
+prep         1.10     4  0.99  7.69    5.78  5.98  0.37  1.33
+prep         1.25     5  0.82  0.54    0.27  0.03  0.00  0.00
+prep         1.50     5  0.85  1.00    0.53  0.11  0.01  0.01
+inject       0.50     4  0.95  5.62    3.67  3.10  0.17  0.55
+inject       0.75     4  0.96  6.28    4.25  3.95  0.22  0.73
+inject       0.90     4  0.97  6.67    4.65  4.49  0.25  0.87
+inject       1.10     4  0.98  7.18    5.21  5.23  0.30  1.08
+inject       1.25     4  0.99  7.57    5.63  5.80  0.35  1.26
+inject       1.50     5  0.80  0.44    0.21  0.02  0.00  0.00
+clean        0.50     4  0.93  4.86    3.06  2.30  0.13  0.38
+clean        0.75     4  0.96  5.87    3.90  3.42  0.19  0.61
+clean        0.90     4  0.97  6.51    4.50  4.27  0.24  0.81
+clean        1.10     4  0.99  7.33    5.38  5.46  0.32  1.14
+clean        1.25     4  1.00  7.91    6.07  6.32  0.40  1.46
+clean        1.50     5  0.82  0.57    0.28  0.03  0.00  0.00
+uptake       0.50     3  0.86  4.08    2.52  1.17  0.09  0.33
+uptake       0.75     4  0.81  1.20    0.65  0.13  0.02  0.01
+uptake       0.90     4  0.91  3.91    2.38  1.46  0.09  0.23
+uptake       1.10     5  0.84  0.79    0.41  0.07  0.01  0.00
+uptake       1.25     5  0.92  2.88    1.68  0.91  0.05  0.06
+uptake       1.50     6  0.87  0.81    0.42  0.10  0.01  0.00
+lateness_sd  0.50     4  0.98  6.36    4.92  3.43  0.16  0.29
+lateness_sd  0.75     4  0.98  6.72    4.92  4.32  0.21  0.53
+lateness_sd  0.90     4  0.98  6.85    4.92  4.67  0.24  0.77
+lateness_sd  1.10     4  0.98  6.98    4.92  5.02  0.31  1.17
+lateness_sd  1.25     4  0.98  7.07    4.92  5.23  0.38  1.49
+lateness_sd  1.50     4  0.98  7.19    4.92  5.51  0.54  2.00
+overhead_cv  0.50     4  0.98  6.57    4.07  4.61  0.06  0.63
+overhead_cv  0.75     4  0.98  6.75    4.61  4.71  0.14  0.77
+overhead_cv  0.90     4  0.98  6.86    4.81  4.80  0.22  0.89
+overhead_cv  1.10     4  0.98  6.99    5.03  4.93  0.34  1.07
+overhead_cv  1.25     4  0.98  7.07    5.16  5.04  0.44  1.21
+overhead_cv  1.50     4  0.98  7.19    5.33  5.19  0.60  1.44
+acq_cv       0.50     4  0.98  6.92    4.90  4.86  0.27  0.97
+acq_cv       0.75     4  0.98  6.92    4.91  4.86  0.28  0.97
+acq_cv       0.90     4  0.98  6.92    4.91  4.86  0.28  0.97
+acq_cv       1.10     4  0.98  6.92    4.93  4.87  0.28  0.98
+acq_cv       1.25     4  0.98  6.92    4.94  4.87  0.28  0.98
+acq_cv       1.50     4  0.98  6.94    4.96  4.87  0.28  0.98
+no_show      0.50     4  0.98  8.16    6.02  5.72  0.37  1.15
+no_show      0.75     4  0.98  7.50    5.43  5.25  0.32  1.05
+no_show      0.90     4  0.98  7.17    5.13  5.03  0.30  1.01
+no_show      1.10     4  0.98  6.67    4.69  4.69  0.26  0.94
+no_show      1.25     4  0.98  6.33    4.40  4.47  0.24  0.90
+no_show      1.50     4  0.98  5.79    3.91  4.10  0.20  0.82
+
+all ten inputs together, random plans, every plan with its own days
+plans per range; days per plan; seed .. 1000; 2000; 61
+can: plans with more than one waiting patient a day; below: shares of these, %
+< = > : with the room fewer, as many, more wait than with the other
+10 %: can ........................ 72.6 %
+   against on time    < = > ...... 100.0  0.0  0.0
+   against faster     < = > ...... 100.0  0.0  0.0
+   against 5 min more < = > ...... 86.5  0.6  12.9
+   at least halved by the room ... 100.0 %
+25 %: can ........................ 74.7 %
+   against on time    < = > ...... 100.0  0.0  0.0
+   against faster     < = > ...... 100.0  0.0  0.0
+   against 5 min more < = > ...... 76.7  0.3  23.0
+   at least halved by the room ... 100.0 %
+50 %: can ........................ 74.3 %
+   against on time    < = > ...... 100.0  0.0  0.0
+   against faster     < = > ...... 99.7  0.0  0.3
+   against 5 min more < = > ...... 66.9  0.4  32.7
+   at least halved by the room ... 100.0 %
+all plans above, sorted by fill = mean rooms / rooms of the plan
+fill       plans  > 1 waits %  median plan  median +1
+---------  -----  -----------  -----------  ---------
+0.00-0.80    140         10.0         0.43      0.001
+0.80-0.85    765         25.2         0.67      0.003
+0.85-0.90    683         87.8         1.79      0.017
+0.90-0.95    687         99.6         3.91      0.073
+0.95-1.00    725        100.0         6.22      0.202
+
+the form changed: base inputs, 40000 days; then 300 random plans (+-25 %),
+2000 own days each
+shares (%) of the plans with > 1 waiting; min: room < fast in minutes waited
+form                    base  ontime  fast  room  slow  <ont  <fast  min  can
+----------------------  ----  ------  ----  ----  ----  ----  -----  ---  ---
+as in the chapter       6.97    4.86  4.90  0.27  0.97   100    100  100  214
+early or late           6.67    4.86  4.82  0.26  0.93   100    100  100  206
+a few very late         6.69    4.86  4.12  0.18  0.45   100    100  100  179
+scan exponential        7.80    5.82  6.55  2.78  4.08   100     87   27  300
+1 scan in 20 doubled    7.69    5.89  5.47  1.34  2.19   100     79   47  291
+own scanner             7.30    5.29  4.99  0.37  1.08   100    100  100  236
+waits outside the room  4.33    0.00  4.33  0.00  0.48     0    100  100  113
+no timetable            9.45    9.45  8.93  5.95  7.76   100    100  100  300
+lateness of a clinic    5.63    4.86  2.39  0.34  1.13   100    100  100  230
+scan scatter, centre    7.52    5.80  5.28  0.93  1.92   100     89   64  280
+same, acq. only         7.22    5.35  4.96  0.47  1.26   100    100   99  239
+both published          6.38    5.80  3.06  0.96  2.02   100    100   92  290
+both, acq. only         6.00    5.35  2.48  0.52  1.38   100    100  100  261
+
+the published scatter: patients waiting per day against the number of rooms
+form                     4      5       6       7
+--------------------  ----  -----  ------  ------
+as in the chapter     6.97  0.267  0.0010  0.0000
+lateness of a clinic  5.63  0.345  0.0036  0.0000
+scan scatter, centre  7.52  0.932  0.0696  0.0030
+same, acq. only       7.22  0.465  0.0069  0.0000
+both published        6.38  0.962  0.0770  0.0035
+both, acq. only       6.00  0.518  0.0115  0.0001
+
+scanners  plan  gap +1   base  ontime  fast  room  slow
+--------  ----  ------  -----  ------  ----  ----  ----
+1            2    47.0   3.97    2.86  2.84  0.01  0.59
+2            4    24.5   6.97    4.86  4.90  0.27  0.97
+3            6    17.0   9.34    6.26  6.25  0.87  0.99
+4            8    13.2  11.30    7.23  7.25  1.58  0.89
+8           16     7.6  15.71    8.11  9.33  3.79  0.24

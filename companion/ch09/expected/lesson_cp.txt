@@ -1,0 +1,45 @@
+tau     E3(tau)
+------  -------
+0.0000  0.50000
+0.0100  0.49028
+0.0610  0.44598
+0.1000  0.41629
+0.4864  0.22611
+0.5000  0.22160
+1.0000  0.10969
+2.0000  0.03013
+2 E3 at the meat thickness: share that crosses the meat .. 0.8920
+meat optical thickness (transport) .. 0.0610
+escape probability from the meat .. 0.8860
+first-collision probability in meat .. 0.1140
+
+CP region fluxes relative to the meat; thermal absorption by region
+region  phi/phi_meat
+------  ------------
+meat          1.0000
+clad          1.0181
+water         1.0658
+extra         1.0805
+absorber    Sigma_a w zeta   share
+----------  --------------  ------
+U in meat         0.026097  0.9036
+Al in meat        0.000153  0.0053
+clad              0.000365  0.0126
+water             0.001793  0.0621
+extra             0.000473  0.0164
+f (collision probability) ........ 0.9036
+
+Two-region cell (meat, averaged moderator): zeta from P_FF
+optical thickness meat / moderator (full) .. 0.0610 / 0.4864
+C = 2 E3(moderator), T = 2 E3(meat) .. 0.4522, 0.8920
+Sa_F/St_F and Sa_F V_F/(St_M V_M) .. 0.8610, 0.1079
+P_FF from                    P_FF    zeta
+-------------------------  ------  ------
+single slab                0.1140  1.0029
+Dancoff re-entry estimate  0.1866  1.0896
+image sum (program)        0.1659  1.0633
+four-region CP, moderator volume average .. 1.0593
+diffusion zeta (lesson_diff) ..... 1.00718
+(zeta_CP - 1)/(zeta_diff - 1) .... 8.3
+diffusion zeta, meat 10 times thicker .. 1.1426
+meat factor for diffusion to reach zeta_CP .. 5.51

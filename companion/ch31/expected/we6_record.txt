@@ -1,0 +1,18 @@
+WE 31-6: decision record, number of beam tubes
+loss of NTD+NAA value from the first tube .. 2370.6
+loss from the second tube ........ 3019.9
+criterion: total value, weights are the decision owner's
+
+NTD t/yr  NTD pos  free pos  cost first tube
+--------  -------  --------  ---------------
+50          2.137     4.488              0.0
+100         4.273     2.352              0.0
+150         6.410     0.215           2370.6
+200         8.547     0.000           3019.9
+cost of the first tube = NTD value x (1 - free positions), floor 0
+
+demand at which the best number of tubes changes, beam weight 2800
+t/yr per position ................ 23.401
+second tube pays below (t/yr) .... 129.9
+first tube pays below (t/yr) ..... 153.3
+base demand (t/yr) ............... 150

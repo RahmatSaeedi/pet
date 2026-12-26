@@ -1,0 +1,16 @@
+record: 1560 samples, step 0.02 s, peak 0.31882 g
+oscillator T 1 s, damping 0.02: peak 0.15164 m   printed 0.15163 m
+two storeys: w 6.283 12.566 rad/s
+  top displacement 0.2012 m   printed 0.202 m
+  base shear       40.827 kN  printed 40.72 kN
+  root of sum of squares: 0.2035 m  40.90 kN   printed 0.2052 m 41.08 kN
+printed spectrum values: 0.153 m at 1 s and 0.0645 m at 0.5 s (same source)
+  T 0.49 s: 0.0641 m
+  T 0.50 s: 0.0680 m
+  T 0.99 s: 0.1532 m
+  T 1.00 s: 0.1516 m
+  T 1.00 s, step 0.005 s: 0.1516 m
+same record scaled to 0.2422 g, book building and 4 Hz box:
+  ground 4 Hz  0.728 g   linear 0.286  ellipse 0.082
+  roof rigid   0.875 g   linear 0.376  ellipse 0.119
+  roof 4 Hz    2.814 g   linear 1.983  ellipse 1.991

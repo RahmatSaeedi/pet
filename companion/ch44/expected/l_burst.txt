@@ -1,0 +1,58 @@
+quiet day: 6 alarms per hour, 45 s each
+busy share with alarms ........... 0.0750
+busy share with alarms and the hot-cell cycle .. 0.4108
+mean wait of the M/M/1 formula ... 3.65 s
+mean wait plus service ........... 48.65 s
+
+drill: 20 alarms 3 s apart; number 17 matters; 300 s to answer it
+rings at ......................... 48 s
+starts to be answered at ......... 720 s
+answered after (from its ringing) .. 717 s
+late by .......................... 417 s
+last alarm of the list finished at .. 900 s
+
+one change at a time: time from ringing to answer
+  nothing changed                                       717.0 s   late
+  quiet rate halved (3 per hour)                        717.0 s   late
+  quiet rate zero                                       717.0 s   late
+  45 s -> 22.5 s                                        334.5 s   late
+  45 s -> 30 s                                          462.0 s   late
+  half as many alarms (number 9 of 10)                  381.0 s   late
+  two persons share the list                            357.0 s   late
+  the same alarms over 10 min (30 s apart)              285.0 s   in time
+  newest first                                          222.0 s   in time
+  the important one first                                87.0 s   in time
+  consequences shown as one line (3 lines, number 3)     87.0 s   in time
+service time at which arrival order is just in time .. 20.47 s
+largest position answered in time .. 7
+random order: share in time ...... 0.276
+arrival order with quiet-day alarms mixed in, mean .. 722.4 s
+  share late ..................... 1.0000
+important first with quiet-day alarms, mean .. 85.5 s
+  share late ..................... 0.0000
+
+each input moved alone to its two ends, by 10, 25, 50 %, arrival order:
+answer time minus time available, s
+  alarms from the fault     333.0   501.0 |  249.0   585.0 |   39.0   795.0
+  place in the list         333.0   501.0 |  249.0   543.0 |   39.0   543.0
+  seconds per alarm         340.5   493.5 |  225.8   608.2 |   34.5   799.5
+  gap between alarms        421.8   412.2 |  429.0   405.0 |  441.0   393.0
+  time available            447.0   387.0 |  492.0   342.0 |  567.0   267.0
+
+all five inputs moved together at random, 20000 draws each:
+range    late, arrival order    in time, important first   in time, half the s
+   10 %      1.0000                 1.0000                         0.2046
+   25 %      0.9992                 1.0000                         0.3919
+   50 %      0.8847                 1.0000                         0.5084
+
+lesson example: 8 alarms, 5 s apart, 45 s each:
+number, rings, starts, finished, ringing to answer
+  1:   0    0   45   45
+  2:   5   45   90   85
+  3:  10   90  135  125
+  4:  15  135  180  165
+  5:  20  180  225  205
+  6:  25  225  270  245
+  7:  30  270  315  285
+  8:  35  315  360  325
+mean wait before the start of the answer .. 140.0 s

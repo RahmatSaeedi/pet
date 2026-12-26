@@ -1,0 +1,12 @@
+Lesson f-dispersion: what the benchmark meat could be made of
+meat volume per element (Ch 6) ... 443.39 cm3
+uranium density (Ch 6) ........... 4.3979 g/cm3
+meat density (Ch 6) .............. 6.1082 g/cm3
+uranium mass fraction ............ 0.7200
+fuel phase      rho    w_U  V phase     Al g     V Al   pores
+------------  -----  -----  -------  -------  -------  ------
+UAlx (60/40)   6.40  0.700   0.9817  -0.1745  -0.0647  0.0830
+UAl3           6.80  0.744   0.8693   0.1970   0.0730  0.0577
+U3Si2         12.20  0.927   0.3889   1.3640   0.5054  0.1058
+per cm3 of meat; negative Al mass = impossible with this phase
+a typical as-fabricated porosity .. 0.07

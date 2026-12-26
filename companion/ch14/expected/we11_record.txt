@@ -1,0 +1,30 @@
+WE 14-11: operating-pattern decision record (teaching)
+option           FPD  cycles/a  days down/a  swing pcm
+-------------  -----  --------  -----------  ---------
+A benchmark    40.14     7.749         54.2       1941
+B whole weeks  42.00     7.454         52.2       2031
+C half step    20.07    13.494         94.5        970
+fuel cost (all options) .......... 673.4 EUR/MWd
+spent elements per MWd (all) ..... 0.00623
+
+criterion          weight    A     B     C
+-----------------  ------  ---  ----  ----
+supply_continuity    0.35  9.5  10.0   0.0
+fuel_cost            0.20  5.0   5.0   5.0
+spent_fuel           0.15  5.0   5.0   5.0
+peaking_margin       0.20  0.8   0.0  10.0
+simplicity           0.10  9.5  10.0   0.0
+option         weighted score
+-------------  --------------
+A benchmark             6.200
+B whole weeks           6.250
+C half step             3.750
+
+Weight moved from supply_continuity to peaking_margin
+moved      A      B      C
+-----  -----  -----  -----
+0.00   6.200  6.250  3.750
+0.05   5.767  5.750  4.250
+0.10   5.334  5.250  4.750
+0.20   4.468  4.250  5.750
+A = B when the moved weight is ... 0.037

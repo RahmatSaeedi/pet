@@ -1,0 +1,22 @@
+1, 4 and 9 Lu2O3 rods (80 %) in the trap (finite differences, h = 0.05 cm)
+rate = capture per atom over a thin atom at the same place in the empty trap
+R cm      P  N    rate  rel N=1  inf water  trap mean     min     max
+----  -----  -  ------  -------  ---------  ---------  ------  ------
+0.10  0.973  1  0.1262   1.0000     1.0000     0.9467  0.1262  0.1262
+0.10  0.973  4  0.1123   0.8896     0.8468     0.8440  0.1123  0.1123
+0.10  0.973  9  0.1097   0.8691     0.7514     0.7648  0.1002  0.1143
+0.30  0.997  1  0.0324   1.0000     1.0000     0.8754  0.0324  0.0324
+0.30  0.997  4  0.0247   0.7635     0.7083     0.6838  0.0247  0.0247
+0.30  0.997  9  0.0236   0.7300     0.5737     0.5393  0.0184  0.0262
+0.60  0.999  1  0.0128   1.0000     1.0000     0.8001  0.0128  0.0128
+0.60  0.999  4  0.0081   0.6346     0.6052     0.5656  0.0081  0.0081
+0.60  0.999  9  0.0076   0.5942     0.4637     0.3841  0.0043  0.0092
+rel N=1: mean over the N rods, base the single rod at the centre
+inf water: the same layout by the linear system in infinite water
+trap mean: thermal flux of the water left in the trap over the empty trap
+
+place factor (flux at the place over the trap mean, empty trap)
+centre ........................... 1.460
+2.2 cm to the side ............... 1.208
+corner of the 3 x 3 .............. 1.063
+each place of the 2 x 2 .......... 1.355

@@ -1,0 +1,11 @@
+Levers: centre temperature of the TeO2 capsule
+case                    T_s C  T_c C
+----------------------  -----  -----
+base: He, 50 um, 2 m/s   59.6  163.8
+argon fill              153.2  278.8
+nitrogen fill (air)     121.8  241.8
+He, 20 um gap            51.4  154.8
+He, 200 um gap           99.1  207.2
+velocity 1 m/s           62.7  167.1
+velocity 4 m/s           57.9  162.0
+radius 3 mm (same W/g)   50.0   74.9

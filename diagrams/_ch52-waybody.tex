@@ -1,0 +1,23 @@
+% "The campus and its flows": five flows of Part IX, right to left, all needed by the campus box.
+% Shared body of ch52-way.tex; the other chapters of the Part can reuse it.
+% Before \input, define one switch per flow, "on" (lit) or "off":
+%   \WA water   \WB air   \WC electricity   \WD signal   \WE waste
+\def\wayon{on}
+\tikzset{
+  way/.style    = {draw=cInkB, line width=0.6pt, rounded corners=2pt, minimum width=23mm,
+                   minimum height=11mm, text width=21mm, align=center, inner sep=1mm,
+                   font=\footnotesize, text=cInk},
+  wayoff/.style = {way, draw=cRule, fill=white, text=cMuted}}
+\newcommand{\WayBox}[5]{% x, switch, colour, name, text
+  \ifx#2\wayon \node[way, fill=#3!16, draw=#3, line width=0.9pt] (#4) at (#1,0) {#5};%
+  \else \node[wayoff] (#4) at (#1,0) {#5};\fi}
+\babelsublr{\begin{tikzpicture}
+  \WayBox{12}{\WA}{c1}{wa}{آب}
+  \WayBox{9}{\WB}{c3}{wb}{هوا}
+  \WayBox{6}{\WC}{c2}{wc}{برق}
+  \WayBox{3}{\WD}{c4}{wd}{سیگنال}
+  \WayBox{0}{\WE}{c5}{we}{پسماند}
+  \node[way, minimum width=143mm, text width=140mm, fill=cFill] (campus) at (6,-1.9) {پردیس: سیکلوترون، آزمایشگاه داغ، رادیوداروسازی، اتاق تصویربرداری};
+  \foreach \u/\x in {wa/12, wb/9, wc/6, wd/3} \draw[flow, draw=cInkB] (\u.south) -- (\x,-1.35);
+  \draw[flow, draw=cInkB] (0,-1.35) -- (we.south);
+\end{tikzpicture}}

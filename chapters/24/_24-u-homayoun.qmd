@@ -1,0 +1,113 @@
+## پیامدها برای پردیس همایون {#sec-ch24-u-homayoun}
+
+<!--
+  Ledger ids of this chapter (never in reader text):
+  A-460 fast-spectrum model of the ANL group 1; A-461 dpa model scope; A-462 thermal state
+  (final Ch 19-21 hand-overs since 2026-11-30; Ch 13 provisional kept as a base); A-463 oxide feedback thought experiment; A-464 Be reflector
+  teaching problem; A-465 reflector spectrum share; A-466 phi_th/phi_2 in the reflector;
+  A-467 illustrative Be planning fluence; A-468 304L nominal composition; A-469 boron
+  impurity; A-470 6061 mid composition; A-471 restrained dT; A-472 service years of an
+  Al structure; A-473 water-to-wall thicknesses; A-474 concrete years; A-475 Be
+  histories; A-476 Be replacement relative costs. A-477...A-479 unused.
+  Unknowns: U-230 no oxide correlation validated for the HRR range (q'' 0.23-0.58
+  MW/m2 mean to hot spot, 3.06 m/s; l_griess.txt): Griess and Pawel differ by x100; U-231 Al vacancy formation
+  energy (0.62 eV) seen only in a snippet; U-232 Ni-59(n,alpha) thermal value
+  (ENDF/B-VIII.0 12.41 b; measurements 13.7 and 18.0 b in snippets); U-233 shape
+  of the reflector spectrum above 1 MeV (Be life x1.4-2); U-234 spectrum shape
+  inside ANL group 1 (dpa ~20 %); U-235 ASTM E521 E_d values read via a secondary
+  source; current edition E521-25a not opened; U-236 the benchmark LEU meat
+  (UAlx-Al, 72 wt% U, 4.40 gU/cm3) is not realizable as UAlx; swelling uses a
+  silicide stand-in; U-237 no verified gamma-dose threshold for concrete; U-238
+  SAFARI-1 proceedings title and year from the URL only; U-239 thermal state
+  provisional until the Ch 19/21 hand-overs — CLOSED 2026-11-30: lessons_e,
+  lessons_b and WE 24-1 read the final Ch 19/20/21 hand-overs by name; Ch 13's
+  provisional state is kept only as a comparison base (out['state_prov']).
+  Review round 1 (2026-11-29) adds two unknowns from the U-900+ overflow pool
+  (D-911, the U-230...U-239 block is full):
+  U-900 Al surface energy 1.14 J/m2 (Tyson and Miller 1977) read from a
+  compilation (arXiv:0801.1077), not the paper (register al_surface_energy);
+  U-901 CLOSED 2026-12-11 (v5 rewrite): the revised Kim et al. 2020 equation was read
+  from the page images of the open manuscript, is in the register (materials24.kim2020)
+  and is evaluated in lessons_j.py; it reproduces the paper's own table to its print
+  rounding except one reactor (36.2 for 39). It does not change the published oxide band.
+  Fast flux of the trap positions (no ANL value) is listed under U-233/U-234.
+  D-912 (coordinator, 2026-11-29; accepted chapter proposals D-240 and D-241):
+  materials properties of Part III are owned by Ch 24 (materials24; Ch 19 keeps
+  its materials19 oxide conductivity as a shared key); the oxide thickness goes
+  to Ch 19 as a band (Pawel lower, Griess upper), never one number, until U-230
+  closes. D-240...D-249 are no longer used by this chapter.
+-->
+
+پردیس رآکتوری ندارد و برای ساختن آن هم تصمیمی نگرفته است. عددهای این فصل برای قلب رآکتور همایون‌اند، همان قلب کم‌غنای محک که فقط روی کاغذ هست. ولی پرسش مدیر پرسشی واقعی است: اگر روزی رآکتوری داشتیم، سالخوردگی هر قطعه آن با چه آهنگی پیش می‌رفت؟
+
+### شش نتیجه برای گروه طراحی {#sec-ch24-u-findings}
+
+مدیر یک صفحه می‌خواهد که بتواند به گروه طراحی بدهد. بهرام شش سطر می‌نویسد، با یک عدد و یک نام در هر سطر.
+
+| نتیجه | عدد | برای چه کسی مهم است؟ |
+|:------------------------|:------------------------|:------------------|
+| جذب نوترون، ماده غلاف را تعیین کرده است | غلاف آلومینیمی $1.2$ درصد و غلاف فولادی $18.9$ درصد از نوترون‌های حرارتی جذب‌شده در سلول واحد را جذب می‌کند | گروه قلب، فصل ۱۰ |
+| ضخامت اکسید را نمی‌دانیم، ولی اثر آن بر دما کوچک است | پایان عمر، نقطه داغ، بازه دو رابطه: $0.73$ تا $83$ میکرومتر؛ افت دمای لایه اکسید در این بازه تا ۲۱ کلوین | شیمی آب و فصل‌های ۱۹ و ۲۱ |
+| صفحه ضخیم‌تر می‌شود | فاصله دو صفحه در صفحه میانگین $2.3$ درصد و در نقطه داغ، با سر بالای بازه، $4.8$ درصد کم می‌شود | هیدرولیک، فصل ۲۰ |
+| سازه‌های ماندگار بیشتر با نوترون **حرارتی** تغییر می‌کنند | در تله شار، یک درصد سیلیسیم در ۱۰ سال؛ ۲۶ [appm]{.ltr} هلیم در فولاد در یک سال | نگار، که هدف‌ها را در تله شار می‌گذارد |
+| سم نوترونی بریلیم در خاموشی هم زیاد می‌شود | پس از ۱۰ سال کار، یک توقف $384$ روزه حدود $-1674$ [pcm]{.ltr} در مدل تیغه | بهرام، در پیش‌بینی راه‌اندازی |
+| شار انتگرالی بتن را آب تعیین می‌کند | هر ۲۳ سانتی‌متر آب، شار سریع را به یک‌دهم می‌رساند | سازه استخر، فصل ۴۶ |
+
+: شش نتیجه برای گروه طراحی {#tbl-ch24-results}
+
+سطر چهارم را دوباره ببینید. نگار می‌خواهد هدف‌هایش در تله شار بمانند، جایی که نوترون حرارتی بیشترین است. همان‌جا لوله‌ها و نگهدارنده‌ها زودتر از همه تغییر می‌کنند. پس هر قطعه ثابت تله شار باید از آغاز طوری طراحی شود که روزی بتوان آن را بیرون آورد.
+
+این نتیجه‌ها آموزشی‌اند. هیچ کدام عمر مجاز، حد یا برنامه تعویض نیست.
+
+### عددهایی که فصل‌های دیگر می‌خواهند {#sec-ch24-u-handover}
+
+| عدد | مقدار (م) | پایه آن | چه کسی می‌گیرد؟ |
+|:------------------|:------------------|:------------------------------|:-----------|
+| ضخامت اکسید، یک چرخه، **بازه** | $0.115$ تا $11.87$ میکرومتر | نقطه داغ، $79.50$ درجه؛ رابطه پاول سر پایین بازه و رابطه گریس سر بالای آن | فصل @sec-ch19 |
+| ضخامت اکسید، پایان عمر، **بازه** | $0.729$ تا $82.86$ میکرومتر | همان نقطه، $401$ روز؛ دمای بیشینه برای همه ساعت‌ها ثابت گرفته شده است | فصل @sec-ch19 |
+| سر بالای بازه با روش آمیخته قطعی و آماری فصل @sec-ch21 | $16.73$ و $116.83$ میکرومتر | همان، با $89.04$ درجه (@sec-ch24-e-griess) | فصل @sec-ch19 |
+| ضخامت اکسید، صفحه میانگین، پایان عمر | $33.05$ میکرومتر | گریس، دمای دیواره میانگین $56.29$ درجه | فصل @sec-ch19 |
+| چگالی شکافت مغز | $1.012\times10^{21}\ \mathrm{cm^{-3}}$ | سوختگی ۵۰ درصد، مجموعه میانگین | فصل @sec-ch19 |
+| کاهش فاصله دو صفحه: تورم مغز | $1.44$ و $2.63$ درصد | صفحه میانگین و کران بالای نقطه داغ ($1.4\times1.311$)؛ بدون جای گرفتن تورم در تخلخل؛ داده سوخت سیلیسیدی | فصل‌های @sec-ch20 و @sec-ch21 |
+| کاهش فاصله دو صفحه: اکسید | $0.85$ و $2.12$ درصد | گریس با $\mathrm{pH}$ بین $5.7$ و $7$، هر دو سطح، منهای فلز خورده‌شده؛ صفحه میانگین و نقطه داغ، با سر بالای بازه | فصل‌های @sec-ch20 و @sec-ch21 |
+| کاهش فاصله دو صفحه: جمع | $2.28$ و $4.76$ درصد | جمع دو سطر بالا | فصل‌های @sec-ch20 و @sec-ch21 |
+| ویژگی‌های آلیاژها | @tbl-ch24-alloys | دمای اتاق | فصل‌های @sec-ch19 و @sec-ch23 |
+| [dpa]{.ltr} آلومینیم | $1.54$ برای هر $10^{21}$ نوترون بالای $0.1\ \mathrm{MeV}$ | طیف میانگین قلب | بخش‌های بعد |
+| شار انتگرالی بتن | @tbl-ch24-concrete | چهل سال طرح | فصل @sec-ch46 |
+
+: عددهایی که تحویل می‌دهیم، هر کدام با پایه‌اش {#tbl-ch24-handover}
+
+اکسید را به شکل بازه می‌دهیم. در گستره این رآکتور، جواب یکی از دو رابطه منتشرشده صد برابر جواب دیگری است، و یک عدد تنها این را پنهان می‌کند. کاهش فاصله دو صفحه را هم در سه بخش نام‌دار می‌دهیم، هر کدام با پایه‌اش، تا فصل‌های ۲۰ و ۲۱ بتوانند هر بخش را جدا به کار ببرند.
+
+### داده‌هایی که از فصل‌های دیگر می‌گیریم {#sec-ch24-u-interfaces}
+
+| فصل | چه می‌دهد؟ |
+|:----------|:--------------------------------------------------|
+| ۶ | داده هسته‌ای، طیف شکافت، شار حرارتی بازتابنده و کانال پنوماتیک، و نسبت شار حرارتی به اپی‌ترمال جایگاه‌ها |
+| ۱۰ | شارهای گروهی [ANL]{.ltr}، شار حرارتی تله شار و درون قلب، و مدل تیغه با بازتابنده |
+| ۱۴ | انرژی هر مجموعه تا سوختگی ۵۰ درصد |
+| ۱۸ | چرخه $33.01$ روزه و سال طرح $301.4$ روزه، هر دو بر پایه $k$ محاسبه‌شده [ANL]{.ltr} |
+| ۱۹ تا ۲۱ | شار گرما، سرعت آب، دمای دیواره، و ضریب قله محوری $1.311$ |
+| ۳۳ | سطح مقطع زدایش بتن، برای مقایسه با داده‌های بتن (@sec-ch24-i-concrete) |
+
+: آنچه این فصل از فصل‌های دیگر می‌گیرد {#tbl-ch24-interfaces}
+
+### چه چیزی را نمی‌دانیم؟ {#sec-ch24-u-open}
+
+<!-- Open-item rows map to the ledger: oxide correlation U-230; spectrum shape
+U-233/U-234 (and trap fast flux); real fuel U-236; Ni-59 (n,alpha) U-232; Be swelling
+coefficient U-238; vacancy energy U-231; E_d U-235; Al surface energy U-900; concrete
+gamma U-237 (D-911). U-239 (thermal state) closed 2026-11-30; U-901 (Kim 2020) closed
+2026-12-11. The oxide hand-over rows of tbl-ch24-handover follow D-912. -->
+
+| پرسش باز | چرا مهم است؟ | کجا دنبال می‌شود؟ |
+|:------------------------------|:------------------------------|:------------------|
+| ضخامت اکسید در شار گرمای کم و سرعت کم آب این قلب چقدر است؟ | سر بالای بازه صد برابر سر پایین آن است | اندازه‌گیری در رآکتوری مشابه |
+| شکل طیف بالای یک مگاالکترون‌ولت، به‌ویژه در بازتابنده و تله شار | [dpa]{.ltr} حدود ۲۰ درصد، و عمر بریلیم تا دو برابر | ترابرد، فصل ۱۶؛ پایش‌گرهای شار، فصل ۱۸ |
+| سوخت واقعی قلب چه خواهد بود؟ | سوخت مشخص‌شده در قلب محک را نمی‌توان ساخت؛ تورم را از سوخت سیلیسیدی گرفته‌ایم | انتخاب سوخت |
+| سطح مقطع هلیم‌ساز نیکل ۵۹ [داده نیازمند تأیید] | $12.4$ بارن در کتابخانه، $13.7$ و $18$ در دو اندازه‌گیری که فقط خلاصه‌شان را دیده‌ایم | خواندن مقاله‌ها |
+| ضریب تورم بریلیم [داده نیازمند تأیید] | خمیدگی بلوک با آن متناسب است و عمر بلوک با آن نسبت وارون دارد | مقایسه با داده‌های دیگر |
+| انرژی ساخت تهی‌جا، انرژی سطحی و $E_d$ آلومینیم [داده نیازمند تأیید] | هر سه از منبع دوم خوانده شده‌اند | خواندن منبع‌های اصلی |
+| آیا پرتو گاما هم بتن را ضعیف می‌کند، و از چه دزی؟ | عدد وارسی‌شده‌ای پیدا نکردیم | فصل ۴۶ |
+
+: هفت پرسش باز پس از فصل ۲۴ {#tbl-ch24-open}

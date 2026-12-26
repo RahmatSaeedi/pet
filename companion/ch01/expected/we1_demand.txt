@@ -1,0 +1,52 @@
+Catchment population P = 3.0 million
+
+1) Epidemiology: N = P/1e5 * I * f * n
+indication    I/1e5     f    n  scans/a
+------------  -----  ----  ---  -------
+lung *           15  0.85  3.0     1148
+lymphoma *        7  0.95  4.0      798
+colorectal *     20  0.40  2.0      480
+breast *         22  0.35  2.0      462
+head_neck *       8  0.75  3.0      540
+upper_gi *       12  0.60  2.0      432
+other_onc *      25  0.30  2.0      450
+prostate         15  0.50  2.0      450
+net               3  0.80  2.5      180
+dementia         25  0.10  1.0       75
+FDG indications (*) .............. 4310 scans/a
+all indications .................. 5014 scans/a
+FDG share of the need ............ 85.9 %
+
+2) Capacity of the opening fleet
+patients per day ................. 18
+scans per year ................... 4500 scans/a
+need / capacity .................. 1.11
+
+3) Population benchmark: scanners per million x 2000 scans
+   (initial / developed low / developed high)
+scans per year ................... 6000 / 12000 / 15000
+epidemiology / benchmark initial .. 0.84
+epidemiology / benchmark dev. high .. 0.33
+
+Observed use in four OECD countries (exams per 1000, 2024)
+country  per 1000  scans/a at P
+-------  --------  ------------
+Romania       1.2          3600
+Spain         7.3         21900
+France       15.9         47700
+Denmark      31.1         93300
+epidemiology need, per 1000 ...... 1.67
+Lowest, nearest to our need, and highest of the reported countries
+Colombia / Finland / Denmark ..... 0.3 / 1.6 / 31.1 per 1000
+  highest over lowest ............ 104
+
+Two pieces of news (register: scenarios): rows that change
+indication     f     n  before  after
+----------  ----  ----  ------  -----
+prostate    1.00  3.00     450   1350
+net         1.00  2.50     180    225
+dementia    0.50  1.00      75    375
+need with both ................... 6260 scans/a
+  over the need of today ......... 1.248
+  FDG share ...................... 68.8 %
+  over the capacity of two / three scanners .. 1.39 / 0.93

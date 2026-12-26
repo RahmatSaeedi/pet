@@ -1,0 +1,15 @@
+% Chapter 17: the two-cell fixed-source problem: flux going forward from the
+% source, importance going backward from the detector (expected/l_fixed.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cInkB, line width=0.9pt, fill=cFill] (0,0) rectangle (4.4,3); \draw[cInkB, line width=0.9pt, fill=cFill] (4.4,0) rectangle (8.8,3);
+  \node[text=cInk, font=\small\bfseries] at (2.2,2.65) {خانه ۲: آشکارساز}; \node[text=cInk, font=\small\bfseries] at (6.6,2.65) {خانه ۱: چشمه};
+  \node[text=c1] at (6.6,1.75) {$\phi_1=7.14$}; \node[text=c1] at (2.2,1.75) {$\phi_2=5.71$};
+  \node[text=c2] at (6.6,1.0) {$\phi_1^\dagger=0.0571$}; \node[text=c2] at (2.2,1.0) {$\phi_2^\dagger=0.0857$};
+  \draw[flow, draw=c1, line width=1.2pt] (5.1,2.15) -- (3.7,2.15); \draw[flow, draw=c2, line width=1.2pt] (3.7,0.45) -- (5.1,0.45);
+  \draw[flow, draw=c1] (10.0,1.5) -- (8.85,1.5); \node[text=cInk, anchor=west] at (10.0,1.5) {$q_1=1$};
+  \draw[flow, draw=c2] (-1.2,1.5) -- (-0.05,1.5); \node[text=cInk, anchor=east] at (-1.2,1.5) {$c_2=0.01$};
+  \node[note, text=c1] at (6.6,-0.4) {شار: از چشمه به جلو}; \node[note, text=c2] at (2.2,-0.4) {اهمیت: از آشکارساز به عقب};
+\end{tikzpicture}}
+\end{document}

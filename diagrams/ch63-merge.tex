@@ -1,0 +1,10 @@
+% Chapter 63: lesson f-merge: chance that two people touch one file.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=60mm, xmin=0, xmax=41, ymin=0, ymax=105, xlabel={تعداد پرونده‌هایی که هر نفر عوض می‌کند}, ylabel={احتمال پرونده مشترک (درصد)}]
+    \addplot[s1] table[col sep=comma, x=n, y=p] {data/ch63-merge.csv}; \addplot[only marks, mark=*, mark size=2.2pt, c5] coordinates {(12,30.98)};
+    \node[text=cInk, anchor=north west] at (axis cs:12.6,30) {$12$ از $400$ پرونده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

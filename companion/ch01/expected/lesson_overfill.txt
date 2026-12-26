@@ -1,0 +1,16 @@
+Hospital C: 4 patients, transport 160 min
+need at arrival .................. 1.728 GBq
+overfill factor G = exp(lambda t_tr) .. 2.7465
+allocation at dispatch ........... 4.747 GBq
+longest transport for G_max = 2 .. 109.8 min
+longest transport for G_max = 3 .. 174.0 min
+
+Three hospitals: need at arrival and allocation at dispatch (GBq)
+hospital  t_tr min   need       G  alloc  alloc +20 min
+--------  --------  -----  ------  -----  -------------
+A               40  5.416  1.2873  6.972          7.911
+B               90  3.227  1.7653  5.697          6.463
+C              160  1.728  2.7465  4.747          5.386
+total at dispatch ................ 17.42 GBq
+total with 20 min delay .......... 19.76 GBq
+increase from the delay .......... 13.5 %

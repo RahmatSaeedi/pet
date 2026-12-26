@@ -1,0 +1,16 @@
+sensor dangerous undetected rate lam = 5e-07 /h (teaching, A-740)
+
+T h       lam T       exact     lam T/2  approx err  peak q(T)
+-----  --------  ----------  ----------  ----------  ---------
+24     1.20e-05  6.0000e-06  6.0000e-06    4.00e-06  1.200e-05
+168    8.40e-05  4.1999e-05  4.2000e-05    2.80e-05  8.400e-05
+720    3.60e-04  1.7998e-04  1.8000e-04    1.20e-04  3.599e-04
+2160   1.08e-03  5.3981e-04  5.4000e-04    3.60e-04  1.079e-03
+8766   4.38e-03  2.1883e-03  2.1915e-03    1.46e-03  4.373e-03
+43830  2.19e-02  1.0878e-02  1.0958e-02    7.32e-03  2.168e-02
+
+hidden-failure sampling, T = 720 h, 400000 samples
+simulated mean unavailability .... 1.5988e-04
+standard error of that mean ...... 1.6e-05
+exact formula (same model) ....... 1.7998e-04
+difference in standard errors .... -1.25

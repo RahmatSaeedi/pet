@@ -1,0 +1,16 @@
+% Chapter 39: vertical profile under a lid at 200 m. Data: ch39-lid.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=2.6, ymin=0, ymax=215, width=105mm, height=75mm, xlabel={غلظت نسبت به آمیختگی کامل}, ylabel={ارتفاع (متر)}, xmajorgrids=true, restrict x to domain=0:8, clip=true]
+    \addplot[s1] table[x=a, y=z, col sep=comma] {data/ch39-lid.csv};
+    \addplot[s2] table[x=b, y=z, col sep=comma] {data/ch39-lid.csv};
+    \addplot[s3] table[x=c, y=z, col sep=comma] {data/ch39-lid.csv};
+    \draw[cInkB, line width=1.2pt] (axis cs:0,200) -- (axis cs:2.6,200);
+    \node[note, anchor=south east] at (axis cs:2.58,200) {سقف آمیزش};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.6,75) {$1\ \mathrm{km}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.42,45) {$5\ \mathrm{km}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.03,170) {$30\ \mathrm{km}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

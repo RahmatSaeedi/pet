@@ -1,0 +1,62 @@
+Two barrels, 10 kg each, one invented level for every nuclide
+A: F-18 at the start ............. 3e+04 Bq/g
+A: Co-58 at the start ............ 3 Bq/g
+B: F-18 at the start ............. 5 Bq/g
+B: Co-58 at the start ............ 0 Bq/g
+n      h     A F-18  A Co-58  A total          B
+--  ----  ---------  -------  -------  ---------
+0    0.0      3e+04        3    3e+04          5
+3    5.5       3750    2.993     3753      0.625
+5    9.1      937.5    2.989    940.5     0.1562
+10  18.3       29.3    2.978    32.27   0.004883
+12  22.0      7.324    2.973     10.3   0.001221
+14  25.6      1.831    2.969      4.8  0.0003052
+15  27.4     0.9155    2.967    3.882  0.0001526
+16  29.3     0.4578    2.964    3.422  7.629e-05
+20  36.6    0.02861    2.956    2.984  4.768e-06
+30  54.9  2.794e-05    2.934    2.934  4.657e-09
+
+Switch one cause off (total after 10 half-lives; time under the level)
+case                    at 3     at 10  hours    days  in T(F-18)
+--------------------  ------  --------  -----  ------  ----------
+barrel A as it is       3753     32.27   2695   112.3        1473
+A without cobalt        3750      29.3  27.21   1.134       14.87
+A, start as low as B  0.6255  0.005379  4.249  0.1771       2.323
+F-18 as low as B       3.618     2.983   2695   112.3        1473
+barrel B               0.625  0.004883  4.248   0.177       2.322
+
+Verdicts under changes of activity, mass, cobalt and level
+verdict        change  each alone  all together  cases
+-------------  ------  ----------  ------------  -----
+A above at 10    10 %         yes           yes  81/81
+B under at 3     10 %         yes           yes  81/81
+A above at 30    10 %         yes           yes  81/81
+A above at 10    25 %         yes           yes  81/81
+B under at 3     25 %         yes            NO  69/81
+A above at 30    25 %         yes           yes  81/81
+A above at 10    50 %         yes           yes  81/81
+B under at 3     50 %          NO            NO  54/81
+A above at 30    50 %         yes            NO  67/81
+
+The same barrels with a level for each nuclide (sums of fractions)
+levels     F-18   Co-58  A10 F  A10 Co    sum  Co share
+--------  -----  ------  -----  ------  -----  --------
+one           1       1   29.3   2.978  32.27   0.09226
+scenario  28.17  0.7916   1.04   3.762  4.802    0.7834
+I.2          10       1   2.93   2.978  5.907    0.5041
+I.1          10      10   2.93  0.2978  3.227   0.09226
+levels    A, days  A without Co, h  B start   B at 3
+--------  -------  ---------------  -------  -------
+one         112.3            27.21        5    0.625
+scenario    136.2             18.4   0.1775  0.02219
+I.2         112.3            21.13      0.5   0.0625
+I.1        0.9193            21.13      0.5   0.0625
+
+A at 10: F-18 and Co-58 together must fall to this share .. 0.0310
+A at 10 if only F-18 falls: cobalt alone still gives .. 2.978
+Co-58 left after 112 d ........... 0.333
+A at 30: cobalt + start must fall to .. 0.3409
+B at 3: start may rise by the factor .. 1.600
+half-lives of F-18 needed from A's start .. 14.873
+half-lives of F-18 needed from B's start .. 2.322
+Co-58 alone from its start ....... 112.3 d

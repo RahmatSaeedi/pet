@@ -1,0 +1,16 @@
+% Chapter 17: standard uncertainty of the inputs before and after two
+% synthetic experiments. Data: data/ch17-gls.csv (lessons_puzzle.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=5pt, width=125mm, height=58mm, xmin=0.4, xmax=13.6, ymin=0, ymax=5.4, xtick={1,...,13},
+      xticklabels={$D_1$,$D_2$,$\Sigma_{a1}$,$\Sigma_{a2}$,$\nu\Sigma_{f1}$,$\nu\Sigma_{f2}$,$\Sigma_{12}$,$D_1$,$D_2$,$\Sigma_{a1}$,$\Sigma_{a2}$,$\Sigma_{12}$,$\bar\nu$},
+      xticklabel style={font=\footnotesize, text=cInk, rotate=60, anchor=east}, ylabel={عدم قطعیت (\%)}, legend style={at={(0.5,-0.42)}}]
+    \addplot[draw=cInkB, fill=cRule!70] table[x=i, y=u0, col sep=comma] {data/ch17-gls.csv};
+    \addplot[draw=c1, fill=c1!55] table[x=i, y=u1, col sep=comma] {data/ch17-gls.csv};
+    \legend{پیش از آزمایش‌ها, پس از آزمایش‌ها}
+    \draw[cInkB, dash pattern=on 4pt off 2pt] (axis cs:7.5,0) -- (axis cs:7.5,5.3);
+    \node[note] at (axis cs:4,4.9) {سوخت}; \node[note] at (axis cs:12.2,4.3) {آب};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

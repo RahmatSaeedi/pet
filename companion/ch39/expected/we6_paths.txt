@@ -1,0 +1,22 @@
+category  chi/Q ratio  cloud ratio  thyroid ratio
+--------  -----------  -----------  -------------
+RC1             13.03        1.146          221.9
+RC2             13.03        1.139          221.9
+ratio = isolated ground-level path / vented stack path, 300 m, D
+
+Factors behind the ratios (RC1; RC2 is identical for these)
+noble gases, released activity ratio .. 0.6730
+iodine isotopes, released activity ratio .. 11.670
+halogen group, released activity ratio .. 11.547
+I-131 alone, released activity ratio .. 19.375
+kerma-weighted release ratio (cloud) .. 0.4360
+plume-factor ratio isolated/vented .. 0.2017
+their product = cloud ratio / chi/Q ratio .. 0.0879
+check: cloud ratio / chi/Q ratio .. 0.0879
+Kr-88   share of vented cloud kerma 0.526, activity ratio iso/vented 0.362
+Kr-87   share of vented cloud kerma 0.116, activity ratio iso/vented 0.240
+Xe-135  share of vented cloud kerma 0.253, activity ratio iso/vented 0.612
+Xe-133  share of vented cloud kerma 0.052, activity ratio iso/vented 0.953
+  300 m: chi/Q leak 1.476e-04, stack 1.132e-05, ratio 13.03
+ 1000 m: chi/Q leak 2.134e-05, stack 1.246e-05, ratio 1.71
+ 2000 m: chi/Q leak 7.181e-06, stack 5.242e-06, ratio 1.37

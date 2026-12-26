@@ -1,0 +1,23 @@
+Water demand: the ideal heat balance and the area/density sum
+fire size when the first head opens .. 921.9 kW
+kJ absorbed per kg: cw dT + hfg .. 2592.2 kJ/kg
+ideal water at eta 0.5 ........... 0.1778 kg/s
+ideal water at eta 0.5 ........... 10.669 L/min
+radius with dT >= 48 K ........... 6.0430 m
+ceiling area inside it ........... 114.72 m2
+heads (area / s^2, rounded up) ... 13
+sprinkler flow ................... 702.0 L/min
+hose allowance ................... 500.0 L/min
+demand ........................... 1202.0 L/min
+volume over the duration ......... 72.12 m3
+demand / ideal ................... 112.7
+sprinkler flow / ideal ........... 65.8
+rounding 12.75 -> 13: change of flow .. 1.95 %
+
+sensitivity (one input at a time, heads rounded up)
+case       radius m  heads  flow L/min
+---------  --------  -----  ----------
+density 6     6.043     13       702.0
+density 8     6.043     13       936.0
+Q x0.5        3.021      4       216.0
+Q x1.5        9.064     29      1566.0

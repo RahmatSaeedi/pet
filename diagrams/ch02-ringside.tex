@@ -1,0 +1,29 @@
+% Chapter 2: geometric acceptance, side view of the ring (to scale: D 88.6 cm,
+% L 26.1 cm; 1 cm drawn = 16 cm). Point source 5 cm off the centre plane.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\H{2.77}\def\L{0.816}\def\z{0.31}
+  \draw[cRule, line width=0.6pt, dash pattern=on 6pt off 2pt on 1pt off 2pt] (-5.2,0) -- (5.2,0);
+  \foreach \s in {1,-1} \foreach \i in {-4,...,3} \draw[cInkB, fill=c1!12, line width=0.5pt] ({\i*0.204},{\s*\H}) rectangle ++(0.204,{\s*0.3});
+  % accepted cone through the near edge
+  \fill[c3!18] (\z,0) -- (\L,\H) -- ({2*\z-\L},\H) -- cycle;
+  \fill[c3!18] (\z,0) -- (\L,-\H) -- ({2*\z-\L},-\H) -- cycle;
+  \draw[s1, ->] (\z,0) -- ({\z+0.32},{\H});
+  \draw[s1, ->] (\z,0) -- ({\z-0.32},{-\H});
+  \draw[s5, ->] (\z,0) -- ({\z+3.1},{2.2});
+  \draw[s5, ->] (\z,0) -- ({\z-3.1},{-2.2});
+  \fill[c2] (\z,0) circle (2.4pt);
+  \draw[dimline] (\z,-0.28) -- (\L,-0.28);
+  \draw[cInkB, line width=0.4pt] (0.56,-0.35) -- (1.5,-0.9);
+  \node[text=cInk, anchor=west] at (1.5,-0.95) {$h$};
+  \draw[dimline] (-1.45,0) -- (-1.45,\H);
+  \node[text=cInk, anchor=east] at (-1.5,1.5) {$D/2$};
+  \draw[dimline] (-\L,3.35) -- (\L,3.35);
+  \node[text=cInk, anchor=south] at (0,3.35) {$L$};
+  \node[text=cInk, anchor=west] at (3.45,2.25) {از دهانه بیرون می‌رود};
+  \node[text=cInkB, font=\footnotesize, anchor=south] at (4.4,0.03) {محور اسکنر};
+  \draw[cInkB, line width=0.5pt] ({\z+0.75},0) arc (0:35.4:0.75);
+  \node[text=cInk] at ({\z+1.0},0.3) {$\theta$};
+\end{tikzpicture}}
+\end{document}

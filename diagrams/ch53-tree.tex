@@ -1,0 +1,20 @@
+% Chapter 53: genealogy of an invented lot, right to left.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{g/.style={blk, minimum width=15mm, minimum height=6.5mm, inner sep=0.6mm, font=\footnotesize}, r/.style={g, draw=c2, fill=c2!20, line width=1pt}, l/.style={flow, line width=0.5pt, draw=cInkB}, h/.style={l, draw=c2, line width=1.1pt}}
+  \node[r] (w1) at (13,1.6) {آب ۱}; \node[g] (w2) at (13,-3.2) {آب ۲};
+  \node[r] (r1) at (10.2,2.6) {تابش ۱}; \node[r] (r2) at (10.2,0) {تابش ۲}; \node[g] (r3) at (10.2,-3.2) {تابش ۳};
+  \node[r] (b1) at (7,2.6) {دسته ۱}; \node[r] (b2) at (7,0.55) {دسته ۲}; \node[r] (b3) at (7,-1.5) {دسته ۳}; \node[g] (b4) at (7,-3.2) {دسته ۴};
+  \node[g] (k1) at (10.2,4.0) {کیت ۱}; \node[g] (k2) at (10.2,-4.6) {کیت ۲};
+  \foreach \i/\y/\s in {1/3.0/r,2/2.2/r,3/1.35/r,4/0.55/r,5/-0.25/r,6/-1.5/r,7/-2.8/g,8/-3.6/g} \node[\s] (v\i) at (3.6,\y) {};
+  \foreach \i/\t in {1/۱,2/۲,3/۳,4/۴,5/۵,6/۶,7/۷,8/۸} \node[font=\footnotesize] at (v\i) {ویال \t};
+  \foreach \t/\y in {الف/2.6,ب/0.95,پ/-0.9,ت/-3.2} \node[g, fill=white] (s\t) at (0.6,\y) {مقصد \t};
+  \draw[h] (w1.west) -- (r1.east); \draw[h] (w1.west) -- (r2.east); \draw[l] (w2) -- (r3);
+  \draw[h] (r1) -- (b1); \draw[h] (r2.west) -- (b2.east); \draw[h] (r2.west) -- (b3.east); \draw[l] (r3) -- (b4);
+  \draw[l] (k1.west) -- (b1.north east); \draw[l] (k1.west) -- (8.35,3.2) -- (b2.north east); \draw[l] (8.35,3.2) -- (8.35,0) -- (b3.north east); \draw[l] (k2.west) -- (b4.south east);
+  \foreach \b/\i in {1/1,1/2,2/3,2/4,2/5,3/6} \draw[h] (b\b.west) -- (v\i.east); \foreach \i in {7,8} \draw[l] (b4.west) -- (v\i.east);
+  \foreach \i/\t in {1/الف,2/الف,3/ب,4/ب,5/پ,6/پ,7/ت,8/ت} \draw[l] (v\i.west) -- (s\t.east);
+\end{tikzpicture}}
+\end{document}

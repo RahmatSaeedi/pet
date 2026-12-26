@@ -1,0 +1,22 @@
+seismic design level and failure frequency (invented power-law hazard)
+H(a) = H0 (a/a0)^-p, H0 .......... 1.0e-02 1/a
+a0 ............................... 0.10 g
+p ................................ 2.50
+design level at 1e-4 per year .... 0.6310 g
+level ratio for 10x lower frequency .. 2.5119
+
+beta   Am/Ad   H(Am)     closed    numeric   P_F/H(Am)
+0.20    1.0  1.00e-04  1.13e-04  1.13e-04     1.133
+0.20    2.0  1.77e-05  2.00e-05  2.00e-05     1.133
+0.30    1.0  1.00e-04  1.32e-04  1.32e-04     1.325
+0.30    2.0  1.77e-05  2.34e-05  2.34e-05     1.325
+0.40    1.0  1.00e-04  1.65e-04  1.65e-04     1.649
+0.40    2.0  1.77e-05  2.91e-05  2.91e-05     1.649
+0.50    1.0  1.00e-04  2.18e-04  2.18e-04     2.184
+0.50    2.0  1.77e-05  3.86e-05  3.86e-05     2.184
+
+median capacity needed for P_F = 1e-05 per year
+beta 0.20  Am =  1.6662 g   Am/Ad =  2.641
+beta 0.30  Am =  1.7736 g   Am/Ad =  2.811
+beta 0.40  Am =  1.9358 g   Am/Ad =  3.068
+beta 0.50  Am =  2.1663 g   Am/Ad =  3.433

@@ -1,0 +1,18 @@
+WE 27-1: Mo-99 activity at the end of irradiation
+fission rate F ................... 1.000e+15 1/s
+equivalent fission power ......... 32.26 kW
+cumulative yield Y (U-235) ....... 0.061087
+lambda ........................... 2.9206e-06 1/s
+irradiation time ................. 5.0 d
+1 - exp(-lambda T) ............... 0.71683
+saturation activity F Y .......... 6.1087e+13 Bq
+A at EOB ......................... 4.3789e+13 Bq
+A at EOB ......................... 1183.5 Ci
+atoms of Mo-99 at EOB ............ 1.4993e+19
+mass of Mo-99 at EOB ............. 2462.459 ug
+A per unit F (Bq per fission/s) .. 4.3789e-02
+
+relative yield uncertainty (1 sigma) .. 1.40 %
+A with JEFF-3.1.1 yield .......... 1188.0 Ci
+A if only the independent yield counted .. 8.29 Ci
+chain correction (arrival fraction) .. 0.99988

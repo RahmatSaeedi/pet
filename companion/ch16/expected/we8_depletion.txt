@@ -1,0 +1,18 @@
+WE 16-8: depletion coupling, one standard element at constant power
+element power .................... 0.400 MW
+fission rate ..................... 1.2400e+16 1/s
+sigma_a/sigma_f U-235 (ANL thermal) .. 1.17379
+U-235 removal rate c ............. 1.4555e+16 1/s
+U-235 atoms at start ............. 9.9923e+23
+period ........................... 100 days
+exact N(T) = N0 - c T ............ 8.734768e+23
+fraction of U-235 removed ........ 0.12585
+flux rise factor N0/N(T) ......... 1.14397
+steps   dt d     err BOS  order      err PC  order
+-----  -----  ----------  -----  ----------  -----
+1      100.0  +8.691e-03    nan  +2.143e-04    nan
+2       50.0  +4.577e-03   0.93  +5.414e-05   1.98
+4       25.0  +2.352e-03   0.96  +1.357e-05   2.00
+10      10.0  +9.571e-04   0.98  +2.174e-06   2.00
+20       5.0  +4.813e-04   0.99  +5.434e-07   2.00
+50       2.0  +1.932e-04   1.00  +8.695e-08   2.00

@@ -1,0 +1,34 @@
+# «عنوانِ فصل» {#sec-chNN}
+
+<!--
+  LONG-CHAPTER TEMPLATE (chapters of 40-130 pages). Copy this file to
+  chapters/NN-slug.qmd (replace NN everywhere, e.g. 07) and the section files to
+  chapters/NN/_NN-a-....qmd. The leading underscore keeps Quarto from rendering a
+  section file as a page of its own; this main file pulls them in with include.
+  Why split: a 100-page chapter in one file is slow to edit and to diff, and a
+  section file can be inserted into, regenerated or reviewed on its own.
+
+  Label rule (lint and the volume filter rely on it):
+    sections  sec-chNN-<letter>-<name>     figures   fig-chNN-<name>
+    tables    tbl-chNN-<name>              equations eq-chNN-<name>
+    examples  exm-chNN-<name>              exercises exr-chNN-<number>
+  grep the chapter's labels before naming a new one: lint fails on duplicates.
+-->
+
+## نقشهٔ فصل {#sec-chNN-map}
+
+::: {.callout-note}
+## اهداف
+پس از این فصل، خواننده می‌تواند:
+
+- «هدفی که بتوان سنجید: محاسبه کند، طراحی کند، وارسی کند، توضیح دهد»
+- «...»
+:::
+
+**پیش‌نیازها:** «فصل‌ها، با ارجاع: @sec-ch03»
+
+**جای فصل در پروژهٔ کتاب:** «اگر کتاب یک پروژهٔ آموزشیِ پیوسته دارد، این فصل چه چیزی به آن می‌افزاید و کدام سند را تحویل می‌دهد.»
+
+{{< include /chapters/NN/_NN-a-topic.qmd >}}
+
+{{< include /chapters/NN/_NN-z-assessment.qmd >}}

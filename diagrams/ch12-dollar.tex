@@ -1,0 +1,23 @@
+% Chapter 12: one dollar of four data sets in pcm, with the cents that
+% 100 pcm are worth in each: ANL LEU 727.5, ANL HEU 760.7, U-235
+% ENDF/B-VIII.0 652.3, U-235 Keepin 650.2 pcm (expected/l_units.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \def\sc{0.0125} % cm per pcm
+  \foreach \y/\v/\c/\nm/\col in {
+      0/727.5/13.7/{قلب همایون، کم‌غنا ($\mathrm{ANL}$)}/c1,
+     -1.05/760.7/13.1/{قلب پرغنای محک ($\mathrm{ANL}$)}/c2,
+     -2.1/652.3/15.3/{$^{235}\mathrm{U}$، $\mathrm{ENDF/B\mbox{-}VIII.0}$}/c3,
+     -3.15/650.2/15.4/{$^{235}\mathrm{U}$، کیپین}/c4} {
+    \fill[\col!22] (0,\y-0.3) rectangle (\v*\sc,\y+0.3);
+    \fill[\col!65] (0,\y-0.3) rectangle (100*\sc,\y+0.3);
+    \draw[\col, line width=0.8pt] (0,\y-0.3) rectangle (\v*\sc,\y+0.3);
+    \node[note, anchor=east, text=cInk, text width=40mm, align=left] at (-0.15,\y) {\nm};
+    \node[note, anchor=east] at (\v*\sc-0.1,\y) {$1\ \$=\v\ \mathrm{pcm}$};
+    \node[note, anchor=west, text=cInk] at (100*\sc+0.12,\y) {\textbf{$\c$ سنت}};
+  }
+  \draw[sLimit] (100*\sc,0.75) -- (100*\sc,-3.6);
+  \node[note, anchor=south] at (100*\sc,0.75) {صد $\mathrm{pcm}$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,86 @@
+task 1: 50 cells kept; cell one 0.7649, cell two 0.7481, cell three 0.7386
+criterion      w     u1     u2   data 1   data 2   data 3
+----------  ----  -----  -----  -------  -------  -------
+seismic     0.30  0.925  1.000    0.220    0.202    0.231
+flood       0.25  1.000  0.411    6.614    3.905    5.398
+population  0.20  1.000  0.985  160.511  215.032  178.516
+water       0.10  0.000  0.359   39.049   27.838   34.036
+access      0.15  0.250  0.750   18.500    8.500   13.500
+
+cell one stays first while the weight (others in proportion) is between
+criterion   base    from      to  change %
+----------  ----  ------  ------  --------
+seismic     0.30  0.0000  0.4274       +42
+flood       0.25  0.2280  1.0000        -9
+population  0.20  0.0000  1.0000
+water       0.10  0.0000  0.1402       +40
+access      0.15  0.0000  0.1776       +18
+steps of the test that change the first cell (weight i becomes f times itself,
+      the others share the rest):
+  seismic x 1.50 = 0.450: first is cell two
+  flood x 0.90 = 0.225: first is cell two
+  flood x 0.75 = 0.188: first is cell two
+  flood x 0.50 = 0.125: first is cell two
+  water x 1.50 = 0.150: first is cell two
+  access x 1.25 = 0.188: first is cell two
+  access x 1.50 = 0.225: first is cell two
+  all five weights up or down by 10 % together: 6 of 32 cases put cell two
+      first
+  what the flood weight loses goes only to seismic: enough at -10.1 %
+  what the flood weight loses goes only to population: enough at -11.7 %
+  what the flood weight loses goes only to water: enough at -7.1 %
+  what the flood weight loses goes only to access: enough at -6.2 %
+  flood weight 7 % lower: acceleration of cell one 1.3 % higher is enough
+  exclusion limit on pga lowered to 0.345 (-23.3 %): first is cell two
+  exclusion limit on margin lowered to 1.112 (-44.4 %): first is cell two
+  equal weights: first cell index 69, second 79 (cell two = 79)
+
+one datum of one cell changed (kept cells and ranges recomputed)
+  seismic, cell one: +6.2 % -> 0.234; first is index 79
+  seismic, cell two: -7.8 % -> 0.186; first is index 79
+  flood, cell one: -8.7 % -> 6.038; first is index 89
+  flood, cell two: +7.9 % -> 4.213; first is index 79
+  water, cell one: +28.3 % -> 50.108; first is index 79
+  water, cell two: -18.8 % -> 22.603; first is index 79
+  access, cell one: +12.1 % -> 20.735; first is index 79
+  access, cell two: -26.3 % -> 6.265; first is index 79
+
+the same factor on the acceleration of every cell: cell one first for 61 of 81
+      factors between 0.70 and 1.50; first failure above 1: 1.31; below 1: []
+  the limit multiplied by the same factor: cell one first at every factor 1.1
+      to 1.5: True; factor 1.49 with the fixed limit: 21 cells kept
+flood level higher by d at all cells
+d m   kept    lead  margin 1  margin 2  two kept  flood weight
+----  ----  ------  --------  --------  --------  ------------
+0.00    50  0.0168      6.61      3.91      True         0.228
+0.50    42  0.0350      6.11      3.41      True         0.207
+1.00    32  0.0463      5.61      2.91      True         0.185
+1.50    25  0.0394      5.11      2.41      True         0.207
+1.90    20  0.0421      4.71      2.01      True         0.207
+1.91    19  0.0521      4.70      2.00     False         0.160
+2.45    16  0.0618      4.16      1.46     False         0.158
+2.61    14  0.0907      4.00      1.30     False         0.134
+3.30     7  0.1650      3.31      0.61     False         0.097
+4.60     1  9.0000      2.01     -0.69     False         0.000
+cell one first at all of them .... True
+
+random weights: concentration, share of cell one, of cell two, mean relative
+      s.d. of a weight
+     10  0.534  0.232  0.46 to 0.91
+     50  0.624  0.343  0.21 to 0.42
+    200  0.737  0.263  0.11 to 0.21
+   1000  0.922  0.078  0.05 to 0.10
+
+task 2
+PGA 0.2422 0.4209 0.6267 g; local slope 3.509
+river 6.431 8.879 m; Gumbel scale 0.5311 m; law of the river 11.489 m, higher
+      by 2.610
+wind 33.10 m/s, gust 46.48 m/s
+  level 10 % higher: ground 1.40 times rarer, river 5.32 times rarer; pressure
+      x 1.21
+  level 25 % higher: ground 2.19 times rarer, river 65.34 times rarer;
+      pressure x 1.56
+  level 50 % higher: ground 4.15 times rarer, river 4269.86 times rarer;
+      pressure x 2.25
+median capacity over 1e-4 level for 1e-5, curve of Ch 42 .. 2.389
+same integral, power law of Ch 41 .. 3.068

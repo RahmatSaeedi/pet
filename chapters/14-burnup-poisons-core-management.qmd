@@ -1,0 +1,54 @@
+# سوختن سوخت، سموم نوترونی و مدیریت قلب {#sec-ch14}
+
+<!--
+  Chapter 14 (v5, readability rewrite). Plan and status:
+  outline/plans/ch14-rewrite.md. Companion: companion/ch14/.
+  Ids of this chapter (ledger only, never in reader text): A-260...A-279,
+  U-130...U-139, D-140...D-149.
+-->
+
+{{< include /chapters/14/_14-a-goals.qmd >}}
+
+## نظریه {#sec-ch14-theory}
+
+{{< include /chapters/14/_14-b-burnup.qmd >}}
+
+{{< include /chapters/14/_14-c-depletion.qmd >}}
+
+{{< include /chapters/14/_14-d-poisons.qmd >}}
+
+{{< include /chapters/14/_14-e-transients.qmd >}}
+
+{{< include /chapters/14/_14-f-reactivity.qmd >}}
+
+{{< include /chapters/14/_14-g-cycle.qmd >}}
+
+{{< include /chapters/14/_14-h-burnable.qmd >}}
+
+{{< include /chapters/14/_14-i-planning.qmd >}}
+
+{{< include /chapters/14/_14-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch14-examples}
+
+{{< include /chapters/14/_14-m-examples.qmd >}}
+
+{{< include /chapters/14/_14-n-examples.qmd >}}
+
+{{< include /chapters/14/_14-o-examples.qmd >}}
+
+{{< include /chapters/14/_14-u-homayoun.qmd >}}
+
+{{< include /chapters/14/_14-w-pitfalls.qmd >}}
+
+{{< include /chapters/14/_14-w2-summary.qmd >}}
+
+{{< include /chapters/14/_14-x-exercises.qmd >}}
+
+{{< include /chapters/14/_14-v1-data.qmd >}}
+
+{{< include /chapters/14/_14-v-tools.qmd >}}
+
+{{< include /chapters/14/_14-y-references.qmd >}}
+
+{{< include /chapters/14/_14-z-scope.qmd >}}

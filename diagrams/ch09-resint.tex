@@ -1,0 +1,23 @@
+% Chapter 9: effective resonance integral of U-238 against the dilution per
+% atom (NR, 293.6 K). Curve: data/ch09-resint.csv; points: lattice values of
+% data/ch09-resint-marks.csv, stirred cell (836 b, 62.19 b) and isolated plate
+% (1110 b, 71.96 b) from lesson_p.txt and resint_cells.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=100, xmax=1e5, ymin=15, ymax=330, height=68mm,
+      xlabel={سطح مقطع رقت، $\sigma_d$ (بارن)}, ylabel={انتگرال تشدید مؤثر (بارن)},
+      ytick={20,50,100,200,300}, yticklabels={$20$,$50$,$100$,$200$,$300$}]
+    \addplot[s1, restrict x to domain=4.6:11.6] table[x=sb, y=nr, col sep=comma] {data/ch09-resint.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c5] coordinates {(836,62.19)};
+    \addplot[only marks, mark=square*, mark size=1.8pt, color=cInk] coordinates {(521.9,48.66)};
+    \addplot[only marks, mark=triangle*, mark size=2.2pt, color=c4] coordinates {(1110.4,71.96)};
+    \addplot[only marks, mark=square*, mark size=1.8pt, color=cInkB] coordinates {(2089.4,98.82) (38805.5,237.74)};
+    \node[note, anchor=north west, text=cInk] at (axis cs:540,46) {صفحه در شبکه};
+    \node[note, anchor=south east, text=cInk] at (axis cs:760,66) {مخلوط همگن};
+    \node[note, anchor=north west, text=cInk] at (axis cs:1200,71) {صفحه تنها};
+    \node[note, anchor=north west, text=cInk] at (axis cs:2200,97) {سوخت ۴۵ درصد};
+    \node[note, anchor=north, text=cInk] at (axis cs:38800,218) {سوخت ۹۳ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,7 @@
+Fixed-point iteration of the hot gap (Ar, cold 50 um), undamped
+step 0: gap  50.0000 um  T_s  153.22 C  T_c  278.80 C  ->  41.7099 um
+step 1: gap  41.7099 um  T_s  137.04 C  T_c  260.04 C  ->  42.7586 um
+step 2: gap  42.7586 um  T_s  139.12 C  T_c  262.44 C  ->  42.6241 um
+step 3: gap  42.6241 um  T_s  138.85 C  T_c  262.14 C  ->  42.6414 um
+step 4: gap  42.6414 um  T_s  138.88 C  T_c  262.18 C  ->  42.6391 um
+step 5: gap  42.6391 um  T_s  138.88 C  T_c  262.17 C  ->  42.6394 um

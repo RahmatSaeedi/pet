@@ -1,0 +1,20 @@
+active height H, extrapolation delta .. 60, 8 cm
+ANL 3D bank worth (rods out -> in) .. 0.1374
+same in dollars .................. 18.89 $
+withdrawn %  tip cm  inserted cm  ANL 3D  sin^2  Ch 11 axial
+-----------  ------  -----------  ------  -----  -----------
+0               0.0         60.0   1.000  1.000        1.000
+10              6.0         54.0   0.959  0.969        0.947
+20             12.0         48.0   0.866  0.901        0.828
+33             19.8         40.2   0.659  0.757        0.589
+50             30.0         30.0   0.387  0.500        0.321
+67             40.2         19.8   0.179  0.243        0.147
+85             51.0          9.0   0.040  0.060        0.041
+100            60.0          0.0   0.000  0.000        0.000
+
+excess with rods out (ANL 3D) .... 0.0229
+fraction of bank worth to insert .. 0.1667
+sin^2: critical insertion ........ 16.09 cm
+sin^2: critical, % withdrawn ..... 73.2 %
+ANL table, linear interpolation .. 68.6 % withdrawn
+ANL text ......................... 68 % withdrawn

@@ -1,0 +1,12 @@
+Adiabatic pool heat-up (no losses; teaching pool)
+pool water ....................... 200 m3
+  mass M = rho V ................. 198.6 t
+  heat capacity M cp ............. 830.0 MJ/K
+t        P kW  dT/dt K/h
+------  -----  ---------
+0 s     611.0      2.650
+1 min   318.9      1.383
+1 h     114.2      0.495
+10 h     48.6      0.211
+1 d      34.0      0.148
+1 week   14.5      0.063

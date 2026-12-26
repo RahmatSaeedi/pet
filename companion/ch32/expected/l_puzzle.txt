@@ -1,0 +1,34 @@
+pipe, reactor running ............ 1.3302e+05 uGy/h at 1 m
+bolt, a year after it came out ... 1.1589e+02 uGy/h at 1 m
+  of it Mn-56 .................... 0.000e+00
+  of it Fe-59 .................... 5.281e+00
+  of it Co-60 .................... 9.055e+01
+  of it Mn-54 .................... 2.006e+01
+pipe / bolt ...................... 1148
+time until they are equal ........ 72.5 s
+after the stop  pipe uGy/h  bolt uGy/h
+--------------  ----------  ----------
+0                1.330e+05   1.159e+02
+1 min            3.897e+02   1.159e+02
+2 min            1.142e+00   1.159e+02
+10 min           6.192e-21   1.159e+02
+1 a              0.000e+00   8.832e+01
+10 a             0.000e+00   2.432e+01
+30 a             0.000e+00   1.752e+00
+
+total after the stop, pipe ....... 380.1 uGy
+total after the stop, bolt ....... 6.2611e+06 uGy
+  same by numerical integration .. 6.2611e+06 uGy
+bolt / pipe in total ............. 1.647e+04
+mean life N-16 ................... 10.29 s
+mean life Co-60 .................. 7.60 a
+hours of running for the bolt's total .. 47.1 h
+
+the same with other fast fluxes for Mn-54, and with a tenth of the cobalt
+case            uGy/h  equal after s  total uGy  bolt/pipe total
+--------------  -----  -------------  ---------  ---------------
+band low        105.9           73.4  6.153e+06            16188
+band high       156.0           69.4  6.695e+06            17613
+Co x 0.1, low    24.4           88.5  7.201e+05             1895
+Co x 0.1         34.4           85.0  8.285e+05             2180
+Co x 0.1, high   74.5           77.0  1.262e+06             3320

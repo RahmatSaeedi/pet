@@ -1,0 +1,30 @@
+scenario                       uGy/pt  mSv/a  /constr  /limit
+-----------------------------  ------  -----  -------  ------
+base                             8.74  15.75     5.25   0.787
+syringe shield                   3.57   6.44     2.15   0.322
++ distance to patient doubled    1.62   2.92     0.97   0.146
++ unit-dose (no assay)           1.36   2.45     0.82   0.122
+constraint (mSv/a) ............... 3.0
+reduction needed from base ....... 5.25
+
+change from base (percent of base) per measure
+syringe shield ................... -0.5913
++ distance to patient doubled .... -0.8146
++ unit-dose (no assay) ........... -0.8447
+
+the measures in the other order (uGy per patient)
+distance first ................... 6.786
+  year (mSv) ..................... 12.23
+saved by the shield, by the distance .. 5.167  1.951
+shield second, share of what is left .. 0.761
+
+with 1.28 times the model at the patient (152 patients measured)
++ distance to patient doubled: year (mSv), over constraint .. 3.44  1.15
++ unit-dose (no assay): year (mSv), over constraint .. 2.97  0.99
+share of the hot lab and the scanner section (mSv/a) .. 1.80
+rows 3 and 4 over that share ..... 1.62  1.36
+
+sensitivity: patients per technologist per day
+5 patients/day, base annual (mSv) .. 11.25
+7 patients/day, base annual (mSv) .. 15.75
+9 patients/day, base annual (mSv) .. 20.25

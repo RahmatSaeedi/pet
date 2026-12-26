@@ -1,0 +1,8 @@
+Xe-135 and Sm-149 in warmer water, 38 to 50 C, fixed atom numbers
+nuclide  g 20 C  library  g 38 C  g 50 C  dlng/dT 1/K  worth pcm  pcm/K
+-------  ------  -------  ------  ------  -----------  ---------  -----
+Xe-135    1.177    1.160   1.197   1.210     8.57e-04      -3197  -2.74
+Sm-149    1.743    1.710   1.826   1.879     2.41e-03       -668  -1.61
+both ............................. -4.3 pcm/K
+ANL, all effects together ........ -8.07 pcm/K
+estimate; worths of Chapter 14, read by name

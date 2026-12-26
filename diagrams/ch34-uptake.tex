@@ -1,0 +1,14 @@
+% Chapter 34: activity in the uptake hour and its mean (data/ch34-uptake.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=180, ymin=0, ymax=1.1, xtick={0,30,...,180}, ytick={0,0.25,0.5,0.75,1}, xlabel={زمان پس از تزریق (دقیقه)}, ylabel={فعالیت، نسبت به آغاز}]
+    \addplot[draw=none, fill=c1!16, domain=0:60, samples=31] {exp(-0.0063146*x)} \closedcycle;
+    \addplot[s1] table[x=t, y=act, col sep=comma] {data/ch34-uptake.csv};
+    \draw[c2, line width=1.1pt, dash pattern=on 6pt off 2.5pt] (axis cs:0,0) -- (axis cs:0,0.8324) -- (axis cs:60,0.8324) -- (axis cs:60,0);
+    \node[note] at (axis cs:30,0.40) {$R_t=0.832$};
+    \node[note, anchor=west] at (axis cs:63,0.80) {مستطیل هم‌مساحت با سطح زیر منحنی};
+    \node[note, anchor=west] at (axis cs:112,0.56) {نیمه‌عمر: $110$ دقیقه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

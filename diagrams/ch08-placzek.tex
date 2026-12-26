@@ -1,0 +1,22 @@
+% Chapter 8: Placzek transients below a monoenergetic source (pure scatterer,
+% constant Sigma_s). Data: diagrams/data/ch08-placzek.csv (companion/ch08/placzek.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=3, ymin=0.4, ymax=1.4,
+      xtick={0,0.5,...,3}, ytick={0.4,0.6,0.8,1,1.2,1.4},
+      xlabel={لتارژی از چشمه، $u=\ln(E_\mathrm{src}/E)$},
+      ylabel={$\xi\Sigma_s\phi(u)$ به ازای هر نوترون چشمه}]
+    \addplot[s1] table[x=u, y=h, col sep=comma] {data/ch08-placzek.csv};
+    \addplot[s2] table[x=u, y=c, col sep=comma] {data/ch08-placzek.csv};
+    \addplot[s4] table[x=u, y=o, col sep=comma] {data/ch08-placzek.csv};
+    \legend{هیدروژن ($A=1$), کربن ($A=12$), اکسیژن ($A=16$)}
+    \addplot[sLimit, forget plot] table[x=x1, y=y, col sep=comma] {data/ch08-placzek-marks.csv};
+    \addplot[sLimit, forget plot] table[x=x2, y=y, col sep=comma] {data/ch08-placzek-marks.csv};
+    \node[note, anchor=south west] at (axis cs:0.34,1.3) {$\varepsilon_\mathrm{C}$};
+    \node[note, anchor=south west] at (axis cs:0.67,1.3) {$2\varepsilon_\mathrm{C}$};
+    \node[note, anchor=south] at (axis cs:2.2,1.0) {هیدروژن و مقدار مجانبی};
+    \node[note, anchor=north] at (axis cs:0.16,0.55) {کربن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

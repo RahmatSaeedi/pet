@@ -1,0 +1,13 @@
+% Chapter 52: The puzzle: sums that fit, and a generator that stalls.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blk, minimum width=40mm] (a) at (9.6,1.2) {ده مصرف‌کننده عصر\\$164$ کیلووات};
+  \node[blk, minimum width=40mm] (b) at (9.6,-1.2) {دیزل‌ژنراتور\\$200$ کیلووات};
+  \node[blkA, minimum width=42mm] (m) at (4.4,1.2) {روی کاغذ\\$164<200$: بس است};
+  \node[blkWarn, minimum width=42mm] (r) at (4.4,-1.2) {در تمرین\\$1.2$ ثانیه پس از وصل، دیزل ایستاد};
+  \draw[flow] (a.west) -- (m.east); \draw[flow] (b.west) -- (m.east);
+  \draw[flow] (a.west) -- (r.east); \draw[flow] (b.west) -- (r.east);
+\end{tikzpicture}}
+\end{document}

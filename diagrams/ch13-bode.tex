@@ -1,0 +1,26 @@
+% Chapter 13: Bode plot of the zero-power transfer function of the HRR LEU
+% core: magnitude |G0| beta (per dollar, log scale) above and phase below,
+% against frequency in Hz. Data: diagrams/data/ch13-bode.csv (we1_bode.py,
+% ANL six families).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=mag, height=58mm, xmode=log, ymode=log,
+      xmin=1e-4, xmax=1e3, ymin=1e-2, ymax=300, xticklabels={},
+      ylabel={بهره به ازای هر دلار}]
+    \addplot[s1] table[x=f, y=m6, col sep=comma] {data/ch13-bode.csv};
+    \draw[sLimit] (axis cs:26.47,1e-2) -- (axis cs:26.47,300);
+    \draw[sLimit] (axis cs:1e-4,1) -- (axis cs:1e3,1);
+    \node[note, anchor=south west] at (axis cs:30,1.2) {$\beta/(2\pi\Lambda)$};
+    \node[note, anchor=south west] at (axis cs:2e-3,40) {متناسب با $1/\omega$};
+    \node[note, anchor=north west] at (axis cs:0.09,0.85) {یک سنت: یک درصد توان};
+  \end{axis}
+  \begin{axis}[bookplot, at={(mag.south west)}, anchor=north west, yshift=-6mm,
+      height=50mm, xmode=log, xmin=1e-4, xmax=1e3, ymin=-95, ymax=5,
+      xlabel={بسامد ($\mathrm{Hz}$)}, ylabel={فاز (درجه)},
+      ytick={-90,-60,-30,0}]
+    \addplot[s2] table[x=f, y=p6, col sep=comma] {data/ch13-bode.csv};
+    \draw[sLimit] (axis cs:26.47,-95) -- (axis cs:26.47,5);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

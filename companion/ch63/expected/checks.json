@@ -1,0 +1,142 @@
+[
+ {
+  "key": "pz_left",
+  "first": "sum of two powers",
+  "second": "faults drawn one by one",
+  "indep": "method yes, model no",
+  "diff": 0.009400000000002073,
+  "n": 20000,
+  "se": 0.012937571199318165,
+  "z": 0.7265660497773703
+ },
+ {
+  "key": "pz_other",
+  "first": "sum of two powers",
+  "second": "faults drawn one by one",
+  "indep": "method yes, model no",
+  "diff": 0.004950000000000898,
+  "n": 20000,
+  "se": 0.011511774229991487,
+  "z": 0.42999453438764657
+ },
+ {
+  "key": "pz_swap",
+  "first": "sum of two powers",
+  "second": "faults drawn one by one",
+  "indep": "method yes, model no",
+  "diff": -0.0038000000000000256,
+  "n": 20000,
+  "se": 0.013924745345127368,
+  "z": -0.27289547534380904
+ },
+ {
+  "key": "closure5",
+  "first": "closed form",
+  "second": "rounds drawn one by one",
+  "indep": "method yes, model no",
+  "diff": 0.008458329269530607,
+  "n": 20000,
+  "se": 0.009040753598914297,
+  "z": 0.9355779003363577
+ },
+ {
+  "key": "stale_nc",
+  "first": "closed form",
+  "second": "time lines",
+  "indep": "method yes, model no",
+  "diff": -5.3318754778985955e-05,
+  "n": 20,
+  "se": 6.668921336607909e-05,
+  "z": -0.7995109266966717
+ },
+ {
+  "key": "stale_cap",
+  "first": "closed form",
+  "second": "time lines",
+  "indep": "method yes, model no",
+  "diff": 1.5658900681787824e-05,
+  "n": 20,
+  "se": 1.8730783032536247e-05,
+  "z": 0.8359981883612436
+ },
+ {
+  "key": "stale_k4",
+  "first": "closed form",
+  "second": "time lines",
+  "indep": "method yes, model no",
+  "diff": -6.0249305443321743e-05,
+  "n": 20,
+  "se": 0.00012047106339837609,
+  "z": -0.5001143323860947
+ },
+ {
+  "key": "baseline",
+  "first": "all sets listed",
+  "second": "built up document by document",
+  "indep": "method yes, model no",
+  "diff": 0.0,
+  "n": "",
+  "se": null,
+  "z": null
+ },
+ {
+  "key": "graph_mean",
+  "first": "all subsets of the arrows",
+  "second": "sampled spreads",
+  "indep": "method yes, model no",
+  "diff": 0.006834946830638788,
+  "n": 200000,
+  "se": 0.0038981089772020215,
+  "z": 1.7534006541666174
+ },
+ {
+  "key": "clash10",
+  "first": "closed form",
+  "second": "numerical integral",
+  "indep": "method yes, model no",
+  "diff": -1.9821820984589067e-07,
+  "n": "",
+  "se": null,
+  "z": null
+ },
+ {
+  "key": "tol_grid",
+  "first": "exact formula",
+  "second": "convolution on a grid of 0.01 mm",
+  "indep": "method yes, model no",
+  "diff": -8.524021172018337e-06,
+  "n": "",
+  "se": null,
+  "z": null
+ },
+ {
+  "key": "tol_normal",
+  "first": "exact formula",
+  "second": "normal curve with the same deviation",
+  "indep": "no: an approximation of the same model",
+  "diff": -0.0006536283130085252,
+  "n": "",
+  "se": null,
+  "z": null
+ },
+ {
+  "key": "merge",
+  "first": "exact count",
+  "second": "exponential",
+  "indep": "no: an approximation of the same model",
+  "diff": 0.007435781644787087,
+  "n": "",
+  "se": null,
+  "z": null
+ },
+ {
+  "key": "pairs",
+  "first": "bound of Katona, Kleitman and Spencer (as cited, not opened)",
+  "second": "construction, pairs counted",
+  "indep": "yes for six trials: a set was built",
+  "diff": 0,
+  "n": "",
+  "se": null,
+  "z": null
+ }
+]

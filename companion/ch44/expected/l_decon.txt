@@ -1,0 +1,47 @@
+finish          s um    phi     r    r_p   DF1    DF3    DF8   n to 1 %
+stainless         0.5 0.0099 0.90  0.20   9.35  165.0  602.0   3
+epoxy             2.0 0.0385 0.85  0.15   5.65   37.2   95.4   9
+vinyl_welded      1.5 0.0291 0.88  0.20   7.15   60.3  204.6   5
+sealed_concrete   20.0 0.2857 0.80  0.10   2.50    4.7    8.1   32
+tile_grout       40.0 0.4444 0.75  0.08   1.83    2.8    4.4   46
+bare_concrete   600.0 0.9231 0.60  0.05   1.10    1.3    1.6   89
+
+ceiling of DF if the pore pool were never touched (r_p = 0): 1/phi
+  stainless      1/phi =   101.00   DF8 / (1/phi) =  5.960
+  epoxy          1/phi =    26.00   DF8 / (1/phi) =  3.670
+  vinyl_welded   1/phi =    34.33   DF8 / (1/phi) =  5.960
+  sealed_concrete 1/phi =     3.50   DF8 / (1/phi) =  2.323
+  tile_grout     1/phi =     2.25   DF8 / (1/phi) =  1.948
+  bare_concrete  1/phi =     1.08   DF8 / (1/phi) =  1.507
+
+knee: first n at which the penetrated pool exceeds the surface pool
+  stainless      n = 3
+  epoxy          n = 2
+  vinyl_welded   n = 2
+  sealed_concrete n = 1
+  tile_grout     n = 1
+  bare_concrete  n = 0
+
+waste produced to reach DF 100 (2 L per m2 per cycle), if reachable:
+  stainless      cycles     3  litres per m2    6.0
+  epoxy          cycles     9  litres per m2   18.0
+  vinyl_welded   cycles     5  litres per m2   10.0
+  sealed_concrete cycles    32  litres per m2   64.0
+  tile_grout     cycles    46  litres per m2   92.0
+  bare_concrete  cycles    89  litres per m2  178.0
+
+stainless: DF after n = 0..8: 1.00 9.35 61.59 165.03 240.71
+                      307.29 385.14 481.58 602.00
+bare_concrete: DF after n = 0..8: 1.00 1.10 1.18 1.26 1.33
+                      1.40 1.47 1.55 1.63
+tile 90 % glaze (s=1 um) + 10 % grout (s=300 um): phi .. 0.1034
+   DF8 with r=0.75, r_p=0.08 ..... 18.85
+
+partition rule: phi = s/(s+film) against phi' = min(1, s/film)
+finish          phi    phi'   DF8 (rule 1)  DF8 (rule 2)  ratio
+stainless       0.010  0.010       602.00        596.04  0.990
+epoxy           0.038  0.040        95.41         91.74  0.962
+vinyl_welded    0.029  0.030       204.64        198.68  0.971
+sealed_concrete 0.286  0.400         8.13          5.81  0.714
+tile_grout      0.444  0.800         4.38          2.44  0.556
+bare_concrete   0.923  1.000         1.63          1.51  0.923

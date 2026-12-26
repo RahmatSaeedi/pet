@@ -1,0 +1,23 @@
+% Chapter 5: equilibrium receptor occupancy and the bound radioactive atoms
+% (relative to the tracer limit, 1 - f_R) versus ligand mass; illustrative
+% K_D 1 nM, 15 L, 1000 g/mol (A-099). Data: diagrams/data/ch05-occupancy.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=112mm, height=70mm, xmode=log, log basis x=10, xmin=0.05, xmax=200,
+      ymin=0, ymax=1.05, ytick={0,0.25,0.5,0.75,1}, yticklabels={$0$,$25\%$,$50\%$,$75\%$,$100\%$},
+      xtick={0.1,1,10,100}, xticklabels={$0.1$,$1$,$10$,$100$},
+      xlabel={جرم داروی یک تزریق (میکروگرم)}, ylabel={کسر یا نسبت به بیشینه}, clip=false]
+    \addplot[s2, mark=none] table[x=ug, y=occ, col sep=comma] {data/ch05-occupancy.csv};
+    \addplot[s1, mark=none] table[x=ug, y expr=1-\thisrow{occ}, col sep=comma] {data/ch05-occupancy.csv};
+    \draw[sLimit] (axis cs:1.667,0) -- (axis cs:1.667,0.9);
+    \draw[sLimit] (axis cs:20,0) -- (axis cs:20,0.571);
+    \fill[c1] (axis cs:1.667,0.9) circle (1mm); \fill[c1] (axis cs:20,0.429) circle (1mm);
+    \fill[c2] (axis cs:1.667,0.1) circle (1mm); \fill[c2] (axis cs:20,0.571) circle (1mm);
+    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:0.055,1.0) {لیگاند پرتوزای متصل};
+    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:0.055,0.03) {گیرنده اشغال‌شده};
+    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:1.75,0.9) {۱٫۷ میکروگرم: ۹۰ درصد};
+    \node[font=\footnotesize, text=cInk, anchor=west] at (axis cs:22,0.44) {۲۰ میکروگرم: ۴۳ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

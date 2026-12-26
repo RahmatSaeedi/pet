@@ -1,0 +1,20 @@
+Activity released to the atmosphere by group (Bq)
+case              noble    halogen     alkali  tellurium      other
+------------  ---------  ---------  ---------  ---------  ---------
+RC1 vented    6.499e+13  2.661e+10  6.019e+06  1.002e+06  1.487e+06
+RC2 vented    2.166e+15  6.652e+11  1.204e+08  2.003e+08  1.487e+08
+RC1 isolated  4.373e+13  3.073e+11  1.170e+09  6.325e+08  1.072e+09
+RC2 isolated  1.458e+15  7.682e+12  2.339e+10  1.265e+11  1.072e+11
+
+RC2 / RC1, vented path, by group
+group      ratio
+---------  -----
+noble      33.33
+halogen       25
+alkali        20
+tellurium    200
+other        100
+
+Xe-133 RC1 vented / RC1 isolated .. 1.049
+I-131 RC1 vented / RC1 isolated .. 0.05161
+Cs-137 RC1 vented / RC1 isolated .. 0.001

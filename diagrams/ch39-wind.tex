@@ -1,0 +1,15 @@
+% Chapter 39: the wind turns time into distance: slices carried downwind.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[flow, draw=cInkB] (0,-2.6) -- (13,-2.6) node[pos=0.5, below=2pt, note] {فاصله $x=ut$};
+  \fill[cInk] (0,0) circle (2.4pt); \node[note, anchor=south] at (0.1,0.2) {چشمه};
+  \foreach \x/\s/\t in {2.6/0.45/{یک}, 6.0/0.95/{دو}, 10.6/1.6/{سه}} {
+    \fill[c1!18] (\x,0) ellipse (0.28 and \s); \draw[c1, line width=0.8pt] (\x,0) ellipse (0.28 and \s);
+    \draw[dimline] (\x+0.55,0) -- (\x+0.55,\s) node[midway, right=0pt, font=\footnotesize, text=cInkB] {$\sigma$};}
+  \draw[flow, draw=c1] (3.2,-0.6) -- (5.2,-0.6) node[midway, below, note] {$u$};
+  \draw[flow, draw=c1] (7.4,-0.8) -- (9.6,-0.8) node[midway, below, note] {$u$};
+  \draw[cInkB, densely dotted] (0,0) .. controls (3,0.5) and (7,1.1) .. (12.6,1.85);
+  \draw[cInkB, densely dotted] (0,0) .. controls (3,-0.5) and (7,-1.1) .. (12.6,-1.85);
+\end{tikzpicture}}
+\end{document}

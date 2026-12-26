@@ -1,0 +1,22 @@
+% Chapter 20: two channels in parallel and the electric circuit with the same form.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{pl/.style={fill=cInkB!35, draw=cInkB, line width=0.4pt}}
+  \begin{scope}[shift={(7.2,0)}]
+    \fill[c1!14] (0,3.2) rectangle (5.2,4); \fill[c1!14] (0,-0.8) rectangle (5.2,0);
+    \path[pl] (0,0) rectangle (5.2,3.2);
+    \fill[c1!14] (0.9,0) rectangle (1.3,3.2); \fill[c1!14] (3.5,0) rectangle (4.3,3.2);
+    \draw[flow, draw=c1, line width=1pt] (1.1,2.8) -- (1.1,1.4); \draw[flow, draw=c1, line width=2pt] (3.9,2.8) -- (3.9,1.4);
+    \node[text=cInk, anchor=west] at (1.35,1.6) {$Q_2$}; \node[text=cInk, anchor=west] at (4.35,1.6) {$Q_1$};
+    \node[text=cInk] at (2.6,3.6) {فشار $p^*_1$}; \node[text=cInk] at (2.6,-0.4) {فشار $p^*_2$};
+    \node[text=cInk, font=\small\bfseries] at (2.6,4.5) {دو کانال: $\Delta p=RQ^n$};
+  \end{scope}
+  \begin{scope}[shift={(0,0)}]
+    \draw[line width=0.8pt] (0.6,3.6) -- (4.4,3.6) (0.6,-0.4) -- (4.4,-0.4);
+    \draw (1.1,3.6) to[R, i>^=$I_2$] (1.1,-0.4); \draw (3.9,3.6) to[R, i>^=$I_1$] (3.9,-0.4);
+    \node[text=cInk, anchor=west] at (1.35,1.5) {$R_2$}; \node[text=cInk, anchor=west] at (4.15,1.5) {$R_1$};
+    \node[text=cInk, font=\small\bfseries] at (2.5,4.5) {دو مقاومت: $\Delta V=RI$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 71: lesson f-alloc: total of the option with reactor against the share
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=108mm, height=60mm, xmin=0, xmax=25, ymin=5, ymax=8, xlabel={سهمی از هزینه رآکتور که دوزها می‌پردازند، درصد}, ylabel={امتیاز کل، وزن پایه}]
+    \addplot[s1, domain=0:25, samples=2] {7.651};
+    \addplot[s2, domain=0:25, samples=2] {6.6925};
+    \addplot[s3, domain=0:25, samples=120] {5.2939+1026.9/(886.4+87.722*x)};
+    \node[note, text=cInk, anchor=south] at (axis cs:18,7.68) {خرید};
+    \node[note, text=cInk, anchor=south] at (axis cs:18,6.72) {سیکلوترون};
+    \node[note, text=cInk, anchor=south] at (axis cs:18,5.75) {سیکلوترون و رآکتور};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

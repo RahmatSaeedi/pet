@@ -1,0 +1,155 @@
+k = 1.001 in the benchmark LEU core (ANL data, no feedback)
+rho .............................. 9.9900e-04
+rho in book dollars .............. 0.1373 $
+generations per second ........... 22862
+prompt only: ln of the factor in 1 s .. 22.840
+prompt only: factor in 1 s ....... 8.30e+09
+average generation: period ....... 91.99 s
+full model: stable period ........ 61.445 s
+full model: doubling time T ln 2 .. 42.59 s
+full model: time to the first doubling .. 23.30 s
+full model: n(0.1 s) ............. 1.1659
+full model: n(1 s) ............... 1.2177
+full model: n(10 s) .............. 1.5457
+full model: n(60 s) .............. 3.7242
+prompt jump 1/(1 - rho$) ......... 1.1592
+slope rho'(omega_1) .............. 4.3520e-02 s
+coefficient of the growing term, A_1 .. 1.4105
+A_1 exp(60 s / T) ................ 3.745
+jump times exp(1 s / T) .......... 1.178
+jump times exp(60 s / T) ......... 3.08
+
+Burst of U-235 thermal fissions (ENDF/B-VIII.0): delayed neutrons
+t s  still to come
+---  -------------
+1           0.7197
+10          0.2312
+60          0.0412
+120         0.0106
+300         0.0007
+half of them have come after ..... 2.82 s
+mean delay ....................... 11.06 s
+share of groups 1 and 2 .......... 0.216
+the same with Keepin's table (a fit to measured curves)
+a_i     a_i/lam_i s
+------  -----------
+0.0331        2.667
+0.2190        7.181
+0.1959        1.765
+0.3950        1.312
+0.1150        0.101
+0.0420        0.014
+mean delay ....................... 13.04 s
+half of them have come after ..... 3.52 s
+share of groups 1 and 2 .......... 0.252
+still to come after 60 s ......... 0.0511
+still to come after 300 s ........ 0.0008
+mean half-life, measured (IAEA 2021) .. 8.98 s
+  as a mean delay, over ln 2 ..... 12.96 s
+mean half-life, Keepin ........... 9.03 s
+  as a mean delay, over ln 2 ..... 13.03 s
+mean delay of this set / measured - 1 .. -0.146
+
+ANL families: share of beta and of sum beta_i/lam_i
+i  lam 1/s  1/lam s  share beta  share sum
+-  -------  -------  ----------  ---------
+1   0.0127   78.740      0.0384     0.2394
+2   0.0317   31.546      0.2086     0.5213
+3   0.1167    8.569      0.1887     0.1281
+4   0.3121    3.204      0.4072     0.1033
+5   1.3985    0.715      0.1299     0.0074
+6   3.8521    0.260      0.0271     0.0006
+sum beta_i/lam_i ................. 0.09185 s
+sum/Lambda = precursors per neutron .. 2100
+
+Seven terms of the answer to +0.5 $ (ANL data)
+j  omega 1/s  1/|omega| s       A_j
+-  ---------  -----------  --------
+1    0.18617        5.371   2.71711
+2  -0.013439        74.41  -0.04063
+3  -0.046688        21.42  -0.29525
+4   -0.16303        6.134  -0.18568
+5    -1.1154       0.8965  -0.17839
+6    -3.6791       0.2718  -0.03836
+7    -84.054       0.0119  -0.97879
+sum of A_j ....................... 1.000000
+
+Euler steps, +0.5 $, precursors frozen (exact level 2)
+decay rate of the distance to 2 .. 83.16 1/s
+explicit step stable below 2/rate .. 24.05 ms
+h ms      step   factor      n1       n2      n3       n4
+----  --------  -------  ------  -------  ------  -------
+10    explicit   0.1684  1.8316   1.9716  1.9952   1.9992
+10    implicit   0.5460  1.4540   1.7019  1.8373   1.9111
+20    explicit  -0.6632  2.6632   1.5601  2.2917   1.8065
+20    implicit   0.3755  1.6245   1.8590  1.9471   1.9801
+30    explicit  -1.4949  3.4949  -0.2346  5.3404  -2.9934
+30    implicit   0.2861  1.7139   1.9181  1.9766   1.9933
+
+Axis of the inhour figure: symmetric logarithm u of omega
+omega 1/s       u
+---------  ------
+0.1862      1.582
+-0.01344   -0.567
+-0.04669   -1.014
+-0.163     -1.526
+-1.115     -2.350
+-3.679     -2.867
+-84.05     -4.226
+-100       -4.301
+-10        -3.301
+-1         -2.303
+-0.1       -1.322
+-0.01      -0.477
+0.01        0.477
+0.1         1.322
+1           2.303
+10          3.301
+-0.0127    -0.549
+-0.0317    -0.866
+-0.1167    -1.386
+-0.3121    -1.802
+-1.399     -2.448
+-3.852     -2.887
+
+Powers quoted in lessons and examples (ANL data, no feedback)
+n(1 s) after +0.9 $ .............. 120.6
+n(1 s) after +1.0 $ .............. 3.058e+04
+n(1 s) after +1.1 $ .............. 4.004e+09
+0.9 $: prompt time constant ...... 60.12 ms
+0.9 $: exact power after 5 time constants .. 18.19
+n(1 s) after -3 $ ................ 0.1989
+n(1 s) after +0.5 $ .............. 2.7340
+n(1 s) after -0.5 $ .............. 0.6018
+
+The root at +0.5 $ by hand: straight line between two points
+omega 1/s   rho $
+---------  ------
+0.1000     0.3883
+0.3000     0.5877
+0.2120     0.5239
+0.1922     0.5059
+0.1858     0.4996
+0.1862     0.5000
+
+Stable period against Lambda/rho (no delayed neutrons)
+rho $       T ms  Lambda/rho ms     ratio
+-----  ---------  -------------  --------
+0.10   9.428e+04           60.1  1.57e+03
+0.90       382.9           6.68      57.3
+0.99       141.8           6.07      23.3
+1.00       126.5           6.01        21
+1.10       49.88           5.47      9.13
+1.30        19.5           4.62      4.22
+1.50        11.9           4.01      2.97
+2.00       5.997           3.01      1.99
+
+lethargy 2 to 0.5 MeV over 2 MeV to 0.625 eV .. 0.093
+1/omega_1 at -10 $ ............... -79.05 s
+1/omega_1 at -3 $ ................ -79.81 s
+1/omega_1 at +0.05 $ ............. 218.39 s
+1/omega_1 at +0.1 $ .............. 94.28 s
+1/omega_1 at +0.15 $ ............. 54.15 s
+-10 $, 60 s: groups 1 and 2 by hand, over 11 .. 0.00446
+1.35 $: prompt period ............ 17.2 ms
+delay factor exp(25 ms/period) ... 4.29

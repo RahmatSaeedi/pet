@@ -1,0 +1,8 @@
+Triangular (a, c, b) = (0.85, 1.0, 1.2): incidence multiplier
+peak height 2/(b-a) .............. 5.7143
+F(c) = (c-a)/(b-a) ............... 0.4286
+mean (a+b+c)/3 ................... 1.0167
+sample for u = 0.3 ............... 0.9755
+sample for u = 0.8 ............... 1.0817
+means of the three multipliers ... 1.0167 / 1.0000 / 1.0167
+mean of their product ............ 1.0336

@@ -1,0 +1,12 @@
+% Chapter 48: saturation pressure of water
+% Numbers and data: companion/ch48/l_a.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=20, xmax=100, ymin=0, ymax=110, xlabel={دمای آب (درجه)}, ylabel={فشار بخار آب (کیلوپاسکال، مطلق)}]
+    \addplot[s2] table[x=T, y=p, col sep=comma] {data/ch48-psat.csv}; \addplot[sLimit] coordinates {(20,101.3) (100,101.3)};
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] coordinates {(25,3.17) (38,6.63) (70,31.2)};
+    \node[note, text=cInk, anchor=south] at (axis cs:26.5,4.5) {$3.2$}; \node[note, text=cInk, anchor=south] at (axis cs:38,8) {$6.6$}; \node[note, text=cInk, anchor=south east] at (axis cs:70,32) {$70$ درجه: $31$}; \node[note, anchor=north west] at (axis cs:21,100) {فشار هوا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

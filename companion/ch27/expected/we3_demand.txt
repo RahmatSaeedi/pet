@@ -1,0 +1,24 @@
+WE 27-3: the 2023 table, units with an estimated end after 2030
+reactor  per week  weeks  per year
+-------  --------  -----  --------
+BR-2         8600     29    249400
+MARIA        2200     36     79200
+MURR         3000     52    156000
+OPAL         3200     44    140800
+weekly sum ....................... 17000
+average weekly (yearly / 52) ..... 12027
+growth factor 2022 -> 2031 ....... 1.1541
+demand 2031 (two rates) .......... 11541
+demand + 35 % .................... 15580
+weekly sum / demand .............. 1.473
+average weekly / demand .......... 1.042
+rest after the largest is lost ... 8400
+rest / demand .................... 0.728
+
+the same without MURR
+weekly sum ....................... 14000
+average weekly ................... 9027
+weekly sum / demand .............. 1.213
+average weekly / demand .......... 0.782
+rest after the largest is lost ... 5400
+rest / demand .................... 0.468

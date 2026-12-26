@@ -1,0 +1,35 @@
+(p,2n) between threshold and first table point as (E - Eth)^n;
+competing atoms per product atom made
+Ni: threshold 10.54, first point 11 MeV, 71.6 mb
+   n 1  : E_in 10.96  rule 0.0049  12->9 0.1091  ratio 22.4
+   n 1.5: E_in 10.98  rule 0.0035  12->9 0.1073  ratio 31.0
+   n 2  : E_in 10.98  rule 0.0026  12->9 0.1062  ratio 41.5
+   n 3  : E_in 10.99  rule 0.0015  12->9 0.1047  ratio 69.6
+Zn: threshold 12.16, first point 13 MeV, 65.6 mb
+   n 1  : E_in 13.07  rule 0.0083  14->9 0.0491  ratio 5.9
+   n 1.5: E_in 13.07  rule 0.0067  14->9 0.0476  ratio 7.2
+   n 2  : E_in 13.07  rule 0.0056  14->9 0.0466  ratio 8.4
+   n 3  : E_in 13.07  rule 0.0042  14->9 0.0454  ratio 10.9
+Y: threshold 13.08, first point 14 MeV, 100.8 mb
+   n 1  : E_in 13.75  rule 0.0075  14->9 0.0154  ratio 2.0
+   n 1.5: E_in 13.83  rule 0.0049  14->9 0.0123  ratio 2.5
+   n 2  : E_in 13.86  rule 0.0034  14->9 0.0103  ratio 3.0
+   n 3  : E_in 13.91  rule 0.0017  14->9 0.0077  ratio 4.5
+energy spread behind the degrader (sigma, MeV), its effect on
+competing atoms and on the product
+   Ni: 0.18  x1.28  x0.999
+   Zn: 0.14  x1.05  x0.999
+   Y: 0.13  x1.05  x0.999
+Ga-68, 3 h: the 2 % that is not Zn-68 shared in another way
+   natural proportion: Zn-66 0.0068 Zn-67 0.0010
+      R66 3.62e-03 R67 1.07e-03 purity 0.9953
+   Zn-67 rich: Zn-66 0.0030 Zn-67 0.0150
+      R66 1.60e-03 R67 2.30e-03 purity 0.9961
+      12.1->7.8: R66 1.52e-03 R67 1.37e-03
+      10->6.8: R66 1.18e-03 R67 1.44e-03
+   ceiling 0.30: 13.8->8.5 R66 3.74e-03 R67 4.33e-03
+published runs, 13.0 MeV, 0.982, 35 min after the end of
+bombardment (per cent of the activity)
+   0.5 h: Ga-66 0.067 Ga-67 0.017 together 0.085
+   2 h: Ga-66 0.095 Ga-67 0.026 together 0.121
+   measured together: 0.029 to 0.15 (Thisgaard et al. 2021)

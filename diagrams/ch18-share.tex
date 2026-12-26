@@ -1,0 +1,31 @@
+% Sharing of the reaction energy between two products, four converters.
+% Arrow length = share of Q (full width 60 mm = Q); light product to the right.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1mm, y=1mm]
+  \tikzset{hv/.style={-{Stealth[length=2.6mm]}, line width=2.2pt, draw=c2},
+           lt/.style={-{Stealth[length=2.6mm]}, line width=2.2pt, draw=c1}}
+  % share of the light product: B 0.637, He 0.751, Li 0.570, fission 0.594
+  \foreach \y/\sl/\sh/\a/\b/\ea/\eb/\nm/\q in {
+     0/38.2/21.8/{$\alpha$}/{$^{7}\mathrm{Li}$}/{1.47}/{0.84}/{$^{10}\mathrm{B}+n$}/{2.31},
+   -15/45.0/15.0/{$p$}/{$^{3}\mathrm{H}$}/{0.573}/{0.191}/{$^{3}\mathrm{He}+n$}/{0.764},
+   -30/34.2/25.8/{$^{3}\mathrm{H}$}/{$\alpha$}/{2.73}/{2.06}/{$^{6}\mathrm{Li}+n$}/{4.78},
+   -45/35.6/24.4/{$A=95$}/{$A=139$}/{100}/{69}/{$^{235}\mathrm{U}+n$}/{169}}
+  {
+    \draw[lt] (1.6,\y) -- (\sl,\y);
+    \draw[hv] (-1.6,\y) -- (-\sh,\y);
+    \fill[cInk] (0,\y) circle (1.1);
+    \node[anchor=south, text=cInk] at (0.5*\sl,\y+0.8) {\a};
+    \node[anchor=north, font=\footnotesize, text=cInkB] at (0.5*\sl,\y-0.8) {$\ea$};
+    \node[anchor=south, text=cInk] at (-0.5*\sh,\y+0.8) {\b};
+    \node[anchor=north, font=\footnotesize, text=cInkB] at (-0.5*\sh,\y-0.8) {$\eb$};
+    \node[anchor=west, text=cInk] at (56,\y) {\nm};
+    \node[anchor=east, text=cInk] at (-34,\y) {$\q$};
+  }
+  \node[note, anchor=west] at (56,10) {\textbf{واکنش}};
+  \node[note] at (19,10) {\textbf{فراورده سبک‌تر}};
+  \node[note] at (-14,10) {\textbf{فراورده سنگین‌تر}};
+  \node[note, anchor=east] at (-31,10) {\textbf{$Q$ فراورده‌ها}};
+  \node[note] at (12,-55) {همه انرژی‌ها به مگاالکترون‌ولت};
+\end{tikzpicture}}
+\end{document}

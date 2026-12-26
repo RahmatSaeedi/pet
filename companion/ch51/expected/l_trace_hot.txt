@@ -1,0 +1,13 @@
+   10/h F-18: n 0.002778 lambda 1.0524e-04
+      leaves n/(n+lambda) 0.9635, decays in cell 0.0365
+   10/h C-11: n 0.002778 lambda 5.6730e-04
+      leaves n/(n+lambda) 0.8304, decays in cell 0.1696
+   60/h F-18: n 0.016667 lambda 1.0524e-04
+      leaves n/(n+lambda) 0.9937, decays in cell 0.0063
+   60/h C-11: n 0.016667 lambda 5.6730e-04
+      leaves n/(n+lambda) 0.9671, decays in cell 0.0329
+cell extract flow V n ............ 0.0600 m3/s
+hall extract flow V n ............ 2.2222 m3/s
+dilution factor (Qc + Qh) / Qc ... 38.04
+cell concentration just after the puff .. 5.263e+06 Bq/m3
+mixed concentration .............. 1.384e+05 Bq/m3

@@ -1,0 +1,17 @@
+D (graphite, dilute fuel) ........ 0.840 cm
+Sigma_a .......................... 5.4008e-04 1/cm
+nu Sigma_f ....................... 6.1967e-04 1/cm
+k_inf ............................ 1.1474
+L^2 .............................. 1555.3 cm2
+B_m^2 = (k_inf - 1)/L^2 .......... 9.4748e-05 1/cm2
+critical a~ = pi / B_m ........... 322.7 cm
+extrapolation distance d ......... 1.790 cm
+critical physical a = a~ - 2d .... 319.2 cm
+
+Modes of the critical slab (mean speed vbar, no delayed neutrons)
+n  B_n2 1/cm2      k_n  omega_n 1/s  e-fold time s
+-  ----------  -------  -----------  -------------
+1  9.4748e-05  1.00000        -0.00              -
+2  3.7899e-04  0.72186       -59.27         0.0169
+3  8.5274e-04  0.49322      -158.06         0.0063
+4  1.5160e-03  0.34170      -296.36         0.0034

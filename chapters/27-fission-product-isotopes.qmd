@@ -1,0 +1,56 @@
+# تولید ایزوتوپ از شکافت: مبانی و ملاحظات عدم اشاعه {#sec-ch27}
+
+<!--
+  Chapter 27 (v5 readability rewrite). Plan and log: outline/plans/ch27-rewrite.md.
+  Skeleton D-004/D-012. Companion: companion/ch27/.
+  Ids of this chapter (ledger only, never in reader text): A-520...A-539,
+  U-260...U-269 (+U-900.. pool), D-270...D-279.
+-->
+
+{{< include /chapters/27/_27-a-goals.qmd >}}
+
+## نظریه {#sec-ch27-theory}
+
+{{< include /chapters/27/_27-b-map.qmd >}}
+
+{{< include /chapters/27/_27-c-yield.qmd >}}
+
+{{< include /chapters/27/_27-d-sixday.qmd >}}
+
+{{< include /chapters/27/_27-e-route.qmd >}}
+
+{{< include /chapters/27/_27-f-supply.qmd >}}
+
+{{< include /chapters/27/_27-g-heu.qmd >}}
+
+{{< include /chapters/27/_27-h-history.qmd >}}
+
+{{< include /chapters/27/_27-i-waste.qmd >}}
+
+{{< include /chapters/27/_27-j-safeg.qmd >}}
+
+{{< include /chapters/27/_27-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch27-examples}
+
+{{< include /chapters/27/_27-m-examples.qmd >}}
+
+{{< include /chapters/27/_27-n-examples.qmd >}}
+
+{{< include /chapters/27/_27-o-record.qmd >}}
+
+{{< include /chapters/27/_27-u-homayoun.qmd >}}
+
+{{< include /chapters/27/_27-w-pitfalls.qmd >}}
+
+{{< include /chapters/27/_27-w2-summary.qmd >}}
+
+{{< include /chapters/27/_27-x-exercises.qmd >}}
+
+{{< include /chapters/27/_27-v1-data.qmd >}}
+
+{{< include /chapters/27/_27-v-tools.qmd >}}
+
+{{< include /chapters/27/_27-y-references.qmd >}}
+
+{{< include /chapters/27/_27-z-scope.qmd >}}

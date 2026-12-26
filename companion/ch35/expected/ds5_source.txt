@@ -1,0 +1,38 @@
+DS-V task 1: the patient as a source (250 MBq, at injection)
+Gamma F-18 (uGy m2/(MBq h)) ...... 0.1345
+bare point, 1 m (uGy/h) .......... 33.63
+patient, 1 m, factor 0.64 (uGy/h) .. 21.52
+patient, 1 m, factor 0.621 (uGy/h) .. 20.89
+patient, 0.5 m, factor 0.445 (uGy/h) .. 59.86
+0.5 m over 1 m ................... 2.866
+one visit, one hour, 1 m (uSv), Chapter 34 .. 17.91
+  the same, 0.621 x 1.03 (uSv) ... 17.91
+0.64 x 1 and 0.621 x 1.03 ........ 0.6397
+visits a year in the room ........ 750
+a year at 1 m, no wall (mSv) ..... 13.44
+other sources, no wall
+hot cell, 1 m, teaching week (mGy/h) .. 2.74
+cyclotron, two targets, 2.3 m (mSv/h) .. 6953
+waste store, 1.5 m (mSv/a) ....... 84.0
+scan room, 1 m (mSv/a) ........... 9.75
+
+DS-V task 2: the office wall
+office, no wall, 2.5 m (mSv/a) ... 2.150
+transmission needed .............. 0.0465
+Pb: narrow beam (mm) ............. 17.27
+Pb: broad beam (mm) .............. 21.06
+Pb: dose over goal behind the narrow-beam wall .. 1.80
+Pb: at 20 mm: broad .............. 0.0548
+Pb:   narrow ..................... 0.0286
+Pb:   buildup factor ............. 1.91
+Pb:   scattered share of the kerma .. 0.477
+con: narrow beam (cm) ............ 15.10
+con: broad beam (cm) ............. 24.41
+con: dose over goal behind the narrow-beam wall .. 4.09
+con: at 15 cm: broad ............. 0.1933
+con:   narrow .................... 0.0475
+con:   buildup factor ............ 4.07
+con:   scattered share of the kerma .. 0.754
+Pb: scattered share without coherent, 17.3 mm .. 0.307
+Pb: scattered share without coherent, 20.0 mm .. 0.324
+Pb: narrow without coherent (mm) .. 18.61

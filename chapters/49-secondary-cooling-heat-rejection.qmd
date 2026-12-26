@@ -1,0 +1,98 @@
+# خنک‌سازی ثانویه و دفع گرما به محیط {#sec-ch49}
+
+<!--
+  Chapter 49 (v5). Plan and log: outline/plans/ch49-rewrite.md.
+  Companion: companion/ch49/. Ids of this chapter (ledger only, never in
+  reader text): A-960...A-969 (data/register.d/ch49.yml), U-480...U-486.
+  Title (en): Secondary cooling and heat rejection.
+-->
+
+{{< include /chapters/49/_49-a-goals.qmd >}}
+
+## نظریه {#sec-ch49-theory}
+
+{{< include /chapters/49/_49-b-map.qmd >}}
+
+### گرما و هوا {#sec-ch49-c-heat}
+
+{{< include /chapters/49/_49-c-why.qmd >}}
+
+{{< include /chapters/49/_49-c1-sweat.qmd >}}
+
+{{< include /chapters/49/_49-c3-vapour.qmd >}}
+
+{{< include /chapters/49/_49-c4-enthalpy.qmd >}}
+
+{{< include /chapters/49/_49-c2-psychro.qmd >}}
+
+### درون برج {#sec-ch49-d-merkel}
+
+{{< include /chapters/49/_49-d-slice.qmd >}}
+
+{{< include /chapters/49/_49-d2-integral.qmd >}}
+
+{{< include /chapters/49/_49-d3-approach.qmd >}}
+
+{{< include /chapters/49/_49-d4-cost.qmd >}}
+
+### هوای بیرون و بادزن {#sec-ch49-e-air}
+
+{{< include /chapters/49/_49-e-climate.qmd >}}
+
+{{< include /chapters/49/_49-e2-fan.qmd >}}
+
+{{< include /chapters/49/_49-e3-fanlaw.qmd >}}
+
+### خنک کردن بی تبخیر {#sec-ch49-f-dryblock}
+
+{{< include /chapters/49/_49-f2-compare.qmd >}}
+
+{{< include /chapters/49/_49-f-dry.qmd >}}
+
+{{< include /chapters/49/_49-f3-hybrid.qmd >}}
+
+### آب و رسوب {#sec-ch49-g-block}
+
+{{< include /chapters/49/_49-g-water.qmd >}}
+
+{{< include /chapters/49/_49-g3-scale.qmd >}}
+
+### آب گرم و موجود زنده {#sec-ch49-h-bio}
+
+{{< include /chapters/49/_49-h-legion.qmd >}}
+
+{{< include /chapters/49/_49-h2-drift.qmd >}}
+
+{{< include /chapters/49/_49-h3-dead.qmd >}}
+
+{{< include /chapters/49/_49-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch49-examples}
+
+{{< include /chapters/49/_49-m-we1.qmd >}}
+
+{{< include /chapters/49/_49-n-we2.qmd >}}
+
+{{< include /chapters/49/_49-o-we3.qmd >}}
+
+{{< include /chapters/49/_49-p-we4.qmd >}}
+
+{{< include /chapters/49/_49-q-we5.qmd >}}
+
+{{< include /chapters/49/_49-r-we6.qmd >}}
+
+{{< include /chapters/49/_49-u-homayoun.qmd >}}
+
+{{< include /chapters/49/_49-w-pitfalls.qmd >}}
+
+{{< include /chapters/49/_49-w2-summary.qmd >}}
+
+{{< include /chapters/49/_49-x-exercises.qmd >}}
+
+{{< include /chapters/49/_49-v1-data.qmd >}}
+
+{{< include /chapters/49/_49-v-tools.qmd >}}
+
+{{< include /chapters/49/_49-y-references.qmd >}}
+
+{{< include /chapters/49/_49-z-scope.qmd >}}

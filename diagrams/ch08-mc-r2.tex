@@ -1,0 +1,19 @@
+% Chapter 8: distance from a point fission source at which neutrons reach
+% 0.625 eV in water: Monte Carlo histogram and Gaussian age kernels.
+% Data: diagrams/data/ch08-mc-r2.csv (companion/ch08/we5_mc.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=40, ymin=0, ymax=0.12, clip=true,
+      xtick={0,5,...,40}, ytick={0,0.02,...,0.12},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={فاصله از چشمه $r$ ($\mathrm{cm}$)},
+      ylabel={چگالی احتمال ($\mathrm{cm^{-1}}$)}]
+    \addplot[s1, const plot mark mid] table[x=r, y=mc, col sep=comma] {data/ch08-mc-r2.csv};
+    \addplot[s2] table[x=r, y=gat, col sep=comma] {data/ch08-mc-r2.csv};
+    \addplot[s4] table[x=r, y=gmc, col sep=comma] {data/ch08-mc-r2.csv};
+    \legend{شبیه‌سازی, هسته سن با $\tau$ نظری, هسته سن با $\tau$ شبیه‌سازی}
+    \node[note, anchor=west] at (axis cs:21,0.03) {شبیه‌سازی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

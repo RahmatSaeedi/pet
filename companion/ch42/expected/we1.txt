@@ -1,0 +1,5 @@
+P = 0.05 in 60 a: ln(1-P) = -0.05129, T = 1169.7 a
+slope between the points 475 a and 2475 a: ln(0.4209/0.2422)/ln(2475/475) =
+  0.3349, 1/s = 2.99
+a = 0.2422 x (1170/475)^0.3349 = 0.3275 g
+from the computed curve: 0.3315 g; the straight line is -1.2 %

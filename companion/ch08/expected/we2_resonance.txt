@@ -1,0 +1,26 @@
+HRR-like homogeneous mixture (one standard element per cell)
+cell volume 7.7 x 8.1 x 60 cm .... 3742.2 cm3
+water and Al volume fractions .... 0.57, 0.39
+nuclide   N (1/cm3)  sigma_s 1 eV (b)  Sigma_s (1/cm)
+-------  ----------  ----------------  --------------
+H-1      3.8041e+22            20.436         0.77740
+O-16     1.9020e+22             3.794         0.07216
+Al-27    2.3494e+22             1.410         0.03313
+U-235    2.6702e+20             0.000         0.00000
+U-238    1.0546e+21            11.293         0.01191
+
+N(U-238) ......................... 1.0546e+21 1/cm3
+N(H)/N(U-238) .................... 36.1
+dilution sigma_d per U-238 atom .. 837.0 b
+potential scattering of U-238 .... 11.293 b
+xi*Sigma_s of the mixture (1 eV) .. 0.7886 1/cm
+
+U-238 resonances below 1 keV, 293.6 K
+method   I_eff (b)        p
+-------  ---------  -------
+inf         269.98  0.69696
+NR           62.13  0.92028
+WR           76.05  0.90331
+numeric      67.97  0.91312
+NR error in 1-p vs numeric ....... -0.082
+WR error in 1-p vs numeric ....... +0.113

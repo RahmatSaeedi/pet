@@ -1,0 +1,33 @@
+Activity criterion: one elution at equilibrium must serve n
+patients (n doses from one batch, eq-ch04-doses)
+A_cal MBq  n  Ga-68 needed MBq  days  months
+---------  -  ----------------  ----  ------
+1850       1               428   572    18.8
+1850       2              1106   201     6.6
+1850       3              2181     0     0.0
+1850       4              3885     0     0.0
+3700       1               428   843    27.7
+3700       2              1106   472    15.5
+3700       3              2181   207     6.8
+3700       4              3885     0     0.0
+Washes 90 min apart, 1.85 GBq: Ga-68 before each wash as a share of
+a full column, and the days until that wash no longer serves two:
+wash  share  days
+----  -----  ----
+1     1.000   201
+2     0.741    84
+3     0.705    65
+4     0.700    62
+
+label shelf life ................. 548 d
+activity binds first if A_cal/A_need < .. 4.06
+
+Days of life lost by asking one more patient per elution:
+n -> n+1  need ratio  days lost
+--------  ----------  ---------
+1 -> 2         2.585        371
+2 -> 3         1.972        265
+3 -> 4         1.781        226
+4 -> 5         1.695        206
+8 -> 9         1.600        184
+large-n limit ln g / lambda_1 .... 180 d

@@ -1,0 +1,13 @@
+Benchmark ramps with the benchmark shutdown definition vs ANL
+ramp          trip s    ANL  peak MW    ANL   E MJ    ANL
+------------  ------  -----  -------  -----  -----  -----
+0.09 $/s       11.85  11.87    12.28   12.4    4.5  4.549
+1.35 $/0.5 s  0.6549  0.656    63.37   63.2  1.568   1.54
+1.5 $/0.5 s   0.5723  0.573    148.5  147.7  2.978   2.95
+
+The model power with and without feedback, 1.50 $ in 0.5 s
+case           t peak s  peak MW   E MJ
+-------------  --------  -------  -----
+with feedback    0.6123    148.5  2.978
+no feedback      0.6226      285  6.504
+(the shutdown acts at 12 MW + 25 ms, before feedback matters)

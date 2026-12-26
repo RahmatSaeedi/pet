@@ -1,0 +1,25 @@
+% Chapter 64: lesson g-trace: eight hand-overs of the number of a piece.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{st/.style={blkA, minimum width=21mm, text width=19mm, minimum height=9mm, font=\footnotesize}}
+  \node[st] (n0) at (10.80,0) {کارخانه};
+  \node[st] (n1) at (8.10,0) {گواهی ماده};
+  \node[st] (n2) at (5.40,0) {انبار};
+  \node[st] (n3) at (2.70,0) {برش};
+  \node[st, draw=c5, fill=c5!7] (n4) at (0.00,0) {شماره تازه};
+  \node[st] (n5) at (1.35,-2.0) {نصب};
+  \node[st] (n6) at (4.05,-2.0) {جوش};
+  \node[st] (n7) at (6.75,-2.0) {آزمون};
+  \node[st] (n8) at (9.45,-2.0) {پرونده};
+  \draw[flow] (n0) -- node[above, text=cInk] {$1$} (n1);
+  \draw[flow] (n1) -- node[above, text=cInk] {$2$} (n2);
+  \draw[flow] (n2) -- node[above, text=cInk] {$3$} (n3);
+  \draw[flow] (n3) -- node[above, text=cInk] {$4$} (n4);
+  \draw[flow] (n4) -- node[left, text=cInk] {$5$} (n5);
+  \draw[flow] (n5) -- node[above, text=cInk] {$6$} (n6);
+  \draw[flow] (n6) -- node[above, text=cInk] {$7$} (n7);
+  \draw[flow] (n7) -- node[above, text=cInk] {$8$} (n8);
+  \node[note] at (5.4,-3.0) {پیکان‌ها: هشت بار که شماره قطعه از جایی به جای دیگر می‌رود};
+\end{tikzpicture}}
+\end{document}

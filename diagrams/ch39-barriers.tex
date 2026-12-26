@@ -1,0 +1,16 @@
+% Chapter 39: three groups through four barriers (RC1).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=0.7, xmax=5.3, ymin=1e-10, ymax=3, width=125mm, xtick={1,...,5}, x dir=reverse,
+     xticklabels={{مجموعه سوخت},{آب},{هوای تالار},{خروج از تالار},{پس از فیلتر}}, ylabel={کسر مانده در راه}, yticklabel pos=left,
+     axis y line*=left]
+    \addplot[s3, mark=*, mark options={solid}] coordinates {(1,1) (2,0.03) (3,0.03) (4,0.03) (5,0.03)};
+    \addplot[s1, mark=square*, mark options={solid}] coordinates {(1,1) (2,0.02) (3,2e-4) (4,2e-4) (5,1e-5)};
+    \addplot[s2, mark=triangle*, mark options={solid}] coordinates {(1,1) (2,0.02) (3,2e-5) (4,2e-5) (5,2e-8)};
+    \node[note, text=cInk, anchor=south] at (axis cs:4.4,0.045) {زنون ۱۳۳};
+    \node[note, text=cInk, anchor=south] at (axis cs:4.3,3.4e-4) {ید ۱۳۱};
+    \node[note, text=cInk, anchor=north] at (axis cs:3.3,1.2e-5) {سزیم ۱۳۷};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+Share of thermal absorptions that falls in the meat, HRR LEU cell
+water    Sigma_a  coll. prob.  character.  flat flux  MOC k-inf
+-------  -------  -----------  ----------  ---------  ---------
+thick    0.01901       0.8929      0.8929     0.8988    1.64758
+lattice  0.01509       0.9089      0.9089     0.9137    1.67363
+shares meat, clad, water, extra (thick):
+  CP   0.8929 0.0124 0.0770 0.0176
+  MOC  0.8929 0.0124 0.0770 0.0176
+  flat 0.8988 0.0123 0.0726 0.0164
+shares meat, clad, water, extra (lattice):
+  CP   0.9089 0.0126 0.0621 0.0164
+  MOC  0.9089 0.0126 0.0621 0.0164
+  flat 0.9137 0.0125 0.0586 0.0152
+Sigma_a x width, flat flux (meat, clad, water, extra):
+  thick   0.026250 0.000359 0.002120 0.000478
+  lattice 0.026250 0.000359 0.001682 0.000438

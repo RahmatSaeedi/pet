@@ -1,0 +1,32 @@
+Energy per fission and fuel used per megawatt-day
+fissions per joule (benchmark) ... 3.1e+10 1/J
+energy per fission implied ....... 201.34 MeV
+ENDF/B-VIII.0 total ET, less nu ER .. 202.83, 194.08 MeV
+fissions per MWd ................. 2.6784e+21
+molar mass U-235 ................. 235.0439 g/mol
+U-235 fissioned per MWd .......... 1.0454 g
+
+Capture-to-fission ratio alpha of U-235
+thermal group only ............... 0.1738
+ANL BOL three-group spectrum ..... 0.2005
+ANL EOL neutron balance .......... 0.1988
+U-235 share of fissions (EOL) .... 0.9287
+fissions per lost neutron (EOL) .. 0.40833
+
+U-235 destroyed per MWd (g)
+all fissions U-235, thermal alpha .. 1.2271
+all fissions U-235, spectrum alpha .. 1.2549
+EOL balance (share and alpha) .... 1.1639
+Chapter 6 basis (ER, 2200 m/s alpha) .. 1.2682
+  fissions per joule on that basis .. 3.216e+10 1/J
+  alpha (2200 m/s) ............... 0.1694
+
+Shortcuts: m_d (g/MWd) and cycle-length change vs 1.1639 g
+shortcut                                   m_d  cycle %  cycle d
+--------------------------------------  ------  -------  -------
+1 g per MWd (no capture)                1.0000    +16.4     46.7
+fissioned mass only (no capture)        1.0454    +11.3     44.7
+no capture, but the EOL share of U-235  0.9708    +19.9     48.1
+2200 m/s alpha, EOL share               1.1353     +2.5     41.1
+all fissions U-235, balance alpha       1.2533     -7.1     37.3
+all fissions U-235, spectrum alpha      1.2549     -7.3     37.2

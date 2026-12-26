@@ -1,0 +1,29 @@
+WE 25-1: 10 mg Lu (60 % Lu-176), 7 d in the trap, burn-out on
+Lu-176 atoms ..................... 2.0651e+19
+Lu-175 atoms ..................... 1.3768e+19
+phi_th (hand-over key anl.bol.phi_th.trap_vol_avg) .. 1.5887e+14
+f ................................ 23
+g(311.15 K) ...................... 1.8280
+R176 = g s0 phi_th + I0 phi_th/f .. 5.9415e-07 1/s
+burn-out sigma phi_th of Lu-177 .. 1.5887e-07 1/s
+lambda of Lu-177 ................. 1.2074e-06 1/s
+
+hand model (two-step) A at EOB ... 4.9817 TBq
+full network A at EOB ............ 4.9830 TBq
+difference network / hand ........ +0.0003
+A at delivery (+60 h) ............ 3.8391 TBq
+Lu-176 left ...................... 0.6985
+Lu-175 turned into Lu-176 ........ 0.00317
+A(177m) at EOB ................... 0.995 GBq
+A(177m)/A(177) at EOB ............ 1.997e-04
+
+Sensitivity of the EOB activity (TBq)
+case                           A EOB TBq  vs base %
+-----------------------------  ---------  ---------
+Lu-177 burn-out x0                5.2108       +4.6
+x0.5                              5.0951       +2.3
+x1 (1000 b)                       4.9830       +0.0
+x2                                4.7688       -4.3
+Ch 3 growth (constant target)     6.3378      +27.2
+same target in the core position: A EOB .. 1.2421 TBq
+core / trap ...................... 0.2493

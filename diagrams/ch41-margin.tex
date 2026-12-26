@@ -1,0 +1,13 @@
+% Chapter 41: lesson e-margin: margin factor against correlation. Data: ch41-margin.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, xmin=0, xmax=1.02, ymin=1, ymax=3, xlabel={همبستگی $\rho$}, ylabel={ضریب حاشیه $M$}]
+    \addplot[s1] table[x=rho, y=M, col sep=comma] {data/ch41-margin.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, c5] coordinates {(0,1.496) (0.5,2.125) (1,2.683)};
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.03,1.46) {جمع مربعی: $1.50$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.5,2.08) {$2.13$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.97,2.72) {جمع مستقیم: $2.68$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

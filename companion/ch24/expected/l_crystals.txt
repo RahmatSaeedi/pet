@@ -1,0 +1,15 @@
+Lesson b-crystals: vacancies and Arrhenius in aluminium
+T C        c_v  exp(-E_m/kT)
+---  ---------  ------------
+40   1.052e-10     3.460e-11
+100  4.229e-09     1.664e-09
+300  3.534e-06     1.925e-06
+600  2.639e-04     1.771e-04
+jump-rate ratio 100 C / 40 C ..... 48.1
+Q back from the two rates ........ 0.6500 eV
+Al melting point ................. 933.47 K
+homologous T/T_m at 40 C ......... 0.335
+homologous T/T_m at 60 C ......... 0.357
+homologous T/T_m at 100 C ........ 0.400
+304L at 60 C (solidus 1399 C) .... 0.199
+Be at 60 C (solidus 1287 C) ...... 0.214

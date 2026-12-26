@@ -1,0 +1,32 @@
+% Chapter 10, last page: fast and thermal flux across the equivalent HRR
+% cylinder (mirrored about the axis), relative to the fuel-average thermal
+% flux, with the two processes that make the maximum.
+% Data: diagrams/data/ch10-trap-flux.csv (companion/ch10/we3_trap.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=12.4cm, height=6.6cm, xmin=-34, xmax=34,
+      ymin=0, ymax=8.4, xtick={-30,-20,-10,0,10,20,30}, ytick={0,2,4,6},
+      restrict x to domain=-34:34,
+      xlabel={فاصله از محور قلب (cm)}, ylabel={نسبت به $\bar\phi_2$ سوخت}]
+    \fill[c1!10] (axis cs:-34,0) rectangle (axis cs:-22.72,8.4);
+    \fill[c1!10] (axis cs:22.72,0) rectangle (axis cs:34,8.4);
+    \fill[c4!8] (axis cs:-22.72,0) rectangle (axis cs:22.72,8.4);
+    \fill[c1!22] (axis cs:-4.456,0) rectangle (axis cs:4.456,8.4);
+    \addplot[s1] table[x=r, y=f1, col sep=comma] {data/ch10-trap-flux.csv};
+    \addplot[s2] table[x=r, y=f2, col sep=comma] {data/ch10-trap-flux.csv};
+    \addplot[s1, forget plot] table[x expr=-\thisrow{r}, y=f1, col sep=comma] {data/ch10-trap-flux.csv};
+    \addplot[s2, forget plot] table[x expr=-\thisrow{r}, y=f2, col sep=comma] {data/ch10-trap-flux.csv};
+    \legend{شار سریع $\phi_1$, شار حرارتی $\phi_2$}
+    \node[note, anchor=south] at (axis cs:0,8.4) {آب};
+    \node[note, anchor=south] at (axis cs:-13.5,8.4) {سوخت};
+    \node[note, anchor=south] at (axis cs:13.5,8.4) {سوخت};
+    \node[note, anchor=south] at (axis cs:28.4,8.4) {آب};
+    \node[note, anchor=south] at (axis cs:-28.4,8.4) {آب};
+    \draw[flow, draw=c1] (axis cs:14,7.0) -- (axis cs:3.8,7.0);
+    \node[note, anchor=west] at (axis cs:14.3,7.05) {نوترون سریع};
+    \draw[flow, draw=c2] (axis cs:-3.6,7.0) -- (axis cs:-14,7.0);
+    \node[note, anchor=east] at (axis cs:-14.3,7.05) {نوترون حرارتی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

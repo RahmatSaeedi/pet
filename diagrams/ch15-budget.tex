@@ -1,0 +1,24 @@
+% Chapter 15: the reactivity budget as a waterfall, read right to left.
+% Numbers: companion/ch15/expected/l_budget.txt (pcm).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=0.0125mm, font=\small]
+  % columns from right (x = 120) to left
+  \draw[cRule, line width=0.6pt] (-4,0) -- (138,0);
+  \foreach \v in {1000,2000,3000,4000,5000} {\draw[cGridline] (-4,\v) -- (138,\v); \node[note, anchor=west] at (139,\v) {$\v$};}
+  \node[note, anchor=south, rotate=-90] at (151,2650) {واکنش‌پذیری ($\mathrm{pcm}$)};
+  \filldraw[fill=c1!25, draw=c1] (118,0) rectangle (134,5280);
+  \filldraw[fill=c5!45, draw=c5] (95,4935) rectangle (111,5280);
+  \filldraw[fill=c3!45, draw=c3] (72,4801) rectangle (88,4935);
+  \filldraw[fill=c4!35, draw=c4] (49,1604) rectangle (65,4801);
+  \filldraw[fill=cInk, draw=cInk] (26,1597) rectangle (42,1604);
+  \filldraw[fill=c2!40, draw=c2] (3,0) rectangle (19,1597);
+  \foreach \a/\b/\y in {118/111/5280, 95/88/4935, 72/65/4801, 49/42/1604, 26/19/1597} \draw[cInkB, densely dotted] (\a,\y) -- (\b,\y);
+  \node at (126,2640) {$5280$}; \node[anchor=south] at (103,5290) {$345$}; \node[anchor=south] at (80,4945) {$134$};
+  \node at (57,3200) {$3197$}; \node[anchor=south] at (34,1620) {کمتر از $10$}; \node at (11,800) {حدود $1600$};
+  \node[anchor=north, align=center] at (126,-90) {واکنش‌پذیری\\ اضافی};
+  \node[anchor=north, align=center] at (103,-90) {گرم شدن\\ قلب}; \node[anchor=north, align=center] at (80,-90) {توان\\ کامل};
+  \node[anchor=north, align=center] at (57,-90) {زنون}; \node[anchor=north, align=center] at (34,-90) {هدف‌ها و\\ کپسول};
+  \node[anchor=north, align=center] at (11,-90) {سوختن\\ سوخت};
+\end{tikzpicture}}
+\end{document}

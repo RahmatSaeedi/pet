@@ -1,0 +1,37 @@
+% Chapter 14, last page: what the fuel offers without xenon (3470 pcm, the same
+% at all three moments) and what xenon and the extra samarium take from it;
+% one-point model.
+% Numbers: companion/ch14/expected/figures_v5.txt. 1 unit of y = 100 pcm.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=0.95mm, font=\small,
+    val/.style={font=\small\bfseries, text=cInk, align=center},
+    day/.style={text=cInk, align=center}]
+  \draw[cInk, line width=0.9pt] (-6,0) -- (124,0);
+  \node[note, anchor=east] at (-7,0) {بحرانی};
+  \draw[sLimit] (-6,53.1) -- (124,53.1);
+  \node[note, anchor=south east] at (124,53.6) {همین قلب، بی‌زنون، در آغاز چرخه: $5310$};
+  \draw[cInkB, line width=0.6pt] (-6,34.7) -- (124,34.7);
+  \node[note, anchor=south west] at (-6,35.1) {واکنش‌پذیری قلب بی‌زنون: $3470$};
+  \draw[dimline] (116,34.7) -- (116,53.1);
+  \node[note, anchor=east, align=right] at (115,44.5) {۳۸ روز سوختگی: $1840$};
+  % Friday
+  \filldraw[fill=c1!50, draw=c1] (6,0) rectangle (24,2.4);
+  \filldraw[fill=cInkB!26, draw=cInkB] (6,2.4) rectangle (24,34.7);
+  \node at (15,18.5) [align=center] {زنون\\ $3230$};
+  \node[val, anchor=north] at (15,-1) {$+240$};
+  \node[day, anchor=north] at (15,-7) {جمعه ساعت ۱۸};
+  % Saturday: xenon 5790 hangs from 34.7 to -23.2, extra Sm 58
+  \filldraw[fill=cInkB!26, draw=cInkB] (44,-23.8) rectangle (62,34.7);
+  \node at (53,12) [align=center] {زنون $5790$\\ ساماریم $60$};
+  \draw[cInk, line width=0.9pt] (44,0) -- (62,0);
+  \node[val, anchor=west] at (63,-19) {$-2380$};
+  \node[day, anchor=north] at (53,-25) {شنبه ساعت ۸};
+  % Monday
+  \filldraw[fill=c1!50, draw=c1] (82,0) rectangle (100,29.4);
+  \filldraw[fill=cInkB!26, draw=cInkB] (82,29.4) rectangle (100,34.7);
+  \node[note, anchor=west, align=right] at (101,31) {زنون و ساماریم: $530$};
+  \node[val] at (91,14) {$+2940$};
+  \node[day, anchor=north] at (91,-7) {دوشنبه ساعت ۸};
+\end{tikzpicture}}
+\end{document}

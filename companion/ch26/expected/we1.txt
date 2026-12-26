@@ -1,0 +1,14 @@
+WE 26-1: gold foil (25, 100 um) and wire (R 0.25 mm), trap position
+body                    x  1/(1+x)    G_th   G_epi  epi share  G_total
+-----------------  ------  -------  ------  ------  ---------  -------
+Au foil 25 um      0.0291   0.9717  0.9613  0.3717      0.398   0.7272
+Au foil 100 um     0.1165   0.8956  0.8882  0.2065      0.398   0.6181
+Au wire R 0.25 mm  0.2914   0.7744  0.8359  0.1442      0.398   0.5623
+G_th: Maxwell 38 C; G_epi: lump integral 0.5 eV - 10 keV; trap f = 23
+x = Sigma_a l (2200 m/s); G_total = shielded/thin of thermal + epithermal
+
+wire: F_inc of the thermal part .. 0.9707
+wire: R/R0 with F_inc on the thermal part only .. 0.5475
+flux from the stated rate 1.46e-8, whole chain .. 1.588e+14 1/cm2/s
+  no correction at all ........... 8.695e+13 1/cm2/s
+  only the thermal self-shielding factor .. 1.037e+14 1/cm2/s

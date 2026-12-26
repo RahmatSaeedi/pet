@@ -1,0 +1,11 @@
+1.50 $ from 1 W without shutdown: peak power and energy to peak
+prompt inverse period s0 ......... 83.17 1/s
+model                    P_max MW  E to peak MJ  FWHM ms
+-----------------------  --------  ------------  -------
+NF closed, gamma_D          352.8         8.483    42.39
+NF closed, gamma_M          173.6         4.175    42.39
+adiabatic, prompt only      352.8         8.487        -
+adiabatic, six families     362.9         8.699        -
+full model, step            306.0         7.232        -
+full model, 0.5 s ramp      306.0         7.230        -
+ANL, 0.5 s ramp             283.0         5.560        -

@@ -1,0 +1,25 @@
+% Chapter 38: the small fault tree, with its five cut sets below.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{ev/.style={blk, minimum width=30mm, minimum height=8mm, font=\footnotesize},
+           be/.style={circle, draw=cInkB, line width=0.6pt, fill=cFill, minimum size=10mm, inner sep=0pt, font=\footnotesize, text=cInk},
+           gor/.style={draw=c4, fill=c4!8, line width=0.6pt, rounded corners=6pt, minimum width=9mm, minimum height=6mm, text=cInk, font=\footnotesize},
+           gand/.style={gor, draw=c1, fill=c1!9}, ln/.style={line width=0.7pt, draw=cInk}}
+  \node[ev, blkWarn] (top) at (6.0,7.0) {آب نمی‌رسد};
+  \node[gor] (g0) at (6.0,5.9) {یا};
+  \node[be] (elec) at (11.0,4.2) {$E$}; \node[be] (ccf) at (8.2,4.2) {$C$};
+  \node[ev] (both) at (3.5,4.2) {هر دو ردیف از کار افتاده‌اند};
+  \node[gand] (g1) at (3.5,3.1) {و};
+  \node[ev, minimum width=22mm] (ta) at (5.4,1.9) {ردیف الف}; \node[ev, minimum width=22mm] (tb) at (1.6,1.9) {ردیف ب};
+  \node[gor] (g2) at (5.4,0.9) {یا}; \node[gor] (g3) at (1.6,0.9) {یا};
+  \node[be] (pa) at (6.4,-0.4) {$P_1$}; \node[be] (va) at (4.4,-0.4) {$V_1$};
+  \node[be] (pb) at (2.6,-0.4) {$P_2$}; \node[be] (vb) at (0.6,-0.4) {$V_2$};
+  \draw[ln] (top) -- (g0); \draw[ln] (both) -- (g1); \draw[ln] (ta) -- (g2); \draw[ln] (tb) -- (g3);
+  \foreach \n in {elec,ccf,both} \draw[ln] (g0) -- ++(0,-0.6) -| (\n);
+  \foreach \n in {ta,tb} \draw[ln] (g1) -- ++(0,-0.5) -| (\n);
+  \foreach \g/\n in {g2/pa,g2/va,g3/pb,g3/vb} \draw[ln] (\g) -- ++(0,-0.5) -| (\n);
+  \node[note] at (11.0,3.3) {برق مشترک}; \node[note] at (8.2,3.3) {علت مشترک پمپ‌ها};
+  \node[note] at (4.4,-1.35) {پمپ ($P$) و شیر ($V$) هر ردیف};
+\end{tikzpicture}}
+\end{document}

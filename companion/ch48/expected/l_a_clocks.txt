@@ -1,0 +1,9 @@
+Time constants of the flow in this book: one line, one definition
+rotor with flywheel, hyperbolic (22, 36, 37, 48) .. 14.78 s
+rotor alone, hyperbolic (22) ..... 0.568 s
+loop water, small change (22): (L/A)W/(2 dp) .. 0.567 s
+loop water, pump off at once, half flow: twice that .. 1.133 s
+L/A of Chapter 22, as metres of our 0.30 m pipe .. 70.7 m
+L/A of our own 100 m of pipe ..... 1415 1/m
+loop water of our 100 m, pump off at once, half flow .. 1.603 s
+benchmark coastdowns, exponential, given and not computed: 1 s and 25 s

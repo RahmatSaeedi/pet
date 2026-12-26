@@ -1,0 +1,11 @@
+WE 20-5: pump curve, system curve and the operating point
+core loss at Q0 (kPa) ............ 25.628
+rest of loop at Q0 (kPa) ......... 38.442
+pump shut-off rise H0 (kPa) ...... 128.138
+operating flow, nominal core (m3/h) .. 1001.68
+added K of a 50 % inlet blockage .. 3.0
+operating flow with it (m3/h) .... 1000.10
+blocked element flow (m3/h) ...... 30.083
+other standard elements (m3/h) ... 38.525
+blocked / nominal element flow ... 0.7862
+core dp with blockage (kPa) ...... 25.950

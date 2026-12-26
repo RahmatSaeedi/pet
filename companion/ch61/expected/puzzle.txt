@@ -1,0 +1,46 @@
+The puzzle: one van, six patients, late
+half-life of F-18 ................ 109.77 min
+activity when leaving, filled exactly .. 5411.7 MBq
+the same with the margin ......... 6140.2 MBq
+factor of the margin ............. 1.1346
+lost appointments begin at delays of .. 0.0, 46.4, 98.9, 161.1, 241.5, 366.9
+    min
+delay 0: served and slide, exact / more / early .. 6 0 / 6 0 / 6 0
+delay 10: served and slide, exact / more / early .. 5 10 / 6 10 / 6 0
+delay 30: served and slide, exact / more / early .. 5 30 / 5 30 / 5 10
+delay 60: served and slide, exact / more / early .. 4 60 / 5 60 / 5 40
+per 100 days, share of days with a common cause 0.0 .. exact 35.00 (3450)
+    more 15.00 (3900)  early 15.00 (1500)  two 9.25 (698)  joined 1.50 (150)
+per 100 days, share of days with a common cause 0.1 .. exact 35.00 (3450)
+    more 15.00 (3900)  early 15.00 (1500)  two 11.83 (973)  joined 1.85 (210)
+per 100 days, share of days with a common cause 0.25 .. exact 35.00 (3450)
+    more 15.00 (3900)  early 15.00 (1500)  two 15.69 (1386)  joined 2.38 (300)
+per 100 days, share of days with a common cause 0.5 .. exact 35.00 (3450)
+    more 15.00 (3900)  early 15.00 (1500)  two 22.12 (2074)  joined 3.25 (450)
+per 100 days, share of days with a common cause 1.0 .. exact 35.00 (3450)
+    more 15.00 (3900)  early 15.00 (1500)  two 35.00 (3450)  joined 5.00 (750)
+each: lost appointments (patient-minutes waited)
+share of days with a common cause at which two vans only equal the margin ..
+    0.223
+margin 0 min: lost; waited early / more; factor .. 35.0; 3450 / 3450; 1.000
+margin 5 min: lost; waited early / more; factor .. 35.0; 2725 / 3450; 1.032
+margin 7.5 min: lost; waited early / more; factor .. 35.0; 2362 / 3450; 1.048
+margin 10 min: lost; waited early / more; factor .. 20.0; 2000 / 3600; 1.065
+margin 15 min: lost; waited early / more; factor .. 15.0; 1875 / 3900; 1.099
+margin 20 min: lost; waited early / more; factor .. 15.0; 1500 / 3900; 1.135
+margin 30 min: lost; waited early / more; factor .. 5.0; 750 / 4200; 1.209
+margin 40 min: lost; waited early / more; factor .. 5.0; 500 / 4200; 1.287
+margin 60 min: lost; waited early / more; factor .. 0.0; 0 / 4500; 1.461
+the joined plan: first vial for three patients leaves earlier in its own van
+10 min earlier: activity of the two; extra .. 2085 + 3455 = 5539 MBq; 2.4 %
+   lost (waited): independent; same delay .. 4.75 (388); 20.00 (2000)
+20 min earlier: activity of the two; extra .. 2220 + 3455 = 5675 MBq; 4.9 %
+   lost (waited): independent; same delay .. 4.50 (312); 15.00 (1500)
+30 min earlier: activity of the two; extra .. 2365 + 3455 = 5820 MBq; 7.5 %
+   lost (waited): independent; same delay .. 1.50 (150); 5.00 (750)
+40 min earlier: activity of the two; extra .. 2519 + 3455 = 5974 MBq; 10.4 %
+   lost (waited): independent; same delay .. 1.50 (113); 5.00 (500)
+clinic does not move appointments: exact, more, early .. 35, 35, 20
+at that share: days in 100 with both late from one cause .. 6.7
+when one is late, the other too: independent; at that share .. 0.30; 0.46
+least margin for 15 lost (60 min less the second threshold) .. 13.6 min

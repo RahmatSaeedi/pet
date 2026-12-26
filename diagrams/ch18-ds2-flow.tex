@@ -1,0 +1,27 @@
+% Chapter 18, design studio DS-II: seven tasks in order (right) fill four
+% sheets (left); the first measurement sends the reader back to the sheets.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{tk/.style={draw=c1, fill=c1!8, rounded corners=2pt, text width=56mm, align=center, minimum height=8.5mm},
+           sh/.style={draw=c2, fill=c2!9, rounded corners=2pt, text width=46mm, align=center}}
+  \foreach \k/\t in {
+    0/{۱. گزارش درباره کدام حالت قلب است؟},
+    1/{۲. کدام هدف در کدام جایگاه؟},
+    2/{۳. از واکنش‌پذیری اضافی چه می‌ماند؟},
+    3/{۴. اگر هدفی را بردارند، توان چه می‌شود؟},
+    4/{۵. پس از خاموشی، چند ساعت صبر؟},
+    5/{۶. در یک سال چند چرخه، چند مجموعه؟},
+    6/{۷. اول کدام عدد را اندازه بگیریم؟}} {
+    \node[tk] (t\k) at (9.2,-1.2*\k) {\t};}
+  \foreach \u/\v in {t0/t1, t1/t2, t2/t3, t3/t4, t4/t5, t5/t6} \draw[flow] (\u) -- (\v);
+  \node[sh, minimum height=19mm] (s1) at (1.6,-0.6) {\textbf{برگه ۱}\\ قلب و شارهایش};
+  \node[sh, minimum height=30mm] (s2) at (1.6,-3.6) {\textbf{برگه ۲}\\ واکنش‌پذیری، توان و زنون};
+  \node[sh, minimum height=19mm] (s3) at (1.6,-6.6) {\textbf{برگه ۳}\\ سال رآکتور، و چقدر مطمئنیم};
+  \node[sh, minimum height=10mm] (s4) at (1.6,-8.8) {\textbf{برگه ۴:} تصمیم و پرسش‌های باز};
+  \foreach \t/\y in {t0/0, t1/-1.2, t2/-2.4, t3/-3.6, t4/-4.8, t5/-6.0, t6/-7.2}
+    \draw[flow] (\t.west) -- (4.05,\y);
+  \draw[flow] (s3) -- (s4);
+  \draw[flowinfo] (s4.west) -- (-1.5,-8.8) -- node[left, text width=20mm, align=center] {وقتی اولین اندازه‌گیری رسید} (-1.5,-3.6) -- (s2.west);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,26 @@
+residence time depth / velocity .. 0.2000 s
+k tau ............................ 8.0000
+penetration exp(-k tau) .......... 3.3546e-04
+decontamination factor exp(k tau) .. 2980.96
+log10 DF ......................... 3.4744
+
+depth   1.0 cm: tau 0.040 s, DF       4.95
+depth   2.5 cm: tau 0.100 s, DF      54.60
+depth   5.0 cm: tau 0.200 s, DF    2980.96
+depth   7.5 cm: tau 0.300 s, DF  162754.79
+depth  10.0 cm: tau 0.400 s, DF 8886110.52
+
+velocity   12.5 cm/s: tau 0.400 s, DF 8886110.52
+velocity   25.0 cm/s: tau 0.200 s, DF    2980.96
+velocity   50.0 cm/s: tau 0.100 s, DF      54.60
+velocity  100.0 cm/s: tau 0.050 s, DF       7.39
+
+elemental, k as given            k  40.00 1/s  DF      2980.96
+k halved (humid or aged bed)     k  20.00 1/s  DF        54.60
+organic form, k / 10             k   4.00 1/s  DF         2.23
+k / 50                           k   0.80 1/s  DF         1.17
+bed volume for 0.3 m2 area and 5 cm depth .. 0.0150 m3
+flow through the bed v A ......... 0.0750 m3/s
+adsorbent mass (density 0.5 g/cm3) .. 7.50 kg
+with a 1e-3 bypass: effective penetration .. 1.3351e-03
+with a 1e-3 bypass: effective DF .. 748.99

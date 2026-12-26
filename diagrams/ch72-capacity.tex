@@ -1,0 +1,13 @@
+% Chapter 72: ten days: doses made and slots
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=60mm, width=120mm, ymin=0, ymax=25, xmin=0.3, xmax=10.7, xtick={1,...,10}, xlabel={روز}, ylabel={تعداد در روز}]
+    \addplot[ybar, bar width=6.5mm, draw=c1, fill=c1!25] coordinates {(1,18)(2,18)(3,18)(4,18)(5,18)(6,0)(7,18)(8,18)(9,18)(10,18)};
+    \draw[draw=none] (axis cs:1,1) -- (axis cs:1,2);
+    \pgfplotsinvokeforeach{1,2,3,4,5,7,8,9,10}{\filldraw[draw=c5, fill=c5!30] ([xshift=-3.25mm]axis cs:#1,18) rectangle ([xshift=3.25mm]axis cs:#1,20);}
+    \draw[sLimit] (axis cs:0.3,18) -- (axis cs:10.7,18);
+    \node[anchor=south, text=cInk] at (axis cs:3,20.2) {دو دوز بی‌نوبت}; \draw[c5, line width=1pt, dash pattern=on 3pt off 2pt] ([xshift=-3.25mm]axis cs:6,0) rectangle ([xshift=3.25mm]axis cs:6,18); \node[text=cInk, align=center, font=\scriptsize] at (axis cs:6,9) {$18$\\نوبت\\بی‌دوز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

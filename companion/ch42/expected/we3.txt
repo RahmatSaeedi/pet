@@ -1,0 +1,11 @@
+Port Pirie, 1923-1987: n = 65, mean = 3.981 m, sd = 0.241 m, max = 4.69 m
+moments: scale = 0.1875, loc = 3.8724
+ML Gumbel: loc = 3.8694, scale = 0.1949
+ML GEV by our program: mu = 3.8747, sigma = 0.1980, xi = -0.0501
+published fit: mu = 3.875, sigma = 0.198, xi = -0.05
+T [a]    T/n    y_T  moments  ML Gumbel    se  ML GEV
+-----  -----  -----  -------  ---------  ----  ------
+100      1.5  4.600     4.74       4.77  0.10    4.69
+10000  153.8  9.210     5.60       5.66  0.18    5.34
+profile likelihood, free shape: 95 % interval of the 10,000-year level 4.76
+  to 8.25 m

@@ -1,0 +1,29 @@
+% Chapter 37: every clock of the chapter on one logarithmic time axis. Upper
+% row: the source; lower row: the way out. Values: expected/we1_ria.txt,
+% l_race.txt, l_lof_after.txt, l_drain.txt, l_sink.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \begin{axis}[bookplot, width=150mm, height=74mm, xmode=log, xmin=3e-3, xmax=3e7, ymin=0, ymax=4.6,
+      ytick=\empty, ymajorgrids=false, axis y line=none,
+      xtick={1e-2,1,60,3600,86400,2592000}, minor tick num=0, xminorticks=false,
+      xticklabels={{$10\ \mathrm{ms}$},{$1\ \mathrm{s}$},{$1\ \mathrm{min}$},{$1\ \mathrm{h}$},{$1\ \mathrm{d}$},{$1$ ماه}},
+      xlabel={زمان (محور لگاریتمی)}]
+    \draw[line width=5pt, c5!55] (axis cs:1.2e-2,3.4) -- (axis cs:0.1,3.4);
+    \node[note, anchor=south] at (axis cs:3.4e-2,3.55) {رشد آنی\\توان};
+    \draw[line width=5pt, c1!55] (axis cs:2.5e-2,1.0) -- (axis cs:0.5,1.0);
+    \node[note, anchor=north] at (axis cs:0.11,0.85) {فرمان و\\افتادن میله‌ها};
+    \draw[line width=5pt, c1!55] (axis cs:8.4e-2,2.0) -- (axis cs:0.25,2.0);
+    \node[note, anchor=south] at (axis cs:0.15,2.1) {گرمای صفحه\\به آب};
+    \draw[line width=5pt, c2!55] (axis cs:1,3.4) -- (axis cs:60,3.4);
+    \node[note, anchor=south] at (axis cs:7.7,3.55) {ایستادن\\پمپ};
+    \draw[line width=5pt, c1!55] (axis cs:8.6,1.0) -- (axis cs:355,1.0);
+    \node[note, anchor=north] at (axis cs:55,0.85) {وارونگی و\\گردش طبیعی};
+    \draw[line width=5pt, c5!55] (axis cs:300,2.7) -- (axis cs:5146,2.7);
+    \node[note, anchor=south] at (axis cs:1240,2.85) {قلب بی‌آب؛ استخر\\در توان کامل};
+    \draw[line width=5pt, c2!55] (axis cs:2.04e6,3.4) -- (axis cs:1.05e7,3.4);
+    \node[note, anchor=south] at (axis cs:4.6e6,3.55) {استخر، با گرمای\\واپاشی};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.5e4,1.9) {بالا: چیزی که گرم می‌کند\\پایین: چیزی که گرما را می‌برد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+input uncertainty budget of the pool drain time (Chapter 37 inputs)
+drain time to core top ........... 1.1979 h
+Chapter 37 published ............. 1.1979 h
+
+input                   S      sig(pub)  share   sig(firm)  share
+area                   1.000     0.30   0.148      0.02   0.001
+depth                  0.816     0.30   0.098      0.02   0.001
+opening_diameter      -2.000     0.30   0.591      0.30   0.991
+discharge_coefficient -1.000     0.30   0.148      0.05   0.007
+core_top_height       -0.316     0.30   0.015      0.02   0.000
+
+relative sigma of drain time, as published .. 0.780
+relative sigma of drain time, after firming .. 0.603

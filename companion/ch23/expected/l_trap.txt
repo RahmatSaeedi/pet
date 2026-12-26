@@ -1,0 +1,12 @@
+Photon heating of the kernel model, midplane (W/g)
+material  infinite  core centre  hole, uniform  real map
+--------  --------  -----------  -------------  --------
+water        5.061        3.879          2.769     3.156
+Al           4.413        3.381          2.413     2.750
+Cu           4.301        3.297          2.355     2.684
+MoO3         4.463        3.433          2.453     2.799
+TeO2         4.502        3.488          2.495     2.851
+Lu2O3        5.574        4.400          3.155     3.621
+water: core centre / infinite .... 0.7666
+water: trap / core centre ........ 0.8134
+water: hole, uniform / core centre .. 0.7138

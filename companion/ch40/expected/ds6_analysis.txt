@@ -1,0 +1,85 @@
+DS-VI task 3: how long after the loss of the grid
+time constant of the pump ........ 14.78 s
+flow at 85 %: rods called ........ 2.61 s
+core flow passes zero ............ 355 s
+second fuel maximum .............. 60.7 C
+pool water ....................... 198.6 t
+heat for one kelvin .............. 0.830 GJ/K
+heat from 38 C to 100 C .......... 51.5 GJ
+
+basis  P 1 h kW  P 1 d  P 7 d  P 30 d  E 1 d GJ  E 7 d  E 30 d  100 C at d
+-----  --------  -----  -----  ------  --------  -----  ------  ----------
+one       114.2   34.0   14.5     5.2      4.72  15.27   32.05       121.3
+eq        120.3   40.1   20.1     9.5      5.25  18.83   45.36        38.0
+full      126.1   45.9   25.9    15.3      5.75  22.31   60.26        23.6
+constant power of the first hour .. 5.2 d
+full power, no shutdown .......... 1.43 h
+
+with the teaching loss of 0.8 kW/K: maximum and its day
+  one ............................ 51.8 C on day 11.3
+  eq ............................. 56.3 C on day 14.1
+  full ........................... 61.6 C on day 17.5
+full = equilibrium core and full rack; one thing changed:
+  nothing ........................ 23.6 d
+  a tenth of the water missing ... 20.2 d
+  240 m3 instead of 200 .......... 31.1 d
+  start at 25 C .................. 31.5 d
+  start at 50 C .................. 17.2 d
+decay heat on the hottest day, from the curve .. 18.9 kW
+decay heat when 100 C is reached .. 16.8 kW
+water gone in 30 d if all loss is evaporation .. 0.81 m
+
+what shortens the time (equilibrium core, full rack)
+Cs-134 heat, low: core, rack, both .. 21, 124, 145 W
+Cs-134 heat, high: core, rack, both .. 43, 250, 293 W
+decay heat data  as it is  Cs-134 low  Cs-134 high
+---------------  --------  ----------  -----------
+this book           23.64       23.44        23.23
+second set          23.34       23.14        22.94
+claimed: not earlier than ........ 22 d
+
+DS-VI task 4: how often the functions fail together
+q1, shutdown fails ............... 1.301e-04
+q2, heat removal fails ........... 8.105e-07
+UT, OK, LH of the grid loss ...... 2.602e-05 0.199974 1.621e-07 /a
+all three initiators: UT, LH ..... 9.367e-05 4.060e-07 /a
+share of the grid loss in LH ..... 0.399
+one change                        q2  LH grid /a  LH all /a  q2 x  LH all x
+--------------------------  --------  ----------  ---------  ----  --------
+none                        8.10e-07    1.62e-07   4.06e-07   1.0       1.0
+second circuit needs power  2.50e-05    5.00e-06   5.25e-06  30.9      12.9
+frequency 1 for 0.2         8.10e-07    8.10e-07   1.05e-06   1.0       2.6
+diesel fails ..................... 0.0337
+grid and diesel together ......... 6.74e-03 (with f = 1: 3.37e-02) /a
+make-up fails, 12 h / pool time .. 0.00119 / 0.00100
+q2 with the long window alone .... 7.358e-07
+part of q2: supply lost, flap and path shut .. 0.423; with the new cut 0.014
+UT over LH, grid loss ............ 161
+share of the grid loss in UT ..... 0.278
+second circuit on the same supply; its window for the grid changed alone
+window h  not back   new cut        q2   q2 x  LH all /a  LH all x
+--------  --------  --------  --------  -----  ---------  --------
+2           0.6065  2.44e-05  2.50e-05  30.86   5.25e-06     12.92
+6           0.2231  8.97e-06  9.71e-06  11.99   2.19e-06      5.39
+12          0.0498  2.00e-06  2.80e-06   3.45   8.03e-07      1.98
+24          0.0025  9.97e-08  9.09e-07   1.12   4.26e-07      1.05
+time given to people for the manual path, changed alone
+min   fails        q2  q2 x
+---  ------  --------  ----
+90   0.0168  8.10e-07   1.0
+30   0.2819  6.29e-06   7.8
+10   0.8391  1.78e-05  22.0
+
+DS-VI task 5: RC1, class D, 300 m, iodine-131 by hand
+in the hall air .................. 7.192e+10 Bq
+                        stack       leak  ratio
+------------------  ---------  ---------  -----
+released Bq         3.580e+09  6.937e+10   19.4
+chi/Q s/m3          1.132e-05  1.476e-04     13
+intake Bq           1.351e+01  3.412e+03    253
+I-131 effective Sv  2.702e-07  6.824e-05    253
+thyroid Gy          1.080e-05  2.396e-03    222
+inhalation Sv       4.192e-07  9.606e-05    229
+cloud kerma Gy      1.154e-05  1.322e-05   1.15
+noble gas Bq        6.499e+13  4.373e+13  0.673
+RC2 over RC1, thyroid / cloud .... 25.0 / 33.3

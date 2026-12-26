@@ -1,0 +1,18 @@
+% Chapter 40, design studio DS-VI: what the Part holds on both sides of the
+% missing link. Values: expected/ds6_analysis.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize,
+    l/.style={draw=c1, fill=c1!8, line width=0.6pt, rounded corners=2pt, text width=41mm, minimum height=13mm, align=center, text=cInk},
+    r/.style={draw=c2, fill=c2!8, line width=0.6pt, rounded corners=2pt, text width=41mm, minimum height=13mm, align=center, text=cInk}]
+  \node[l] (u) at (9.6,1.0) {خاموشی ناکام\\$2.6\times10^{-5}\ \mathrm{a^{-1}}$};
+  \node[l] (h) at (9.6,-1.0) {برداشت گرما ناکام\\$1.6\times10^{-7}\ \mathrm{a^{-1}}$};
+  \node[r] (v) at (0,1.0) {از دودکش، با فیلتر\\$0.42\ \mathrm{\mu Sv}$};
+  \node[r] (i) at (0,-1.0) {نشت، بی‌فیلتر\\$96\ \mathrm{\mu Sv}$};
+  \node[draw=c5, dashed, line width=0.8pt, rounded corners=2pt, text width=30mm, minimum height=22mm, align=center, text=cInk] (q) at (4.8,0) {کدام رده رهایش؟\\کدام راه خروج؟\\\textbf{برگ خالی}};
+  \draw[flowinfo] (u) -- (u -| q.east); \draw[flowinfo] (h) -- (h -| q.east);
+  \draw[flowinfo] (v -| q.west) -- (v); \draw[flowinfo] (i -| q.west) -- (i);
+  \node[note, text=cInk] at (9.6,2.2) {بسامد، فصل ۳۸};
+  \node[note, text=cInk] at (0,2.2) {دز مؤثر تنفس در $300$ متر، فصل ۳۹};
+\end{tikzpicture}}
+\end{document}

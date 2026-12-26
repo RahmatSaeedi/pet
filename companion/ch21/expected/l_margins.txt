@@ -1,0 +1,37 @@
+Margins of the HRR hot channel at 10 MW as ratios (teaching values)
+ONB power ratio (Bergles-Rohsenow) .. 2.248
+OFI power ratio (Whittle-Forgan, eta 32.5) .. 3.663
+CHF ratio, Mirshak ............... 7.083
+CHF ratio, Sudo-Kaminaga ......... 3.252
+smallest T_ONB - T_w ............. 41.86 K
+power ratio to CHF (flow and inlet temperature fixed):
+  Sudo-Kaminaga (q*_2 branch) .... 3.252
+  outlet reaches saturation at ... 4.597
+  Mirshak CHF ratio at that power .. 1.006
+  Mirshak power ratio ............ >= 4.597 (capped)
+  1 / (outlet-saturation power ratio) = flow fraction .. 0.2175
+order of the thresholds as power rises (power ratios):
+  ONB 2.248 < S-K, peak-flux convention 3.252 < OFI 3.663
+  < outlet saturation (S-K branch 2 on its own footing; Mirshak cap) 4.597
+
+ANL published steady state, its equilibrium LEU core (comparison):
+  radial x local, axial .......... 1.61  1.5
+  total engineering factor ....... 1.58
+  ONB margin, DNB margin (Mirshak) .. 1.58  5.26
+this model, ANL factors: ONB ratio .. 1.484
+this model, ANL factors: CHF Mirshak .. 4.446
+where the 1.58 goes and which velocity (ONB ratio, CHF Mirshak):
+factor placement; velocity     v m/s    ONB  CHFR M
+-----------------------------  -----  -----  ------
+flux, bulk, film; Ch 20 v      3.064  1.484   4.446
+flux and film only; Ch 20 v    3.064  1.562   4.697
+flux, bulk, film; 551-ch. v    3.400  1.629   4.646
+flux and film only; 551-ch. v  3.400  1.711   4.879
+z cm  q kW/m2  CHFR M  CHFR SK
+----  -------  ------  -------
+5.0     184.0   22.24    10.21
+15.0    423.6    9.66     4.44
+25.0    559.9    7.31     3.36
+35.0    559.9    7.31     3.36
+45.0    423.6    9.66     4.44
+55.0    184.0   22.24    10.21

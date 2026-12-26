@@ -1,0 +1,53 @@
+basis best
+Ni 12->9 MeV: Y 6.8138e-04 EOB 8.795 GBq
+   element purity 0.99931 (EOB 0.91986), all 0.98700
+   Cu-63  atoms/Cu-64 1.091e-01  activity ratio EOB 0.000e+00 later 0.000e+00
+   Co-61  atoms/Cu-64 9.471e-03  activity ratio EOB 5.208e-02 later 1.206e-02
+   Cu-62  atoms/Cu-64 1.888e-03  activity ratio EOB 1.825e-02 later 7.698e-10
+   Cu-61  atoms/Cu-64 3.469e-04  activity ratio EOB 1.141e-03 later 6.180e-04
+   Cu-60  atoms/Cu-64 7.219e-03  activity ratio EOB 6.773e-02 later 7.536e-05
+   Ni-57  atoms/Cu-64 3.692e-09  activity ratio EOB 1.364e-09 later 1.569e-09
+   Co-57  atoms/Cu-64 6.303e-06  activity ratio EOB 1.295e-08 later 1.611e-08
+   Co-56  atoms/Cu-64 0.000e+00  activity ratio EOB 0.000e+00 later 0.000e+00
+   Co-55  atoms/Cu-64 5.392e-04  activity ratio EOB 3.965e-04 later 4.211e-04
+basis tendl
+Ni 12->9 MeV: Y 7.5142e-04 EOB 9.699 GBq
+   element purity 0.99937 (EOB 0.92678), all 0.98820
+   Cu-63  atoms/Cu-64 9.891e-02  activity ratio EOB 0.000e+00 later 0.000e+00
+   Co-61  atoms/Cu-64 8.588e-03  activity ratio EOB 4.722e-02 later 1.093e-02
+   Cu-62  atoms/Cu-64 1.712e-03  activity ratio EOB 1.655e-02 later 6.981e-10
+   Cu-61  atoms/Cu-64 3.145e-04  activity ratio EOB 1.034e-03 later 5.604e-04
+   Cu-60  atoms/Cu-64 6.546e-03  activity ratio EOB 6.141e-02 later 6.834e-05
+   Ni-57  atoms/Cu-64 3.348e-09  activity ratio EOB 1.237e-09 later 1.423e-09
+   Co-57  atoms/Cu-64 5.715e-06  activity ratio EOB 1.175e-08 later 1.461e-08
+   Co-56  atoms/Cu-64 0.000e+00  activity ratio EOB 0.000e+00 later 0.000e+00
+   Co-55  atoms/Cu-64 4.890e-04  activity ratio EOB 3.596e-04 later 3.818e-04
+basis best
+Ni 10.9->6.9 MeV: Y 7.5035e-04 EOB 9.686 GBq
+   element purity 0.99923 (EOB 0.93426), all 0.99154
+   Cu-63  atoms/Cu-64 4.880e-03  activity ratio EOB 0.000e+00 later 0.000e+00
+   Co-61  atoms/Cu-64 5.933e-03  activity ratio EOB 3.263e-02 later 7.553e-03
+   Cu-62  atoms/Cu-64 1.853e-03  activity ratio EOB 1.791e-02 later 7.555e-10
+   Cu-61  atoms/Cu-64 3.980e-04  activity ratio EOB 1.309e-03 later 7.091e-04
+   Cu-60  atoms/Cu-64 5.452e-03  activity ratio EOB 5.115e-02 later 5.692e-05
+   Ni-57  atoms/Cu-64 7.125e-15  activity ratio EOB 2.632e-15 later 3.028e-15
+   Co-57  atoms/Cu-64 2.708e-08  activity ratio EOB 5.566e-11 later 6.921e-11
+   Co-56  atoms/Cu-64 0.000e+00  activity ratio EOB 0.000e+00 later 0.000e+00
+   Co-55  atoms/Cu-64 2.728e-04  activity ratio EOB 2.006e-04 later 2.130e-04
+basis tendl
+Ni 10.9->6.9 MeV: Y 8.7680e-04 EOB 11.318 GBq
+   element purity 0.99934 (EOB 0.94320), all 0.99275
+   Cu-63  atoms/Cu-64 4.176e-03  activity ratio EOB 0.000e+00 later 0.000e+00
+   Co-61  atoms/Cu-64 5.078e-03  activity ratio EOB 2.792e-02 later 6.464e-03
+   Cu-62  atoms/Cu-64 1.585e-03  activity ratio EOB 1.533e-02 later 6.465e-10
+   Cu-61  atoms/Cu-64 3.406e-04  activity ratio EOB 1.120e-03 later 6.068e-04
+   Cu-60  atoms/Cu-64 4.666e-03  activity ratio EOB 4.377e-02 later 4.871e-05
+   Ni-57  atoms/Cu-64 6.098e-15  activity ratio EOB 2.252e-15 later 2.592e-15
+   Co-57  atoms/Cu-64 2.317e-08  activity ratio EOB 4.763e-11 later 5.923e-11
+   Co-56  atoms/Cu-64 0.000e+00  activity ratio EOB 0.000e+00 later 0.000e+00
+   Co-55  atoms/Cu-64 2.334e-04  activity ratio EOB 1.716e-04 later 1.823e-04
+wait  0 h: el 0.93426 all 0.90646 Cu-64 9.69 GBq, Co-55 2.01e-04
+wait  4 h: el 0.99923 all 0.99154 Cu-64 7.79 GBq, Co-55 2.13e-04
+wait 12 h: el 0.99979 all 0.99915 Cu-64 5.03 GBq, Co-55 2.40e-04
+wait 24 h: el 0.99997 all 0.99967 Cu-64 2.61 GBq, Co-55 2.88e-04
+wait 48 h: el 1.00000 all 0.99959 Cu-64 0.71 GBq, Co-55 4.13e-04

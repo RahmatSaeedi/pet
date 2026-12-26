@@ -1,0 +1,23 @@
+% Chapter 11, lesson c-twobox: number of neutrons in generation g that
+% descend from one centre neutron and from one edge neutron (left), and the
+% ratio edge/centre (right). Data: diagrams/data/ch11-descendants.csv
+% (companion/ch11/figs_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=72mm, height=62mm, xmin=0, xmax=8, ymin=0, ymax=1.35,
+      xtick={0,2,4,6,8}, ytick={0,0.4,0.8,1.2},
+      xlabel={شماره نسل}, ylabel={تعداد نوترون در آن نسل}]
+    \addplot[s1, mark=*, mark size=1.5pt] table[x=g, y=c, col sep=comma] {data/ch11-descendants.csv};
+    \addplot[s2, mark=square*, mark size=1.4pt, mark options={solid}] table[x=g, y=e, col sep=comma] {data/ch11-descendants.csv};
+    \node[note, anchor=south, text=cInk] at (axis cs:4.4,1.14) {از یک نوترون مرکز};
+    \node[note, anchor=south, text=cInk] at (axis cs:4.8,0.53) {از یک نوترون لبه};
+  \end{axis}
+  \begin{axis}[bookplot, at={(88mm,0mm)}, width=62mm, height=62mm, xmin=0, xmax=8, ymin=0, ymax=1.35,
+      xtick={0,2,4,6,8}, ytick={0,0.4365,1}, yticklabels={$0$,$0.436$,$1$},
+      xlabel={شماره نسل}, ylabel={نسبت لبه به مرکز}]
+    \draw[sLimit] (axis cs:0,0.4365) -- (axis cs:8,0.4365);
+    \addplot[s4, mark=*, mark size=1.5pt, mark options={solid}] table[x=g, y=ratio, col sep=comma] {data/ch11-descendants.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

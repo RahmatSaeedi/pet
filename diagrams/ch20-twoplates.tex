@@ -1,0 +1,33 @@
+% Chapter 20: two plates with honey (upper plate pulled) and the forces on a thin slab of water in a channel.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{pl/.style={fill=cInkB!35, draw=cInkB, line width=0.4pt}}
+  % right: pulled plate
+  \begin{scope}[shift={(8.2,0)}]
+    \fill[c2!14] (0,0) rectangle (4.6,2);
+    \path[pl] (0,2) rectangle (4.6,2.35);
+    \path[pl] (0,-0.35) rectangle (4.6,0);
+    \foreach \y in {0.4,0.8,1.2,1.6,2.0} \draw[flow, draw=c2] (1,\y) -- (1+\y,\y);
+    \draw[draw=cInkB, line width=0.5pt] (1,0) -- (1,2); \draw[draw=cInkB, line width=0.5pt] (1,0) -- (3,2);
+    \draw[flow, line width=1.5pt] (4.6,2.18) -- (5.5,2.18);
+    \draw[dimline] (-0.25,0) -- (-0.25,2) node[midway, left, text=cInk] {$y_0$};
+    \node[text=cInk, font=\footnotesize] at (2.3,2.75) {ورق بالایی با سرعت $u_0$ کشیده می‌شود};
+    \node[text=cInk, font=\footnotesize] at (2.3,-0.75) {شیب سرعت همه جا $u_0/y_0$ است};
+  \end{scope}
+  % left: slab in a channel
+  \begin{scope}[shift={(0,0)}]
+    \fill[c1!12] (0,0) rectangle (5.4,2);
+    \path[pl] (0,2) rectangle (5.4,2.35);
+    \path[pl] (0,-0.35) rectangle (5.4,0);
+    \fill[c1!50] (1.7,0.75) rectangle (3.7,1.25);
+    \draw[flow, draw=c3, line width=1.4pt] (0.75,1) -- (1.65,1); \node[text=cInk, anchor=south, font=\footnotesize] at (1.0,1.05) {$p$};
+    \draw[flow, draw=c5, line width=1.4pt] (4.65,1) -- (3.75,1); \node[text=cInk, anchor=south, font=\footnotesize] at (4.55,1.05) {$p+dp$};
+    \draw[flow, draw=c2, line width=1.2pt] (2.2,1.38) -- (3.2,1.38); \node[text=cInk, anchor=south, font=\footnotesize] at (2.7,1.38) {$\tau+d\tau$};
+    \draw[flow, draw=c2, line width=1.2pt] (3.2,0.62) -- (2.2,0.62); \node[text=cInk, anchor=north, font=\footnotesize] at (2.7,0.60) {$\tau$};
+    \draw[dimline] (-0.25,0) -- (-0.25,2) node[midway, left, text=cInk] {$g$};
+    \node[text=cInk, font=\footnotesize] at (2.7,2.75) {چهار نیرو بر یک لایه نازک آب};
+    \node[text=cInk, font=\footnotesize] at (2.7,-0.75) {جریان به سوی راست};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

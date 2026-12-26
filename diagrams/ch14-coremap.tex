@@ -1,0 +1,27 @@
+% Chapter 14: burnup map of the benchmark core at the start of the cycle,
+% TECDOC-233 App. F-0 Fig. 1 (p. 445, page image), quarter unfolded.
+% The central row holds half a fuel position on each side of the water.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=13mm, y=12.4mm, font=\small,
+    cell/.style={draw=white, line width=1pt}]
+  \newcommand{\cellat}[4]{\filldraw[cell, fill=#4] (#1,#2) rectangle ++(1,1); \node at (#1+0.5,#2+0.5) {#3};}
+  \foreach \r in {4,0} {
+    \cellat{1}{\r}{۵}{c3!22} \cellat{4}{\r}{۵}{c3!22}
+    \cellat{2}{\r}{۲۵}{c1!28} \cellat{3}{\r}{۲۵}{c1!28}}
+  \foreach \r in {3,1} {
+    \cellat{0}{\r}{۵}{c3!22} \cellat{5}{\r}{۵}{c3!22}
+    \cellat{1}{\r}{۲۵}{c1!28} \cellat{4}{\r}{۲۵}{c1!28}
+    \cellat{2}{\r}{۴۵}{c2!45} \cellat{3}{\r}{۴۵}{c2!45}
+    \draw[cInk, line width=1.5pt] (1.05,\r+0.05) rectangle ++(0.9,0.9);
+    \draw[cInk, line width=1.5pt] (4.05,\r+0.05) rectangle ++(0.9,0.9);}
+  \cellat{0}{2}{۲۵}{c1!28} \cellat{5}{2}{۲۵}{c1!28} \cellat{1}{2}{۴۵}{c2!45} \cellat{4}{2}{۴۵}{c2!45}
+  \filldraw[cell, fill=c2!45] (2,2) rectangle (2.5,3); \filldraw[cell, fill=c2!45] (3.5,2) rectangle (4,3);
+  \node[font=\footnotesize] at (2.25,2.5) {۴۵}; \node[font=\footnotesize] at (3.75,2.5) {۴۵};
+  \filldraw[fill=white, draw=c1, line width=1.1pt] (2.5,2) rectangle (3.5,3); \node[align=center] at (3,2.5) {تله شار\\ آب};
+  % legend
+  \foreach \y/\c/\t in {4.2/c3!22/{۸ مجموعه، ۵ درصد}, 3.4/c1!28/{۱۰ مجموعه، ۲۵ درصد}, 2.6/c2!45/{۷ مجموعه، ۴۵ درصد}}
+    {\filldraw[fill=\c, draw=cRule] (6.5,\y) rectangle ++(0.42,0.42); \node[anchor=west] at (7.0,\y+0.21) {\t};}
+  \draw[cInk, line width=1.5pt] (6.5,1.8) rectangle ++(0.42,0.42); \node[anchor=west] at (7.0,2.01) {مجموعه کنترل};
+\end{tikzpicture}}
+\end{document}

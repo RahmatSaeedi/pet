@@ -1,0 +1,21 @@
+Peak power of the 1.50 $ in 0.5 s ramp against the trip delay
+delay ms  peak MW   E MJ  trip s  peak/peak(25 ms)
+--------  -------  -----  ------  ----------------
+12.5        74.28  1.567  0.5723             0.500
+25.0        148.5  2.978  0.5723             1.000
+50.0        300.4  6.561  0.5723             2.023
+100.0         306   7.23  0.5723             2.060
+200.0         306   7.23  0.5723             2.060
+
+Peak power against the insertion rate (insertion goes on until
+the shutdown acts), shutdown definition of the benchmark
+rate $/s   trip s  peak MW   E MJ  net $  hot-spot C
+--------  -------  -------  -----  -----  ----------
+0.09      11.8472    12.28    4.5  0.877          89
+0.30       3.9039    23.59  1.013  0.982          76
+1.00       1.3718    80.42  1.912  0.990         138
+2.00       0.7744    241.7  4.456  0.992         293
+3.00       0.5612    487.4  7.431  0.993         482
+4.00       0.4493    784.4  10.26  0.994         669
+(hot-spot clad estimate of Ch 13, no boiling in the model: the
+ values above about 120 C are not predictions, U-217)

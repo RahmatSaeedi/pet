@@ -1,0 +1,30 @@
+Ar-41 production in vault air (Chapter 32 key) .. 4.8130e+07 1/s
+Ar-41 decay constant ............. 1.0540e-04 1/s
+Ar-41 half-life .................. 1.8268 h
+vault volume ..................... 90.0 m3
+steady activity, no ventilation (= P) .. 4.8130e+07 Bq
+
+ventilation sweep: A = P lam/(lam+lam_v), lam_v = ACH/3600
+ACH 1/h    A_ss Bq      Bq/m3  share exhausted  tau_b s
+-------  ---------  ---------  ---------------  -------
+0.0      4.813e+07  5.348e+05           0.0000     9488
+0.5      2.077e+07  2.307e+05           0.5686     4094
+1.0      1.324e+07  1.471e+05           0.7249     2610
+3.0      5.404e+06  6.004e+04           0.8877     1065
+6.0      2.863e+06  3.181e+04           0.9405      564
+
+base ACH ......................... 3.0 1/h
+steady activity at base ACH ...... 5.4038e+06 Bq
+steady concentration at base ACH .. 6.0042e+04 Bq/m3
+build-up time constant at base ACH .. 1065.3 s
+beam duration (Chapter 32 register) .. 2.0 h
+activity at end of beam, base ACH .. 5.3975e+06 Bq
+  share of the steady value ...... 0.9988
+room activity 10 min after beam, vent running .. 3.0732e+06 Bq
+room activity 30 min after beam, vent running .. 9.9624e+05 Bq
+room activity 60 min after beam, vent running .. 1.8388e+05 Bq
+room activity 30 min after beam, vent OFF .. 4.4648e+06 Bq
+Ar-41 atoms made in one beam day .. 3.4654e+11
+  decays inside the room (beam + after) .. 3.8907e+10
+  atoms leaving by the exhaust ... 3.0763e+11
+  check: inside + exhausted = made .. 1.000000

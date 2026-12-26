@@ -1,0 +1,20 @@
+A at the end of uptake ........... 145.48 MBq
+
+d m  route A uGy/h  route B uSv/h  bare uGy/h
+---  -------------  -------------  ----------
+0.5          35.01          53.54       78.28
+1.0           8.75          13.38       19.57
+2.0           2.19           3.35        4.89
+3.0           0.97           1.49        2.17
+A: Gamma_K x uncollided escape fraction; B: published constant;
+bare: no body. Point-source inverse square, valid for d >> torso size
+
+time-integrated activity over uptake, no voiding .. 208.10 MBq h
+  with the linear voiding ramp (exact) .. 193.47 MBq h
+  rough: no-voiding x (1 - vf/2) .. 192.49 MBq h
+route A integrated kerma at 1 m .. 11.64 uGy
+route B integrated at 1 m ........ 17.80 uSv
+B / A ............................ 1.529
+all photons, 1 m from the axis (Monte Carlo ratio) .. 0.621
+integrated kerma at 1 m, all photons .. 16.16 uGy
+nine patients, same chair, route A .. 104.8 uGy

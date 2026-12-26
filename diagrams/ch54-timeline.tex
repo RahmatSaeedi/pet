@@ -1,0 +1,17 @@
+% Chapter 54: time line of the sample room; two fires
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=140mm, height=62mm, xmin=0, xmax=175, ymin=0, ymax=4, axis y line=none, ymajorgrids=false, axis x line=bottom, xtick={0,30,60,90,120,150}, xlabel={ثانیه از نخستین شعله}]
+    \draw[c2, line width=1.6pt] (axis cs:0,2.6) -- (axis cs:172,2.6); \draw[c1, line width=1.6pt] (axis cs:0,0.9) -- (axis cs:172,0.9);
+    \node[note, text=cInk, anchor=south east] at (axis cs:174,2.65) {آتش رشدکننده}; \node[note, text=cInk, anchor=south east] at (axis cs:174,0.95) {آتش کوچک، اتاق بسته};
+    \pgfplotsinvokeforeach{24.6,65.4,72,140.1}{\fill[c2] (axis cs:#1,2.6) circle (2.4pt);}
+    \pgfplotsinvokeforeach{24.6,46.1,71,77.5,136.4}{\fill[c1] (axis cs:#1,0.9) circle (2.4pt);}
+    \node[note, text=cInk, anchor=south] at (axis cs:24.6,2.7) {دود دیده شد\\$25$}; \node[note, text=cInk, anchor=south] at (axis cs:62,2.7) {انبساط برابر دبی بادزن\\$65$}; \node[note, text=cInk, anchor=north] at (axis cs:76,2.5) {لایه در دو متری $72$};
+    \node[note, text=cInk, anchor=north] at (axis cs:140.1,2.5) {آشکارساز گرما $140$};
+    \node[note, text=cInk, anchor=south] at (axis cs:24.6,1.0) {دود دیده شد $25$};
+    \node[note, text=cInk, anchor=north] at (axis cs:44,0.8) {توان کامل $46$}; \node[note, text=cInk, anchor=south] at (axis cs:68,1.0) {دود در راهرو $71$};
+    \node[note, text=cInk, anchor=north] at (axis cs:84,0.8) {لایه در دو متری $78$}; \node[note, text=cInk, anchor=north] at (axis cs:138,0.8) {زمان لازم خروج $136$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

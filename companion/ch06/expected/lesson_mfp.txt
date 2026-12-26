@@ -1,0 +1,20 @@
+Water at 38 C, neutron energy 1 eV
+Sigma_s (free-atom H and O) ...... 1.4858 1/cm
+Sigma_a (1/v from 0.0253 eV) ..... 3.513e-03 1/cm
+Sigma_t .......................... 1.4893 1/cm
+mean free path 1/Sigma_t ......... 0.6715 cm
+absorption share Sigma_a/Sigma_t .. 2.36e-03
+
+uncollided fraction exp(-Sigma_t t) through a water layer
+t mm  uncollided  collided
+----  ----------  --------
+1         0.8616    0.1384
+2.23      0.7174    0.2826
+10        0.2255    0.7745
+
+Monte Carlo: 200000 flight distances x = -ln(1 - xi)/Sigma_t
+mean x ........................... 0.6715 cm
+standard deviation of x .......... 0.6688 cm
+share with x > 1/Sigma_t ......... 0.3686
+exp(-1) .......................... 0.3679
+share x > 2/Sigma_t among x > 1/Sigma_t .. 0.3673

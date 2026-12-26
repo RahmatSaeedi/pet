@@ -1,0 +1,82 @@
+The puzzle (A-1318): ten ages at failure of three parts, working days
+washer    78   94  103  110  117  122  129  137  147  163   sum 1200
+card       6   20   35   52   73   98  128  170  238  380   sum 1200
+valve      1    3    6   11   19   36  140  214  310  460   sum 1200
+
+Counted from the list: renewal at 60 d
+washer  failed before 60 d: 0   days run: 600.0   per year: 0.00   without
+    renewal 2.08
+card    failed before 60 d: 4   days run: 473.0   per year: 2.11   without
+    renewal 2.08
+valve   failed before 60 d: 6   days run: 316.0   per year: 4.75   without
+    renewal 2.08
+failures per year, no renewal .... 6.25
+failures per year, washer only ... 4.17
+failures per year, all three ..... 6.86
+
+Same question for Weibull lives with the same mean
+washer  k 5.5 cv 0.210  per year, renewed 0.059  not renewed 2.083  F(60)
+    0.0141
+card    k 1.0 cv 1.000  per year, renewed 2.083  not renewed 2.083  F(60)
+    0.3935
+valve   k 0.5 cv 2.236  per year, renewed 4.984  not renewed 2.083  F(60)
+    0.6321
+no renewal ....................... 6.25
+washer only ...................... 4.23
+all three ........................ 7.13
+
+Forms at equal mean and cv: failures per year of one part, renewed at 60 d
+    (not renewed 2.083)
+washer  weibull 0.059  gamma 0.008  lognormal 0.003  invgauss 0.002
+card    weibull 2.083  gamma 2.083  lognormal 1.616  invgauss 1.760
+valve   weibull 4.984  gamma 6.514  lognormal 3.458  invgauss 4.322
+
+Share of 2000 varied cases in which a statement holds
+all inputs and form  +-10 %  washer_better 1.000  all_worse_than_washer
+    1.000  all_worse_than_none 0.597  valve_worse 1.000  card_within_10
+    0.453  washer_gain_half 1.000
+all inputs and form  +-25 %  washer_better 1.000  all_worse_than_washer
+    0.996  all_worse_than_none 0.574  valve_worse 1.000  card_within_10
+    0.298  washer_gain_half 1.000
+all inputs and form  +-50 %  washer_better 1.000  all_worse_than_washer
+    0.920  all_worse_than_none 0.567  valve_worse 0.976  card_within_10
+    0.207  washer_gain_half 0.915
+mean only            +-10 %  washer_better 1.000  all_worse_than_washer
+    1.000  all_worse_than_none 1.000  valve_worse 1.000  card_within_10
+    1.000  washer_gain_half 1.000
+mean only            +-25 %  washer_better 1.000  all_worse_than_washer
+    1.000  all_worse_than_none 1.000  valve_worse 1.000  card_within_10
+    1.000  washer_gain_half 1.000
+mean only            +-50 %  washer_better 1.000  all_worse_than_washer
+    1.000  all_worse_than_none 0.991  valve_worse 1.000  card_within_10
+    1.000  washer_gain_half 0.995
+spread only          +-10 %  washer_better 1.000  all_worse_than_washer
+    1.000  all_worse_than_none 1.000  valve_worse 1.000  card_within_10
+    0.802  washer_gain_half 1.000
+spread only          +-25 %  washer_better 1.000  all_worse_than_washer
+    1.000  all_worse_than_none 0.843  valve_worse 1.000  card_within_10
+    0.326  washer_gain_half 1.000
+spread only          +-50 %  washer_better 1.000  all_worse_than_washer
+    0.969  all_worse_than_none 0.675  valve_worse 1.000  card_within_10
+    0.162  washer_gain_half 1.000
+renewal age only     +-10 %  washer_better 1.000  all_worse_than_washer
+    1.000  all_worse_than_none 1.000  valve_worse 1.000  card_within_10
+    1.000  washer_gain_half 1.000
+renewal age only     +-25 %  washer_better 1.000  all_worse_than_washer
+    1.000  all_worse_than_none 1.000  valve_worse 1.000  card_within_10
+    1.000  washer_gain_half 1.000
+renewal age only     +-50 %  washer_better 1.000  all_worse_than_washer
+    1.000  all_worse_than_none 1.000  valve_worse 1.000  card_within_10
+    1.000  washer_gain_half 1.000
+form only  washer_better 1.000  all_worse_than_washer 1.000
+    all_worse_than_none 0.625  valve_worse 1.000  card_within_10 0.514
+    washer_gain_half 1.000
+
+one year, none    mean 6.337  sd 2.93  se 0.0093
+one year, washer  mean 4.302  sd 2.90  se 0.0092
+one year, all     mean 7.116  sd 3.06  se 0.0097
+P(year with all has more failures than year with washer only) .. 0.722
+P(fewer) ......................... 0.206
+P(year with all has more failures than year with none) .. 0.535
+P(fewer) ......................... 0.369
+P(washer year fewer than none year) .. 0.659

@@ -1,0 +1,27 @@
+Last-time buy: n units, lambda per a, support ends at year 3 (A-1308)
+n ................................ 12
+lambda (Chapter 62's) ............ 0.120 per a
+target  P(N <= S) ................ 0.95
+
+years left     mu   S  S - mu   S/mu  E[left over]  share unused
+----------  -----  --  ------  -----  ------------  ------------
+5            7.20  12    4.80  1.667         4.861         0.405
+10          14.40  21    6.60  1.458         6.687         0.318
+20          28.80  38    9.20  1.319         9.320         0.245
+30          43.20  54   10.80  1.250        10.965         0.203
+
+The same fleet when the failure rate climbs (wear-out): rate x (1 + g t/R)
+years left  growth g     mu   S
+----------  --------  -----  --
+10               0.0  14.40  21
+10               0.5  18.00  25
+10               1.0  21.60  30
+20               0.0  28.80  38
+20               0.5  36.00  46
+20               1.0  43.20  54
+
+Confidence level against S, 10 years left
+S for P(N <= S) >= 0.50, 10 years left .. 14
+S for P(N <= S) >= 0.90, 10 years left .. 19
+S for P(N <= S) >= 0.95, 10 years left .. 21
+S for P(N <= S) >= 0.99, 10 years left .. 24

@@ -1,0 +1,8 @@
+state              s cm  water K  film K  T_w,max C
+----------------  -----  -------  ------  ---------
+10 MW, full flow  +6.78     6.22   16.98      61.20
+half the power    +6.78     3.11    8.49      49.60
+double power      +6.78    12.44   33.96      84.40
+half the flow     +7.73    12.82   29.21      80.03
+both doubled      +5.94     6.05   19.69      63.74
+inlet 38 C in every case

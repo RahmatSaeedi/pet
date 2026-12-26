@@ -1,0 +1,72 @@
+Klein-Nishina mu/rho of air (all electrons) against NIST total
+E MeV  KN cm2/g  NIST cm2/g  KN/NIST-1
+-----  --------  ----------  ---------
+0.3     0.10625     0.10670    -0.0042
+0.5     0.08693     0.08712    -0.0022
+0.8     0.07063     0.07074    -0.0015
+1       0.06349     0.06358    -0.0014
+Ar-41 photon energy per decay .... 1.2836 MeV
+mean free path at 1.29 MeV ....... 148.8 m
+air density ...................... 1.2050 kg/m3
+half space, Ar-41, per Bq/m3 ..... 8.5337e-14 Gy/s
+  same ........................... 0.3072 nGy/h
+
+half-space kerma against published submersion coefficient (effective dose)
+nuclide  kerma Gy/d       Sv/d  ratio
+-------  ----------  ---------  -----
+Ar-41     7.373e-09  5.300e-09  0.719
+Kr-85m    9.040e-10  5.900e-10  0.653
+Kr-87     4.549e-09  3.400e-09  0.747
+Kr-88     1.122e-08  8.400e-09  0.748
+Xe-133    2.691e-10  1.200e-10  0.446
+Xe-135    1.426e-09  9.600e-10  0.673
+
+Ar-41 whole plume / half space of the ground concentration, stack, class D
+x m       chi/Q    factor  nGy/h at 38561 Bq/s
+----  ---------  --------  -------------------
+100   1.041e-11  5.75e+05               0.0709
+200   1.701e-06      3.78               0.0762
+300   1.132e-05     0.585               0.0784
+500   1.969e-05     0.307               0.0717
+1000  1.246e-05     0.324               0.0479
+2000  5.242e-06     0.426               0.0264
+5000  1.521e-06     0.591               0.0107
+share of photons without a collision, 1 MeV, 500 m .. 0.735
+
+By hand: a line at height H, Q/u per metre, no attenuation: E mu_en/(4 H)
+Q/u; mu_en/rho ................... 6540 Bq/m; 0.00265 m2/kg
+line source ...................... 0.0940 nGy/h
+
+RC1 stack, 300 m, D: cloud kerma against the share of noble gas
+that leaves the water (chain: 1)
+share  cloud uGy  iodine uSv  ratio
+-----  ---------  ----------  -----
+1         11.536       0.419   27.5
+0.4        4.624       0.419     11
+0.02       0.246       0.419  0.586
+0.015      0.188       0.419  0.449
+0.01       0.130       0.419  0.311
+0.005      0.073       0.419  0.174
+share at which both are equal .... 0.035
+
+Rb-88 from Kr-88 decaying in the hall (leak path), airborne, no loss
+released Rb-88 / Kr-88 ........... 0.959
+Rb-88 photons per decay .......... 0.677 MeV
+added to the cloud kerma of the leak path .. 0.170
+Kr-88 share, leak path ........... 0.427
+
+Second kernel: B = 1 + (mu/mu_en - 1) mu r (keeps energy), Ar-41 and
+low energies: whole plume / half space at 300 m, stack, class D
+E MeV    300 m  1000 m
+-------  -----  ------
+0.08     1.194   0.594
+0.25     0.957   0.501
+0.5      0.813   0.437
+1.28364  0.626   0.345
+2        0.540   0.301
+cloud kerma missed by the flat factor under 0.5 MeV .. 0.069
+
+Xe-135 one hour after shutdown, with capture / ours .. 0.262
+Xe-135 share of the cloud kerma .. 0.253
+cloud kerma too high by .......... 0.230
+iodine: 131 share of the effective dose .. 0.644

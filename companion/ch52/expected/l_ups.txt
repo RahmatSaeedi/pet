@@ -1,0 +1,18 @@
+UPS average load P ............... 28.20 kW
+UPS average load S ............... 29.68 kVA
+peak S (scanner pulse added) ..... 104.53 kVA
+smallest listed size covering the peak .. 120 kVA
+size if chosen from the average only .. 40 kVA
+average load as fraction of chosen size .. 24.7 %
+
+load fraction  efficiency %
+-------------  ------------
+0.10                  80.39
+0.25                  88.50
+0.50                  90.91
+0.75                  91.19
+1.00                  90.91
+operating fraction (active power) .. 0.261
+efficiency there ................. 88.73 %
+fraction of best efficiency sqrt(p0/k) .. 0.707
+best efficiency .................. 91.19 %

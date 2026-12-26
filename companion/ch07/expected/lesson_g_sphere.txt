@@ -1,0 +1,28 @@
+Sigma_a = N_Pu s_a,Pu + N_Na s_a,Na .. 0.008353 1/cm
+nu Sigma_f = N_Pu nu s_f ......... 0.021776 1/cm
+Sigma_tr ......................... 0.10408 1/cm
+D = 1/(3 Sigma_tr) ............... 3.2027 cm
+k_inf = nu Sigma_f / Sigma_a ..... 2.6069
+L^2 = D / Sigma_a ................ 383.4 cm2
+B_m^2 ............................ 4.1912e-03 1/cm2
+R~ = pi / B_m .................... 48.53 cm
+d = 0.7104 x 3D .................. 6.83 cm
+R = R~ - d ....................... 41.70 cm
+R in transport mean free paths ... 4.34
+printed in the textbook R~, R .... 49.5 cm, 42.7 cm
+leakage fraction 1 - 1/k_inf ..... 0.6164
+phi(R)/phi(0) at the physical surface .. 0.1584
+
+Same steps for the U-235/graphite mixture (Lamarsh Ex. 6.8)
+R~ = pi / B_m .................... 322.7 cm
+R = R~ - d ....................... 321.0 cm
+leakage fraction 1 - 1/k_inf ..... 0.1284
+phi(R)/phi(0) at the physical surface .. 0.0056
+
+Centre limit of sin(B r)/r (should approach B)
+r cm   sin(Br)/r 1/cm    B 1/cm
+-----  --------------  --------
+10.00        0.060311  0.064740
+1.00         0.064695  0.064740
+0.10         0.064739  0.064740
+0.01         0.064740  0.064740

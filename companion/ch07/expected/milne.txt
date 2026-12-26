@@ -1,0 +1,24 @@
+Pure scatterer, 20 mfp, vacuum on the right: z0 in mfp
+cells  S_N  quadrature       z0
+-----  ---  ----------  -------
+400      2       Gauss  0.57771
+400      2      double  0.50042
+400      4      double  0.71158
+400      8      double  0.71071
+400     16      double  0.71068
+800     16      double  0.71049
+exact Milne value (model.MILNE) .. 0.71045
+Lamarsh d = 0.71 lambda_tr ....... 0.71
+Marshak (P1) value ............... 0.66667
+S_N flux / asymptote, last cell .. 0.832
+the same in the face itself, exact .. 0.813
+
+Diffusion (the asymptote) over S_N, near the face
+mfp from face   error
+-------------  ------
+0.10           +0.114
+0.25           +0.059
+0.50           +0.026
+1.00           +0.007
+2.00           +0.001
+in the face itself, exact ........ +0.231

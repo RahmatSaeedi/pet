@@ -1,0 +1,31 @@
+% Chapter 4: explicit Euler on the daughter equation of a short-lived pair
+% (Ge-68/Ga-68 on a minute scale) against the exact solution. Step h = 1 min
+% follows the curve, h = 3 min oscillates but settles, h = 4 min oscillates
+% with a growing amplitude (|1 - lambda2 h| > 1: unstable).
+% Data: diagrams/data/ch04-euler-{exact,h1,h3,h4}.csv (companion/ch04).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=24, ymin=-2.3, ymax=3.8,
+      xlabel={زمان (min)}, ylabel={$A_2/A_1(0)$},
+      xtick={0,4,8,12,16,20,24}, ytick={-2,-1,0,1,2,3}]
+    \addplot[sInk] table[x=t, y=a2, col sep=comma] {data/ch04-euler-exact.csv};
+    \addplot[s1, mark=*, mark size=1.3pt, mark options={solid}]
+      table[x=t, y=a2, col sep=comma] {data/ch04-euler-h1.csv};
+    \addplot[s2, mark=square*, mark size=1.5pt, mark options={solid}]
+      table[x=t, y=a2, col sep=comma] {data/ch04-euler-h3.csv};
+    \addplot[s5, mark=triangle*, mark size=2pt, mark options={solid}]
+      table[x=t, y=a2, col sep=comma] {data/ch04-euler-h4.csv};
+    \legend{{دقیق}, {$h=1\ \mathrm{min}$}, {$h=3\ \mathrm{min}$}, {$h=4\ \mathrm{min}$ (ناپایدار)}}
+    \draw[sLimit] (axis cs:0,1) -- (axis cs:24,1);
+    % direct labels
+    \draw[cInkB, line width=0.4pt] (axis cs:19.8,0.97) -- (axis cs:19.8,0.55)
+      node[note, anchor=north] {دقیق};
+    \draw[cInkB, line width=0.4pt] (axis cs:2.05,0.74) -- (axis cs:2.6,-0.5)
+      node[note, anchor=north, inner sep=1pt] {$h=1\ \mathrm{min}$};
+    \draw[cInkB, line width=0.4pt] (axis cs:3.2,1.72) -- (axis cs:6,2.55)
+      node[note, anchor=west, inner sep=1pt] {$h=3\ \mathrm{min}$};
+    \node[note, anchor=east] at (axis cs:19.4,3.54) {$h=4\ \mathrm{min}$ (ناپایدار)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

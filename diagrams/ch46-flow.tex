@@ -1,0 +1,13 @@
+% Chapter 46: leakage against crack width. Data: ch46-flow.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=0.4, ymin=0, ymax=1200, xtick={0,0.1,0.2,0.3,0.4}, xlabel={عرض ترک (میلی‌متر)}, ylabel={نشت هر متر ترک (لیتر در روز)}]
+    \addplot[s1] table[x=w, y=q, col sep=comma] {data/ch46-flow.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(0.1,18.3) (0.2,146.4) (0.4,1171.3)};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.1,40) {$18$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.2,160) {$146$};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.39,1171) {$1171$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,42 @@
+samples N per distance ........... 20000
+
+Log-linear inputs only (f, DF, wind, coefficient): exact vs sampled
+sigma of ln dose, exact .......... 1.38587
+  sampled at 300 m (same seed) ... 1.38594
+  sampled at 1000 m (same seed) .. 1.38594
+  standard error of a sampled sigma .. 0.00693
+  (sampled - exact)/se ........... 0.01
+
+Full chain with the sigma_z multiplier (GSD 1.5)
+x m   point Gy        p5       p50       p95    p95/p5  s_ln(sz)  s_ln all
+----  --------  --------  --------  --------  --------  --------  --------
+300   6.22e-06  6.97e-09  4.36e-06  8.93e-05  1.28e+04     3.037     3.339
+1000  6.85e-06  5.83e-07  5.83e-06  5.94e-05       102     0.280     1.412
+s_ln(sz): sigma of ln dose from the sigma_z multiplier alone
+H_eff = 34.1 m; sigma_z(300 m) = 14.9 m, sigma_z(1 km) = 37.9 m
+single-input sigma ln: release 1.099, DF 0.693, wind 0.262, coeff 0.405
+
+Convergence estimate: 8 independent streams of N = 20000 (seeds seed+1000+k)
+  x =   300 m: s_ln(sz) 3.125 +- 0.063 (sd over streams)
+            ln(p95/p5) 9.51 +- 0.13
+            sd of ln(percentile): p5 0.124, p50 0.017, p95 0.027
+            relative scatter, one stream: p5 13.2 %, p50 1.7 %, p95 2.7 %
+  x =  1000 m: s_ln(sz) 0.294 +- 0.012 (sd over streams)
+            ln(p95/p5) 4.64 +- 0.03
+            sd of ln(percentile): p5 0.019, p50 0.012, p95 0.018
+            relative scatter, one stream: p5 1.9 %, p50 1.2 %, p95 1.8 %
+
+the same sigma_z factor 1.5 up and down, 1 MeV cloud dose against ground chi/Q
+x m   chi/Q low  chi/Q high  cloud low  cloud high
+----  ---------  ----------  ---------  ----------
+300       0.058       2.829      0.888       1.145
+1000      0.906       0.834      1.032       0.883
+
+the middle 90 percent as a multiple of the point value
+    300 m: 0.0011 to 14.36; I-131 effective, point 0.270 uSv
+   1000 m: 0.0851 to 8.68; I-131 effective, point 0.297 uSv
+four factors: mean / median = exp(s^2/2) .. 2.61
+release fraction GSD 3 -> 1.5: s; factor .. 0.937; 2.55
+pool factor known exactly: factor .. 3.32
+leak path, 300 m, I-131, 5 and 95 percent: 0.095, 10.1 of the point
+stack cloud kerma, 300 m (f, wind, sigma_z): 0.158, 6.7 of the point

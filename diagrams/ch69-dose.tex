@@ -1,0 +1,12 @@
+% Chapter 69: lesson d-lcoe: from the target to the hospital
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[cRule, line width=0.6pt] (0,0) -- (11.6,0);
+  \foreach \x/\h/\v/\t in {0.4/4.5/100/پایان بمباران, 3.3/3.61/80/پس از سنتز:\\واپاشی, 6.2/2.35/52/پس از سنتز:\\بازده, 9.1/1.33/30/رسیدن به\\بیمارستان}{
+    \draw[draw=c1, fill=c1!20, line width=0.7pt] (\x,0) rectangle ++(1.8,\h);
+    \node[font=\footnotesize, anchor=south, text=cInk] at ({\x+0.9},\h) {$\v$};
+    \node[note, text=cInk, anchor=north] at ({\x+0.9},-0.1) {\t};}
+  \node[note, text=cInk] at (4.2,4.45) {$35$ دقیقه سنتز}; \node[note, text=cInk] at (10.0,2.1) {$1.5$ ساعت راه};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+k (two groups, layered copy) ..... 1.278447
+layer width ...................... 0.50 cm
+dSa2, dS12 ....................... 0.01, 0.005 1/cm
+Terms in pcm (the fission term is 0):
+layer      change  leakage   absorb  transfer      sum    exact
+---------  ------  -------  -------  --------  -------  -------
+centre       dSa2     0.00  -102.46      0.00  -102.46  -101.17
+centre       dS12     0.00     0.00     56.38    56.38    56.19
+refl peak    dSa2     0.00   -41.70      0.00   -41.70   -39.86
+refl peak    dS12     0.00     0.00     -4.86    -4.86    -4.83
+core edge  D1 +5%    -8.71     0.00      0.00    -8.71    -8.42
+core edge  D2 +5%     4.23     0.00      0.00     4.23     4.10
+
+Layer means of flux and importance (phi1 = phi1+ = 1 at the centre):
+layer      centre cm    phi1    phi2   phi1+   phi2+
+---------  ---------  ------  ------  ------  ------
+centre          0.00  1.0000  0.2050  1.0000  1.2914
+refl peak      22.50  0.2577  0.4373  0.3439  0.2464
+core edge      19.75  0.4567  0.2382  0.4959  0.5838
+P = <phi+, F phi>, same scale .... 1.292

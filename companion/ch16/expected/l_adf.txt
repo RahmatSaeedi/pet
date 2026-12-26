@@ -1,0 +1,21 @@
+Equivalence theory: three fuel nodes (water gap | fuel | water gap)
+fuel, gap, node pitch ............ 7.00, 1.10, 8.10 cm
+reference: heterogeneous FD, mesh .. 0.050 cm
+reference k ...................... 1.223929
+
+Discontinuity factors (heterogeneous / homogeneous face flux)
+node     fL G1   fL G2   fR G1   fR G2
+------  ------  ------  ------  ------
+node 1  0.9750  1.3831  0.9747  1.3743
+node 2  0.9753  1.3919  0.9742  1.3619
+node 3  0.9789  1.3818  0.9466  1.3196
+node 4  1.0000  0.9999  1.0000  1.0000
+lattice ADF G1, G2 (reflective node) .. 0.9770, 1.3786
+
+nodal case                      k  dk/k 1e-5  max power err %
+-----------------------  --------  ---------  ---------------
+reference XS, no ADF     1.224906      +79.8            2.215
+reference XS, exact ADF  1.223929       +0.0            0.000
+lattice XS, no ADF       1.226411     +202.8            3.138
+lattice XS, lattice ADF  1.223331      -48.9            0.707
+reference node powers ............ 1.2057, 1.0249, 0.7694

@@ -1,0 +1,28 @@
+surcharge q = gamma D ............ 20.774 kPa
+Nq (exact), N_gamma (upper bound, n = 8) .. 18.4011 , 21.7079
+water table below the base ....... 0.80 m
+concentric: gamma_eff for B = 2.5 .. 12.0144 kN/m3
+concentric: qult ................. 708.276 kPa
+concentric: pressure Q/B ......... 160.000 kPa
+concentric: factor of safety ..... 4.4267
+eccentric: B' = B - 2e ........... 1.900 m
+eccentric: gamma_eff for B' ...... 12.8016 kN/m3
+eccentric: qult(B') .............. 646.268 kPa
+eccentric: pressure Q/B' ......... 210.526 kPa
+eccentric: factor of safety ...... 3.0698
+allowable load per m with FS = 3 (eccentric) .. 409.303 kN/m
+eccentric with N_gamma = 14.75 (no surcharge): qult .. 561.649 kPa
+eccentric with N_gamma = 14.75: factor of safety .. 2.6678
+concentric: lambda 0.692, N_gamma 22.98, qult 727.4 kPa, ratio 4.546
+eccentric: lambda 0.854, N_gamma 23.59, qult 669.2 kPa, ratio 3.179
+contact pressure max, min (linear) .. 275.200 kPa , 44.800
+B/6 .............................. 0.4167 m
+eccentric qult with phi = 28 (N_gamma n = 4) .. 504.597 kPa
+eccentric qult with phi = 32 (N_gamma n = 4) .. 861.119 kPa
+
+PGA(475 a) read from Chapter 42 .. 0.2422 g
+k_h = fraction x PGA ............. 0.12108
+pseudo-static eccentricity e = k_h h .. 0.2422 m
+B' = B - 2e (pseudo-static e) .... 2.0157 m
+qult(B') with the pseudo-static e .. 658.222 kPa
+factor of safety with the pseudo-static e .. 3.3169

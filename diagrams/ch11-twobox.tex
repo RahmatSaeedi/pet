@@ -1,0 +1,18 @@
+% Chapter 11: the two-cell reactor (register ch11.twobox_matrix, A-215).
+% Each arrow carries the mean number of next-generation neutrons produced in
+% the cell at its head per neutron of the cell at its tail.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=34mm, minimum height=16mm, align=center] (C) at (7,0)
+    {سلول مرکز\\ $C$};
+  \node[blkB, minimum width=34mm, minimum height=16mm, align=center] (E) at (0,0)
+    {سلول لبه\\ $E$};
+  % centre -> edge (upper), edge -> centre (lower)
+  \draw[flow] ([yshift=4mm]C.west) -- node[note, above, text=cInk] {$0.2$} ([yshift=4mm]E.east);
+  \draw[flow] ([yshift=-4mm]E.east) -- node[note, below, text=cInk] {$0.3$} ([yshift=-4mm]C.west);
+  % from a cell to itself
+  \draw[flow] ([xshift=-8mm]C.north) to[out=90, in=90, looseness=1.8] node[note, above, text=cInk] {$0.9$} ([xshift=8mm]C.north);
+  \draw[flow] ([xshift=-8mm]E.north) to[out=90, in=90, looseness=1.8] node[note, above, text=cInk] {$0.3$} ([xshift=8mm]E.north);
+\end{tikzpicture}}
+\end{document}

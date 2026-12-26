@@ -1,0 +1,16 @@
+100000 channels; P(fault)=0.001, P(alarm|fault)=0.95, P(alarm|ok)=0.02
+
+group          channels
+-------------  --------
+faulty+alarm       95.0
+faulty+quiet        5.0
+healthy+alarm    1998.0
+healthy+quiet   97902.0
+
+P(alarm) ......................... 0.02093
+P(fault | alarm) ................. 0.04539
+check: faulty+alarm / all alarms .. 0.04539
+P(fault | quiet) ................. 5.107e-05
+
+P(both of two channels faulty), independent .. 1.0e-06
+same, if a shared cause doubles the chance (P(B|A)=0.1) .. 1.0e-04

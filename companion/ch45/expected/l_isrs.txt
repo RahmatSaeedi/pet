@@ -1,0 +1,37 @@
+ground ZPA (Chapter 42) .......... 0.4209 g
+floor 1 peak acceleration (ZPA) .. 0.5159 g
+floor 2 peak acceleration (ZPA) .. 0.8969 g
+floor 3 peak acceleration (ZPA) .. 1.0510 g
+ratio floor ZPA / ground ZPA: 1.225 2.131 2.497
+height ratio (4.5 m per storey):   0.333 0.667 1.000
+mode 1 shape, floors 1..3:         0.375 0.750 1.000
+
+equipment damping 0.03; peak absolute acceleration of the oscillator (g)
+  f Hz  ground  floor 1  floor 2  floor 3  approx(top)
+  2.000   0.899    1.273    1.615    1.829      0.729
+  3.000   1.199    3.846    6.547    8.306      7.921
+  3.183   0.998    3.522    6.763    8.960     18.607
+  4.000   1.200    1.219    2.894    4.262      3.018
+  5.000   0.898    0.846    1.476    2.151      1.879
+  6.000   1.035    0.861    1.120    2.121      1.587
+  7.989   0.875    1.901    1.640    2.689      4.607
+  8.000   0.885    1.914    1.644    2.690      4.608
+ 10.000   0.705    0.938    1.382    1.345      1.446
+ 15.000   0.720    0.598    0.977    1.133      1.229
+ 20.000   0.507    0.519    0.933    1.089      1.188
+ 30.000   0.487    0.525    0.910    1.067      1.164
+
+peak of top-floor spectrum ....... 8.960 g
+at frequency ..................... 3.183 Hz
+peak / floor ZPA ................. 8.525
+peak / ground spectrum at that f .. 8.974
+
+peak broadening: shift all structure frequencies by +-15 percent (5 cases)
+plain peak on the 70-point grid .. 8.356 g
+at f ............................. 3.114 Hz
+broadened envelope at that f ..... 8.954 g
+broadened peak ................... 12.497 g
+envelope peak / plain peak ....... 1.495
+width above 70% of peak, plain ... 0.729 Hz
+width above 70% of peak, broadened .. 0.896 Hz
+grid points, scales .............. 350

@@ -1,0 +1,13 @@
+% Chapter 38: hazard rate = infant + constant + wear-out. Data: ch38-bathtub.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1, xmax=100000, ymin=1e-5, ymax=3.2e-4,
+      xlabel={زمان (ساعت)}, ylabel={نرخ خرابی لحظه‌ای (بر ساعت)}]
+    \addplot[s1] table[x=t, y=h, col sep=comma] {data/ch38-bathtub.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.6,5.4e-5) {خرابی‌های آغازین};
+    \node[note, text=cInk] at (axis cs:700,1.45e-5) {نرخ تقریباً ثابت};
+    \node[note, text=cInk, anchor=east] at (axis cs:32000,1.0e-4) {فرسودگی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

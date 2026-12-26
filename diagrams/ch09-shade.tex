@@ -1,0 +1,31 @@
+% Chapter 9: thermal flux in the stirred cell (flat) and in the plate cell
+% (points of data/ch09-flux.csv over the mean of the meat; region averages 1,
+% 1.018, 1.066, 1.081). Vertical scale: 2 mm per per cent, 17 mm = meat mean.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1mm, y=1mm]
+  % widths doubled scale: 1 cm of cell = 250 mm; half cell mirrored: meat in the middle
+  \foreach \s/\t in {0/{مخلوط همگن}, 82/{سلول صفحه‌ای}} {
+    \begin{scope}[shift={(\s,0)}]
+      \draw[cRule] (0,0) rectangle (70,42);
+      \node[text=cInk, font=\small\bfseries, anchor=south] at (35,43) {\t};
+    \end{scope}}
+  % soup
+  \fill[c1!14] (0,0) rectangle (70,42);
+  \foreach \i in {1,...,60} { \pgfmathsetmacro{\px}{mod(37*\i,70)} \pgfmathsetmacro{\py}{mod(29*\i,42)} \fill[c2!80] (\px,\py) circle (0.55mm); }
+  \draw[c1, line width=1.5pt] (0,24) -- (70,24);
+  % plate cell: extra|water|clad|MEAT|clad|water|extra
+  \begin{scope}[shift={(82,0)}]
+    \fill[c2!38] (30.85,0) rectangle (39.15,42);
+    \fill[c4!16] (24.67,0) rectangle (30.85,42); \fill[c4!16] (39.15,0) rectangle (45.33,42);
+    \fill[c1!12] (6.54,0) rectangle (24.67,42); \fill[c1!12] (45.33,0) rectangle (63.46,42);
+    \fill[cRule!35] (0,0) rectangle (6.54,42); \fill[cRule!35] (63.46,0) rectangle (70,42);
+    \draw[c1, line width=1.5pt] plot[smooth] coordinates {(0,33.1) (7.4,33.1) (12.9,32.2) (18.3,29.7) (21.95,26.5) (23.8,23.6) (25.4,21.1) (28.5,20.5) (30.1,20.1) (31.4,18.6) (32.4,17.1) (35,15.8) (37.6,17.1) (38.6,18.6) (39.9,20.1) (41.5,20.5) (44.6,21.1) (46.2,23.6) (48.05,26.5) (51.7,29.7) (57.1,32.2) (62.6,33.1) (70,33.1)};
+    \node[text=cInk] at (35,5) {سوخت};
+    \node[note] at (15.6,5) {آب}; \node[note] at (54.4,5) {آب};
+  \end{scope}
+  \node[note, anchor=south, fill=white, fill opacity=0.85, text opacity=1, text=cInk, inner sep=1mm] at (35,26) {شار یکنواخت};
+  \node[note, anchor=north, text=cInk] at (117,14.5) {شار کمتر};
+  \node[note, anchor=south, text=cInk] at (140.5,33.6) {شار بیشتر};
+\end{tikzpicture}}
+\end{document}

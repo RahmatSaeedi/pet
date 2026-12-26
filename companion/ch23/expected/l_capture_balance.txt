@@ -1,0 +1,18 @@
+In-core thermal captures from the Ch 9 cell balance (Sigma_a w)
+U in meat ........................ 0.026097 1/cm
+Al: meat Al + clad + extra ....... 0.000950 1/cm
+water ............................ 0.001682 1/cm
+absorptions per fission in U, 1 + alpha .. 1.1694
+
+Neutron balance per fission
+nu (U-235 thermal) ............... 2.4298
+fate                     per fission  S_n MeV  MeV/fission
+-----------------------  -----------  -------  -----------
+next fission                  1.0000   0.0000       0.0000
+capture in U-235 (core)       0.1694   6.5455       1.1090
+capture in U-238 (core)       0.2200   4.8064       1.0574
+capture in H-1 (core)         0.0754   2.2246       0.1677
+capture in Al-27 (core)       0.0426   7.7252       0.3289
+outside the core (H)          0.9224   2.2246       2.0520
+capture gammas born in the core .. 2.663 MeV
+capture gammas outside the core .. 2.052 MeV

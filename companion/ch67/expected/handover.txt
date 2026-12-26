@@ -1,0 +1,31 @@
+hand-over keys of Chapter 67 (all tag m; snapshot 2026-12-24)
+
+grading.uniform_over_optimum_exposure                  16.869  ratio
+grading.effort_step_first_second                      35.0656  effort unit
+categ.decades_for_wrong_side_5pct                    0.784795  decades
+categ.best_conservative_factor                              6  ratio
+sets.graded_share_of_uniform                         0.548611  fraction
+assure.interval_for_target_mean                       1.54738  a
+assure.best_interval_exact                            1.31395  a
+interface.expected_conflicts                               36  count
+interface.left_after_joint_reviews                       2.25  count
+interface.left_after_separate_reviews                 23.6196  count
+priority.ordered_share_of_tables                    0.0219727  fraction
+change.unrouted_per_year_form_B                          2.16  count per a
+epbasis.sum_of_sources                                    1.1  ratio
+roster.p_all_filled_independent                      0.963564  fraction
+roster.p_all_filled_mixture                          0.722875  fraction
+notify.last_arrival_binary_tree                            14  min
+notify.last_arrival_dynamic                                10  min
+cover.fraction_functions_exercised                        0.9  fraction
+calendar.peak_aligned                                     112  effort unit
+calendar.peak_levelled                                     62  effort unit
+learn.backlog_fixed_point                             12.8342  count
+pairs.draft_matrix_implied_pairs_covered_share       0.647059  fraction
+relay.p_intact_free_form                             0.193711  fraction
+relay.p_intact_standard_with_readback                0.937945  fraction
+command.share_cells_defined                          0.416667  fraction
+joint.minimum_exercises                                     4  count
+joint.exercises_all_pairs                                   5  count
+joint.exercises_all_pairs_twice                             7  count
+roster.p_all_filled_same_mean                        0.817587  fraction

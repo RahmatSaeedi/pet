@@ -1,0 +1,59 @@
+DS-IX tasks 1 and 2: clocks, links and gaps of one night (evening list of
+      Chapter 52)
+free air between start and closing pressure .. 3454 L
+  air, listed               70.59 L/min  lasts  48.94 min  refill    0.00 min
+      gap  11.18 h
+  air, listed+puzzle leak   72.07 L/min  lasts  47.93 min  refill    5.10 min
+      gap  11.29 h
+  air, listed+bound         84.59 L/min  lasts  40.84 min  refill   37.87 min
+      gap  11.95 h
+  air, listed+assumed      110.69 L/min  lasts  31.21 min  refill   69.21 min
+      gap  12.63 h
+  air, all+assumed         168.44 L/min  lasts  20.51 min  refill  193.79 min
+      gap  14.89 h
+  air, start 6             110.69 L/min  lasts  18.72 min  refill   69.21 min
+      gap  12.84 h
+  air, start 6, all        168.44 L/min  lasts  12.30 min  refill  193.79 min
+      gap  15.02 h
+  leak  1.48 L/min: loop in the morning 4.03 bar(g); refill, leak only 0 min;
+      if the users go on after closing the loop is empty: 48 min
+  leak 14.00 L/min: loop in the morning 1.32 bar(g); refill, leak only 18 min;
+      if the users go on after closing the loop is empty: 54 min
+  leak 40.11 L/min: loop in the morning 0.00 bar(g); refill, leak only 39 min;
+      if the users go on after closing the loop is empty: 69 min
+loop empty, assumed leak, after closing .. 7.8 h
+air, receiver without heat from the wall .. 23.4 min
+air, flows falling with absolute pressure .. 37.4 min
+evening list, demand ............. 164.2 kW
+evening list, fuel 24 h .......... 1064 L
+full list, classes 1 to 3, fuel 24 h .. 2488 L
+tower, 10 percent gone, blowdown open .. 2.04 h
+tower, 10 percent gone, with pump heat (estimate) .. 21.0 h
+pump heat, upper estimate ........ 44 kW
+Part IX demand that exists only with a reactor .. 221.1 kW
+tower, first 12 h: evaporation, decay heat .. 1198 kg
+tower, first 12 h: drift ......... 3978 kg
+tower, 10 percent gone, decay heat, one cycle .. 24.50 h
+tower, 10 percent gone, decay heat, ten cycles .. 23.75 h
+tower, 10 percent gone, 10 MW .... 0.690 h
+
+link       lasts (h)   next source (h)   gap (h)
+  fan           0.00111      0.00361      0.00250
+  battery       2.00000      0.00694      0.00000
+  air           0.52009     13.15350     12.63340
+  tower        24.49638     12.00000      0.00000
+  fuel         24.00000     12.00000      0.00000
+  waste       168.00000     12.00000      0.00000
+longest gap: air
+
+  demand, owner chapter other: 257.40 kW
+  demand, owner chapter 48: 93.11 kW
+  demand, owner chapter 49: 120.00 kW
+  demand, owner chapter 51: 130.00 kW
+  demand, owner chapter 53: 18.80 kW
+  demand, owner chapter 54: 1.50 kW
+  demand, owner chapter 55: 4.50 kW
+  demand, owner chapter 56: 33.00 kW
+Part IX .......................... 400.91 kW
+whole list ....................... 658.31 kW
+interfaces 21, with a number 12; dampers 18.980 L/min

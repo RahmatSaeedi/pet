@@ -1,0 +1,13 @@
+WE 26-3: black Lu targets in the trap (lattice cell 7.7 x 8.1 cm)
+FD model h = 0.05 cm, source fitted to the Ch 10 trap average
+R cm  N      P  per rod  total     min     max  trap mean
+----  -  -----  -------  -----  ------  ------  ---------
+0.3   1  0.997   1.0000  1.000  1.0000  1.0000     0.8754
+0.3   4  0.997   0.7635  2.834  0.7635  0.7635     0.6838
+0.3   9  0.997   0.7300  5.242  0.5674  0.8090     0.5393
+0.6   1  0.999   1.0000  1.000  1.0000  1.0000     0.8001
+0.6   4  0.999   0.6346  2.356  0.6346  0.6346     0.5656
+0.6   9  0.999   0.5942  4.220  0.3406  0.7207     0.3841
+per rod: captures per atom over the single central rod (each over the empty
+flux at its own place); total = captures of all rods, each with the flux of
+its place, over the central rod; trap mean: water left in the trap

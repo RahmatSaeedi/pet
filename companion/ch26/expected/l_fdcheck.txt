@@ -1,0 +1,8 @@
+Finite differences vs the closed form (26 x 26 cm water, uniform source,
+far flux 1; R = 0.7 cm, h = 0.05 cm; Robin conductance on both sides)
+P    phi_s/phi_0  A closed     A FD  diff %
+---  -----------  --------  -------  ------
+0.1       0.8394   0.09715  0.09709   -0.07
+0.5       0.4521   0.33142  0.33073   -0.21
+0.9       0.2516   0.45272  0.45167   -0.23
+A = absorption per unit length, flux 1 far away (cm per unit flux)

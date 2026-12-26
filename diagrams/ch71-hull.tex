@@ -1,0 +1,16 @@
+% Chapter 71: lesson e-linear: above or below the segment
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=92mm, height=84mm, xmin=0, xmax=11, ymin=0, ymax=11, xtick={0,5,10}, ytick={0,5,10}, xlabel={امتیاز در معیار اول}, ylabel={امتیاز در معیار دوم}]
+    \addplot[cInkB, line width=0.9pt] coordinates {(10,0) (0,10)};
+    \addplot[only marks, mark=square*, mark size=2.8pt, c1] coordinates {(10,0)};
+    \addplot[only marks, mark=triangle*, mark size=3.6pt, c3] coordinates {(0,10)};
+    \addplot[only marks, mark=*, mark size=2.6pt, c2] coordinates {(4,4) (6,6)};
+    \addplot[only marks, mark=o, mark size=2.8pt, cInk] coordinates {(5,5)};
+    \node[note, text=cInk, anchor=west] at (axis cs:6.4,6.2) {بالای خط: گاهی اول};
+    \node[note, text=cInk, anchor=north] at (axis cs:3.2,3.75) {زیر خط: هرگز اول};
+    \node[note, text=cInk, anchor=north east] at (axis cs:4.75,5.3) {آمیخته نصف‌نصف};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

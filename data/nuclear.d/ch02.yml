@@ -1,0 +1,68 @@
+# =====================================================================
+#  Chapter 2 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Positron-range FWHM values are review values "as
+#  published" (Moses 2011 Table 1, data from Levin & Hoffman 1999 or
+#  interpolated), like the Conti & Eriksson ranges (D-009), not evaluated data.
+#  Research notes: research/pet-clinical-part1.md sec. 3; research/ch02-notes.md.
+# =====================================================================
+meta:
+  sources:
+    Moses2011: "Moses WW, Fundamental limits of spatial resolution in PET, Nucl Instrum Methods A 648 (2011) S236-S240, doi:10.1016/j.nima.2010.11.092, Table 1 (accessed 2026-11-19)"
+
+constants:
+  c_m_per_s: {value: 299792458, source: "SI exact (CODATA 2018)"}
+  hc_eV_nm: {value: 1239.841984, source: "exact from SI h and c (CODATA 2018): hc = 1239.841984 eV nm"}
+
+nuclides:
+  F-18:
+    range_fwhm_mm: {value: 0.54, source: "Moses2011 Table 1"}
+  C-11:
+    range_fwhm_mm: {value: 0.92, source: "Moses2011 Table 1"}
+  N-13:
+    range_fwhm_mm: {value: 1.49, source: "Moses2011 Table 1"}
+  O-15:
+    range_fwhm_mm: {value: 2.48, source: "Moses2011 Table 1"}
+  Ga-68:
+    range_fwhm_mm: {value: 2.83, source: "Moses2011 Table 1"}
+  Rb-82:
+    range_fwhm_mm: {value: 6.14, source: "Moses2011 Table 1"}
+
+# Standard atomic weights of the elements of the PET scintillators (Ch 2),
+# in Chapter 6's format. CIAAW standard atomic weights,
+# https://www.ciaaw.org/atomic-weights.htm (accessed 2026-11-19); Si has an
+# interval, the abridged value is used.
+atomic_weight:
+  Si: {value: 28.085, unc: 0.001, source: "CIAAW abridged (interval element)"}
+  Ge: {value: 72.630, unc: 0.008, source: "CIAAW standard"}
+  Bi: {value: 208.98040, unc: 0.00001, source: "CIAAW standard"}
+
+# NEW top-level key (Appendix C generator must print or skip it): photon mass
+# attenuation coefficients mu/rho (with coherent scattering) at 0.5 and
+# 0.6 MeV, read from the NIST X-Ray Mass Attenuation Coefficients tables
+# (Hubbell & Seltzer, NISTIR 5632; https://physics.nist.gov/PhysRefData/
+# XrayMassCoef/), Table 3 (elements, ElemTab/zNN.html) and Table 4 (water,
+# ComTab/water.html), accessed 2026-11-19. Values at 511 keV are obtained by
+# log-log interpolation in companion/ch02/model.py (mu_rho_511).
+photon_attenuation:
+  energies_MeV: [0.5, 0.6]
+  source: "NIST XrayMassCoef (Hubbell & Seltzer), accessed 2026-11-19"
+  mu_rho_cm2_g:
+    water: [9.687e-02, 8.956e-02]
+    O: [8.729e-02, 8.070e-02]
+    Al: [8.445e-02, 7.802e-02]
+    Si: [8.748e-02, 8.077e-02]
+    Ge: [8.212e-02, 7.452e-02]
+    Lu: [1.305e-01, 1.046e-01]
+    Bi: [1.656e-01, 1.277e-01]
+  mu_en_rho_cm2_g:
+    water: [3.299e-02, 3.284e-02]
+  k_edge_MeV:
+    Lu: 6.33138e-02
+    Bi: 9.05259e-02
+  atomic_number:
+    O: 8
+    Al: 13
+    Si: 14
+    Ge: 32
+    Lu: 71
+    Bi: 83

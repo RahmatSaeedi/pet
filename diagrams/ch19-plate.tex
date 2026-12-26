@@ -1,0 +1,36 @@
+% Chapter 19: half of a fuel plate at the mean heat flux. Temperatures to
+% scale (1 cm = 3.2 K), thicknesses not. Values: expected/l_composite.txt
+% (57.36, 56.77, 56.29, 42.81 C; resistances in 1e-6 m2K/W).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \fill[c2!22] (0,0) rectangle (2.6,5.6);
+  \fill[cInkB!13] (2.6,0) rectangle (5.2,5.6);
+  \fill[c3!14] (5.2,0) rectangle (6.8,5.6);
+  \fill[c1!10] (6.8,0) rectangle (9.6,5.6);
+  \draw[cInkB] (0,0) -- (9.6,0) (0,5.6) -- (9.6,5.6);
+  \draw[cInkB, dash pattern=on 5pt off 2pt on 1pt off 2pt] (0,-0.2) -- (0,5.8);
+  \node[text=cInk] at (1.3,0.4) {مغز};
+  \node[text=cInk] at (3.9,0.4) {غلاف};
+  \node[text=cInk] at (6.0,0.4) {لایه مرزی};
+  \node[text=cInk] at (8.2,0.4) {آب جاری};
+  % y = (T - 41)/3.2 : 57.36 -> 5.113, 56.77 -> 4.928, 56.29 -> 4.778, 42.81 -> 0.566 (+0.35)
+  \draw[c5, line width=1.3pt] plot[domain=0:2.6, samples=20] (\x,{5.463-0.185*(\x/2.6)^2})
+     -- (5.2,5.128) .. controls (5.55,5.03) and (5.75,1.35) .. (6.8,0.94) -- (9.6,0.916);
+  \node[anchor=north] at (0.62,5.33) {$57.36$};
+  \node[anchor=north] at (2.6,5.15) {$56.77$};
+  \node[anchor=north east] at (5.15,5.03) {$56.29$};
+  \node[anchor=south] at (8.2,0.96) {$42.81\ {}^\circ\mathrm{C}$};
+  \begin{scope}[yshift=-1.15cm]
+    \draw[cInk, line width=0.8pt] (0,0) -- (0.5,0) (2.1,0) -- (3.1,0) (4.7,0) -- (5.2,0) (6.8,0) -- (7.6,0);
+    \draw[cInk, line width=0.8pt, fill=c2!22] (0.5,-0.2) rectangle (2.1,0.2);
+    \draw[cInk, line width=0.8pt, fill=cInkB!13] (3.1,-0.2) rectangle (4.7,0.2);
+    \draw[cInk, line width=0.8pt, fill=c3!25] (5.2,-0.2) rectangle (6.8,0.2);
+    \foreach \x in {0,2.6,5.0,7.6} \fill[cInk] (\x,0) circle (1.6pt);
+    \node[anchor=north] at (1.3,-0.28) {$\dfrac{a}{2\kappa_\mathrm{m}}=2.55$};
+    \node[anchor=north] at (3.9,-0.28) {$\dfrac{t_\mathrm{c}}{\kappa_\mathrm{c}}=2.11$};
+    \node[anchor=north] at (6.1,-0.28) {$\dfrac{1}{h}=58.79$};
+    \node[note, anchor=west] at (7.75,0) {$\times10^{-6}\ \mathrm{m^2\,K/W}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+ANL 3D table: worth per cm of rod travel (finite differences)
+tip interval cm  mid cm  pcm/cm  cents/cm
+---------------  ------  ------  --------
+0.0-6.0             3.0    93.3     12.83
+6.0-12.0            9.0   213.3     29.32
+12.0-19.8          15.9   365.4     50.22
+19.8-30.0          24.9   365.7     50.27
+30.0-40.2          35.1   280.4     38.54
+40.2-51.0          45.6   176.9     24.31
+51.0-60.0          55.5    61.1      8.40
+mean over the 60 cm .............. 229.0 pcm/cm
+sin^2 law, peak differential ..... 367.1 pcm/cm
+
+fresh LEU core: k out, k in ...... 1.16954, 1.03054
+fresh LEU core: dk ............... 0.13900
+fresh LEU core: k_out x k_in ..... 1.20526
+fresh LEU core: worth 1/k_in - 1/k_out .. 0.11533
+BOL LEU core: k out, k in ........ 1.02353, 0.89149
+BOL LEU core: dk ................. 0.13204
+BOL LEU core: k_out x k_in ....... 0.91247
+BOL LEU core: worth 1/k_in - 1/k_out .. 0.14471

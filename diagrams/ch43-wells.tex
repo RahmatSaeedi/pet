@@ -1,0 +1,38 @@
+% Chapter 43: lesson f2: three houses and three wells; right without, left with a bridge.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\node[blkA, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n0) at (8.000,2.000) {خانه یک};
+\node[blkB, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n1) at (9.732,1.000) {آب};
+\node[blkA, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n2) at (9.732,-1.000) {خانه دو};
+\node[blkB, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n3) at (8.000,-2.000) {گاز};
+\node[blkA, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n4) at (6.268,-1.000) {خانه سه};
+\node[blkB, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n5) at (6.268,1.000) {برق};
+\draw[draw=cInkB, line width=0.8pt] (n0) -- (n1);
+\draw[draw=cInkB, line width=0.8pt] (n1) -- (n2);
+\draw[draw=cInkB, line width=0.8pt] (n2) -- (n3);
+\draw[draw=cInkB, line width=0.8pt] (n3) -- (n4);
+\draw[draw=cInkB, line width=0.8pt] (n4) -- (n5);
+\draw[draw=cInkB, line width=0.8pt] (n5) -- (n0);
+\draw[draw=c3, line width=1.3pt] (n0) -- (n3);
+\draw[draw=c4, line width=1.3pt, dash pattern=on 5pt off 2pt] (n5.north west) to[out=110,in=180] (8.00,3.2) to[out=0,in=60] (11.10,0.4) to[out=240,in=20] (n2.east);
+\draw[draw=c5, line width=1.3pt, dash pattern=on 3pt off 2pt] (n1) -- (n4);
+\draw[draw=cInk, line width=0.9pt] (8,0) circle (4.5pt); \node[note, text=cInk] at (8,-2.9) {خط سوم ناچار تقاطع دارد};
+\node[blkA, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n0) at (0.000,2.000) {خانه یک};
+\node[blkB, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n1) at (1.732,1.000) {آب};
+\node[blkA, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n2) at (1.732,-1.000) {خانه دو};
+\node[blkB, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n3) at (0.000,-2.000) {گاز};
+\node[blkA, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n4) at (-1.732,-1.000) {خانه سه};
+\node[blkB, minimum width=13mm, minimum height=7mm, inner sep=1mm, font=\footnotesize] (n5) at (-1.732,1.000) {برق};
+\draw[draw=cInkB, line width=0.8pt] (n0) -- (n1);
+\draw[draw=cInkB, line width=0.8pt] (n1) -- (n2);
+\draw[draw=cInkB, line width=0.8pt] (n2) -- (n3);
+\draw[draw=cInkB, line width=0.8pt] (n3) -- (n4);
+\draw[draw=cInkB, line width=0.8pt] (n4) -- (n5);
+\draw[draw=cInkB, line width=0.8pt] (n5) -- (n0);
+\draw[draw=c3, line width=1.3pt] (n0) -- (n3);
+\draw[draw=c4, line width=1.3pt, dash pattern=on 5pt off 2pt] (n5.north west) to[out=110,in=180] (0.00,3.2) to[out=0,in=60] (3.10,0.4) to[out=240,in=20] (n2.east);
+\draw[draw=c5, line width=1.3pt, dash pattern=on 3pt off 2pt] (n1) -- (n4);
+\draw[draw=white, line width=6pt] (0.42,0.243) -- (-0.42,-0.243); \draw[draw=c5, line width=2.6pt] (0.50,0.289) -- (-0.50,-0.289); \node[note, text=cInk, anchor=west] at (0.30,-0.25) {روگذر}; \node[note, text=cInk] at (0,-2.9) {خط سوم از روی دیگری می‌گذرد};
+\end{tikzpicture}}
+\end{document}

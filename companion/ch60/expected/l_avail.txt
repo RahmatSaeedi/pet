@@ -1,0 +1,11 @@
+strategy         fail/a  MTTR d  PM/a  A simple  A renewal  down d/a
+---------------  ------  ------  ----  --------  ---------  --------
+run to failure      8.0    1.50     0   0.96712    0.96817     11.62
+time-based PM       5.0    1.50     2   0.97397    0.97439      9.35
+contract            5.0    0.90     2   0.98219    0.98234      6.44
+
+MTBF between failures (up days / f) .. 72.60 d
+planned days per year ............ 2.0 d
+pet.availability (register A-007) .. 0.85
+this suite's scanner availability .. 0.97439
+Chapter 57 cell availability (read) .. 0.98077

@@ -1,0 +1,12 @@
+Power density in the fuel: check of the hand calculation
+nuSf1, nuSf2 ..................... 0.006448, 0.2287 cm^-1
+cell          nuSf1 phi1  nuSf2 phi2
+------------  ----------  ----------
+inner edge       0.03549     0.60741
+outer edge       0.01602     0.31051
+fuel average     0.02826     0.22870
+q(inner edge) / q(average) ....... 2.502
+q(outer edge) / q(average) ....... 1.271
+thermal share of q, inner edge ... 0.945
+thermal share of q, fuel average .. 0.890
+peaking factor (max / average) ... 2.502

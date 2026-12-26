@@ -1,0 +1,17 @@
+channel q ........................ 3.5232e-03
+koon     independent     with beta   spurious 1/a
+------  ------------  ------------  -------------
+1oo2       1.241e-05     3.624e-04      1.753e-01
+2oo3       3.715e-05     3.824e-04      4.207e-05
+independent: 2oo3 / 1oo2 ......... 2.993
+with beta: 2oo3 / 1oo2 ........... 1.0553
+beta q floor ..................... 3.5232e-04
+spurious: 1oo2 / 2oo3 ............ 4167.0
+hand 1oo2 independent q^2 ........ 1.2413e-05
+hand 2oo3 independent 3q^2(1-q)+q^3 .. 3.7151e-05
+hand 1oo2 spurious, leading 2 lam_s .. 0.1753
+spurious with common part, 1oo2 and 2oo3 .. 0.1665, 0.0088
+unanswered demands per year at 0.3/a .. 1.087e-04, 1.147e-04
+break-even cost ratio ............ 26229
+2oo3 with beta 0.05 .............. 2.097e-04
+2oo4 with beta 0.10 .............. 3.524e-04

@@ -1,0 +1,24 @@
+% Chapter 6: Westcott g(T) of four capture monitors/targets, rebuilt from
+% their ENDF/B-VIII.0 resolved levels (single-level, Doppler-broadened at T).
+% Data: diagrams/data/ch06-westcott.csv (companion/ch06/we7_westcott.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=280, xmax=590, ymin=0.9, ymax=3.5,
+      xlabel={دمای کندکننده $T$ (K)}, ylabel={ضریب وستکات $g(T)$},
+      legend columns=2]
+    \addplot[s1, mark=*, mark size=1.4pt] table[x=T, y=lu176, col sep=comma] {data/ch06-westcott.csv};
+    \addplot[s2, mark=square*, mark size=1.3pt] table[x=T, y=cd113, col sep=comma] {data/ch06-westcott.csv};
+    \addplot[s3, mark=triangle*, mark size=1.5pt] table[x=T, y=in115, col sep=comma] {data/ch06-westcott.csv};
+    \addplot[s4, mark=o, mark size=1.4pt] table[x=T, y=au197, col sep=comma] {data/ch06-westcott.csv};
+    \legend{{$^{176}\mathrm{Lu}$ (تشدید $0.141\ \mathrm{eV}$)}, {$^{113}\mathrm{Cd}$ (تشدید $0.179\ \mathrm{eV}$)},
+            {$^{115}\mathrm{In}$ (تشدید $1.46\ \mathrm{eV}$)}, {$^{197}\mathrm{Au}$ (تشدید $4.9\ \mathrm{eV}$)}}
+    \draw[sLimit] (axis cs:280,1) -- (axis cs:590,1);
+    \node[note, anchor=south east] at (axis cs:585,1.1) {برای جاذب \mbox{$1/v$} مقدار \mbox{$g=1$} است};
+    \node[note, anchor=west] at (axis cs:575,3.37) {$^{176}\mathrm{Lu}$};
+    \node[note, anchor=west] at (axis cs:575,2.31) {$^{113}\mathrm{Cd}$};
+    \draw[sLimit] (axis cs:311.15,0.9) -- (axis cs:311.15,3.5);
+    \node[note, anchor=south west] at (axis cs:313,3.1) {$38\ ^\circ\mathrm{C}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

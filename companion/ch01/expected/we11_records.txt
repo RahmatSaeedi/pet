@@ -1,0 +1,36 @@
+30 SYNTHETIC batch records (seed 7); not measured data
+
+quantity    mean    std     P10     P90
+--------  ------  -----  ------  ------
+yield      0.579  0.042   0.530   0.619
+QC min    40.906  5.140  36.122  46.570
+
+A_EOB with register values ....... 1774 MBq
+A_EOB with record means .......... 1848 MBq
+A_EOB with P10 yield, P90 QC time .. 2092 MBq
+planning / mean .................. 1.132
+
+How many batches need more than the design point?
+records above it ................. 3 of 30
+90th percentile of the 30 required activities .. 2065 MBq
+share in 1e6 further synthetic batches .. 5.82 %
+  standard error of that share ... 0.02 %
+
+Distance of the record means from the assumptions, in standard errors
+yield: assumed 0.6, records ...... 0.579
+  standard error ................. 0.0076
+  distance ....................... 2.7 standard errors
+  true mean of the generator ..... 0.6
+QC min: assumed 40, records ...... 40.906
+  standard error ................. 0.9384
+  distance ....................... 1.0 standard errors
+  true mean of the generator ..... 42
+
+The next 30 synthetic records (seed [7, 3]), and all 60 together
+quantity              mean  std. error  distance
+------------------  ------  ----------  --------
+yield, second set    0.593      0.0094      -0.7
+yield, together      0.586      0.0061      -2.3
+QC min, second set  41.698      1.2230      +1.4
+QC min, together    41.302      0.7660      +1.7
+price of a QC time of 42 instead of 40 min .. 1.3 %

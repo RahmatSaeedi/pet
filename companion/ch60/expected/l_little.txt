@@ -1,0 +1,15 @@
+room hold = prep+inject+uptake+clean .. 88 min
+arrival rate ..................... 2.6667 per hour
+Little: mean rooms L = lam W ..... 3.911
+peak, staggered scanners ......... 4
+peak, synchronous scanners ....... 4
+hold / slot per scanner .......... 1.956
+peak / mean ...................... 1.023
+IAEA 3 per scanner ............... 6 rooms
+IAEA 4 per scanner ............... 8 rooms
+Chapter 34 rooms ................. 6
+
+hold time if the room also serves 15 min of recovery after a scan
+hold with recovery ............... 103 min
+Little mean rooms ................ 4.578
+peak (staggered) ................. 5

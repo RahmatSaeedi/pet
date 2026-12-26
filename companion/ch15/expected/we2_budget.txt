@@ -1,0 +1,15 @@
+left for burnup (budget table) ... 0.01596
+burnup loss rate ................. 48.4 pcm/d
+full-power days .................. 33.0 d
+
+sensitivity of the days to each input (one at a time)
+change                 pcm of item  days
+---------------------  -----------  ----
+xenon flux x 0.90            -3125  34.5
+xenon flux x 1.10            -3258  31.7
+loss rate x 0.90                44  36.7
+loss rate x 1.10                53  30.0
+no heating 20 -> 38 C            0  40.1
+
+xenon after shutdown ............. not in the table (see Ch 14)
+rods (ANL) / cold-clean excess ... 2.74

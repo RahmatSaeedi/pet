@@ -1,0 +1,14 @@
+Synthetic in-core measurement (A-105); Hogdahl convention, F_Cd = 1
+
+monitor   R_Cd  f point  f MC mean    sd  rel sd %  I0 rel unc %
+-------  -----  -------  ---------  ----  --------  ------------
+Au-197   1.349     5.48       5.49  0.61      11.1           1.8
+Co-59    3.680     5.33       5.34  0.25       4.7           2.7
+20000 samples; counting uncertainty 2 % per foil
+
+weighted mean f .................. 5.36
+its standard deviation ........... 0.23
+phi_epi from bare + Cd Au ........ 5.739e+12 n/(cm2 s)
+phi_th from bare + Cd Au ......... 3.147e+13 n/(cm2 s)
+teaching value of f at this position .. 5.4
+teaching value of phi_th ......... 3.100e+13 n/(cm2 s)

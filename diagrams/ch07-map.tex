@@ -1,0 +1,62 @@
+% Chapter 7, v5 map: the same small box counted six times, each time with a
+% little less detail. Right to left, two rows. Schematic, no data.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    bx/.style={draw=cInkB, line width=0.9pt, fill=c1!7},
+    ttl/.style={font=\small\bfseries, text=cInk, align=center},
+    sml/.style={font=\footnotesize, text=cInkB, align=center, text width=40mm}]
+  \newcommand{\boxat}[2]{\begin{scope}[shift={(#1,#2)}]}
+  % ---- 1 exact count (top right)
+  \begin{scope}[shift={(10.4,0)}]
+    \draw[bx] (0,0) rectangle (2,2);
+    \fill[c3] (0.6,1.35) circle (2.2pt); \fill[c5] (1.35,0.6) circle (2.2pt);
+    \draw[flow, draw=c1] (-0.8,1.0) -- (-0.05,1.0); \draw[flow, draw=c2] (2.05,1.0) -- (3.0,1.0);
+    \node[ttl] at (1,2.55) {۱. ترازنامه نوترون};
+    \node[sml] at (1,-0.7) {تولید = جذب + نشت\\ دقیق؛ نشت نامعلوم است};
+  \end{scope}
+  % ---- 2 with direction
+  \begin{scope}[shift={(5.2,0)}]
+    \draw[bx] (0,0) rectangle (2,2);
+    \foreach \a/\l in {0/0.95,30/0.85,60/0.7,90/0.6,120/0.5,150/0.42,180/0.4,210/0.42,240/0.5,270/0.6,300/0.7,330/0.85}
+      \draw[-{Stealth[length=1.5mm]}, draw=c4, line width=0.7pt] (1,1) -- ++(\a:\l);
+    \node[ttl] at (1,2.55) {۲. معادله ترابرد};
+    \node[sml] at (1,-0.7) {شار در هر جهت و انرژی\\ دقیق؛ مجهول بسیار زیاد};
+  \end{scope}
+  % ---- 3 straight line
+  \begin{scope}[shift={(0,0)}]
+    \shade[left color=c1!38, right color=c1!4] (0,0) rectangle (2,2);
+    \draw[cInkB, line width=0.9pt] (0,0) rectangle (2,2);
+    \draw[flow, draw=c2, line width=1.3pt] (0.45,1) -- (1.65,1);
+    \node[ttl] at (1,2.55) {۳. معادله پخش};
+    \node[sml] at (1,-0.7) {قانون فیک\\ شار زاویه‌ای تقریباً همسانگرد};
+  \end{scope}
+  % ---- 4 edges
+  \begin{scope}[shift={(10.4,-5.1)}]
+    \draw[bx] (0,0) rectangle (2,2);
+    \fill[pattern=north east lines, pattern color=cMuted] (2,0) rectangle (2.7,2);
+    \draw[c5, line width=1.4pt] (2,0) -- (2,2);
+    \draw[flow, draw=c1] (0.9,1.35) -- (1.95,1.35); \draw[flow, draw=c3] (1.95,0.75) -- (0.9,0.75);
+    \node[ttl] at (1,2.55) {۴. مرز و بازتابنده};
+    \node[sml] at (1,-0.7) {شرط مرزی، آلبدو\\ چه کسری برمی‌گردد؟};
+  \end{scope}
+  % ---- 5 feeds itself
+  \begin{scope}[shift={(5.2,-5.1)}]
+    \draw[bx] (0,0) rectangle (2,2);
+    \draw[-{Stealth[length=2.4mm]}, draw=c3, line width=1.2pt] (1.62,0.85) arc[start angle=-15, end angle=285, radius=0.62];
+    \draw[flow, draw=c2] (2.05,1.0) -- (3.0,1.0);
+    \node[ttl] at (1,2.55) {۵. رآکتور بحرانی};
+    \node[sml] at (1,-0.7) {ضریب تکثیر $k$، کمانش\\ با چه اندازه‌ای $k=1$ است؟};
+  \end{scope}
+  % ---- 6 many boxes
+  \begin{scope}[shift={(0,-5.1)}]
+    \foreach \i in {0,1,2,3} \draw[bx] (\i*0.6-0.2,0.7) rectangle ++(0.6,0.6);
+    \foreach \i in {0,1,2} \draw[<->, draw=c2, line width=0.7pt] (\i*0.6+0.18,1.62) -- (\i*0.6+0.62,1.62);
+    \node[ttl] at (1,2.55) {۶. حل عددی};
+    \node[sml] at (1,-0.7) {ترازنامه برای هر سلول\\ نظریه پخش کجا معتبر نیست؟};
+  \end{scope}
+  % ---- reading order
+  \draw[flowinfo] (9.3,1) -- (7.6,1); \draw[flowinfo] (4.1,1) -- (2.4,1);
+  \draw[flowinfo] (9.3,-4.1) -- (8.4,-4.1); \draw[flowinfo] (4.1,-4.1) -- (2.4,-4.1);
+\end{tikzpicture}}
+\end{document}

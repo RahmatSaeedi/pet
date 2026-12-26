@@ -1,0 +1,7 @@
+case            fail/a  repair       A  one down d/a  both d/a  lost/a
+--------------  ------  ------  ------  ------------  --------  ------
+run to failure     8.0    1.50  0.9682          22.5      0.37   102.1
+planned            5.0    1.50  0.9744          18.2      0.24    82.0
+contract           5.0    0.90  0.9823          12.7      0.11    56.3
+saved by the faster repair ....... 25.6
+saved by the planned windows ..... 20.2

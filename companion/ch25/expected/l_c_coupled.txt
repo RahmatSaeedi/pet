@@ -1,0 +1,24 @@
+Lu-176 -> Lu-177 in the trap, per Lu-176 atom (two-step model)
+p  production rate of Lu-177 ..... 5.9222e-07 1/s
+b  removal rate of the target .... 5.9415e-07 1/s
+lambda of Lu-177 ................. 1.2074e-06 1/s
+sigma_burn phi_th of Lu-177 ...... 1.5887e-07 1/s
+a = lambda + burn-out ............ 1.3663e-06 1/s
+rho = b / a ...................... 0.4349
+burn-out / lambda ................ 0.1316
+
+t d     both   matrix     Ch 3  target only  product only
+---  -------  -------  -------  -----------  ------------
+1    0.04702  0.04702  0.04859      0.04734       0.04826
+2    0.08645  0.08645  0.09237      0.08763       0.09115
+3    0.11926  0.11926  0.13180      0.12167       0.12927
+5    0.16830  0.16830  0.19935      0.17387       0.19323
+7    0.19979  0.19979  0.25417      0.20892       0.24375
+10   0.22347  0.22347  0.31768      0.23772       0.30032
+14   0.22692  0.22692  0.37663      0.24651       0.35043
+21   0.19668  0.19668  0.43563      0.22059       0.39711
+28   0.15406  0.15406  0.46405      0.17737       0.41755
+both = this chapter; Ch 3 = constant target, no burn-out;
+target only: b kept, a = lambda; product only: b = 0, a kept
+max relative difference analytic / matrix .. 1.9e-14
+(same p, b, a in both columns: a consistency check only)

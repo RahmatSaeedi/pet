@@ -1,0 +1,9 @@
+fuel cell, Sigma_a(2200), flat flux .... 0.2004 1/cm
+real flux shape / flat flux (Ch 9) ..... 0.955
+
+region    Sa(2200) 1/cm  Sa2 (EIR) 1/cm  speed cm/s     used
+--------  -------------  --------------  ----------  -------
+fuel          1.914e-01       1.241e-01   3.393e+05  3.4e+05
+water         2.224e-02       1.780e-02   2.749e+05  2.7e+05
+graphite      2.983e-04       1.962e-04   3.344e+05  3.3e+05
+Maxwell spectrum, 293.6 K .............. 2.482e+05 cm/s

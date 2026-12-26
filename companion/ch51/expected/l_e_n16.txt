@@ -1,0 +1,26 @@
+lambda N-16 = ln2 / 7.13 s ....... 0.097216 1/s
+hold time per decade, Chapter 32 key .. 23.6853 s
+same, recomputed here as ln10 / lambda .. 23.6853 s
+pipe flow area ................... 0.031416 m2
+pipe flow rate v A ............... 226.2 m3/h
+transit time L/v ................. 30.00 s
+surviving fraction exp(-lambda t) .. 0.05412
+decontamination-like factor 1/surviving .. 18.476
+pipe length for one decade at this speed .. 47.371 m
+pipe volume for one decade ....... 1.4882 m3
+core-exit concentration (Chapter 32 key) .. 2.2182e+12 Bq/m3
+concentration at the pipe exit ... 1.2006e+11 Bq/m3
+activity held in the pipe ........ 1.3561e+12 Bq
+point-source yardstick at 1 m (crude, 60 m pipe) .. 0.4575 Gy/h
+photons per decay (Chapter 32 key) .. 0.73123
+v = 1.0 m/s : transit  60.0 s, surviving 0.00293, factor  341.359
+v = 2.0 m/s : transit  30.0 s, surviving 0.05412, factor   18.476
+v = 4.0 m/s : transit  15.0 s, surviving 0.23265, factor    4.298
+
+N equal mixed tanks in series, total residence time 30 s:
+N =  1: surviving 0.25533, factor   3.916
+N =  2: surviving 0.16548, factor   6.043
+N =  4: surviving 0.11187, factor   8.939
+N = 10: surviving 0.07737, factor  12.925
+N = 30: surviving 0.06184, factor  16.172
+plug flow (N -> infinity): surviving 0.05412, factor  18.476

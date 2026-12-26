@@ -1,0 +1,18 @@
+% Chapter 20: velocity at which plates failed or moved, over the Miller velocity of the same assembly. Values: companion/ch20/expected/we3_exp.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=58mm, width=110mm, xmin=0, xmax=1.12, ymin=0.3, ymax=3.7,
+      xlabel={نسبت سرعت ناپایداری در آزمایش به سرعت بحرانی میلر}, ytick={1,2,3}, yticklabels={,,},
+      xtick={0,0.2,0.4,0.6,0.8,1}, ymajorgrids=false, xmajorgrids=true]
+    \draw[fill=c1!40, draw=c1] (axis cs:0,0.7) rectangle (axis cs:0.853,1.3);
+    \draw[fill=c1!40, draw=c1] (axis cs:0,1.7) rectangle (axis cs:0.773,2.3);
+    \draw[fill=c1!40, draw=c1] (axis cs:0,2.7) rectangle (axis cs:0.556,3.3);
+    \draw[sLimit] (axis cs:1,0.3) -- (axis cs:1,3.7);
+    \node[text=cInk, font=\footnotesize] at (axis cs:0.40,1) {برزیل ۲۰۲۲: $0.85$};
+    \node[text=cInk, font=\footnotesize] at (axis cs:0.38,2) {استرالیا ۲۰۰۴: $0.77$};
+    \node[text=cInk, font=\footnotesize] at (axis cs:0.27,3) {آمریکا، دهه ۱۹۵۰: $0.56$};
+    \node[note, anchor=south] at (axis cs:1,3.7) {سرعت میلر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

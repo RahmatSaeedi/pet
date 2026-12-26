@@ -1,0 +1,26 @@
+Fraction of the injected activity released by 2 h; total = v/(lam+v)
+nuclide  path  v/(lam+v)  exact 2 h   err n=20   err n=40  ratio
+-------  ----  ---------  ---------  ---------  ---------  -----
+Kr-88    vent    0.80382   0.737047  -4.99e-07  -2.96e-08   16.9
+Kr-88    leak    0.29064   0.144590  -8.35e-09  -5.15e-10   16.2
+Xe-133   vent    0.99452   0.861402  -2.88e-07  -1.73e-08   16.7
+Xe-133   leak    0.94779   0.180307  -9.36e-11  -5.82e-12   16.1
+I-131    vent    0.99641   0.862531  -2.86e-07  -1.72e-08   16.7
+I-131    leak    0.96526   0.180640  -8.71e-11  -5.42e-12   16.1
+I-135    vent    0.90457   0.805435  -3.71e-07  -2.22e-08   16.8
+I-135    leak    0.48661   0.163996  -1.22e-09  -7.57e-11   16.1
+RK4 with 20 and 40 steps over 2 h; ratio ~16 means 4th order
+
+Hall residence time 1/v = 3600 s = 1.00 h (vent)
+Kr-88: decay removes 0.196 of the removal (lam/(lam+v) vent)
+
+Share that leaves the hall in the end, v/(lam+v+dep); SRS 53:
+dep 3.85e-5 1/s, inorganic iodine (Table 20); leaks 3-30 %/DAY (Table 21)
+leak      I-131  Xe-133   Kr-88  I-131 with dep
+-------  ------  ------  ------  --------------
+240 %/d  0.9653  0.9478  0.2906          0.4129
+3 %/d    0.2578  0.1850  0.0051          0.0087
+deposition rate .................. 0.1386 1/h
+leak/stack iodine dose ratio with deposition, from 252 .. 108
+  same, deposition on both paths .. 123
+(vented share of I-131 with deposition: 0.876)

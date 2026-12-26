@@ -1,0 +1,46 @@
+Sc-44, an offer
+Q_EC from masses ................. 3652.7 keV
+end point after the 1157 keV level .. 1473.7 keV
+end point in ENSDF ............... 1473.7 keV
+mean over end point .............. 0.428
+mean range, between Zr-89 and Ga-68 .. 2.49 mm
+MBq for the positrons of 1 MBq F-18 .. 1.026
+nuclide  e+/decay  left after 4 h  e+ per start MBq
+-------  --------  --------------  ----------------
+F-18        0.967           0.220             0.213
+Ga-68       0.889           0.086             0.076
+Sc-44       0.943           0.504             0.475
+Cu-64       0.175           0.804             0.141
+annihilation photons in 100 decays .. 189
+1157 keV photons in 100 decays ... 100
+Q of Ca-44(p,n) .................. -4.435 MeV
+threshold ........................ 4.54 MeV
+barrier p + Ca-44, laboratory, r0 = 1.2 fm .. 5.42 MeV
+
+Positron emission of five PET nuclides (ENSDF; ranges in water
+from Conti & Eriksson 2016, review values)
+
+nuclide  e+/decay  E_mean   E_max  mean/max  Q_EC keV  R_mean  R_max
+-------  --------  ------  ------  --------  --------  ------  -----
+F-18       0.9673   249.8   633.5     0.394    1655.9     0.6    2.4
+Ga-68      0.8891   829.5  1899.1     0.437    2921.1     3.5    9.2
+Rb-82      0.9540  1481.0  3382.0     0.438    4404.0     7.1   17.0
+Cu-64      0.1749   278.0   652.6     0.426    1674.6     0.7    2.5
+Zr-89      0.2274   396.0   902.0     0.439    2833.2     1.3    3.8
+(energies in keV, ranges in mm)
+
+Relative to F-18
+nuclide  E_mean ratio  R_mean ratio  e+ ratio
+-------  ------------  ------------  --------
+F-18             1.00          1.00     1.000
+Ga-68            3.32          5.83     0.919
+Rb-82            5.93         11.83     0.986
+Cu-64            1.11          1.17     0.181
+Zr-89            1.59          2.17     0.235
+
+Positrons emitted per second by 1 MBq
+F-18 ............................. 9.673e+05 e+/s
+Ga-68 ............................ 8.891e+05 e+/s
+Rb-82 ............................ 9.540e+05 e+/s
+Cu-64 ............................ 1.749e+05 e+/s
+Zr-89 ............................ 2.274e+05 e+/s

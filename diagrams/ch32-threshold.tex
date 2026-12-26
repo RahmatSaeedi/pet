@@ -1,0 +1,13 @@
+% Chapter 32: photon lines against the (gamma,n) thresholds (l_g4_photoneutron.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=66mm, width=122mm, xmin=0, xmax=7.5, ymin=0.4, ymax=6.6, ytick={1,2,3,4,5,6}, yticklabels={{باریم ۱۳۷m},{نیوبیم ۹۵},{کبالت ۶۰},{لانتانیم ۱۴۰},{سدیم ۲۴},{نیتروژن ۱۶}}, y tick label style={font=\footnotesize, text=cInkB}, xlabel={انرژی خط گاما ($\mathrm{MeV}$)}, ymajorgrids=true]
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(0.662,1) (0.766,2) (1.173,3) (1.332,3) (0.487,4) (0.816,4) (1.596,4) (2.522,4) (1.369,5) (2.754,5) (6.129,6) (7.115,6)};
+    \draw[c2, line width=0.9pt, dash pattern=on 5pt off 2pt] (axis cs:1.6645,0.4) -- (axis cs:1.6645,6.6);
+    \draw[c5, line width=0.9pt, dash pattern=on 2pt off 2pt] (axis cs:2.2246,0.4) -- (axis cs:2.2246,6.6);
+    \node[note, anchor=south east] at (axis cs:1.75,6.6) {بریلیم ۹};
+    \node[note, anchor=south west] at (axis cs:2.15,6.6) {دوتریم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

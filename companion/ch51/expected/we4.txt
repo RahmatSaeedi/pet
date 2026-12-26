@@ -1,0 +1,13 @@
+supply flow V n .................. 0.66667 m3/s
+time constant 1/n ................ 2.000 min
+steady level S / Q ............... 7.5000e+05 1/m3
+class number of the steady level at 0.5 um .. 7.3289
+limit of class 7 at 0.5 um ....... 351675.7 1/m3
+limit of class 6 at 0.5 um ....... 35167.6 1/m3
+air changes needed to hold class 7 .. 64.0 1/h
+air changes needed to hold class 6 .. 639.8 1/h
+recovery to class 7, closed form .. 90.884 s
+recovery to class 7, RK4 step 0.5 s .. 90.884 s
+difference, base: closed form .... 2.52e-12
+recovery to class 7 in minutes ... 1.515 min
+steady level if the room is doubled in flow .. 3.7500e+05 1/m3

@@ -1,0 +1,8 @@
+tau of water (Lamarsh Table 5.3) .. 27.0 cm2
+integral of 4 pi r^2 G dr ........ 1.000000
+<r^2> numeric .................... 162.000 cm2
+6 tau ............................ 162.000 cm2
+rms distance sqrt(6 tau) ......... 12.728 cm
+share with r < rms ............... 0.6083
+share with r > 2 rms ............. 0.0074
+most probable r = sqrt(4 tau) .... 10.392 cm

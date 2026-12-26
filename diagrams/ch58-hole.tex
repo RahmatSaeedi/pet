@@ -1,0 +1,12 @@
+% Chapter 58: smallest hole that a ten minute pressure test can show, against temperature change
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=115mm, height=66mm, xmin=0, xmax=200, ymin=0, ymax=300, xlabel={تغییر دمای هوای جداساز در ده دقیقه ($\mathrm{mK}$)}, ylabel={قطر سوراخ هم‌ارز ($\mathrm{\mu m}$)}]
+    \addplot[s1] table[x=mK, y=um, col sep=comma] {data/ch58-hole.csv};
+    \fill[c1] (axis cs:100,188.3) circle (2pt); \node[text=cInk, anchor=north west] at (axis cs:101,184) {$188$};
+    \addplot[s5, domain=0:200] {1}; \node[text=cInk, anchor=south] at (axis cs:120,4) {یک باکتری: $1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

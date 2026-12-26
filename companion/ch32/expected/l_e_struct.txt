@@ -1,0 +1,41 @@
+position: graphite row, phi_th (Ch 26) .. 6.000e+13 n/(cm2 s)
+  tag of phi_th in Ch 26 ......... c
+  f (Ch 26) ...................... 60.0
+irradiation time, one cycle ...... 40.14 d
+
+product  sigma_g b  I_g b       R /s  A_sat Bq/g  A_EOC Bq/g
+-------  ---------  -----  ---------  ----------  ----------
+Co-60        37.18     74  2.305e-09   2.355e+13   3.379e+11
+Mn-56        13.36   13.4  8.150e-10   8.934e+12   8.934e+12
+Al-28        0.231   0.17  1.403e-11   3.131e+11   3.131e+11
+Cu-64          4.5   4.97  2.750e-10   1.802e+12   1.802e+12
+
+product     T1/2 d  Gamma_K  uGy/h per g EOC  after 30 d
+-------  ---------  -------  ---------------  ----------
+Co-60       1925.3   0.3056        1.033e+05   1.022e+05
+Mn-56      0.10745   0.2022        1.806e+06   1.632e-78
+Al-28    0.0015565   0.1980        6.199e+04   0.000e+00
+Cu-64      0.52921   0.0252        4.549e+04   3.917e-13
+per gram of the ELEMENT; kerma = A (MBq) x Gamma_K at 1 m, point source
+
+the 10 g bolt: uGy/h at 1 m against the time since it came out
+after       Mn-56      Fe-59      Mn-54      Co-60         sum
+------  ---------  ---------  ---------  ---------  ----------
+0       1.806e+05  1.562e+03  4.515e+01  1.033e+02  1.8235e+05
+1 d     2.853e+02  1.538e+03  4.504e+01  1.032e+02  1.9719e+03
+7 d     4.431e-15  1.401e+03  4.445e+01  1.030e+02  1.5485e+03
+30 d    1.632e-79  9.791e+02  4.223e+01  1.022e+02  1.1235e+03
+180 d   0.000e+00  9.463e+01  3.027e+01  9.680e+01  2.2169e+02
+1 a     0.000e+00  5.281e+00  2.006e+01  9.055e+01  1.1589e+02
+5.27 a  0.000e+00  1.483e-10  6.277e-01  5.165e+01  5.2273e+01
+30 a    0.000e+00  1.151e-71  1.214e-09  1.999e+00  1.9986e+00
+
+Mn-54 activity at exit ........... 411 MBq
+saturation factor of Mn-54, one cycle .. 0.0853
+Gamma_K of Mn-54 ................. 0.1097 uGy m2/(MBq h)
+Mn-54 against the fission-equivalent fast flux of the place, at 1 a
+fast flux  Mn-54 uGy/h  bolt uGy/h  Co-60 share
+---------  -----------  ----------  -----------
+5.0e+12           10.0       105.9        0.855
+1.0e+13           20.1       115.9        0.781
+3.0e+13           60.2       156.0        0.580

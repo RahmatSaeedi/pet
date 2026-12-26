@@ -1,0 +1,13 @@
+% Chapter 46: answer: held strain grows with time, slower and higher for thicker walls. Data: ch46-answer-*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, xmin=0.7, xmax=100, ymin=0, ymax=120, xtick={1,3,7,14,28,60}, xticklabels={$1$,$3$,$7$,$14$,$28$,$60$}, xlabel={زمان پس از بتن‌ریزی (روز)}, ylabel={کرنش بازداشته (میلیونیم)}]
+    \addplot[s4] table[x=d, y=s, col sep=comma] {data/ch46-answer-a.csv}; \addlegendentry{$0.3$ متر}
+    \addplot[s3] table[x=d, y=s, col sep=comma] {data/ch46-answer-b.csv}; \addlegendentry{یک متر}
+    \addplot[s1] table[x=d, y=s, col sep=comma] {data/ch46-answer-c.csv}; \addlegendentry{$2.03$ متر}
+    \addplot[s2] table[x=d, y=s, col sep=comma] {data/ch46-answer-d.csv}; \addlegendentry{$3$ متر}
+    \draw[cInkB, densely dotted] (axis cs:14,0) -- (axis cs:14,112); \node[note, text=cInk, anchor=south] at (axis cs:14,111) {روز چهاردهم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

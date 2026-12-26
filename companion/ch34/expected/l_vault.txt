@@ -1,0 +1,62 @@
+Cyclotron room, both F-18 targets on beam
+beam current, both targets (uA) .. 100
+neutrons per second, whole water targets .. 3.210e+12
+neutrons per second, main reaction only .. 8.201e+11
+ratio ............................ 3.91
+h*(10) folded, MCNP6 / FLUKA spectrum (pSv cm2) .. 397 / 391
+fluence rate at 2.3 m, no wall (1/(cm2 s)) .. 4.829e+06
+dose rate there (mSv/h) .......... 6953
+a year there (mSv) ............... 6.953e+06
+
+attenuation lengths of concrete (cm)
+  removal, 1 wt% H (Ch 33)          10.64   HVL  7.38   TVL  24.5
+  removal, 0.5 wt% H (Ch 33)        11.43   HVL  7.92   TVL  26.3
+  MCNP6 neutrons (Konheiser)        11.42   HVL  7.92   TVL  26.3
+  MCNP6 gammas (Konheiser)          14.24   HVL  9.87   TVL  32.8
+  measured, 20 MeV p, low           13.56   HVL  9.40   TVL  31.2
+  measured, 20 MeV p, high          13.99   HVL  9.70   TVL  32.2
+our formula on Konheiser's case, lambda 14 (uSv/h) .. 0.077
+  published neutrons + capture gammas (uSv/h) .. 0.049
+  published with the target's own gammas (uSv/h) .. 0.079
+  capture gamma / neutron dose behind 270 cm .. 11
+
+wall (cm) for the goal, T = 1
+lambda  goal 1 mSv/a   goal 0.1 mSv/a   dose x if lambda is 20 % longer (a, b)
+ 10.64      156.6            179.9               11.6     16.7
+ 11.42      167.5            192.4               11.5     16.6
+ 14.00      202.9            233.2               11.2     16.1
+ 14.24      206.2            237.0               11.2     16.0
+ 15.00      216.4            248.9               11.1     15.9
+one decade in the goal costs (cm) .. 30.3
+half the goal costs, zone a (cm) .. 9.1
+wall for the main reaction only, zone a (cm) .. 184.9
+  thinner by (cm) ................ 17.9
+source twice as strong: thicker by (cm) .. 9.1
+wall built for lambda 11.4, true 14.2: dose / goal, zone a .. 18.3
+
+by hand, zone a: x0 = lambda ln(H0/goal), then the 1/r2 correction
+  step 0: 220.6
+  step 1: 201.7
+  step 2: 202.9
+  step 3: 202.9
+  step 4: 202.9
+
+published lengths at our density 2.3: value, wall a, wall b (cm),
+dose / goal behind the 14 cm walls a, b
+  MCNP6 neutrons, scaled    11.67   170.9   196.3   0.06   0.04
+  MCNP6 gammas, scaled      14.55   210.4   241.9   1.74   1.89
+  measured, scaled, low     14.74   212.9   244.8   2.07   2.31
+  measured, scaled, high    15.21   219.3   252.2   3.17   3.77
+  15 cm                     15.00   216.4   248.9   2.63   3.04
+
+two exponentials, published rates carried back (same paper, not independent)
+neutrons and capture gammas equal at (cm) .. 130
+gamma share behind the zone-a wall .. 0.78
+wall a / b with two exponentials (cm) .. 198.2 / 227.7
+
+self-shielded unit (teaching leakage figure)
+annual dose at the point (mSv) ... 1.250
+extra concrete for goal 1.0 (cm) .. 3.1
+extra concrete for goal 0.1 (cm) .. 35.4
+one metre further from a unit of radius 1 m (uSv/h) .. 2.22
+leakage measured twice as high: extra for 0.1 (cm) .. 45.1

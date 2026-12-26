@@ -1,0 +1,60 @@
+DS-II tasks 1, 3, 5: core states, reactivity budget, xenon
+
+(a) Core states, ANL keff (TECDOC-233), rods withdrawn, 20 C
+state        k  rho pcm  rho $
+-----  -------  -------  -----
+fresh  1.16830    14406  19.80
+BOL    1.02127     2083   2.86
+EOL    1.00142      142   0.19
+step fresh -> BOL, BOL -> EOL .... -12323, -1941 pcm
+
+(b) Hot reactivity budget at BOL (Ch 15)
+item                                    pcm      $  share
+------------------------------------  -----  -----  -----
+excess, cold clean (20 C, no Xe)      +5280  +7.26  1.000
+heat 20 -> 38 C (isothermal)           -345  -0.47  0.065
+power defect 0 -> 10 MW                -134  -0.18  0.025
+equilibrium xenon (worth in core)     -3197  -4.39  0.606
+trap experiments (Te + Lu + capsule)     -7  -0.01  0.001
+cold clean = BOL map, 20 C, no xenon, equilibrium samarium
+left for burnup .................. 1596 pcm
+its share of the cold clean excess .. 0.302
+burnup loss rate ................. 48.4 pcm/d
+hot cycle = left / rate .......... 33.0 d
+experiments: Te, Lu, capsule water .. -14.5, -3.6, +10.7 pcm
+heat + power + experiments ....... -486 pcm
+xenon cancels: cold clean = rho_BOL + |rho_X|, then - |rho_X|
+left = rho_BOL + heat + power + exp. .. 1596 pcm
+without heat, power, exp.: rho_BOL/rate .. 43.1 d
+
+(c) Equilibrium xenon (positive sizes)
+share of the neutrons (Ch 14) .... 2131 pcm
+worth in the core = 1.5 x share .. 3197 pcm
+  by hand ........................ 3197 pcm
+published: CEA; EIR at the maximum flux .. 3255, 3765 pcm
+Monte Carlo of this book (Ch 14) .. 3170 +- 19 pcm
+in dollars ....................... 4.39 $
+cold clean with CEA's xenon worth .. 5338 pcm
+hot cycle with it ................ 33.0 d
+samarium, worth in the core ...... 668 pcm
+extra samarium at the restart .... 294 pcm
+
+(d) Xenon added after a stop from full power (Ch 14, 3-D model)
+time of the peak ................. 8.4 h
+added at the peak: BOL, EOL map .. 3408, 3655 pcm
+BOL: added worth above 2083 pcm, from, to .. 2.9, 18.1 h
+EOL: added worth above 142 pcm, from, to .. 0.2, 28.3 h
+(all rods out, no cooling; linear interpolation between the rows)
+
+(e) Control as physics (Ch 15; no adequacy is judged)
+four-rod bank worth, BOL ......... -0.14470
+bank / cold clean excess ......... 2.74
+rods in, cold clean, this core ... -0.09190
+the same, aluminium-block core (Ch 15) .. -0.08975
+bank, Monte Carlo of this book ... 0.1258 +- 0.0005
+  over ANL ....................... 0.869
+one rod missing: share of the bank lost .. 0.341 +- 0.004
+  in worths of that rod alone .... 1.82
+trap water -> aluminium block, alone .. 526 +- 44 pcm
+rho of this core, Monte Carlo (Ch 15) .. 5027 pcm
+(end)

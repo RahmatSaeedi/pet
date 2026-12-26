@@ -1,0 +1,31 @@
+slab thickness ................... 0.250 m
+E (teaching) ..................... 30.0 GPa
+subgrade modulus k (teaching) .... 50000 kN/m3
+EI per metre width ............... 39062.50 kN m2
+beta = (k b / 4EI)^(1/4) ......... 0.75212 1/m
+characteristic length 1/beta ..... 1.3296 m
+wheel load P ..................... 48.498 kN
+deflection w0 = P beta / (2 k b) .. 0.3648 mm
+moment M0 = P / (4 beta) ......... 16.1205 kN m
+bending stress 6 M / (b h^2) ..... 1547.6 kPa
+pressure on the subgrade k w0 .... 18.238 kPa
+sum of spring reactions 2 k b int w dx .. 48.4982 kN
+
+finite differences against the closed form (beam length 16/beta)
+   nodes    w mm        M kN m      dw %      dM %
+     501    0.36486     16.1164    0.0256   -0.0256
+    1001    0.36479     16.1195    0.0064   -0.0064
+    2001    0.36477     16.1202    0.0016   -0.0016
+    4001    0.36477     16.1204    0.0004   -0.0004
+
+sensitivity of the bending stress
+  case            beta      M kN m   stress kPa   ratio to base
+  k x 0.5        0.6325   19.1706      1840.4     1.1892
+  k x 2          0.8944   13.5557      1301.3     0.8409
+  k x 10         1.3375    9.0652       870.3     0.5623
+  h x 0.8        0.8891   13.6363      2045.4     1.3217
+  h x 1.2        0.6560   18.4826      1232.2     0.7962
+exponent check: ratio for k x 2 against 2^(-1/4) .. 0.84090
+2^(-1/4) ......................... 0.84090
+exponent check: h x 1.2 against 1.2^(-5/4) .. 0.79620
+1.2^(-5/4) ....................... 0.79620

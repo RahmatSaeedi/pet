@@ -1,0 +1,18 @@
+Fuel cell (EIR, 9.94 % burnup row): two-group k_inf
+nu Sigma_f2, Sigma_a2 (1/cm) ..... 2.1340e-01  1.2430e-01
+k_inf ............................ 1.52618
+relative sensitivities (closed form, eq-ch11-kinf2):
+constant        S
+--------  -------
+nSf1      +0.1273
+nSf2      +0.8727
+Sa1       -0.2242
+Sa2       -0.8727
+S12       +0.0969
+
+budget with two inputs, independent (rel. 1 sd, %):
+input        u (%)        S  S u (%)
+-----------  -----  -------  -------
+nu Sigma_f2  0.512  +0.8727   +0.447
+Sigma_a2     0.251  -0.8727   -0.219
+u(k_inf), independent ............ 0.498 %

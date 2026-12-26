@@ -1,0 +1,26 @@
+plans ............................ 720
+walk: shortest / median / longest .. 992 / 1552 / 2336
+plans with the shortest walk ..... 20
+  their crossings: count ......... 0:2  2:4  3:4  4:4  5:4  6:2
+  shortest and no crossing ....... KSW/RUH  RUH/KSW
+crossings, plans, shortest and longest walk
+cross  plans  min m  max m
+-----  -----  -----  -----
+0        120    992   2272
+1         72   1072   2144
+2        132    992   2272
+3         72    992   2144
+4        144    992   2336
+5         96    992   2208
+6         48    992   2272
+8         24   1056   1984
+10        12   1056   2208
+shorter than B ................... 52
+shorter than A ................... 452
+shortest among reception first by the west door, waste by the east door .. 992
+
+descent by swaps from A (best swap each time, walk only)
+  1: RUK/WSH  1200 m  crossings 5
+  2: RSK/WUH  992 m  crossings 4
+descent from every plan ends at .. 992:720
+plan B with H and W swapped ...... RUH/KSW 992 m, crossings 0

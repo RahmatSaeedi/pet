@@ -1,0 +1,27 @@
+Demand per cycle against capacity (whole trap given to one isotope)
+demand                    GBq/cyc   capacity  % trap  need nb  avail
+----------------------  ---------  ---------  ------  -------  -----
+Lu (Ch 5 basis)             354.5  8.232e+04   0.431      0.3     60
+Lu (Ch 25 week) (c)     2.525e+04  8.232e+04  30.674     18.4     60
+I-131 (Ch 5 basis)          155.7  1.433e+04   1.087      0.8     72
+I-131 (Ch 25 week) (c)       3367  1.433e+04  23.495     16.9     72
+Cu-64 (Ch 5 basis)          24.91  2.369e+05   0.011      0.0    156
+Cu-64 (Ch 25 week) (c)       5050  2.369e+05   2.132      3.3    156
+demand = annual delivered activity / (processing yield 0.80) / cycles per year
+% of trap = demand / capacity; capsule-batches = demand / yield per capsule
+Ch 5 basis = the modelled clinical demand (Ch 5 doses; I, Cu planning doses)
+(c) = illustrative Ch 25 scheduling input (A-487), NOT a demand;
+it is shown only as a sensitivity test of the capacity table
+
+Share of the trap in percent, and with the place factor of l_capacity.txt
+demand              trap mean  x ANL peak  x this model
+------------------  ---------  ----------  ------------
+Lu (Ch 5 basis)         0.431       0.346         0.328
+Lu (Ch 25 week)        30.674      24.619        23.345
+I-131 (Ch 5 basis)      1.087       0.867         0.820
+I-131 (Ch 25 week)     23.495      18.739        17.719
+Cu-64 (Ch 5 basis)      0.011       0.008         0.008
+Cu-64 (Ch 25 week)      2.132       1.687         1.593
+three demands together
+----------------------  -----  -----  -----
+sum                     1.528  1.221  1.155

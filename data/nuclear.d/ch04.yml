@@ -1,0 +1,67 @@
+# =====================================================================
+#  Chapter 4 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Tag (a): evaluated data, retrieved 2026-11-19.
+#  Research note: research/ch04-notes.md (section 1).
+# =====================================================================
+level_schemes:
+  Mo-99:
+    title: "Mo-99 beta-minus decay to Tc-99 levels: beta feedings and placed gamma transitions"
+    source: "ENSDF (E. Browne, J. K. Tuli, Nuclear Data Sheets 145, 25 (2017)) via IAEA LiveChart API decay_rads, rad_types bm and g; Extraction_date 2026-11-19"
+    url_beta: "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=99mo&rad_types=bm"
+    url_gamma: "https://www-nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=99mo&rad_types=g"
+    retrieved: "2026-11-19"
+    target_level_keV: 142.6836
+    # Comparison evaluation (not used in any result): the DDEP/LNHB evaluation
+    # of Mo-99 prints the TOTAL feeding. Both files opened and read 2026-12-11.
+    # The two files write the uncertainty differently; neither is chosen here.
+    ddep_comparison:
+      source: "DDEP/LNHB, Mo-99 (C. Morillon, M. M. Be, V. Chechev, A. Egorov): Table de Radionucleides (tables, 2012) and Comments on evaluation (2004)"
+      url_tables: "http://www.lnhb.fr/nuclides/Mo-99_tables.pdf"
+      url_comments: "http://www.lnhb.fr/nuclides/Mo-99_com.pdf"
+      retrieved: "2026-12-11"
+      feed_total: {value: 0.876, unc: 0.019, where: "tables file: p = 0,876(19)"}
+      feed_total_pct_comments: {value: 87.65, unc: 0.19, where: "comments file: 87,65(19) %"}
+      direct_beta_pct: {value: 82.1, unc: 1.5}
+      equilibrium_ratio: {value: 0.963, unc: 0.021}
+      alpha_total_40p6_keV: {value: 4.18, unc: 0.13, where: "comments file: M1+1.4(2)%E2, McDonald 1971"}
+    note: "I_pct per 100 Mo-99 decays as printed; alpha = total conversion coefficient (blank in the source -> 0). Transitions without start or end level (unplaced) and X-rays are left out; the 140.511 and 142.675 keV transitions and the 2.1726 keV E3 (Tc-99m decay itself) have no intensity in the Mo-99 dataset and are left out."
+    beta:
+      - {level_keV: 1198.88, I_pct: 0.0021, unc: 0.0004}
+      - {level_keV: 1172.22, I_pct: 0.0019, unc: 0.0004}
+      - {level_keV: 1141.862, I_pct: 0.111, unc: 0.003}
+      - {level_keV: 1129.123, I_pct: 0.012, unc: 0.001}
+      - {level_keV: 1004.075, I_pct: 0.146, unc: 0.005}
+      - {level_keV: 920.637, I_pct: 16.4, unc: 0.3}
+      - {level_keV: 671.500, I_pct: 0.057, unc: 0.003}
+      - {level_keV: 509.125, I_pct: 1.16, unc: 0.02}
+      - {level_keV: 142.6836, I_pct: 82.2, unc: 0.4}
+    gammas:
+      - {E_keV: 40.58323, I_pct: 1.03822, unc: 0.0334, from_keV: 181.0939, to_keV: 140.5110, alpha: 3.72}
+      - {E_keV: 158.782, I_pct: 0.017568, unc: 0.0007674, from_keV: 920.637, to_keV: 761.950, alpha: 0}
+      - {E_keV: 162.37, I_pct: 0.011956, unc: 0.0006298, from_keV: 671.500, to_keV: 509.125, alpha: 0}
+      - {E_keV: 181.068, I_pct: 6.0512, unc: 0.1166, from_keV: 181.0939, to_keV: 0, alpha: 0.1480}
+      - {E_keV: 242.29, I_pct: 0.002562, unc: 0.0004892, from_keV: 1004.075, to_keV: 761.950, alpha: 0.01049}
+      - {E_keV: 249.03, I_pct: 0.003904, unc: 0.0004907, from_keV: 920.637, to_keV: 671.500, alpha: 0}
+      - {E_keV: 366.421, I_pct: 1.20048, unc: 0.02414, from_keV: 509.125, to_keV: 142.6836, alpha: 0.00902}
+      - {E_keV: 380.13, I_pct: 0.010492, unc: 0.000865, from_keV: 1141.862, to_keV: 761.950, alpha: 0.0104}
+      - {E_keV: 391.7, I_pct: 0.003172, unc: 0.0006114, from_keV: 534.44, to_keV: 142.6836, alpha: 0}
+      - {E_keV: 410.27, I_pct: 0.001952, unc: 0.0003669, from_keV: 1172.22, to_keV: 761.950, alpha: 0.0073}
+      - {E_keV: 411.491, I_pct: 0.015006, unc: 0.000758, from_keV: 920.637, to_keV: 509.125, alpha: 0.00255}
+      - {E_keV: 457.6, I_pct: 0.008174, unc: 0.0006193, from_keV: 1129.123, to_keV: 671.500, alpha: 0.0059}
+      - {E_keV: 469.63, I_pct: 0.002684, unc: 0.0004893, from_keV: 1004.075, to_keV: 534.44, alpha: 0}
+      - {E_keV: 528.788, I_pct: 0.053192, unc: 0.001958, from_keV: 671.500, to_keV: 142.6836, alpha: 0.0040}
+      - {E_keV: 537.79, I_pct: 0.003294, unc: 0.0006115, from_keV: 1072.23, to_keV: 534.44, alpha: 0}
+      - {E_keV: 580.51, I_pct: 0.003172, unc: 0.0004898, from_keV: 761.950, to_keV: 181.0939, alpha: 0}
+      - {E_keV: 620.03, I_pct: 0.027938, unc: 0.001391, from_keV: 1129.123, to_keV: 509.125, alpha: 0}
+      - {E_keV: 621.771, I_pct: 0.0183, unc: 0.003668, from_keV: 761.950, to_keV: 140.5110, alpha: 0}
+      - {E_keV: 689.6, I_pct: 0.000427, unc: 0.0001831, from_keV: 1198.88, to_keV: 509.125, alpha: 0}
+      - {E_keV: 739.5, I_pct: 12.2, unc: 0.16, from_keV: 920.637, to_keV: 181.0939, alpha: 1.71e-3}
+      - {E_keV: 761.77, I_pct: 0.0004026, unc: 3.698e-05, from_keV: 761.950, to_keV: 0, alpha: 0}
+      - {E_keV: 777.921, I_pct: 4.3066, unc: 0.08313, from_keV: 920.637, to_keV: 142.6836, alpha: 5.85e-4}
+      - {E_keV: 822.972, I_pct: 0.1342, unc: 0.003009, from_keV: 1004.075, to_keV: 181.0939, alpha: 5.21e-4}
+      - {E_keV: 861.2, I_pct: 0.000732, unc: 0.0003661, from_keV: 1004.075, to_keV: 142.6836, alpha: 0}
+      - {E_keV: 960.754, I_pct: 0.09516, unc: 0.002741, from_keV: 1141.862, to_keV: 181.0939, alpha: 0}
+      - {E_keV: 986.44, I_pct: 0.001464, unc: 0.0004884, from_keV: 1129.123, to_keV: 142.6836, alpha: 0}
+      - {E_keV: 1001.343, I_pct: 0.00549, unc: 0.0004933, from_keV: 1141.862, to_keV: 140.5110, alpha: 0}
+      - {E_keV: 1017, I_pct: 0.00061, unc: 0.0002441, from_keV: 1198.88, to_keV: 181.0939, alpha: 0}
+      - {E_keV: 1056.2, I_pct: 0.0010858, unc: 8.658e-05, from_keV: 1198.88, to_keV: 142.6836, alpha: 0}

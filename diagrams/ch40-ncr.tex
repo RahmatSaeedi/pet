@@ -1,0 +1,9 @@
+% Chapter 40: one nonconformance, two separate decisions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkWarn, minimum width=34mm] (a) at (10.4,0) {$13$ ورق، نه $14$\\نوشته می‌شود}; \node[blkA, minimum width=44mm] (b) at (5,1.4) {همین نوار\\ورق دیگر، دلیل، یا کاربرد دیگر}; \node[blkD, minimum width=44mm] (c) at (5,-1.4) {علت\\نقشه قدیمی دست نصاب};
+  \node[blk, minimum width=34mm] (d) at (0,1.4) {یک نوار درست شد}; \node[blkC, minimum width=34mm] (e) at (0,-1.4) {پنج اتاق دیگر\\شمرده می‌شوند};
+  \draw[flow] (a.west)--(b.east); \draw[flow] (a.west)--(c.east); \draw[flow] (b)--(d); \draw[flow] (c)--(e);
+\end{tikzpicture}}
+\end{document}

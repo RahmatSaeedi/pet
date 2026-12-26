@@ -1,0 +1,10 @@
+% Chapter 62: lesson g-plan: chance of a clean sample from a bad lot, spread and clustered faults.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=64mm, xmin=0, xmax=90, ymin=0, ymax=1.05, xlabel={اندازه نمونه (قطعه)}, ylabel={احتمال ندیدن هیچ معیوب در نمونه}]
+    \addplot[s1] table[col sep=comma, x=n, y=c0] {data/ch62-cluster.csv}; \addplot[s2] table[col sep=comma, x=n, y=c5] {data/ch62-cluster.csv}; \addplot[s5] table[col sep=comma, x=n, y=c20] {data/ch62-cluster.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:32,0.65) {همبستگی $0.20$}; \node[note, text=cInk, anchor=south west] at (axis cs:46,0.31) {همبستگی $0.05$}; \node[note, text=cInk, anchor=south west] at (axis cs:46,0.09) {قطعه‌های مستقل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,58 @@
+building: roof peak / ground peak
+record of the chapter ............ 2.497
+mean of the records .............. 3.261
+smallest, largest ................ 2.058
+largest .......................... 4.755
+share of records below the chapter's .. 0.045
+
+              record of the chapter             mean of the records
+place f Hz  times   a g    I1    I2 | times   a g    I1   T>0   I1>1   I2>1
+ground 3.2  2.32  0.561 0.220 0.048 | 3.05  0.739 0.300 0.295 0.0000 0.0000
+ground 4.0  2.85  0.690 0.271 0.073 | 2.96  0.716 0.288 0.223 0.0000 0.0000
+ground 6.0  2.46  0.596 0.234 0.055 | 2.54  0.614 0.242 0.043 0.0000 0.0000
+ground10.0  1.67  0.406 0.159 0.025 | 2.11  0.510 0.200 0.000 0.0000 0.0000
+ground30.0  1.16  0.280 0.110 0.012 | 1.36  0.330 0.129 0.000 0.0000 0.0000
+roof   3.2  8.53  5.156 3.923 7.701 | 8.13  6.406 4.958 1.000 1.0000 1.0000
+roof   4.0  4.06  2.452 1.683 1.445 | 3.37  2.639 1.838 1.000 0.9975 0.9075
+roof   6.0  2.02  1.220 0.662 0.263 | 1.72  1.353 0.772 1.000 0.0850 0.0000
+roof  10.0  1.28  0.774 0.304 0.092 | 1.33  1.048 0.520 0.965 0.0000 0.0000
+roof  30.0  1.01  0.614 0.241 0.058 | 1.01  0.801 0.334 0.477 0.0000 0.0000
+
+4 Hz box, mean of the records: tension and shear of one anchor (kN)
+  ground  T   0.21   V   7.02
+  roof    T  24.06   V  25.89
+roof peak, mean of the records ... 0.790 g
+4 Hz box: its own factor on the roof over its own factor on the ground
+record of the chapter ............ 1.423
+mean of the records .............. 1.159
+share of records below one ....... 0.182
+share of records at or above the chapter's .. 0.072
+largest linear sum, one cause alone .. 0.617
+damping 0.05: factor on the ground .. 2.42
+damping 0.05: factor on the roof .. 2.97
+
+ground motion multiplied to the roof peak (no rhythm of the roof), 4 Hz box
+record of the chapter, a ......... 1.723 g
+linear sum ....................... 1.079
+squares .......................... 0.619
+records with linear sum above one .. 0.912
+records with squares above one ... 0.650
+
+one change on the roof box: share with linear sum > 1, squares > 1
+  damping 0.10       0.868  0.302
+  mass at 0.5 m      0.860  0.625
+
+roof by modes: share, peak (g), its time (s), value when the sum peaks (g)
+  mode 1:   1.290  0.64409   4.030   0.5512
+  mode 2:  -0.374  0.15246   6.670   0.0621
+  mode 3:   0.084  0.02841   6.665  -0.0087
+true peak ........................ 0.6046 g
+time of the true peak ............ 3.880 s
+sum of the three peaks ........... 0.8250 g
+  too high by .................... 36.4 percent
+root of the sum of squares ....... 0.6625 g
+  too high by .................... 9.6 percent
+4 Hz box fed by mode 1 alone ..... 2.257 g
+
+regular floor at mode 1, 4 Hz box from rest: peak ratio in 3 s, and after 25 s
+  smallest and largest start 4.08 4.39   steady 2.71   formula 2.71

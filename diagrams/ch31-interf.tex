@@ -1,0 +1,15 @@
+% Chapter 31: two reactions, one product: capture in manganese and (n,p) in iron.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \node[blkA] (mn) at (10.2,1.5) {منگنز ۵۵\\ عنصر مجهول};
+  \node[blkB] (fe) at (10.2,-1.5) {آهن ۵۶\\ ماده اصلی نمونه};
+  \node[blkC] (p) at (3.4,0) {منگنز ۵۶};
+  \node[blk] (g) at (0,0) {خط گامای\\ $847$ کیلوالکترون‌ولت};
+  \draw[flow, draw=c1] (mn.west) -- coordinate[pos=0.45] (m1) ([yshift=2.5mm]p.east);
+  \draw[flow, draw=c2] (fe.west) -- coordinate[pos=0.45] (m2) ([yshift=-2.5mm]p.east);
+  \draw[flow] (p) -- (g);
+  \node[note, anchor=south] at ([yshift=5mm]m1) {$(n,\gamma)$ با نوترون حرارتی و اپی‌ترمال};
+  \node[note, anchor=north] at ([yshift=-5mm]m2) {$(n,p)$ با نوترون سریع};
+\end{tikzpicture}}
+\end{document}

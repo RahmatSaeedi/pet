@@ -1,0 +1,78 @@
+## پیامدها برای پردیس همایون {#sec-ch15-u-homayoun}
+
+<!-- Ledger ids of this chapter (for the coordinator; never in reader text):
+     assumptions A-280 sheet slab (w0 60 cm, k_inf 1.30, M2 50 cm2, separations);
+     A-281 B-10 atom fraction 0.199 for the B4C hand calculation; A-282 absorber
+     burnout teaching flux 1e14 and 250 full-power days per year; A-283 added
+     trap absorption 0-0.05 /cm; A-284 three loading patterns (benchmark, reversed,
+     scatter); A-285 compact (20) and larger (30) teaching cores; A-286 design
+     loop teaching targets (trap flux x1.10, RxL 2.2, 30 days; NOT limits);
+     A-287 Monte Carlo of the benchmark core (research/ch15-montecarlo, 20
+     million histories per state; xenon density and fuel composition there).
+     A-288...A-299 unused. All in data/register.d/ch15.yml group ch15.
+     Unknowns: U-140 ANL's "about 68 %", "about 15 %" and "about 20 cm" are
+     printed approximations (TECDOC-643 G-1 pp. 25, 36), not tabulated values;
+     U-141 CLOSED 2026-12-11: 1.02127 (TECDOC-233) is the core with the trap
+     full of water, 1.02353 (TECDOC-643) the core with the aluminium block; two
+     cores, not two calculations of one; U-142 ANL five-group Ag-In-Cd and B-10 cross sections are for
+     the fresh HEU core (Tables 16-17); no LEU set published; U-143 budget items
+     from different states and models (interaction of items only checked for
+     xenon with the rods in, +5 %); U-144 local peaking of the 2-D model not
+     mesh-converged (12 cells per pitch: R x L 1.88, linear limit about 2.10); U-145 rod roles,
+     speeds and grouping of the benchmark rods not specified (out of scope
+     anyway); U-146 hafnium group cross sections not registered (only ANL
+     absorption shares and a values). U-147 the Monte Carlo bank worth is 11 to
+     13 % below ANL's three-dimensional value, cause unknown (the ratio three
+     rods / four rods agrees); U-148 absolute k of this core scatters by 3715
+     pcm among seven laboratories (TECDOC-233 Table 2-16). U-149 unused.
+     Decisions: none proposed (WE 15-2 and WE 15-8 are teaching records). -->
+
+پردیس رآکتور ندارد. ولی اگر روزی ساخت یک رآکتور یا خرید زمان تابش روی میز مدیر باشد، این فصل پنج پرسش خوب به او می‌دهد.
+
+| نتیجه | عدد در قلب رآکتور همایون | پرسشی که باید پرسید |
+|:-----|:----|:-----|
+| طول چرخه به $k$ محاسبه‌شده بستگی دارد | $33$ روز با محاسبه [ANL]{.ltr}؛ $29$ تا $133$ روز با هفت محاسبه | برنامه تابش بر پایه کدام محاسبه نوشته شده و کی با اندازه‌گیری جایگزین می‌شود؟ |
+| زنون بزرگ‌ترین عامل کاهش واکنش‌پذیری است | $3200$ از $5280$ [pcm]{.ltr} | بودجه از کدام حالت قلب شروع شده است؟ |
+| هدف هم یک سطر بودجه است | هدف پرجذب، $0.02\ \mathrm{cm^{-1}}$: $-1439$ [pcm]{.ltr}، معادل $30$ روز سوختن | با هدف در تله شار، چرخه چند روز است و شار چقدر؟ |
+| شار بیشتر با دمای بیشتر همراه است | یک مجموعه کم‌سوخته بالای تله شار: شار $1.4$ درصد بیشتر، نقطه داغ $19$ درجه گرم‌تر | الگوی بارگذاری پیشنهادی نقطه داغ را چند درجه گرم‌تر می‌کند؟ |
+| تفاوت دو قلب را بهتر از خود عددها می‌شناسیم | پراکندگی $\rho$ در هفت محاسبه $3715$ [pcm]{.ltr}؛ پراکندگی کاهش یک گام سوختگی بسیار کمتر | این عدد مقدار مطلق است یا تفاوت با یک قلب معلوم؟ |
+
+: پنج نتیجه و پنج پرسش {#tbl-ch15-findings}
+
+### عددهایی که فصل‌های بعد به کار می‌برند {#sec-ch15-u-handover}
+
+این عددها آموزشی‌اند و هیچ‌کدام مقدار طراحی نیست.
+
+| کمیت | مقدار | از کدام درس | به کدام فصل |
+|:-------------|:------|:------|:------|
+| واکنش‌پذیری اضافی قلب سرد و بی‌زنون | $5280\ \mathrm{pcm}$، $7.26$ دلار | @sec-ch15-b-budget | @sec-ch18، @sec-ch37 |
+| ارزش زنون تعادلی در بودجه | $-3197\ \mathrm{pcm}$ | @sec-ch15-b-consumers | @sec-ch18 |
+| طول چرخه گرم، بر پایه محاسبه [ANL]{.ltr} | $33.0$ روز؛ با هفت محاسبه $29$ تا $133$ | @sec-ch15-b-budget، @sec-ch15-i-limits | @sec-ch26، @sec-ch31 |
+| آهنگ کاهش با سوختن | $48.4\ \mathrm{pcm/d}$ | @sec-ch15-b-consumers | @sec-ch26 |
+| ارزش بانک و موقعیت بحرانی، محاسبه سه‌بعدی محک | $0.1374$ و $68.6$ درصد بیرون | @sec-ch15-d-curve | @sec-ch16، @sec-ch18 |
+| بیشترین ارزش دیفرانسیلی، از همان جدول | $366\ \mathrm{pcm/cm}$ | @sec-ch15-d-differential | @sec-ch37 |
+| واکنش‌پذیری خاموشی در مدل فصل، همه میله‌ها / یک میله بیرون | $-0.0898$ / $-0.0378$ | @sec-ch15-e-shutdown، @sec-ch15-e-hrr | @sec-ch36، @sec-ch37 |
+| بزرگ‌ترین $F_RF_L$: مدل ما / محاسبه محک / مشخصات | $1.88$ / $1.58$ / $1.4$ | @sec-ch15-f-map | @sec-ch21 |
+| حاصل‌ضرب مشخصات؛ شار گرمای میانگین و نقطه داغ | $2.52$؛ $24.0$ و $60.5\ \mathrm{W/cm^2}$ | @sec-ch15-f-definitions | @sec-ch19، @sec-ch21 |
+| اثر هدف پرجذب $0.02\ \mathrm{cm^{-1}}$ در تله شار | $-1439\ \mathrm{pcm}$ | @sec-ch15-g-targets | @sec-ch25، @sec-ch26 |
+
+: عددهای تحویلی فصل ۱۵ {#tbl-ch15-handover}
+
+سه قاعده برای به کار بردن آن‌ها:
+
+1. سطر خاموشی با $k=1.02353$ گزارش دوم محک شروع می‌شود، قلبی با بلوک آلومینیمی در تله شار. بودجه با $1.02127$ شروع می‌شود، قلبی با تله شار پر از آب؛ با آن، یک میله بیرون $-0.0399$ می‌شود. این دو قلب را در یک جدول کنار هم نگذارید. هر دو عدد نتیجه یک مدل کاغذی‌اند، نه حاشیه یک رآکتور.
+2. ضریب $F_RF_L$ مدل ما با شبکه‌بندی زیاد می‌شود. برای حساب گرمایی، عدد مشخصات یا محاسبه محک را بردارید؛ $1.58$ محک از قلبی با تله شار آلومینیمی است.
+3. ارزش زنون و سهم زنون دو عددند: $3197$ و $2131$ [pcm]{.ltr}.
+
+### پرسش‌های باز {#sec-ch15-u-open}
+
+| پرسش باز | چرا مهم است؟ | کجا جواب می‌گیرد؟ |
+|:-----|:----|:---|
+| چرا هفت محاسبه برای یک قلب $3715$ [pcm]{.ltr} پراکنده‌اند؟ | تقریباً همه عدم قطعیت طول چرخه از آن می‌آید | @sec-ch16-j-codes، @sec-ch17 |
+| «حدود $68$ درصد»، «حدود $15$ درصد» و «حدود $20$ سانتی‌متر» دقیقاً چقدرند؟ | متن محک آن‌ها را گرد شده داده است | @sec-ch16 |
+| سطح مقطع گروهی جاذب‌ها برای طیف همین قلب چیست؟ | داده منتشرشده برای قلبی تازه با غنای بالاست | @sec-ch16 |
+| چرا ارزش بانک در مونت‌کارلوی ما $11$ تا $13$ درصد کمتر از محاسبه محک است؟ | نسبت سه میله به چهار میله را دو روش تأیید می‌کنند، خود ارزش را نه | @sec-ch16 |
+| ضریب موضعی کنار تله شار پر از آب، با مدل ناهمگن؟ | مدل همگن ما همگرا نشده است | @sec-ch16، @sec-ch21 |
+| نقش و گروه‌بندی میله‌های محک؟ | در گزارش نیست و بیرون از دامنه کتاب است | بی‌پاسخ می‌ماند |
+
+: شش پرسش باز پس از فصل ۱۵ {#tbl-ch15-open}

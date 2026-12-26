@@ -1,0 +1,38 @@
+fuel 25000 kg x 44.0 MJ/kg x yield 0.1 / 4.184 MJ/kg TNT
+TNT equivalent W = 26291 kg; W^(1/3) = 29.735 kg^(1/3)
+
+scaling check: same Z, different charge => same pressure
+W [kg]  R [m]      Z  Ps [kPa]
+------  -----  -----  --------
+1000    100.0  7.937   13.7489
+8000    200.0  7.937   13.7489
+64000   400.0  7.937   13.7489
+
+overpressure against distance for this charge
+R [m]  Z [m/kg^1/3]  Ps [kPa]  in free air
+-----  ------------  --------  -----------
+50            1.335   530.827      311.589
+100           2.669   106.901       64.257
+200           5.339    25.995       17.670
+300           8.008    13.573        9.869
+400          10.677     9.169        6.893
+600          16.016     5.627        4.351
+800          21.354     4.092        3.199
+1000         26.693     3.226        2.535
+
+stand-off distance for given incident overpressure
+Ps [kPa]  R [m]       Z  R in free air
+--------  -----  ------  -------------
+5.0       666.3  17.786          528.9
+10.0      374.2   9.989          297.0
+20.0      233.3   6.227          185.2
+
+hazard curve: yearly frequency of an accident with more than p at the site
+p [kPa]  d [m]  road inside d [m]  freq [1/a]
+-------  -----  -----------------  ----------
+3         1072               1988    3.98e-06
+5          666               1066    2.13e-06
+7          497                592    1.18e-06
+9          406                138    2.75e-07
+
+four times the charge: distance for the same pressure x 1.5874

@@ -1,0 +1,22 @@
+% One in-core spectrum; which part of it each of the three sheets has counted.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=128mm, height=58mm, xmode=log, xmin=1e-3, xmax=1e3, ymin=0, ymax=2.3, ytick=\empty, ymajorgrids=false,
+      xtick={1e-3,1e-2,1e-1,1,10,100,1000}, axis x line*=bottom,
+      xlabel={انرژی نوترون ($\mathrm{eV}$)}, ylabel={شار در واحد لتارژی}]
+    \addplot[sInk] table[x=E, y=y, col sep=comma] {data/ch18-answer.csv};
+    \draw[sLimit] (axis cs:0.625,0) -- (axis cs:0.625,2.0);
+    \node[note, anchor=south] at (axis cs:0.625,2.0) {$0.625\ \mathrm{eV}$};
+    \draw[c2, line width=1.2pt] (axis cs:4.9,0) -- (axis cs:4.9,1.55);
+    \node[note, anchor=south west] at (axis cs:3.6,1.52) {تشدید طلا، $4.9\ \mathrm{eV}$};
+    \node[note] at (axis cs:100,0.85) {دنباله $1/E$};
+    \draw[c2, line width=5pt] (axis cs:1.2e-3,-0.95) -- (axis cs:1e3,-0.95);
+    \draw[c1, line width=5pt] (axis cs:1.2e-3,-1.5) -- (axis cs:0.3,-1.5);
+    \draw[c3, line width=5pt] (axis cs:1.2e-3,-2.05) -- (axis cs:0.625,-2.05);
+    \node[font=\footnotesize, anchor=west, align=right] at (axis cs:1.4e3,-0.95) {نگار: $1.21\times10^{14}$};
+    \node[font=\footnotesize, anchor=west, align=right] at (axis cs:0.36,-1.5) {بهرام، $n_\mathrm{th}v_0$: $3.11\times10^{13}$};
+    \node[font=\footnotesize, anchor=west, align=right] at (axis cs:0.8,-2.05) {محاسبه، $n\bar v$ تا $0.625\ \mathrm{eV}$: $4.47\times10^{13}$، تبدیل‌شده: $3.14\times10^{13}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,61 @@
+# مطالعه موردی مقایسه گزینه‌ها {#sec-ch71}
+
+<!--
+  Chapter 71 (v5, readability rewrite). Plan and log: outline/plans/ch71-rewrite.md. Companion: companion/ch71/.
+  Ids of this chapter (ledger only, never in reader text): A-1400...A-1406 used; U-700...U-705 used.
+-->
+
+{{< include /chapters/71/_71-a-goals.qmd >}}
+
+## نظریه {#sec-ch71-theory}
+
+{{< include /chapters/71/_71-b-map.qmd >}}
+
+{{< include /chapters/71/_71-c-options.qmd >}}
+
+{{< include /chapters/71/_71-c-dominance.qmd >}}
+
+{{< include /chapters/71/_71-e-linear.qmd >}}
+
+{{< include /chapters/71/_71-e-rule.qmd >}}
+
+{{< include /chapters/71/_71-e-diff.qmd >}}
+
+{{< include /chapters/71/_71-e-flip.qmd >}}
+
+{{< include /chapters/71/_71-e-dirichlet.qmd >}}
+
+{{< include /chapters/71/_71-g-status.qmd >}}
+
+{{< include /chapters/71/_71-d-supply.qmd >}}
+
+{{< include /chapters/71/_71-d-access.qmd >}}
+
+{{< include /chapters/71/_71-f-cost.qmd >}}
+
+{{< include /chapters/71/_71-f-alloc.qmd >}}
+
+{{< include /chapters/71/_71-h-report.qmd >}}
+
+{{< include /chapters/71/_71-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch71-examples}
+
+{{< include /chapters/71/_71-m-examples.qmd >}}
+
+{{< include /chapters/71/_71-u-homayoun.qmd >}}
+
+{{< include /chapters/71/_71-w-pitfalls.qmd >}}
+
+{{< include /chapters/71/_71-w2-summary.qmd >}}
+
+{{< include /chapters/71/_71-x-exercises.qmd >}}
+
+{{< include /chapters/71/_71-v1-data.qmd >}}
+
+{{< include /chapters/71/_71-v-tools.qmd >}}
+
+{{< include /chapters/71/_71-y-references.qmd >}}
+
+{{< include /chapters/71/_71-z-scope.qmd >}}
+

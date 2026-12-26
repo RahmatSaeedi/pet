@@ -1,0 +1,22 @@
+% Chapter 6: distribution of E'/E after one elastic collision with isotropic
+% CM scattering. Histograms: Monte Carlo, 200000 samples each (data
+% diagrams/data/ch06-energy-pdf.csv, companion/ch06/lesson_scatter.py).
+% Dotted lines: the uniform density 1/(1 - alpha) on [alpha, 1] with alpha
+% of H-1 (0) and carbon (0.7141, lesson_kinematics.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=1.0, ymin=0, ymax=4.2,
+      xlabel={نسبت انرژی پس از برخورد به پیش از آن، $E'/E$},
+      ylabel={چگالی احتمال},
+      xtick={0,0.2,0.4,0.6,0.8,1}, ytick={0,1,2,3,4}]
+    \addplot[s1, const plot mark mid] table[x=r, y=h, col sep=comma] {data/ch06-energy-pdf.csv};
+    \addplot[s2, const plot mark mid] table[x=r, y=c, col sep=comma] {data/ch06-energy-pdf.csv};
+    \addplot[sLimit, domain=0:1, samples=2] {1};
+    \addplot[sLimit, domain=0.7141:1, samples=2] {1/(1-0.7141)};
+    \legend{{هیدروژن ($A=1$)}, {کربن ($A=11.9$)}, {نظریه: $1/(1-\alpha)$}}
+    \node[note, anchor=south] at (axis cs:0.35,1.08) {هیدروژن: $\alpha=0$};
+    \node[note, anchor=east] at (axis cs:0.70,3.5) {کربن: $\alpha=0.714$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

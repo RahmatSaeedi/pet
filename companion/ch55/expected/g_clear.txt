@@ -1,0 +1,19 @@
+g-clear: a level from a scenario and a dose
+criterion ........................ 10 uSv in a year
+nuclide   Gamma  eff. hours  uSv/a per Bq/g  level Bq/g  GSR Part 3
+-------  ------  ----------  --------------  ----------  ----------
+F-18     0.1345       2.639           0.355        28.2          10
+Co-58    0.1289       97.99           12.63       0.792           1
+Co-57    0.0133       99.47           1.327        7.54           1
+Co-60    0.3056       99.93           30.54       0.327         0.1
+other scenario: level ............ 2.00 Bq/g
+one day of decay, F-18: factor ... 8892
+effective hours of 100 and 1000, F-18 .. 2.6 2.6
+effective hours of 100 and 1000, Co-58 .. 98.0 821.3
+effective hours of 100 and 1000, Co-60 .. 99.9 992.5
+mean life of Co-58 ............... 2454 h
+one tonne of this chapter's waste as a ball, no absorption
+  0.08 kg/L: 12.50 m3, radius 1.44 m; 1 m from the centre 1.19 of the point
+      value, 1 m from the surface 0.182; Co-60 level there 1.80 Bq/g
+  0.32 kg/L: 3.12 m3, radius 0.91 m; 1 m from the centre 1.28 of the point
+      value, 1 m from the surface 0.289; Co-60 level there 1.13 Bq/g

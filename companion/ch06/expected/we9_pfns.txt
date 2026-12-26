@@ -1,0 +1,24 @@
+ENDF/B-VIII.0 mean energy ........ 2.0002 MeV
+published mean (Brown 2018) ...... 2.00 MeV
+median energy .................... 1.6084 MeV
+most probable tabulated point .... 0.7221 MeV
+Maxwellian T with the same mean .. 1.3334 MeV
+Watt fit a ....................... 0.9772 MeV
+Watt fit b ....................... 2.2251 1/MeV
+Watt mean 3a/2 + a^2 b/4 ......... 1.9971 MeV
+
+E > MeV  ENDF/B-VIII.0  Maxwellian  Watt fit
+-------  -------------  ----------  --------
+0.1             0.9863      0.9852    0.9863
+0.5             0.8685      0.8614    0.8684
+1.0             0.6927      0.6823    0.6927
+2.0             0.3977      0.3917    0.3976
+5.0             0.0533      0.0576    0.0529
+10.0            0.0014      0.0018    0.0011
+
+Fission-spectrum-averaged cross sections (TENDL-2019 shapes, mb)
+reaction         avg mb  E10 MeV  frac > E10  avg/frac mb
+---------------  ------  -------  ----------  -----------
+Zn-64(n,p)Cu-64   38.15     2.42      0.3075        124.1
+Ni-58(n,p)Co-58   105.2     2.20      0.3517          299
+E10: sigma reaches 10 % of its peak (interpolated, as Chapter 3)

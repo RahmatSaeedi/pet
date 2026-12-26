@@ -1,0 +1,40 @@
+DS-V task 7: numbers of Part V that do not agree
+mu: first ........................ 17.269
+  second ......................... 18.614
+  kind definition, cure write, cause tested alone: yes
+gate: first ...................... 0.054787
+  second ......................... 0.049342
+  kind open, cure measure, cause tested alone: no
+near: first ...................... 0.62107
+  second ......................... 0.44502
+  kind basis, cure write, cause tested alone: yes
+quinn: first ..................... 0.067
+  second ......................... 0.045
+  kind open, cure measure, cause tested alone: no
+badge: first ..................... 15.75
+  second ......................... 19.15
+  kind definition, cure write, cause tested alone: no
+patients: first .................. 15.75
+  second ......................... 10.125
+  kind basis, cure write, cause tested alone: yes
+constraint: first ................ 3
+  second ......................... 1.8
+  kind definition, cure decide, cause tested alone: no
+lambda: first .................... 10.643
+  second ......................... 14
+  kind definition, cure write, cause tested alone: no
+yield: first ..................... 3.21e+10
+  second ......................... 1.55e+10
+  kind data, cure measure, cause tested alone: no
+same: first ...................... 0.64
+  second ......................... 0.6397
+  kind none, cure none, cause tested alone: no
+lead with only the coefficient exchanged (mm) .. 18.61
+rows of kind basis ............... 2
+rows of kind definition .......... 4
+rows of kind data ................ 1
+rows of kind model ............... 0
+rows of kind open ................ 2
+rows of kind none ................ 1
+rows of the data table ........... 29
+rows of the summary table ........ 12

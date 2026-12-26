@@ -1,0 +1,17 @@
+% Chapter 12: the two populations of point kinetics and the paths between
+% them: free neutrons n, precursors C_i, production n/Lambda split into
+% (1-beta) and beta, losses n/ell, decay lambda_i C_i.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=40mm, minimum height=17mm] (n) at (8.6,0) {\textbf{نوترون‌های آزاد}\\ $n$};
+  \node[blkC, minimum width=34mm, minimum height=14mm] (f) at (0,0) {\textbf{نوترون‌های تازه}\\ شکافت در سوخت};
+  \node[blkD, minimum width=40mm, minimum height=17mm] (c) at (4.3,-3.7) {\textbf{پیش‌سازها}\\ $C_1,\dots,C_6$};
+  \node[note, text=cInk] (l) at (8.6,2.45) {جذب و نشت};
+  \draw[flow] (n.north) -- node[note, right] {$n/\ell$} (l.south);
+  \draw[flow, c3] ([yshift=3mm]n.west) -- node[note, above] {تولید در شکافت: $n/\Lambda$} ([yshift=3mm]f.east);
+  \draw[flow, c1] ([yshift=-4mm]f.east) -- node[note, below] {همان لحظه: $(1-\beta)\,n/\Lambda$} ([yshift=-4mm]n.west);
+  \draw[flow, c4] (f.south) |- node[note, left, pos=0.25] {پیش‌ساز:\\ $\beta_i\,n/\Lambda$} (c.west);
+  \draw[flow, c4] (c.east) -| node[note, right, pos=0.75] {پس از واپاشی:\\ $\lambda_iC_i$} (n.south);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,7 @@
+Photon heating inside the capsules (Monte Carlo, midplane)
+target  in capsule     se  thin piece  ratio  wall W/g     se  with trap H
+------  ----------  -----  ----------  -----  --------  -----  -----------
+TeO2         3.484  0.038       6.574  0.530     2.324  0.062        3.631
+MoO3         3.355  0.047       5.033  0.667     2.541  0.080        3.533
+Lu2O3        8.207  0.478       9.946  0.825     2.489  0.129        8.482
+Cu           3.115  0.082       3.701  0.842     2.564  0.106        3.325

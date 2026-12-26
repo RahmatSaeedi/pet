@@ -1,0 +1,12 @@
+% Chapter 51: unavailability against the number of identical units. Data: data/ch51-*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, ymode=log, xmin=0.7, xmax=4.3, ymin=1e-9, ymax=0.1, xtick={1,2,3,4}, ytick={1e-8,1e-6,1e-4,1e-2}, xlabel={شمار دستگاه‌های یکسان}, ylabel={عدم دسترس‌پذیری سامانه}]
+    \addplot[s5, mark=*, mark options={solid}] coordinates {(1,1e-2) (2,1.081e-3) (3,1.0007e-3) (4,1.00001e-3)};
+    \addplot[s1, mark=*, mark options={solid}] coordinates {(1,1e-2) (2,1e-4) (3,1e-6) (4,1e-8)};
+    \node[note, text=cInk, anchor=south] at (axis cs:3.0,0.002) {با علت مشترک، $\beta=0.1$};
+    \node[note, text=cInk, anchor=east] at (axis cs:2.85,1e-06) {اگر واقعاً مستقل بودند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

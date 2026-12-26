@@ -1,0 +1,16 @@
+Slowing-down power of the half cell, resonance range
+material       N t (1/b)  sigma_p b      xi  xi Sp t
+-------------  ---------  ---------  ------  -------
+H                0.00814     20.436  1.0000  0.16640
+O                0.00407      3.794  0.1210  0.00187
+Al clad+extra    0.00409      1.410  0.0729  0.00042
+Al meat          0.00097      1.410  0.0729  0.00010
+U meat           0.00028     11.293  0.0085  0.00003
+sum xi Sigma_p t (half cell) ..... 0.16882
+Sigma_p t without U-238 (dilution) .. 0.18964
+N8 t of the meat ................. 2.2696e-04 1/b
+sigma_b per U-238 atom, homogenized .. 836 b
+I_eff resonances (< 1 keV) ....... 61.11 b
+I_eff 1/v tail above 0.625 eV .... 1.08 b
+exponent N8 t I / sum xi Sp t .... 0.08361
+p (homogenized cell) ............. 0.91979

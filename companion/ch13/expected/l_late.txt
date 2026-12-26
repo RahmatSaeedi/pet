@@ -1,0 +1,15 @@
+s0 E_m / P_max; 2 for every feedback proportional to the energy
+case            s0 1/s  E to peak MJ  P_max MW  s0 E/P
+--------------  ------  ------------  --------  ------
+two-node model    83.2          7.23       306    1.97
+ANL               84.0          5.56       283    1.65
+SPERT, s0 10 to 20 1/s ........... 1.82 to 2.07, mean 1.95, 2 tests
+SPERT, s0 50 to 220 1/s .......... 1.23 to 1.53, mean 1.39, 29 tests
+
+Test: extra feedback that starts at a chosen mean fuel temperature
+start, slope (both assumed) ...... 110 C, 0.04 $/K
+power at the peak, ANL ........... 287, 283 MW
+energy to the peak, ANL .......... 5.5, 5.56 MJ
+mean fuel temperature at the peak .. 113 C
+extra feedback at the peak ....... 0.11 $
+  the same as a void of the whole core .. 0.28 %

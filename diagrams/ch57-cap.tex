@@ -1,0 +1,17 @@
+% Chapter 57: weekly load by product against the usable hours of one and two cells
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\u{0.17}
+  \draw[fill=c2!45, draw=c2] (0,0) rectangle ({17.5*\u},1); \node[text=cInk] at ({8.75*\u},0.5) {فلوئور ۱۸: $17.5$};
+  \draw[fill=c1!40, draw=c1] ({17.5*\u},0) rectangle ({27*\u},1); \node[text=cInk] at ({22.25*\u},0.5) {ید: $9.5$};
+  \draw[fill=c3!40, draw=c3] ({27*\u},0) rectangle ({34.5*\u},1); \node[text=cInk] at ({30.75*\u},0.5) {$7.5$};
+  \draw[fill=c4!30, draw=c4] ({34.5*\u},0) rectangle ({40.5*\u},1); \node[text=cInk] at ({37.5*\u},0.5) {$6$};
+  \node[text=cInk, anchor=south] at ({30.75*\u},1.02) {لوتسیم}; \node[text=cInk, anchor=south] at ({37.5*\u},1.02) {مس};
+  \draw[fill=cFill, draw=cInkB] (0,-1.6) rectangle ({31.4*\u},-0.6); \node[text=cInk] at ({15.7*\u},-1.1) {یک سلول: $31.4$};
+  \draw[fill=cFill, draw=cInkB] ({31.4*\u},-1.6) rectangle ({62.8*\u},-0.6); \node[text=cInk] at ({47.1*\u},-1.1) {سلول دوم: $31.4$};
+  \node[text=cInk, anchor=west] at ({63.5*\u},0.5) {کار هفته}; \node[text=cInk, anchor=west] at ({63.5*\u},-1.1) {ساعت قابل استفاده};
+  \draw[densely dotted, cInk] ({40.5*\u},1.0) -- ({40.5*\u},-1.6);
+  \node[text=cInkB, anchor=north] at ({31.4*\u},-1.75) {همه عددها: سلول‌ساعت در هفته};
+\end{tikzpicture}}
+\end{document}

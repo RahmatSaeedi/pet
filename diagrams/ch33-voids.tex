@@ -1,0 +1,16 @@
+% Chapter 33: mean transmission of a concrete wall with straight channels, 1 MeV (data/ch33-voids.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=112, ymin=1e-7, ymax=1.5, ymode=log, clip=true, xlabel={ضخامت دیوار ($\mathrm{cm}$)}, ylabel={عبور میانگین باریکه باریک}]
+    \addplot[sInk] table[x=t, y=solid, col sep=comma] {data/ch33-voids.csv};
+    \addplot[s1] table[x=t, y=f4, col sep=comma] {data/ch33-voids.csv};
+    \addplot[s2] table[x=t, y=f3, col sep=comma] {data/ch33-voids.csv};
+    \addplot[s3] table[x=t, y=f2, col sep=comma] {data/ch33-voids.csv};
+    \node[note, anchor=south west] at (axis cs:78,0.0105) {$f=10^{-2}$};
+    \node[note, anchor=south west] at (axis cs:78,0.00105) {$f=10^{-3}$};
+    \node[note, anchor=south west] at (axis cs:78,0.000108) {$f=10^{-4}$};
+    \node[note, anchor=north east] at (axis cs:84,0.0000025) {دیوار یکپارچه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

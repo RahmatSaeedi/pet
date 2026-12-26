@@ -1,0 +1,7 @@
+outside air density at 5 C (1.2 x 293.15/278.15) .. 1.2647 kg/m3
+stack difference over the full 12 m height .. 7.6154 Pa
+same, relative to the neutral plane at mid-height (half) .. 3.8077 Pa
+wind pressure on the windward face 0.5 rho Cp u^2 .. 9.0000 Pa
+ratio wind / stack(full height) .. 1.182
+wind speed at which wind pressure equals the stack difference .. 4.599 m/s
+corridor-to-lab cascade step of lesson d-network .. 8.3225 Pa

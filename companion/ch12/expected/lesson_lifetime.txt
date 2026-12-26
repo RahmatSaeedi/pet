@@ -1,0 +1,15 @@
+Thermal-neutron lifetime in the fresh LEU cell, one Maxwellian spectrum
+v0 (2200 m/s convention) ......... 2.2e+05 cm/s
+v-bar, Maxwellian at 20 C ........ 2.481e+05 cm/s
+Sigma_a2 (Ch 8, same Maxwellian) .. 0.1776 1/cm
+absorption rate v Sa2 per neutron .. 44062 1/s
+l_th infinite cell 1/(v Sa2) ..... 22.70 us
+D2 (EIR) ......................... 0.3069 cm
+Sa2 + D2 B^2 ..................... 0.1800 1/cm
+thermal non-leakage (ANL B^2) .... 0.9866
+l_th with leakage ................ 22.39 us
+k-infinity of the cell (EIR) ..... 1.6357
+generation time of the cell l/k .. 13.9 us
+ANL generation time, LEU ......... 43.74 us
+ANL generation time, HEU ......... 55.96 us
+generation time, ANL core / fresh cell .. 3.15

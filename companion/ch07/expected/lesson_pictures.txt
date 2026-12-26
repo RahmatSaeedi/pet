@@ -1,0 +1,43 @@
+Where do 100 neutrons end? (modified one-group; split by the
+product form: first slowing down with L1^2, then L2^2)
+core  leave  fast  slow
+----  -----  ----  ----
+bare   40.9  39.7  2.01
+8 cm   28.0  27.0  1.39
+
+The thermal crowd in the core at one moment (10 MW)
+core volume ...................... 97.3 L
+mean thermal flux (ANL) .......... 4.4719e+13 1/(cm2 s)
+density phi/vbar ................. 1.801e+08 1/cm3
+thermal neutrons in the core ..... 1.753e+13
+their mass ....................... 2.94e-11 g
+neutrons born per second ......... 7.532e+17 1/s
+crowd / births per second ........ 2.33e-05 s
+1/(vbar Sa2), one thermal neutron .. 3.25e-05 s
+
+Random walk, free path 1, 20000 walkers, seed 7
+steps  rms r  sqrt(2N)
+-----  -----  --------
+25      7.04      7.07
+100    14.14     14.14
+400    28.08     28.28
+
+Three coarse cells: phi/(S/Sa) at 2.5, 7.5, 12.5 cm
+  0.9841  0.9350  0.6859
+
+k after generation 1 ............. 0.3438
+k after generation 2 ............. 0.6957
+k after generation 4 ............. 0.9286
+k after generation 8 ............. 0.9780
+k after generation 40 ............ 0.9802
+
+iterations, shift none ........... 436
+iterations, shift k1+0.2 ......... 83
+iterations, shift k1+0.02 ........ 17
+
+best H/(2R) ...................... 0.924
+
+Face between a water cell and a graphite cell of equal width
+series (harmonic) D .............. 0.2661 cm
+plain average D .................. 0.4753 cm
+plain / series ................... 1.79

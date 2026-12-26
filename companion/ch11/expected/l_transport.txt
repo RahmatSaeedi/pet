@@ -1,0 +1,40 @@
+Monte Carlo transport, benchmark core, FRESH fuel, rods out
+(a) worth of a small object, pcm +- one standard deviation
+object                             trap P1       water P4    graphite P3
+--------------------------  --------------  -------------  -------------
+empty, 10 cm3               +15.38 +- 0.33  -0.47 +- 0.02  -1.43 +- 0.09
+empty 8 cm3, Al wall 2 cm3  +13.99 +- 0.27  -0.41 +- 0.02  -1.52 +- 0.15
+solid Al, 10 cm3            +10.20 +- 0.23  -0.09 +- 0.02  -1.18 +- 0.06
+TeO2 20 g, 3.5 cm3           -8.59 +- 0.24  -0.49 +- 0.02  -2.33 +- 0.05
+the same + empty + Al wall   -0.66 +- 0.20  -0.73 +- 0.02  -3.12 +- 0.07
+Lu target in 3.5 cm3         -3.40 +- 0.18  -0.18 +- 0.03  -0.65 +- 0.13
+Lu target, P4 over P3 ............ 0.28 +- 0.07
+TeO2 cube at P1: fall of its own thermal flux .... 16 %
+TeO2 cube at P4: fall of its own thermal flux .... 15 %
+TeO2 cube at P3: fall of its own thermal flux .... 7 %
+all trap water at -10 % density .. 256 +- 9 pcm
+
+(b) site values; model = two groups, fresh fuel, same core
+quantity                            each run  transport  model
+-----------------------------  -------------  ---------  -----
+thermal flux P4 / P3           1.557 / 1.545      1.551  1.668
+thermal importance P4 / P3     0.217 / 0.217      0.217  0.263
+their product                  0.338 / 0.335      0.336  0.439
+thermal / fast importance, P1  0.739 / 0.742      0.741  0.848
+
+(c) k and trap centre over fuel, thermal flux
+quantity             transport   model  model - transport
+-----------  -----------------  ------  -----------------
+k             1.1808 +- 0.0002  1.2073            +0.0264
+centre/fuel  6.84 (6.83, 6.84)    6.10              -11 %
+
+(d) worths with fresh fuel in both, pcm
+object            site       transport  two groups  two groups / transport
+----------------  ----  --------------  ----------  ----------------------
+empty, 10 cm3       P1  +15.38 +- 0.33      +10.33            0.67 +- 0.01
+empty, 10 cm3       P4   -0.47 +- 0.02       -0.26            0.56 +- 0.02
+empty, 10 cm3       P3   -1.43 +- 0.09       -1.42            0.99 +- 0.06
+Lu target           P1   -3.40 +- 0.18       -3.61            1.06 +- 0.06
+Lu target           P4   -0.18 +- 0.03       -0.21            1.13 +- 0.16
+Lu target           P3   -0.65 +- 0.13       -0.48            0.74 +- 0.15
+trap water -10 %  trap       +256 +- 9        +174            0.68 +- 0.02

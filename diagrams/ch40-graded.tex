@@ -1,0 +1,10 @@
+% Chapter 40: depth of evidence for the store room and for the office.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkC, minimum width=48mm] (a) at (8.6,1.6) {انبار، $40$ متر، همه اتاق‌ها\\$0.075$ بدون دیوار}; \node[blkWarn, minimum width=48mm] (b) at (0.6,1.6) {دفتر، $2.5$ متر، یک اتاق\\$2.15$ بدون دیوار};
+  \node[blk, minimum width=48mm] (a1) at (8.6,-0.2) {یک کران}; \node[blk, minimum width=48mm, minimum height=16mm] (b1) at (0.6,-0.2) {منحنی عبور، تعداد ورق،\\ضخامت ورق، بازبین مستقل};
+  \node[blkD, minimum width=128mm] (c) at (4.6,-2.1) {در هر دو می‌ماند: ادعای روشن، منبع هدف، شرط تعداد بیمار، نام مسئول};
+  \draw[flow] (a)--(a1); \draw[flow] (b)--(b1); \draw[flow] (a1.south) -- (a1.south|-c.north); \draw[flow] (b1.south) -- (b1.south|-c.north);
+\end{tikzpicture}}
+\end{document}

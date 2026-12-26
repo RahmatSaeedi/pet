@@ -1,0 +1,14 @@
+e-tank: how many tanks
+hold 0.729 d, fill 7 d ........... 2 tanks
+hold 7 d, fill 7 d ............... 2 tanks
+hold 7.5 d, fill 7 d ............. 3 tanks
+hold 10 d, fill 7 d .............. 3 tanks
+hold 21 d, fill 7 d .............. 4 tanks
+planned stay after closing ....... 168 h
+largest hold needed .............. 17.50 h
+planned / needed ................. 9.6
+10 x the activity: hold .......... 23.6 h
+100 x the activity: hold ......... 29.7 h
+1000 x the activity: hold ........ 35.7 h
+half-lives in the planned stay ... 91.8
+half-life for which the largest hold is 7 d .. 0.732 d

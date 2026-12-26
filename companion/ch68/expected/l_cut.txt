@@ -1,0 +1,53 @@
+Lesson f-cut: kerma at the worker through a water column
+Gamma Co-60 (Ch 32 gammaK.Co-60) .. 0.30563 uGy m2/(MBq h)
+reference rate at the worker (A-1350) .. 10.0 uGy/h
+piece mass, grid steel ........... 100 kg
+mu water 1MeV no_coherent (Ch 33) .. 0.07066 1/cm
+  Monte Carlo B at 15 mfp, Ch 33 printed table .. 66.4
+  frozen value / Monte Carlo at 15 mfp .. 0.399
+  7-10 slope continued / Monte Carlo at 15 mfp .. 0.910
+  slope 10 to 15 mfp (printed Monte Carlo) .. 0.1838 per mfp
+B at 10 mfp 1MeV (G-P fit) ....... 26.49
+  tabulated 10 mfp (Monte Carlo, Ch 33) .. 26.48
+  slope d ln B/dX, 7 to 10 mfp ... 0.1648 per mfp
+  depth of 10 mfp ................ 1.42 m
+mu water 2MeV no_coherent (Ch 33) .. 0.04940 1/cm
+  Monte Carlo B at 15 mfp, Ch 33 printed table .. 21.7
+  frozen value / Monte Carlo at 15 mfp .. 0.616
+  7-10 slope continued / Monte Carlo at 15 mfp .. 1.262
+  slope 10 to 15 mfp (printed Monte Carlo) .. 0.0970 per mfp
+B at 10 mfp 2MeV (G-P fit) ....... 13.36
+  tabulated 10 mfp (Monte Carlo, Ch 33) .. 13.36
+  slope d ln B/dX, 7 to 10 mfp ... 0.1436 per mfp
+  depth of 10 mfp ................ 2.02 m
+
+piece activity at shutdown ....... 1.039e+08 MBq
+bare piece at 1 m, no water ...... 3.175e+07 uGy/h
+
+depth m  X 1MeV  K frozen 1  X 2MeV  K frozen 2
+-------  ------  ----------  ------  ----------
+0.5         3.5    2.49e+07     2.5    3.57e+07
+1.0         7.1    4.42e+05     4.9    1.40e+06
+1.5        10.6    9.32e+03     7.4    7.90e+04
+2.0        14.1    1.53e+02     9.9    5.34e+03
+3.0        21.2    5.81e-02    14.8    1.73e+01
+4.0        28.3    2.79e-05    19.8    6.95e-02
+K frozen: buildup held at its 10 mfp value beyond 10 mfp, so a lower
+bound on K; depths with 'lo' below are lower bounds on the depth
+
+T a  piece MBq  1MeV lo  1MeV est  1MeV e15  2MeV lo  2MeV est  2MeV e15
+---  ---------  -------  --------  --------  -------  --------  --------
+0    1.039e+08     2.34      2.50      2.52     3.10      3.25      3.20
+5    5.382e+07     2.26      2.40      2.42     2.98      3.12      3.07
+10   2.789e+07     2.18      2.31      2.32     2.86      2.98      2.94
+30   2.010e+06     1.85      1.92      1.93     2.40      2.46      2.44
+50   1.449e+05     1.53      1.55      1.55     1.94      1.94      1.94
+100  2.021e+02     0.69      0.69      0.69     0.79      0.79      0.79
+lo = frozen (lower bound); est = 7-10 slope; e15 = 10-15 slope; depths in m
+
+1MeV: estimate / lower bound at 0 a .. 1.0685
+1MeV: e15 / lower bound at 0 a ... 1.0780
+2MeV: estimate / lower bound at 0 a .. 1.0506
+2MeV: e15 / lower bound at 0 a ... 1.0326
+depth saved per halving of activity, 1 MeV, no buildup .. 0.098 m
+depth saved per halving of activity, 2 MeV, no buildup .. 0.140 m

@@ -1,0 +1,12 @@
+Lesson b-mechanics: 6061-T6 at 293 K and a restrained part
+Young's modulus E (NIST fit) ..... 70.36 GPa
+expansion coefficient alpha ...... 2.2642e-05 1/K
+thermal conductivity k ........... 154.3 W/(m K)
+Poisson's ratio .................. 0.33
+yield / ultimate strength ........ 241 / 290 MPa
+elastic strain at yield .......... 0.00343
+restrained bar, dT = 30 K ........ 47.8 MPa
+restrained plate (biaxial), dT = 30 K .. 71.3 MPa
+dT that reaches yield (biaxial) .. 101 K
+clad drop at mean flux (Ch 19) ... 0.484 K
+half of it as a biaxial stress ... 0.58 MPa

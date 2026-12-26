@@ -1,0 +1,16 @@
+pressure step across the boundary .. 10.0 Pa
+flow through the gap under a closed door .. 0.04899 m3/s
+gap velocity sqrt(2 dP / rho) .... 4.082 m/s
+buoyant exchange velocity at the open door .. 0.4480 m/s
+mean speed that just stops the exchange .. 0.253 m/s
+buoyant exchange flow Cd A sqrt(g H dT/T) / 3 (airlock lesson) .. 0.1792 m3/s
+exchange flow over the closed-door flow .. 3.658
+exchange flow over the cell extract .. 2.987
+flow that just stops the exchange, v A .. 0.507 m3/s
+ratio needed flow / closed-door flow .. 10.35
+cell extract flow of the network lesson .. 0.060 m3/s
+ratio needed flow / cell extract .. 8.45
+mean door velocity if only the cell extract passes .. 0.0300 m/s
+pressure that makes that speed (Cd = 1) .. 0.0385 Pa
+fan flow at the operating point (fan lesson) .. 0.8947 m3/s
+needed flow over the fan flow .... 0.5666

@@ -1,0 +1,12 @@
+% Chapter 61: transmission of lead, narrow beam and with scattered photons
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ymode=log, width=120mm, height=76mm, xmin=0, xmax=42, ymin=0.0005, ymax=1.3, xtick={0,10,20,30,40}, ytick={0.001,0.01,0.1,1}, yticklabels={$0.001$,$0.01$,$0.1$,$1$}, xlabel={ضخامت سرب (میلی‌متر)}, ylabel={کسری از آهنگ دز که می‌ماند}]
+    \addplot[s2, mark=none] table[x=x, y=narrow, col sep=comma] {data/ch61-shell.csv};
+    \addplot[s1, mark=*, mark size=1.6pt, mark options={solid}] table[x=x, y=scatter, col sep=comma] {data/ch61-shell.csv};
+    \node[text=cInk, anchor=west] at (axis cs:22,0.09) {با فوتون پراکنده}; \node[text=cInk, anchor=east] at (axis cs:25,0.004) {فقط فوتون بی‌برخورد};
+    \draw[dimline] (axis cs:25,0.01178) -- (axis cs:25,0.0242); \node[text=cInk, anchor=west] at (axis cs:28.5,0.028) {$2.05$ برابر}; \draw[cInkB, line width=0.4pt] (axis cs:28.4,0.027) -- (axis cs:25.2,0.0165);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

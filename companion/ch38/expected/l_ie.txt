@@ -1,0 +1,21 @@
+loss of off-site power, teaching frequency f = 0.2 per year (A-743)
+
+t a    mean N  P(N>=1)  P(N=0)  P(N=1)  P(N=2)
+-----  ------  -------  ------  ------  ------
+0.25    0.050   0.0488  0.9512  0.0476  0.0012
+1.00    0.200   0.1813  0.8187  0.1637  0.0164
+5.00    1.000   0.6321  0.3679  0.3679  0.1839
+30.00   6.000   0.9975  0.0025  0.0149  0.0446
+
+mean time to the first event 1/f .. 5.0 a
+median time to the first event ln2/f .. 3.47 a
+P(N>=1 in 1 a) vs the small-f approximation f t .. 0.1813
+f t .............................. 0.2000
+
+a hazard per hour is a frequency per year after multiplying by 8766 h
+lam = 3e-5 /h  ->  per year ...... 0.2630 /a
+
+frequency of a sequence = f(IE) times conditional probabilities
+f x q1 ........................... 2.600e-05 per year
+mean recurrence interval 1/(f q1) .. 3.846e+04 a
+units: (1/a) x (per demand) =  ... 2.600e-05 1/a

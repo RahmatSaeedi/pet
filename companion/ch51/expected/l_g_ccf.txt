@@ -1,0 +1,23 @@
+failure probability of one train on demand Q .. 1.000e-02
+beta factor ...................... 0.100
+independent part (1-beta) Q ...... 9.0000e-03
+common part beta Q ............... 1.0000e-03
+
+n identical trains in parallel, system fails only if ALL fail:
+  n=1: Q^n 1.000e-02 beta 1.000e-02 ratio      1.0 ccf 0.0000
+  n=2: Q^n 1.000e-04 beta 1.081e-03 ratio     10.8 ccf 0.9251
+  n=3: Q^n 1.000e-06 beta 1.001e-03 ratio   1000.7 ccf 0.9993
+  n=4: Q^n 1.000e-08 beta 1.000e-03 ratio 100000.7 ccf 1.0000
+ratio n=2 over n=3 (value of the third train) .. 1.08021
+floor beta Q ..................... 1.000e-03
+
+sensitivity to beta, n = 2:
+  beta  0.00: system 1.0000e-04  ratio to Q^2      1.00
+  beta  0.02: system 2.9604e-04  ratio to Q^2      2.96
+  beta  0.05: system 5.9025e-04  ratio to Q^2      5.90
+  beta  0.10: system 1.0810e-03  ratio to Q^2     10.81
+  beta  0.20: system 2.0640e-03  ratio to Q^2     20.64
+  beta  0.50: system 5.0250e-03  ratio to Q^2     50.25
+
+diverse pair (beta = 0.02): system .. 2.9604e-04
+gain of diversity over identical pair .. 3.652

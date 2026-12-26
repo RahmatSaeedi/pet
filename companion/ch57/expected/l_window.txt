@@ -1,0 +1,22 @@
+Window: glass thickness, mass and field of view (A-1125)
+nuclide  Pb mm  glass mm  one-E glass  glass/Pb
+-------  -----  --------  -----------  --------
+Lu-177    3.47       8.0          8.1      2.31
+I-131    28.20      56.1         61.2      1.99
+
+Lu-177 glass areal mass .......... 50 kg/m2
+Lu-177 lead areal mass, same transmission .. 39 kg/m2
+Lu-177 glass pane stack mass (0.6 x 0.4 m) .. 12.0 kg
+Lu-177 with frame share 0.25 ..... 15.9 kg
+Lu-177 one pane of 3 ............. 4.0 kg
+Lu-177 half angle, plain opening .. 30.56 deg
+Lu-177 half angle, tapered opening .. 30.66 deg
+Lu-177 half angle, no thickness (t=0) .. 30.96 deg
+I-131 glass areal mass ........... 349 kg/m2
+I-131 lead areal mass, same transmission .. 320 kg/m2
+I-131 glass pane stack mass (0.6 x 0.4 m) .. 83.8 kg
+I-131 with frame share 0.25 ...... 111.7 kg
+I-131 one pane of 3 .............. 27.9 kg
+I-131 half angle, plain opening .. 28.35 deg
+I-131 half angle, tapered opening .. 28.97 deg
+I-131 half angle, no thickness (t=0) .. 30.96 deg

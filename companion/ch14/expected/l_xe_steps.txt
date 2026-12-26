@@ -1,0 +1,15 @@
+Power steps from equilibrium (BOL flux at 100 %)
+step 100 % -> 50 %
+  rho_X before, new equilibrium .. -2131.1, -1764.2 pcm
+  extreme rho_X, at .............. -2726.1 pcm, 5.38 h
+  overshoot beyond new equilibrium .. -962.0 pcm
+step 50 % -> 100 %
+  rho_X before, new equilibrium .. -1764.2, -2131.1 pcm
+  extreme rho_X, at .............. -1434.5 pcm, 3.65 h
+  overshoot beyond new equilibrium .. 696.6 pcm
+
+Restart to full power at the peak (8.40 h)
+  rho_X at restart ............... -4064.1 pcm
+  least negative rho_X, at ....... -1598.7 pcm, 7.73 h
+  rho_X one hour after restart ... -3126.1 pcm
+  burnout time 1/(lambda_X + sigma phi) .. 2.74 h

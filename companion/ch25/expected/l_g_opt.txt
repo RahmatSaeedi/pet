@@ -1,0 +1,30 @@
+Lu-177 direct route in the trap: three criteria
+(1) maximum of A at EOB: t* ...... 12.482 d
+    activity at t* per atom ...... 2.7575e-07 Bq
+    activity at 7 d, share of max .. 0.8748
+(2) max of A/(T+tau), tau = 1 d: T* .. 2.995 d
+    A(T*) ........................ 1.4382e-07 Bq
+    A(T*)/A(t*) .................. 0.5215
+    rate A/(T+tau) at T* ......... 3.6000e-08 Bq/d
+    rate at t* ................... 2.0453e-08 Bq/d
+    rate at 7 d .................. 3.0154e-08 Bq/d
+    tangent check A'(T*)(T*+tau) / A(T*) .. 1.00000
+
+Optimal T* (d) for maximum A/(T+tau) versus the turnaround tau
+tau d  Lu-177  Cu-64   I-131  Mo-99
+-----  ------  -----  ------  -----
+0.0     0.000  0.000   0.000  0.000
+0.5     2.204  0.734   3.222  1.837
+1.0     2.995  0.975   4.470  2.518
+2.0     4.004  1.271   6.156  3.412
+3.0     4.698  1.469   7.392  4.051
+5.0     5.672  1.745   9.255  4.987
+7.0     6.362  1.941  10.690  5.689
+
+No burn-out, no target loss (closed form e^{lam T} = 1+lam(T+tau))
+product  tau 0.5 d  tau 1 d  tau 3 d
+-------  ---------  -------  -------
+Lu-177      2.9380   4.0691   6.7025
+Cu-64       0.7344   0.9752   1.4696
+I-131       3.2438   4.5006   7.4438
+Mo-99       1.8371   2.5178   4.0507

@@ -1,0 +1,15 @@
+Two cells of half a mean free path, mu = +-1/2, c = 1/2, S = 1
+path through a cell, in mean free paths .. 1.000
+exp(-path) ....................... 0.368
+sweep      q  psi face 1  psi face 2  mean 1  mean 2    phi
+-----  -----  ----------  ----------  ------  ------  -----
+1      1.000       0.316       0.432   0.184   0.384  0.568
+2      1.284       0.406       0.555   0.236   0.493  0.729
+3      1.364       0.431       0.590   0.251   0.524  0.775
+4      1.387       0.438       0.600   0.255   0.532  0.788
+flux for q = 1 ................... 0.5677
+limit of the iteration ........... 0.7926
+the chapter's S_N program, same slab .. 0.7926
+leakage, two faces ............... 0.6037
+absorption ....................... 0.3963
+sum, and source S times 2h ....... 1.0000

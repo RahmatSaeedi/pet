@@ -1,0 +1,120 @@
+A hundred faults, five checks drawing by drawing (A-1257)
+record of each reviewer .......... 0.550
+left if the records are multiplied .. 1.85
+left in this model ............... 6.83
+  of these between drawings ...... 5.90
+share of the rest found by a sixth .. 0.1675
+
+remedy                          left  removed
+------------------------------  ----  -------
+a sixth of the same kind        5.68     1.14
+all five better, 0.6 -> 0.7     6.12     0.70
+one check of the other kind     3.19     3.64
+one of the five replaced by it  4.70     2.13
+
+scatter (sd) of the number left in one exercise .. 1.82
+chance of 7 or more left if all faults were alike .. 0.0026
+training for both kinds of faults: left .. 3.50
+two reviewers with opposite talents: 0.9 and 0.1 on one half of the faults,
+0.1 and 0.9 on the other half
+  left of 100, product of what each leaves .. 9.0, 25.0
+one check of each kind: left, product .. 36.0, 38.2
+one exercise: other kind leaves fewer than a sixth, as many .. 0.876, 0.083
+chance spread without separate kinds: left after 1 ... 6 checks
+    45.0 24.5 14.9 9.8 6.9 5.0
+
+Where 'other kind better than a sixth of the same' turns, one input alone
+  its chance on faults between ... 0.178
+  share of blind faults it looks for .. 0.156
+  share of faults between drawings .. 0.017
+  first number of checks ......... 3.000
+
+One input alone, -50 to +50 per cent: where a statement fails
+other kind better than a sixth of the same:
+    p_in-50 n-50
+... removes at least twice as many:
+    p_in-50 p_in-25 other_btw-50 n-50
+other kind better than training:
+    p_in-50 n-50
+replacing one of five better than five alike:
+    p_in-50 n-50
+replacing one better than adding a sixth:
+    p_in-50 p_in-25 p_in-10 q-50
+    p_btw+50 other_btw-50 n-50 n-25
+    n-10
+most of what is left lies between drawings:
+    p_in-50 n-50
+left more than twice the product of records:
+    p_in-50 p_in-25 n-50
+sixth finds under half its record of the rest:
+    p_in-50 p_in-25 n-50
+training better than a sixth:
+    p_in-10 p_in+10 p_in+25 p_in+50
+    q-50 q-25 q-10 q+10
+    q+25 q+50 p_btw-50 p_btw-25
+    p_btw-10 p_btw+10 p_btw+25 p_btw+50
+    other_btw-50 other_btw-25 other_btw-10 other_btw+10
+    other_btw+25 other_btw+50 other_in-50 other_in-25
+    other_in-10 other_in+10 other_in+25 other_in+50
+    n-50 n-25 n-10 n+10
+    n+25 n+50
+other kind better than training for both kinds:
+    p_in-50 p_in-25 p_in-10 q-50
+    p_btw+50 other_btw-50 other_btw-25 other_btw-10
+    n-50 n+50
+
+All inputs at once, 20000 cases, same form
+statement                                        10 %   25 %   50 %
+----------------------------------------------  -----  -----  -----
+other kind better than a sixth of the same      1.000  0.987  0.837
+  ... removes at least twice as many            0.999  0.759  0.603
+other kind better than training                 1.000  0.986  0.805
+replacing one of five better than five alike    1.000  0.880  0.701
+replacing one better than adding a sixth        0.926  0.645  0.537
+most of what is left lies between drawings      1.000  0.966  0.765
+left more than twice the product of records     1.000  0.777  0.610
+sixth finds under half its record of the rest   1.000  0.814  0.634
+training better than a sixth                    0.000  0.086  0.253
+other kind better than training for both kinds  0.795  0.551  0.425
+
+All inputs at once, 20000 cases, chance differs, rho 0.1
+statement                                        10 %   25 %   50 %
+----------------------------------------------  -----  -----  -----
+other kind better than a sixth of the same      1.000  0.995  0.887
+  ... removes at least twice as many            0.994  0.737  0.604
+other kind better than training                 1.000  0.951  0.748
+replacing one of five better than five alike    1.000  0.923  0.757
+replacing one better than adding a sixth        0.874  0.620  0.537
+most of what is left lies between drawings      1.000  0.847  0.653
+left more than twice the product of records     1.000  0.934  0.748
+sixth finds under half its record of the rest   1.000  0.956  0.774
+training better than a sixth                    0.903  0.655  0.543
+other kind better than training for both kinds  0.521  0.470  0.416
+
+All inputs at once, 20000 cases, chance differs, rho 0.3
+statement                                        10 %   25 %   50 %
+----------------------------------------------  -----  -----  -----
+other kind better than a sixth of the same      1.000  1.000  0.973
+  ... removes at least twice as many            1.000  0.865  0.723
+other kind better than training                 0.999  0.828  0.657
+replacing one of five better than five alike    1.000  0.997  0.891
+replacing one better than adding a sixth        0.998  0.756  0.649
+most of what is left lies between drawings      0.340  0.426  0.449
+left more than twice the product of records     1.000  1.000  0.896
+sixth finds under half its record of the rest   1.000  1.000  1.000
+training better than a sixth                    1.000  1.000  1.000
+other kind better than training for both kinds  0.106  0.295  0.358
+
+All inputs at once, 20000 cases, part of the blind faults nobody looks for
+statement                                        10 %   25 %   50 %
+----------------------------------------------  -----  -----  -----
+other kind better than a sixth of the same      0.838  0.762  0.643
+  ... removes at least twice as many            0.436  0.386  0.358
+other kind better than training                 0.956  0.837  0.667
+replacing one of five better than five alike    0.641  0.556  0.499
+replacing one better than adding a sixth        0.284  0.303  0.316
+most of what is left lies between drawings      1.000  0.966  0.765
+left more than twice the product of records     1.000  0.777  0.610
+sixth finds under half its record of the rest   1.000  0.814  0.634
+training better than a sixth                    0.000  0.086  0.253
+other kind better than training for both kinds  0.101  0.111  0.129

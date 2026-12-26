@@ -1,0 +1,15 @@
+Window rule on two data bases, unrounded
+best: Ni 10.96->6.96  Zn 13.07->8.22  Y 13.75->9.16
+tendl: Ni 11.00->6.68  Zn 12.57->7.74  Y 13.81->8.83
+Ni from 10.9: keep 0.70 -> E_out 7.63, share 0.700, mg/cm2 107.8
+Ni from 10.9: keep 0.80 -> E_out 6.93, share 0.800, mg/cm2 127.3
+Ni from 10.9: keep 0.90 -> E_out 5.99, share 0.900, mg/cm2 151.4
+Ni from 10.9: keep 1.00 -> E_out 2.50, share 1.000, mg/cm2 217.5
+Zn from 13: keep 0.70 -> E_out 9.07, share 0.700, mg/cm2 155.8
+Zn from 13: keep 0.80 -> E_out 8.19, share 0.800, mg/cm2 185.0
+Zn from 13: keep 0.90 -> E_out 7.00, share 0.900, mg/cm2 221.2
+Zn from 13: keep 1.00 -> E_out 3.76, share 1.000, mg/cm2 298.1
+Y from 13.7: keep 0.70 -> E_out 9.95, share 0.700, mg/cm2 170.6
+Y from 13.7: keep 0.80 -> E_out 9.14, share 0.800, mg/cm2 202.2
+Y from 13.7: keep 0.90 -> E_out 7.99, share 0.900, mg/cm2 244.1
+Y from 13.7: keep 1.00 -> E_out 3.66, share 1.000, mg/cm2 363.5

@@ -1,0 +1,19 @@
+activity at release (MBq) ........ 133.0
+reference: occupancy 1, no body (uSv) .. 48.6
+teaching case: a quarter of the time, body counted (uSv) .. 7.5
+teaching / reference ............. 0.155
+reference / carer constraint 5 mSv .. 0.0097
+teaching / carer constraint ...... 0.00151
+reference / public 1 mSv per year .. 0.0486
+episodes to reach 1 mSv (reference) .. 20.6
+episodes to reach 1 mSv (teaching) .. 132.5
+
+reference case by distance and release time (uSv)
+release (min)  0.5 m   1 m   2 m
+-------------  -----  ----  ----
+60             250.4  62.6  15.6
+100            194.5  48.6  12.2
+180            117.3  29.3   7.3
+360             37.7   9.4   2.4
+
+tau ratio Lu-177 / F-18 (integral per unit Gamma A) .. 87.2

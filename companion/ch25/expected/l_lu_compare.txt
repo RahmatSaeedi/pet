@@ -1,0 +1,18 @@
+Lu-176 capture rate in the trap (Chapters 18 and 25)
+Chapter 25 R176 (ANL flux, f = 23, g) .. 5.94148e-07 1/s
+Chapter 17 omega (its mean flux) .. 5.70274e-07 1/s
+ratio Ch 17 / Ch 25 .............. 0.9598
+Chapter 17 flux factor on the ANL flux .. 0.9598
+
+Lu-177 at the end of 7 d, TBq per mg of Lu-176 at the start
+mg of Lu-176 in the 10 mg target .. 6.0335 mg
+step                                   TBq/mg  change %
+-------------------------------------  ------  --------
+Chapter 25 case (network)              0.8259     +0.00
+without Lu-175 ingrowth                0.8257     -0.03
+and every capture to the ground state  0.8284     +0.32
+and Chapter 17's flux (x 0.9598)       0.8027     -3.10
+Chapter 17 best value ............ 0.8027 TBq/mg
+last step / Chapter 17 ........... 1.000004
+Chapter 25 case / Chapter 17 ..... 1.0289
+change % = on the base of the line above

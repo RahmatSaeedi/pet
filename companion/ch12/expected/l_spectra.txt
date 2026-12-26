@@ -1,0 +1,15 @@
+U-235 delayed-neutron spectra, ENDF/B-VIII.0 (MF5/MT455)
+group     a_i     norm  mean keV  frac > 1 MeV
+-----  ------  -------  --------  ------------
+1      0.0350  1.00000     405.3        0.0678
+2      0.1807  1.00000     471.5        0.0855
+3      0.1725  1.00000     442.6        0.0527
+4      0.3868  1.00000     557.4        0.1463
+5      0.1586  1.00000     518.2        0.1255
+6      0.0664  1.00000     540.2        0.1381
+
+delayed, abundance-weighted mean .. 509.4 keV
+delayed, fraction above 1 MeV .... 0.1126
+prompt (Ch 6 PFNS) mean .......... 1999.8 keV
+prompt, fraction above 1 MeV ..... 0.6914
+ratio prompt / delayed mean ...... 3.93

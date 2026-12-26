@@ -1,0 +1,24 @@
+meat volume per standard element .. 443.39 cm3
+uranium density in the meat ...... 4.3979 g/cm3
+meat density (72 wt% U) .......... 6.1082 g/cm3
+aluminium density in the meat .... 1.7103 g/cm3
+N U-235 in the meat .............. 2.2536e+21 1/cm3
+N U-238 in the meat .............. 8.9005e+21 1/cm3
+N Al-27 in the meat .............. 3.8173e+22 1/cm3
+
+region         Sig_a   Sig_f  nuSig_f    Sig_s  lam_t cm
+-----------  -------  ------  -------  -------  --------
+meat           1.579   1.322    3.213   0.1664     0.573
+Al clad      0.01392       0        0  0.08494     10.12
+H2O 38 C     0.02209       0        0    1.486    0.6632
+cell (vol.)   0.2472  0.1927   0.4681   0.9893    0.8087
+1/cm, 2200 m/s values (absorption: U sigma_f + sigma_g, ENDF8)
+
+cell volume fraction meat ........ 0.1457
+cell volume fraction clad ........ 0.2171
+cell volume fraction water ....... 0.6371
+thermal utilization (no flux dip) .. 0.9308
+water / meat volume ratio ........ 4.373
+meat nu Sig_f / Sig_a ............ 2.0347
+dilution sigma_d per U-238, meat .. 9.6 b
+dilution sigma_d per U-238, cell .. 753.8 b

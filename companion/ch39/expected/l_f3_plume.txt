@@ -1,0 +1,13 @@
+Flux through the plane x = 300 m, class D, H = 30 m, u = 5 m/s
+sigma_y .......................... 23.648 m
+sigma_z .......................... 14.948 m
+nodes/axis    u * integral    minus 1
+----------  --------------  ---------
+8           0.960798495580  -3.92e-02
+16          0.999995073614  -4.93e-06
+32          0.999999998027  -1.97e-09
+64          0.999999998027  -1.97e-09
+exact value is 1: the formula carries unit mass per unit time
+ground centreline chi/Q .......... 2.40369e-05 s/m3
+same without the image term (no ground) .. 1.20184e-05 s/m3
+ground doubling: image / direct .. 2.0

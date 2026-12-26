@@ -1,0 +1,11 @@
+D cm  volume L      P 1/s  bound 1/s  A(1 h) Bq  uGy/h @1m sat
+----  --------  ---------  ---------  ---------  -------------
+6.0      16.96  5.948e+08  2.385e+11  1.878e+08          92.63
+3.0       4.24  7.445e+07  5.963e+10  2.351e+07          11.59
+1.5       1.06  9.312e+06  1.491e+10  2.940e+06           1.45
+P = disc-source model: no wall return, axis flux over the section;
+bound = inlet flux over the whole volume (upper bound, 400x or more)
+
+D = 6: P / (n sigma pi a^3 phi / 2) .. 0.99750
+D = 3: P / (n sigma pi a^3 phi / 2) .. 0.99875
+D = 1.5: P / (n sigma pi a^3 phi / 2) .. 0.99938

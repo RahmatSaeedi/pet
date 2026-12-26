@@ -1,0 +1,16 @@
+% Chapter 32: fission spectrum and the 16O(n,p) cross section (data/ch32-tail.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=66mm, width=118mm, ymode=log, xmin=0, xmax=16, ymin=1e-6, ymax=1, axis y line*=left, xlabel={انرژی نوترون ($\mathrm{MeV}$)}, ylabel={طیف نوترون شکافت ($\mathrm{MeV^{-1}}$)}]
+    \addplot[s1] table[x=E, y=chi, col sep=comma, skip coords between index={0}{1}] {data/ch32-tail.csv};
+    \node[note, anchor=south west] at (axis cs:4.2,0.06) {طیف شکافت};
+    \draw[cInkB, line width=0.6pt, dash pattern=on 4pt off 2pt] (axis cs:10.24,1e-6) -- (axis cs:10.24,0.3);
+    \node[note, anchor=south] at (axis cs:10.24,0.32) {آستانه $10.24$};
+  \end{axis}
+  \begin{axis}[bookplot, height=66mm, width=118mm, xmin=0, xmax=16, ymin=0, ymax=120, ytick={0,40,80,120}, axis y line*=right, axis x line=none, ymajorgrids=false, ylabel={سطح مقطع ($\mathrm{mb}$)}]
+    \addplot[s2] table[x=E, y=mb, col sep=comma] {data/ch32-tail.csv};
+    \node[note, anchor=south east] at (axis cs:15.9,52) {$^{16}\mathrm{O}(n,p)$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

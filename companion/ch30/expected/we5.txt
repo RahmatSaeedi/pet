@@ -1,0 +1,6 @@
+time for the share A_i/(A_i+A_p) to reach 1e-03
+pair               unit       x0  t free  t regrown     late
+-----------------  ----  -------  ------  ---------  -------
+Mo-99 in Tc-99m       h  1.0e-04  21.966     21.974  +0.0004
+Ge-68 in Ga-68        h  2.0e-04   2.622      2.624  +0.0005
+Lu-177m in Lu-177     d  2.0e-04  16.104     16.106  +0.0001

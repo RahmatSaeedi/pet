@@ -1,0 +1,9 @@
+150 changes a year, 12% touch both groups; the board finds 0.7 of what reaches
+  it unmarked
+form     a     f  marked  right marks  missed a year
+----  ----  ----  ------  -----------  -------------
+A     0.20  0.01     4.9         0.73           4.32
+B     0.60  0.05    17.4         0.62           2.16
+C     0.90  0.40    69.0         0.23           0.54
+form C, board takes 30 of 69.0 without choosing: 9.16 of 16.2 relevant files
+  unhandled, with the unmarked 9.70 a year

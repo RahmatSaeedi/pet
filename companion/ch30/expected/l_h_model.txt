@@ -1,0 +1,27 @@
+Dose-calibrator model: A = R_net C_ref C_set C_geo C_lin e^(lam dt)
+input   type       class  c*u (rel) %
+------  ----  ----------  -----------
+repeat     A      random       0.1342
+bkg        B      random       0.1000
+ref        B  systematic       1.0000
+set        B  systematic       1.2000
+geo        B  systematic       0.6000
+lin        B  systematic       0.4000
+time       B  systematic       0.1579
+
+u(repeat) = 0.30 % / sqrt(5) ..... 0.1342 %
+u(dt) = 15 s -> lam u(dt), F-18 .. 0.1579 %
+u(dt) = 15 s -> lam u(dt), Lu-177 .. 0.00181 %
+
+HPGe model: A = N/(eps I t) C_sum C_dec e^(lam dt)
+live time ........................ 1800 s
+geometry ......................... 1.00 %
+summing .......................... 0.50 %
+dead time ........................ 0.20 %
+u(I)/I, Lu-177 208.37 keV ........ 0.384 %
+u(dt) = 20 s -> lam u(dt), Lu-177 .. 0.00241 %
+
+Chain: reference -> setting -> sample (relative, independent)
+u(reference source) .............. 1.00 %
+u(setting transfer) .............. 1.20 %
+sample inherits sqrt(ref^2+set^2) .. 1.562 %

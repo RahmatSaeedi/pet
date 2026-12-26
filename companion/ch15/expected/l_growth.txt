@@ -1,0 +1,13 @@
+Who takes the reserve: pcm, day by day at constant full power
+reserve, cold and xenon-free ..... 5280 pcm
+heating, power, targets .......... 486 pcm
+day   heat+power+targets  xenon  burnup  held by blades
+----  ------------------  -----  ------  --------------
+0.0                  486      0       0            4793
+0.5                  486   1991      24            2778
+1.0                  486   2852      48            1893
+2.0                  486   3169      97            1527
+3.0                  486   3195     145            1454
+10.0                 486   3197     484            1113
+20.0                 486   3197     967             629
+33.0                 486   3197    1596               0

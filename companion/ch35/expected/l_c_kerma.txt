@@ -1,0 +1,21 @@
+F-18 air-kerma-rate constant, built step by step
+photons per decay (2 x 0.9673) ... 1.9346
+photon energy (MeV) .............. 0.51100
+photon energy (J) ................ 8.1871e-14
+mu_en/rho of air at 511 keV (cm2/g) .. 0.02964
+mu_en/rho of air at 500 keV (cm2/g) .. 0.02966
+mu_en/rho of air at 600 keV (cm2/g) .. 0.02953
+photons /(Bq s m2) at 1 m ........ 1.5395e-01
+kerma rate per Bq at 1 m (Gy/s) .. 3.7364e-17
+Gamma (uGy m2 /(MBq h)) .......... 0.1345
+
+point-source air kerma rate for 250 MBq (uGy/h), no body
+r (m)  rate (uGy/h)
+-----  ------------
+0.3           373.6
+0.5           134.5
+1.0            33.6
+2.0             8.4
+3.0             3.7
+
+ratio rate(0.5 m)/rate(1 m) ...... 4.000

@@ -1,0 +1,6 @@
+Benchmark trap, equivalent cylinder: thermal (or one-group) flux
+at the trap centre and over the trap, relative to the fuel average
+model                      k  centre/fuel  trap avg/fuel
+-------------------  -------  -----------  -------------
+two-group            1.18055        6.756          4.891
+one-group (thermal)  1.58732        0.657          0.852

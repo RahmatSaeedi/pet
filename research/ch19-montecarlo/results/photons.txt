@@ -1,0 +1,10 @@
+prompt mean E 1.16 share water,Al,U,outside [0.14  0.236 0.357 0.267] 0.999
+delayed mean E 1.0 share water,Al,U,outside [0.138 0.231 0.383 0.248] 0.999
+capU mean E 1.28 share water,Al,U,outside [0.143 0.235 0.337 0.285] 0.999
+capH mean E 2.22 share water,Al,U,outside [0.157 0.258 0.256 0.328] 0.999
+capAl mean E 2.87 share water,Al,U,outside [0.129 0.241 0.277 0.353] 1.0
+MeV water,Al,U(meat),outside [2.31 3.89 5.98 4.41] 16.58670280863459
+Al in plates 0.6 beta to water 0.05 plates MeV 183.61  /194.08 0.946 /199.08 0.922 /201.3 0.912
+Al in plates 0.6 beta to water 0.15 plates MeV 182.96  /194.08 0.943 /199.08 0.919 /201.3 0.909
+Al in plates 0.75 beta to water 0.05 plates MeV 184.2  /194.08 0.949 /199.08 0.925 /201.3 0.915
+Al in plates 0.75 beta to water 0.15 plates MeV 183.55  /194.08 0.946 /199.08 0.922 /201.3 0.912

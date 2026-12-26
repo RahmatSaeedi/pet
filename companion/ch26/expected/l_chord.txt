@@ -1,0 +1,27 @@
+Pure absorber: G = P_c / x for three shapes, x = Sigma_a l
+x         slab  cylinder   sphere  1/(1+x)
+-----  -------  --------  -------  -------
+0.01   0.98444   0.99342  0.99440  0.99010
+0.10   0.90162   0.93879  0.94593  0.90909
+0.30   0.78483   0.83678  0.84974  0.76923
+1.00   0.55679   0.59595  0.60696  0.50000
+3.00   0.29551   0.30157  0.30242  0.25000
+10.00  0.09982   0.09923  0.09911  0.09091
+30.00  0.03333   0.03331  0.03330  0.03226
+1/(1+x): rational (Wigner) approximation G = 1/(1 + x)
+
+Error of the rational form 1/(1+x), % of the EXACT G
+shape   worst  at x    x=1  x=1.9    x=3  x=10  highest
+------  -----  ----  -----  -----  -----  ----  -------
+slab    -15.4  2.99  -10.2  -14.4  -15.4  -8.9     +1.1
+cyl     -18.1  1.88  -16.1  -18.1  -17.1  -8.4     +0.0
+sphere  -19.0  1.68  -17.6  -19.0  -17.3  -8.3     +0.0
+slab: below this x the form is too HIGH .. 0.169
+largest spread between shapes (base: slab) .. 9.6 % at x = 0.67
+
+Cobalt wire R = 0.5 mm, hand check
+Sigma_a .......................... 3.3814 1/cm
+l = 2R ........................... 0.100 cm
+x = Sigma_a l .................... 0.3381
+rational 1/(1+x) ................. 0.7473
+exact cylinder, pure absorber .... 0.8196

@@ -1,0 +1,115 @@
+{
+ "values": {
+  "wall_residual": 4.440892098500626e-16,
+  "kerma_1m": -0.00015011904840067647,
+  "mu_pb_511": -0.0021381916634322096,
+  "decay": 2.612716798466863e-07,
+  "decay_cf": 546.6830549305255,
+  "disc": 0.10767587534738232,
+  "disc_x": 0.2228169203286535,
+  "glass_one_energy": 0.09003900753197658,
+  "erlang": 0.0169056866559123,
+  "erlang_mean": 1.7740735300636348,
+  "erlang_cf": 1.7445802037922158,
+  "erlang_se_rel": 0.011449840232509343,
+  "erlang_n": 400000,
+  "mc_pair": -0.011734124651941236,
+  "B_hole": 1.800584575276342,
+  "B_wall": 1.7794562914236869,
+  "mm1": -2.220446049250313e-16
+ },
+ "units": {
+  "wall_residual": "relative",
+  "kerma_1m": "relative",
+  "mu_pb_511": "relative",
+  "decay": "s",
+  "disc": "relative",
+  "glass_one_energy": "relative",
+  "erlang": "relative",
+  "mm1": "relative",
+  "mc_pair": "relative"
+ },
+ "rows": [
+  [
+   "wall_residual",
+   "transmission at the solved thickness",
+   "bisection for x",
+   "transmission(x) minus the target",
+   "nothing: the second route evaluates the first route's answer",
+   "re-run",
+   4.440892098500626e-16
+  ],
+  [
+   "kerma_1m",
+   "Lu-177 kerma at 1 m",
+   "A gammaK / d^2 with gammaK from the hand-over",
+   "Chapter 32's printed dedicated-cell peak (Gy/h)",
+   "same product of A and gammaK read from the table: Chapter 32 prints it, this chapter recomputes it",
+   "consistency",
+   -0.00015011904840067647
+  ],
+  [
+   "mu_pb_511",
+   "mu of lead at 511 keV, both TOTAL",
+   "Chapter 33: element sum of XCOM partials on a 400-point grid",
+   "Chapter 34: tabulated mass coefficient times density, log-log",
+   "different file, interpolation and grid; both files are NIST compilations on nearly the same cross sections",
+   "not independent",
+   -0.0021381916634322096
+  ],
+  [
+   "decay",
+   "time for 100 Pa to fall to 50 Pa",
+   "closed form of d dp/dt = -kappa dp^n",
+   "Runge-Kutta 4, step 0.05 s",
+   "numerical integration in place of the closed solution",
+   "same model, exact vs numerical",
+   2.612716798466863e-07
+  ],
+  [
+   "disc",
+   "kerma of the wiped surface at 1 m",
+   "uniform disc on axis: ln(1+x)/x",
+   "point stand-in: first term, 1",
+   "the point route drops the terms -x/2 + x^2/3 - ...",
+   "same model, exact vs expanded",
+   0.10767587534738232
+  ],
+  [
+   "glass_one_energy",
+   "glass thickness for the I-131 wall",
+   "every kept line, glass mu from Chapter 33",
+   "lead thickness times mu_Pb/mu_glass at the strongest line",
+   "the second route drops all lines but one",
+   "same model, exact vs truncated",
+   0.09003900753197658
+  ],
+  [
+   "erlang",
+   "mean wait of two cells",
+   "Erlang C closed form",
+   "event simulation, exponential service",
+   "random sampling of the same queue in place of the formula",
+   "same model, exact vs numerical",
+   0.0169056866559123
+  ],
+  [
+   "mc_pair",
+   "buildup of all I-131 lines behind the wall of the puzzle",
+   "hole_mc.py, person at a slant",
+   "wall_mc.py, same lead path, perpendicular",
+   "another program and another geometry; same cross sections",
+   "same model, exact vs numerical",
+   -0.011734124651941236
+  ],
+  [
+   "mm1",
+   "Erlang C at one cell",
+   "erlang_c(1, a)",
+   "the M/M/1 result P(wait) = rho",
+   "none: the c-server code contains the single server as a case",
+   "consistency",
+   -2.220446049250313e-16
+  ]
+ ]
+}

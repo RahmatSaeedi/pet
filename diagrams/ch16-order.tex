@@ -1,0 +1,15 @@
+% Chapter 16, lesson j-verification: error against mesh for the manufactured
+% solution, correct program (slope 2) and the same program with a planted
+% fault (l_mms.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=108mm, height=66mm, xmode=log, ymode=log, xmin=0.05, xmax=1.3, ymin=1e-6, ymax=2,
+      xlabel={پهنای خانه $h$ ($\mathrm{cm}$)}, ylabel={بزرگ‌ترین خطا}, xtick={0.0625,0.125,0.25,0.5,1}, xticklabels={$0.0625$,$0.125$,$0.25$,$0.5$,$1$}, minor tick style={draw=none}]
+    \addplot[s1, mark=*, mark size=1.7pt] coordinates {(1,1.074e-3) (0.5,2.695e-4) (0.25,6.759e-5) (0.125,1.690e-5) (0.0625,4.225e-6)};
+    \addplot[s5, mark=square*, mark size=1.6pt] coordinates {(1,0.2660) (0.5,0.2902) (0.25,0.3026) (0.125,0.3088) (0.0625,0.3120)};
+    \node[note, anchor=north west, text=cInk] at (axis cs:0.27,5e-5) {برنامه درست: شیب $2$};
+    \node[note, anchor=north, text=cInk] at (axis cs:0.25,0.18) {برنامه معیوب: خطا کم نمی‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

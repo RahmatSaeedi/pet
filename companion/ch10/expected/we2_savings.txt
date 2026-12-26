@@ -1,0 +1,21 @@
+Reflector savings (cm), slab of WE 10-1; T = reflector thickness
+reflector  T cm  two-group  1g thermal  1g migration
+---------  ----  ---------  ----------  ------------
+water       5.0      6.113       4.774         6.272
+water      10.0      8.529       5.062         7.573
+water      15.0      8.909       5.073         7.785
+water      20.0      8.956       5.073         7.820
+water      24.3      8.962       5.073         7.825
+water      30.0      8.962       5.073         7.827
+water      40.0      8.962       5.073         7.827
+water       inf      8.962       5.073         7.827
+graphite    5.0      4.352       1.687         1.697
+graphite   10.0      7.229       3.138         3.204
+graphite   15.0      8.936       4.249         4.421
+graphite   20.0      9.961       5.036         5.345
+graphite   24.3     10.524       5.508         5.939
+graphite   30.0     11.002       5.925         6.505
+graphite   40.0     11.436       6.309         7.094
+graphite    inf     11.765       6.586         7.679
+
+graphite overtakes water at T .... 14.89 cm

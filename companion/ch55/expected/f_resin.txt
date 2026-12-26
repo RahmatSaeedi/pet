@@ -1,0 +1,18 @@
+f-resin: one bed, two loads
+equivalents used of the bed ...... 25.2 eq
+load, low assumption ............. 0.050 eq/d
+load, Chapter 50 middle .......... 0.199 eq/d
+load a: Co-60 49.78, Mn-54 49.13, Zn-65 23.14 MBq
+load b: Co-60 8.60, Mn-54 11.98, Zn-65 6.24 MBq
+days  beds/a   L/a  MBq/bed  Co-60  MBq/a  Co-60 Bq/g
+----  ------  ----  -------  -----  -----  ----------
+504     0.72  14.5      122   49.8  88.46        3556
+81      4.52  90.4     26.8    8.6  121.2       614.3
+activity a year, b over a ........ 1.371
+volume a year, b over a .......... 6.24
+Chapter 50 load, this chapter's rule: days .. 127 58 L/a, 117 MBq/a, +32 %
+  from the load, from the rule ... 3.97 1.57
+bare at 1 m, uGy/h: Co-60 15.2, Mn-54 5.4, Zn-65 1.7; sum 22.3; without Co-60
+      32 %
+captured in a year, no decay ..... 130.2 MBq/a
+Co-60 at 14 kg to the level ...... 62 a

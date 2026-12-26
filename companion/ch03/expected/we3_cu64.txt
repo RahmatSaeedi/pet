@@ -1,0 +1,25 @@
+Cu-64 half-life (ENSDF) .......... 12.7006 h
+
+mode  fraction    Q keV  partial T1/2 h
+----  --------  -------  --------------
+EC      0.4400  1674.62           28.86
+B+      0.1749   652.62           72.62
+B-      0.3850   579.60           32.99
+sum of fractions ................. 0.9999
+beta+/EC ratio ................... 0.397
+511 keV photons per decay (2 x beta+) .. 0.350
+
+Same branches in the older TRS-473 evaluation (Hermanne 2021)
+mode  ENSDF %  TRS-473 %  diff %-points
+----  -------  ---------  -------------
+EC      44.00       46.9          -2.90
+B+      17.49       17.6          -0.11
+B-      38.50       35.5          +3.00
+
+Routes to Cu-64
+route                     reaction   Q MeV   T_th   theta         element
+----------------  ----------------  ------  -----  ------  --------------
+reactor, thermal   Cu-63(n,g)Cu-64  +7.916  0.000  0.6915  same (carrier)
+reactor, fast      Zn-64(n,p)Cu-64  +0.203  0.000  0.4917       different
+cyclotron          Ni-64(p,n)Cu-64  -2.457  2.496  0.0093       different
+cyclotron         Ni-64(d,2n)Cu-64  -4.682  4.829  0.0093       different

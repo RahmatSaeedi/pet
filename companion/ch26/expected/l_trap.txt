@@ -1,0 +1,23 @@
+Trap = lattice cell 7.7 x 8.1 cm; thermal diffusion, edge 2.656 fixed,
+source fitted to the average 4.891 of Chapter 10 (fuel average = 1)
+Chapter 10 (fresh fuel): trap centre .. 6.756
+Chapter 10: trap average ......... 4.891
+Chapter 10: fuel inner edge ...... 2.656
+h cm  centre  average
+----  ------  -------
+0.20  7.0606   4.8534
+0.10  7.1436   4.8921
+0.05  7.1452   4.8910
+centre/average: this model ....... 1.461
+centre/average: Chapter 10 cylinder .. 1.381
+centre/average: ANL (start of cycle) .. 1.359
+
+Added absorption spread over the whole trap; Chapter 10: Sigma_eff = 0.0498
+dSigma_a  FD mean ratio  1/(1+dS/S_eff)
+--------  -------------  --------------
+0.002            0.9774          0.9614
+0.010            0.8978          0.8328
+0.020            0.8176          0.7135
+0.050            0.6543          0.4990
+the FD trap keeps its edge flux fixed: neutrons that the target takes from the
+fuel are not missed there, so its loss is the smaller one

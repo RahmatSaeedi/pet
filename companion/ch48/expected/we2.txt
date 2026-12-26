@@ -1,0 +1,13 @@
+WE 48-2: exchanger area and plate count
+secondary capacity rate .......... 0.6943 MW/K
+primary capacity rate ............ 0.6250 MW/K
+secondary outlet ................. 34.20 C
+differences at the two ends ...... 8.80 and 8.00 K
+LMTD ............................. 8.393 K
+UA ............................... 0.5957 MW/K
+area ............................. 85.1 m2
+plates ........................... 171
+check: eps = q/q_max ............. 0.5000
+check: eps(NTU, Cr) .............. 0.5000
+U with 2e-5 m2K/W more fouling ... 6140
+plates then ...................... 195

@@ -1,0 +1,21 @@
+% Chapter 25: 7 d in the trap, against the atom fraction of Lu-176 in the
+% target: activity per mg of the FRESH lutetium (a straight line) and specific
+% activity, per mg of the lutetium that is LEFT.
+% Data: diagrams/data/ch25-enrich.csv (companion/ch25/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=1, ymin=0, ymax=1000,
+      xlabel={کسر اتمی لوتسیم ۱۷۶ در هدف، $\theta$},
+      ylabel={$\mathrm{GBq}$ در هر $\mathrm{mg}$ لوتسیم، پس از ۷ روز}]
+    \addplot[s1] table[x=theta, y=A_GBq_mg, col sep=comma] {data/ch25-enrich.csv};
+    \addplot[s2] table[x=theta, y=SA_left, col sep=comma] {data/ch25-enrich.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(0.02586,21.78) (0.6,498.3) (0.99,822)};
+    \node[note, anchor=west] at (axis cs:0.10,24) {طبیعی: $21.8$};
+    \node[note, anchor=north west] at (axis cs:0.61,480) {$60$ درصد: $498$};
+    \node[note, anchor=north] at (axis cs:0.90,680) {$99$ درصد: $822$};
+    \node[note, anchor=south east] at (axis cs:0.76,730) {خط‌چین: در هر میلی‌گرم لوتسیم \textbf{باقی‌مانده}};
+    \node[note, anchor=north west] at (axis cs:0.36,250) {خط پر: در هر میلی‌گرم لوتسیم \textbf{هدف تازه}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

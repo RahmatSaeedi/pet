@@ -1,0 +1,12 @@
+point estimate (means in) ........ 8.1302e-07
+
+N              mean  std error  se/mean  q95/q05
+-------  ----------  ---------  -------  -------
+1000     8.0617e-07   3.44e-08   0.0427     32.4
+10000    8.1223e-07   1.17e-08   0.0144     27.5
+100000   8.1523e-07   4.34e-09   0.0053     28.0
+1000000  8.1170e-07   1.28e-09   0.0016     27.8
+
+per-sample standard deviation (largest N) .. 1.285e-06
+N for se/mean = 1 % (estimate sd/(0.01 mean))^2 .. 2.5e+04
+N for se/mean = 0.1 % ............ 2.5e+06

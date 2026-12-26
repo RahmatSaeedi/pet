@@ -1,0 +1,17 @@
+% Chapter 28: the answer to the puzzle. The same 450 crossings in the
+% isochronous machine (solid) and in a uniform field with the same RF
+% (dashed: gain 40 keV x cos(phase), the phase slipping each half turn).
+% Data: diagrams/data/ch28-pushes.csv (companion/ch28/p_orbit.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=460, ymin=0, ymax=19,
+      xlabel={شماره عبور از شکاف}, ylabel={انرژی جنبشی $T$ (MeV)},
+      xtick={0,100,200,300,400,450}, ytick={0,3,6,9,12,15,18}]
+    \addplot[s1] table[x=k, y=T, col sep=comma] {data/ch28-pushes.csv};
+    \addplot[s2] table[x=k, y=T_fixed, col sep=comma] {data/ch28-pushes.csv};
+    \node[note, anchor=south east] at (axis cs:370,15.6) {میدان هم‌زمان‌گرد};
+    \node[note, anchor=south west] at (axis cs:112,2.2) {میدان یکنواخت: بیشینه $2.45\ \mathrm{MeV}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+% Chapter 16, lesson 16-d-reconstruct: the 0 K U-238 capture near the 6.674 eV
+% level linearized to a relative tolerance of 1e-3 (adaptive halving); every
+% marker is one energy of the table. Data: diagrams/data/ch16-reconstruct.csv
+% (p_data.py, out_reconstruct).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=6.4, xmax=7.0, ymin=18, ymax=40000,
+      xtick={6.4,6.5,6.6,6.7,6.8,6.9,7.0},
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1},
+      xlabel={انرژی نوترون $E$ ($\mathrm{eV}$)}, ylabel={گیراندازی $\sigma_\gamma$ ($\mathrm{b}$)}]
+    \addplot[s1, mark=*, mark size=0.9pt, mark options={solid, fill=c1, draw=c1}]
+      table[x=E_eV, y=sigma_b, col sep=comma] {data/ch16-reconstruct.csv};
+    \node[note, anchor=west] at (axis cs:6.76,6000) {نقطه‌ها نزدیک به هم در قله};
+    \node[note, anchor=west] at (axis cs:6.41,1500) {نقطه‌ها دور از هم در دنباله‌ها};
+    \addplot[only marks, mark=|, mark size=2.2pt, mark options={draw=cInkB, line width=0.3pt}]
+      table[x=E_eV, y expr=22, col sep=comma] {data/ch16-reconstruct.csv};
+    \node[note, anchor=south west] at (axis cs:6.70,26) {هر خط کوتاه یک انرژی جدول};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

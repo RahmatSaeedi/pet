@@ -1,0 +1,14 @@
+% Chapter 39: vertical profile with the image source. Data: ch39-profile.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=1.45, ymin=0, ymax=160, width=105mm, height=75mm, xlabel={نسبت غلظت به غلظت روی محور}, ylabel={ارتفاع (متر)}, xmajorgrids=true]
+    \addplot[s1] table[x=direct, y=z, col sep=comma] {data/ch39-profile.csv};
+    \addplot[s2] table[x=image, y=z, col sep=comma] {data/ch39-profile.csv};
+    \addplot[sInk] table[x=sum, y=z, col sep=comma] {data/ch39-profile.csv};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.97,34) {چشمه};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.23,38) {چشمه تصویری};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.02,58) {مجموع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

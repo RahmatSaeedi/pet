@@ -1,0 +1,9 @@
+Slab a = 15 cm, water 24.3 cm, fresh LEU with transverse leakage
+reduced determinant d(k) at two trial k; one secant step
+k        mu^2 cm^-2  nu^2 cm^-2         d(k)
+-------  ----------  ----------  -----------
+1.25000    0.004476     0.42988  +9.5079e-03
+1.28000    0.003869     0.42936  -8.5925e-03
+secant estimate k3 ............... 1.26576
+d(k3) ............................ +1.018e-04
+root (bracketing, 1e-13) ......... 1.265927

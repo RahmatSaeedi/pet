@@ -1,0 +1,18 @@
+Water in the annulus around the TeO2 capsule (NIST, 1.7 bar)
+bulk temperature ................. 40.0 C
+rho, cp .......................... 992.25 4179.2 kg/m3, J/(kg K)
+mu, k ............................ 6.5274e-04 0.6285 Pa s, W/(m K)
+annulus r_o -> r_o + gap ......... 7.05 -> 10.05 mm
+hydraulic diameter D_h ........... 6.00 mm
+velocity (teaching, A-444) ....... 2.00 m/s
+Re ............................... 18242
+Pr ............................... 4.340
+Nu = 0.023 Re^0.8 Pr^0.4 ......... 106.07
+h = Nu k / D_h ................... 11111 W/(m2 K)
+heat per metre to the water ...... 2051.8 W/m
+wall heat flux q'' ............... 46.32 kW/m2
+film dT .......................... 4.17 K
+mass flow in the annulus ......... 0.3198 kg/s
+coolant rise along the target .... 0.066 K
+saturation temperature at 1.7 bar .. 115.15 C
+outer wall temperature ........... 44.17 C

@@ -1,0 +1,106 @@
+{
+ "fission_share.core_eol.U-235": {
+  "value": 0.9288665078209452,
+  "unit": "fraction of all fissions",
+  "note": "fissions in U-235 (U-236 folded in, 0.0002) over all fissions of the core, end of cycle, mean burnup 29.2 %; the four shares sum to 1",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 App. F-1, ANL neutron balance of the LEU core at the end of the cycle (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "fission_share.core_eol.U-238": {
+  "value": 0.006056130102060652,
+  "unit": "fraction of all fissions",
+  "note": "fissions in U-238 over all fissions of the core, end of cycle, mean burnup 29.2 %; the four shares sum to 1",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 App. F-1, ANL neutron balance of the LEU core at the end of the cycle (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "fission_share.core_eol.Pu-239": {
+  "value": 0.060298914843643275,
+  "unit": "fraction of all fissions",
+  "note": "fissions in Pu-239 (Pu-240 and Pu-242 folded in, below 0.0001) over all fissions of the core, end of cycle, mean burnup 29.2 %; the four shares sum to 1",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 App. F-1, ANL neutron balance of the LEU core at the end of the cycle (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "fission_share.core_eol.Pu-241": {
+  "value": 0.00477844723335099,
+  "unit": "fraction of all fissions",
+  "note": "fissions in Pu-241 over all fissions of the core, end of cycle, mean burnup 29.2 %; the four shares sum to 1",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 App. F-1, ANL neutron balance of the LEU core at the end of the cycle (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "xenon.equilibrium.share_bol": {
+  "value": 0.021312085913637292,
+  "unit": "neutrons per neutron produced",
+  "note": "share of the produced neutrons that equilibrium Xe-135 absorbs at full power; this is NOT a reactivity worth",
+  "tag": "m",
+  "source": "Chapter 14 one-group balance",
+  "retrieved": "2026-12-11"
+ },
+ "xenon.equilibrium.worth_in_core_bol": {
+  "value": -0.03196812887045594,
+  "unit": "delta rho",
+  "note": "reactivity with equilibrium xenon minus without, whole core; basis: equilibrium at 10 MW, start-of-cycle burnup map (standard elements at 5, 25 and 45 %) of TECDOC-233 F-0 through ANL's core-average thermal flux 4.472e+13 1/cm2 s; cross section at 20 C; W = 1.5 holds for uniform fuel burnups of 0 to 48 % in Chapter 10's cylinder model, good to a few per cent",
+  "tag": "m",
+  "source": "Chapter 14 one-group share x W = 1.5; W from Chapter 10's two-group core model (l_coreworth.py)",
+  "retrieved": "2026-12-11"
+ },
+ "xenon.peak.extra_worth_in_core_bol": {
+  "value": -0.028997260501845794,
+  "unit": "delta rho",
+  "note": "extra xenon at the peak after a shutdown from full-power equilibrium, relative to equilibrium; no cooling. One-point model: the number of atoms is right, the worth is about 15 % low, because the added xenon appears where the power is high",
+  "tag": "m",
+  "source": "Chapter 14 one-group share x W = 1.5; W from Chapter 10's two-group core model (l_coreworth.py)",
+  "retrieved": "2026-12-11"
+ },
+ "xenon.peak.extra_worth_3d_bol": {
+  "value": -0.03408,
+  "unit": "delta rho",
+  "note": "the same quantity with xenon in every mesh cell from the local flux: three-dimensional two-group diffusion, EIR constants as published, benchmark burnup map. Monte Carlo of this book, other cross sections, xenon in blocks: 3348 +- 21 pcm (the blocks take about 1 % off)",
+  "tag": "m",
+  "source": "expected/l_xe3d.txt (l_xe3d.py); test: l_xemc.py",
+  "retrieved": "2026-12-11"
+ },
+ "xenon.equilibrium.share_eol": {
+  "value": 0.021533823227565387,
+  "unit": "neutrons per neutron produced",
+  "note": "share of the produced neutrons that equilibrium Xe-135 absorbs at full power; this is NOT a reactivity worth",
+  "tag": "m",
+  "source": "Chapter 14 one-group balance",
+  "retrieved": "2026-12-11"
+ },
+ "xenon.equilibrium.worth_in_core_eol": {
+  "value": -0.03230073484134808,
+  "unit": "delta rho",
+  "note": "reactivity with equilibrium xenon minus without, whole core; basis: equilibrium at 10 MW, end-of-cycle burnup map (start of cycle + 5 %) of TECDOC-233 F-0 through ANL's core-average thermal flux 4.705e+13 1/cm2 s; cross section at 20 C; W = 1.5 holds for uniform fuel burnups of 0 to 48 % in Chapter 10's cylinder model, good to a few per cent",
+  "tag": "m",
+  "source": "Chapter 14 one-group share x W = 1.5; W from Chapter 10's two-group core model (l_coreworth.py)",
+  "retrieved": "2026-12-11"
+ },
+ "xenon.peak.extra_worth_in_core_eol": {
+  "value": -0.03113777976560872,
+  "unit": "delta rho",
+  "note": "extra xenon at the peak after a shutdown from full-power equilibrium, relative to equilibrium; no cooling. One-point model: the number of atoms is right, the worth is about 15 % low, because the added xenon appears where the power is high",
+  "tag": "m",
+  "source": "Chapter 14 one-group share x W = 1.5; W from Chapter 10's two-group core model (l_coreworth.py)",
+  "retrieved": "2026-12-11"
+ },
+ "xenon.peak.extra_worth_3d_eol": {
+  "value": -0.03655,
+  "unit": "delta rho",
+  "note": "the same quantity with xenon in every mesh cell from the local flux: three-dimensional two-group diffusion, EIR constants as published, benchmark burnup map. No Monte Carlo value for this burnup map",
+  "tag": "m",
+  "source": "expected/l_xe3d.txt (l_xe3d.py); test: l_xemc.py",
+  "retrieved": "2026-12-11"
+ },
+ "samarium.equilibrium.worth_in_core": {
+  "value": -0.006677277965264629,
+  "unit": "delta rho",
+  "note": "reactivity with equilibrium Sm-149 minus without, whole core; U-235 yield only, so no plutonium yield; the equilibrium value does not depend on the flux or on the cross section; basis: equilibrium at 10 MW, start-of-cycle burnup map (standard elements at 5, 25 and 45 %) of TECDOC-233 F-0 through ANL's core-average thermal flux 4.472e+13 1/cm2 s; cross section at 20 C; W = 1.5 holds for uniform fuel burnups of 0 to 48 % in Chapter 10's cylinder model, good to a few per cent",
+  "tag": "m",
+  "source": "Chapter 14 one-group share x W = 1.5; W from Chapter 10's two-group core model (l_coreworth.py)",
+  "retrieved": "2026-12-11"
+ }
+}

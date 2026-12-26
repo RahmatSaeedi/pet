@@ -1,0 +1,23 @@
+Relative uncertainty of each foil rate (all inputs)
+bare foil u_rel .................. 2.309 %
+Cd-covered foil u_rel ............ 2.310 %
+covariance-based correlation rho .. 0.9451
+
+Cd ratio R_Cd = r_bare / r_cd
+R_Cd ............................. 1.34483
+u_rel, GUM with correlation ...... 0.765 %
+u_rel, eq-ch18-ratio with rho .... 0.765 %
+u_rel if wrongly independent ..... 3.266 %
+
+Thermal flux from the difference r_bare - r_cd (F_Cd = G_th = 1)
+phi_th ........................... 3.1083e+13 1/(cm2 s)
+amplification r_bare/(r_bare-r_cd) .. 3.900
+u_rel phi_th, GUM ................ 3.762 %
+contribution of eps (shared) ..... 2.000 %
+contribution of m_bare (own) ..... 1.950 %
+
+Monte Carlo (JCGM 101), 200000 samples
+R_Cd: mean ....................... 1.3449
+R_Cd: u_rel % .................... 0.766
+R_Cd: 95 % interval low .......... 1.3248
+R_Cd: 95 % interval high ......... 1.3652

@@ -1,0 +1,14 @@
+% Chapter 62: puzzle: ten orders, one harbour, one opening day.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \i in {0,...,9}{
+    \node[draw=c1, fill=c1!14, minimum size=5mm, inner sep=0pt] (s\i) at (11,{2.7-0.6*\i}) {};
+    \draw[cInkB, line width=0.6pt] (s\i.west) -- (6.4,{0.9-0.2*\i});}
+  \node[blkWarn, minimum width=16mm, minimum height=26mm] (h) at (5.4,0) {بندر};
+  \node[blkC, minimum width=26mm] (o) at (0.6,0) {روز نصب:\\هر ده تا لازم‌اند};
+  \foreach \y in {-0.3,-0.1,0.1,0.3} \draw[cInkB, line width=0.6pt] ([yshift=\y cm]h.west) -- ([yshift=\y cm]o.east);
+  \node[note, text=cInk] at (11,3.5) {ده سازنده؛ هر کدام $9$ بار از $10$ بار به‌موقع};
+  \node[note, text=cInk] at (5.4,-1.9) {توفان: یک سال از بیست سال بسته:\\$60$ روز دیرکرد برای همه};
+\end{tikzpicture}}
+\end{document}

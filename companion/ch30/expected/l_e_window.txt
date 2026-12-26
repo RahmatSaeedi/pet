@@ -1,0 +1,40 @@
+Lu-177m 378.50 keV, FWHM 1.273 keV, t = 3600 s
+window/FWHM  area frac      B    L_D  A_D Bq
+-----------  ---------  -----  -----  ------
+0.50           0.44394   8.71  14.59  3.4899
+0.75           0.62279  13.06  17.27  2.9431
+1.00           0.76097  17.41  19.52  2.7230
+1.25           0.85891  21.76  21.50  2.6577
+1.50           0.92262  26.12  23.30  2.6806
+2.00           0.98147  34.82  26.48  2.8645
+2.50           0.99676  43.53  29.29  3.1194
+3.00           0.99959  52.23  31.83  3.3801
+4.00           1.00000  69.64  36.33  3.8569
+best window in the table ......... 1.25 FWHM
+
+A_D = k^2/(eps I t) + 2 k sigma0/(eps I t), sigma0 = sqrt(1.5 rate t)
+t s     k2 term  sigma term    A_D Bq  sigma share
+-----  --------  ----------  --------  -----------
+10     103.4161     53.5448  156.9609       0.3411
+100     10.3416     16.9323   27.2740       0.6208
+900      1.1491      5.6441    6.7932       0.8308
+3600     0.2873      2.8221    3.1093       0.9076
+14400    0.0718      1.4110    1.4828       0.9516
+86400    0.0120      0.5760    0.5880       0.9796
+(this time table is the window-complete model: area fraction 1)
+crossover time t* = k^2/(4 rate (1+rho)) .. 37.3 s
+
+Two definitions of A_D at the register window (3600 s)
+A_D(w) window-complete (no area fraction, published) .. 3.1093 Bq
+A_D(f) with area fraction erf(w sqrt(ln2)) .. 3.1194 Bq
+difference on the window-complete base .. 0.326 %
+
+optimum window (fine grid, with fraction) .. 1.29 FWHM
+A_D at the optimum ............... 2.6566 Bq
+A_D(2.5 FWHM) above the optimum .. 17.4 % of the optimum
+within 1 % of the optimum: from .. 1.10 FWHM
+within 1 % of the optimum: to .... 1.51 FWHM
+
+time for A_D = 1.5 Bq, w = 1.25, with fraction .. 10178 s
+time for A_D = 1.5 Bq, w = 2.5, with fraction .. 14175 s
+time for A_D = 1.5 Bq, w = 2.5, window-complete .. 14088 s

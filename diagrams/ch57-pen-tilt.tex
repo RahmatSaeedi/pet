@@ -1,0 +1,36 @@
+% Chapter 57: a straight, a tilted and a stepped hole (schematic). A straight
+% hole is always open along its own axis. Step sized so that no ray at any
+% angle meets less lead than the red line (40 of 100; brute-force check).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=0.34mm, y=0.34mm]
+  \tikzset{lead/.style={fill=cInkB!38, draw=cInkB, line width=0.5pt, even odd rule},
+           ray/.style={line width=1.3pt, draw=c3, -{Stealth}},
+           hit/.style={line width=1.9pt, draw=c5}}
+  \newcommand{\head}[2]{\fill[c1!6] (-30,-90) rectangle (0,90);
+    \node[text=cInk, font=\small\bfseries] at (50,106) {#1};
+    \node[text=cInkB, font=\footnotesize] at (50,-106) {#2};}
+  % right: straight
+  \begin{scope}[shift={(360,0)}]
+    \head{عمود بر دیوار}{باز، روبه‌رو}
+    \path[lead] (0,18) rectangle (100,90);
+    \path[lead] (0,-90) rectangle (100,-18);
+    \draw[ray] (-26,0) -- (134,0);
+  \end{scope}
+  % middle: tilted 40 degrees (opening 36 wide)
+  \begin{scope}[shift={(180,0)}]
+    \head{سوراخ کج}{باز، رو به بالا}
+    \path[lead] (0,-18.5) -- (100,65.5) -- (100,90) -- (0,90) -- cycle;
+    \path[lead] (0,-65.5) -- (100,18.5) -- (100,-90) -- (0,-90) -- cycle;
+    \draw[ray] (-24,-62.1) -- (136,72.2);
+  \end{scope}
+  % left: stepped
+  \begin{scope}[shift={(0,0)}]
+    \head{سوراخ پله‌دار}{راه مستقیم باز ندارد}
+    \path[lead] (0,-38) -- (40,-38) -- (40,62) -- (100,62) -- (100,90) -- (0,90) -- cycle;
+    \path[lead] (0,-62) -- (60,-62) -- (60,38) -- (100,38) -- (100,-90) -- (0,-90) -- cycle;
+    \draw[line width=1.3pt, draw=c3] (-26,-50) -- (60,-50);
+    \draw[hit] (60,-50) -- (100,-50);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

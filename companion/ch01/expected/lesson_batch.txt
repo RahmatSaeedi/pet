@@ -1,0 +1,7 @@
+Four patients every 30 min, first 45 min after EOS, 250 MBq each
+eta_post = QC x syringe .......... 0.9310
+terms exp(lambda (t_k - t_1)) .... 1.0000 1.2086 1.4606 1.7653
+q = exp(lambda Delta) ............ 1.2086
+geometric sum (q^n - 1)/(q - 1) .. 5.4345
+A_EOS, direct sum ................ 1.9389 GBq
+A_EOS, closed form ............... 1.9389 GBq

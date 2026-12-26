@@ -1,0 +1,12 @@
+Poisson counts, 20000 repetitions
+mean   sample mean  sample var  rel noise
+-----  -----------  ----------  ---------
+100         100.00        99.9     0.1000
+10000     10000.72     10089.5     0.0100
+
+NEC check: T = 400, S = 100, R = 80 counts per frame
+k  mean T_est  var MC  T+S+kR  NEC MC  NEC formula
+-  ----------  ------  ------  ------  -----------
+1       400.1   580.6     580   275.6        275.9
+2       400.2   656.4     660   243.8        242.4
+k = 1: randoms known exactly; k = 2: delayed-window estimate

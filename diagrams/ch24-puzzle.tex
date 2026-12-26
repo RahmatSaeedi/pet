@@ -1,0 +1,23 @@
+% Chapter 24: the plate puzzle. Fresh plate (layers shown) and the same plate
+% after its life (layers hidden: the reader guesses). Exaggerated, not to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!9] (-1.6,0) rectangle (9.6,2.0);
+  \fill[c1!9] (-1.6,-3.6) rectangle (9.6,-1.6);
+  \fill[cFill, draw=cInkB, line width=0.6pt] (2,0) rectangle (6,2.0);
+  \fill[c2!35] (3.2,0) rectangle (4.8,2.0);
+  \node at (2.6,1) {غلاف}; \node at (5.4,1) {غلاف}; \node at (4,1) {مغز};
+  \node[text=cInkB] at (0.2,1) {آب کانال}; \node[text=cInkB] at (7.8,1) {آب کانال};
+  \draw[dimline] (2,2.25) -- node[note, above] {$1270\ \mathrm{\mu m}$} (6,2.25);
+  \node[anchor=west, font=\small\bfseries] at (9.8,1) {تازه};
+  \fill[cRule!55, draw=cInkB, line width=0.6pt] (1.5,-3.6) rectangle (6.5,-1.6);
+  \node[font=\Large\bfseries] at (4,-2.6) {؟};
+  \draw[densely dashed, draw=cInk, line width=0.6pt] (2,0) -- (2,-3.85);
+  \draw[densely dashed, draw=cInk, line width=0.6pt] (6,0) -- (6,-3.85);
+  \node[text=cInkB] at (0,-2.6) {آب کانال}; \node[text=cInkB] at (8.1,-2.6) {آب کانال};
+  \draw[dimline] (1.5,-4.1) -- node[note, below] {ضخیم‌تر از روز اول} (6.5,-4.1);
+  \node[anchor=west, font=\small\bfseries] at (9.8,-2.6) {پس از ۴۰۱ روز};
+  \node[note] at (4,-0.8) {خط‌چین: جای سطح در روز اول};
+\end{tikzpicture}}
+\end{document}

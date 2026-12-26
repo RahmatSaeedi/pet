@@ -1,0 +1,20 @@
+% Chapter 7, lesson d-fick: why neutrons flow from the crowded side to the
+% empty side although nobody pushes them. The last collisions of those that
+% cross the wall lie about one free path away on each side.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \shade[left color=c1!42, right color=c1!5] (0,0) rectangle (9,3.4);
+  \draw[cInk, line width=1.6pt] (4.5,-0.2) -- (4.5,3.6);
+  \node[note, anchor=south] at (4.5,3.6) {سطح در $x$};
+  \foreach \y/\d in {0.4/0.25,0.95/-0.2,1.5/0.15,2.05/-0.1,2.6/0.2,3.05/-0.25}{
+    \fill[c1] (2.4+\d,\y) circle (1.9pt);
+    \draw[flow, draw=c1] (2.5+\d,\y) -- (4.42,\y);}
+  \foreach \y/\d in {0.65/0.2,1.75/-0.15,2.85/0.1}{
+    \fill[c2] (6.6+\d,\y) circle (1.9pt);
+    \draw[flow, draw=c2] (6.5+\d,\y) -- (4.58,\y);}
+  \draw[dimline] (2.4,-0.45) -- (4.5,-0.45); \draw[dimline] (4.5,-0.45) -- (6.6,-0.45);
+  \node[note, anchor=north] at (4.5,-0.5) {از هر طرف، حدود یک پویش آزاد};
+  \node[note, anchor=south] at (1.2,3.45) {شار بیشتر}; \node[note, anchor=south] at (7.9,3.45) {شار کمتر};
+\end{tikzpicture}}
+\end{document}

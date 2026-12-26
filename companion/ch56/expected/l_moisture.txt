@@ -1,0 +1,21 @@
+Moisture: condensate and dew points (IF97 above 0.01 C, A-1104)
+saturation pressure at 30 C ...... 4246.7 Pa
+partial pressure of water, RH 0.60 .. 2548.0 Pa
+mixing ratio at intake ........... 16.0464 g/kg dry air
+dry-air density at intake ........ 1.1349 kg/m3
+water per m3 of intake air ....... 18.211 g
+line pressure (absolute) ......... 8.0132 bar
+psat at after-cooler outlet 35 C .. 5628.6 Pa
+mixing ratio leaving the cooler .. 4.4003 g/kg dry air
+condensate per m3 of intake air .. 13.217 g
+share of intake water condensed .. 72.58 %
+pressure dew point leaving cooler .. 35.0 C
+same air expanded to 1 atm: dew point .. 2.11 C
+
+pdp C  psat Pa  x_w ppmv  atm dew C
+-----  -------  --------  ---------
+5.0     872.57    1088.9     -19.33
+3.0     758.08     946.0     -20.80
+-40.0    12.92      16.1     -56.97
+
+ice extension psat(-40 C) ........ 12.917 Pa

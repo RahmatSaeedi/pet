@@ -1,0 +1,19 @@
+Isotropic CM scattering, 200000 samples per nuclide
+
+nuclide   alpha   min r     <r>  (1+a)/2  <mu_L>  2/(3A)    <du>      xi
+-------  ------  ------  ------  -------  ------  ------  ------  ------
+H-1      0.0000  0.0000  0.5004   0.5000  0.6678  0.6672  0.9959  1.0000
+C        0.7139  0.7139  0.8571   0.8569  0.0570  0.0560  0.1589  0.1591
+U-238    0.9832  0.9832  0.9916   0.9916  0.0037  0.0028  0.0084  0.0085
+r = E'/E; A from AME2020 masses (H-1 0.9992, C-12 11.897, U-238 236.006)
+<du> = mean of ln(E/E'), the lethargy gain per collision;
+standard error of a sample mean = sd / 447
+
+Lab angle (degrees) for a CM angle theta_c (H: A = 1 exactly)
+theta_c  theta_L H-1  theta_L C
+-------  -----------  ---------
+0               0.00       0.00
+45             22.50      41.79
+90             45.00      85.20
+135            67.50     131.38
+170            85.00     169.09

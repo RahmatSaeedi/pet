@@ -1,0 +1,30 @@
+thermal flux at the wall (Chapter 32 key) .. 3.4920e+06 n/(cm2 s)
+duty: beam hours per year / hours per year .. 0.05704
+Co-60 half-life (book data) ...... 5.2711 a
+Eu-152 half-life (Chapter 22 library) .. 13.54 a
+Co-59 sigma_0 (Atlas via PM2012, book data) .. 37.18 b
+Co-59 I_0 (book data) ............ 74.0 b
+I_0 / sigma_0 of Co-59 ........... 1.9903
+
+Co-59 atoms per g, ordinary ...... 1.0219e+17
+Eu-151 atoms per g, ordinary ..... 1.8943e+15
+Co-60 at the surface after 20 a, ordinary .. 7.0219e-01 Bq/g
+Eu-152 at the surface after 20 a, ordinary .. 1.4266e+00 Bq/g
+Co-60 at the surface after 20 a, selected .. 7.0219e-02 Bq/g
+Eu-152 at the surface after 20 a, selected .. 1.4266e-01 Bq/g
+ratio ordinary/selected, Co-60 ... 10.000
+ratio Eu-152 / Co-60 (ordinary) .. 2.0317
+Co-60, hours at the START of each year .. 6.5950e-01 Bq/g
+Co-60, duty average .............. 7.0219e-01 Bq/g
+Co-60, hours at the END of each year .. 7.4656e-01 Bq/g
+  average above the start-of-year case .. 6.47 %
+  average below the end-of-year case .. 5.94 %
+Co-60 linear estimate N sigma phi duty lam T .. 1.9902e+00 Bq/g
+  linear / exact ................. 2.83427
+
+epithermal share: sigma_eff = sigma_0 (1 + (I_0/sigma_0)/f)
+f = phi_th/phi_epi  Co-60 +%  Eu-152 +%
+------------------  --------  ---------
+10                     19.90       5.50
+40                      4.98       1.38
+200                     1.00       0.28

@@ -1,0 +1,18 @@
+Chapter 49, lesson c: the heat to reject, rebuilt from Chapter 48 keys
+loop mass flow (key) ............. 275.826 kg/s
+loop rise (key) .................. 8.6743 K
+cp of water, NIST ................ 4179.57 J/(kg K)
+duty = m cp dT ................... 10.00000 MW
+
+secondary inlet (from tower) ..... 30.00 degC
+secondary flow ................... 1200.0 m3/h
+secondary mass flow .............. 331.893 kg/s
+secondary cp ..................... 4179.25 J/(kg K)
+RANGE = duty/(m cp) .............. 7.2095 K
+hot water to tower ............... 37.2095 degC
+latent-only evaporation .......... 4.1206 kg/s
+
+primary hot in / out ............. 46.674 / 38.000 degC
+counterflow LMTD ................. 8.7119 K
+UA = duty/LMTD ................... 1147857.3 W/K
+UA published by Chapter 48 ....... 1147861.9 W/K

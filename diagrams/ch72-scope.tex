@@ -1,0 +1,11 @@
+% Chapter 72: confidence against the growth of the scope
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=28, ymin=30, ymax=86, xlabel={رشد گستره کار، واحد پول (برآورد پایه: $100$)}, ylabel={احتمال کافی بودن پول (درصد)}]
+    \addplot[s1] table[x=g, y=p, col sep=comma] {data/ch72-scope.csv}; \addplot[only marks, mark=*, mark size=1.7pt, color=c1] table[x=g, y=p, col sep=comma] {data/ch72-scope-dots.csv};
+    \draw[sLimit] (axis cs:20,30) -- (axis cs:20,50); \draw[sLimit] (axis cs:0,50) -- (axis cs:20,50);
+    \node[anchor=south west, text=cInk] at (axis cs:20.2,50) {رشد برابر احتیاط: $50$}; \node[anchor=west, text=cInk] at (axis cs:2.3,83) {هر نقطه: یک درخواست دیگر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 59: kerma rate through a concrete cover over the line: three ways of counting (data/ch59-cover.csv)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ymode=log, height=74mm, xmin=0, xmax=45, ymin=1e-5, ymax=1.3, xlabel={ضخامت پوشش بتن (سانتی‌متر)}, ylabel={کسر عبوری آهنگ کرما}]
+    \addplot[s2] table[x=x, y=infinite, col sep=comma] {data/ch59-cover.csv}; \addplot[s1] table[x=x, y=slab, col sep=comma] {data/ch59-cover.csv}; \addplot[s3] table[x=x, y=narrow, col sep=comma] {data/ch59-cover.csv};
+    \draw[sLimit] (axis cs:0,0.01) -- (axis cs:45,0.01);
+    \foreach \x/\n in {18.9/19,28.7/29,33.3/33} {\edef\t{\noexpand\draw[cInkB, line width=0.5pt] (axis cs:\x,0.01) -- (axis cs:\x,0.00003); \noexpand\node[note, text=cInk, anchor=north] at (axis cs:\x,0.000032) {$\n$};}\t}
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c5, forget plot] coordinates {(30.2,0.01)}; \node[note, text=cInk, anchor=south west] at (axis cs:30.4,0.0115) {دنبال کردن فوتون‌ها};
+    \legend{انباشت در محیط بی‌نهایت, انباشت در تیغه, بدون انباشت}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

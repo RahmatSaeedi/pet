@@ -1,0 +1,22 @@
+% Chapter 24: thickness balance of the plate at the hot spot, both faces together, with the
+% upper edge of the oxide band (l_plate.txt): -118.4, +165.7, +58.7, net +106.0 um. 0.025 cm per um.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \def\s{0.025}
+  \draw[draw=cInkB, line width=0.6pt] (-0.4,0) -- (12.4,0);
+  \node[note, anchor=west] at (12.5,0) {روز اول};
+  \fill[cRule!80, draw=cInkB] (9.8,0) rectangle (11.6,-118.4*\s);
+  \node at (10.7,-59*\s) {فلز}; \node[note] at (10.7,-130*\s) {$-118$};
+  \draw[densely dashed, draw=cInkB] (9.8,-118.4*\s) -- (6.6,-118.4*\s);
+  \fill[c4!32, draw=c4] (6.6,-118.4*\s) rectangle (8.4,47.3*\s);
+  \node at (7.5,-35*\s) {اکسید}; \node[note] at (7.5,58*\s) {$+166$};
+  \draw[densely dashed, draw=cInkB] (6.6,47.3*\s) -- (3.4,47.3*\s);
+  \fill[c2!45, draw=c2] (3.4,47.3*\s) rectangle (5.2,106*\s);
+  \node at (4.3,77*\s) {مغز}; \node[note] at (4.3,117*\s) {$+59$};
+  \draw[densely dashed, draw=cInkB] (3.4,106*\s) -- (0.2,106*\s);
+  \fill[c5!35, draw=c5] (0.2,0) rectangle (2.0,106*\s);
+  \node at (1.1,53*\s) {جمع}; \node[note] at (1.1,117*\s) {$+106$};
+  \node[note] at (1.1,-12*\s) {میکرومتر};
+\end{tikzpicture}}
+\end{document}

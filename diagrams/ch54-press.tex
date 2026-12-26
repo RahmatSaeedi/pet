@@ -1,0 +1,13 @@
+% Chapter 54: volume made by the 100 kW fire, taken by the fan, per second, in the two rooms
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blk, minimum width=42mm, minimum height=26mm] (a) at (9.4,0) {اتاق با بادزن\\[2mm]آتش: $+85\ \mathrm{L/s}$};
+  \draw[flow, draw=c1, line width=2.6pt] (9.4,1.3) -- (9.4,2.6); \node[note, text=cInk, anchor=west] at (9.6,2.1) {بادزن: $170\ \mathrm{L/s}$};
+  \draw[flow, draw=c1, line width=1.5pt] (5.7,-0.4) -- (7.3,-0.4); \node[note, text=cInk, anchor=north] at (6.1,-0.6) {از درزها\\$85\ \mathrm{L/s}$};
+  \node[blk, minimum width=42mm, minimum height=26mm] (b) at (1.4,0) {اتاق بسته\\[2mm]آتش: $+85\ \mathrm{L/s}$};
+  \draw[c5, line width=2pt] (0.9,1.8) -- (1.9,1.8); \node[note, text=cInk, anchor=south] at (1.4,1.9) {بسته};
+  \draw[flow, draw=c5, line width=1.7pt] (-0.7,0.4) -- (-2.3,0.4); \node[note, text=cInk, anchor=south] at (-1.75,0.5) {به راهرو\\$53\ \mathrm{L/s}$};
+  \draw[flow, draw=cInkB, line width=1.2pt] (-0.7,-0.5) -- (-2.3,-0.5); \node[note, text=cInk, anchor=north] at (-1.75,-0.6) {به بیرون\\$32\ \mathrm{L/s}$};
+\end{tikzpicture}}
+\end{document}

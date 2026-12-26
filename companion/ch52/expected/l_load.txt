@@ -1,0 +1,16 @@
+class  conn kW   P kW  Q kvar  S kVA     pf
+-----  -------  -----  ------  -----  -----
+1         49.5   44.7    16.3   47.6  0.940
+2         86.7   86.7    53.7  102.0  0.850
+3        300.0  252.5   146.9  292.1  0.864
+4        396.4  274.4   165.9  320.6  0.856
+all loads: demand P .............. 658.3 kW
+all loads: demand Q .............. 382.7 kvar
+all loads: demand S .............. 761.5 kVA
+all loads: pf .................... 0.8645
+sum of kVA of each load (WRONG) .. 763.0 kVA
+connected kW (no demand factor) .. 832.6 kW
+
+the two loads taken from other chapters
+primary_pumps .................... 91.38 kW
+decay_pump ....................... 1.73 kW

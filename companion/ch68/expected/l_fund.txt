@@ -1,0 +1,57 @@
+Lesson g-fund: sinking fund over the operating life
+payment horizon (Ch 24 life) ..... 40 a
+liability L, immediate work (A-1347 units) .. 55005
+sigma ln cost (A-1348) ........... 0.35
+
+rate  pay/L per a  pay x T  PV of L  check balance
+----  -----------  -------  -------  -------------
+0.05      0.00828   0.3311   0.1420       1.000000
+0.07      0.00501   0.2004   0.0668       1.000000
+0.08      0.00386   0.1544   0.0460       1.000000
+rates: 0.05 Ch 24 (also Ch 35, not read here), 0.07 Ch 43, 0.08 Ch 5
+base for this chapter = 0.05, because the horizon is Chapter 24's 40 a
+
+realised rate  balance/L  shortfall/L
+-------------  ---------  -----------
+0.00              0.3311       0.6689
+0.02              0.5000       0.5000
+0.03              0.6242       0.3758
+0.05              1.0000       0.0000
+0.07              1.6526      -0.6526
+
+shutdown at a  balance/L  unfunded/L
+-------------  ---------  ----------
+10                0.1041      0.8959
+20                0.2737      0.7263
+30                0.5500      0.4500
+40                1.0000      0.0000
+
+funded to  factor on L  payment per a
+---------  -----------  -------------
+median          1.0000        0.00828
+P90             1.5661        0.01296
+P95             1.7785        0.01472
+lognormal mean / median .......... 1.0632
+probability cost exceeds a fund set at the median .. 0.50
+
+escalation  net rate  pay/L per a
+----------  --------  -----------
+0.00          0.0500      0.00828
+0.01          0.0396      0.01062
+0.02          0.0294      0.01344
+0.03          0.0194      0.01677
+
+review at a  balance/L  new pay/L per a  raise vs plan
+-----------  ---------  ---------------  -------------
+10              0.0949          0.00888          0.072
+20              0.2224          0.01239          0.497
+30              0.3938          0.02850          2.443
+first years earn 0.03; later years assumed to earn 0.05 again
+
+planned at 0.05; earned rate lower; money there / money needed
+earned  at once  wait 30 a, classes  wait 30 a, smooth
+------  -------  ------------------  -----------------
+0.05     1.0000              1.0000             1.0000
+0.04     0.7866              0.6131             0.6272
+0.03     0.6242              0.3760             0.3926
+0.02     0.5000              0.2310             0.2456

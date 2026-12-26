@@ -1,0 +1,23 @@
+% Chapter 12: stable period against reactivity with the ANL groups, and the
+% period Lambda/rho of the same core without delayed neutrons.
+% Data: diagrams/data/ch12-critical.csv (companion/ch12/l_story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, log basis y=10, xmin=0, xmax=1.5, ymin=1e-3, ymax=1e3, clip=true,
+      xlabel={واکنش‌پذیری (دلار)}, ylabel={دوره (s)},
+      xtick={0,0.25,0.5,0.75,1,1.25,1.5}, ytick={1e-3,1e-2,1e-1,1,10,100,1000},
+      yticklabels={$0.001$,$0.01$,$0.1$,$1$,$10$,$100$,$1000$}]
+    \addplot[s1, line width=1.6pt] table[x=d, y=T, col sep=comma] {data/ch12-critical.csv};
+    \addplot[s5] table[x=d, y=prompt, col sep=comma] {data/ch12-critical.csv};
+    \draw[sLimit] (axis cs:1,1e-3) -- (axis cs:1,1e3);
+    \node[note, anchor=south east] at (axis cs:0.985,280) {یک دلار};
+    \fill[c1] (axis cs:0.5,5.371) circle (2pt);
+    \node[note, anchor=south west] at (axis cs:0.5,6) {$5.4\ \mathrm{s}$};
+    \fill[c1] (axis cs:1,0.1270) circle (2pt);
+    \node[note, anchor=west] at (axis cs:1.02,0.17) {$0.13\ \mathrm{s}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.12,120) {با نوترون‌های تأخیری};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.2,0.05) {بدون نوترون‌های تأخیری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

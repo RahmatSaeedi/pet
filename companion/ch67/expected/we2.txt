@@ -1,0 +1,14 @@
+S1 x>=20 with P1 x<=30: agree
+S1 x>=20 with P2 y>=25: agree
+S2 y>=10 with P1 x<=30: agree
+S2 y>=10 with P2 y>=25: agree
+S3 x+y<=50 with P1 x<=30: agree
+S3 x+y<=50 with P2 y>=25: agree
+all five, P2 25: 66 grid points, x 20.0 to 25.0, y 25.0 to 30.0
+S1 x>=20 with P1 x<=30: agree
+S1 x>=20 with P2 y>=35: agree
+S2 y>=10 with P1 x<=30: agree
+S2 y>=10 with P2 y>=35: agree
+S3 x+y<=50 with P1 x<=30: agree
+S3 x+y<=50 with P2 y>=35: agree
+all five, P2 35: 0 grid points

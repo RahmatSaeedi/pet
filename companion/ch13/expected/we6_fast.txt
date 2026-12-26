@@ -1,0 +1,33 @@
+Fast ramps from 1 W in 0.5 s, model with feedback vs ANL
+(a) with the benchmark's defined shutdown
+quantity                   model    ANL
+------------------------  ------  -----
+1.50 $ trip s             0.5723  0.573
+1.50 $ min period ms       11.89     12
+1.50 $ peak MW             148.5  147.7
+1.50 $ time of peak s     0.6123  0.613
+1.50 $ energy to peak MJ   2.978   2.95
+1.35 $ trip s             0.6549  0.656
+1.35 $ min period ms       16.74     17
+1.35 $ peak MW             63.37   63.2
+1.35 $ time of peak s     0.6924  0.693
+1.35 $ energy to peak MJ   1.568   1.54
+
+(b) 1.50 $ without shutdown (self-limited)
+quantity                   model    ANL
+------------------------  ------  -----
+peak power MW                306    283
+time of peak s            0.6269  0.622
+energy to peak MJ           7.23   5.56
+min period ms              11.89   11.9
+net reactivity at peak $  0.9899      -
+fuel node max C              188      -
+hot-spot clad estimate C   429.1    263
+
+Mean clad surface heat flux hA (T_f - T_c)/A, 1.50 $, no shutdown
+heated area ...................... 41.66 m2
+at the power peak ................ 1.562 MW/m2
+largest, and its time ............ 2.329 MW/m2 at 0.6509 s
+power at that time ............... 122.8 MW
+steady state at 10 MW ............ 229.3 kW/m2
+1.35 $ without shutdown: peak .... 151.5 MW

@@ -1,0 +1,27 @@
+% Chapter 24: a dislocation (top view of its line) glides freely in pure aluminium and
+% is held by precipitates in aged 6061; electrons scatter on the same particles. Schematic.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[xshift=7.2cm]
+    \fill[cFill] (0,0) rectangle (5.6,3.6); \draw[draw=cInkB] (0,0) rectangle (5.6,3.6);
+    \draw[c5, line width=1.4pt] (4.2,0.1) -- (4.2,3.5);
+    \draw[c5!45, line width=1pt, densely dashed] (2.9,0.1) -- (2.9,3.5) (1.6,0.1) -- (1.6,3.5);
+    \draw[flow, draw=c5] (4.0,2.6) -- (1.75,2.6);
+    \draw[flow, draw=c1, line width=0.7pt] (5.4,0.8) -- (0.2,0.8);
+    \node[note, anchor=south, fill=cFill, inner sep=1pt] at (2.25,0.85) {الکترون};
+    \node at (2.8,-0.4) {آلومینیم خالص};
+  \end{scope}
+  \begin{scope}
+    \fill[cFill] (0,0) rectangle (5.6,3.6); \draw[draw=cInkB] (0,0) rectangle (5.6,3.6);
+    \foreach \y in {0.55,1.5,2.4,3.2} \fill[cInk] (3.2,\y) circle (1.3mm);
+    \foreach \x/\y in {1.2/0.9,1.9/2.0,0.8/2.8,2.2/3.1,4.6/2.0,5.0/0.6,4.7/3.0,1.4/1.6} \fill[cInk] (\x,\y) circle (1.1mm);
+    \draw[c5, line width=1.4pt] (3.35,0.1) to[bend right=12] (3.3,0.5) to[bend left=70] (3.3,1.5) to[bend left=70] (3.3,2.4) to[bend left=70] (3.3,3.2) to[bend right=8] (3.38,3.5);
+    \draw[flow, draw=c1, line width=0.7pt] (5.4,1.2) -- (4.72,1.88) ;
+    \draw[flow, draw=c1, line width=0.7pt] (4.7,2.1) -- (5.35,2.6);
+    \node at (2.8,-0.4) {آلیاژ پیرسازی‌شده};
+    \node[note, anchor=north] at (2.8,-0.75) {ذره‌های سیاه: $\mathrm{Mg_2Si}$};
+  \end{scope}
+  \node[note, anchor=north] at (10.0,-0.75) {خط سرخ: نابجایی، از راست به چپ};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,41 @@
+From the cell to the core: benchmark BOL map, equal weights
+mean burnup BOL (equal weights) .. 24.20 %
+<kinf>_BOL ....................... 1.47653
+<kinf>_EOL ....................... 1.45142
+ANL keff BOL, EOL ................ 1.02127, 1.00142
+P_NL = keff_BOL / <kinf>_BOL ..... 0.69167
+predicted k_EOL (k form) ......... 1.00390
+<rho_inf>_BOL, <rho_inf>_EOL ..... 0.32099, 0.30892
+rho_L = <rho_inf>_BOL - rho_BOL .. 0.30017
+predicted rho_EOL (rho form) ..... 876 pcm
+predicted k_EOL (rho form) ....... 1.00883
+cycle swing ANL .................. 1941 pcm
+cycle swing k form ............... 1694 pcm
+cycle swing rho form ............. 1207 pcm
+ratio d rho_core / d<rho_inf> .... 1.403
+first-order ratio 1/P_NL (equal k_i) .. 1.446
+
+Single-batch burnup B1 (whole core at one burnup)
+B1 (k form) = (k0 - 1/P_NL)/a .... 30.64 %
+B1 (rho form) = (rho0 - rho_L)/A .. 33.41 %
+B1 from the table (k form) ....... 31.87 %
+
+Sensitivity: control elements weighted 17/23 (U-235 share)
+<kinf>_BOL ....................... 1.47640
+P_NL ............................. 0.69173
+predicted k_EOL (k form) ......... 1.00388
+predicted rho_EOL (rho form) ..... 872 pcm
+
+The same core by seven centres (TECDOC-233 Table 2-16), rods out
+centre      k BOL   k EOL  rho BOL  rho EOL  swing  B1 %
+---------  ------  ------  -------  -------  -----  ----
+INTERATOM  1.0278  1.0091     2705      902   1803  32.5
+ANL        1.0213  1.0014     2086      140   1946  30.6
+EIR        1.0178  1.0000     1749        0   1749  29.6
+OSGAE      1.0320  1.0120     3101     1186   1915  33.7
+CEA        1.0394  1.0191     3791     1874   1916  35.7
+CNEA       1.0332  1.0130     3213     1283   1930  34.0
+JAERI      1.0578  1.0412     5464     3957   1507  40.7
+swing, smallest and largest ...... 1507.2, 1945.8
+B1, smallest and largest ......... 29.6, 40.7
+rho in pcm; B1 with P_NL fitted to the k BOL of that centre

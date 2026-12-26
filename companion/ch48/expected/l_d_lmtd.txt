@@ -1,0 +1,15 @@
+The design rating: temperatures and capacity rates
+hot side C_h = m cp .............. 1.1528 MW/K
+cold side C_c = m cp ............. 1.3870 MW/K
+hot in, hot out .................. 46.67 C, 38.00 C
+cold in, cold out ................ 30.00 C, 37.21 C
+end differences .................. 9.46 K and 8.00 K
+arithmetic mean of them .......... 8.732 K
+LMTD, counterflow ................ 8.712 K
+UA = duty / LMTD ................. 1.1479 MW/K
+parallel flow: end differences ... 16.67 K and 0.79 K
+LMTD, parallel ................... 5.209 K
+UA parallel / UA counter ......... 1.672
+integrated: hot outlet ........... 38.0000 C
+analytic: hot outlet ............. 38.0000 C
+(the integral marches the two balance equations along the area)

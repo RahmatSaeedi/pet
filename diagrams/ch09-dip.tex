@@ -1,0 +1,19 @@
+% Chapter 9: flux left around the first U-238 resonance, over the undisturbed
+% 1/E flux (NR, 293.6 K). Data: data/ch09-dip.csv (companion/ch09/story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=6.2, xmax=7.15, ymin=0, ymax=1.05, height=66mm,
+      xlabel={انرژی نوترون (eV)}, ylabel={نسبت شار به شار بیرون تشدید}, xtick={6.2,6.4,6.6,6.8,7.0}, ytick={0,0.2,0.4,0.6,0.8,1}]
+    \addplot[s3] table[x=E, y=heu, col sep=comma] {data/ch09-dip.csv};
+    \addplot[s2] table[x=E, y=soup, col sep=comma] {data/ch09-dip.csv};
+    \addplot[s1] table[x=E, y=leu, col sep=comma] {data/ch09-dip.csv};
+    \node[note, anchor=west, text=cInk] at (axis cs:6.88,0.62) {صفحه با غنای ۹۳ درصد: $0.84$};
+    \draw[cInkB, line width=0.4pt] (axis cs:6.88,0.66) -- (axis cs:6.70,0.845);
+    \node[note, anchor=east, text=cInk] at (axis cs:6.46,0.30) {مخلوط همگن: $0.10$};
+    \draw[cInkB, line width=0.4pt] (axis cs:6.46,0.30) -- (axis cs:6.592,0.17);
+    \node[note, anchor=west, text=cInk] at (axis cs:6.84,0.30) {صفحه کم‌غنا: $0.065$};
+    \draw[cInkB, line width=0.4pt] (axis cs:6.84,0.30) -- (axis cs:6.70,0.072);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

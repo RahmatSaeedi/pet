@@ -1,0 +1,58 @@
+# شکست‌های هماهنگی طراحی و درس‌ها {#sec-ch72}
+
+<!--
+  Chapter 72 (v5, readability rewrite). Plan and log: outline/plans/ch72-rewrite.md. Companion: companion/ch72/.
+  Ids of this chapter (ledger only, never in reader text): A-1420...A-1439, U-710...U-719.
+-->
+
+{{< include /chapters/72/_72-a-goals.qmd >}}
+
+## نظریه {#sec-ch72-theory}
+
+{{< include /chapters/72/_72-b-map.qmd >}}
+
+{{< include /chapters/72/_72-c-owner.qmd >}}
+
+{{< include /chapters/72/_72-c-vendor.qmd >}}
+
+{{< include /chapters/72/_72-d-assume.qmd >}}
+
+{{< include /chapters/72/_72-d-site.qmd >}}
+
+{{< include /chapters/72/_72-c-scope.qmd >}}
+
+{{< include /chapters/72/_72-f-capacity.qmd >}}
+
+{{< include /chapters/72/_72-e-commission.qmd >}}
+
+{{< include /chapters/72/_72-f-supply.qmd >}}
+
+{{< include /chapters/72/_72-e-turnover.qmd >}}
+
+{{< include /chapters/72/_72-g-detect.qmd >}}
+
+{{< include /chapters/72/_72-d-band.qmd >}}
+
+{{< include /chapters/72/_72-g-wit.qmd >}}
+
+{{< include /chapters/72/_72-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch72-examples}
+
+{{< include /chapters/72/_72-m-examples.qmd >}}
+
+{{< include /chapters/72/_72-u-homayoun.qmd >}}
+
+{{< include /chapters/72/_72-w-pitfalls.qmd >}}
+
+{{< include /chapters/72/_72-w2-summary.qmd >}}
+
+{{< include /chapters/72/_72-x-exercises.qmd >}}
+
+{{< include /chapters/72/_72-v1-data.qmd >}}
+
+{{< include /chapters/72/_72-v-tools.qmd >}}
+
+{{< include /chapters/72/_72-y-references.qmd >}}
+
+{{< include /chapters/72/_72-z-scope.qmd >}}

@@ -1,0 +1,20 @@
+Chapter 62 checks: what each pair of routes differs by
+cpm: +0.000e+00 d  [re-run]
+phi: -9.039e-13   [same model, exact vs approximation]
+lateness: -1.162e-08 d  [same model, exact vs approximation]
+pall: -2.690e-05   [same model, exact vs approximation]
+    n 200000, se 9.94e-04 (se of the sampled estimate)
+pmf0: +0.000e+00   [consistency]
+ustar: +5.172e-06   [same model, exact vs approximation]
+    grid step 5e-5
+annuity: +1.066e-14   [consistency]
+crossw: -2.078e-13   [same model, exact vs approximation]
+pairs: +0.000e+00   [consistency]
+groups: -8.856e-01   [same model, exact vs approximation]
+hyper: -3.724e-03   [same model, exact vs approximation]
+rule3: -2.262e-03   [same model, exact vs approximation]
+ch58: +2.343e-14   [re-run]
+cp: -3.795e-14   [consistency]
+spares: +1.863e-04   [same model, exact vs approximation]
+    n 400 runs x 2000 failures, se 6.61e-04 (se of the simulated mean)
+compound: -2.220e-16   [consistency]

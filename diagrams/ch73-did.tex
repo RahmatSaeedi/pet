@@ -1,0 +1,13 @@
+% Chapter 73: two regions over three years (written by companion/ch73/figdata.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=70mm, xmin=0.8, xmax=3.6, ymin=10, ymax=17, xtick={1,2,3}, xticklabels={دو سال پیش از گشایش,سال پیش از گشایش,سال پس از گشایش}, tick label style={font=\footnotesize, text=cInk}, ylabel={میانگین انتظار (روز)}]
+    \addplot[s2, mark=square*, mark size=1.7pt, mark options={solid}] coordinates {(1,16) (2,15) (3,14)};
+    \addplot[s1, mark=*, mark size=1.9pt] coordinates {(1,16) (2,14) (3,11.5)};
+    \addplot[sLimit] coordinates {(2,14) (3,13)}; \addplot[s4] coordinates {(2,14) (3,12)};
+    \node[anchor=west, text=cInk] at (axis cs:3.03,14) {مقایسه، $14$}; \node[anchor=west, text=cInk] at (axis cs:3.03,11.5) {پردیس، $11.5$};
+    \node[anchor=west, text=cInk] at (axis cs:3.03,13) {با روند منطقه مقایسه، $13$}; \node[anchor=west, text=cInk] at (axis cs:3.03,12.15) {با روند خود منطقه، $12$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+WE 48-3: working point, two ways to the wanted flow, NPSH
+pump a, loop K (m per (m3/s)^2) .. 353.5, 486.0
+pump head at the wanted flow ..... 12.00 m
+working point .................... 555.7 m3/h = 1.0260 of wanted, 11.58 m
+head for a throttle at the wanted flow .. 1.00 m
+shaft power, throttled ........... 23.47 kW
+speed ratio, valve open .......... 0.9747
+shaft power, by speed ............ 21.51 kW
+43 C: p_v, NPSHa ................. 8.65 kPa, 12.54 m
+60 C: p_v, NPSHa ................. 19.95 kPa, 11.44 m

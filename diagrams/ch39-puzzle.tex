@@ -1,0 +1,21 @@
+% Chapter 39: the opening puzzle: two stacks, two places.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[cInkB, line width=0.8pt] (-0.8,0) -- (13.2,0);
+  \draw[fill=cFill, draw=cInkB] (-0.6,0) rectangle (0.9,1.0);
+  \draw[c1, line width=2.4pt] (0.4,1.0) -- (0.4,2.4);
+  \draw[c2, line width=2.4pt, densely dashed] (0.4,2.4) -- (0.4,3.1);
+  \fill[c1!6] (0.4,2.4) .. controls (1.6,1.9) and (2.0,0.8) .. (2.3,0) -- (5.6,0) -- (3.4,1.6) -- cycle;
+  \fill[c1!14] (0.4,2.4) .. controls (4,3.0) and (8,3.6) .. (12.8,4.3) -- (12.8,0) -- (5.4,0) .. controls (4,1.0) and (2,1.9) .. (0.4,2.4);
+  \draw[c1, line width=0.8pt] (0.4,2.4) .. controls (4,3.0) and (8,3.6) .. (12.8,4.3);
+  \draw[c1, line width=0.8pt] (0.4,2.4) .. controls (2,1.9) and (4,1.0) .. (5.4,0);
+  \draw[c1, densely dotted, line width=0.8pt] (0.4,2.4) -- (12.8,2.4);
+  \draw[flow, draw=cInkB] (-0.8,4.2) -- (0.8,4.2) node[midway, above=1pt, note] {باد};
+  \node[note, text=cInk, anchor=west] at (0.6,3.2) {ده متر بلندتر};
+  \node[note, anchor=east] at (0.25,1.7) {$30\ \mathrm{m}$};
+  \fill[cInk] (2.8,0) circle (2pt); \fill[cInk] (11.8,0) circle (2pt);
+  \node[blkA, anchor=north, minimum width=46mm] at (2.8,-0.35) {کنار پردیس، $300\ \mathrm{m}$\\دز تنفسی: یک‌ششم مقدار قبلی};
+  \node[blkB, anchor=north, minimum width=46mm] at (11.4,-0.35) {دورتر، $2\ \mathrm{km}$\\دز تنفسی: شش‌هفتم مقدار قبلی};
+\end{tikzpicture}}
+\end{document}

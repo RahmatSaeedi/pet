@@ -1,0 +1,24 @@
+% Chapter 11, lesson i-mc: ten pairs of Monte Carlo runs for each of three
+% absorbing layers; every point is one difference of two 1/k with a bar of two
+% printed standard deviations; the dashed lines are the diffusion worths
+% 447.8, 47.1 and 9.5 pcm (companion/ch11/expected/we4_mc.txt).
+% Data: diagrams/data/ch11-mcpairs.csv (companion/ch11/figs_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=125mm, height=72mm, xmin=0, xmax=35, ymin=-480, ymax=1000,
+      xtick={5.5,17.5,29.5}, xticklabels={{لایه اول\\ $448$ pcm},{لایه دوم\\ $47$ pcm},{لایه سوم\\ $9.5$ pcm}},
+      xticklabel style={align=center, font=\footnotesize, text=cInk},
+      ytick={-400,-200,0,200,400,600,800},
+      ylabel={کاهش واکنش‌پذیری در هر جفت اجرا (pcm)}]
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0) -- (axis cs:35,0);
+    \draw[sLimit, draw=c5] (axis cs:0.4,447.8) -- (axis cs:10.6,447.8);
+    \draw[sLimit, draw=c5] (axis cs:12.4,47.1) -- (axis cs:22.6,47.1);
+    \draw[sLimit, draw=c5] (axis cs:24.4,9.5) -- (axis cs:34.6,9.5);
+    \addplot[only marks, mark=*, mark size=1.7pt, color=c1,
+        error bars/.cd, y dir=both, y explicit]
+        table[x=i, y=w, y error=e2, col sep=comma] {data/ch11-mcpairs.csv};
+    \node[note, anchor=south west] at (axis cs:11,600) {خط‌چین: ارزش واقعی\\ نوار هر نقطه: دو انحراف معیار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

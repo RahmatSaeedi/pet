@@ -1,0 +1,9 @@
+four-storey shear frame: printed value | this book
+ mode 1  w2     117.8 |   117.812 1/s2   T 0.5789 | 0.5789 s
+         V   39080.0 |   39080.0 N
+ mode 2  w2     586.5 |   586.467 1/s2   T 0.2595 | 0.2595 s
+         V    5605.0 |    5605.1 N
+ mode 3  w2    1125.0 |  1124.971 1/s2   T 0.1873 | 0.1873 s
+         V    1459.9 |    1464.7 N
+ root-sum-square base shear 39510 | 39507.1 N
+ absolute sum               46140 | 46149.7 N

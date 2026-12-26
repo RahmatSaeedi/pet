@@ -1,0 +1,62 @@
+# Chapter 41 overlay of the Homayoun register (adds keys only).
+# Group ch41 (tag c unless a row says otherwise): teaching values of a PROCESS chapter,
+# ledger A-800 ... A-819. Nothing here is a regulatory criterion, a limit, a setpoint, a
+# classification of any real facility, or a claim of adequacy. Which texts were
+# read is said in chapters/41/_41-v1-data.qmd; open items U-400 ... U-409 in outline/plans/ch41-rewrite.md.
+# Authored: 2026-12-03.
+
+ch41:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۴۱ (فرآیند طراحی، مبنای طراحی، طبقه‌بندی و مهندسی سامانه‌ها)"
+  phases:
+    {value: {names_fa: ["پیش‌مفهومی", "مفهومی", "مقدماتی", "تفصیلی"], names_en: [pre-conceptual, conceptual, preliminary, detailed], closed_share: [0.05, 0.25, 0.40, 0.30], knowledge: [0.10, 0.30, 0.60, 0.90], fan_out: [30, 12, 4, 1]}, unit: "-; -; items", tag: c, name_fa: "نمایه فرضی چهار مرحله طراحی: سهم تصمیم‌هایی که برای نخستین بار در هر مرحله بسته می‌شوند، کسر حقایق نهایی که در آن لحظه معلوم است و تعداد قطعه‌های پایین‌دست که به هر تصمیم وابسته‌اند", ledger: A-800, note: "teaching profile; real projects differ and none was measured; closed shares sum to 1"}
+  inputs:
+    {value: {rel_unc_by_tag: {a: 0.02, b: 0.05, c: 0.30}, as_published_tags: {area: c, depth: c, opening_diameter: c, discharge_coefficient: c, core_top_height: c}, firmed_tags: {area: a, depth: a, opening_diameter: c, discharge_coefficient: b, core_top_height: a}}, unit: "relative (1 sigma)", tag: c, name_fa: "نااطمینانی نسبی فرضی یک ورودی بر حسب برچسب منشأ و دو وضعیت ورودی‌های نشتی استخر: همان‌گونه که چاپ شده‌اند و پس از محکم‌شدن چند ورودی", ledger: A-801, note: "the relative uncertainties are teaching numbers chosen only so that a source tag has a price; the Chapter 37 leak inputs themselves are read from register group ch37.breach and ch22.pool"}
+  design_basis_demo:
+    {value: {criterion_fraction_levels: [0.5, 0.8, 1.0], bounding_delay_s: [0.0125, 0.025, 0.100]}, unit: "-; s", tag: c, name_fa: "ترازهای فرضی نسبت پیامد به معیار و تأخیرهای شیب برای نمایش پوشش طراحی روی پارامتر نه روی نام رویداد", ledger: A-802, note: "the delays are the three Chapter 37 delay cases read by key; the criterion levels are fractions, not a criterion of any facility"}
+  classification:
+    {value: {thresholds_gy_per_a: [1.0e-6, 1.0e-8, 1.0e-10], classes: [SC-1, SC-2, SC-3, NC], seismic_by_class: {SC-1: I, SC-2: II, SC-3: III, NC: none}, quality_by_class: {SC-1: Q1, SC-2: Q2, SC-3: Q3, NC: commercial}, consequence_map: {RC: "dose.RC2.vented.thyroid_inhalation.300m", HR: "dose.RC1.vented.thyroid_inhalation.300m", CF_isolated: "dose.RC2.isolated.thyroid_inhalation.300m", CF_vented: "dose.RC2.vented.thyroid_inhalation.300m"}, ssc: [
+      {id: s1, fa: "سامانه حفاظت رآکتور", fn: RC, share: 1.0},
+      {id: s2, fa: "سازوکار حرکت میله‌های کنترل", fn: RC, share: 0.5},
+      {id: s3, fa: "باتری و منبع بدون وقفه سامانه حفاظت", fn: RC, share: 0.2},
+      {id: s4, fa: "دریچه‌های گردش طبیعی برای برداشت گرمای واپاشی", fn: HR, share: 1.0},
+      {id: s5, fa: "پوشش و سازه استخر برای نگهداشت آب", fn: HR, share: 0.3},
+      {id: s6, fa: "پمپ مدار اول", fn: HR, share: 0.02},
+      {id: s7, fa: "بادزن‌های برج خنک‌کن مدار دوم", fn: HR, share: 0.01},
+      {id: s8, fa: "دریچه‌های جداسازی ساختمان رآکتور و دودکش فیلتردار", fn: CF, share: 1.0},
+      {id: s9, fa: "آشکارسازی و اطفای آتش در سالن رآکتور", fn: RC, share: 0.02, f_override: 1.0e-3, note: "linked to fire event H1"},
+      {id: s10, fa: "فیلتر هوای خروجی سلول داغ آزمایشگاه ایزوتوپ", fn: none, f: 0.2, d: 2.0e-6},
+      {id: s11, fa: "مخزن نگهداری پسماند مایع", fn: none, f: 1.0e-2, d: 5.0e-5},
+      {id: s12, fa: "جرثقیل سقفی سالن رآکتور", fn: none, f: 1.0e-5, d: 3.0e-3},
+      {id: s13, fa: "تهویه دفاتر اداری", fn: none, f: 1.0, d: 0.0}]}, unit: "Gy per year (threshold); -", tag: c, name_fa: "تابع تصمیم آموزشی طبقه‌بندی ایمنی: آستانه‌های شاخص بسامد در پیامد و فهرست سازه‌ها، سامانه‌ها و اجزای عمومی پردیس با سهم هر یک از کارکرد", ledger: A-803, note: "the thresholds, the mapping of a function to a release-class dose and every share are teaching choices; the doses and the event frequencies are read by key from Chapters 37-39 and carry tag m there"}
+  seismic:
+    {value: {a0_g: 0.10, H0_per_a: 1.0e-2, slope_p: 2.5, design_exceedance_per_a: 1.0e-4, beta_values: [0.2, 0.3, 0.4, 0.5], target_failure_per_a: 1.0e-5, capacity_ratios: [1.0, 1.5, 2.0, 3.0]}, unit: "g; 1/a; -; 1/a; -; 1/a; -", tag: c, name_fa: "منحنی خطر لرزه‌ای آموزشی توانی و پارامترهای شکنندگی لگ‌نرمال", ledger: A-804, note: "an invented power-law hazard curve for one invented site, only to teach the integral; hazard curves come from the site chapter (PSHA), not from here"}
+  code_map:
+    {value: {disciplines: [pressure_boundary, concrete_structure, seismic_design, protection_instrumentation, air_cleaning, quality_assurance], classes: [SC-1, SC-2, SC-3, NC], comparators: {pressure_boundary: "ASME BPVC Section III", concrete_structure: "ACI CODE-349-23", seismic_design: "ASCE/SEI 43-19", protection_instrumentation: "IEEE 603-2018", air_cleaning: "ASME AG-1-2023", quality_assurance: none}, needed_from_class: {pressure_boundary: SC-2, concrete_structure: SC-2, seismic_design: SC-2, protection_instrumentation: SC-1, air_cleaning: SC-2, quality_assurance: SC-3}, project_years: 8}, unit: "-; a", tag: c, name_fa: "نگاشت آموزشی رده به رشته به استاندارد مقایسه‌گر و مدت فرضی پروژه", ledger: A-805, note: "which class needs a comparator in which discipline is a teaching choice, not the content of any regulation; the comparator designations and editions are read from research/source-register.md"}
+  vmodel:
+    {value: {levels_fa: ["نیاز و الزام سامانه", "معماری", "طراحی تفصیلی", "ساخت و پیاده‌سازی"], inject_share: [0.20, 0.25, 0.30, 0.25], e_diag: [0.60, 0.65, 0.70, 0.75], e_off: 0.15}, unit: "-", tag: c, name_fa: "مدل فرضی ریشه و کشف عیب در شکل V: سهم عیب‌های وارد شده در هر سطح، اثربخشی کشف در آزمون هم‌تراز و ناهم‌تراز و هزینه نسبی رفع", ledger: A-806, note: "teaching values; the escape matrix is a model, the measured version is the review dataset of lesson e-escape"}
+  allocation:
+    {value: {mission_availability: 0.95, batches_per_day: 2, subsystems_fa: ["رآکتور و هدف", "انتقال هدف", "آزمایشگاه داغ", "کنترل کیفیت", "تحویل"], complexity_weights: [4, 2, 3, 2, 1], period: week}, unit: "-; -", tag: c, name_fa: "الزام فرضی دسترسی‌پذیری هفتگی تولید و وزن‌های پیچیدگی پنج زیرسامانه زنجیره مثال ۴۱-۱", ledger: A-807, note: "teaching values for the allocation arithmetic; not an availability of any real chain"}
+  margin_stack:
+    {value: {n_factors: 6, sigma_each: 0.10, rho_values: [0.0, 0.25, 0.5, 0.75, 1.0], mc_samples: 400000, mc_seed: 4101, quantile: 0.95}, unit: "-", tag: c, name_fa: "پارامترهای آموزشی انباشت حاشیه: شش ضریب لگ‌نرمال با پراکندگی یکسان و همبستگی مشترک", ledger: A-808, note: "the factors have no identity; the lesson compares ways of combining them"}
+  duplicates:
+    {value: {n_places: [1, 2, 3, 5, 8], p_stale_per_place: 0.02}, unit: "-", tag: c, name_fa: "شمار جاهایی که یک واقعیت نوشته می‌شود و احتمال فرضی کهنه‌شدن هر کپی", ledger: A-809, note: "teaching values for the single-source-of-truth arithmetic"}
+  interfaces:
+    {value: {systems_fa: ["رآکتور", "مدار اول", "استخر و خنک‌کاری", "برق", "حفاظت و کنترل", "ساختمان و محصورسازی", "تهویه", "تله شار", "انتقال هدف", "آزمایشگاه داغ"], systems_en: [reactor, primary, pool, power, protection, building, ventilation, irradiation, transfer, hotlab], edges: [[0, 1], [0, 2], [0, 4], [0, 7], [1, 2], [1, 3], [1, 4], [2, 3], [2, 5], [3, 4], [3, 6], [4, 0], [4, 1], [4, 6], [5, 6], [6, 5], [7, 8], [8, 9], [9, 6], [7, 5], [9, 3], [8, 4]]}, unit: "directed edges between system indices", tag: c, name_fa: "ماتریس واسط‌های N² آموزشی ده سامانه پردیس: پیکان i به j یعنی خروجی سامانه i ورودی سامانه j است", ledger: A-810, note: "an illustrative interface list built for the lesson; a real facility's interfaces are an L3 design product"}
+  review_model:
+    {value: {defect_density_per_100kB: 3.0, size_kB: 500, e_careful: 0.60, e_cursory: 0.05, e_levels: [0.0, 0.05, 0.2, 0.4, 0.6], finding_cost_early: 1.0, finding_cost_late: 30.0}, unit: "defects per 100 kB; kB; -", tag: c, name_fa: "مدل فرضی بازبینی طراحی: چگالی عیب، اندازه سند و اثربخشی بازبین دقیق و سطحی", ledger: A-811, note: "teaching values; the measured finding rates of this book are read from the snapshot"}
+  capture:
+    {value: {N_true: 100, e1: 0.6, e2: 0.5, het_cv: [0.0, 0.5, 1.0], trials: 20000, seed: 4102}, unit: "defects; -", tag: c, name_fa: "پارامترهای شبیه‌سازی دو بازبین مستقل برای برآورد لینکلن-پترسن", ledger: A-812, note: "a simulation, with the true count known by construction"}
+  estimate_class:
+    {value: {classes: [5, 4, 3, 2, 1], maturity_lo_pct: [0, 1, 10, 30, 65], maturity_hi_pct: [2, 15, 40, 75, 100], low_pct: [-50, -30, -20, -15, -10], high_pct: [100, 50, 30, 20, 15]}, unit: "% of definition; % of estimate", tag: b, name_fa: "جدول رده‌های برآورد هزینه: بلوغ تعریف پروژه و گستره دقت نشانگر", ledger: A-813, source: "U.S. DOE G 413.3-21A, Cost Estimating Guide (2018), Table 4-2, which quotes AACE International RP 18R-97 (March 2016); read 2026-12-24", note: "the guide prints a range for each END (class 5: -20 to -50 and +30 to +100; class 4: -15 to -30, +20 to +50; class 3: -10 to -20, +10 to +30; class 2: -5 to -15, +5 to +20; class 1: -3 to -10, +3 to +15); the OUTER ends are stored here. The recommended practice itself was not read. The guide says the ranges should not be used to calculate contingency"}
+  maturity_project:
+    {value: {base_estimate_musd: 40.0, sizes_at_gate: [1, 12, 35, 55], gates_fa: ["پیش‌مفهومی", "مفهومی", "مقدماتی", "تفصیلی"], deliverables_total: 200}, unit: "M$ (teaching); % definition; deliverables", tag: c, name_fa: "برآورد پایه فرضی و بلوغ تعریف در پایان هر مرحله برای مثال ۴۱-۳", ledger: A-814, note: "an invented project size so the arithmetic of ranges has a base; no real cost"}
+  trace_definitions:
+    {value: {verified_means: "the section's text includes program output from companion/chNN/expected", widow_means: "a coverage item (requirement) with no section", orphan_means: "a lesson-level section no coverage item cites"}, unit: "-", tag: c, name_fa: "تعریف‌های شمارش ردیابی که درس e-trace به کار می‌برد", ledger: A-815, note: "definitions chosen for the count, not the only possible ones"}
+  wall:
+    {value: {lambda_cm: [13.0, 14.0, 15.0, 16.0], judgment: [0.2, 0.4, 0.3, 0.1], change_days: {paper: 0.125, drawings: 20.0, concrete: 240.0}, wait_pour_days_per_month: 10.0, wait_drawing_days_per_month: 30.0, answer_month: 4.0, extra_concrete_days_per_cm: 3.0, beam_days_per_year: 250}, unit: "cm; -; working days; working days per month; month; working days per cm; d", tag: c, name_fa: "دیوار اتاق سیکلوترون به عنوان مثال فصل: چهار مقدار ممکن طول تضعیف دز و داوری آرش درباره هر کدام، هزینه تغییر در سه مرحله و هزینه انتظار", ledger: A-816, note: "teaching values. The wall itself (thickness for a goal, source, distance, 1000 h/a) is Chapter 34's model with its own register entries. The four lengths are a round list around the 14 cm of Chapter 34 and the 14.7 to 15.2 cm that its measured value becomes at density 2.3; the judgment is not a distribution from data. extra_concrete_days_per_cm is counted in every way of the last page (companion/ch41/wall.py, four_ways), not only for the thicker wall"}
+  drain:
+    {value: {p_wrong: 0.2, change_now_days: 1.0, change_later_days: 30.0, wait_days_per_month: 2.0, answer_month: 5.0, spare_days: 3.0}, unit: "-; working days; working days per month; month; working days", tag: c, name_fa: "جای یک کف‌شوی در کف اتاق سیکلوترون: مثال درس آخرین زمان معقول تصمیم", ledger: A-817, note: "teaching values"}
+  small_loop:
+    {value: {systems_en: [cyclotron, wall, door, foundation, ventilation, duct], systems_fa: ["سیکلوترون", "دیوار", "در", "پی", "تهویه", "جای کانال‌ها"], edges: [[0, 1], [0, 4], [1, 2], [1, 3], [1, 5], [2, 3], [4, 5], [5, 1], [3, 1]], cut: [[5, 1], [3, 1]]}, unit: "directed edges between system indices", tag: c, name_fa: "شش کار پیرامون دیوار اتاق سیکلوترون و اینکه هر کدام منتظر عدد کدام است", ledger: A-818, note: "a teaching list, not the interfaces of a real project"}
+  two_readers:
+    {value: {beads_marked: 40, beads_second: 50, beads_both: 8, first: 24, second: 20, both: 12}, unit: "-", tag: c, name_fa: "شمارش مهره‌ها و دو بازبین نقشه‌های اتاق سیکلوترون", ledger: A-819, note: "invented counts"}

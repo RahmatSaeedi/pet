@@ -1,0 +1,25 @@
+First positive resonance (ENDF/B-VIII.0 parameters; widths in meV)
+
+nuclide  E_r eV    g_J        Gn     Gg   sig_pk b  sig_c,pk b  Delta    zeta
+-------  ------  -----  --------  -----  ---------  ----------  -----  ------
+U-238     6.674  1.000      1.49  22.71  2.426e+04   2.276e+04   53.5   0.452
+Au-197      4.9  0.625        15  121.4  3.681e+04   3.278e+04   50.4   2.706
+In-115    1.457  0.550      2.98     72  3.978e+04    3.82e+04     36   2.084
+Co-59       132  0.562  5.27e+03    470  1.054e+04         863    478  12.005
+Cd-113   0.1787  0.750     0.634  113.5  6.176e+04   6.142e+04   12.7   8.979
+Lu-176   0.1413  0.467    0.0927   62.3  1.292e+04    1.29e+04   9.05   6.891
+Delta = Doppler width at 293.6 K (meV); zeta = Gamma/Delta
+
+Capture resonance integral above 0.5 eV (b), 0 K, stored levels
+nuclide  E_top eV  1/v tail  one-level  numeric  data  diff %
+-------  --------  --------  ---------  -------  ----  ------
+U-238       991.6     1.202      270.4    270.3   277    -2.4
+Au-197      995.6     44.36       1545     1535  1550    -1.0
+In-115        998     90.93       3294     3214  3300    -2.6
+Co-59        9696      16.7      75.84     75.6    74    +2.2
+Cd-113        976      8935       8963    377.8   390    -3.1
+Lu-176      135.4     938.7       1772    855.2  1087   -21.3
+one-level = sum (pi/2) sig_pk Gg/E_r + 2 sigma0 sqrt(E0/0.5 eV)
+(the tail term assumes a 1/v thermal cross section: it fails for
+Cd-113 and Lu-176, whose thermal value comes from a level below
+0.5 eV; Lu-176 levels are resolved only up to 102 eV)

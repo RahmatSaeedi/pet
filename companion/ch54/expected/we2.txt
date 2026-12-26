@@ -1,0 +1,14 @@
+WE 54-2: area/density demand of the toy room, medium growth
+alpha (A-1060, medium) ........... 0.0120 kW/s2
+first head opens at .............. 240.95 s
+fire size then ................... 696.4 kW
+radius with dT >= 48 K ........... 4.5650 m
+area inside it ................... 65.47 m2
+heads at 3 m x 3 m ............... 7.274
+heads, rounded up ................ 8
+sprinkler flow at 6 L/min/m2 ..... 432.0 L/min
+demand with the hose allowance ... 932.0 L/min
+volume in 60 min ................. 55.92 m3
+ideal water at eta 0.5 ........... 8.059 L/min
+demand / fast-growth demand ...... 0.7754
+fast growth: heads ............... 13

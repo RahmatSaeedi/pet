@@ -1,0 +1,138 @@
+{
+ "supply.days_without_product.onsite_cyclotron": {
+  "value": 7.500000000000007,
+  "unit": "d/a",
+  "note": "(1-0.97) x 250 working days (Chapter 5, c)",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "supply.days_without_product.cyclotron_plus_regional_independent": {
+  "value": 0.37500000000000067,
+  "unit": "d/a",
+  "note": "0.03 x 0.05 x 250; no shared cause (Chapter 5, c)",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "supply.days_without_product.cyclotron_plus_regional_shared_cause": {
+  "value": 0.5101500000000008,
+  "unit": "d/a",
+  "note": "shared part 0.02 of the smaller unavailability (Chapter 5, c)",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "supply.interruptions_per_year.daily_model": {
+  "value": 7.275000000000007,
+  "unit": "1/a",
+  "note": "250 a (1-a), a = 0.97; every day independent of the others",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "supply.interruptions_per_year.renewal_model": {
+  "value": 6.250000000000005,
+  "unit": "1/a",
+  "note": "250/(up 38.8 d + repair 1.2 d); exponential up and repair times",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "supply.longest_interruption_mean.daily_model": {
+  "value": 1.20225,
+  "unit": "d",
+  "note": "mean of the longest outage of a year, 20000 simulated years, seed 7373, se 0.0030",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "supply.longest_interruption_mean.renewal_model": {
+  "value": 2.882359653476838,
+  "unit": "d",
+  "note": "same, se 0.0108",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "capacity.suite_scans_per_year.full": {
+  "value": 4500.0,
+  "unit": "1/a",
+  "note": "every slot of two scanners: 18 a day, 250 days",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "capacity.suite_scans_per_year.after_downtime_and_no_show": {
+  "value": 4197.121365212319,
+  "unit": "1/a",
+  "note": "(4500 - 82.0 slots lost, Chapter 60) x (1 - 0.05)",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "capacity.suite_scans_per_year.after_downtime_no_product_and_no_show": {
+  "value": 4071.2077242559485,
+  "unit": "1/a",
+  "note": "as above, and the slots of the 7.5 days without product taken off (causes independent)",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "capacity.scans_over_need_all_tracers": {
+  "value": 0.8369969817952575,
+  "unit": "fraction",
+  "note": "over the yearly need of Chapter 1, 5014.5 scans, no growth",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "reach.f18_km.decay_factor_3": {
+  "value": 53.9813337041613,
+  "unit": "km",
+  "note": "54.0 min of road at a constant 60 km/h; 90 min process and 30 min wait taken off; minutes, not kilometres, decide",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "reach.f18_km.decay_factor_5": {
+  "value": 134.87804697578574,
+  "unit": "km",
+  "note": "134.9 min of road at a constant 60 km/h; 90 min process and 30 min wait taken off; minutes, not kilometres, decide",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "measurement.records_per_period.8_to_6_percent": {
+  "value": 2553.631099750159,
+  "unit": "count",
+  "note": "two-sided 5 per cent test, 80 per cent power, independent records",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "measurement.funnel_bounds_width": {
+  "value": 0.12,
+  "unit": "fraction",
+  "note": "width of the worst-case bounds = share of referrals without a known end",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "measurement.its_level_step_sd.24_pre_24_post": {
+  "value": 0.9260384199791414,
+  "unit": "d",
+  "note": "sd of the least-squares step for the known noise, exact; 4000 simulated series give 0.9308 (A-1447, c)",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ },
+ "measurement.its_classical_interval_coverage.24_pre_24_post": {
+  "value": 0.7825,
+  "unit": "fraction",
+  "note": "share of 4000 intervals meant for 95 per cent that hold the true step; monthly errors with correlation 0.45",
+  "tag": "m",
+  "source": "Chapter 73 teaching models (register group acc73, tag c; Chapters 1, 5 and 60 read by name)",
+  "retrieved": "2026-12-24"
+ }
+}

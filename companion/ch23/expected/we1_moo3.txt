@@ -1,0 +1,27 @@
+WE 23-1: MoO3 capsule in the trap centre, midplane (He, 50 um)
+gamma, neutron, own reactions .... 3.533, 0.0998, 0.400 W/g
+q per gram ....................... 4.033 W/g
+rho, R ........................... 3.283 g/cm3, 6.0 mm
+length of 10 g ................... 2.693 cm
+q''' ............................. 1.3239e+07 W/m3
+q' target, q' wall ............... 1497.3, 324.4 W/m
+film dT .......................... 3.70 K
+wall dT .......................... 0.24 K
+gap mean T ....................... 50.5 C
+h_gap (gas + radiation) .......... 3006.6 W/(m2 K)
+gap dT ........................... 13.21 K
+surface T_s ...................... 57.15 C
+kappa at T_s ..................... 1.2633 W/(m K)
+kappa at T_c ..................... 1.1649 W/(m K)
+mean kappa (Kirchhoff) ........... 1.2142 W/(m K)
+source shape factor f_c .......... 0.948
+target drop ...................... 93.00 K
+centre T_c ....................... 150.15 C
+u_T centre (1 sd, A-448) ......... 37.52 K
+S_q, S_hgap, S_kappa ............. 115.3, -14.2, -93.0 K
+melting temperature (property) ... 795 C
+(T_m - T_c)/u_T .................. 17.2
+same capsule with Ar: T_c ........ 249.8 C
+kappa -25 %: drop rises by (1/0.75 - 1) x drop .. 31.0 K
+kappa -25 %: linear S_kappa x (-0.25) .. 23.3 K
+own reactions off: T_c ........... 138.9 C

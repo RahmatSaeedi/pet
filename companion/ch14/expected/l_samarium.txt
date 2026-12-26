@@ -1,0 +1,37 @@
+Samarium-149 chain (ENDF/B-VIII.0 yields, teaching sigma rule)
+Pm-149 half-life, lambda_P ....... 53.08 h, 3.6274e-06 1/s
+mean life of Pm-149 .............. 76.58 h
+gamma_Pm (cum), gamma_Sm (ind) ... 0.01082, 1.71e-12
+sigma_S, sigma_P thermal group ... 4.0048e+04, 816.8 b
+sigma_S phi at BOL ............... 1.7909e-06 1/s
+1/(sigma_S phi) .................. 6.463 d
+sigma_P phi / lambda_P ........... 0.0101
+
+Equilibrium at the BOL core-average flux
+P_eq, S_eq ....................... 9.7820e+15, 1.9813e+16 1/cm3
+share of Pm reaching Sm .......... 0.99003
+rho_Sm = -gamma/nu ............... -445.2 pcm
+rho_Sm with Pm burnout ........... -440.7 pcm
+rho_Sm in dollars ................ -0.606 $
+EOL mixture gamma_Pm, nu ......... 0.01090, 2.4593
+EOL one-group share gamma/nu ..... 0.00443
+ANL EOL Sm share per produced .... 0.00468
+phi        rho_Sm pcm  S_inf/S_eq  extra pcm  1/(sS phi) d
+---------  ----------  ----------  ---------  ------------
+1.000e+13      -444.2      1.1104      -49.0        28.900
+3.000e+13      -442.2      1.3312     -146.5         9.633
+4.472e+13      -440.7      1.4937     -217.6         6.463
+1.000e+14      -435.3      2.1041     -480.6         2.890
+2.000e+14      -426.0      3.2081     -940.6         1.445
+S_inf/S_eq: long after a shutdown from equilibrium
+
+clean start: 50 % of S_eq ........ 7.86 d
+clean start: 90 % of S_eq ........ 19.07 d
+clean start: 99 % of S_eq ........ 34.09 d
+after shutdown: 50 % of the rise .. 2.21 d
+after shutdown: 90 % of the rise .. 7.35 d
+closed form ln(1/(1-x))/lambda_P, x=0.9 .. 7.35 d
+restart after 10 d: S/S_eq at restart .. 1.4722
+  minimum S/S_eq after restart ... 0.9431
+  time of the minimum ............ 8.91 d
+  S/S_eq 30 d after restart ...... 0.9958

@@ -1,0 +1,22 @@
+T0 (kT0 = 0.0253 eV) ............. 293.6 K
+kT0 from CODATA k_B .............. 25.3005 meV
+speed at kT0 ..................... 2200.1 m/s
+
+T C     T K  kT meV  <E>n meV  <E>phi meV  v_T m/s  v_mean m/s  1/v factor
+---  ------  ------  --------  ----------  -------  ----------  ----------
+20   293.15  25.262    37.893      50.523     2198        2481      0.8869
+38   311.15  26.813    40.219      53.626     2265        2556      0.8609
+50   323.15  27.847    41.770      55.694     2308        2604      0.8447
+60   333.15  28.709    43.063      57.417     2344        2644      0.8320
+<E>n: mean energy of the neutron density (3kT/2); <E>phi: of the
+flux (2kT); 1/v factor = (sqrt(pi)/2) sqrt(T0/T) = sigma_avg/sigma0
+
+Numerical checks at 38 C (trapezoid rule on a log grid)
+integral of n(E) dE .............. 1.000000
+mean energy of n(E) / kT ......... 1.50000
+mean energy of phi(E) / kT ....... 2.00000
+<sigma>_phi / sigma0 (numeric, 1/v) .. 0.86086
+(sqrt(pi)/2) sqrt(T0/T) .......... 0.86087
+v_mean / v0 at 38 C .............. 1.16165
+share of n(E) above 5 kT ......... 1.86e-02
+share of n(E) above 0.5 eV ....... 3.98e-08

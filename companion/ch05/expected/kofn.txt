@@ -1,0 +1,14 @@
+Three independent suppliers, each available 0.95 per day
+working j  P(exactly j)
+---------  ------------
+0              0.000125
+1              0.007125
+2              0.135375
+3              0.857375
+sum of probabilities ............. 1.000000
+
+need k of 3  P(at least k)
+-----------  -------------
+1                 0.999875
+2                 0.992750
+3                 0.857375

@@ -1,0 +1,21 @@
+synthesis time ................... 30 min
+non-decay-corrected yield ........ 0.600
+decay-corrected yield ............ 0.725
+ratio dc / ndc = exp(lambda t_s) .. 1.2086
+
+case                               A_EOB MBq  error %
+---------------------------------  ---------  -------
+correct (dc yield in stage model)       1774     +0.0
+error 1: dc taken as practical          1468    -17.3
+error 2: ndc in stage model             2144    +20.9
+
+C-11 (T1/2 20.36 min), 30 min synthesis, decay-corrected yield 0.45,
+1.5 GBq wanted at the end of synthesis
+lambda t_s ....................... 1.021
+exp(lambda t_s) .................. 2.776
+practical yield .................. 0.162
+case                            A at start GBq  error %
+------------------------------  --------------  -------
+correct                                   9.25       +0
+error 1: dc taken as practical            3.33      -64
+error 2: decay counted twice             25.69     +178

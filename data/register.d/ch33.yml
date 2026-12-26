@@ -1,0 +1,40 @@
+# Chapter 33 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group ch33 (tag c): teaching values of Chapter 33 (photon and
+# neutron shielding theory), ledger ids A-640 ... A-653 (A-654 ... A-659 unused).
+# Nothing here is a limit, a design goal, a shielding specification or an
+# adequacy claim: every value is an illustrative planning number that makes a
+# calculation possible. Chapter 32's source inventory was not yet published when
+# this chapter was written, so the sources are teaching sources (U-321); when
+# Chapter 32 publishes its values the examples should be re-pointed to them.
+# Open items: U-320 ... U-329 (see the HTML comments of chapters/33/_33-u-homayoun.qmd).
+
+ch33:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۳۳ (نظریه حفاظ‌سازی فوتون و نوترون)"
+  point_kernel:
+    {value: {nuclide: "F-18", activity_GBq: 10.0, distance_m: 1.0, lead_cm: 2.0, concrete_cm: 20.0}, unit: "GBq, m, cm", tag: c, name_fa: "مسئله آموزشی هسته نقطه‌ای: چشمه نقطه‌ای فلوئور ۱۸، فاصله، سرب و بتن", ledger: A-640, note: "a teaching source (not a Chapter 32 value, U-321): 10 GBq of F-18 gives about 1.3 mGy/h in air at 1 m unshielded; 2 cm of lead and 20 cm of concrete are teaching thicknesses, not a barrier design"}
+  line_source:
+    {value: {nuclide: "F-18", length_m: 2.0, activity_per_m_GBq: 1.0, perp_distance_m: [0.5, 1.0, 2.0, 5.0], lead_cm: 0.5}, unit: "m, GBq/m, cm", tag: c, name_fa: "مسئله آموزشی چشمه خطی: لوله انتقال با فعالیت یکنواخت، آشکارساز بر عمود وسط", ledger: A-641, note: "a 2 m transfer line carrying 1 GBq per metre is an illustrative geometry, not a Chapter 32 or Chapter 58 design"}
+  neutron_wall:
+    {value: {concrete_cm: 100.0, h_mass_fraction_scan: [0.005, 0.010, 0.015, 0.022, 0.030], source: "fission spectrum, fast flux 1.0e8 n/cm2/s at the inner face"}, unit: "cm, -", tag: c, name_fa: "مسئله آموزشی کاهش نوترون سریع در بتن: ضخامت یک متر، چند مقدار هیدروژن بتن", ledger: A-642, note: "the fast flux at the face is a teaching value; the hydrogen content of a real concrete is set by its mix and by drying (the removal cross section is dominated by it)"}
+  duct:
+    {value: {section_cm: 30.0, leg1_m: 3.0, leg2_m: 4.0, energy_MeV: 0.511, wall: "concrete", source_GBq: 1.0}, unit: "cm, m, MeV, GBq", tag: c, name_fa: "مسئله آموزشی مجرای با یک خم: مقطع مربعی، دو بازو، چشمه ۵۱۱ کیلوالکترون‌ولتی", ledger: A-643, note: "illustrative duct; the wall albedo is computed by this chapter's Monte Carlo (tag m), not read from a published albedo table (U-325)"}
+  skyshine:
+    {value: {energy_MeV: 1.0, rate_per_s: 10000000000.0, distances_m: [100.0, 200.0, 300.0, 500.0], medium: "air"}, unit: "MeV, 1/s, m", tag: c, name_fa: "مسئله آموزشی پراکندگی از آسمان: باریکه قائم از بالای بام، آشکارساز روی زمین", ledger: A-644, note: "ground reflection and the building are not modelled; the published empirical forms were not retrievable (U-324)"}
+  lead_glass:
+    {value: {glass_thickness_cm: 1.0, energies_MeV: [0.06, 0.08, 0.10, 0.15, 0.2, 0.3, 0.511, 1.0]}, unit: "cm, MeV", tag: c, name_fa: "مسئله آموزشی هم‌ارز سربی شیشه سربدار: ضخامت شیشه و انرژی‌های تک‌انرژی", ledger: A-645, note: "monoenergetic equivalence; the regulatory lead-equivalence is defined at stated X-ray qualities, which this book does not copy"}
+  capture:
+    {value: {thermal_flux_face_n_cm2_s: 1000000.0, borated_layer_cm: 1.0, boron_wt_fraction: 0.05, wall_material: "concrete"}, unit: "n/cm2/s, cm, -", tag: c, name_fa: "مسئله آموزشی گامای گیراندازی: شار حرارتی روی سطح بتن، لایه پلی‌اتیلن بوردار", ledger: A-646, note: "teaching flux and layer; natural boron (the book does not use enriched boron)"}
+  mc_settings:
+    {value: {n_hist: 1000000, n_batch: 10, shell_mfp: 0.5, analog_max_mfp: 10.0, max_mfp: 16.0, n_hist_split: 200000, seed: 33, split_mfp: 2.0, split_factor: 5, e_cut_MeV: 0.021}, unit: "-, mfp, MeV", tag: c, name_fa: "تنظیم‌های مونت‌کارلوی فوتون این فصل: تعداد تاریخچه، دسته‌ها، پهنای پوسته، شکافتن هندسی", ledger: A-647, note: "numerical settings of the book's own Monte Carlo; they are chosen so that the standard error is a few percent out to 10 mfp (analog) and out to 16 mfp (geometry splitting), not tuned to any reference"}
+  vr_slab:
+    {value: {thickness_mfp: 15.0, scattering_ratio: 0.7, n_hist: 200000, seed: 331}, unit: "mfp, -", tag: c, name_fa: "مسئله آموزشی کاهش واریانس: تیغه تک‌سرعتی با پراکندگی همسانگرد، عبور از تیغه", ledger: A-648, note: "one-speed isotropic slab: the transmitted fraction is compared with the Chapter 7 S_N program (D-072)"}
+  ch23_kernel:
+    {value: {medium: "water", energy_MeV: 1.25, radii_cm: [4.0, 10.0, 20.0, 40.0]}, unit: "MeV, cm", tag: c, name_fa: "مقایسه با هسته جذب انرژی فصل ۲۳: آب، ۱٫۲۵ مگاالکترون‌ولت (انرژی مقایسه همان فصل)", ledger: A-649, note: "the Chapter 23 kernel is K(r) = mu_a exp(-mu_a r) / (4 pi r^2); this chapter adds the buildup it left out (D-935(b) deferral)"}
+  b10_abundance_teaching:
+    {value: {fraction: 0.199}, unit: "-", tag: c, name_fa: "فراوانی ایزوتوپی بور-۱۰ در بور طبیعی (مقدار آموزشی؛ ردیفی در داده‌های کتاب نیست)", ledger: A-650, note: "teaching value held in the programs l_neutron.py and l_order.py; the book's data have no B-10 abundance row"}
+  boron_atomic_weight_teaching:
+    {value: {amu: 10.8}, unit: "g/mol", tag: c, name_fa: "جرم اتمی بور (مقدار آموزشی گردشده؛ داده کتاب ۱۰٫۸۱ است)", ledger: A-651, note: "rounded teaching value; the book's atomic_weight.B is 10.81 (CIAAW), a 0.09 % difference not propagated"}
+  opening_wall:
+    {value: {material: "concrete", thickness_cm: 77.0, energy_MeV: 1.0, beam: "wide parallel beam, normal incidence"}, unit: "cm, MeV", tag: c, name_fa: "معمای آغاز فصل ۳۳: باریکه پهن موازی یک مگاالکترون‌ولتی بر دیوار بتنی", ledger: A-652, note: "chosen so that the exponential law gives about one photon in 100 000; an exercise in arithmetic, not a recommended thickness"}
+  wall_runs:
+    {value: {beam_histories: 200000, puzzle_histories: 600000, independent_runs: [8, 16, 24]}, unit: "-", tag: c, name_fa: "تنظیم اجراهای مونت‌کارلو روی دیوار محدود، مجرا و لایه‌ها", ledger: A-653, note: "settings of companion/ch33/wall_runs.py: runs with fixed seeds; the standard error is the spread of the independent runs"}

@@ -1,0 +1,25 @@
+One shot: air, cycle and the book's other transit numbers
+round trip, this model (both ways equal) .. 4.028 s
+Chapter 26 transit out (A-503) ... 4.0 s
+Chapter 26 transit back (A-503) .. 6.0 s
+Chapter 26 round trip ............ 10.0 s
+model / Chapter 26 round trip .... 0.403
+length with t_out = 4 s at same dp .. 94.5 m
+net pressure for half the time, times .. 4.74
+dp with t_out = 4 s at L = 60 m .. 0.1029 bar
+dp with t_back = 6 s at L = 60 m .. 0.0546 bar
+kinetic energy of capsule plus air at v_ss .. 32.14 J
+
+free air per round trip .......... 69.08 L
+shots per hour ................... 6
+free air per minute from shots ... 6.908 L/min
+tube volume ...................... 29.45 L
+pressure-energy of one shot (dp * V) .. 1030.8 J
+capsule kinetic energy at v_ss ... 12.1019 J
+ratio (most of it is friction heat) .. 85
+
+L m  t_one_way s
+---  -----------
+30         0.748
+60         2.014
+120        5.772

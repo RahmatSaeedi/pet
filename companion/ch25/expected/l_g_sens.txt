@@ -1,0 +1,34 @@
+Elasticity E = dln A / dln x of the 7 d EOB activity (Lu direct)
+input                E at 7 d  E at 3 d  E at 14 d
+-------------------  --------  --------  ---------
+phi_th (all fluxes)    0.7621    0.9005     0.5042
+sigma0 Lu-176          0.7962    0.9088     0.5781
+Westcott g             0.7962    0.9088     0.5781
+f = phi_th/phi_epi    -0.0102   -0.0116    -0.0074
+sigma Lu-177          -0.0443   -0.0199    -0.0813
+E = 1 means a 1 % change of the input changes A by 1 %
+E of the flux at t* .............. 0.562
+E of sigma0 at t* ................ 0.628
+day on which E of the flux is zero .. 26.5 d
+flux 5 % lower, 7 d: activity changes by .. -3.9 %
+
+t* at nominal flux ............... 12.482 d
+t* with phi_th +10 % ............. 11.897 d
+
+Monte Carlo, 20000 samples, seed 25, A(7 d) / A nominal
+mean ............................. 0.9991
+standard deviation ............... 0.0859
+relative sd ...................... 0.0860
+percentile 5 ..................... 0.8611
+percentile 50 .................... 0.9964
+percentile 95 .................... 1.1443
+
+Relative sd of A(7 d) with ONE input varied
+input  rel sd
+-----  ------
+phi    0.0758
+sig    0.0276
+g      0.0239
+f      0.0013
+burn   0.0188
+quadrature sum of the five ....... 0.0862

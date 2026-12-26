@@ -1,0 +1,17 @@
+% Chapter 36: cumulative decay heat of the one-cycle core against the heat the pool takes up to 100 C. Data: ch36-heat.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=130, ymin=0, ymax=60, height=68mm, xtick={0,30,60,90,121}, ytick={0,10,20,30,40,50,60},
+      xlabel={زمان پس از خاموشی (روز)}, ylabel={گرما (گیگاژول)}]
+    \addplot[s1] table[x=d, y=one, col sep=comma] {data/ch36-heat.csv};
+    \addplot[s5, domain=0:130] {51.46};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(1,4.72) (7,15.27) (30,32.05) (121.4,51.46)};
+    \draw[cInkB, densely dotted] (axis cs:121.4,0) -- (axis cs:121.4,51.46);
+    \node[note, text=cInk, anchor=south west] at (axis cs:2,52.2) {گرمای لازم برای رسیدن آب به $100$ درجه: $51.5$};
+    \node[note, text=cInk, anchor=west] at (axis cs:9,14.6) {یک هفته: $15.3$};
+    \node[note, text=cInk, anchor=west] at (axis cs:32,30.6) {سی روز: $32.0$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:62,39) {گرمای قلب یک‌چرخه‌ای};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

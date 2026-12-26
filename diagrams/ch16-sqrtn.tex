@@ -1,0 +1,16 @@
+% Chapter 16, WE 16-1: standard deviation of 30 independent estimates of the
+% uncollided transmission (optical thickness 2) against the number of
+% histories, with the prediction sqrt(p(1-p)/N). Data: diagrams/data/ch16-sqrtn.csv
+% (we1_sqrtn.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=60, xmax=1.6e6, ymin=2e-4, ymax=6e-2,
+      xlabel={تعداد تاریخچه‌ها $N$}, ylabel={انحراف معیار برآورد}]
+    \addplot[s1] table[x=N, y=sd_theory, col sep=comma] {data/ch16-sqrtn.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c2] table[x=N, y=sd_reps, col sep=comma] {data/ch16-sqrtn.csv};
+    \legend{{پیش‌بینی $\sqrt{p(1-p)/N}$}, {۳۰ تکرار مستقل}}
+    \node[note, anchor=south west] at (axis cs:3e4,4e-3) {شیب $-1/2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

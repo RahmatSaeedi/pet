@@ -1,0 +1,26 @@
+Demand curve dp(G) of a uniformly heated channel (HEM teaching model)
+hot-channel mean heat flux at 10 MW .. 385.2 kW/m2
+nominal hot-channel mass flux G0 .. 3043 kg/(m2 s)
+T_sat at the channel outlet (Ch 20) .. 112.33 C
+x mean  q kW/m2  G_min/G0  R at min  G_sat/G0
+------  -------  --------  --------  --------
+1.0       385.2    0.2091     0.993    0.2077
+2.5       962.9    0.5211     0.996    0.5192
+4.0      1540.6    0.8330     0.997    0.8307
+G_sat = mass flux at which the outlet just reaches saturation
+
+the curve at the 10 MW hot-channel flux (x mean 1.0):
+G/G0    x_out  dp_f kPa  dp_a kPa  dp kPa
+----  -------  --------  --------  ------
+1.00  0.00000    16.576     0.000  16.576
+0.50  0.00000     4.928     0.000   4.928
+0.30  0.00000     2.016     0.000   2.016
+0.21  0.00000     1.080     0.000   1.080
+0.18  0.02157     1.981     6.665   8.646
+0.15  0.05394     4.978    11.573  16.551
+0.12  0.10248     8.965    14.073  23.037
+rho_l / rho_v at saturation ...... 976.5
+flat supply at dp(G0) ............ 16.576 kPa
+  crossings G/G0 ................. 0.0227  0.1499  1.0000
+  peak of the demand curve ....... 27.28 kPa at G/G0 0.077
+HEM rise at G0 (wall flux only, c_p at T_in+10) .. 15.436 K

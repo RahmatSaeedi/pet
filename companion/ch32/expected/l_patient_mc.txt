@@ -1,0 +1,12 @@
+water cylinder, uniform F-18, air kerma relative to a bare point
+R cm  far, uncoll.  far, all      se  1 m, uncoll.  1 m, all      se
+----  ------------  --------  ------  ------------  --------  ------
+9           0.5314    0.8157  0.0016        0.4387    0.6758  0.0008
+12          0.4460    0.7447  0.0011        0.3715    0.6211  0.0013
+15          0.3846    0.6840  0.0009        0.3207    0.5703  0.0010
+far: square to the axis, body small against the distance;
+1 m: ring at 1 m from the axis, 20 cm high, at mid height
+detector 1 m from the chest: distance from the axis .. 112 cm
+  all photons, relative to a bare point there .. 0.6420
+  standard error ................. 0.0014
+  relative to a bare point at 1 m .. 0.5118

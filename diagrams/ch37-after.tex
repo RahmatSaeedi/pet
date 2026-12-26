@@ -1,0 +1,19 @@
+% Chapter 37: slow benchmark loss of flow (tau 25 s, 12 MW): flow and mean plate
+% temperature to 200 s. Data: data/ch37-after.csv (l_lof.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=top, height=48mm, xmin=0, xmax=200, ymin=-0.12, ymax=1.05,
+      xticklabels={}, ylabel={دبی نسبت به آغاز}]
+    \addplot[s1] table[x=t, y=flow, col sep=comma] {data/ch37-after.csv};
+    \draw[sLimit] (axis cs:0,0) -- (axis cs:200,0);
+    \node[note, anchor=south west] at (axis cs:88,0.06) {صفر در $86\ \mathrm{s}$، سپس رو به بالا};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.south)}, anchor=north, yshift=-6mm, height=52mm, xmin=0, xmax=200,
+      ymin=36, ymax=68, xlabel={زمان ($\mathrm{s}$)}, ylabel={دمای میانگین صفحه‌ها ($^\circ\mathrm{C}$)}]
+    \addplot[s2] table[x=t, y=mean, col sep=comma] {data/ch37-after.csv};
+    \node[note, anchor=south west] at (axis cs:7,61) {قله نخست: $61.2$};
+    \node[note, anchor=south west] at (axis cs:92,62.8) {قله دوم: $62.8$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

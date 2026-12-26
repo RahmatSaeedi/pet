@@ -1,0 +1,25 @@
+Scores 0-10 and weighted totals for screening and design
+method      accuracy  cost  transparency  geometry  data  screen  design
+----------  --------  ----  ------------  --------  ----  ------  ------
+1G diff            4    10            10         3     6    7.80    5.45
+FG diff 3D         7     7             7         7     7    7.00    7.00
+S_N                8     4             5         7     8    5.80    6.90
+MC                10     2             4        10     9    5.65    8.20
+screen: accur 0.15, cost 0.30, trans 0.30, geome 0.10, data 0.15
+design: accur 0.40, cost 0.10, trans 0.15, geome 0.25, data 0.10
+
+id                        question  min mfp  absorber     use
+--  ------------------------------  -------  --------  ------
+Q1        bare-core leakage screen   125.00        no  screen
+Q2  thermal flux in the water trap     0.26        no  design
+Q3  worth of a Cd/Hf control blade     0.26       yes  design
+Q4  thermal albedo of the graphite     3.25        no  screen
+Q5   Cd-covered target in the trap     0.26       yes  screen
+
+id               allowed methods      chosen
+--  ----------------------------  ----------
+Q1  1G diff, FG diff 3D, S_N, MC     1G diff
+Q2           FG diff 3D, S_N, MC          MC
+Q3                       S_N, MC          MC
+Q4  1G diff, FG diff 3D, S_N, MC     1G diff
+Q5           FG diff 3D, S_N, MC  FG diff 3D

@@ -1,0 +1,10 @@
+% Chapter 52: Three states after a loss of supply.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkC, minimum width=32mm] (a) at (10,0) {شبکه برگشته}; \node[blkA, minimum width=32mm] (b) at (5,1.5) {شبکه قطع\\دیزل در کار}; \node[blkWarn, minimum width=32mm] (c) at (5,-1.5) {بی‌برقی کامل};
+  \draw[flow] (b.east) -- node[note, above, sloped] {$\mu=0.25$} (a.north west); \draw[flow] (c.east) -- node[note, below, sloped] {$\mu=0.25$} (a.south west); \draw[flow] (b) -- node[note, right] {$\lambda=0.001$} (c);
+  \draw[flowinfo] (0.6,1.5) -- node[note, above] {$0.99$} (b.west); \draw[flowinfo] (0.6,-1.5) -- node[note, above] {$0.01$} (c.west); \node[note] at (0.2,0) {لحظه\\قطع برق};
+\end{tikzpicture}}
+\end{document}

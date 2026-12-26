@@ -1,0 +1,43 @@
+% Chapter 64: map; supplementary lessons in dashed boxes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{lesson/.style={blk, minimum width=27mm, text width=25mm, minimum height=9mm, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=27mm, text width=25mm, minimum height=11mm, font=\footnotesize] (h0) at (10.2,0) {نمونه\\چه می‌گوید؟};
+  \node[lesson, draw=c1] (l00) at (10.2,-1.6) {بیست قطعه سالم};
+  \draw[flow, draw=cInkB] (h0) -- (l00);
+  \node[lesson, draw=c1] (l01) at (10.2,-2.8) {شمردن قطعه‌ها};
+  \draw[cInkB, line width=0.5pt] (l00) -- (l01);
+  \node[lesson, draw=c1] (l02) at (10.2,-4.0) {معیوب‌های کنار هم};
+  \draw[cInkB, line width=0.5pt] (l01) -- (l02);
+  \node[lesson, draw=c1] (l03) at (10.2,-5.2) {خطای اندازه‌گیری};
+  \draw[cInkB, line width=0.5pt] (l02) -- (l03);
+  \node[blkB, minimum width=27mm, text width=25mm, minimum height=11mm, font=\footnotesize] (h1) at (6.8,0) {بازرسی\\چه می‌بیند؟};
+  \node[lesson, draw=c2] (l10) at (6.8,-1.6) {نقطه توقف};
+  \draw[flow, draw=cInkB] (h1) -- (l10);
+  \node[lesson, draw=c2] (l11) at (6.8,-2.8) {احتمال آشکارسازی};
+  \draw[cInkB, line width=0.5pt] (l10) -- (l11);
+  \node[lesson, draw=c2] (l12) at (6.8,-4.0) {عیب‌های مانده};
+  \draw[cInkB, line width=0.5pt] (l11) -- (l12);
+  \node[lesson, draw=c2] (l13) at (6.8,-5.2) {بازرسی دوم};
+  \draw[cInkB, line width=0.5pt] (l12) -- (l13);
+  \node[extra, draw=c2] (l14) at (6.8,-6.4) {احراز صلاحیت};
+  \draw[cInkB, line width=0.5pt] (l13) -- (l14);
+  \node[blkC, minimum width=27mm, text width=25mm, minimum height=11mm, font=\footnotesize] (h2) at (3.4,0) {بتن};
+  \node[lesson, draw=c3] (l20) at (3.4,-1.6) {پراکندگی مقاومت};
+  \draw[flow, draw=cInkB] (h2) -- (l20);
+  \node[lesson, draw=c3] (l21) at (3.4,-2.8) {کران پایین مقاومت};
+  \draw[cInkB, line width=0.5pt] (l20) -- (l21);
+  \node[blkD, minimum width=27mm, text width=25mm, minimum height=11mm, font=\footnotesize] (h3) at (0.0,0) {سوابق};
+  \node[lesson, draw=c4] (l30) at (0.0,-1.6) {نمودار گزارش‌ها};
+  \draw[flow, draw=cInkB] (h3) -- (l30);
+  \node[lesson, draw=c4] (l31) at (0.0,-2.8) {زنجیره ردیابی};
+  \draw[cInkB, line width=0.5pt] (l30) -- (l31);
+  \node[extra, draw=c4] (l32) at (0.0,-4.0) {پرونده کامل};
+  \draw[cInkB, line width=0.5pt] (l31) -- (l32);
+  \node[extra, draw=c4] (l33) at (0.0,-5.2) {بسته تحویل};
+  \draw[cInkB, line width=0.5pt] (l32) -- (l33);
+  \foreach \u/\v in {h0/h1,h1/h2,h2/h3} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (1.7,-6.4) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

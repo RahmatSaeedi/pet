@@ -1,0 +1,25 @@
+elastic check: central difference, yield force never reached
+  T = 0.10 s: exact   1.50076 mm  c.diff   1.51205 mm  rel +7.5e-03
+  T = 0.30 s: exact  18.52958 mm  c.diff  18.53588 mm  rel +3.4e-04
+  T = 1.00 s: exact  83.61406 mm  c.diff  83.61609 mm  rel +2.4e-05
+
+yield force fy/m = Sa / R.   mu = peak u / uy,  ratio = peak u / elastic Sd
+  T s   R   fy/m g   mu     u/Sd   mu=R rule  (R^2+1)/2 rule
+ 0.10   1   0.6040   1.008   1.008      1.0         1.00
+ 0.10   2   0.3020   9.354   4.677      2.0         2.50
+ 0.10   4   0.1510  29.457   7.364      4.0         8.50
+ 0.10   6   0.1007  68.608  11.435      6.0        18.50
+ 0.30   1   0.8285   1.000   1.000      1.0         1.00
+ 0.30   2   0.4143   2.049   1.024      2.0         2.50
+ 0.30   4   0.2071   5.167   1.292      4.0         8.50
+ 0.30   6   0.1381  13.979   2.330      6.0        18.50
+ 1.00   1   0.3365   1.000   1.000      1.0         1.00
+ 1.00   2   0.1682   2.547   1.273      2.0         2.50
+ 1.00   4   0.0841   4.638   1.159      4.0         8.50
+ 1.00   6   0.0561   5.935   0.989      6.0        18.50
+
+PGA for comparison ............... 0.4209 g
+equivalent damping of a loop cycled to mu: z = 2 (mu - 1) / (pi mu)
+  mu = 1.5: zeta_eq = 0.2122
+  mu = 2.0: zeta_eq = 0.3183
+  mu = 4.0: zeta_eq = 0.4775

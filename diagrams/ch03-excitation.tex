@@ -1,0 +1,24 @@
+% Chapter 3: excitation functions of four PET (p,n) reactions, TENDL-2019
+% (model-based evaluated library, 1 MeV grid, zero below the AME2020
+% threshold), and for O-18 also the IAEA recommended fit to measurements
+% (TECDOC-1211, Table 5.2.5a). Data: diagrams/data/ch03-excitation.csv and
+% ch03-excitation-o18.csv (companion/ch03/excitation.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=20, ymin=0, ymax=950,
+      xlabel={انرژی پروتون در آزمایشگاه (MeV)}, ylabel={سطح مقطع (mb)},
+      xtick={0,2,...,20}, ytick={0,200,400,600,800}]
+    \addplot[s1, line width=1.3pt] table[x=E, y=iaea, col sep=comma] {data/ch03-excitation-o18.csv};
+    \addplot[sInk, densely dotted, draw=c1, line width=1.1pt] table[x=E, y=o18, col sep=comma] {data/ch03-excitation.csv};
+    \addplot[s2] table[x=E, y=ni64, col sep=comma] {data/ch03-excitation.csv};
+    \addplot[s3] table[x=E, y=zn68, col sep=comma] {data/ch03-excitation.csv};
+    \addplot[s4] table[x=E, y=y89, col sep=comma] {data/ch03-excitation.csv};
+    \legend{{$^{18}\mathrm{O}(p,n)$، اندازه‌گیری}, {$^{18}\mathrm{O}(p,n)$، مدل}, {$^{64}\mathrm{Ni}(p,n)$}, {$^{68}\mathrm{Zn}(p,n)$}, {$^{89}\mathrm{Y}(p,n)$}}
+    \node[note, anchor=south] at (axis cs:4.9,510) {$^{18}\mathrm{O}$};
+    \node[note, anchor=south east] at (axis cs:9.6,775) {$^{64}\mathrm{Ni}$};
+    \node[note, anchor=south] at (axis cs:12,850) {$^{68}\mathrm{Zn}$};
+    \node[note, anchor=west] at (axis cs:13.4,865) {$^{89}\mathrm{Y}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

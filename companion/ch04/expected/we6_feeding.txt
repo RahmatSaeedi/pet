@@ -1,0 +1,51 @@
+target level (Tc-99m) ............ 142.6836 keV
+sum of beta feedings ............. 100.09 %
+direct beta feeding of the target .. 82.2 %
+
+Transitions that end on the target level:
+E_gamma keV  from keV      I %     alpha  I(1+alpha) %
+-----------  --------  -------  --------  ------------
+777.921       920.637  4.30660  5.85e-04       4.30912
+366.421       509.125  1.20048  9.02e-03       1.21131
+528.788       671.500  0.05319  4.00e-03       0.05340
+391.700       534.440  0.00317  0.00e+00       0.00317
+986.440      1129.123  0.00146  0.00e+00       0.00146
+1056.200     1198.880  0.00109  0.00e+00       0.00109
+861.200      1004.075  0.00073  0.00e+00       0.00073
+
+Beta-fed levels and the probability of reaching the target:
+level keV   beta %  P(reach)  contribution %
+---------  -------  --------  --------------
+1198.880    0.0021    0.7126          0.0015
+1172.220    0.0019    0.0000          0.0000
+1141.862    0.1110    0.0000          0.0000
+1129.123    0.0120    1.0000          0.0120
+1004.075    0.1460    0.0244          0.0036
+920.637    16.4000    0.2613          4.2846
+671.500     0.0570    1.0000          0.0570
+509.125     1.1600    1.0000          1.1600
+142.684    82.2000    1.0000         82.2000
+
+estimate 1: inflow ............... 87.78 %
+estimate 2: bypass ............... 87.51 %
+estimate 3: path by path ......... 87.72 %
+scaled to beta sum 100: 1, 2, 3 .. 87.70, 87.52, 87.64 %
+Monte Carlo mean, scaled estimate 3 .. 87.64 %
+Monte Carlo standard deviation ... 0.21 %
+
+Where the spread of the three comes from: level 920.6
+level 920.6: in (beta), out ...... 16.40, 16.57
+with 16.57 in place of 16.40: 1, 2, 3 .. 87.56, 87.54, 87.54 %
+
+Fourth count, from the ground floor: 100 minus all that arrives
+below Tc-99m without passing it (level 181.1 counts here)
+level 181.1: in, out ............. 12.45, 11.85
+estimate 4 ....................... 88.13 %
+
+DDEP/LNHB evaluation of Mo-99 (comparison, read 2026-12-11)
+total feeding, tables file ....... 0.876(19)
+total feeding, comments file ..... 87.65(19) %
+its alpha for the 40.6 keV transition .. 4.18
+level 181.1 out, with that alpha .. 12.32
+estimate 4, with that alpha ...... 87.65 %
+estimates 1, 2, 3, with that alpha (no change) .. 87.70, 87.52, 87.64 %

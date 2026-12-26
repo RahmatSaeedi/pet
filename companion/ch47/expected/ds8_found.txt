@@ -1,0 +1,37 @@
+DS-VIII task 4: force on the footing against elastic answer
+weight of the three-storey model .. 5395.5 kN
+base shear over weight, per g of ground .. 1.814
+same at the 475 a level .......... 0.4393
+force coefficient of the footing .. 0.1211
+ratio ............................ 3.628
+  SC-A  shear/weight 0.447   e = 2 m x that = 0.894 m
+  SC-B  shear/weight 0.564   e = 2 m x that = 1.127 m
+  SC-C  shear/weight 0.766   e = 2 m x that = 1.532 m
+  SC-D  shear/weight 1.137   e = 2 m x that = 2.274 m
+e of the footing; B/6; B/2 ....... 0.242; 0.333; 1.000 m
+pressure at the two edges; mean .. 259, 41; 150 kPa
+SC-D building over footing ....... 9.39
+  = level x half x building ...... 2.59 x 2 x 1.81
+strip, N_gamma upper bound: e = 0, e .. 4.065, 2.828
+strip, N_gamma no surcharge: e = 0, e .. 3.443, 2.437
+
+buried empty tank
+weight, uplift at the flood level .. 3119.2, 2975.3 kN
+factor: flood level, water at 2 m .. 1.0484, 1.3440
+rise of the water that uses the margin .. 0.205 m
+same as pressure under the base .. 2.01 kPa
+k_v* if the uplift stays constant .. 0.04615
+same, water at 2 m ............... 0.256
+class    k_v   uplift constant: flood, 2 m    water lighter too: flood, 2 m
+SC-A   0.123           0.9192   1.178                 1.0484   1.344
+SC-B   0.155           0.8855   1.135                 1.0484   1.344
+SC-C   0.211           0.8271   1.060                 1.0484   1.344
+SC-D   0.313           0.7199   0.923                 1.0484   1.344
+
+waters
+fire and rain, net; with 20 percent .. 443.1; 531.8 m3
+pool of Chapter 46 ............... 280 m3
+design + pool (two bases) ........ 812 m3
+one scenario, one margin ......... 868 m3
+first crack along the foot, 28 m .. 1.49 m3/day
+pool volume over that ............ 187 days

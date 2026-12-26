@@ -1,0 +1,25 @@
+equipment tuned to mode 1 (3.18 Hz), top floor; base record and 40 records
+zeta_e  base record   mean of 40   sd     se(mean)   1/(2 zeta)
+  0.01      16.164      20.126   4.863     0.769        50.00
+  0.03       8.960      12.157   2.729     0.431        16.67
+  0.10       4.005       5.577   1.054     0.167         5.00
+n records ........................ 40
+floor ZPA: mean, sd over records .. 1.4813 g
+sd ............................... 0.2108 g
+ground Sa(f1) 5 percent: mean .... 1.1150 g
+sd ............................... 0.1565 g
+coefficient of variation of ISRS(3 %) .. 0.2244
+mean ISRS(3 %) / mean Sa(f1) ..... 10.903
+
+cycles in the strong phase, and cycles needed to build 90 percent
+strong-shaking window (2 s to 10 s) .. 8.0 s
+cycles of 3.18 Hz in it .......... 25.5
+  zeta_e 0.01: ln(10)/(2 pi zeta) =   36.65 cycles
+  zeta_e 0.03: ln(10)/(2 pi zeta) =   12.22 cycles
+  zeta_e 0.10: ln(10)/(2 pi zeta) =    3.66 cycles
+bandwidth of the floor signal 2 z_s f1 .. 0.318 Hz
+bandwidth of the equipment 2 z_e f1 .. 0.191 Hz
+
+floor ratio at tuning (3 percent): ISRS(floor j) / ISRS(floor 3), base record
+  0.3931 0.7548 1.0000
+  mode 1 shape ratios: 0.3750 0.7500 1.0000

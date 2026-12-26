@@ -1,0 +1,17 @@
+Number densities and 2200 m/s macroscopic cross sections (1/cm);
+Sig_s free: free-atom elastic (valid above ~1 eV); Sig_s bound:
+rigidly bound atom (Sears 1992, low-energy limit); Cd: element
+
+material    N 1/cm3      Sig_a  Sig_s,f  Sig_s,b     lam_a  lam_s,f  lam_s,b
+--------  ---------  ---------  -------  -------  --------  -------  -------
+H2O 38 C  6.639e+22    0.02209    1.486    5.586     45.28    0.673    0.179
+Al        6.024e+22    0.01392  0.08494  0.09054     71.86     11.8       11
+graphite  8.524e+22  0.0002983    0.404   0.4731      3352     2.48     2.11
+Be        1.235e+23  0.0009385   0.7594   0.9422      1066     1.32     1.06
+Cd        4.634e+22      116.8   0.3012   0.3012  0.008564     3.32     3.32
+densities (g/cm3): H2O 0.993, Al 2.699, graphite 1.7, Be 1.848, Cd 8.65
+Sig_s,f: free atom; Sig_s,b: bound atom
+lam = 1/Sigma, mean free path in cm; N for H2O: H atoms (2 per molecule)
+
+H2O: Sig_s free / Sig_a .......... 67.3
+H2O: Sig_s bound / Sig_a ......... 252.9

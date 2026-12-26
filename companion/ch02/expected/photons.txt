@@ -1,0 +1,56 @@
+Annihilation at rest
+photon energy m_e c^2 ............ 510.999 keV
+acollinearity, Moses k = 0.0022 .. 0.0088 rad FWHM
+  same in degrees ................ 0.504 deg
+  p_T c of the pair .............. 4.50 keV
+  electron energy for that p_T ... 19.8 eV
+acollinearity, Shibuya k ......... 0.557 deg
+blur at centre, Vision D ......... 886 mm
+  Moses .......................... 1.95 mm
+  Shibuya ........................ 2.15 mm
+light crossing time D/c .......... 2.96 ns
+path of light in 1 ns ............ 29.98 cm
+
+Compton scattering of a 511 keV photon
+theta deg  E' keV  lost keV
+---------  ------  --------
+0           511.0       0.0
+10          503.4       7.6
+20          481.9      29.1
+30          450.6      60.4
+45          395.2     115.8
+60          340.7     170.3
+90          255.5     255.5
+120         204.4     306.6
+180         170.3     340.7
+Vision window 435-585 keV: max angle .. 34.4 deg
+Discovery MI window 425-650 keV: max angle .. 37.1 deg
+photopeak FWHM at 9.55 % ......... 48.8 keV
+photopeak share inside Vision window .. 0.9997
+photopeak share inside Discovery MI window .. 1.0000
+(511 - 435) / sigma .............. 3.67
+
+Attenuation at 511 keV (NIST mu/rho, log-log interpolation)
+material  mu/rho cm2/g  rho g/cm3  mu 1/cm  1/mu cm
+--------  ------------  ---------  -------  -------
+water           0.0960      0.998   0.0958   10.439
+LSO             0.1175      7.400   0.8697    1.150
+BGO             0.1352      7.130   0.9643    1.037
+LSO mass fractions: Lu 0.7640, Si 0.0613, O 0.1747
+BGO mass fractions: Bi 0.6710, Ge 0.1749, O 0.1541
+
+water x cm  one photon  pair (chord x)
+----------  ----------  --------------
+10              0.3837          0.3837
+20              0.1472          0.1472
+30              0.0565          0.0565
+40              0.0217          0.0217
+one photon: e^-mu x ; pair: both photons along a chord of x cm
+
+crystal mm  P(LSO)  P(BGO)
+----------  ------  ------
+10           0.581   0.619
+15           0.729   0.765
+20           0.824   0.855
+25           0.886   0.910
+30           0.926   0.945

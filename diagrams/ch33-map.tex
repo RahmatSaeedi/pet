@@ -1,0 +1,34 @@
+% Chapter 33: map. Three heads: photons in matter, sources, neutrons and ways round.
+% Supplementary lessons in dashed boxes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=31mm, text width=29mm, minimum height=9mm, align=center, font=\footnotesize},
+           extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=31mm, text width=29mm] (a) at (12,0) {نمایی $\times$ ضریب انباشت\\فوتون در ماده};
+  \node[blkB, minimum width=31mm, text width=29mm] (b) at (8,0) {چشمه $\times$ هندسه\\هسته نقطه‌ای};
+  \node[blkC, minimum width=31mm, text width=29mm] (c) at (4,0) {نوترون\\و گامای گیراندازی};
+  \node[blkD, minimum width=31mm, text width=29mm] (d) at (0,0) {راه‌هایی که از میان دیوار نمی‌گذرند\\و اطمینان به عدد};
+  \node[lesson, draw=c1] (a1) at (12,-1.6) {باریکه باریک};
+  \node[lesson, draw=c1] (a2) at (12,-2.8) {باریکه پهن};
+  \node[lesson, draw=c1] (a3) at (12,-4.0) {مونت‌کارلوی خودمان};
+  \node[extra, draw=c1] (a4) at (12,-5.2) {برازش و پارامترها};
+  \node[extra, draw=c1] (a5) at (12,-6.4) {دیوار محدود، دو لایه، ماده‌ها};
+  \node[lesson, draw=c2] (b1) at (8,-1.6) {هسته نقطه‌ای};
+  \node[lesson, draw=c2] (b2) at (8,-2.8) {خط، قرص، کره};
+  \node[extra, draw=c2] (b3) at (8,-4.0) {شار، کرما، دز};
+  \node[lesson, draw=c3] (c1) at (4,-1.6) {سطح مقطع زدایش};
+  \node[lesson, draw=c3] (c2) at (4,-2.8) {هیدروژن و بور};
+  \node[lesson, draw=c3] (c3) at (4,-4.0) {گامای گیراندازی};
+  \node[extra, draw=c3] (c4) at (4,-5.2) {ترتیب لایه‌ها};
+  \node[lesson, draw=c4] (d1) at (0,-1.6) {مجرای خمیده};
+  \node[lesson, draw=c4] (d2) at (0,-2.8) {پراکندگی از آسمان};
+  \node[lesson, draw=c4] (d3) at (0,-4.0) {عدم قطعیت};
+  \node[extra, draw=c4] (d4) at (0,-5.2) {کانال و شکاف، شیشه سربدار};
+  \node[extra, draw=c4] (d5) at (0,-6.4) {کاهش واریانس};
+  \foreach \h/\n in {a/a1,b/b1,c/c1,d/d1} \draw[flow, draw=cInkB] (\h) -- (\n);
+  \foreach \u/\v in {a1/a2,a2/a3,a3/a4,a4/a5,b1/b2,b2/b3,c1/c2,c2/c3,c3/c4,d1/d2,d2/d3,d3/d4,d4/d5} \draw[cInkB, line width=0.5pt] (\u) -- (\v);
+  \foreach \u/\v in {a/b,b/c,c/d} \draw[flow, draw=c5] (\u) -- (\v);
+  \node[note] at (8,-6.4) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

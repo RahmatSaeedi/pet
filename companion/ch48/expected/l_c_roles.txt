@@ -1,0 +1,19 @@
+The pool as a store: the teaching pool of Chapter 22 (A-421)
+volume, free surface, depth ...... 200 m3, 24 m2, 10 m
+water density at 38 C ............ 992.97 kg/m3
+mass of water .................... 198.6 t
+heat capacity M cp ............... 830.0 MJ/K
+10 MW over M cp, no removal ...... 43.376 K/h
+time to heat 1 K at 10 MW ........ 83.0 s
+decay heat as the only source (summation basis, one cycle, no removal):
+  +20 K after .................... 194.6 h
+  +62 K after .................... 2912.3 h
+
+The pool as a shield: primary photons through the water above the core
+water column 8.5 m = 850 cm; mu from NIST rows of Chapter 33
+E MeV   mu/rho cm2/g   mu z       exp(-mu z)
+ 1.0      0.07072      59.69   1.194e-26
+ 3.0      0.03969      33.50   2.827e-15
+ 6.0      0.02770      23.38   7.021e-11
+uncollided only: a LOWER bound on what reaches the surface
+(the book holds water buildup factors only to 2 MeV)

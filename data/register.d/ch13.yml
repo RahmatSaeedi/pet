@@ -1,0 +1,128 @@
+# Chapter 13 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Benchmark values (tag b) were read from the IAEA-TECDOC-643 Vol. 3 PDF
+# (https://www-pub.iaea.org/MTCD/Publications/PDF/te_643v3_prn.pdf, accessed
+# 2026-11-19) and checked on page images (research/ch13-notes.md).
+# The feedback coefficients, beta_eff and Lambda are in data/homayoun-register.yml
+# (group hrr); the six delayed families, the RIA definitions and the ANL RIA
+# results are in Chapter 12's overlay (group hrr_kin12) and are used from there.
+# SPERT and BORAX values (group spert13, tag b) come from the published reports
+# IDO-16883 (1964) and Dietrich (1954, declassified 1955).
+# Teaching values (tag c) carry ledger ids A-240 ... A-259.
+
+hrr_safety13:
+  title_fa: "داده‌ها و نتیجه‌های منتشرشده محک ایمنی برای پسخوراند و گذراها (فصل ۱۳)"
+  anl_water_temp_leu:
+    {value: {T_C: [20, 38, 50, 75, 100], keff: [1.01823, 1.01670, 1.01570, 1.01366, 1.01168], drho_1000: [1.478, 0.0, -0.968, -2.950, -4.881]}, unit: "C, -, 1e-3", tag: b, name_fa: "ضریب تکثیر قلب LEU برای تغییر دمای آب به‌تنهایی (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 4 (p. 19)", note: "reference 38 C; drho relative to 38 C"}
+  anl_water_density_leu:
+    {value: {rho_gcm3: [1.0, 0.9982, 0.993, 0.988, 0.975, 0.958, 0.900, 0.800], T_C: [4, 20, 38, 50, 75, 100, 100, 100], keff: [1.01793, 1.01740, 1.01585, 1.01433, 1.01028, 1.00487, 0.98511, 0.94603], drho_1000: [2.011, 1.500, 0.0, -1.475, -5.427, -10.76, -30.72, -72.65]}, unit: "g/cm3, C, -, 1e-3", tag: b, name_fa: "ضریب تکثیر قلب LEU برای تغییر چگالی آب به‌تنهایی و تهی‌شدگی کل قلب (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 5 (p. 20)", note: "all calculations at 23 C; temperatures only label the densities"}
+  anl_fuel_temp_leu:
+    {value: {T_C: [20, 38, 50, 75, 100, 200], keff: [1.01797, 1.01748, 1.01716, 1.01650, 1.01586, 1.01345], drho_1000: [0.473, 0.0, -0.309, -0.948, -1.567, -3.908]}, unit: "C, -, 1e-3", tag: b, name_fa: "ضریب تکثیر قلب LEU برای تغییر دمای سوخت به‌تنهایی (اثر دوپلر، ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 6 (p. 20)"}
+  anl_local_void_leu:
+    {value: {elements: [SFE-2, SFE-3, SFE-4], drho_1000_095: [0.547, 0.547, 0.393], drho_1000_090: [1.190, 1.200, 0.844], all_core_090: 30.25}, unit: "1e-3 (negative)", tag: b, name_fa: "کاهش واکنش‌پذیری با تهی‌شدگی موضعی یک مجموعه (چگالی ۰٫۹۵ و ۰٫۹۰) و کل قلب در محاسبه پنج‌گروهی (ANL، LEU)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 8 (p. 24)"}
+  paret_coeff_leu:
+    {value: {coolant_temp_dollar_per_C: 1.082e-2, void_dollar_per_pct: 0.4047, doppler_dollar_per_C: 3.31e-3}, unit: "$/C, $/% void, $/C (magnitudes, all negative)", tag: b, name_fa: "ضریب‌های پسخوراند به‌کاررفته در مدل PARET برای قلب LEU", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 34 (p. 59)", note: "the basis (temperature range) is not stated; WE 13-8 reconstructs it"}
+  meat_cp_leu:
+    {value: 0.340, unit: "J/(g K)", tag: b, name_fa: "گرمای ویژه مغز سوخت LEU در مدل PARET", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 34 (p. 59)"}
+  clad_cp:
+    {value: 0.892, unit: "J/(g K)", tag: b, name_fa: "گرمای ویژه غلاف آلومینیمی در مدل PARET", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 34 (p. 59)"}
+  clad_k:
+    {value: 1.80, unit: "W/(cm K)", tag: b, name_fa: "رسانندگی گرمایی غلاف در مدل PARET", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 34 (p. 59)"}
+  meat_density_leu:
+    {value: 6.108, unit: "g/cm3", tag: b, name_fa: "چگالی مغز سوخت LEU (UAlx-Al، ۷۲ درصد وزنی U)", source: "IAEA-TECDOC-643 Vol. 3 App. G-3 (JAERI) p. 95", note: "consistent with 390 g U-235 at 20 % in 23 meats of 0.051 x 6.3 x 60 cm and 72 wt% U (research/source-register.md B6)"}
+  channel_inner_width_mm:
+    {value: 66.5, unit: mm, tag: b, name_fa: "پهنای درونی مجموعه میان دو صفحه کناری (پهنای کانال آب)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Fig. 2 (p. 17)"}
+  plates_total:
+    {value: 551, unit: "", tag: b, name_fa: "تعداد کل صفحه‌های سوخت قلب در مدل دوکانالی PARET (یک صفحه داغ و ۵۵۰ صفحه میانگین)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 6.3 (p. 45)", note: "= 21 x 23 + 4 x 17"}
+  moderator_direct_heating:
+    {value: 0.045, unit: "", tag: b, name_fa: "کسر انرژی شکافت که مستقیم در کندکننده نهشته می‌شود (فرض ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 6.3 (p. 45)"}
+  hcf_overpower:
+    {value: 1.2, unit: "", tag: b, name_fa: "ضریب فراتوان در تعریف مسئله گذرای کاهش جریان", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 (p. 12)"}
+  lof_tau_s:
+    {value: [1.0, 25.0], unit: s, tag: b, name_fa: "ثابت زمانی کاهش نمایی جریان در دو مسئله کاهش جریان تند و کند", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 (p. 13)"}
+  lof_trip_flow_fraction:
+    {value: 0.85, unit: "", tag: b, name_fa: "کسر جریان اسمی که در تعریف مسئله فرمان خاموشی را آغاز می‌کند", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 (p. 13)", note: "a problem-definition parameter of the published benchmark, not a setpoint of any reactor"}
+  lof_trip_delay:
+    {value: 0.200, unit: s, tag: b, name_fa: "تأخیر پیش از آغاز درج واکنش‌پذیری منفی در مسئله کاهش جریان", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 (p. 13)"}
+  lof_start_s:
+    {value: 1.0, unit: s, tag: b, name_fa: "زمان آغاز کاهش جریان در محاسبه ANL", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 6.3.1 (p. 45)"}
+  lof_initial_power:
+    {value: 12.0e+6, unit: W, tag: b, name_fa: "توان آغازین در محاسبه کاهش جریان ANL (توان اسمی ضرب در ضریب فراتوان)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 6.3.1 (p. 45)"}
+  anl_lof_fast_leu:
+    {value: {trip_s: 1.16, t_flow15_s: 2.9, fuel_C: 90.3, clad_C: 87.5, outlet_C: 60.3}, unit: "s, C", tag: b, name_fa: "نتیجه‌های منتشرشده ANL برای کاهش جریان تند (ثابت زمانی ۱ ثانیه)، قلب LEU", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 26 (p. 47)", note: "peak hot-channel temperatures; the times printed beside them are not explained in the source (U-121)"}
+  anl_lof_slow_leu:
+    {value: {trip_s: 5.08, t_flow15_s: 48.0, fuel_C: 86.8, clad_C: 83.7, outlet_C: 58.8}, unit: "s, C", tag: b, name_fa: "نتیجه‌های منتشرشده ANL برای کاهش جریان کند (ثابت زمانی ۲۵ ثانیه)، قلب LEU", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 27 (p. 49)"}
+  anl_slow_leu_temps:
+    {value: {fuel_C: 80.6, clad_C: 77.7, outlet_C: 53.9, p_20s_MW: 0.0146, e_20s_MJ: 5.299}, unit: "C, MW, MJ", tag: b, name_fa: "دماهای بیشینه و توان و انرژی در ۲۰ ثانیه، درج کند ۰٫۰۹ دلار بر ثانیه، قلب LEU (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 28 (p. 51)"}
+  anl_fast_leu_temps:
+    {value: {fuel_150_C: 183.4, clad_150_C: 156.7, outlet_150_C: 82.0, fuel_135_C: 114.8, clad_135_C: 108.0, outlet_135_C: 58.2}, unit: "C", tag: b, name_fa: "دماهای بیشینه درج‌های ۱٫۵۰ و ۱٫۳۵ دلار در نیم ثانیه، قلب LEU (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 29 (p. 53)"}
+  anl_selflimited_leu:
+    {value: {period_ms: 11.9, p_peak_MW: 283, t_peak_s: 0.622, e_peak_MJ: 5.56, clad_tm_C: 181, clad_max_C: 263}, unit: "ms, MW, s, MJ, C", tag: b, name_fa: "گذرای خودمحدود درج ۱٫۵۰ دلار در نیم ثانیه بدون خاموشی، قلب LEU (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 34 (p. 59)"}
+  anl_scram_leu_t34:
+    {value: {period_ms: 11.9, p_peak_MW: 148, t_peak_s: 0.613, e_peak_MJ: 2.95, clad_tm_C: 126, clad_max_C: 157}, unit: "ms, MW, s, MJ, C", tag: b, name_fa: "همان گذرا با خاموشی تعریف‌شده در مسئله، قلب LEU (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 34 (p. 59)"}
+  jen_kinetics_leu:
+    {value: {beta_eff: 0.00713, Lambda_us: 38.0}, unit: "-, us", tag: b, name_fa: "کسر مؤثر نوترون‌های تأخیری و زمان نسل قلب LEU در محاسبه JEN (برای نشان دادن پراکندگی میان شرکت‌کنندگان)", source: "IAEA-TECDOC-643 Vol. 3 App. G-5 (JEN) pp. 130-131"}
+
+spert13:
+  title_fa: "داده‌های منتشرشده آزمایش‌های SPERT I و BORAX-I (تاریخچه و روندها)"
+  d1225_l_over_beta_ms:
+    {value: 8.16, unit: ms, tag: b, name_fa: "زمان نسل کاهیده l/beta قلب SPERT I D-12/25", source: "Miller, Sola and McCardell, IDO-16883 (1964) Table II (p. 7)", note: "fit of the report to its own step-transient tests (App. A sec. 7), +-0.04 ms; not an independent measurement, see d1225_noise_l_over_beta_ms"}
+  d1225_noise_l_over_beta_ms:
+    {value: 8.3, unc: 0.4, unit: ms, tag: b, name_fa: "نسبت زمان نسل به کسر نوترون‌های تأخیری از تحلیل افت‌وخیز آماری قلب زیربحرانی D-12/25", source: "IDO-16883 (1964) App. A sec. 7", note: "independent of the step tests"}
+  d1225_core:
+    {value: {u235_kg: 3.8, excess_dollar: 8.2, mw_ratio: 0.66, peak_to_avg: 2.4, void_cents_per_pct: -36, temp_cents_per_C: -2.1}, unit: "kg, $, -, -, cents/%, cents/C", tag: b, name_fa: "مشخصات هسته‌ای قلب SPERT I D-12/25", source: "IDO-16883 Table II (p. 7)"}
+  d1225_runs:
+    {value: {run: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 47, 48, 49, 50, 51, 52, 53, 54], alpha0: [1.08, 1.56, 2.82, 6.14, 10.2, 15.4, 21.3, 29.4, 40.0, 53, 69, 83, 102, 105, 122, 139, 145, 147, 156, 52, 111, 133, 167, 124, 200, 20.2, 132, 145, 218, 8.48, 46.1, 112, 8.93, 45.8, 115, 147, 145, 145, 145, 4.12, 7.14, 47.4, 104, 143, 104, 103, 313], dk_dollar: [0.80, 0.85, 0.92, 0.99, 1.05, 1.10, 1.16, 1.23, 1.32, 1.42, 1.56, 1.67, 1.80, 1.85, 1.99, 2.13, 2.18, 2.20, 2.27, 1.42, 1.90, 2.08, 2.36, 2.00, 2.63, 1.13, 2.03, 2.14, 2.72, 1.03, 1.37, 1.91, 1.03, 1.35, 1.93, 2.20, 2.18, 2.18, 2.18, 0.95, 1.02, 1.38, 1.85, 2.16, 1.85, 1.84, 3.55], p_peak_MW: [0.67, 0.98, 1.50, 3.25, 6.60, 14.2, 27.5, 50.0, 87.0, 141, 210, 290, 380, 430, 530, 630, 690, 685, 745, 120, 395, 555, 890, 505, 1130, 19.1, 510, 620, 1270, 4.50, 107, 460, 5.05, 105, 470, 635, 640, 660, 665, 1.43, 3.80, 110, 350, 620, 380, 360, 2250], e_peak_MWs: [1.84, 1.76, 1.47, 1.13, 1.34, 1.68, 2.25, 2.90, 3.20, 4.05, 4.10, 4.60, 5.15, 5.70, 5.85, 6.00, 6.45, 6.05, 6.60, 3.40, 4.70, 5.55, 7.20, 5.45, 8.35, 1.84, 5.20, 6.40, 8.90, 1.00, 3.40, 5.05, 1.18, 3.60, 5.25, 5.75, 6.00, 6.35, 6.60, 0.91, 0.94, 3.60, 5.00, 6.45, 5.10, 5.05, 13.8]}, unit: "-, 1/s, $, MW, MW s", tag: b, name_fa: "داده‌های گذراهای پله‌ای قلب SPERT I D-12/25 در ۱۹۶۲: عکس دوره، واکنش‌پذیری، توان بیشینه و انرژی تا لحظه بیشینه", source: "IDO-16883 Appendix C, Table C-I (p. 103), read from the page image", note: "runs 22, 33, 37 and 46 (alpha0 1.14 or 0.76 1/s; run 22 has no E(tm)) are omitted; run 54 is the destructive test of 5 November 1962"}
+  d1225_fit:
+    {value: {coef_MW: 0.13, exponent: 1.72, alpha_min: 10, alpha_max: 300}, unit: "MW, -, 1/s", tag: b, name_fa: "برازش منتشرشده توان بیشینه بر حسب عکس دوره در قلب D-12/25", source: "IDO-16883 sec. III.2.2 (p. 9) and Fig. 7"}
+  d1225_destructive:
+    {value: {date: "1962-11-05", dk_dollar: 3.55, period_ms: 3.2, p_peak_MW: 2250, e_peak_MWs: 13.8, e_total_MWs: 30.7, chem_MWs: 4}, unit: "$, ms, MW, MW s", tag: b, name_fa: "آزمایش ویرانگر SPERT I: واکنش‌پذیری، دوره، توان بیشینه، انرژی هسته‌ای و انرژی برآوردی واکنش آلومینیم و آب", source: "IDO-16883 Abstract, Summary and Table C-I"}
+  borax1_destructive:
+    {value: {date: "1954-07-22", rod_worth_pct_k: 4, period_ms: 2.6, p_peak_GW: [13, 20], energy_MWs: 135}, unit: "% k, ms, GW, MW s", tag: b, name_fa: "آزمایش ویرانگر BORAX-I: ارزش میله پرتاب‌شده، دوره، بازه توان بیشینه و انرژی کل", source: "J.R. Dietrich, Experimental investigation of the self-limitation of power during reactivity transients in a subcooled, water-moderated reactor, Borax-I experiments 1954 (USAEC; declassified 17 Aug 1955), Abstract"}
+  t643_spert_compare:
+    {value: {cores: [B-24/32, D-12/25, HEU benchmark], plates: [24, 12, 23], water_mm: [1.65, 4.55, 2.23], temp_coeff_dollar_per_C: [-2.528e-2, -2.801e-2, -1.537e-2], void_dollar_per_pct: [-0.3571, -0.4214, -0.3257], Lambda_us: [50.0, 60.0, 56.0], beta_eff: [0.007, 0.007, 0.0076], peak_to_avg: [2.5, 2.4, 2.52]}, unit: "-, mm, $/C, $/%, us, -, -", tag: b, name_fa: "مقایسه دو قلب SPERT I با قلب HEU محک", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 35 (p. 60)", note: "Doppler negligible in all three"}
+  t643_spert_damage:
+    {value: {heu_step_dollar: 2.35, d1225_melt_alpha: 166, d1225_melt_dollar: 2.36, thermal_stress_alpha: 140}, unit: "$, 1/s", tag: b, name_fa: "نتیجه‌های منتشرشده مقایسه آسیب: پله HEU محک و آستانه‌های قلب D-12/25", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 6.6 (p. 60)", note: "analysis results for an idealised benchmark core and a test core; not limits of any reactor"}
+
+water13:
+  title_fa: "خواص آب سبک در فشار ۱٫۷ بار (برای مدل گرمایی آموزشی)"
+  nist_isobar:
+    {value: {T_C: [20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100], rho: [998.24, 997.08, 995.68, 994.06, 992.25, 990.24, 988.07, 985.72, 983.23, 980.58, 977.79, 974.87, 971.82, 968.64, 965.34, 961.92, 958.38], cp: [4.1838, 4.1811, 4.1796, 4.1791, 4.1792, 4.1800, 4.1812, 4.1828, 4.1848, 4.1872, 4.1899, 4.1931, 4.1966, 4.2006, 4.2051, 4.2100, 4.2155], mu: [0.0010016, 0.00089001, 0.00079722, 0.00071913, 0.00065274, 0.00059578, 0.00054653, 0.00050364, 0.00046605, 0.00043292, 0.00040357, 0.00037743, 0.00035407, 0.00033309, 0.00031419, 0.00029710, 0.00028160], k: [0.59805, 0.60656, 0.61443, 0.62174, 0.62852, 0.63482, 0.64066, 0.64606, 0.65104, 0.65561, 0.65979, 0.66360, 0.66703, 0.67010, 0.67283, 0.67521, 0.67725]}, unit: "C, kg/m3, kJ/(kg K), Pa s, W/(m K)", tag: b, name_fa: "چگالی، گرمای ویژه، گران‌روی و رسانندگی گرمایی آب در ۱٫۷ بار", source: "NIST Chemistry WebBook, fluid properties of water (IAPWS-95), isobar 0.17 MPa, 20-100 C, accessed 2026-11-19"}
+  t_sat_C:
+    {value: 115.15, unit: C, tag: b, name_fa: "دمای اشباع آب در ۱٫۷ بار", source: "NIST Chemistry WebBook, saturation properties at 0.17 MPa, accessed 2026-11-19"}
+  al_density:
+    {value: 2.699, unit: "g/cm3", tag: b, name_fa: "چگالی آلومینیم غلاف", source: "NIST XrayMassCoef Table 1 (same value as materials06.density_Al, Ch 6)"}
+
+ch13:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۱۳ (دینامیک، پسخوراند و پایداری)"
+  thermal_geometry:
+    {value: {flow_channels: 551, heated_faces: 2, clad_on_meat_footprint: true, bypass_fraction: 0.0, coolant_node: "water in the fuel channels"}, unit: "", tag: c, name_fa: "هندسه مدل گرمایی دوگره: یک کانال آب برای هر صفحه، گرما از دو رو، حجم غلاف روی سطح مغز، بدون جریان کنارگذر", ledger: A-240}
+  heat_transfer:
+    {value: {correlation: "Dittus-Boelter Nu = 0.023 Re^0.8 Pr^0.4", flow_exponent: 0.8, property_T: "mean coolant temperature at nominal power"}, unit: "", tag: c, name_fa: "رابطه انتقال گرمای تک‌فاز و وابستگی آن به دبی", ledger: A-241, note: "single-phase only; boiling is outside the model"}
+  feedback_weighting:
+    {value: "core-average fuel temperature for Doppler; core-average coolant temperature for the water temperature and density coefficients; linear coefficients (38-50 C slopes)", unit: "", tag: c, name_fa: "وزن‌دهی پسخوراند در مدل نقطه‌ای", ledger: A-242}
+  step_cases:
+    {value: {P0_W: 10.0e+6, steps_dollar: [0.05, 0.10, 0.20], t_end_s: 600.0}, unit: "W, $, s", tag: c, name_fa: "پله‌های واکنش‌پذیری در پاسخ پله با پسخوراند (WE 13-2)", ledger: A-243}
+  nf_cases:
+    {value: {steps_dollar: [1.1, 1.2, 1.35, 1.5, 2.0, 2.5, 3.0], P0_W: 1.0}, unit: "$, W", tag: c, name_fa: "پله‌های بالای بحرانی آنی در الگوی نوردهایم-فوکس (WE 13-3)", ledger: A-244}
+  stability_cases:
+    {value: {powers_MW: [0.001, 0.01, 0.1, 1.0, 3.0, 10.0, 30.0, 100.0], hyp_coolant_coeff_pcm_per_C: [0.0, 5.0, 10.0, 20.0, 40.0, 80.0], hyp_fuel_coeff_pcm_per_C: [1.0, 2.0, 3.0, 4.0, 4.5], power_search_MW: [1.0, 3000.0]}, unit: "MW, pcm/C, pcm/C, MW", tag: c, name_fa: "توان‌ها، ضریب مثبت فرضی خنک‌کننده، ضریب مثبت فرضی سوخت و بازه جست‌وجوی توان در نقشه پایداری (WE 13-8)", ledger: A-245, note: "hypothetical positive coefficients and powers far above nominal, only to vary the loop gain for teaching; the HRR benchmark coefficients are all negative"}
+  xenon_cases:
+    {value: {large_core_R_cm: 170.0, large_core_H_cm: 370.0, large_core_M2_cm2: 60.0, large_core_kinf: 1.25, large_core_phi: 3.0e+13, radii_cm: [20, 30, 40, 60, 80, 100, 130, 170, 220]}, unit: "cm, cm2, -, n/(cm2 s)", tag: c, name_fa: "قلب بزرگ مقایسه‌ای و شعاع‌ها در مفهوم ناپایداری فضایی زنون (WE 13-10)", ledger: A-246, note: "illustrative large-core values chosen for contrast; not a specific reactor"}
+  solver:
+    {value: {rtol: 1.0e-8, atol: 1.0e-12, method: Radau, max_step_s: 0.01}, unit: "", tag: c, name_fa: "رواداری‌ها و روش انتگرال‌گیر سخت حل‌کننده سینتیک نقطه‌ای با پسخوراند", ledger: A-247}
+  spert_fit_range:
+    {value: [10.0, 300.0], unit: "1/s", tag: c, name_fa: "بازه عکس دوره در برازش دوباره داده‌های SPERT (همان بازه گزارش)", ledger: A-248}
+  low_resonances:
+    {value: {Xe-135: [0.0845, 0.1194], Sm-149: [0.0973, 0.0606]}, unit: "eV (energy of the resonance, total width)", tag: b, name_fa: "انرژی و پهنای کل پایین‌ترین تشدید زنون ۱۳۵ و ساماریم ۱۴۹", source: "ENDF/B-VIII.0, resonance parameters (single level); checked in l_absorbers.py against the Westcott factors of the Chapter 6 overlay"}
+  late_feedback_test:
+    {value: {T_start_C: 110.0, slope_dollar_per_C: 0.04}, unit: "C, $/C", tag: c, name_fa: "آزمون پسخوراند دیررس: پسخوراند منفی افزوده‌ای که بالاتر از یک دمای میانگین سوخت آغاز می‌شود (دو مقدار فرضی)", source: "assumed for a test of the model; no property of the core", ledger: A-254}
+  sens_ranges:
+    {value: {doppler_rel: 0.20, water_rel: 0.10, h_rel: 0.20, cp_rel: 0.10}, unit: "relative (+-)", tag: c, name_fa: "بازه‌های حساسیت گذرای تند (WE 13-11)", ledger: A-249}
+  hot_channel_estimate:
+    {value: "T_clad,hot = T_in + F_RL F_E (T_out - T_in) + F_RL F_z F_E (T_f - T_c) with the core-average node temperatures", unit: "", tag: c, name_fa: "برآورد آموزشی دمای نقطه داغ غلاف از دماهای گره‌های میانگین", ledger: A-250, note: "a bounding teaching estimate; the benchmark uses a two-channel model"}
+  lof_model:
+    {value: {h_flow_exponent: 0.8, end_flow_fraction: 0.15}, unit: "", tag: c, name_fa: "مدل آموزشی کاهش جریان: ضریب انتقال گرما متناسب با توان ۰٫۸ دبی، پایان شبیه‌سازی در ۱۵ درصد جریان", ledger: A-251, note: "no flow reversal or natural circulation in the model"}
+  ramp_quasistatic:
+    {value: {rate_per_s: 1.0e-6, t_end_s: 600.0}, unit: "1/s (0.1 pcm/s), s", tag: c, name_fa: "آهنگ درج شیب‌دار بسیار کند از توان اسمی در درس ردگیری شبه‌ایستا", ledger: A-252, note: "teaching value; not a rate of any reactor operation"}
+  two_lag_hand:
+    {value: {t1_s: 0.1, t2_s: 10.0, a1_dollar: 0.3, a2_dollar: -0.5, gains: [1.0, 3.0, 3.4, 3.5]}, unit: "s, s, $ per unit relative power, -", tag: c, name_fa: "مدل دستی دوتأخیری: پسخوراند مثبت تند و منفی کند، و ضریب‌های مقیاس بهره حلقه", ledger: A-253, note: "hypothetical feedbacks for the stability lesson; not HRR values"}

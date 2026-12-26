@@ -1,0 +1,15 @@
+zone graph: EXT-SUP SUP-CTRL SUP-D D-C C-B B-A CTRL-B
+
+flow           from->to  locks  trips/d  lock cycles/d              path
+-------------  --------  -----  -------  -------------  ----------------
+people_to_B      EXT->B      4       14             56     EXT-SUP-D-C-B
+material_to_B    EXT->B      4       10             40     EXT-SUP-D-C-B
+product_out      A->EXT      4       26            104  A-B-CTRL-SUP-EXT
+waste_out        A->EXT      4        8             32  A-B-CTRL-SUP-EXT
+lock cycles per day, all flows ... 232
+
+what each ban costs: locks with the ban / without it
+  people_to_B .................... 4 (without ban 3)
+  material_to_B .................. 4 (without ban 3)
+  product_out .................... 4 (without ban 4)
+  waste_out ...................... 4 (without ban 4)

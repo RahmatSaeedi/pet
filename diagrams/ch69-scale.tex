@@ -1,0 +1,16 @@
+% Chapter 69: lesson c-scale: fit of six quotes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{loglogaxis}[bookplot, height=66mm, xmin=40, xmax=4200, ymin=0.6, ymax=14, xtick={50,100,200,400,800,1600,3200}, xticklabels={$50$,$100$,$200$,$400$,$800$,$1600$,$3200$}, ytick={1,2,5,10}, yticklabels={$1$,$2$,$5$,$10$}, minor tick style={draw=none}, xlabel={ظرفیت (گیگابکرل در سری)}, ylabel={هزینه (میلیون واحد)}]
+    \addplot[name path=lo, draw=none] table[col sep=comma, x=S, y=lo] {data/ch69-scale.csv};
+    \addplot[name path=hi, draw=none] table[col sep=comma, x=S, y=hi] {data/ch69-scale.csv};
+    \addplot[c1!18] fill between[of=lo and hi];
+    \addplot[s1] table[col sep=comma, x=S, y=C] {data/ch69-scale.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, cInk] coordinates {(50,0.810) (100,1.249) (200,1.658) (400,2.403) (800,4.579) (1600,6.732)};
+    \draw[sLimit] (axis cs:1600,0.6) -- (axis cs:1600,14);
+    \node[note, text=cInk, anchor=south west] at (axis cs:1650,0.65) {بیرون از\\پیشنهادها};
+    \node[note, text=cInk, anchor=south east] at (axis cs:330,3.2) {شیب $0.61$};
+  \end{loglogaxis}
+\end{tikzpicture}}
+\end{document}

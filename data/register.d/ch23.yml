@@ -1,0 +1,42 @@
+# =====================================================================
+#  Chapter 23 overlay of data/homayoun-register.yml (merged by homayoun.data;
+#  adds keys only). Group ch23 (tag c): teaching values A-440 ... A-459 of
+#  Chapter 23 (gamma heating and cooling of irradiation targets). None of
+#  these is a design value, a limit or an acceptance criterion; the capsule
+#  geometries are teaching shapes, not designs of any real irradiation rig.
+# =====================================================================
+ch23:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۲۳ (گرمایش گاما و خنک‌سازی هدف‌ها)"
+  targets:
+    {value: {TeO2: {mass_g: 20.0, radius_cm: 0.60, rel_density: 0.70}, MoO3: {mass_g: 10.0, radius_cm: 0.60, rel_density: 0.70}, Lu2O3: {mass_g: 0.010, radius_cm: 0.040, rel_density: 0.60}, Cu: {mass_g: 1.0, radius_cm: 0.15, rel_density: 1.0}}, unit: "g, cm, -", tag: c, name_fa: "هدف‌های آموزشی: جرم، شعاع ستون پودر فشرده و چگالی نسبی (کسر چگالی بلور)", ledger: A-440, note: "TeO2 20 g, Lu2O3 10 mg and Cu 1 g are the Ch 11 teaching targets (A-207); MoO3 10 g added here; pressed-powder relative densities are illustrative (U-221)"}
+  capsule:
+    {value: {gap_mm: 0.050, wall_mm: 1.0, wall_material: Al, guide_gap_cm: 0.30, fill_gas: He, t_assembly_C: 20.0}, unit: "mm, mm, -, cm, -", tag: c, name_fa: "کپسول آموزشی: شکاف شعاعی سرد میان هدف و دیواره، ضخامت دیواره آلومینیمی، پهنای حلقه آب میان کپسول و لوله راهنمای جریان، گاز پرکننده و دمای سوار کردن", ledger: A-440, note: "one capsule shape for all four targets, scaled to the target radius; not a design"}
+  capture_shares:
+    {value: {U-238: 0.22, outside_core_nucleus: H-1}, unit: "captures per fission", tag: c, name_fa: "سهم آموزشی گیراندازی در U-238 به ازای هر شکافت و هسته‌ای که نوترون‌های بیرون‌رفته از قلب را می‌گیرد", ledger: A-441, note: "in-core captures in Al and water come from the Ch 9 cell absorption balance (companion/ch09/expected/lesson_f.txt) scaled by 1 + alpha_235; the remainder nu - 1 - alpha - U238 - Al - H leaves the fuel lattice and is captured outside the core (reflector and pool water); its 2.22 MeV photons are not a core source"}
+  photon_spectrum:
+    {value: {E_MeV: [0.5, 1.25, 3.0], energy_fraction: [0.25, 0.50, 0.25]}, unit: "MeV, -", tag: c, name_fa: "طیف آموزشی سه‌گروهی فوتون‌ها در قلب: انرژی نماینده و کسر انرژی هر گروه", ledger: A-442, note: "illustrative shape after scattering; the real spectrum at an HRR position is not published (U-224)"}
+  kernel:
+    {value: {model: "energy-absorption kernel mu_a exp(-mu_a r)/(4 pi r^2)", trap_half_widths_cm: [3.85, 4.05], fuel_annulus_cm: [4.51, 22.67], incore_hole_radius_cm: 4.456, half_height_cm: [30.0, 1.0e+9]}, unit: "cm", tag: c, name_fa: "مدل هسته جذب انرژی برای میدان گاما: نیم‌پهنای تله، حلقه سوخت استوانه هم‌ارز فصل ۱۰ و شعاع جایگاه درون قلب", ledger: A-443, note: "teaching model; conserves energy in an infinite medium; no buildup factor; tested by the chapter's photon Monte Carlo (companion/ch23/photon_mc.py); the annulus, Ch 10's equivalent cylinder (A-181), is the uniform core of that test; the trap value uses Ch 15's power map"}
+  flow:
+    {value: {v_m_s: 2.0, v_range_m_s: [1.0, 4.0], t_bulk_C: 40.0}, unit: "m/s, C", tag: c, name_fa: "جریان آموزشی آب در حلقه میان کپسول و لوله راهنما: سرعت، گستره سرعت و دمای توده آب در جایگاه", ledger: A-444, note: "nobody has given the water velocity at the trap (U-223). Ch 20 hands over only the flow of an assumed orifice (5.1 m3/h at 25.6 kPa): all of it in the ring around one capsule would be 8.8 m/s, spread over the free area of the trap 0.23 m/s; t_bulk a little above the 38 C inlet"}
+  gap_gas:
+    {value: {acc_He: 0.30, acc_Ar: 0.85, acc_N2: 0.80, gap_scan_mm: [0.010, 0.020, 0.050, 0.100, 0.150, 0.200], p_fill_bar: 1.0}, unit: "-, mm, bar", tag: c, name_fa: "گاز شکاف: ضریب‌های تطابق گرمایی آموزشی، گستره پهنای شکاف و فشار پرکردن", ledger: A-445, note: "accommodation coefficients illustrative: He 0.36-0.40, Ar 0.87, N2 0.80 measured on 304 stainless steel (Trott et al., SAND2006-6432C); He 0.425 - 2.3e-4 T(K) on UO2 and steel (Ullman et al. 1974 via Lanning and Hann 1975); no value on aluminium found (U-222); N2 stands for air"}
+  surfaces:
+    {value: {eps_oxide: 0.80, eps_metal_target: 0.10, eps_al_wall: 0.10, h_contact_W_m2K: 0.0}, unit: "-, W/(m2 K)", tag: c, name_fa: "گسیلندگی آموزشی سطح‌ها و رسانایی تماسی (شکاف باز)", ledger: A-446}
+  uncertainty:
+    {value: {q_rel: 0.25, hgap_rel: 0.40, kappa_target_rel: 0.25, kappa_wall_rel: 0.05, h_conv_rel: 0.15, t_bulk_K: 2.0}, unit: "relative 1 sd; K", tag: c, name_fa: "عدم قطعیت‌های آموزشی ورودی‌ها برای غربالگری", ledger: A-448, note: "illustrative magnitudes; q 25 %: root mean square of the six published differences between calculated and measured nuclear heating of the JSI TRIGA campaign (22 %, Ambrozic et al. 2022) and about 10 % for the simplifications of this chapter (U-220); 40 % until 2026-12-11, when the estimate came from the straight-line kernel alone; h 15 % as in Ch 17 (A-325)"}
+  transient:
+    {value: {h_residual_fraction: [1.0, 0.1, 0.0], t_end_s: 600.0, dt_s: 1.0}, unit: "-, s, s", tag: c, name_fa: "گذرای آموزشی از دست رفتن خنک‌سازی اجباری: کسر باقی‌مانده ضریب انتقال گرما و زمان‌ها", ledger: A-449, note: "illustrative; natural convection is Ch 22's subject"}
+  history:
+    {value: {t_operate_d: 30.0, t_after_s: [1.0, 10.0, 60.0, 600.0, 3600.0, 86400.0]}, unit: "d, s", tag: c, name_fa: "تاریخچه توان آموزشی برای گامای تأخیری: مدت کار با توان ثابت و زمان‌های پس از خاموشی", ledger: A-450}
+  target_props:
+    {value: {TeO2: {kappa_dense_W_mK: 2.0, beta_per_K: -1.0e-3, alpha_L: 1.0e-5, cp_J_gK: 0.469}, MoO3: {kappa_dense_W_mK: 2.0, beta_per_K: -1.0e-3, alpha_L: 1.0e-5}, Lu2O3: {density: 9.42}}, unit: "W/(m K), 1/K, 1/K, J/(g K), g/cm3", tag: c, name_fa: "خواص آموزشی اکسیدهای هدف که داده تأییدشده ندارند: رسانندگی اکسید متراکم و شیب دمایی آن، ضریب انبساط خطی، گرمای ویژه TeO2 (دولون–پتی) و چگالی Lu2O3", ledger: A-447, note: "TeO2 dense kappa about 2 W/(m K) at 300 K appears only in a search snippet of Ewbank and Newman 1981 (not verified); MoO3 kappa not found; pressed-powder conductivity follows from Maxwell-Eucken with the porosity 1 - rel_density of A-440 (U-221); cp of TeO2 = 3 x 3R / M (Dulong-Petit; Debye temperature 232 K)"}
+
+compare23:
+  title_fa: "گرمایش گامای منتشرشده چند رآکتور پژوهشی برای مقایسه مرتبه بزرگی (فصل ۲۳)"
+  osiris:
+    {value: {power_MW: 70.0, core_cm: [57.0, 57.0, 60.0], q_max_W_g: 13.0}, unit: "MW, cm, W/g", tag: b, name_fa: "رآکتور OSIRIS: توان، ابعاد قلب و بیشینه گرمایش گاما در جایگاه درون قلب", source: "core 57 x 57 x 60 cm: Boireau et al., arXiv:1509.05610v4 Sect. II; 13 W/g in-core maximum: Loubiere, Bignan, Iracane, IGORR-12 (2009) Sect. II-C; accessed 2026-11-29", note: "material of the 13 W/g not stated"}
+  mnr:
+    {value: {power_MW: 3.0, n_assemblies: 38, cell_cm: [8.1, 7.709, 60.0], q_W_g: [0.15, 0.32]}, unit: "MW, -, cm, W/g", tag: b, name_fa: "رآکتور مک‌مستر (MNR): توان، شمار مجموعه‌های سوخت، ابعاد سلول و گرمایش اندازه‌گیری‌شده (دماسنج گامایی فولادی) در جایگاه‌های بازتابنده", source: "Alqahtani, Nucl. Eng. Technol. 54 (2022) 30-35, read 2026-11-29", note: "measurement sites 2A, 8B, 8E, 8F are graphite and Be reflector assemblies"}
+  rsg_gas:
+    {value: {power_MW: 15.0, n_positions: 48, cell_cm: [7.71, 8.1, 60.0], q_Al_W_g: 2.25}, unit: "MW, -, cm, W/g", tag: b, name_fa: "رآکتور RSG-GAS: توان، شمار جایگاه‌های سوخت، ابعاد سلول و گرمایش اندازه‌گیری‌شده آلومینیم در جایگاه تابش مرکزی", source: "q from the abstract of Rohanda et al., Nucl. Sci. Tech. 31 (2020); 40 fuel + 8 control elements from Rohanda et al., J. Phys. Conf. Ser. 1493 (2020) 012028; accessed 2026-11-29", note: "measurement power 15 MW inferred (not verified); element size not verified (U-227)"}

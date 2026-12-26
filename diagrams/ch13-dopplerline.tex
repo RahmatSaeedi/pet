@@ -1,0 +1,25 @@
+% Chapter 13: the 6.67 eV resonance of U-238 at two temperatures. Left: the
+% capture cross-section; right: the captures per atom and unit energy when the
+% flux is depressed by 520 b of background. Data: data/ch13-dopplerline.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=a, width=72mm, height=62mm, xmin=6.2, xmax=7.15, ymin=0, ymax=8,
+      xlabel={انرژی نوترون ($\mathrm{eV}$)}, ylabel={سطح مقطع گیراندازی ($\mathrm{kb}$)},
+      xtick={6.3,6.5,6.7,6.9,7.1}, ytick={0,2,4,6,8}]
+    \addplot[s1] table[x=E, y=s1, col sep=comma, restrict x to domain=6.2:7.15] {data/ch13-dopplerline.csv};
+    \addplot[s2] table[x=E, y=s2, col sep=comma, restrict x to domain=6.2:7.15] {data/ch13-dopplerline.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:6.72,6.6) {$294\ \mathrm K$};
+    \node[note, text=cInk, anchor=west] at (axis cs:6.79,3.4) {$600\ \mathrm K$};
+  \end{axis}
+  \begin{axis}[bookplot, width=72mm, height=62mm, at={(a.outer east)}, anchor=outer west, xshift=3mm,
+      xmin=6.2, xmax=7.15, ymin=0, ymax=600,
+      xlabel={انرژی نوترون ($\mathrm{eV}$)}, ylabel={سطح مقطع ضربدر شار نسبی ($\mathrm b$)},
+      xtick={6.3,6.5,6.7,6.9,7.1}, ytick={0,200,400,600}]
+    \addplot[s1] table[x=E, y=r1, col sep=comma, restrict x to domain=6.2:7.15] {data/ch13-dopplerline.csv};
+    \addplot[s2] table[x=E, y=r2, col sep=comma, restrict x to domain=6.2:7.15] {data/ch13-dopplerline.csv};
+    \node[note, text=cInk] at (axis cs:6.67,90) {در مرکز:\\ تقریباً برابر};
+    \draw[flowinfo] (axis cs:7.02,400) node[note, anchor=south] {افزایش در دو لبه} -- (axis cs:6.865,300);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 47: flow under a sheet wall into a pit, d = 1 m (l_g_seep).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\fill[c2!14] (0.1,-7.2) rectangle (5.6,0); \fill[c1!22] (0.1,-7.2) rectangle (5.6,-1.8); \fill[c1!22] (-5.0,-7.2) rectangle (0.1,-4.05);
+\draw[cInk, line width=0.8pt] (0.1,0) -- (5.6,0) (-5.0,-4.05) -- (0,-4.05);
+\fill[cInk] (-0.05,-5.0) rectangle (0.09,0.4); \draw[c1, line width=0.9pt] (0.1,-1.8) -- (5.6,-1.8);
+\foreach \a in {0.45,1.2,2.2} \draw[flow, draw=c1] (\a,-1.95) .. controls (\a,-5.2-0.7*\a) and (-\a,-5.2-0.7*\a) .. (-\a,-4.15);
+\draw[dimline] (-2.9,-1.8) -- (-2.9,-4.05); \draw[cInkB, densely dotted] (0,-1.8) -- (-3.2,-1.8); \node[note, text=cInk, anchor=east] at (-3.0,-2.9) {اختلاف تراز $2.5$ متر};
+\draw[dimline] (-3.4,-4.05) -- (-3.4,-5.0); \draw[cInkB, densely dotted] (0,-5.0) -- (-3.6,-5.0); \node[note, text=cInk, anchor=east] at (-3.55,-4.55) {$d$};
+\node[note, text=cInk] at (3.8,-1.45) {سطح آب بیرون}; \node[note, text=cInk, anchor=south] at (-2.6,-4.0) {}; \node[note, text=cInk] at (3.9,-6.5) {ماسه}; \node[note, text=cInk] at (-3.0,-0.6) {کف گود خشک نگه داشته می‌شود};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 45: fixed base and soil
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[line width=0.9pt] (-2,0) -- (2,0); \draw[draw=c3, line width=1.6pt] (0,0) -- (0,3); \draw[draw=c3, fill=c3!15] (-0.5,3) rectangle (0.5,3.7);
+  \node[note] at (0,-0.7) {پایه گیردار: $0.25\ \mathrm{s}$};
+  \begin{scope}[shift={(7,0)}]
+   \fill[c2!10] (-2.6,-1.5) rectangle (2.6,0); \draw[draw=c2] (-2.6,0) -- (2.6,0);
+   \begin{scope}[rotate around={-7:(0.35,0)}, shift={(0.35,0)}]
+    \draw[draw=cInkB, fill=cFill] (-1,0) rectangle (1,0.3); \draw[draw=c3, line width=1.6pt] (0,0.3) .. controls (0,1.5) and (0.2,2.3) .. (0.45,3.1); \draw[draw=c3, fill=c3!15] (-0.05,3.1) rectangle (0.95,3.8);
+   \end{scope}
+   \foreach \r in {1.0,1.5,2.0} \draw[draw=c2, line width=0.7pt] (-\r,-0.1) arc (180:360:\r cm and 0.55*\r cm);
+   \node[note] at (0,-1.95) {روی خاک: $0.33\ \mathrm{s}$؛ موج، انرژی را می‌برد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

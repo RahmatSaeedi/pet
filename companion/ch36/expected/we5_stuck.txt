@@ -1,0 +1,10 @@
+all four rods (exact, ANL-tuned model) .. 19.89 $
+rod fails  own $  three left $  subtract $  three/four  subtract excess
+---------  -----  ------------  ----------  ----------  ---------------
+cfe(2, 1)   3.48         12.75       16.41       0.641            0.287
+cfe(2, 4)   3.48         12.75       16.41       0.641            0.287
+cfe(4, 1)   3.48         12.75       16.41       0.641            0.287
+cfe(4, 4)   3.48         12.75       16.41       0.641            0.287
+
+worst case: rod, remaining $ ..... cfe(2, 4), 12.75
+spread of the 'three left' column .. 0.00 $

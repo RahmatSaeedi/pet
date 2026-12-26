@@ -1,0 +1,26 @@
+WE 16-2: Monte Carlo (delta tracking) of the HRR LEU half cell
+histories per generation ......... 10000
+inactive / active generations .... 20 / 200
+k-infinity Monte Carlo ........... 1.67350
+standard deviation ............... 0.00072
+k-infinity MOC (same library) .... 1.67363
+MC - MOC in sigma ................ -0.19
+events per history ............... 22.4
+real collisions per history ...... 15.5
+
+Region flux per source neutron (collision estimator) and MOC shape
+region  g    phi MC         R  MC/meat G3  MOC/meat G3
+------  -  --------  --------  ----------  -----------
+meat    1  107.3719  1.19e-03      3.8567       3.8596
+        2   45.3393  1.01e-03      1.6285       1.6244
+        3   27.8407  7.06e-04      1.0000       1.0000
+clad    1  106.4376  1.06e-03      3.8231       3.8276
+        2   45.4208  9.63e-04      1.6315       1.6292
+        3   28.3226  9.92e-04      1.0173       1.0179
+water   1  105.2186  5.70e-04      3.7793       3.7749
+        2   45.6969  6.31e-04      1.6414       1.6391
+        3   29.6545  9.55e-04      1.0652       1.0657
+extra   1  104.7279  1.04e-03      3.7617       3.7637
+        2   45.8138  1.00e-03      1.6456       1.6418
+        3   30.0444  1.08e-03      1.0792       1.0805
+meat spectrum G1:G2:G3 ........... 0.595:0.251:0.154

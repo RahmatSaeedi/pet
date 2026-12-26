@@ -1,0 +1,16 @@
+Y 13.7->9.1 MeV: Y 9.4218e-04 EOB 2.061 GBq
+   element purity 0.99964 (EOB 0.99970), all 0.99964
+   Zr-88  atoms/Zr-89 7.530e-03  activity ratio EOB 2.975e-04 later 3.647e-04
+band of Chapters 3 and 28
+Y 14->9 MeV: Y 1.0305e-03 EOB 2.254 GBq
+   element purity 0.99926 (EOB 0.99939), all 0.99926
+   Zr-88  atoms/Zr-89 1.538e-02  activity ratio EOB 6.077e-04 later 7.451e-04
+same band, both channels TENDL
+Y 13.7->9.1 MeV: Y 1.0729e-03 EOB 2.347 GBq
+   element purity 0.99968 (EOB 0.99974), all 0.99968
+   Zr-88  atoms/Zr-89 6.612e-03  activity ratio EOB 2.612e-04 later 3.203e-04
+   after  0 d: Zr-88/Zr-89 2.975e-04  Zr-89 2.061 GBq
+   after  1 d: Zr-88/Zr-89 3.647e-04  Zr-89 1.667 GBq
+   after  3 d: Zr-88/Zr-89 5.483e-04  Zr-89 1.091 GBq
+   after  7 d: Zr-88/Zr-89 1.239e-03  Zr-89 0.467 GBq
+   after 14 d: Zr-88/Zr-89 5.163e-03  Zr-89 0.106 GBq

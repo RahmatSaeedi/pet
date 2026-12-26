@@ -1,0 +1,19 @@
+Compressed-air demand at the classroom supply pressure (A-1102, A-1103)
+free air per valve stroke ........ 1.9771 L
+free air per damper stroke ....... 11.8627 L
+free air per transfer shot ....... 69.078 L
+
+consumer           L/min  share %
+----------------  ------  -------
+valve actuators   47.451    36.97
+damper actuators  18.980    14.79
+instrument bleed  50.000    38.96
+hand tools         5.000     3.90
+transfer shots     6.908     5.38
+
+average use Q_use ................ 128.339 L/min free air
+capacity, leak as share of output .. 200.530 L/min
+capacity, leak as uplift on use .. 192.508 L/min
+ratio of the two readings ........ 1.0417
+capacity in m3/min ............... 0.2005
+leak flow in the first reading ... 32.085 L/min

@@ -1,0 +1,14 @@
+% Chapter 39: chemical forms against water, filter and surface.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \foreach \y/\t/\k in {3.6/{گاز نجیب}/c3, 2.4/{بخار ید عنصری}/c1, 1.2/{ید آلی}/c4, 0/{ذره}/c2}
+    \node[blk, draw=\k, fill=\k!10, minimum width=30mm, minimum height=9mm] at (11,\y) {\t};
+  \node[note, text=cInk] at (7.6,4.6) {آب استخر}; \node[note, text=cInk] at (4.4,4.6) {فیلتر}; \node[note, text=cInk] at (1.2,4.6) {نشستن روی سطح};
+  \tikzset{y0/.style={draw=cRule, fill=white, rounded corners=2pt, minimum width=26mm, minimum height=9mm, align=center, text=cInkB}, y1/.style={y0, draw=c1, fill=c1!18, text=cInk}, y2/.style={y0, draw=c1, fill=c1!7, text=cInk}}
+  \node[y0] at (7.6,3.6) {عبور}; \node[y0] at (4.4,3.6) {عبور}; \node[y0] at (1.2,3.6) {نه};
+  \node[y1] at (7.6,2.4) {بیشتر می‌ماند}; \node[y1] at (4.4,2.4) {زغال فعال}; \node[y1] at (1.2,2.4) {زیاد};
+  \node[y0] at (7.6,1.2) {بیشتر عبور}; \node[y2] at (4.4,1.2) {زغال، کمتر}; \node[y0] at (1.2,1.2) {کم};
+  \node[y1] at (7.6,0) {بیشتر می‌ماند}; \node[y1] at (4.4,0) {فیلتر ذره}; \node[y2] at (1.2,0) {بسته به اندازه};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+fill coefficient c (sized at 22 C) .. 0.73029
+h_in at wet-bulb 27 C ............ 84.653 kJ/kg
+trial Tc   demand  demand - c
+--------  -------  ----------
+32.0      0.90416     0.17387
+33.0      0.74873     0.01844
+34.0      0.63448    -0.09580
+cold water (bisection) ........... 33.1426 degC
+approach ......................... 6.1426 K
+UA/UA48 for that cold water ...... 1.5675

@@ -1,0 +1,10 @@
+% Chapter 40: which check sees which kind of change.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \n/\y/\s/\t in {a/2/blkA/تغییر در خود پردیس,b/0/blkB/رویداد و خرابی، این‌جا و جای دیگر,c/-2/blkWarn/دانش و استاندارد تازه،\\جمع آهسته تغییرها} \node[\s, minimum width=50mm] (\n) at (10.2,\y) {\t};
+  \foreach \n/\y/\t in {x/2/کنترل تغییر،\\هر بار,y/0/تجربه عملیاتی،\\همان روز,z/-2/بازنگری دوره‌ای،\\هر چند سال} \node[blk, minimum width=34mm] (\n) at (4.9,\y) {\t};
+  \node[blkD, minimum width=26mm, minimum height=20mm] (d) at (0,0) {ادعا\\دوباره باز\\می‌شود};
+  \foreach \u/\v in {a/x,b/y,c/z,x/d,y/d,z/d} \draw[flow] (\u) -- (\v);
+\end{tikzpicture}}
+\end{document}

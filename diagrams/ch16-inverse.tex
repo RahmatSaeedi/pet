@@ -1,0 +1,17 @@
+% Chapter 16, lesson g-sampling: the cumulative distribution of the distance
+% to collision, P(s) = 1 - exp(-S s), read backwards; S of water, 1.94221.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=108mm, height=66mm, xmin=0, xmax=2, ymin=0, ymax=1.05,
+      xlabel={فاصله تا برخورد $s$ ($\mathrm{cm}$)}, ylabel={تابع توزیع تجمعی $P(s)$}, xtick={0,0.5,1,1.5,2}, ytick={0,0.2,0.4,0.6,0.8,1}]
+    \addplot[s1, domain=0:2, samples=80] {1-exp(-1.94221*x)};
+    \draw[-{Stealth[length=2mm]}, s2] (axis cs:0,0.5) -- (axis cs:0.3569,0.5) -- (axis cs:0.3569,0);
+    \draw[-{Stealth[length=2mm]}, s3] (axis cs:0,0.9) -- (axis cs:1.1856,0.9) -- (axis cs:1.1856,0);
+    \node[note, anchor=south west, text=cInk] at (axis cs:0.02,0.51) {$\xi=0.5$};
+    \node[note, anchor=south west, text=cInk] at (axis cs:0.02,0.91) {$\xi=0.9$};
+    \node[note, anchor=south west, text=cInk] at (axis cs:0.37,0.02) {$0.357\ \mathrm{cm}$};
+    \node[note, anchor=south west, text=cInk] at (axis cs:1.2,0.02) {$1.186\ \mathrm{cm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

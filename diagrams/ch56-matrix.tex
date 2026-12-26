@@ -1,0 +1,17 @@
+% Chapter 56: sixteen energies on a log axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmode=log, xmin=1, xmax=1000, ymin=0.4, ymax=4.6, ytick={1,2,3,4}, yticklabels={بشکه,ظرف حمل,درپوش,نیم‌یوغ}, xtick={1,5,10,100,1000}, xticklabels={$1$,$5$,$10$,$100$,$1000$}, xlabel={انرژی (کیلوژول)}]
+    \draw[sLimit] (axis cs:5,0.4) -- (axis cs:5,4.6);
+    \draw[sLimit] (axis cs:100,0.4) -- (axis cs:100,4.6);
+    \addplot[only marks, mark=*, color=c2, mark size=2.4pt] coordinates {(88.29,4) (176.58,4) (264.87,4) (326.67,4)};
+    \addplot[only marks, mark=square*, color=c4, mark size=2.4pt] coordinates {(65.91,3) (131.82,3) (197.73,3) (243.87,3)};
+    \addplot[only marks, mark=triangle*, color=c3, mark size=2.4pt] coordinates {(34.34,2) (68.67,2) (103.00,2) (127.04,2)};
+    \addplot[only marks, mark=diamond*, color=c1, mark size=2.4pt] coordinates {(3.92,1) (7.85,1) (11.77,1) (14.52,1)};
+    \node[note, text=cInk, anchor=south] at (axis cs:2.4,4.65) {الف};
+    \node[note, text=cInk, anchor=south] at (axis cs:22,4.65) {ب};
+    \node[note, text=cInk, anchor=south] at (axis cs:230,4.65) {ج};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

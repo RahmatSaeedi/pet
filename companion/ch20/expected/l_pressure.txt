@@ -1,0 +1,10 @@
+Lesson j-pressure: static pressure along the inner channel (down)
+pressure in the upper box (bar) .. 1.700
+v box, v channel (m/s) ........... 1.9854  3.0641
+friction gradient f dyn/D_h (Pa/m) .. 28365.5
+gravity gradient rho g (Pa/m) .... 9721.4
+net gradient (Pa/m) .............. 18644.1
+  z =   0.0 mm: p (bar), T_sat (C) .. 1.6665  114.54
+  z = 300.0 mm: p (bar), T_sat (C) .. 1.6106  113.50
+  z = 625.0 mm: p (bar), T_sat (C) .. 1.5500  112.34
+dT_sat/dp near 1.7 bar (K/bar) ... 18.059

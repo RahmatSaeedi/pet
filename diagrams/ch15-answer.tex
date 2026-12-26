@@ -1,0 +1,26 @@
+% Chapter 15, last page: the chart of page one with every part named
+% (dollars of 0.007275). Data: diagrams/data/ch15-held.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=76mm, xmin=0, xmax=33, ymin=0, ymax=8.6,
+      xtick={0,5,10,15,20,25,33}, ytick={0,2,4,6,8},
+      xlabel={روز در توان کامل}, ylabel={واکنش‌پذیری اضافی لحظه آغاز (دلار)}, axis on top, ymajorgrids=false, clip=false]
+    \path[name path=o] (axis cs:0,0) -- (axis cs:33,0);
+    \path[name path=t] (axis cs:0,7.26) -- (axis cs:33,7.26);
+    \addplot[name path=f, draw=cInkB, line width=0.5pt, restrict x to domain=0:33] table[x=t, y expr=\thisrow{fixed}*0.00137457, col sep=comma] {data/ch15-held.csv};
+    \addplot[name path=x, draw=c4, line width=0.9pt, restrict x to domain=0:33] table[x=t, y expr=\thisrow{xe}*0.00137457, col sep=comma] {data/ch15-held.csv};
+    \addplot[name path=b, draw=cInk, line width=1.1pt, restrict x to domain=0:33] table[x=t, y expr=\thisrow{burn}*0.00137457, col sep=comma] {data/ch15-held.csv};
+    \addplot[c5!35] fill between[of=o and f];
+    \addplot[c4!30] fill between[of=f and x];
+    \addplot[c2!35] fill between[of=x and b];
+    \addplot[cInkB!62] fill between[of=b and t];
+    \draw[cInk, line width=0.6pt] (axis cs:0,7.26) -- (axis cs:33,7.26);
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c2] coordinates {(0,7.26) (33,0)};
+    \node[text=white, font=\small\bfseries] at (axis cs:8.6,6.45) {جاذب‌های کنترل};
+    \node[text=cInk] at (axis cs:24,5.7) {سوختن سوخت}; \node[text=cInk] at (axis cs:16.5,2.9) {زنون};
+    \node[text=cInk, font=\footnotesize] at (axis cs:16.5,0.33) {گرما، توان و هدف‌ها};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.5,7.35) {جمع همه بخش‌ها هر روز: $7.26$ دلار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

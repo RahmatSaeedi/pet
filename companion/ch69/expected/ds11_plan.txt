@@ -1,0 +1,85 @@
+DS-XI: one calendar and one budget (teaching values, all tag c; results m)
+histories ........................ 200000
+promised day of Chapter 69 (80 per cent, independent durations) .. 486.2 d
+budget of Chapter 69 (base + contingency at 80 per cent) .. 21.474 Mcu
+
+event               mean    sd    P50    P80    se  P(day80)
+-----------------  -----  ----  -----  -----  ----  --------
+install            452.9  41.8  449.7  486.3  0.18   0.79923
+tests              139.2  21.3  135.0  156.0  0.00   1.00000
+ready              592.1  46.9  588.6  629.9  0.18   0.00354
+ready_working      647.8  51.4  643.5  689.3  0.20   0.00001
+ready_corr         584.3  93.5  575.3  658.7  0.27   0.13817
+install_corr       445.1  91.0  435.8  517.1  0.21   0.70474
+install_no_slip    434.7  25.7  433.1  455.5  0.09   0.96812
+install_no_ground  452.9  41.8  449.7  486.3  0.18   0.79923
+p80_sum .......................... 642.2948
+p_p80_sum ........................ 0.8590
+plan_sum ......................... 538.0000
+p_plan_sum ....................... 0.1149
+no_repeat ........................ 0.0976
+one_crew ......................... 140.0000
+
+budget at 80 per cent, this run .. 21.501 Mcu
+its standard error ............... 0.007 Mcu
+moves of the budget, Mcu, each change alone (P80 and mean)
+change                      mean      P80  P(old budget)
+-----------------------  -------  -------  -------------
+idle_install             +0.0114  +0.0103         0.7990
+idle_old_day             +0.2119  +0.2141         0.7801
+idle_old_day_once        +0.1291  +0.1303         0.7881
+idle_old_day_working     +0.3232  +0.3240         0.7689
+idle_new_day             +0.0126  +0.0115         0.7989
+idle_empty_new_day       +0.0567  +0.0550         0.7948
+idle_empty_new_day_once  +0.0442  +0.0436         0.7959
+no_slip                  -0.1713  -0.1891         0.8170
+no_rework                -0.1733  -0.1832         0.8166
+no_both                  -0.3445  -0.3719         0.8325
+idle_and_lost_from_plan  +1.1436  +1.1568         0.6739
+no_ground                -0.2442  -0.2831         0.8255
+mean days after a named day
+install_422 ...................... 35.63 d
+old .............................. 105.96 d
+old_working ...................... 161.59 d
+new .............................. 6.29 d
+own_plan ......................... 56.13 d
+from_422 ......................... 170.09 d
+idle ............................. 0.00200
+lost ............................. 0.00472
+lost_own_plan .................... 0.26513
+lost_from_422 .................... 0.80341
+days late of a late history, new day .. 31.4 d
+
+what the two risks can share with the idle days (common part, at most)
+announced day  all d  no slip  no rework  neither  Mcu both
+-------------  -----  -------  ---------  -------  --------
+old            106.0     87.7       82.9     64.5    0.0828
+new              6.3      1.1        2.0      0.0    0.0125
+   old day: late equipment alone .. 0.0365 Mcu
+   old day: repeats alone ........ 0.0462 Mcu
+empty finished building, new day .. 44.1 d
+   its cost ...................... 0.0441 Mcu
+common unit: days late with lost income .. 0.712 Mcu
+   per cent of the budget ........ 3.32
+ready with the common cause, histories .. 2000000
+   mean 584.1 d, P80 658.06 d, se 0.11 d, P(day80) 0.1378
+reading of 'day', one_kind: mean 592.1 d, P80 629.9 d
+reading of 'day', installation_calendar: mean 647.8 d, P80 689.3 d
+reading of 'day', both_working: mean 828.9 d, P80 881.9 d
+contract signed on day ........... 120 d
+date shift, clock from the specification: 29.6 %
+date shift, clock from the contract: 39.3 %
+fund: payment ratio, gap ......... 1.00487
+fund: payment ratio, stage ....... 1.02269
+fund: payment ratio, ten_years ... 1.81821
+risks with money and no days:
+   licensing_change, vendor_replacement, scope_growth, utility_connection
+
+both promises kept
+old_day .......................... 0.0029
+new_day .......................... 0.6400
+new_day_linked ................... 0.6485
+product .......................... 0.6400
+low .............................. 0.6000
+high ............................. 0.8000
+spares of twelve pumps: one store / three stores .. 4 / 9

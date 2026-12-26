@@ -1,0 +1,15 @@
+% Chapter 32: activity during and after bombardment (data/ch32-timeline.csv, F-18).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=60mm, width=118mm, xmin=0, xmax=9, ymin=0, ymax=0.42, ytick={0,0.1,0.2,0.3,0.4}, xlabel={زمان از شروع بمباران ($\mathrm{h}$)}, ylabel={فعالیت نسبت به اشباع}]
+    \addplot[draw=none, fill=c2!16] table[x=h, y=a, col sep=comma] {data/ch32-timeline.csv} \closedcycle;
+    \addplot[s1] table[x=h, y=a, col sep=comma] {data/ch32-timeline.csv};
+    \draw[s2] (axis cs:1,0) rectangle (axis cs:3.639,0.3154);
+    \draw[dimline] (axis cs:1,0.33) -- (axis cs:3.639,0.33);
+    \node[note, anchor=south] at (axis cs:2.5,0.332) {عمر میانگین $2.64\ \mathrm{h}$};
+    \node[note, anchor=south west] at (axis cs:0.05,0.345) {پایان بمباران};
+    \node[note, anchor=south west] at (axis cs:5.1,0.065) {واپاشی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

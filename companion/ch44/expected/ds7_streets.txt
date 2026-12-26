@@ -1,0 +1,36 @@
+layouts solved: 362880; designer's layout 41; Z5 45; cheapest zoned layout 46
+winner with the best streets, zoned
+q from        J  N_x       layout
+------  -------  ---  -----------
+0.00     843.15   46  CAT/RPF/WML
+5.42     853.99   44  RAT/CPF/WML
+12.08    926.50   38  PAT/CRF/WML
+23.25    996.26   35  ATF/RPC/LMW
+80.84   1077.10   34  RTA/FPC/WML
+winner with the best streets, all
+q from        J  N_x       layout
+------  -------  ---  -----------
+0.00     841.42   48  MAT/RPF/WLC
+0.16     841.74   46  MAT/RPF/WCL
+3.23     864.34   39  MAT/CLF/WRP
+9.53     892.93   36  TAM/FLP/CRW
+25.73   1047.34   30  WTP/MAL/CRF
+51.41   1098.75   29  CTP/MAL/WRF
+price of the zoning rule, per cent: q=0: 0.2  q=1: 0.2  q=3: 0.1  q=5: 1.3
+      q=7: 2.2  q=10: 3.3  q=15: 4.4  q=20: 4.6  q=30: 5.1  q=40: 6.6
+  streets flow by flow, q = 10, 720 orders: from 3.8 to 14.8, median 9.8;
+      order of Ch 43 5.3, below it 13
+extra cost of a relation where the winner breaks it, and price of breaking it
+      where it holds
+  q= 0 CAT/RPF/WML  TA yes 14.5  Pmid yes 7.1  RP yes 1.3
+  q= 3 CAT/RPF/WML  TA yes 13.6  Pmid yes 5.3  RP yes 0.5
+  q= 5 CAT/RPF/WML  TA yes 13.2  Pmid yes 3.9  RP yes 0.1
+  q= 7 RAT/CPF/WML  TA yes 12.0  Pmid yes 2.6  RP no  0.3
+  q=10 RAT/CPF/WML  TA yes 10.0  Pmid yes 1.0  RP no  0.4
+  q=12 RAT/CPF/WML  TA yes 8.7  Pmid yes 0.0  RP no  0.1
+  q=15 PAT/CRF/WML  TA yes 8.1  Pmid no  0.8  RP no  0.8
+  q=17 PAT/CRF/WML  TA yes 7.7  Pmid no  0.8  RP no  1.2
+  q=20 PAT/CRF/WML  TA yes 7.2  Pmid no  0.4  RP no  0.6
+  q=25 ATF/RPC/LMW  TA yes 6.8  Pmid yes 0.3  RP yes 0.1
+  q=30 ATF/RPC/LMW  TA yes 6.9  Pmid yes 1.0  RP yes 0.4
+  q=40 ATF/RPC/LMW  TA yes 7.0  Pmid yes 2.1  RP yes 0.7

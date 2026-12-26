@@ -1,0 +1,27 @@
+The bed as a source: I-131 collected from the cell air (A-1131)
+weekly batch (Chapter 32) ........ 27.155 GBq
+airborne feed .................... 44.899 Bq/s
+bed decontamination factor (Chapter 51) .. 2981.0
+capture share eta = 1 - 1/DF ..... 0.999665
+mean life 1/lambda of I-131 ...... 11.58 d
+accumulated after the years of the register .. 44.8990 MBq
+equilibrium S eta / lambda ....... 44.8990 MBq
+share of equilibrium reached ..... 100.0000 %
+air kerma rate at the housing distance .. 2.2933e+00 uGy/h
+airborne fraction read from Chapter 51 (A-1009) .. 1e-03
+this chapter's earlier recalled fraction (retired) .. 1e-04
+equilibrium activity with the earlier fraction .. 4.4899 MBq
+air kerma rate with the earlier fraction .. 2.2933e-01 uGy/h
+ratio, Chapter 51 over the earlier fraction .. 10.0
+
+air kerma rate uGy/h at the housing, by airborne share and activity factor:
+airborne         x1        x10       x100
+--------  ---------  ---------  ---------
+1e-04     2.293e-01  2.293e+00  2.293e+01
+1e-03     2.293e+00  2.293e+01  2.293e+02
+1e-02     2.293e+01  2.293e+02  2.293e+03
+1e-01     2.293e+02  2.293e+03  2.293e+04
+
+bed DF with the bypass share of Chapter 51 (b = 1e-3) .. 749.0
+what leaves the bed per year, no bypass .. 475.320 kBq
+what leaves the bed per year, with bypass .. 1891.754 kBq

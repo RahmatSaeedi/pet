@@ -1,0 +1,554 @@
+{
+ "target.class_count": {
+  "value": 3.0,
+  "unit": "-",
+  "note": "liquid, gas, solid: the classes this chapter uses; a choice of the book, not a count",
+  "tag": "c",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py)",
+  "retrieved": "2026-12-23"
+ },
+ "liquid.F18.energy_at_water": {
+  "value": 17.260756666414572,
+  "unit": "MeV",
+  "note": "2 Havar foils of 25 um from 18 MeV, stopping table of copper as stand-in for Havar",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); O-18(p,n)F-18: IAEA recommended cross section (Chapter 3 table); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "liquid.F18.per_proton": {
+  "value": 0.0012973521507144048,
+  "unit": "1/proton",
+  "note": "17.26 -> 3 MeV, enrichment 0.98 already contained",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); O-18(p,n)F-18: IAEA recommended cross section (Chapter 3 table); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "liquid.F18.saturation_per_uA": {
+  "value": 8.097435221455145,
+  "unit": "GBq/uA",
+  "note": "17.26 -> 3 MeV, enrichment 0.98 already contained",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); O-18(p,n)F-18: IAEA recommended cross section (Chapter 3 table); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "liquid.F18.EOB_per_uA": {
+  "value": 2.5536645047451474,
+  "unit": "GBq/uA",
+  "note": "end of bombardment after 1 h, 17.26 -> 3 MeV; Chapter 31 multiplies it by a dual-target current",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); O-18(p,n)F-18: IAEA recommended cross section (Chapter 3 table); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "liquid.F18.current_for_one_batch": {
+  "value": 12.296055312533579,
+  "unit": "uA",
+  "note": "for 31.4 GBq at end of bombardment in 1 h: the one-batch plan of Chapter 1, which the campus did NOT choose; kept as an exercise value and for its readers",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); O-18(p,n)F-18: IAEA recommended cross section (Chapter 3 table); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "liquid.F18.EOB_at_run": {
+  "value": 127.68322523725737,
+  "unit": "GBq",
+  "note": "one target, 50 uA, 1 h, 17.26 -> 3 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); O-18(p,n)F-18: IAEA recommended cross section (Chapter 3 table); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "liquid.F18.beam_power": {
+  "value": 863.0378333207286,
+  "unit": "W",
+  "note": "50 uA x 17.26 MeV, all of it left in the water",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); O-18(p,n)F-18: IAEA recommended cross section (Chapter 3 table); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "gas.C11.per_proton_full_stop": {
+  "value": 0.0013067367287625884,
+  "unit": "1/proton",
+  "note": "N2 thick enough to stop the beam, 17.26 -> 4 MeV (first energy of the table)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); N-14(p,a)C-11: IAEA recommended cross section (TECDOC-1211, 2001); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "gas.C11.density_reduction_at_hot": {
+  "value": 0.5862999999999999,
+  "unit": "-",
+  "note": "N2, 17 bar at 293.15 K, 20 cm, entry 17.26 MeV; the gas in the beam at 500 K (teaching value) and the pressure unchanged: a lower bound for the density in a closed chamber",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); N-14(p,a)C-11: IAEA recommended cross section (TECDOC-1211, 2001); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "gas.C11.exit_energy_hot": {
+  "value": 10.01653564818962,
+  "unit": "MeV",
+  "note": "N2, 17 bar at 293.15 K, 20 cm, entry 17.26 MeV; the gas in the beam at 500 K (teaching value) and the pressure unchanged: a lower bound for the density in a closed chamber",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); N-14(p,a)C-11: IAEA recommended cross section (TECDOC-1211, 2001); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "gas.C11.per_proton_hot": {
+  "value": 0.0008834699737678557,
+  "unit": "1/proton",
+  "note": "N2, 17 bar at 293.15 K, 20 cm, entry 17.26 MeV; the gas in the beam at 500 K (teaching value) and the pressure unchanged: a lower bound for the density in a closed chamber",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); N-14(p,a)C-11: IAEA recommended cross section (TECDOC-1211, 2001); stopping power: NIST PSTAR",
+  "retrieved": "2026-12-23"
+ },
+ "window.Ni64.Cu64.E_in": {
+  "value": 10.9,
+  "unit": "MeV",
+  "note": "highest energy, rounded down to 0.1, with sigma(p,2n)/sigma(p,n) <= 0.1 (teaching rule)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "window.Ni64.Cu64.E_out": {
+  "value": 6.9,
+  "unit": "MeV",
+  "note": "keeps 0.8 of the yield from 10.9 MeV to the threshold (teaching rule), rounded to 0.1",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu64.per_proton": {
+  "value": 0.0007503472907263765,
+  "unit": "1/proton",
+  "note": "band 10.9 -> 6.9 MeV, enrichment already contained",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu64.saturation_per_uA": {
+  "value": 4.683299424065727,
+  "unit": "GBq/uA",
+  "note": "band 10.9 -> 6.9 MeV, enrichment already contained",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu64.EOB_at_run": {
+  "value": 9.685603394893059,
+  "unit": "GBq",
+  "note": "20 uA, 2 h; energy band 10.9->6.9 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "mass.Ni64.Cu64.mass_thickness": {
+  "value": 139.19635581648393,
+  "unit": "mg/cm2",
+  "note": "along the beam, band 10.9 -> 6.9 MeV; enriched metal, 1.0859 x the natural mass for the same atoms per cm2",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "mass.Ni64.Cu64.plated": {
+  "value": 163.98684331482627,
+  "unit": "mg",
+  "note": "spot of 10 mm x area margin 1.5, band 10.9 -> 6.9 MeV; enriched metal, 1.0859 x the natural mass for the same atoms per cm2",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "window.Zn68.Ga68.E_in": {
+  "value": 13.0,
+  "unit": "MeV",
+  "note": "highest energy, rounded down to 0.1, with sigma(p,2n)/sigma(p,n) <= 0.1 (teaching rule)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "window.Zn68.Ga68.E_out": {
+  "value": 8.2,
+  "unit": "MeV",
+  "note": "keeps 0.8 of the yield from 13 MeV to the threshold (teaching rule), rounded to 0.1",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga68.per_proton": {
+  "value": 0.001319334255166214,
+  "unit": "1/proton",
+  "note": "band 13 -> 8.2 MeV, enrichment already contained",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga68.saturation_per_uA": {
+  "value": 8.234636725866856,
+  "unit": "GBq/uA",
+  "note": "band 13 -> 8.2 MeV, enrichment already contained",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga68.EOB_at_run": {
+  "value": 75.58362201223797,
+  "unit": "GBq",
+  "note": "20 uA, 1 h; energy band 13->8.2 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "mass.Zn68.Ga68.mass_thickness": {
+  "value": 191.9435821690883,
+  "unit": "mg/cm2",
+  "note": "along the beam, band 13 -> 8.2 MeV; enriched metal, 1.0391 x the natural mass for the same atoms per cm2",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "mass.Zn68.Ga68.plated": {
+  "value": 226.12820536729373,
+  "unit": "mg",
+  "note": "spot of 10 mm x area margin 1.5, band 13 -> 8.2 MeV; enriched metal, 1.0391 x the natural mass for the same atoms per cm2",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "window.Y89.Zr89.E_in": {
+  "value": 13.7,
+  "unit": "MeV",
+  "note": "highest energy, rounded down to 0.1, with sigma(p,2n)/sigma(p,n) <= 0.1 (teaching rule)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Y-89(p,n): IAEA recommended cross section, digitized (Chapter 28); Y-89(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "window.Y89.Zr89.E_out": {
+  "value": 9.1,
+  "unit": "MeV",
+  "note": "keeps 0.8 of the yield from 13.7 MeV to the threshold (teaching rule), rounded to 0.1",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Y-89(p,n): IAEA recommended cross section, digitized (Chapter 28); Y-89(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr89.per_proton": {
+  "value": 0.0009421789436468278,
+  "unit": "1/proton",
+  "note": "band 13.7 -> 9.1 MeV, enrichment already contained",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Y-89(p,n): IAEA recommended cross section, digitized (Chapter 28); Y-89(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr89.saturation_per_uA": {
+  "value": 5.880618426537531,
+  "unit": "GBq/uA",
+  "note": "band 13.7 -> 9.1 MeV, enrichment already contained",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Y-89(p,n): IAEA recommended cross section, digitized (Chapter 28); Y-89(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr89.EOB_at_run": {
+  "value": 2.0611209455385455,
+  "unit": "GBq",
+  "note": "20 uA, 2 h; energy band 13.7->9.1 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Y-89(p,n): IAEA recommended cross section, digitized (Chapter 28); Y-89(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "mass.Y89.Zr89.mass_thickness": {
+  "value": 203.8298102863861,
+  "unit": "mg/cm2",
+  "note": "along the beam, band 13.7 -> 9.1 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Y-89(p,n): IAEA recommended cross section, digitized (Chapter 28); Y-89(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "mass.Y89.Zr89.plated": {
+  "value": 240.13133796686697,
+  "unit": "mg",
+  "note": "spot of 10 mm x area margin 1.5, band 13.7 -> 9.1 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Y-89(p,n): IAEA recommended cross section, digitized (Chapter 28); Y-89(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "purity.Cu64.element": {
+  "value": 0.9992345784272458,
+  "unit": "-",
+  "note": "activity share among copper isotopes; 20 uA, 2 h, 4 h after end of bombardment, band 10.9 -> 6.9 MeV; product on an IAEA curve, impurities on a model library",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "purity.Cu64.all": {
+  "value": 0.9915396897166844,
+  "unit": "-",
+  "note": "activity share among all radionuclides made in the nickel; 20 uA, 2 h, 4 h after end of bombardment, band 10.9 -> 6.9 MeV; product on an IAEA curve, impurities on a model library",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "impurity.Cu63_per_Cu64_atoms": {
+  "value": 0.004879762506767225,
+  "unit": "-",
+  "note": "stable Cu-63 atoms made per Cu-64 atom made; band 10.9 -> 6.9 MeV; product on an IAEA curve, impurities on a model library",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Ni-64(p,n): IAEA recommended cross section, digitized (Chapter 28); all other nickel channels: TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "purity.Ga68.element": {
+  "value": 0.9953326138124469,
+  "unit": "-",
+  "note": "activity share among gallium isotopes; 20 uA, 1 h, 3 h after end of bombardment, band 13 -> 8.2 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "impurity.Ga66_per_Ga68": {
+  "value": 0.0036221590107220897,
+  "unit": "-",
+  "note": "activity ratio; 20 uA, 1 h, 3 h after end of bombardment, band 13 -> 8.2 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "impurity.Ga67_per_Ga68": {
+  "value": 0.0010671138240900123,
+  "unit": "-",
+  "note": "activity ratio; 20 uA, 1 h, 3 h after end of bombardment, band 13 -> 8.2 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "impurity.Ga67_per_Ga68_ch3_window": {
+  "value": 0.005879935643993896,
+  "unit": "-",
+  "note": "activity ratio; 20 uA, 1 h, 3 h after end of bombardment, band 14 -> 9 MeV",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Zn-68(p,n), Zn-68(p,2n), Zn-67(p,n), Zn-66(p,n): IAEA recommended cross section; Zn-67(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "impurity.Zr88_per_Zr89": {
+  "value": 0.00036474356519570567,
+  "unit": "-",
+  "note": "activity ratio; 20 uA, 2 h, 24 h after end of bombardment, band 13.7 -> 9.1 MeV; product on an IAEA curve, impurities on a model library",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Y-89(p,n): IAEA recommended cross section, digitized (Chapter 28); Y-89(p,2n): TENDL-2019, a model library (shapes and teaching); stopping power of the metal: Chapter 28 (Bethe x PSTAR ratio of the neighbours in Z)",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.beam_power": {
+  "value": 96.00000000000001,
+  "unit": "W",
+  "note": "left in the zinc layer; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.beam_power_total": {
+  "value": 260.0,
+  "unit": "W",
+  "note": "carried by the beam at the layer; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.peak_flux": {
+  "value": 424.5037952193275,
+  "unit": "kW/m2",
+  "note": "layer heat, axis of a Gaussian spot, 2 x the mean; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.peak_flux_whole_beam": {
+  "value": 1149.697778719012,
+  "unit": "kW/m2",
+  "note": "whole beam, axis of a Gaussian spot, 2 x the mean; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.h_water": {
+  "value": 26566.698587781655,
+  "unit": "W/(m2 K)",
+  "note": "Chapter 21 rule at Re 11895, channel 1 x 20 mm, 5 m/s, water properties at 30 C",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.surface_temperature": {
+  "value": 116.54271377550906,
+  "unit": "C",
+  "note": "REFERENCE: whole beam to the water; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam; one-dimensional chain, an UPPER bound for this temperature",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.boiling_flux_ratio": {
+  "value": 2.5640052167199308,
+  "unit": "-",
+  "note": "REFERENCE: flux at the onset of boiling (Bergles-Rohsenow, 2 bar) over the whole-beam axis flux; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.melting_margin_ratio": {
+  "value": 4.310337586972042,
+  "unit": "-",
+  "note": "REFERENCE: (melting point - water) / (surface - water); not a statement of adequacy; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam; one-dimensional chain, an UPPER bound for this temperature",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.boiling_onset_current": {
+  "value": 51.280104334398615,
+  "unit": "uA",
+  "note": "current at which that ratio is 1; same geometry; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.melting_current_bound": {
+  "value": 86.20675173944085,
+  "unit": "uA",
+  "note": "straight line drawn 68.1 % past the onset of boiling, where the single-phase chain no longer holds: a number to compare, not a current; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.surface_temperature_layer_only": {
+  "value": 85.62868032459926,
+  "unit": "C",
+  "note": "teaching step; heat of the layer only: NOT the reference, use the key without _layer_only; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.boiling_flux_ratio_layer_only": {
+  "value": 6.944180795283145,
+  "unit": "-",
+  "note": "teaching step; heat of the layer only: NOT the reference, use the key without _layer_only; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "thermal.Zn.melting_margin_ratio_layer_only": {
+  "value": 6.508140996760317,
+  "unit": "-",
+  "note": "teaching step; heat of the layer only: NOT the reference, use the key without _layer_only; 20 uA on Zn-68, 13 -> 8.2 MeV, spot 10 mm, 10 deg to the beam",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); Chapter 21 correlations, Chapter 13 water isobar; k and melting point: Ho, Powell and Liley 1972; geometry: teaching values",
+  "retrieved": "2026-12-23"
+ },
+ "cost.Ni64.per_batch_no_recovery": {
+  "value": 655.9473732593051,
+  "unit": "EUR",
+  "note": "164.0 mg at 4 EUR/mg (teaching price, 2026)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.Ni64.per_batch_with_recovery": {
+  "value": 215.5947373259305,
+  "unit": "EUR",
+  "note": "164.0 mg at 4 EUR/mg (teaching price, 2026); recovery 0.9 at 150 EUR per batch",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.Ni64.break_even_recovery": {
+  "value": 0.2286768818886678,
+  "unit": "-",
+  "note": "164.0 mg at 4 EUR/mg (teaching price, 2026); recovery 0.9 at 150 EUR per batch; above 1: recovery never pays at this price",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.Zn68.per_batch_no_recovery": {
+  "value": 79.1448718785528,
+  "unit": "EUR",
+  "note": "226.1 mg at 0.35 EUR/mg (teaching price, 2026)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.Zn68.per_batch_with_recovery": {
+  "value": 127.91448718785529,
+  "unit": "EUR",
+  "note": "226.1 mg at 0.35 EUR/mg (teaching price, 2026); recovery 0.9 at 120 EUR per batch",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.Zn68.break_even_recovery": {
+  "value": 1.5162068893628267,
+  "unit": "-",
+  "note": "226.1 mg at 0.35 EUR/mg (teaching price, 2026); recovery 0.9 at 120 EUR per batch; above 1: recovery never pays at this price",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.Y89.per_batch_no_recovery": {
+  "value": 0.48026267593373395,
+  "unit": "EUR",
+  "note": "240.1 mg at 0.002 EUR/mg (teaching price, 2026)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.Y89.per_batch_with_recovery": {
+  "value": 20.24013133796687,
+  "unit": "EUR",
+  "note": "240.1 mg at 0.002 EUR/mg (teaching price, 2026); recovery 0.5 at 20 EUR per batch",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.Y89.break_even_recovery": {
+  "value": 41.64387740753682,
+  "unit": "-",
+  "note": "240.1 mg at 0.002 EUR/mg (teaching price, 2026); recovery 0.5 at 20 EUR per batch; above 1: recovery never pays at this price",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.O18.per_batch_no_recovery": {
+  "value": 565.4866776461628,
+  "unit": "EUR",
+  "note": "2261.9 mg at 0.25 EUR/mg (teaching price, 2026)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "cost.O18.per_batch_with_recovery": {
+  "value": 43.27433388230816,
+  "unit": "EUR",
+  "note": "2261.9 mg at 0.25 EUR/mg (teaching price, 2026); recovery 0.95 at 15 EUR per batch",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); teaching prices, recovery and process cost (no public list price)",
+  "retrieved": "2026-12-23"
+ },
+ "activation.Havar.Co58_per_proton": {
+  "value": 4.2711200722157345e-05,
+  "unit": "1/proton",
+  "note": "first Havar foil, 25 um, 18 -> 17.63 MeV; from cobalt (Co-59)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); cross sections: TENDL-2019, a model library (shapes and teaching); Havar shares: vendor page (Co, Cr and Ni only)",
+  "retrieved": "2026-12-23"
+ },
+ "activation.Havar.Co58_after_year": {
+  "value": 738.9283579403308,
+  "unit": "MBq",
+  "note": "first Havar foil, 25 um, 18 -> 17.63 MeV; after one year of 25000 uA h, taken as a steady mean current of 2.85 uA; from cobalt (Co-59)",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); cross sections: TENDL-2019, a model library (shapes and teaching); Havar shares: vendor page (Co, Cr and Ni only)",
+  "retrieved": "2026-12-23"
+ },
+ "activation.Havar.Co57_per_proton": {
+  "value": 1.1787826297991829e-05,
+  "unit": "1/proton",
+  "note": "first Havar foil, 25 um, 18 -> 17.63 MeV; from nickel (Ni-58, Ni-60; the Ni-57 made is counted as Co-57) and cobalt; iron and tungsten not counted",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); cross sections: TENDL-2019, a model library (shapes and teaching); Havar shares: vendor page (Co, Cr and Ni only)",
+  "retrieved": "2026-12-23"
+ },
+ "activation.Havar.Co57_after_year": {
+  "value": 127.17726764706624,
+  "unit": "MBq",
+  "note": "first Havar foil, 25 um, 18 -> 17.63 MeV; after one year of 25000 uA h, taken as a steady mean current of 2.85 uA; from nickel (Ni-58, Ni-60; the Ni-57 made is counted as Co-57) and cobalt; iron and tungsten not counted",
+  "tag": "m",
+  "source": "Chapter 29 model (companion/ch29/deliverables.py); cross sections: TENDL-2019, a model library (shapes and teaching); Havar shares: vendor page (Co, Cr and Ni only)",
+  "retrieved": "2026-12-23"
+ }
+}

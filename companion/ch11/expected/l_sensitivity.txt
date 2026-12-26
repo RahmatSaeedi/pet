@@ -1,0 +1,16 @@
+k of the model ................... 1.05821
+Sensitivity coefficients S = (dk/k)/(dp/p), step 1 %:
+constant      first order    exact
+------------  -----------  -------
+fuel Sa1          -0.1340  -0.1338
+fuel Sa2          -0.8695  -0.8612
+fuel nuSf1        +0.0918  +0.0918
+fuel nuSf2        +0.9082  +0.9082
+fuel S12          +0.2488  +0.2475
+fuel D1           -0.1088  -0.1084
+fuel D2           +0.0057  +0.0057
+water Sa2         -0.0578  -0.0575
+water S12         -0.0014  -0.0013
+water D2          +0.0126  +0.0125
+graphite S12      +0.0014  +0.0014
+graphite D2       +0.0010  +0.0010

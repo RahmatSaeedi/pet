@@ -1,0 +1,68 @@
+Puzzle: two walls, the same waiting
+waiting time ..................... 30 a
+cobalt-60 falls by ............... 51.67
+europium-152 falls by ............ 4.65
+
+a       S pool  cm pool   share     S cycl  cm cycl
+---  ---------  -------  ------  ---------  -------
+0    5.183e+04   119.41  1.0000      2.129    11.33
+5    3.632e+04   115.50  0.9672      1.468     5.76
+10   2.614e+04   111.88  0.9370      1.043     0.64
+20   1.435e+04   105.28  0.8817     0.5629     0.00
+30        8243    99.19  0.8306     0.3206     0.00
+40        4845    93.34  0.7817     0.1876     0.00
+60        1718    81.94  0.6862    0.06634     0.00
+100      220.9    59.37  0.4972   0.008523     0.00
+150      17.07    31.21  0.2614  0.0006587     0.00
+pool wall: year of zero depth .... 205.4 a
+cyclotron wall: year of zero depth .. 10.65 a
+cm per year, europium alone, pool .. 0.563 cm/a
+cm per year, europium alone, cyclotron .. 0.768 cm/a
+
+depth against the ratio slow/fast at the face; the reference is 1 Bq/g
+ratio         S0     cm  cm 30 a  share  cm L=15  w smooth  w class  class
+-----  ---------  -----  -------  -----  -------  --------  -------  -----
+0.05        2591   86.5     66.2  0.766    117.9     0.502    0.337     CB
+0.20   1.037e+04  101.7     81.5  0.801    138.7     0.465    0.828     CC
+1.00   5.183e+04  119.4     99.2  0.831    162.8     0.439    0.850     CC
+5.00   2.591e+05  137.1    116.9  0.853    187.0     0.579    0.248     DC
+
+Money needed, per cent of the cost of dismantling on the day of the end
+form     rate  dism  care  both  stone  decay only
+-------  ----  ----  ----  ----  -----  ----------
+smooth   0.00  43.9  12.0  55.9  112.0        55.9
+smooth   0.02  24.3   9.0  33.2   64.2        55.9
+smooth   0.03  18.1   7.8  25.9   49.0        55.9
+smooth   0.05  10.2   6.1  16.3   29.3        55.9
+smooth   0.07   5.8   5.0  10.7   18.1        55.9
+classes  0.00  85.0  12.0  97.0  112.0        97.0
+classes  0.02  46.9   9.0  55.9   64.2        97.0
+classes  0.03  35.0   7.8  42.9   49.0        97.0
+classes  0.05  19.7   6.1  25.8   29.3        97.0
+classes  0.07  11.2   5.0  16.1   18.1        97.0
+steps from 100: decay, then interest on it, then care
+  smooth: 100 > 43.9 > 10.2 > 16.3
+  stone:  100 > 100 > 23.1 > 29.3
+cost after waiting over cost at the end, smooth .. 0.4393
+cost after waiting over cost at the end, classes .. 0.8502
+exponent of hours, of disposal ... 0.3935, 0.6505
+  S ten times larger: hours, disposal times .. 2.47, 4.47
+classes with another middle boundary instead of 100:
+  boundary 50: cost over cost at the end .. 0.850
+  boundary 100: cost over cost at the end .. 0.850
+  boundary 500: cost over cost at the end .. 0.850
+  boundary 1000: cost over cost at the end .. 0.325
+  boundary 2000: cost over cost at the end .. 0.325
+rate where interest alone equals decay alone, smooth .. 0.0251
+rate where interest alone equals decay alone, classes .. 0.0051
+years  w smooth  equal rate
+-----  --------  ----------
+20        0.560      0.0277
+30        0.439      0.0251
+40        0.350      0.0228
+present-value factor ............. 0.2314
+annuity factor ................... 15.372 a
+a job that grows by g per year in constant money, no decay:
+  g = 0.01 ....................... 37
+  g = 0.03 ....................... 62
+  g = 0.05 ....................... 106

@@ -1,0 +1,12 @@
+WE 24-8: concrete behind a 50 cm water gap (beam-tube region)
+water between core edge and wall .. 50 cm
+fluence at the concrete face, 40 a .. 6.742e+20 n/cm2
+decades above 1e19 ............... 1.829
+depth below 1e19, 12.0 cm/decade .. 21.9 cm
+depth below 1e19, 13.5 cm/decade .. 24.7 cm
+depth below 1e19, 15.0 cm/decade .. 27.4 cm
+fluence at 30 cm depth (13.5 cm/dec) .. 4.042e+18 n/cm2
+depth if the edge flux is half ... 20.6 cm
+Ch 33 Sigma_R, NIST concrete (H 0.022 wt) .. 0.1095 1/cm
+  cm per decade, ln10 / Sigma_R .. 21.0 cm
+  depth below 1e19 with it ....... 38.4 cm

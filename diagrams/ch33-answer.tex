@@ -1,0 +1,11 @@
+% Chapter 33: answer of the puzzle: photons behind the wall by number of collisions (data/ch33-puzzle.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=6mm, xmin=-0.7, xmax=11.7, ymin=0, ymax=360, xtick={0,1,2,3,4,5,6,7,8,9,10,11}, xticklabels={$0$,$1$,$2$,$3$,$4$,$5$,$6$,$7$,$8$,$9$,$10$,$\ge11$}, xlabel={تعداد برخورد پیش از خروج از دیوار}, ylabel={فوتون از هر ده میلیون}, nodes near coords, every node near coord/.append style={font=\footnotesize, text=cInk, /pgf/number format/.cd, fixed, precision=0}]
+    \addplot[draw=c1, fill=c1!60, bar shift=0pt, restrict expr to domain={\thisrow{n}}{0:0}] table[x=n, y=photons, col sep=comma] {data/ch33-puzzle.csv};
+    \addplot[draw=c2, fill=c2!40, bar shift=0pt, restrict expr to domain={\thisrow{n}}{1:11}] table[x=n, y=photons, col sep=comma] {data/ch33-puzzle.csv};
+    \node[note, anchor=south, text=c1] at (axis cs:0,140) {قانون\\نمایی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

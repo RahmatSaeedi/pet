@@ -1,0 +1,23 @@
+% Chapter 29: the beam on a layer at 90 and at 10 degrees: spot longer, layer thinner.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{scope}
+    \draw[draw=c4, fill=c4!55] (0,-1.5) rectangle (.36,1.5);
+    \draw[draw=cInkB, fill=c2!20] (-.8,-1.5) rectangle (0,1.5);
+    \fill[c2!35, opacity=.6] (.36,-.45) rectangle (2.9,.45);
+    \draw[flow, draw=c2, line width=1.4pt] (3.3,0) -- (.45,0);
+    \draw[dimline] (.62,-.45) -- (.62,.45); \node[note, anchor=west] at (.68,.72) {$10\ \mathrm{mm}$};
+    \node[note] at (1.0,-2.1) {زاویه $90$ درجه};
+  \end{scope}
+  \fill[c2!35, opacity=.6] (5.98,.47) -- (13.6,.47) -- (13.6,-.43) -- (11.08,-.43) -- cycle;
+  \begin{scope}[xshift=9.6cm, yshift=-.3cm, rotate=-10]
+    \draw[draw=cInkB, fill=c2!20] (-4.6,-.8) rectangle (2.3,0);
+    \draw[draw=c4, fill=c4!55] (-4.2,0) rectangle (1.9,.13);
+  \end{scope}
+  \draw[flow, draw=c2, line width=1.4pt] (13.9,.02) -- (8.6,.02);
+  \draw[dimline] (5.77,-.74) -- (10.87,-1.64);
+  \node[note, anchor=north, rotate=-10] at (8.3,-1.25) {$58\ \mathrm{mm}$};
+  \node[note] at (12.9,-1.2) {زاویه $10$ درجه};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+nominal penetration 1/DF ......... 1.000e-03
+bypass fraction b ................ 1.000e-03
+effective penetration b + (1-b)/DF .. 1.9990e-03
+effective DF ..................... 500.25
+loss against the nominal DF (base: nominal) .. -0.4997
+two stages, independent, each with its own bypass .. 3.9960e-06
+DF of the pair ................... 2.5025e+05
+ideal pair (no bypass) 1/DF^2 .... 1.0000e-06
+DF ratio effective / ideal ....... 0.25025
+beta (probability the second stage is useless) .. 0.100
+expected penetration (1-beta) P1 P2 + beta P1 .. 2.0350e-04
+expected DF ...................... 4.9141e+03
+DF ratio expected / independent .. 0.01964
+  cell prefilter  DF      10.0   running product   1.000e+01
+  HEPA            DF    1000.0   running product   1.000e+04
+  iodine bed      DF     100.0   running product   1.000e+06
+log10 of the product ............. 6.000
+sum of log10 DF .................. 6.000
+one path around ALL stages caps the DF at 1/b .. 1000.0
+activity entering the filter chain .. 1.00e+12 Bq
+leaving with the ideal nominal chain .. 1.0000e+06 Bq
+leaving when a 1e-3 bypass surrounds the HEPA stage .. 1.9990e+06 Bq

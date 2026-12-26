@@ -1,0 +1,27 @@
+% Chapter 4: Ge-68 in two generators against the activity that one wash needs for
+% one or two patients. Data: diagrams/data/ch04-need.csv (companion/ch04/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=70mm, ymode=log, log basis y=10,
+      xmin=0, xmax=24, ymin=250, ymax=4400,
+      xlabel={ماه پس از کالیبراسیون}, ylabel={$^{68}\mathrm{Ge}$ (مگابکرل)},
+      xtick={0,3,6,9,12,15,18,21,24}, ytick={250,500,1000,2000,4000},
+      yticklabels={250,500,1000,2000,4000}]
+    \fill[cFill] (axis cs:18,250) rectangle (axis cs:24,4400);
+    \addplot[s1] table[x=m, y=small, col sep=comma] {data/ch04-need.csv};
+    \addplot[s3] table[x=m, y=large, col sep=comma] {data/ch04-need.csv};
+    \draw[sLimit] (axis cs:0,1106) -- (axis cs:24,1106);
+    \draw[sLimit] (axis cs:0,428) -- (axis cs:24,428);
+    \draw[c5, line width=0.9pt] (axis cs:18,250) -- (axis cs:18,4400);
+    \fill[cInk] (axis cs:6.6,1106) circle (1.8pt);
+    \fill[cInk] (axis cs:15.5,1106) circle (1.8pt);
+    \fill[cInk] (axis cs:18.8,428) circle (1.8pt);
+    \node[note, anchor=north west, text=cInk] at (axis cs:9.6,1090) {دو بیمار از شویش ستون پر};
+    \node[note, anchor=south west, text=cInk] at (axis cs:0.2,428) {یک بیمار از شویش ستون پر};
+    \node[note, anchor=west, text=cInk] at (axis cs:3.0,3600) {ژنراتور بزرگ};
+    \node[note, anchor=north east, text=cInk] at (axis cs:9.2,800) {ژنراتور پایه};
+    \node[note, anchor=north, text=cInk] at (axis cs:21,4100) {پس از عمر\\ قفسه‌ای};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

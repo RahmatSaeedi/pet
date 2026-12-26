@@ -1,0 +1,19 @@
+Age-theory tau (cm^2) from the fission spectrum down to E
+
+E (eV)   H2O    D2O    Be  graphite
+------  ----  -----  ----  --------
+1e+05   12.4   25.6  29.1     105.9
+1e+04   13.7   42.0  36.5     141.7
+1000    14.7   58.0  43.5     177.0
+100     15.7   73.9  50.4     212.3
+10      16.6   89.9  57.2     247.6
+1.457   17.4  103.2  63.0     277.1
+0.625   17.8  109.1  65.5     290.0
+
+moderator  share above 0.1 MeV  const-sigma tau
+---------  -------------------  ---------------
+H2O                      0.698              6.3
+D2O                      0.235            103.8
+Be                       0.444             44.8
+graphite                 0.365            229.4
+(const-sigma: 1 eV cross sections, 2 MeV -> 0.625 eV)

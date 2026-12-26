@@ -1,0 +1,68 @@
+# Chapter 55 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group waste: TEACHING values of Chapter 55 (radioactive waste).
+# Ledger ids A-1080 ... A-1099 (block full).
+#
+# PROVENANCE. Every value with tag c below is INVENTED for the arithmetic; none is a level,
+# a limit or a storage period of any regulator, and nothing below authorises a discharge or
+# a release. Only the row example_levels (tag b) was read in a document: IAEA GSR Part 3
+# (2014), Schedule I, Table I.2. It is shown as an example of such a table, never as a limit
+# of this book or of any country.
+#
+# Open items (block U-540 ... U-549):
+#   U-540  CLOSED 2026-12-24: GSG-1 (2009) opened and read (classes, paras 2.2-2.31)
+#   U-541  no level of a national regulator is in the book; the levels of 1 Bq/g and
+#          1000 Bq/L used here are invented numbers
+#   U-542  CLOSED 2026-12-24: the invented class boundaries were deleted (A-1080 reused)
+#   U-543  the elements per year of Chapter 14 are read from its printed file
+#   U-544  CLOSED 2026-12-24: the rack's heat is now Chapter 22's total decay heat
+#   U-545  take-back terms of any generator maker unopened
+#   U-546  the pile scenario (A-1096) is this book's own simple model, not a published one
+#   U-547  resin capacity, bypass flow and removal efficiency are illustrative
+#   U-548  Havar inventory of Chapter 29 lacks products of iron and tungsten
+#   U-549  tritium, carbon-14 and liquid-scintillation waste are not modelled
+
+waste:
+  title_fa:
+    "مقدارهای آموزشی فصل ۵۵ (سامانه‌های پسماند پرتوزا)"
+  puzzle_barrels:
+    {value: {mass_kg: 10.0, F18_A_MBq: 300.0, Co58_A_kBq: 30.0, F18_B_kBq: 50.0, wait_A_half_lives: 10, wait_B_half_lives: 3}, unit: "kg, MBq, kBq, kBq, -, -", tag: c, name_fa: "دو بشکه معمای فصل: جرم، فلوئور ۱۸، کبالت ۵۸ و تعداد نیمه‌عمرهای انتظار", ledger: A-1080, note: "both barrels on paper; the cobalt is an invented trace of the kind Chapter 29 finds in the window foil"}
+  clearance_placeholder:
+    {value: {specific_Bq_g: 1.0, surface_Bq_cm2: 1.0}, unit: "Bq/g, Bq/cm2", tag: c, name_fa: "سطح ساختگی برای حساب نگهداری برای واپاشی: غلظت جرمی و آلودگی سطحی", ledger: A-1081, note: "an INVENTED level so that the arithmetic has a number to meet, the same for every nuclide; not a clearance level of any jurisdiction (U-541)"}
+  stream_fractions:
+    {value: {solid_waste_fraction: 0.02, drain_fraction: 0.004, impurity_fraction: 1.0e-5, workdays_per_week: 5}, unit: "-, -, -, d/week", tag: c, name_fa: "سهم فلوئور ۱۸ رسیده به سلول داغ که به سطل پسماند خشک و به زهکش می‌رود، نسبت کبالت ۵۸ به فلوئور ۱۸ در سطل، روز کار در هفته", ledger: A-1082, note: "fractions of the F-18 activity on arrival; impurity fraction = Co-58 activity per unit F-18 activity in the bin at the moment of closing"}
+  solid_streams:
+    {value: {bag_volume_L: 60.0, bags_per_week: 14, drum_volume_L: 200.0, bulk_density_loose_kg_L: 0.08, vrf_compaction: 4.0, drum_fill_fraction: 0.85, working_weeks_per_year: 50}, unit: "L, 1/week, L, kg/L, -, -, week/a", tag: c, name_fa: "پسماند خشک آموزشی: کیسه‌ها، بشکه، چگالی و ضریب کاهش حجم", ledger: A-1083, note: "illustrative dry waste of the radiopharmacy (gloves, syringes, vials, absorbent paper); round teaching values"}
+  liquid_streams:
+    {value: {inflow_L_per_week: 500.0, fill_days: 7.0, tank_volume_m3: 1.0, hold_days_each: 7.0, discharge_placeholder_Bq_L: 1000.0, mix_efficiency: 1.0}, unit: "L/week, d, m3, d, Bq/L, -", tag: c, name_fa: "پسماند مایع آموزشی: ورودی هفتگی زهکش، مخزن نگهداری و سطح ساختگی بر لیتر", ledger: A-1084, note: "teaching drain flow and tank; discharge_placeholder is an INVENTED level and not a discharge limit (U-541); tank assumed perfectly mixed"}
+  resin:
+    {value: {bed_volume_L: 20.0, capacity_eq_per_L: 1.8, bypass_flow_m3_h: 5.0, removal_eff: 0.9, c_pool_Bq_m3: {Co-60: 1000.0, Mn-54: 1500.0, Zn-65: 800.0}, ionic_load_eq_per_d: 0.05, replace_at_fraction_capacity: 0.7}, unit: "L, eq/L, m3/h, -, Bq/m3, eq/d, -", tag: c, name_fa: "رزین تعویض یونی آموزشی: حجم بستر، ظرفیت، دبی کنارگذر، بازده حذف و غلظت آب استخر", ledger: A-1085, note: "illustrative; the pool-water concentrations are assumed, not measured, and Chapter 50 shows that uniform corrosion does not explain the Co-60 (U-547)"}
+  foil_target:
+    {value: {foils_per_year: 1, foil_diameter_mm: 25.0}, unit: "1/a, mm", tag: c, name_fa: "ورقه پنجره سیکلوترون: تعداد کنارگذاشته‌شده در سال و قطر", ledger: A-1086, note: "activities after a year of beam and the foil's thickness and density are read from Chapter 29 (U-548)"}
+  generator_end_of_life:
+    {value: {n_generators_in_use: 2, body_mass_kg: 2.0, calibration_to_disposal_months: 18.0}, unit: "-, kg, month", tag: c, name_fa: "ژنراتور ژرمانیم ۶۸ در پایان عمر: تعداد در کار، جرم ستون و بدنه، فاصله کالیبراسیون تا کنار گذاشتن", ledger: A-1087, note: "with the book's calibration activity 1.85 GBq and shelf life 18 months read from group gen_ge68; body mass is a teaching value (U-545)"}
+  fuel_pool:
+    {value: {rack_capacity_elements: 300, years_before_return_option: 10.0}, unit: "elements, a", tag: c, name_fa: "ظرفیت ساختگی قفسه استخر برای مجموعه‌های مصرف‌شده", ledger: A-1088, note: "INVENTED rack capacity; elements per year from Chapter 14's printed WE 14-5 output (U-543)"}
+  measurement:
+    {value: {mda_Bq_g: 0.3, rel_unc_1sd: 0.15, k_decision: 1.645, geometry_rel: 0.1}, unit: "Bq/g, -, -, -", tag: c, name_fa: "اندازه‌گیری پسماند: حد آشکارسازی، عدم قطعیت نسبی شمارش، ضریب یک‌طرفه و عدم قطعیت هندسه", ledger: A-1089, note: "teaching detection limit of a bulk-waste monitor and its relative uncertainties"}
+  clearance_pathway:
+    {value: {dose_criterion_uSv_a: 10.0, mass_handled_kg_a: 1000.0, dose_per_Bq_g_uSv_a: 5.0}, unit: "uSv/a, kg/a, uSv/a per Bq/g", tag: c, name_fa: "سناریوی آموزشی از دز به سطح: معیار دز، جرم سالانه و دز به‌ازای هر بکرل بر گرم", ledger: A-1090, note: "the criterion equals the order of 10 uSv in a year of GSR Part 3 para. I.11; the mass and the coefficient are invented (U-546)"}
+  uncertainty:
+    {value: {a0_rel_1sd: 0.2, mc_samples: 20000, mc_seed: 55}, unit: "-, -, -", tag: c, name_fa: "عدم قطعیت آموزشی فعالیت آغازین و تنظیم شبیه‌سازی برای درس حساسیت زمان", ledger: A-1091, note: "lognormal relative spread of the initial activity; used only for the sensitivity lesson"}
+  long_lived_store:
+    {value: {years: 10.0}, unit: "a", tag: c, name_fa: "افق شمارش پسماند در انبار", ledger: A-1092, note: "a ten-year horizon for the store"}
+  cu64_waste_mix:
+    {value: {cu64_Bq_g: 5.0e+3, co57_rel: 2.0e-3, co58_rel: 1.0e-3}, unit: "Bq/g, -, -", tag: c, name_fa: "پسماند هدف مس ۶۴ با ناخالصی‌های کبالت ۵۷ و کبالت ۵۸: غلظت مس ۶۴ و نسبت فعالیت ناخالصی‌ها", ledger: A-1093, note: "illustrative worked-example mixture; the ratios are activity of impurity per unit activity of Cu-64 at the time of the waste; no target or process is implied"}
+  lesson_mix:
+    {value: {F18_Bq_g: 1.0e+4, Co58_Bq_g: 0.7, Co57_Bq_g: 0.6}, unit: "Bq/g", tag: c, name_fa: "کیسه درس مخلوط: فلوئور ۱۸، کبالت ۵۸ و کبالت ۵۷", ledger: A-1094, note: "invented so that each cobalt alone lies under the invented level and their sum does not"}
+  segregation:
+    {value: {rinse_L: 2.0, rinse_Ge68_Bq_L: 1.0e+5, cartridge_mass_kg: 5.0}, unit: "L, Bq/L, kg", tag: c, name_fa: "درس جداسازی: آب شست‌وشوی ژرمانیم‌دار و جرم کیسه کارتریج‌ها", ledger: A-1095, note: "invented"}
+  pile_scenario:
+    {value: {mass_kg: 1000.0, distance_m: 1.0, hours: 100.0}, unit: "kg, m, h", tag: c, name_fa: "سناریوی توده: جرم، فاصله شخص و ساعت‌های ایستادن کنار آن", ledger: A-1096, note: "one tonne seen as a point at one metre for the first 100 hours; self-absorption ignored (U-546)"}
+  example_levels:
+    {value: {F-18: 10.0, Cu-64: 100.0, Co-58: 1.0, Co-57: 1.0, Co-60: 0.1, Mn-54: 0.1, Zn-65: 0.1, H-3: 100.0, Ni-63: 100.0}, unit: "Bq/g", tag: b, name_fa: "نمونه یک جدول سطح: نه ردیف از جدول I.2 استاندارد GSR Part 3 آژانس (۲۰۱۴)", source: "IAEA Safety Standards Series No. GSR Part 3 (2014), Schedule I, Table I.2, page 124, read as a page image on 2026-12-24", note: "levels for exemption of bulk amounts and for clearance of solid material without further consideration; shown as an example of a table, not as a limit"}
+  example_levels_moderate:
+    {value: {F-18: 10.0, Co-58: 10.0, Co-57: 100.0, Co-60: 10.0}, unit: "Bq/g", tag: b, name_fa: "نمونه جدول دوم: چهار ردیف از جدول I.1 استاندارد GSR Part 3 آژانس (۲۰۱۴)، برای معافیت مقدارهای متوسط", ledger: A-1097, source: "IAEA Safety Standards Series No. GSR Part 3 (2014), Schedule I, Table I.1, page 111, read as a page image on 2026-12-24", note: "each row of that table also limits the total activity; shown only to say that levels differ inside one document, never as a limit"}
+  store_example:
+    {value: {free_drum_places: 100}, unit: "-", tag: c, name_fa: "جای خالی ساختگی انبار برای بشکه", ledger: A-1098, note: "INVENTED number of free drum places, for the arithmetic of the manager's question"}
+  drum_model:
+    {value: {radius_m: 0.29, histories: 400000, seed: 5533}, unit: "m, -, -", tag: c, name_fa: "شعاع بشکه در مدل استوانه یکنواخت و تنظیم شبیه‌سازی فوتون‌ها", ledger: A-1099, note: "uniform source, water-like waste, no steel wall, 511 keV photons"}

@@ -1,0 +1,11 @@
+% Chapter 43: lesson f3: a part of the 9! assignments for drawing (diagrams/data/ch43-pareto.csv) and the full front.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, xmin=800, xmax=1700, ymin=30, ymax=125, xlabel={هزینه سفر $J$ (واحد هزینه در روز)}, ylabel={امتیاز تقاطع $N_x$}]
+\addplot[only marks, mark=*, mark size=0.7pt, color=cMuted, opacity=0.45, restrict y to domain=30:125, restrict x to domain=800:1700] table[x=J, y=Nx, col sep=comma] {data/ch43-pareto.csv};
+\addplot[s2, mark=*, mark size=1.8pt, mark options={solid}] coordinates {(841.4,66) (842.4,59) (851,51) (866.7,49) (881.7,47) (921.9,44) (985.5,41) (988.1,40) (1085.7,37)};
+\legend{چیدمان‌ها, جبهه پارتو}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

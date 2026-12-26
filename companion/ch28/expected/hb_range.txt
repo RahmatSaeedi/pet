@@ -1,0 +1,43 @@
+Range by hand: trapezoid on 1/S, water (PSTAR)
+interval    1/S lo    1/S hi  piece g/cm2
+--------  --------  --------  -----------
+3-5       0.008532  0.012641      0.02117
+5-8       0.012641  0.018315      0.04643
+8-12      0.018315  0.025361      0.08735
+12-18     0.025361  0.035211      0.18172
+sum 3 to 18 MeV .................. 0.33668 g/cm2
+R(3 MeV) PSTAR ................... 0.0150 g/cm2
+R(18) = R(3) + sum ............... 0.3517 g/cm2
+PSTAR R(18) ...................... 0.3524 g/cm2
+difference, base PSTAR ........... -0.21 %
+power-law start 3/((1+p) S) ...... 0.01446 g/cm2
+1 + p from slope at 18 MeV ....... 1.815
+R(18)/R(6) ....................... 7.071
+R(14)/R(7) (doubling) ............ 3.433
+2^1.78 ........................... 3.434
+
+Straggling by hand: power-law estimate of sigma_R
+w = Omega2 Z/A (water) ........... 0.08709 MeV2 cm2/g
+S(18)^3 .......................... 22906
+sigma_R power law (p 0.78) ....... 0.00453 g/cm2
+sigma_R numerical (p_stopping) ... 0.00446 g/cm2
+sigma_R in micrometre (rho 1) .... 44.6 um
+sigma_E / E after Cu foil ........ 0.228 %
+depth 18 to 3 MeV in mm of water .. 3.37 mm
+R(3 MeV) in mm of water .......... 0.15 mm
+S(last step) from ratio 8.22 ..... 233.4 MeVcm2/g
+beta^2 ratio 18 MeV / 1 MeV ...... 17.5
+
+Range differences: water and copper (PSTAR CSDA ranges)
+T MeV  water g/cm2  water mm  Cu g/cm2  Cu um
+-----  -----------  --------  --------  -----
+9           0.1020      1.02    0.1843    206
+12          0.1703      1.70    0.2990    334
+14          0.2244      2.24    0.3885    434
+16          0.2851      2.85    0.4880    545
+18          0.3524      3.52    0.5972    667
+degrade 18 -> 14: water .......... 1.28 mm
+degrade 18 -> 14: copper ......... 233 um
+degrade 18 -> 12: water .......... 1.82 mm
+degrade 18 -> 12: copper ......... 333 um
+foil share of Cu range (22.4 mg/cm2) .. 3.75 %

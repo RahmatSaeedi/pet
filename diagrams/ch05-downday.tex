@@ -1,0 +1,37 @@
+% Chapter 5: three clocks of the morning the cyclotron does not start, read
+% right to left, 3:00 to 10:30. Times: companion/ch05/expected/lessons.txt
+% ("The down day"); beam 60, supplier chain 90, road 120, preparation 60 min.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1.55cm, y=1cm]
+  \tikzset{seg/.style={draw=white, line width=1pt}}
+  \newcommand{\X}[1]{11-(#1)}
+  \foreach \h in {3,...,10} {
+    \draw[cGridline, line width=0.4pt] ({\X{\h}},0.6) -- ({\X{\h}},-5.0);
+    \node[text=cMuted] at ({\X{\h}},0.85) {$\h{:}00$};}
+  \draw[c5, line width=1pt] ({\X{5.1667}},0.45) -- ({\X{5.1667}},-5.0);
+  \node[text=c5, align=center] at ({\X{5.1667}},-5.35) {۵:۱۰ دستگاه روشن نشد};
+  \draw[c1, line width=1pt] ({\X{8}},0.45) -- ({\X{8}},-5.0);
+  \node[text=c1, align=center] at ({\X{8}},-5.35) {۸:۰۰ بیمار اول};
+  % 1: known the evening before
+  \node[anchor=east, font=\small\bfseries] at ({\X{3}},-0.15) {خبر از شب پیش};
+  \fill[c4!30, seg] ({\X{3.25}},-0.5) rectangle ({\X{4.25}},-1.1);
+  \fill[c3!30, seg] ({\X{4.25}},-0.5) rectangle ({\X{5.75}},-1.1);
+  \fill[c2!32, seg] ({\X{5.75}},-0.5) rectangle ({\X{7.75}},-1.1);
+  \node at ({\X{3.75}},-0.8) {تابش}; \node at ({\X{4.72}},-0.8) {آزمایشگاه}; \node at ({\X{6.75}},-0.8) {جاده};
+  \fill[c1] ({\X{8}},-0.8) circle (1.3mm);
+  % 2: reserve on the shelf
+  \node[anchor=east, font=\small\bfseries] at ({\X{3}},-1.75) {ذخیره آماده نزد فروشنده};
+  \fill[cRule!75, seg] ({\X{5.1667}},-2.1) rectangle ({\X{6.1667}},-2.7);
+  \fill[c2!32, seg] ({\X{6.1667}},-2.1) rectangle ({\X{8.1667}},-2.7);
+  \node at ({\X{5.6667}},-2.4) {آماده‌سازی}; \node at ({\X{7.1667}},-2.4) {جاده};
+  \fill[c1] ({\X{8.4167}},-2.4) circle (1.3mm); \node[anchor=east] at ({\X{8.5}},-2.4) {۸:۲۵};
+  % 3: made on request
+  \node[anchor=east, font=\small\bfseries] at ({\X{3}},-3.35) {ساختن پس از تلفن};
+  \fill[c4!30, seg] ({\X{5.1667}},-3.7) rectangle ({\X{6.1667}},-4.3);
+  \fill[c3!30, seg] ({\X{6.1667}},-3.7) rectangle ({\X{7.6667}},-4.3);
+  \fill[c2!32, seg] ({\X{7.6667}},-3.7) rectangle ({\X{9.6667}},-4.3);
+  \node at ({\X{5.6667}},-4.0) {تابش}; \node at ({\X{6.9}},-4.0) {آزمایشگاه}; \node at ({\X{8.8}},-4.0) {جاده};
+  \fill[c1] ({\X{9.9167}},-4.0) circle (1.3mm); \node[anchor=east] at ({\X{10.0}},-4.0) {۹:۵۵};
+\end{tikzpicture}}
+\end{document}

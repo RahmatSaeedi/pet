@@ -1,0 +1,66 @@
+# =====================================================================
+#  Chapter 28 overlay of the Homayoun register (adds keys only).
+#  Tag c = teaching value with a ledger id A-540..A-559; tag b = sourced.
+#  Research note with access dates: research/ch28-notes.md.
+# =====================================================================
+
+cyclotron28:
+  title_fa: "پارامترهای آموزشی فیزیک سیکلوترون (فصل ۲۸)"
+  b0_centre_T:
+    {value: 1.2, unit: T, tag: c, name_fa: "میدان مغناطیسی در مرکز ماشین", ledger: A-540, note: "generic teaching value; gives f_RF 73.1 MHz at harmonic 4 for H-minus"}
+  rf_harmonic:
+    {value: 4, unit: "", tag: c, name_fa: "هماهنگ RF", ledger: A-541}
+  gap_voltage_MV:
+    {value: 0.040, unit: MV, tag: c, name_fa: "ولتاژ هر عبور از شکاف", ledger: A-542}
+  spot_diameter_mm:
+    {value: 10.0, unit: mm, tag: c, name_fa: "قطر لکه باریکه روی پنجره", ledger: A-543}
+  beam_current_f18_uA:
+    {value: 50.0, unit: uA, tag: c, name_fa: "جریان باریکه روی هدف 18O (هر هدف)", ledger: A-544, note: "IAEA RRS No. 3 uses 50 uA for its 167 GBq per target-hour"}
+  beam_current_solid_uA:
+    {value: 20.0, unit: uA, tag: c, name_fa: "جریان باریکه روی هدف جامد", ledger: A-544}
+  window_foil_um:
+    {value: 25.0, unit: um, tag: c, name_fa: "ضخامت ورقه پنجره (استندین مس)", ledger: A-545, note: "copper PSTAR as stand-in; density 8.96 g/cm3"}
+  strip_sigma_cm2:
+    {value: 1.0e-17, unit: cm2, tag: c, name_fa: "سطح مقطع آموزشی لایه‌کنی H- در کربن", ledger: A-546, note: "order-of-magnitude teaching value; U-271"}
+  flutter_amplitude:
+    {value: 0.30, unit: "", tag: c, name_fa: "دامنه نسبی تپه و دره", ledger: A-547}
+  cu64_run_eob_GBq:
+    {value: 8.0, unit: GBq, tag: c, name_fa: "نیاز آموزشی 64Cu در پایان بمباران برای یک اجرا", ledger: A-548}
+  ga68_run_eob_GBq:
+    {value: 6.0, unit: GBq, tag: c, name_fa: "نیاز آموزشی 68Ga (سیکلوترون) در پایان بمباران برای یک اجرا", ledger: A-548}
+  o18_exit_MeV:
+    {value: 3.0, unit: MeV, tag: c, name_fa: "انرژی پایین پنجره انرژی پرتو در هدف آب 18O", ledger: A-549, note: "just above the 2.57 MeV threshold; below it no 18F is made"}
+  f18_run_h:
+    {value: 1.0, unit: h, tag: c, name_fa: "مدت تابش هدف آب 18O", ledger: A-550}
+  zr89_run_h:
+    {value: 2.0, unit: h, tag: c, name_fa: "مدت تابش هدف ایتریم", ledger: A-550}
+
+stopping28:
+  title_fa: "ثابت‌های توان توقف (فصل ۲۸)"
+  I_water_eV:
+    {value: 78.0, unit: eV, tag: b, name_fa: "انرژی میانگین برانگیختگی آب مایع", source: "ICRU Report 90 (2016) recommendation for liquid water, 78 eV, as announced in NIST Addendum to ESTAR/PSTAR/ASTAR (PSTAR v2.0.0, April 2017, non-interactive tables); the superseded ICRU 49 value 75 eV is what the classic PSTAR table stored in nuclear.d/ch03.yml (retrieved 2026-11-19) is built on; accessed 2026-12-02"}
+  I_Ni_eV:
+    {value: 311.0, unit: eV, tag: b, name_fa: "I نیکل", source: "NIST X-ray mass attenuation coefficients, Table 1 (ICRU 37 values); accessed 2026-12-02"}
+  I_Cu_eV:
+    {value: 322.0, unit: eV, tag: b, name_fa: "I مس", source: "NIST Table 1 (same); accessed 2026-12-02"}
+  I_Zn_eV:
+    {value: 330.0, unit: eV, tag: b, name_fa: "I فلز روی", source: "NIST Table 1 (same); accessed 2026-12-02"}
+  I_Y_eV:
+    {value: 379.0, unit: eV, tag: b, name_fa: "I ایتریم", source: "NIST Table 1 (same); accessed 2026-12-02"}
+  I_C_eV:
+    {value: 81.0, unit: eV, tag: b, name_fa: "I گرافیت (کربن)", source: "ICRU 90 value for graphite carbon as quoted in the NIST ESTAR/PSTAR addendum; not re-read for this chapter (U-273)"}
+  A_Zn:
+    {value: 65.38, unit: "g/mol", tag: b, name_fa: "جرم اتمی استاندارد فلز روی", source: "CIAAW abridged standard atomic weight 65.38(2); accessed 2026-12-02"}
+  A_Y:
+    {value: 88.906, unit: "g/mol", tag: b, name_fa: "جرم اتمی استاندارد ایتریم", source: "CIAAW abridged 88.906(1); accessed 2026-12-02"}
+
+materials28:
+  title_fa: "ثابت‌های مادی استندین مس و آب (فصل ۲۸)"
+  rho_Cu_g_cm3:
+    {value: 8.96, unit: "g/cm3", tag: b, name_fa: "چگالی مس", source: "NIST X-ray mass attenuation coefficients, Table 1 (Hubbell and Seltzer), copper 8.960 g/cm3; accessed 2026-12-02"}
+  k_Cu_W_cm_K:
+    {value: 4.01, unit: "W/(cm K)", tag: b, name_fa: "رسانندگی گرمایی مس نزدیک دمای اتاق", source: "textbook/handbook value (401 W/m/K); primary table not opened in this session; U-273", note: "[داده نیازمند تأیید] U-273"}
+  c_Cu_J_g_K:
+    {value: 0.385, unit: "J/(g K)", tag: b, name_fa: "گرمای ویژه مس", source: "textbook/handbook value; primary table not opened in this session; U-273", note: "[داده نیازمند تأیید] U-273"}
+  c_water_J_g_K:
+    {value: 4.18, unit: "J/(g K)", tag: b, name_fa: "گرمای ویژه آب", source: "textbook value 4.18 J/(g K) near 20 C (NIST WebBook fluid page timed out on 2026-12-02); U-273", note: "[داده نیازمند تأیید] U-273"}

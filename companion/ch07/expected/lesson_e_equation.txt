@@ -1,0 +1,12 @@
+A. Uniform source in infinite water (S = 1e6 per cm3 s)
+phi = S/Sigma_a .................. 5.0761e+07 1/(cm2 s)
+speed v0 at 0.0253 eV ............ 2.2000e+05 cm/s
+Maxwellian mean speed vbar ....... 2.4825e+05 cm/s
+time scale 1/(vbar Sa_bar) ....... 2.045e-04 s
+same, 1/(v0 Sa(v0)), II.3 ........ 2.048e-04 s
+Point kernel in water: steady diffusion equation by FD
+r cm    D lap phi       Sa phi  rel diff
+----  -----------  -----------  --------
+1     6.89840e-03  6.89836e-03   5.7e-06
+5     3.39012e-04  3.39012e-04   3.9e-08
+10    2.93247e-05  2.93247e-05   1.7e-08

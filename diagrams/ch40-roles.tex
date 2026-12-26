@@ -1,0 +1,12 @@
+% Chapter 40: the two rules laid over two rows of the table.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \x/\t in {9.6/انجام می‌دهد,6.4/بازبینی می‌کند,3.2/تأیید می‌کند,0/وارسی می‌کند} \node[note, font=\small\bfseries] at (\x,1.1) {\t};
+  \node[blkWarn] (a) at (9.6,0) {پیمانکار}; \node[blkWarn] (b) at (6.4,0) {پیمانکار}; \node[blk] at (3.2,0) {مدیر}; \node[blk] at (0,0) {آرش};
+  \node[blkWarn] (c) at (9.6,-2.2) {سارا}; \node[blk] at (6.4,-2.2) {آرش}; \node[blk] at (3.2,-2.2) {مدیر}; \node[blkWarn] (d) at (0,-2.2) {سارا};
+  \node[note, text=cInk, anchor=west] at (11.2,0) {نصب ورق‌ها}; \node[note, text=cInk, anchor=west] at (11.2,-2.2) {اندازه‌گیری دز};
+  \draw[c5, line width=1pt] (a.south) -- ++(0,-0.3) -| (b.south); \node[note, text=cInk] at (8,-1.1) {قاعده یک};
+  \draw[c5, line width=1pt] (c.south) -- ++(0,-0.35) -| (d.south); \node[note, text=cInk] at (4.8,-3.4) {قاعده دو};
+\end{tikzpicture}}
+\end{document}

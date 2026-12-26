@@ -1,0 +1,14 @@
+% Chapter 43: lesson e1: trips of one day in the flat.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\node[blkB] (K) at (6,2.6) {آشپزخانه};
+\node[blkB] (D) at (0,2.6) {غذاخوری};
+\node[blkA] (B) at (6,0) {خواب};
+\node[blkA] (T) at (0,0) {حمام};
+\draw[draw=c2, line width=6.0pt] (K) -- node[note, above=1.5mm, text=cInk] {$12$ سفر} (D);
+\draw[draw=c1, line width=3.0pt] (B) -- node[note, below=1mm, text=cInk] {$6$ سفر} (T);
+\draw[draw=cInkB, line width=1.5pt] (D) -- node[note, pos=0.27, below left=-0.5mm, text=cInk] {$3$} (B);
+\draw[draw=cInkB, line width=1pt] (K) -- node[note, pos=0.27, below right=-0.5mm, text=cInk] {$2$} (T);
+\end{tikzpicture}}
+\end{document}

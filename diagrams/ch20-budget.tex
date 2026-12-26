@@ -1,0 +1,21 @@
+% Chapter 20: pressure along the way from box to channel and back, ideal and real, as stacked bars (kPa, not to scale with a common large constant removed).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1cm, y=0.31cm]
+  % columns: 1 box above, 2 channel top, 3 channel bottom, 4 box below. Values (kPa):
+  % dynamic 1.95, 4.65, 4.65, 1.95 ; loss so far 0, 0.65, 18.37, 18.97 ; rest = pressure part p*
+  \foreach \x/\d/\l/\t in {10.5/1.95/0/{جعبه بالایی}, 7/4.65/0.65/{آغاز کانال}, 3.5/4.65/18.37/{پایان کانال}, 0/1.95/18.97/{جعبه پایینی}} {
+    \pgfmathsetmacro{\pp}{24-\d-\l}
+    \fill[c1!28, draw=c1] (\x-0.75,0) rectangle (\x+0.75,\pp);
+    \fill[c3!35, draw=c3] (\x-0.75,\pp) rectangle (\x+0.75,\pp+\d);
+    \ifdim\l pt>0pt \path[pattern=north east lines, pattern color=c5, draw=c5] (\x-0.75,\pp+\d) rectangle (\x+0.75,24);\fi
+    \node[text=cInk, anchor=north] at (\x,-0.3) {\t};
+  }
+  \draw[densely dashed, draw=cInkB] (-1.2,24) -- (11.7,24);
+  \node[text=cInkB, anchor=south, font=\footnotesize] at (5.25,24.1) {انرژی هر متر مکعب آب در آغاز};
+  \node[text=cInk, fill=white, inner sep=1.5pt, font=\footnotesize] at (1.75,15) {$18.97\ \mathrm{kPa}$ به گرما};
+  \fill[c1!28, draw=c1] (12.6,6) rectangle (13.0,7); \node[anchor=west, text=cInk, font=\footnotesize] at (13.1,6.5) {فشار};
+  \fill[c3!35, draw=c3] (12.6,9) rectangle (13.0,10); \node[anchor=west, text=cInk, font=\footnotesize] at (13.1,9.5) {انرژی جنبشی};
+  \path[pattern=north east lines, pattern color=c5, draw=c5] (12.6,12) rectangle (13.0,13); \node[anchor=west, text=cInk, font=\footnotesize] at (13.1,12.5) {گرما};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 42: lesson g-screen: frequency before and after the conditional factor (values of l_screen).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=58mm, xmode=log, xmin=1e-8, xmax=2e-2, ymin=-0.6, ymax=3.6, ymajorgrids=false, xmajorgrids=true, ytick={0,1,2,3}, yticklabels={{برخورد هواپیما},{انفجار تانکر در جاده},{ابر انبار، زمین در غرب آن},{ابر انبار، زمین در شرق آن}}, xtick={1e-8,1e-7,1e-6,1e-5,1e-4,1e-3,1e-2}, xticklabels={$10^{-8}$,$10^{-7}$,$10^{-6}$,$10^{-5}$,$10^{-4}$,$10^{-3}$,$10^{-2}$}, xlabel={بسامد (در سال)}]
+    \addplot[only marks, mark=o, mark size=2.2pt, cInkB] coordinates {(1e-3,3) (1e-3,2)};
+    \addplot[only marks, mark=*, mark size=2.4pt, c1] coordinates {(1.26e-5,3) (3.01e-6,2) (2.13e-6,1) (7.04e-7,0)};
+    \draw[flowinfo] (axis cs:8.5e-4,3) -- (axis cs:1.6e-5,3); \draw[flowinfo] (axis cs:8.5e-4,2) -- (axis cs:3.9e-6,2);
+    \draw[sLimit, c5] (axis cs:1e-7,-0.6) -- (axis cs:1e-7,3.6); \node[note, text=cInk, anchor=south] at (axis cs:1e-7,3.6) {معیار غربال، نمونه};
+    \node[note, anchor=south] at (axis cs:1e-3,3.12) {بسامد رهایش از انبار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

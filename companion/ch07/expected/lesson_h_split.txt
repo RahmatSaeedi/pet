@@ -1,0 +1,17 @@
+1. Bare cylinder of the HRR core's size, fresh LEU
+case                           d cm    B2 1/cm2  leak %  k (M2)  k (2 groups)
+-----------------------------  ----  ----------  ------  ------  ------------
+flux zero on the surface       0.00  1.3945e-02    40.9  0.9663        0.9582
+flux zero at d_ex, fast group  3.09  1.0938e-02    35.2  1.0598        1.0544
+
+Core radius in transport mean free paths 3D of the core mixture
+3 D1, 3 D2 ....................... 4.34, 0.921 cm
+R/(3 D1), R/(3 D2) ............... 5.2, 24.7
+
+2. Net leakage of the reflected core per 100 neutrons born
+reflector             k   fast    th  ax f  ax th  all f  all th   all   out
+---------------  ------  -----  ----  ----  -----  -----  ------  ----  ----
+water all round  1.2015  +28.1  -6.3  +5.4   +0.2  +33.4    -6.1  27.3  50.9
+8 cm C + water   1.2446  +20.5  -2.5  +5.9   +0.2  +26.4    -2.2  24.2  53.9
+fast, th: net through the side; ax: through top and bottom;
+out: outward partial currents through the side, both groups

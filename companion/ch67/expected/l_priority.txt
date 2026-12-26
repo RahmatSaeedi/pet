@@ -1,0 +1,15 @@
+cycle in the draft: ['D', 'E', 'F', 'D']; wins {'A': 5, 'B': 4, 'C': 3, 'D':
+  1, 'E': 1, 'F': 1}
+after turning F > D: None; wins {'A': 5, 'B': 4, 'C': 3, 'D': 2, 'E': 1, 'F':
+  0}
+three orderings, majority: [(0, 1), (2, 0), (1, 2)]
+three classes, three orderings at random, cycles .. 12 of 216 = 0.0556
+4 classes, three orderings at random .. 0.165
+5 classes, three orderings at random .. 0.318
+6 classes, three orderings at random .. 0.492
+8 classes, three orderings at random .. 0.767
+10 classes, three orderings at random .. 0.919
+table by coin, 3 classes, share without a cycle .. 0.75
+table by coin, 4 classes, share without a cycle .. 0.375
+table by coin, 6 classes, share without a cycle .. 0.022
+table by coin, 10 classes, share without a cycle .. 1.03e-07

@@ -1,0 +1,19 @@
+chopped cosine mean (H 60, delta 8) .. 0.7627
+peak / mean = 1 / mean ........... 1.3111
+ANL fixed axial factor ........... 1.31
+
+1-D axial model, four rods smeared over the core
+withdrawn %  inserted cm        k  peak/mean  x cosine  peak height cm
+-----------  -----------  -------  ---------  --------  --------------
+100                  0.0  1.05821      1.311     1.000            29.8
+85                   9.0  1.04936      1.375     1.049            27.8
+67                  19.8  1.02917      1.497     1.141            23.2
+50                  30.0  0.99908      1.622     1.237            19.2
+33                  40.2  0.95620      1.647     1.256            14.8
+20                  48.0  0.91940      1.365     1.041            10.2
+0                   60.0  0.89514      1.302     0.993            29.8
+ANL: extra factor at 50 % out .... 1.15
+ANL Table 22, SFE-1 50 % / 100 % .. 1.147
+ANL Table 22, CFE-1 50 % / 100 % .. 1.142
+power share above the peak, 100 % out .. 0.511
+power share above the peak, 50 % out .. 0.586

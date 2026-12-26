@@ -1,0 +1,15 @@
+% Chapter 34: concrete 10 cm with lead, two orders and the product rule (data/ch34-laminate.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=20, ymin=0.008, ymax=0.5, ytick={0.01,0.02,0.05,0.1,0.2,0.4}, yticklabels={$0.01$,$0.02$,$0.05$,$0.1$,$0.2$,$0.4$}, xlabel={سرب کنار $10$ سانتی‌متر بتن (میلی‌متر)}, ylabel={عبور $B$}]
+    \addplot[s1] table[x=pb_mm, y=conc_first, col sep=comma] {data/ch34-laminate.csv};
+    \addplot[s2] table[x=pb_mm, y=lead_first, col sep=comma] {data/ch34-laminate.csv};
+    \draw[sLimit] (axis cs:0,0.0465) -- (axis cs:20,0.0465);
+    \node[note, anchor=south west] at (axis cs:0.2,0.0475) {$B$ لازم};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(10.23,0.0465) (14.11,0.0465)};
+    \node[note, anchor=north east] at (axis cs:10.2,0.044) {$10.2$}; \node[note, anchor=south west] at (axis cs:14.2,0.048) {$14.1$};
+    \legend{بتن رو به بیمار, سرب رو به بیمار}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

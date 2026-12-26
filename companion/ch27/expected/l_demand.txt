@@ -1,0 +1,17 @@
+Lesson 8: global weekly Mo-99 demand, 6-day Ci per week at EOP
+2014 base (published) ............ 9000
+mature share at end-2022 (published) .. 0.786
+mature share at end-2014 (backed out) .. 0.8391
+growth factor 2014 -> 2022 ....... 1.1110
+demand end-2022 from the two rates .. 9999
+published end-2022 (approx.) ..... 10000
+check: mature share end-2022 ..... 0.786
+2022 -> 2027 factor, same rates .. 1.0790
+demand 2027 from the rates ....... 10789
+demand 2027 (report: +5 %) ....... 10500
+
+demand 10 000 six-day Ci in Bq ... 3.700e+14 Bq
+same demand at EOP ............... 45452 Ci
+same demand at EOP ............... 1.682e+15 Bq
+examinations per week (4e7 per year) .. 7.692e+05
+six-day Ci per examination ....... 13.0 mCi

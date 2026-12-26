@@ -1,0 +1,17 @@
+% Chapter 35: the opening puzzle: twelve monthly badges, all zero. Numbers: companion/ch35/l_puzzle.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \i in {0,...,11} {
+    \pgfmathsetmacro{\x}{10.5-1.9*mod(\i,6)}
+    \pgfmathsetmacro{\y}{-2.1*floor(\i/6)}
+    \draw[draw=c1, fill=c1!9, rounded corners=2pt, line width=0.8pt] (\x-0.7,\y-0.75) rectangle (\x+0.7,\y+0.75);
+    \draw[draw=cInkB, line width=0.7pt] (\x-0.18,\y+0.75) rectangle (\x+0.18,\y+0.93);
+    \pgfmathtruncatemacro{\n}{\i+1}
+    \node[note] at (\x,\y+0.42) {ماه $\n$};
+    \node[text=cInk, font=\large] at (\x,\y-0.2) {$0$};
+  }
+  \node[note, text=cInk] at (5.75,-3.4) {جمع سال در پرونده: $0\ \mathrm{mSv}$};
+  \node[note, text=cInk] at (5.75,-4.0) {دز سال این کارمند: صفر نبوده است};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,26 @@
+% Chapter 15: who holds the reserve on every day of the cycle (pcm).
+% Data: diagrams/data/ch15-held.csv (companion/ch15/lessons_b.py); the columns
+% fixed, xe, burn are cumulative tops of the layers.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=76mm, xmin=0, xmax=33, ymin=0, ymax=5600,
+      xtick={0,5,10,15,20,25,33}, ytick={0,1000,2000,3000,4000,5000},
+      xlabel={روز در توان کامل}, ylabel={واکنش‌پذیری ($\mathrm{pcm}$)}, axis on top, ymajorgrids=false, clip=false]
+    \path[name path=o] (axis cs:0,0) -- (axis cs:33,0);
+    \path[name path=t] (axis cs:0,5280) -- (axis cs:33,5280);
+    \addplot[name path=f, draw=cInkB, line width=0.5pt, restrict x to domain=0:33] table[x=t, y expr=\thisrow{fixed}*1, col sep=comma] {data/ch15-held.csv};
+    \addplot[name path=x, draw=c4, line width=0.9pt, restrict x to domain=0:33] table[x=t, y expr=\thisrow{xe}*1, col sep=comma] {data/ch15-held.csv};
+    \addplot[name path=b, draw=cInk, line width=1.1pt, restrict x to domain=0:33] table[x=t, y expr=\thisrow{burn}*1, col sep=comma] {data/ch15-held.csv};
+    \addplot[c5!35] fill between[of=o and f];
+    \addplot[c4!30] fill between[of=f and x];
+    \addplot[c2!35] fill between[of=x and b];
+    \addplot[cInkB!62] fill between[of=b and t];
+    \draw[cInk, line width=0.6pt] (axis cs:0,5280) -- (axis cs:33,5280);
+    \node[text=white, font=\small\bfseries] at (axis cs:8.6,4700) {جاذب‌های کنترل};
+    \node[text=cInk] at (axis cs:24,4150) {سوختن سوخت}; \node[text=cInk] at (axis cs:16.5,2100) {زنون};
+    \node[text=cInk, font=\footnotesize] at (axis cs:16.5,240) {گرما، توان و هدف‌ها};
+    \node[note, text=cInk, anchor=west] at (axis cs:33.3,5280) {لحظه آغاز: $5280$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

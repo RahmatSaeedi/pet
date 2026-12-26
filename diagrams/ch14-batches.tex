@@ -1,0 +1,28 @@
+% Chapter 14: burnup of the batches at the end of the equilibrium cycle for
+% 1, 2, 3 and 6 batches; the mean is always B1 = 30.6 %, the last step is
+% 2N/(N+1) B1; the triangle of height 2 B1 is the limit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=0.8mm, font=\small]
+  \def\Bone{30.635}
+  \foreach \N/\ox/\t in {1/0/{یک دسته}, 2/36/{دو دسته}, 3/72/{سه دسته}, 6/108/{شش دسته}} {
+    \begin{scope}[shift={(\ox,0)}]
+      \pgfmathsetmacro{\bc}{2*\Bone/(\N+1)}
+      \pgfmathsetmacro{\w}{28/\N}
+      \draw[c4, line width=0.7pt, dash pattern=on 3pt off 2pt] (0,0) -- (28,2*\Bone);
+      \foreach \i in {1,...,\N} {
+        \pgfmathsetmacro{\h}{\i*\bc}
+        \pgfmathtruncatemacro{\last}{\i==\N}
+        \ifnum\last=1 \filldraw[fill=c2!45, draw=c2] ({(\i-1)*\w},0) rectangle (\i*\w,\h);
+        \else \filldraw[fill=c1!28, draw=c1] ({(\i-1)*\w},0) rectangle (\i*\w,\h); \fi}
+      \pgfmathsetmacro{\bd}{\N*\bc}
+      \node[font=\small\bfseries, anchor=south, fill=white, inner sep=1pt] at ({28-\w/2},\bd+0.9) {\pgfmathprintnumber[fixed, precision=1, zerofill]{\bd}};
+      \node[anchor=north, align=center] at (14,-1.5) {\t};
+    \end{scope}}
+  \draw[cInk, line width=0.8pt] (-2,0) -- (139,0);
+  \draw[sLimit] (-2,\Bone) -- (139,\Bone);
+  \node[note, anchor=west] at (139.5,\Bone) {میانگین\\ $30.6$};
+  \draw[cInkB, line width=0.4pt] (136,61.2) -- (139,61.2); \node[note, anchor=west] at (139.5,61.2) {حد: $61.3$};
+  \node[note, rotate=90, anchor=south] at (-3,32) {سوختگی (درصد)};
+\end{tikzpicture}}
+\end{document}

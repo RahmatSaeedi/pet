@@ -1,0 +1,96 @@
+# طرح جامع پردیس و منطقه‌بندی عملکردی {#sec-ch43}
+
+<!--
+  Chapter 43 (v5, readability rewrite). Plan and log:
+  outline/plans/ch43-rewrite.md. Companion: companion/ch43/.
+  Ids of this chapter (ledger only, never in reader text): A-840...A-857, U-420...U-429, U-966.
+  No security layout is published.
+-->
+
+{{< include /chapters/43/_43-a-goals.qmd >}}
+
+## نظریه {#sec-ch43-theory}
+
+{{< include /chapters/43/_43-b-map.qmd >}}
+
+### رفت‌وآمد و فاصله {#sec-ch43-e}
+
+{{< include /chapters/43/_43-e1-flows.qmd >}}
+
+{{< include /chapters/43/_43-e2-adjacency.qmd >}}
+
+{{< include /chapters/43/_43-e3-search.qmd >}}
+
+### دیدار و تقاطع {#sec-ch43-f}
+
+{{< include /chapters/43/_43-f1-conflict.qmd >}}
+
+{{< include /chapters/43/_43-f2-unavoidable.qmd >}}
+
+### هزینه سفر و امتیاز تقاطع در پردیس {#sec-ch43-j}
+
+{{< include /chapters/43/_43-e4-campus.qmd >}}
+
+{{< include /chapters/43/_43-f4-weighted.qmd >}}
+
+{{< include /chapters/43/_43-f3-trade.qmd >}}
+
+### سه برچسب یک اتاق {#sec-ch43-c}
+
+{{< include /chapters/43/_43-c2-areas.qmd >}}
+
+{{< include /chapters/43/_43-c3-boundary.qmd >}}
+
+{{< include /chapters/43/_43-c4-campus.qmd >}}
+
+{{< include /chapters/43/_43-c1-overlay.qmd >}}
+
+### قفل هوایی و آبشار فشار {#sec-ch43-d}
+
+{{< include /chapters/43/_43-d1-gmp.qmd >}}
+
+{{< include /chapters/43/_43-d2-cascade.qmd >}}
+
+{{< include /chapters/43/_43-d3-door.qmd >}}
+
+### دروازه مشترک و برد تحویل دوز {#sec-ch43-g}
+
+{{< include /chapters/43/_43-g1-gates.qmd >}}
+
+{{< include /chapters/43/_43-g2-delivery.qmd >}}
+
+### مساحت، رشد تقاضا و توسعه {#sec-ch43-h}
+
+{{< include /chapters/43/_43-h1-space.qmd >}}
+
+{{< include /chapters/43/_43-h3-options.qmd >}}
+
+{{< include /chapters/43/_43-h2-demand.qmd >}}
+
+{{< include /chapters/43/_43-h4-three.qmd >}}
+
+### دسترسی {#sec-ch43-i}
+
+{{< include /chapters/43/_43-i1-security.qmd >}}
+
+{{< include /chapters/43/_43-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch43-examples}
+
+{{< include /chapters/43/_43-m-examples.qmd >}}
+
+{{< include /chapters/43/_43-u-homayoun.qmd >}}
+
+{{< include /chapters/43/_43-w-pitfalls.qmd >}}
+
+{{< include /chapters/43/_43-w2-summary.qmd >}}
+
+{{< include /chapters/43/_43-x-exercises.qmd >}}
+
+{{< include /chapters/43/_43-v1-data.qmd >}}
+
+{{< include /chapters/43/_43-v-tools.qmd >}}
+
+{{< include /chapters/43/_43-y-references.qmd >}}
+
+{{< include /chapters/43/_43-z-scope.qmd >}}

@@ -1,0 +1,17 @@
+% Chapter 38: series, parallel and two out of three, read right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{u/.style={blk, minimum width=13mm, minimum height=7mm}, bus/.style={line width=0.8pt, draw=cInk}}
+  \node[note, text=cInk, anchor=west] at (9.7,5.0) {سری:\\هر سه لازم‌اند};
+  \foreach \x/\n/\k in {7.6/الف/a,5.0/ب/b,2.4/پ/c} \node[u] (s\k) at (\x,5.0) {\n};
+  \draw[flow] (9.2,5.0) -- (sa); \draw[flow] (sa) -- (sb); \draw[flow] (sb) -- (sc); \draw[flow] (sc) -- (0.6,5.0);
+  \node[note, text=cInk, anchor=west] at (9.7,2.7) {موازی:\\یکی کافی است};
+  \foreach \y/\n in {3.5/الف,2.7/ب,1.9/پ}{\node[u] at (5.0,\y) {\n}; \draw[bus] (7.4,\y) -- (5.66,\y) (4.34,\y) -- (2.6,\y);}
+  \draw[bus] (7.4,3.5) -- (7.4,1.9) (2.6,3.5) -- (2.6,1.9); \draw[flow] (9.2,2.7) -- (7.4,2.7); \draw[flow] (2.6,2.7) -- (0.6,2.7);
+  \node[note, text=cInk, anchor=west] at (9.7,-0.2) {دو از سه:\\دو تا لازم‌اند};
+  \foreach \y/\n in {0.6/الف,-0.2/ب,-1.0/پ}{\node[u] at (5.8,\y) {\n}; \draw[bus] (7.4,\y) -- (6.46,\y) (5.14,\y) -- (4.3,\y);}
+  \draw[bus] (7.4,0.6) -- (7.4,-1.0) (4.3,0.6) -- (4.3,-1.0); \draw[flow] (9.2,-0.2) -- (7.4,-0.2);
+  \node[blkD, minimum width=19mm, minimum height=8mm] (v) at (2.6,-0.2) {رأی دو کانال}; \draw[flow] (4.3,-0.2) -- (v); \draw[flow] (v) -- (0.6,-0.2);
+\end{tikzpicture}}
+\end{document}

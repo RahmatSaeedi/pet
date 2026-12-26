@@ -1,0 +1,64 @@
+% Chapter 45: map: five columns, right to left; supplementary lessons dashed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lesson/.style={blk, minimum width=27mm, text width=25.5mm, minimum height=9mm, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=27mm, text width=25mm] (a) at (12.8,0) {یک جرم};
+  \node[lesson, draw=c1] (a0) at (12.8,-1.6) {جرم روی فنر};
+  \draw[flow, draw=cInkB] (a) -- (a0);
+  \node[lesson, draw=c1] (a1) at (12.8,-2.8) {پایه لرزان};
+  \draw[cInkB, line width=0.5pt] (a0) -- (a1);
+  \node[lesson, draw=c1] (a2) at (12.8,-4.0) {میرایی};
+  \draw[cInkB, line width=0.5pt] (a1) -- (a2);
+  \node[lesson, draw=c1] (a3) at (12.8,-5.2) {بردار چرخان};
+  \draw[cInkB, line width=0.5pt] (a2) -- (a3);
+  \node[lesson, draw=c1] (a4) at (12.8,-6.4) {تشدید};
+  \draw[cInkB, line width=0.5pt] (a3) -- (a4);
+  \node[lesson, draw=c1] (a5) at (12.8,-7.6) {رکورد دلخواه};
+  \draw[cInkB, line width=0.5pt] (a4) -- (a5);
+  \node[blkB, minimum width=27mm, text width=25mm] (b) at (9.6,0) {طیف};
+  \node[lesson, draw=c2] (b0) at (9.6,-1.6) {طیف پاسخ};
+  \draw[flow, draw=cInkB] (b) -- (b0);
+  \node[lesson, draw=c2] (b1) at (9.6,-2.8) {خواندن طیف};
+  \draw[cInkB, line width=0.5pt] (b0) -- (b1);
+  \node[extra, draw=c2] (b2) at (9.6,-4.0) {شکل‌پذیری};
+  \draw[cInkB, line width=0.5pt] (b1) -- (b2);
+  \node[blkC, minimum width=27mm, text width=25mm] (c) at (6.4,0) {ساختمان};
+  \node[lesson, draw=c3] (c0) at (6.4,-1.6) {شکل‌های مد};
+  \draw[flow, draw=cInkB] (c) -- (c0);
+  \node[lesson, draw=c3] (c1) at (6.4,-2.8) {سهم هر مد};
+  \draw[cInkB, line width=0.5pt] (c0) -- (c1);
+  \node[lesson, draw=c3] (c2) at (6.4,-4.0) {ترکیب بیشینه‌ها};
+  \draw[cInkB, line width=0.5pt] (c1) -- (c2);
+  \node[extra, draw=c3] (c3) at (6.4,-5.2) {میرایی رایلی};
+  \draw[cInkB, line width=0.5pt] (c2) -- (c3);
+  \node[extra, draw=c3] (c4) at (6.4,-6.4) {حلقه پسماند};
+  \draw[cInkB, line width=0.5pt] (c3) -- (c4);
+  \node[extra, draw=c3] (c5) at (6.4,-7.6) {خاک و سازه};
+  \draw[cInkB, line width=0.5pt] (c4) -- (c5);
+  \node[blkD, minimum width=27mm, text width=25mm] (d) at (3.2,0) {جعبه روی طبقه};
+  \node[lesson, draw=c4] (d0) at (3.2,-1.6) {طیف طبقه};
+  \draw[flow, draw=cInkB] (d) -- (d0);
+  \node[extra, draw=c4] (d1) at (3.2,-2.8) {پهن‌سازی قله};
+  \draw[cInkB, line width=0.5pt] (d0) -- (d1);
+  \node[extra, draw=c4] (d2) at (3.2,-4.0) {جعبه هم‌آوا};
+  \draw[cInkB, line width=0.5pt] (d1) -- (d2);
+  \node[lesson, draw=c4] (d3) at (3.2,-5.2) {مهار};
+  \draw[cInkB, line width=0.5pt] (d2) -- (d3);
+  \node[lesson, draw=c4] (d4) at (3.2,-6.4) {چهار جعبه};
+  \draw[cInkB, line width=0.5pt] (d3) -- (d4);
+  \node[blkWarn, minimum width=27mm, text width=25mm] (e) at (0,0) {بار، ظرفیت\\و آزمون};
+  \node[lesson, draw=c5] (e0) at (0,-1.6) {ترکیب بار};
+  \draw[flow, draw=cInkB] (e) -- (e0);
+  \node[extra, draw=c5] (e1) at (0,-2.8) {ضریب بار};
+  \draw[cInkB, line width=0.5pt] (e0) -- (e1);
+  \node[extra, draw=c5] (e2) at (0,-4.0) {ظرفیت و رده};
+  \draw[cInkB, line width=0.5pt] (e1) -- (e2);
+  \node[lesson, draw=c5] (e3) at (0,-5.2) {میز لرزان};
+  \draw[cInkB, line width=0.5pt] (e2) -- (e3);
+  \node[extra, draw=c5] (e4) at (0,-6.4) {جاروی سینوسی};
+  \draw[cInkB, line width=0.5pt] (e3) -- (e4);
+  \foreach \u/\v in {a/b,b/c,c/d,d/e} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (1.6,-8.0) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

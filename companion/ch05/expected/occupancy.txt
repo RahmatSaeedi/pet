@@ -1,0 +1,19 @@
+K_D 1 nM, volume 15 L, ligand 1000 g/mol (illustrative)
+
+mass ug  molecules  conc. nM  occupancy
+-------  ---------  --------  ---------
+0.2      1.204e+14    0.0133     0.0132
+0.5      3.011e+14    0.0333     0.0323
+1        6.022e+14    0.0667     0.0625
+2        1.204e+15    0.1333     0.1176
+5        3.011e+15    0.3333     0.2500
+10       6.022e+15    0.6667     0.4000
+20       1.204e+16    1.3333     0.5714
+50       3.011e+16    3.3333     0.7692
+100      6.022e+16    6.6667     0.8696
+
+mass limit for occupancy 0.1 ..... 1.667 ug
+imaging ligand mass (illustrative) .. 20 ug
+apparent molar activity, 20 ug ... 9.25 GBq/umol
+molar activity needed at the limit .. 111.0 GBq/umol
+theoretical Ga-68 molar activity .. 1.027e+05 GBq/umol

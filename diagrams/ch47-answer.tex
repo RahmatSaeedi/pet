@@ -1,0 +1,10 @@
+% Chapter 47: answer: water table reached by even rain and by the yard, against the balance depth.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\fill[c2!14] (0,-4.85) rectangle (11,0); \draw[cInk, line width=0.8pt] (0,0) -- (11,0);
+\foreach \x/\d/\t in {8.55/2.00/{پیش از باران}, 5.8/1.67/{فقط باران یکنواخت}, 3.05/0.84/{فقط رواناب حیاط}, 0.3/0.68/{باران و رواناب}} {
+ \fill[c1!35] (\x,-4.85) rectangle (\x+2.1,-2*\d); \draw[c1, line width=0.9pt] (\x,-2*\d) -- (\x+2.1,-2*\d); \node[note, text=cInk] at (\x+1.05,-4.5) {عمق $\d$ متر}; \node[note, text=cInk, anchor=north] at (\x+1.05,-2*\d-0.02) {}; \node[note, text=cInk, anchor=south] at (\x+1.05,0.05) {\t};}
+\draw[sLimit, draw=c5] (0,-1.73) -- (11,-1.73); \node[note, text=cInk, anchor=south] at (8.2,-1.72) {عمق تعادل مخزن: $0.87$ متر};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,43 @@
+DF after 3 cycles (from lesson h-decon) and the score given in the table:
+  stainless      DF3  165.03  score 5  log10 DF3  2.22
+  epoxy          DF3   37.22  score 4  log10 DF3  1.57
+  vinyl_welded   DF3   60.28  score 4  log10 DF3  1.78
+  sealed_concrete DF3    4.67  score 3  log10 DF3  0.67
+  tile_grout     DF3    2.82  score 2  log10 DF3  0.45
+  bare_concrete  DF3    1.26  score 1  log10 DF3  0.10
+
+weighted sum (weights 0.25 0.20 0.10 0.15 0.20 0.10):
+  vinyl_welded    3.950
+  epoxy           3.900
+  stainless       3.850
+  sealed_concrete  3.400
+  tile_grout      2.700
+  bare_concrete   2.600
+same, after min-max normalisation of every column:
+  epoxy           0.717
+  stainless       0.713
+  vinyl_welded    0.704
+  sealed_concrete  0.583
+  tile_grout      0.367
+  bare_concrete   0.350
+order unchanged by normalisation .. False
+
+min-max normalised again after removing bare_concrete:
+  stainless       0.700
+  epoxy           0.650
+  vinyl_welded    0.617
+  sealed_concrete  0.450
+  tile_grout      0.200
+order among the remaining five unchanged .. False
+
+Dirichlet weights, scale 20, 100000 draws, seed 44: P(first)
+  vinyl_welded    0.5141  se 0.0016
+  epoxy           0.0762  se 0.0008
+  stainless       0.4093  se 0.0016
+  sealed_concrete  0.0001  se 0.0000
+  tile_grout      0.0000  se 0.0000
+  bare_concrete   0.0003  se 0.0001
+
+knock-out (decon score >= 3 and cost score >= 2) leaves:
+   epoxy, vinyl_welded, sealed_concrete
+w_decon at which stainless = epoxy .. 0.2857

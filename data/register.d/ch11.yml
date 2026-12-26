@@ -1,0 +1,101 @@
+# Chapter 11 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Benchmark results (tag b) were read from the IAEA-TECDOC-643 Vol. 3 PDF
+# (https://www-pub.iaea.org/MTCD/Publications/PDF/te_643v3_prn.pdf, accessed
+# 2026-11-19; research/ch11-notes.md). Teaching values (tag c) carry ledger
+# ids A-200 ... A-219 (CLAUDE.md "Parallel chapter writing").
+# The two-group constants of fuel, water and graphite are Chapter 10's
+# (group hrr_xs2g, EIR, TECDOC-233 App. F-3); this file does not repeat them.
+
+hrr_safety11:
+  title_fa: "نتیجه‌های منتشرشده محک ایمنی ANL برای قلب LEU (برای مقایسه، فصل ۱۱)"
+  keff_bol_al_trap:
+    {value: 1.01796, unit: "", tag: b, name_fa: "ضریب تکثیر مؤثر قلب LEU آغاز چرخه با تله آلومینیمی (مسئله ایمنی)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 (ANL) Table 2"}
+  prompt_lifetime_us:
+    {value: 44.53, unit: us, tag: b, name_fa: "عمر نوترون‌های آنی (LEU، ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 2", note: "Lambda = l / keff = 43.74 us"}
+  rods_bol_keff:
+    {value: [1.02353, 0.89149, 0.85752, 0.89552], unit: "", tag: b, name_fa: "ضریب تکثیر قلب LEU آغاز چرخه: بدون میله، چهار میله Ag-In-Cd، B4C، Hf", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 12 (diffusion theory, fork-type rods fully inserted)"}
+  rods_bol_drho_pct:
+    {value: [14.47, 18.91, 13.97], unit: "%", tag: b, name_fa: "ارزش چهار میله کاملاً واردشده در قلب LEU آغاز چرخه: Ag-In-Cd، B4C، Hf", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 12"}
+  rods_bol_dollars:
+    {value: [19.89, 25.99, 19.20], unit: "$", tag: b, name_fa: "همان ارزش‌ها بر حسب دلار", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 12"}
+  mc_fresh_keff:
+    {value: [1.17404, 1.03720], unit: "", tag: b, name_fa: "ضریب تکثیر مونت‌کارلو (VIM) قلب LEU تازه: بدون میله و با چهار میله Ag-In-Cd", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 10"}
+  mc_fresh_sigma:
+    {value: [0.00314, 0.00328], unit: "", tag: b, name_fa: "انحراف معیار همان دو ضریب تکثیر", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 10"}
+  mc_fresh_drho_pct:
+    {value: [11.24, 0.38], unit: "%", tag: b, name_fa: "ارزش چهار میله Ag-In-Cd در قلب تازه از مونت‌کارلو و انحراف معیار آن", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 10"}
+  mc_histories:
+    {value: 100000, unit: "", tag: b, name_fa: "تعداد تاریخچه نوترون در هر مسئله مونت‌کارلو ANL", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 5.1"}
+  diff_fresh_keff:
+    {value: [1.16954, 1.03054], unit: "", tag: b, name_fa: "ضریب تکثیر پخش قلب LEU تازه: بدون میله و با چهار میله Ag-In-Cd", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 11"}
+  fresh_substitution_keff:
+    {value: [1.02354, 1.02848, 1.02568, 1.03698], unit: "", tag: b, name_fa: "ضریب تکثیر قلب LEU پس از جانشانی سوخت تازه: بدون جانشانی، CFE-1، SFE-1، SFE-3", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 9 (separate fuel and non-fuel regions)"}
+  fresh_substitution_mk:
+    {value: [4.69, 2.04, 12.66], unit: "1e-3", tag: b, name_fa: "تغییر واکنش‌پذیری همان جانشانی‌ها (هزارم)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 9", note: "CFE-1 and SFE-1 carry 25 % and 5 % burnup at the core edge; SFE-3 carries 45 % next to the trap"}
+
+ch11:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۱۱ (شار الحاقی، نظریه اختلال و ارزش واکنش‌پذیری)"
+  core_map:
+    {value: ["W G G G G W", "W 5 25 25 5 W", "5 C 45 45 C 5", "25 45 45h T 45h 45 25", "5 C 45 45 C 5", "W 5 25 25 5 W", "W G G G G W"], unit: "row strings, top to bottom", tag: b, name_fa: "نقشه قلب محک در آغاز چرخه: سوختگی هر مجموعه (درصد)، C مجموعه کنترل، T تله شار پر از آب، G گرافیت، W آب؛ h یعنی نیم‌گام", source: "IAEA-TECDOC-233 App. F-0 Fig. 1, p. 445 (quarter core, read as page image 2026-12-11); the same in IAEA-TECDOC-643 vol. 3, G-0", note: "unfolded from the quarter core: both symmetry axes pass through the middle of the trap, with half a 45 % element on each side of it (until 2026-12-11 the map, read from OCR text, had the trap in column 4 of 6); x pitch 81 mm, y pitch 77 mm as in Ch 10"}
+  cfe_burnup_pct:
+    {value: 25, unit: "%", tag: b, name_fa: "سوختگی مجموعه‌های کنترل در قلب آغاز چرخه", source: "IAEA-TECDOC-643 G-0 p. 13 (from TECDOC-233 Fig. 1)"}
+  cfe_mix:
+    {value: [0.73913, 0.26087], unit: "volume fraction", tag: c, name_fa: "همگن‌سازی مجموعه کنترل: کسر سلول سوخت استاندارد (۱۷ از ۲۳) و کسر آب به‌جای چهار صفحه آلومینیمی و شکاف تیغه‌ها", ledger: A-200}
+  mesh_per_pitch:
+    {value: 12, unit: "cells per lattice pitch", tag: c, name_fa: "تعداد سلول‌های شبکه‌بندی در هر گام شبکه قلب", ledger: A-201, note: "6 until 2026-12-11; trap mean of the thermal flux over the fuel mean: 4.09 with 6 cells, 3.95 with 12, 3.90 in the limit of fine cells (we5_hrr_model.txt, mesh study)"}
+  group_speed_cm_s:
+    {value: {fast: 7.8e+6, fuel: 3.4e+5, water: 2.7e+5, graphite: 3.3e+5}, unit: "cm/s", tag: c, name_fa: "سرعت میانگین گروه سریع، و سرعت میانگین گروه حرارتی در سوخت، آب و گرافیت، در طیف همان ثابت‌های گروهی", ledger: A-202, note: "fast: 1/v averaged over a 1/E spectrum 0.625 eV - 1 MeV. Thermal: for a 1/v absorber the group constant and the mean speed belong together, v = 2200 m/s x Sa(2200)/Sa2, with Sa2 of the EIR constants; derived and printed by companion/ch11/l_speeds.py and rounded to two digits (about 5 %). Until 2026-12-11 one Maxwellian speed, 2.48e+5, was used for all materials"}
+  rod_dsa:
+    {value: [0.01148, 0.1148], unit: "1/cm", tag: c, name_fa: "جذب افزوده همگن‌شده میله کنترل در سلول مجموعه کنترل (سریع، حرارتی)", ledger: A-203, note: "fast/thermal ratio 0.1 assumed; magnitude tuned in WE 11-6 (we6_rods.txt) so that four rods are worth the ANL Ag-In-Cd value (14.47 %)"}
+  slab_bare_cm:
+    {value: 50.0, unit: cm, tag: c, name_fa: "ضخامت تیغه برهنه یک‌گروهی (شار صفر روی دو وجه)", ledger: A-204}
+  slab_core_half_cm:
+    {value: 20.0, unit: cm, tag: c, name_fa: "نیم‌ضخامت قلب در تیغه بازتابیده دوگروهی", ledger: A-204}
+  slab_reflector_cm:
+    {value: 25.0, unit: cm, tag: c, name_fa: "ضخامت بازتابنده آبی تیغه تا مرز شار صفر", ledger: A-204}
+  slab_burnup_pct:
+    {value: 25, unit: "%", tag: c, name_fa: "سوختگی سلول سوخت در مسئله‌های تیغه", ledger: A-204}
+  slab_cell_cm:
+    {value: 0.25, unit: cm, tag: c, name_fa: "گام شبکه عددی مسئله‌های تیغه", ledger: A-204}
+  thin_absorber:
+    {value: [0.5, 0.05], unit: "cm, 1/cm", tag: c, name_fa: "لایه جاذب نازک: ضخامت و جذب افزوده (گروه حرارتی یا تک‌گروه)", ledger: A-205}
+  subcritical_k:
+    {value: [0.95, 0.99, 0.999], unit: "", tag: c, name_fa: "ضریب‌های تکثیر زیربحرانی در آزمون پاسخ چشمه", ledger: A-205}
+  absorber_sweep:
+    {value: [0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0], unit: "1/cm", tag: c, name_fa: "جذب حرارتی افزوده لایه جاذب در مطالعه خطی بودن", ledger: A-205}
+  positions:
+    {value: {P1: "trap centre", P2: "water corner position of the grid", P3: "graphite block, middle of the row", P4: "water reflector, first pitch beyond the core face on the trap row", P5: "water reflector, second pitch beyond the core face"}, unit: "", tag: c, name_fa: "جایگاه‌های تابش آموزشی برای نقشه ارزش", ledger: A-206}
+  targets:
+    {value: {Lu: {compound: Lu2O3, mass_g: 0.010, enrichment_Lu176: 0.80}, Cu: {compound: Cu, mass_g: 1.0}, Te: {compound: TeO2, mass_g: 20.0}}, unit: "g; atom fraction", tag: c, name_fa: "هدف‌های آموزشی: اکسید لوتسیم غنی‌شده، مس طبیعی، اکسید تلوریم طبیعی", ledger: A-207, note: "teaching masses only; enrichment unverified (U-022)"}
+  neutron_temperature_K:
+    {value: 293.15, unit: K, tag: c, name_fa: "دمای نوترون‌های حرارتی برای میانگین‌گیری سطح مقطع (برابر دمای آب محک)", ledger: A-208, note: "a hardened core spectrum is hotter; see U-101"}
+  epithermal_top_eV:
+    {value: 1.0e+6, unit: eV, tag: c, name_fa: "بالای بازه 1/E در برآورد جذب گروه سریع از انتگرال تشدید", ledger: A-208, note: "sigma_1 = I / ln(E_top / 0.625 eV)"}
+  mc_slab:
+    {value: {a_cm: 40.0, sigma_t: 1.0, sigma_s: 0.9, nu_sigma_f: 0.102, layer_cm: 1.0}, unit: "cm, 1/cm", tag: c, name_fa: "تیغه یک‌سرعتی مونت‌کارلوی آموزشی: ضخامت، سطح مقطع‌ها و ضخامت لایه جاذب مرکزی", ledger: A-209}
+  mc_dsa:
+    {value: [0.01, 0.001, 0.0002], unit: "1/cm", tag: c, name_fa: "جذب افزوده لایه جاذب در سه مسئله مونت‌کارلو", ledger: A-209}
+  mc_run:
+    {value: {n: 1000, inactive: 40, active: 100, replicates: 10, seed: 11000}, unit: "", tag: c, name_fa: "اندازه اجرای مونت‌کارلو: نوترون در هر نسل، نسل‌های غیرفعال و فعال، تکرار مستقل، بذر", ledger: A-209}
+  axial_rod_area_fraction:
+    {value: 0.15385, unit: "", tag: c, name_fa: "کسر سطح مقطع قلب که چهار مجموعه کنترل اشغال می‌کنند (۴ از ۲۶ جایگاه) در مدل محوری", ledger: A-210}
+  axial_depths_cm:
+    {value: [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 38, 40, 44, 48, 52, 56, 60, 64, 68, 72, 76], unit: cm, tag: c, name_fa: "عمق‌های ورود میله در مدل محوری (از بالای قلب هم‌ارز برهنه)", ledger: A-210}
+  trap_density_drop:
+    {value: 0.10, unit: "", tag: c, name_fa: "کاهش نسبی چگالی آب در کل تله شار (مسئله جابه‌جایی)", ledger: A-211}
+  capsule_volume_cm3:
+    {value: 10.0, unit: cm3, tag: c, name_fa: "حجم آبی که یک کپسول هدف در مرکز تله جابه‌جا می‌کند", ledger: A-211}
+  compensation:
+    {value: {depth_cm: 38.0, sigma_read_mm: 0.3, n_read: 5, rod_worth_rel_unc: 0.05, seed: 11100}, unit: "cm, mm, -, -, -", tag: c, name_fa: "اندازه‌گیری جبرانی ساختگی: عمق بحرانی میله، انحراف معیار هر خوانش موقعیت، تعداد خوانش، عدم قطعیت نسبی ارزش کل میله، بذر", ledger: A-212, note: "synthetic readings for teaching; no real facility data"}
+  element_ids:
+    {value: {SFE-1: [1, 4], SFE-3: [2, 3], CFE-1: [2, 4]}, unit: "row, column of ch11.core_map (from the top, from the left)", tag: b, name_fa: "جایگاه مجموعه‌های SFE-1، SFE-3 و CFE-1 در نقشه قلب", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 13", note: "read from the map of TECDOC-643 vol. 3, G-0, p. 13 (page image, 2026-12-11; closes U-100)"}
+  detector_position:
+    {value: "P5", unit: "", tag: c, name_fa: "جایگاه آشکارساز بیرون از قلب در درس وزن فضایی آشکارساز", ledger: A-213}
+  campaign_rate:
+    {value: 1.0e+14, unit: "1/s", tag: c, name_fa: "هدف آموزشی آهنگ کل گیراندازی در Lu-176 برای یک دوره تابش (مثال انتخاب جایگاه)", ledger: A-214, note: "teaching production goal; not a market figure"}
+  twobox_matrix:
+    {value: [[0.9, 0.3], [0.2, 0.3]], unit: "neutrons in the next generation per neutron (row = zone of birth of the child, column = zone of the parent; zones centre, edge)", tag: c, name_fa: "ماتریس تکثیر رآکتور آموزشی دوخانه‌ای (مرکز، لبه)", ledger: A-215, note: "toy numbers chosen so that k is close to 1; not a model of the HRR"}
+  tilt_slabs:
+    {value: {a_cm: [50.0, 150.0], x0_frac: 0.25, modes: 200}, unit: "cm, fraction of the thickness from the left face, number of modes", tag: c, name_fa: "دو تیغه برهنه تک‌گروهی برای کج‌شدن شار: ضخامت‌ها، جای لایه جاذب، تعداد مُدهای بسط", ledger: A-216}
+  lesson_perturbations:
+    {value: {thin_multipliers: [0.1, 1.0, 10.0, 100.0], dsa2: 0.01, dsr: 0.005, layer_cm: 0.5}, unit: "-, 1/cm, 1/cm, cm", tag: c, name_fa: "اختلال‌های درس‌ها: ضریب‌های قدرت لایه نازک، جذب حرارتی افزوده، برداشت افزوده و ضخامت لایه", ledger: A-217}

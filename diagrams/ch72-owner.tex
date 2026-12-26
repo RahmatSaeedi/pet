@@ -1,0 +1,11 @@
+% Chapter 72: nobody, exactly one, both, against the chance to take an item
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=1, ymin=0, ymax=104, xlabel={احتمال این‌که هر طرف یک کار را وظیفه خود بداند، $a$}, ylabel={سهم از همه کارها (درصد)}]
+    \addplot[s5] table[x=a, y=none, col sep=comma] {data/ch72-owner.csv}; \addplot[s1] table[x=a, y=one, col sep=comma] {data/ch72-owner.csv}; \addplot[s2] table[x=a, y=both, col sep=comma] {data/ch72-owner.csv};
+    \draw[sLimit] (axis cs:0,50) -- (axis cs:1,50);
+    \node[text=cInk, anchor=west] at (axis cs:0.13,83) {هیچ‌کدام}; \node[text=cInk, anchor=south] at (axis cs:0.5,50.5) {دقیقاً یک طرف: حداکثر $50$}; \node[text=cInk, anchor=east] at (axis cs:0.87,83) {هر دو};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

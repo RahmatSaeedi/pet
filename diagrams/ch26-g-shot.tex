@@ -1,0 +1,17 @@
+% Chapter 26: flux at the sample and Al-28 activity in one shot (4 s in, 60 s, 6 s out; eq-ch26-shot)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=top, height=38mm, xmin=0, xmax=72, ymin=0, ymax=1.15, xtick={0,4,64,70}, xticklabels={}, ytick={0,0.5,1}, ylabel={شار}]
+    \addplot[s1] coordinates {(0,0) (0,0.5) (4,0.5) (4,1) (64,1) (64,0) (72,0)};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.below south west)}, yshift=-3mm, anchor=above north west, height=52mm, xmin=0, xmax=72, ymin=0, ymax=30, xtick={0,4,20,40,64,70}, ytick={0,10,20,30},
+      xlabel={زمان ($\mathrm s$)}, ylabel={درصد اشباع}]
+    \addplot[s2] coordinates {(0,0.000) (1,0.257) (2,0.512) (3,0.766) (4,1.019) (8,3.035) (12,5.011) (16,6.946) (20,8.842) (24,10.699) (28,12.518) (32,14.300) (36,16.046) (40,17.757) (44,19.432) (48,21.074) (52,22.682) (56,24.257) (60,25.800) (64,27.312) (66,27.032) (68,26.755) (70,26.481)};
+    \draw[sLimit] (axis cs:4,0) -- (axis cs:4,30) (axis cs:64,0) -- (axis cs:64,30);
+    \node[note, anchor=south] at (axis cs:34,1) {تابش};
+    \node[note, anchor=south west] at (axis cs:4.4,24) {پایان ورود};
+    \node[note, anchor=south east] at (axis cs:63.4,1) {آغاز خروج};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

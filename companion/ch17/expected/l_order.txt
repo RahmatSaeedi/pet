@@ -1,0 +1,19 @@
+probability that all N samples lie below the 95 % quantile:
+N    0.95^N  1 - 0.95^N
+---  ------  ----------
+1    0.9500      0.0500
+2    0.9025      0.0975
+10   0.5987      0.4013
+30   0.2146      0.7854
+45   0.0994      0.9006
+58   0.0510      0.9490
+59   0.0485      0.9515
+100  0.0059      0.9941
+
+simulation: 2000 sets of N = 59 uniform samples;
+coverage of the set maximum = F(x_max):
+fraction of sets with coverage >= 0.95 .. 0.9545
+theory 1 - 0.95^59 ............... 0.9515
+mean coverage, theory N/(N+1) .... 0.9833  0.9833
+5 % and 50 % points of the coverage .. 0.9516  0.9882
+theory: 0.05^(1/N), 0.5^(1/N) .... 0.9505  0.9883

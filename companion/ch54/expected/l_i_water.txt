@@ -1,0 +1,18 @@
+Chapter 47's retention sum, with the fire-water flow replaced
+duration (Chapter 47, held) ...... 120 min
+rain depth for that duration (held) .. 57.143 mm
+Ch. 47 flow ...................... 3000.0 L/min
+this chapter's demand ............ 1202.0 L/min
+
+case         fire m3  rain m3  spill m3   sum m3  design m3
+-----------  -------  -------  --------  -------  ---------
+Ch. 47 flow  360.000   77.143     6.000  443.143    531.772
+this demand  144.240   77.143     6.000  227.383    272.860
+
+published key firewater.retention_design_m3 .. 531.7721 m3
+design, this demand / Chapter 47 .. 0.5131
+fire-water share, Ch. 47 flow .... 0.8124
+fire-water share, this demand .... 0.6343
+fire-water volume at 60 min (the demand's own duration) .. 72.120 m3
+fire-water volume at 120 min ..... 144.240 m3
+ratio 120 min / 60 min ........... 2.000

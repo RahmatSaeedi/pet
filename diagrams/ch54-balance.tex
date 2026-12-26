@@ -1,0 +1,13 @@
+% Chapter 54: what a fire takes and gives
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkB, minimum width=30mm, minimum height=22mm] (f) at (5.6,0) {آتش\\$100\ \mathrm{kW}$};
+  \node[blk] (s) at (11.2,0.9) {سوخت\\$7\ \mathrm{g/s}$}; \node[blkA] (a) at (11.2,-0.9) {هوا\\$33\ \mathrm{g/s}$};
+  \draw[flow] (s) -- (f.east|-s); \draw[flow] (a) -- (f.east|-a);
+  \node[blkWarn, minimum width=40mm] (g) at (0,1.7) {گرما\\به دیوار و به گاز};
+  \node[blk, minimum width=40mm] (d) at (0,0) {دود\\هوای داغ با دوده};
+  \node[blkD, minimum width=40mm] (v) at (0,-1.7) {حجم\\هوای گرم جای بیشتر می‌خواهد};
+  \draw[flow] (f) -- (g.east); \draw[flow] (f) -- (d.east); \draw[flow] (f) -- (v.east);
+\end{tikzpicture}}
+\end{document}

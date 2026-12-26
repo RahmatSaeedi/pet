@@ -1,0 +1,24 @@
+% Chapter 7: r*phi(r) of a point source (1e7 n/s) in infinite moderators,
+% WE 7-1. Data: diagrams/data/ch07-point-source.csv (companion/ch07/we1_point.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=1, xmax=200, ymin=1e2, ymax=1e7, clip=true,
+      xtick={1,2,5,10,20,50,100,200}, xticklabels={1,2,5,10,20,50,100,200},
+      xlabel={فاصله از چشمه $r$ (cm)},
+      ylabel={$r\,\phi(r)$ $(\mathrm{cm^{-1}\,s^{-1}})$}]
+    \addplot[s1] table[x=r, y=h2o, col sep=comma] {data/ch07-point-source.csv};
+    \addplot[s2] table[x=r, y=c17, col sep=comma] {data/ch07-point-source.csv};
+    \addplot[s3] table[x=r, y=be, col sep=comma] {data/ch07-point-source.csv};
+    \addplot[s4] table[x=r, y=d2o, col sep=comma] {data/ch07-point-source.csv};
+    \node[note, anchor=east] at (axis cs:17,3e3) {آب سبک};
+    \node[note, anchor=south] at (axis cs:115,1.6e6) {گرافیت بازتابنده};
+    \draw[-{Stealth[length=1.4mm]}, draw=cInkB, line width=0.4pt] (axis cs:115,1.6e6) -- (axis cs:115,1.5e5);
+    \node[note, anchor=east] at (axis cs:40,1.5e4) {بریلیم};
+    \draw[-{Stealth[length=1.4mm]}, draw=cInkB, line width=0.4pt] (axis cs:40,1.6e4) -- (axis cs:68,5.6e4);
+    \node[note, anchor=south] at (axis cs:30,1e6) {آب سنگین};
+    \legend{آب سبک, گرافیت بازتابنده, بریلیم, آب سنگین}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

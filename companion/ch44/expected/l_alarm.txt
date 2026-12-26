@@ -1,0 +1,44 @@
+Poisson count in a window: P(N >= k)
+  rate    6.0/h -> mean  1.00 per 10 min; P(N>=10) = 0.00000
+  rate   20.0/h -> mean  3.33 per 10 min; P(N>=10) = 0.00236
+  rate   60.0/h -> mean 10.00 per 10 min; P(N>=10) = 0.54207
+  rate  120.0/h -> mean 20.00 per 10 min; P(N>=10) = 0.99500
+
+single operator as an M/M/1 server, service time 45 s:
+service rate mu .................. 80.0 /h
+lam /h   rho    Wq s    sojourn s  P(wait>60 s)  L alarms in system
+   6.0  0.075     3.6      48.6      0.0218         0.08
+  20.0  0.250    15.0      60.0      0.0920         0.33
+  40.0  0.500    45.0      90.0      0.2567         1.00
+  60.0  0.750   135.0     180.0      0.5374         3.00
+  70.0  0.875   315.0     360.0      0.7407         7.00
+  75.0  0.938   675.0     720.0      0.8625        15.00
+above mu = 80/h the queue has no steady state:
+  lam   100/h: backlog grows  20.0 alarms per hour
+  lam   120/h: backlog grows  40.0 alarms per hour
+
+Lindley simulation, lam   20/h, 20 runs x 10000 alarms:
+  mean wait simulated ............ 15.04 s
+  standard error of that mean .... 0.18 s
+  mean wait formula .............. 15.00 s
+  (simulated - formula) / se ..... 0.21
+Lindley simulation, lam   60/h, 20 runs x 10000 alarms:
+  mean wait simulated ............ 134.77 s
+  standard error of that mean .... 3.46 s
+  mean wait formula .............. 135.00 s
+  (simulated - formula) / se ..... -0.07
+
+consequential alarms: expected total per primary fault = 1/(1-m)
+  m=0.50:   2.00 alarms
+  m=0.80:   5.00 alarms
+  m=0.90:  10.00 alarms
+  m=0.95:  20.00 alarms
+m = 0.80 with half of consequential alarms suppressed .. 1.667
+rate of primary faults that gives 60/h at m=0.80 .. 12.00 /h
+same faults after suppression: alarm rate .. 20.00 /h
+
+effect on a 30 min response window (Chapter 38 lognormal model):
+  lam   6.0/h: median   5.06 min, P_late 0.00550  (own 0.00550)
+  lam  40.0/h: median   5.75 min, P_late 0.00914  (own 0.00914)
+  lam  60.0/h: median   7.25 min, P_late 0.02124  (own 0.02124)
+  lam  70.0/h: median  10.25 min, P_late 0.06249  (own 0.06249)

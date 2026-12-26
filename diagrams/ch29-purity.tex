@@ -1,0 +1,14 @@
+% Chapter 29: activity ratios after the end of bombardment.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=6.1, ymin=1e-4, ymax=1e-1, xlabel={زمان پس از پایان بمباران (h)}, ylabel={نسبت فعالیت ناخالصی به محصول}, xtick={0,1,2,3,4,5,6}, ytick={1e-4,1e-3,1e-2,1e-1}, clip=false]
+    \addplot[s2] table[x=t, y=r66, col sep=comma] {data/ch29-purity.csv};
+    \addplot[s1] table[x=t, y=r67, col sep=comma] {data/ch29-purity.csv};
+    \addplot[s4] table[x=t, y=zr, col sep=comma] {data/ch29-purity.csv};
+    \node[note, anchor=south east] at (axis cs:4.6,1e-2) {گالیم ۶۶ به گالیم ۶۸};
+    \node[note, anchor=north west] at (axis cs:4.4,1.9e-3) {گالیم ۶۷ به گالیم ۶۸};
+    \node[note, anchor=north west] at (axis cs:2.6,2.9e-4) {زیرکونیم ۸۸ به زیرکونیم ۸۹};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

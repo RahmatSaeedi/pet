@@ -1,0 +1,26 @@
+Au foil 100 um: bare and cadmium-covered capture per atom
+(cover: ideal step at 0.5 eV, F_Cd = 1)
+position  R_Cd thin  R_Cd foil  change %  G below  G above
+--------  ---------  ---------  --------  -------  -------
+trap         2.5152     7.5297    +199.4   0.8897   0.2065
+in-core      1.3785     2.6378     +91.4   0.8934   0.2065
+R_Cd = (bare rate) / (covered rate); the cover removes the part below
+0.5 eV and does not change the resonance part
+
+Cd ratio -> f by the Hogdahl relation f = (R_Cd - 1) Q0, Q0 = I0/sigma_0
+Q0 = I0 / sigma_0 of Au-197 (Chapter 6 data) .. 15.712
+position  f true  f (thin)  f (foil)  foil/thin %
+--------  ------  --------  --------  -----------
+trap        23.0     23.81    102.60       +330.9
+in-core      5.4      5.95     25.73       +332.7
+f (thin): from the unshielded rates (method check: differs from f true
+by the g factor and the 1/v tail); f (foil): same relation, shielded rates
+
+Two-foil linear extrapolation of R_Cd to zero thickness, trap (WE 26-9)
+R_Cd 25 um foil (chord 50 um) .... 4.9214
+R_Cd 100 um foil (chord 200 um) .. 7.5297
+slope ............................ 0.01739 per um of chord
+extrapolated R_Cd(0) ............. 4.0520
+R_Cd thin (no self-shielding) .... 2.5152
+extrapolation / thin - 1 ......... +61.1 % (base: thin value)
+f inferred from R_Cd(0) .......... 47.95 (f true 23.0)

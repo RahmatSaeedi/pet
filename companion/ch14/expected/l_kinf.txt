@@ -1,0 +1,44 @@
+ANL EPRI-CELL k_inf of the LEU cell vs burnup (row 0: no Xe, Sm)
+B %    k_inf  rho_inf pcm  step pcm
+---  -------  -----------  --------
+0    1.65475        39568         0
+5    1.56410        36065     -3502
+10   1.54447        35253      -813
+15   1.52413        34389      -864
+20   1.50257        33447      -941
+25   1.47972        32420     -1028
+30   1.45544        31292     -1127
+35   1.42957        30049     -1243
+40   1.40183        28665     -1384
+45   1.37191        27109     -1556
+50   1.33935        25337     -1772
+slope 5-10 % (per %) ............. 0.00393
+k_inf at 0 % on the 5-10 % line .. 1.58373
+first-step jump (Xe, Sm, early FP) .. 2710 pcm
+
+ANL LEU EOL neutron balance (per absorbed-or-leaked neutron)
+fissile U-235 .................... 0.45462
+fissile Pu-239 + Pu-241 .......... 0.03952
+fertile U-238 .................... 0.05457
+Xe-135 ........................... 0.02275
+Sm-149 ........................... 0.00469
+lumped fission products .......... 0.02320
+U-236, Pu-240, Pu-242 ............ 0.00852
+aluminium ........................ 0.02325
+water (H, O, non-fuel water) ..... 0.28339
+graphite ......................... 0.00059
+leakage .......................... 0.08490
+sum .............................. 1.00000
+  water in the fuel cells (H, O) .. 0.05460
+  non-fuel water (trap, gaps, refl.) .. 0.22879
+lost outside the fuel cells ...... 0.31428
+  (= non-fuel water + graphite + leakage)
+Production nu x fissions (per lost neutron)
+  U-235 (nu 2.4298) .............. 0.92141
+  Pu-239 (nu 2.8780) ............. 0.07082
+  Pu-241 (nu 2.9400) ............. 0.00574
+  U-238 (nu 2.6194) .............. 0.00648
+total production = k (estimate) .. 1.00445
+ANL keff EOL ..................... 1.00142
+Pu share of production ........... 0.0762
+all burnup poisons (share of losses) .. 0.05916

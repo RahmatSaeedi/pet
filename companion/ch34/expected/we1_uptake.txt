@@ -1,0 +1,30 @@
+WE 34-1: uptake room, F-18, 250 MBq, 60 min uptake
+Gamma (uGy m2 / MBq h) ........... 0.1345
+body factor f_b .................. 0.64
+R_t (60 min) ..................... 0.8324
+dose per visit at 1 m (uSv) ...... 17.914
+visits per room per year ......... 750
+D1: unshielded dose a year at 1 m (mSv) .. 13.436
+goal P (mSv/a), fictional zone b .. 0.10
+distance d (m), occupancy T, use U .. 2.5, 1, 1
+required transmission B .......... 0.04652
+unshielded dose at 2.5 m (mSv/a) .. 2.1497
+lead thickness (mm): narrow / slab MC / TG-108
+  17.27 / 21.06 / 20.90
+
+other goals and distances (lead mm, slab MC)
+goal   d(m)   B        narrow    MC    TG-108
+1.00    2.5    0.4652     4.31    5.80    5.81
+0.10    2.5    0.0465    17.27   21.06   20.90
+0.10    3.5    0.0912    13.48   16.71   16.54
+0.10    5.0    0.1861     9.47   12.02   11.90
+0.30    2.5    0.1396    11.09   13.91   13.77
+
+body factor sensitivity (goal b, 2.5 m)
+f_b 0.50: B  0.05954, lead MC  19.47 mm
+f_b 0.64: B  0.04652, lead MC  21.06 mm
+f_b 1.00: B  0.02977, lead MC  23.96 mm
+
+check by direct sum of the 60 one-minute steps (not the closed form)
+R_t by midpoint sum .............. 0.83238
+R_t closed form .................. 0.83238

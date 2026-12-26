@@ -1,0 +1,33 @@
+% Chapter 29: the slice of energy, one drawing with four parts that can be lit.
+% Before \input: \SY yield, \SI impurities, \SM thickness, \SH heat, each "on" or "off".
+% Right to left: the proton comes in at 18 MeV and loses energy. Curves: Zn-68
+% (p,n) and (p,2n), data/ch29-xs-Zn.csv, scaled.
+
+\def\slon{on}
+\babelsublr{\begin{tikzpicture}[x=6.9mm,y=1mm]
+  % band
+  \fill[c2!10] (8.2,0) rectangle (13,34);
+  \ifx\SY\slon \begin{scope}\clip (8.2,0) rectangle (13,34);
+    \fill[c3!45] plot[smooth] coordinates {(8.2,16.9)(9,20.1)(10,23.6)(11,25.9)(12,26.1)(13,23.5)} -- (13,0) -- (8.2,0) -- cycle;\end{scope}\fi
+  \draw[\ifx\SY\slon c3\else cRule\fi, line width=1.1pt] plot[smooth] coordinates {(4,.6)(5,3.6)(6,8)(7,12.4)(8,16.4)(9,20.1)(10,23.6)(11,25.9)(12,26.1)(13,23.5)(14,18.9)(15,14.2)(16,10.2)(17,7.5)(18,5.8)};
+  \ifx\SI\slon \fill[c5!45, fill opacity=.45] (12.16,0) -- plot[smooth] coordinates {(12.16,0)(13,2)(14,6.7)(15,10.9)(16,14.4)(17,17)(18,18.7)} -- (18,0) -- cycle;\fi
+  \draw[\ifx\SI\slon c5\else cRule\fi, line width=1.1pt, dash pattern=on 5pt off 2pt] plot[smooth] coordinates {(12.16,0)(13,2)(14,6.7)(15,10.9)(16,14.4)(17,17)(18,18.7)};
+  \draw[cInkB, line width=.5pt] (0,0) -- (18.4,0);
+  \foreach \e in {0,3,6,9,12,15,18} {\draw[cInkB, line width=.4pt] (\e,0) -- (\e,-1.2);
+    \node[font=\footnotesize, text=cMuted, anchor=north] at (\e,-1.2) {$\e$};}
+  \node[font=\footnotesize, text=cInkB, anchor=north] at (3.6,-6) {انرژی پروتون ($\mathrm{MeV}$)};
+  \draw[cInk, line width=.9pt] (13,0) -- (13,37);
+  \draw[cInk, line width=.9pt] (8.2,0) -- (8.2,37);
+  \node[font=\footnotesize, anchor=south] at (13,37) {انرژی ورود};
+  \node[font=\footnotesize, anchor=south] at (8.2,37) {انرژی خروج};
+  \draw[flow, draw=c1] (18.2,30) -- (13.3,30);
+  \node[font=\footnotesize, text=cInkB, anchor=south, align=center] at (15.8,30.4) {پیش از هدف};
+  \node[font=\footnotesize, text=cInkB, anchor=south, align=center] at (4.6,30.4) {پس از لایه};
+  \draw[flow, draw=c1!50] (7.9,30) -- (1,30);
+  \ifx\SY\slon \node[font=\footnotesize] at (10.4,9) {\textbf{بازده}};\fi
+  \ifx\SI\slon \node[font=\footnotesize, anchor=west] at (15.1,5) {\textbf{ناخالصی}};\fi
+  \ifx\SM\slon \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=1.2pt, draw=c4] (8.3,-11) -- (12.9,-11);
+    \node[font=\footnotesize, anchor=north] at (10.6,-12) {\textbf{ضخامت، جرم، هزینه}};\fi
+  \ifx\SH\slon \foreach \x in {8.6,9.2,12.0,12.6} \draw[-{Stealth[length=2mm]}, line width=1pt, draw=c2] (\x,28.5) -- (\x,34.5);
+    \node[font=\footnotesize] at (10.6,31) {\textbf{گرما}};\fi
+\end{tikzpicture}}

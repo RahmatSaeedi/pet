@@ -1,0 +1,24 @@
+Mo-99 -> Tc-99m, column eluted at t = 0 (activities per unit
+Mo-99 activity at t = 0)
+
+lambda_1 (Mo-99) ................. 0.010514 1/h
+lambda_2 (Tc-99m) ................ 0.115386 1/h
+t_max = ln(l2/l1)/(l2 - l1) ...... 22.84 h
+Mo-99 left at t_max, A1/A1(0) .... 0.7865
+
+branching case         b  A2(t_max)  A2/A1 at eq.
+----------------  ------  ---------  ------------
+no branching      1.0000     0.7865        1.1003
+direct beta only  0.8220     0.6465        0.9044
+total feeding     0.8764     0.6893        0.9643
+
+A2(24 h) / A2(t_max), b total .... 0.9992
+time to 95 % of equilibrium ...... 28.6 h
+time to 99 % of equilibrium ...... 43.9 h
+
+With a residual: elution efficiency 0.85, previous elution
+24 h earlier (activities per unit Mo-99 at this elution)
+residual Tc-99m left on the column .. 0.1330
+t_max after this elution (grid) .. 21.43 h
+t_max, closed form (eq-ch04-tmax-res) .. 21.43 h
+A2 at that maximum ............... 0.6996

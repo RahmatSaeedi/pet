@@ -1,0 +1,22 @@
+WE 69-6: the option to wait on a two-step lattice, and the limit (A-1374)
+delta = 1 / a(0.08, 20) .......... 0.10185
+u = exp(sigma sqrt(dt)) .......... 1.44401
+d = 1 / u ........................ 0.69252
+risk-neutral up probability p .... 0.27320
+discount per step ................ 0.95600
+
+node        V   payoff
+----  -------  -------
+uu    32.3200  18.3200
+ud    15.5000   1.5000
+dd     7.4335   0.0000
+continuation at the up node (year 1.5) .. 5.8271 Mcu
+   exercise value there .......... 8.3821 Mcu
+continuation at the down node .... 0.3918 Mcu
+   exercise value there .......... -3.2660 Mcu
+European value (two steps) ....... 1.79413 Mcu
+American value (two steps) ....... 2.46147 Mcu
+model.crr European, 2 steps ...... 1.79413 Mcu
+model.crr American, 2 steps ...... 2.46147 Mcu
+Black-Scholes (closed form) ...... 1.85166 Mcu
+static NPV V0 - K ................ 1.500 Mcu

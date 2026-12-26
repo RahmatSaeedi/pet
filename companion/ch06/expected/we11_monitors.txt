@@ -1,0 +1,22 @@
+Relative standard uncertainty of f (%) from one monitor pair
+monitor    Q0  trap  in-core  graphite  pneum.
+-------  ----  ----  -------  --------  ------
+Au-197   15.7   5.1     11.2       4.0     3.6
+Co-59    1.99   4.1      4.7       4.0     3.9
+In-115   16.3   5.8     11.8       4.8     4.5
+Zr-94    5.67   6.1      7.6       5.8     5.8
+Zr-96     231  31.6    123.7      14.5     8.7
+f at the positions: 23, 5.4, 60, 150
+position  best single monitor
+--------  -------------------
+trap                    Co-59
+in-core                 Co-59
+graphite                Co-59
+pneum.                 Au-197
+
+Effective resonance energy and I0(alpha)/I0(0)
+monitor  Er eV  alpha=-0.05  alpha=+0.05
+-------  -----  -----------  -----------
+Au-197   5.684       1.0903       0.9175
+Co-59    133.6       1.2312       0.8187
+In-115   1.566       1.0241       0.9768

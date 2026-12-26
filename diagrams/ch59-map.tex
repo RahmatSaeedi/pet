@@ -1,0 +1,53 @@
+% Chapter 59: map: lessons in groups, supplementary lessons dashed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=28mm, text width=26.5mm, minimum height=9mm, align=center, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=28mm, text width=26mm] (h0) at (12.8,0) {چشمه و دیوار};
+  \node[lesson, draw=c1] (l00) at (12.8,-1.50) {چهار انبار};
+  \draw[cInkB, line width=0.5pt] (h0) -- (l00);
+  \node[lesson, draw=c1] (l01) at (12.8,-2.65) {کدام نوترون‌ها؟};
+  \draw[cInkB, line width=0.5pt] (l00) -- (l01);
+  \node[lesson, draw=c1] (l02) at (12.8,-3.80) {لگاریتم دیوار};
+  \draw[cInkB, line width=0.5pt] (l01) -- (l02);
+  \node[lesson, draw=c1] (l03) at (12.8,-4.95) {حجم و فشار کف};
+  \draw[cInkB, line width=0.5pt] (l02) -- (l03);
+  \node[blkB, minimum width=28mm, text width=26mm] (h1) at (9.6,0) {هوا};
+  \node[lesson, draw=c2] (l10) at (9.6,-1.50) {آرگون و بادزن};
+  \draw[cInkB, line width=0.5pt] (h1) -- (l10);
+  \node[lesson, draw=c2] (l11) at (9.6,-2.65) {کانال تأخیر};
+  \draw[cInkB, line width=0.5pt] (l10) -- (l11);
+  \node[extra, draw=c2] (l12) at (9.6,-3.80) {انرژی آستانه};
+  \draw[cInkB, line width=0.5pt] (l11) -- (l12);
+  \draw[flow, draw=cInkB] (h0) -- (h1);
+  \node[blkC, minimum width=28mm, text width=26mm] (h2) at (6.4,0) {آب، بتن};
+  \node[lesson, draw=c3] (l20) at (6.4,-1.50) {آب خنک‌کن};
+  \draw[cInkB, line width=0.5pt] (h2) -- (l20);
+  \node[lesson, draw=c3] (l21) at (6.4,-2.65) {عنصر کم‌مقدار};
+  \draw[cInkB, line width=0.5pt] (l20) -- (l21);
+  \node[lesson, draw=c3] (l22) at (6.4,-3.80) {عمق دیوار};
+  \draw[cInkB, line width=0.5pt] (l21) -- (l22);
+  \draw[flow, draw=cInkB] (h1) -- (h2);
+  \node[blkD, minimum width=28mm, text width=26mm] (h3) at (3.2,0) {دارو و گرما};
+  \node[lesson, draw=c4] (l30) at (3.2,-1.50) {خط انتقال};
+  \draw[cInkB, line width=0.5pt] (h3) -- (l30);
+  \node[extra, draw=c4] (l31) at (3.2,-2.65) {پوشش خط};
+  \draw[cInkB, line width=0.5pt] (l30) -- (l31);
+  \node[lesson, draw=c4] (l32) at (3.2,-3.80) {گرمای سیکلوترون};
+  \draw[cInkB, line width=0.5pt] (l31) -- (l32);
+  \draw[flow, draw=cInkB] (h2) -- (h3);
+  \node[blkWarn, minimum width=28mm, text width=26mm] (h4) at (0.0,0) {آدم};
+  \node[lesson, draw=c5] (l40) at (0.0,-1.50) {ورود به اتاق};
+  \draw[cInkB, line width=0.5pt] (h4) -- (l40);
+  \node[extra, draw=c5] (l41) at (0.0,-2.65) {یک یا دو کانال};
+  \draw[cInkB, line width=0.5pt] (l40) -- (l41);
+  \node[lesson, draw=c5] (l42) at (0.0,-3.80) {قطعه فعال‌شده};
+  \draw[cInkB, line width=0.5pt] (l41) -- (l42);
+  \draw[flow, draw=cInkB] (h3) -- (h4);
+  \node[blk, minimum width=28mm, text width=26mm] (r0) at (12.8,-6.6) {آغاز و پایان ساختمان};
+  \node[extra, draw=cInkB] (m0) at (9.6,-6.6) {نصب و بلند کردن};
+  \node[extra, draw=cInkB] (m1) at (6.4,-6.6) {برچیدن};
+  \draw[cInkB, line width=0.5pt] (r0) -- (m0) -- (m1);
+  \node[note] at (1.6,-6.6) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

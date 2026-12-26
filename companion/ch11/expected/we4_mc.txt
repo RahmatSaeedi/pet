@@ -1,0 +1,22 @@
+histories per run ................ 100000
+independent replicates ........... 10
+mean k of the reference runs ..... 1.00115
+sigma printed by one run (mean) .. 66.0 pcm
+sigma from the replicate scatter .. 117.7 pcm
+ratio (true / printed) ........... 1.78
+
+Worth of the central layer, pcm (MC: mean of the replicate pairs):
+dSa     diffusion  MC mean  MC s.e.  sigma 1 pair  resolved  N for 3 sigma
+------  ---------  -------  -------  ------------  --------  -------------
+0.0100      447.8    463.4     54.3          97.8      1.00       1.24e+05
+0.0010       47.1     71.3     53.8          95.2      0.40       1.12e+07
+0.0002        9.5     -2.8     36.0          94.6      0.10       2.78e+08
+
+ANL check: drho of four rods ..... -11.24 +- 0.38 %
+
+HRR targets with the ANL statistics (0.00314 at 1e+05 histories):
+target  worth pcm  N per run for 3 sigma
+------  ---------  ---------------------
+Lu          -3.57               1.39e+10
+Cu          -1.54               7.46e+10
+Te         -14.46               8.49e+08

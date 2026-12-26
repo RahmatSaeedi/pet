@@ -1,0 +1,28 @@
+sand: Gs = 2.66, e = 0.62
+critical gradient (Gs-1)/(1+e) ... 1.02469
+gamma' / gamma_w ................. 1.02469
+Darcy flux q = k i for i = 0.1 ... 1.000e-05 m/s
+seepage velocity k i / n for i = 0.1 .. 2.632e-05 m/s
+
+head difference across the wall (pit base - table) .. 2.50 m
+  embedment d   path L = dh + 2d   i_avg    FS = i_c / i_avg
+       0.5            3.50       0.7143      1.4346
+       1.0            4.50       0.5556      1.8444
+       2.0            6.50       0.3846      2.6642
+       3.0            8.50       0.2941      3.4840
+
+margin: the exit gradient exceeds the average by a concentration factor
+  d = 0.5: boiling starts if the factor exceeds 1.435
+  d = 1.0: boiling starts if the factor exceeds 1.844
+  d = 2.0: boiling starts if the factor exceeds 2.664
+  d = 3.0: boiling starts if the factor exceeds 3.484
+
+flow net (2-D Laplace, five-point cells h m): exit / average gradient
+    d      h=0.25  0.125  0.0625  0.03125  limit   F_exit  F_b
+   0.5    1.2831 1.3938  1.4472   1.4736  1.5000   0.956  1.435
+   1.0    1.0042 1.0462  1.0670   1.0774  1.0878   1.696  1.844
+   2.0    0.7798 0.7992  0.8089   0.8138  0.8186   3.255  2.664
+   3.0    0.5768 0.5964  0.6059   0.6106  0.6154   5.662  3.484
+
+flux through the pit floor, d = 2 m, i_avg .. 53.17 m3/h
+pit floor area ................... 384.0 m2

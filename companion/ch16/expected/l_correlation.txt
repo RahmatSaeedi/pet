@@ -1,0 +1,22 @@
+Correlation of successive generations, analog run of the core row
+chains x active generations x histories .. 8 x 500 x 1000
+k ................................ 1.06864 +- 0.00075
+thermal flux in the flux trap .... 1.03513 +- 0.00193
+standard error of a correlation .. 0.016
+dominance ratio of the row (diffusion) .. 0.485
+lag       k  trap flux    r^j  r d^(j-1)
+---  ------  ---------  -----  ---------
+1    +0.008     +0.157  0.157      0.157
+2    -0.002     +0.071  0.025      0.076
+3    +0.029     +0.067  0.004      0.037
+4    +0.036     +0.032  0.001      0.018
+5    -0.028     +0.039  0.000      0.009
+6    +0.004     +0.009  0.000      0.004
+7    +0.032     -0.017  0.000      0.002
+8    -0.021     -0.010  0.000      0.001
+true standard error / the one from independent generations:
+  if the correlation falls as r^j .. 1.17
+  if it falls with the dominance ratio .. 1.27
+  sqrt(1 + 2 x sum of the measured lags 1-5), trap flux, k .. 1.32, 1.04
+  from batches of 25 generations, trap flux .. 1.32 +- 0.07
+  from batches of 25 generations, k .. 1.06 +- 0.06

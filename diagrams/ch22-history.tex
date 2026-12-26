@@ -1,0 +1,27 @@
+% Chapter 22: eq-ch22-ratio as an area. The pulse function f(s) of the HRR
+% fission mixture on log-log axes; the shaded band is the window of ages
+% s = t ... t + T that a history of length T = 40.14 d contributes at t = 1 h
+% after shutdown. Data: diagrams/data/ch22-pulse.csv (companion/ch22/dh_core.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, clip=true, xmode=log, ymode=log, xmin=0.1, xmax=1e9,
+      ymin=1e-9, ymax=10,
+      xlabel={سن شکافت $s$ ($\mathrm{s}$)},
+      ylabel={$f(s)$ ($\mathrm{MeV/s}$ به ازای شکافت)}]
+    \addplot[fill=c1!25, draw=none, restrict x to domain=8.1887:15.0601]
+      table[x=t, y expr=\thisrow{tf_hrr}/\thisrow{t}, col sep=comma]
+      {data/ch22-pulse.csv} |- (axis cs:3600,1e-9) -- cycle;
+    \addplot[s1] table[x=t, y expr=\thisrow{tf_hrr}/\thisrow{t},
+      col sep=comma] {data/ch22-pulse.csv};
+    \draw[sLimit] (axis cs:3600,1e-9) -- (axis cs:3600,10);
+    \draw[sLimit] (axis cs:3.4717e6,1e-9) -- (axis cs:3.4717e6,10);
+    \node[note, anchor=south west] at (axis cs:4000,0.8) {$t=1\ \mathrm{h}$};
+    \node[note, anchor=south west] at (axis cs:4e6,0.8) {$t+T$};
+    \node[note] at (axis cs:7e4,1e-7) {مساحت};
+    \node[note] at (axis cs:7e4,1.5e-8) {$\int_t^{t+T}f\,ds$};
+    \node[note, anchor=south west] at (axis cs:0.2,1e-8) {شکافت‌های تازه};
+    \node[note, anchor=south east] at (axis cs:5e8,1e-6) {شکافت‌های کهنه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

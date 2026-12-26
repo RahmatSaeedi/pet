@@ -1,0 +1,133 @@
+NETWORK (422 d): 40 d cut from manufacture, all durations changed at once
+change  gain below 40 d  gain zero  foundation TF > 60 d
+------  ---------------  ---------  --------------------
+10 %              0.995      0.225                 1.000
+25 %              0.817      0.374                 1.000
+50 %              0.669      0.435                 1.000
+
+SHAPE of the delivery time, same mean and same sd (six items, 260 d)
+shape        all six  worst  joint  product  later of 2 (sd)
+-----------  -------  -----  -----  -------  ---------------
+lognormal      0.729  0.852  0.664    0.648            0.553
+normal         0.738  0.842  0.666    0.646            0.564
+uniform        0.669  0.790  0.604    0.585            0.577
+exponential    0.726  0.865  0.674    0.664            0.500
+
+ORDER EARLY, five items that all have to be there (cu)
+item    late if waits  worth alone  cost early
+------  -------------  -----------  ----------
+item_A             80         9.60        2.57
+item_B             60         7.20        8.29
+item_C             20         2.40        1.33
+item_D             80         9.60       12.49
+item_E              0         0.00        3.38
+choice                   early set  slip d  total cost
+-----------------------  ---------  ------  ----------
+nobody early                     -      80        9.60
+each judged alone               AC      80       13.51
+everybody early              ABCDE       0       28.07
+cheapest of the 32 sets          -      80        9.60
+  day worth 0.05 cu: each alone A costs 6.57, best - costs 4.00
+  day worth 0.12 cu: each alone AC costs 13.51, best - costs 9.60
+  day worth 0.20 cu: each alone ABCD costs 24.69, best - costs 16.00
+  day worth 0.30 cu: each alone ABCD costs 24.69, best - costs 24.00
+  day worth 0.40 cu: each alone ABCD costs 24.69, best ABCD costs 24.69
+no cap on delivery times; short way = latest first, one more each time
+change  alone dearer  best: nobody  best: middle  short way best
+------  ------------  ------------  ------------  --------------
+10 %           0.955         0.821         0.179           1.000
+25 %           0.815         0.654         0.339           1.000
+50 %           0.684         0.460         0.465           1.000
+  short way, early -: slip 80 d, cost 9.60 cu
+  short way, early A: slip 80 d, cost 12.17 cu
+  short way, early AD: slip 60 d, cost 22.27 cu
+  short way, early ADB: slip 20 d, cost 25.75 cu
+  short way, early ADBC: slip 0 d, cost 24.69 cu
+day = 8 h of lost operation, 0.40 cu: nobody 32.00, four early 24.69 cu
+
+CONTRACT: best share strictly between the ends; gain against a fixed price
+change  0 < u* < 1  gain on fixed < 1 cu  fixed beats cost-plus
+------  ----------  --------------------  ---------------------
+10 %         1.000                 1.000                  1.000
+25 %         1.000                 0.998                  1.000
+50 %         1.000                 0.874                  0.912
+best share, buyer dislikes spread as much .. 0.763
+the same when effort saves nothing .. 0.500
+aversion rho, best share u*, owner cost at u = 1 and u = 0
+rho       u*  fixed price   at u*  cost-plus
+-----  -----  -----------  ------  ---------
+0.000  1.000       97.500  97.500    100.000
+0.005  0.816       98.062  97.959    100.000
+0.010  0.690       98.625  98.276    100.000
+0.020  0.526       99.750  98.684    100.000
+0.022  0.500      100.000  98.750    100.000
+0.050  0.308      103.125  99.231    100.000
+
+SCORES: Q and S before and after bid T, three rules (all criteria by the rule)
+rule        Q      S  Q with T  S with T      T
+------  -----  -----  --------  --------  -----
+ratio   86.62  86.37     83.22     83.27  73.50
+minmax  64.17  52.20     59.98     52.20  59.00
+fixed   92.34  91.72     92.34     91.72  84.00
+total score: ratio to the best; best 100, worst 0; own reference
+rule        P      Q      R      S
+------  -----  -----  -----  -----
+ratio   85.93  86.62  81.91  86.37
+minmax  56.54  64.17  65.80  52.20
+fixed   91.40  92.34  87.92  91.72
+reference price at which Q and S tie .. 83.58 cu
+reference 80: Q and S ............ 83.82 83.96
+price points Q - S, before ....... 8.180
+price points Q - S, with T ....... 7.436
+price of T below which S passes Q .. 81.33 cu
+share of random tenders in which a LOSING cheap fifth bid changes the winner
+rule     10 %   25 %   50 %
+------  -----  -----  -----
+ratio   0.048  0.051  0.040
+minmax  0.085  0.064  0.035
+fixed   0.000  0.000  0.000
+
+LIFE: cheapest to buy is not the cheapest to own (four bids, 6 %)
+change  share
+------  -----
+10 %    0.871
+25 %    0.613
+50 %    0.439
+present value of 1 cu a year, 20 a, 6 % .. 11.470
+price difference S - Q, discounted payments .. 8.607 cu
+running difference Q - S ......... 1.05 cu/a
+years needed to pay back 9 cu, no discount .. 8.57 a
+opening after the contract ....... 0.8274 a
+bid     6 %    12 %  6 %, 5 years
+---  ------  ------  ------------
+P    189.09  149.87        129.95
+Q    168.04  134.84        118.60
+R    197.83  151.44        125.90
+S    165.18  135.96        122.99
+real rate at which S and Q tie ... 0.0981
+the same as a nominal rate, 5 % inflation .. 0.1531
+CLUSTERED LOTS: mean 5 %, correlation 0.20, 45 clean pieces at random
+P(no defect), every lot at 5 % ... 0.099
+P(no defect), clustered .......... 0.588
+lots with a share below 0.5 % .... 0.481
+mean share of THIS lot after 45 clean .. 0.0041
+  exact a/(a+b+45) ............... 0.0041
+  95 % upper value ............... 0.0209
+mean share of any OTHER lot ...... 0.05
+lot, 40 bad of 400: P(45 clean) .. 0.0066
+  exact, without replacement ..... 0.0065
+plans by hand, Poisson: n p1 at most (0.05), n p2 at least (0.10)
+c  n p1 <=  n p2 >=
+-  -------  -------
+0     0.05     2.30
+1     0.36     3.89
+2     0.82     5.32
+3     1.37     6.68
+4     1.97     7.99
+
+AUDIT: share of the unfit among those that passed (A-1230)
+case                      one audit  two audits  unfit in  fit in
+------------------------  ---------  ----------  --------  ------
+second audit independent     0.0769      0.0270     0.018   0.648
+the 30 % never looked at     0.0769      0.0847     0.060   0.648
+

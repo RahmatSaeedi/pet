@@ -1,0 +1,21 @@
+zone labels per unit (teaching assignment, A-844)
+unit  radiological   GMP  access  rules
+----  ------------  ----  ------  -----
+R       controlled  none       3     ok
+C       controlled  none       3     ok
+P       controlled     B       3     ok
+F       controlled     B       2     ok
+T       controlled  none       1     ok
+W       controlled  none       2     ok
+L       supervised     D       1     ok
+M       supervised  none       1     ok
+A           public  none       0     ok
+
+all label triples ................ 60
+triples passing r1-r3 ............ 30
+share passing .................... 0.500
+
+neighbour pairs whose access levels differ by more than 1
+A construction order ............. 2 CT WA
+B hand zoning .................... 4 AR TP PM CL
+C cost optimum ................... 4 MR AP PL LC

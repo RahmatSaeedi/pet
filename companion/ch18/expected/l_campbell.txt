@@ -1,0 +1,25 @@
+Campbell's theorem, rectangular pulses (q = 30 fC, width 1e-07 s)
+rate n ........................... 1.000e+06 1/s
+pulses overlapping on average n t_p .. 0.100
+mean current n q ................. 3.0000e-08 A
+variance n q^2 / t_p ............. 9.0000e-15 A^2
+relative r.m.s. 1/sqrt(n t_p) .... 3.1623
+Monte Carlo check (Poisson arrivals on a 1e-08 s grid, 0.05 s)
+mean current (MC) ................ 3.0226e-08 A
+variance (MC) .................... 9.0614e-15 A^2
+MC/theory mean ................... 1.0075
+MC/theory variance ............... 1.0068
+mean: one run, standard error .... 0.0044
+mean: 40 runs, MC/theory ......... 0.9999
+mean: 40 runs, standard error .... 0.0007
+variance: one run, standard error .. 0.0045
+variance: 40 runs, MC/theory ..... 1.0006
+variance: 40 runs, standard error .. 0.0007
+events in one run ................ 50000
+
+Neutron/gamma share: current mode vs mean-square mode
+where                 n_n 1/s    n_g 1/s  I_n/I_g  V_n/V_g
+------------------  ---------  ---------  -------  -------
+ex-core full power  1.278e+07  2.000e+09    3.833     2300
+in-core position    1.278e+11  2.000e+11    383.3  2.3e+05
+gain of MSV over current q_n/q_g .. 600

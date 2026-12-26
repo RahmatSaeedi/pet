@@ -1,0 +1,178 @@
+{
+ "stages.length_weeks": {
+  "value": 30.0,
+  "unit": "weeks",
+  "note": "longest chain of the six phase lengths {'CC': 0, 'SV': 6, 'CM': 10, 'QL': 8, 'AU': 12, 'CL': 2} (A-1280, c); Chapter 62's critical-path routine",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "stages.slack_qualification_weeks": {
+  "value": 4.0,
+  "unit": "weeks",
+  "note": "total float of the qualification phase when it runs beside authorization (A-1280, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "system.edge_share_of_pairs": {
+  "value": 0.3939393939393939,
+  "unit": "fraction",
+  "note": "E / (n(n-1)/2) with E = 26 supplier-consumer edges and n = 12 systems (A-1281, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "evidence.p_all_verified": {
+  "value": 0.7633439999999998,
+  "unit": "fraction",
+  "note": "exact over the 2^6 item states, 10 requirements, items independent (A-1282, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "evidence.p_all_verified_shared_cause": {
+  "value": 0.7251767999999997,
+  "unit": "fraction",
+  "note": "the same times (1 - q) with a shared condition of probability q = 0.05 (A-1282, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "validity.expected_invalid_best_order": {
+  "value": 0.44236909012089787,
+  "unit": "count",
+  "note": "sum of 1 - exp(-r age) over 7 systems in the best single-lane order (A-1283, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "demo.p_pass_run_p_fail_0.20": {
+  "value": 0.5120000000000001,
+  "unit": "fraction",
+  "note": "(1 - p)^n with p = 0.20 and a run of n = 3 clean batches (A-1284, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "demo.expected_batches_to_run_p_fail_0.10": {
+  "value": 3.7174211248285305,
+  "unit": "batches",
+  "note": "(1 - s^n)/(p s^n), p = 0.10, n = 3 (A-1284, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "demo.upper_bound_after_run": {
+  "value": 0.6315968501359612,
+  "unit": "fraction",
+  "note": "Chapter 64's exact 95% upper bound after 0 failures in 3 batches (A-1284, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "ramp.weeks_carry_over": {
+  "value": 19.666666666666668,
+  "unit": "weeks",
+  "note": "59 clean batches at 3 per week, bounds [0.2, 0.1, 0.05] (A-1294, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "network.length_days_with_holds": {
+  "value": 116.0,
+  "unit": "days",
+  "note": "critical path of the 40-activity network with witness slots {'HV': 46, 'DR': 75} (A-1285, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "network.length_days_without_holds": {
+  "value": 91.0,
+  "unit": "days",
+  "note": "the same network with no witness slot (A-1285, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "network.cost_of_holds_days": {
+  "value": 25.0,
+  "unit": "days",
+  "note": "length with both holds minus length with none, both from A-1285 (c); not the sum of the holds one at a time",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "retest.length_days_expected_durations": {
+  "value": 136.33928571428572,
+  "unit": "days",
+  "note": "CPM with each test's expected duration d + q/(1-q)(rf d + d), rf = 0.5 (A-1286, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "retest.mean_length_days_mc": {
+  "value": 139.072725,
+  "unit": "days",
+  "note": "mean of 20000 simulated histories, attempts capped at 4, seed 65 (A-1286, A-1295, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "open.peak_backlog": {
+  "value": 30.862683614472317,
+  "unit": "count",
+  "note": "tau(lambda0 - c - c ln(lambda0/c)), lambda0 = 24.0, tau = 5.0, c = 9 (A-1289, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "open.clearing_time_weeks": {
+  "value": 12.16242138465724,
+  "unit": "weeks",
+  "note": "root of lambda0 tau (1 - exp(-t/tau)) - c t after the peak (A-1289, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "forecast.mean_error_weeks": {
+  "value": 0.2565,
+  "unit": "weeks",
+  "note": "forecast minus realised clearing week over 2000 simulated projects, 8 weeks observed (A-1289, A-1290, A-1295, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "ready.case_b_weighted_total": {
+  "value": 84.72,
+  "unit": "points",
+  "note": "sum of w*s over 8 criteria (A-1291, c); the case clears the threshold 75 but fails a gate",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "panel.p_pass_true_gap_5_five_raters_no_shared_bias": {
+  "value": 0.10564977366685535,
+  "unit": "fraction",
+  "note": "1 - Phi(gap/se), se = sqrt((s_noise^2 + s_bias^2)/n), 5 raters, noise 8.0, bias 4.0, NO shared bias; the chapter's conclusion uses the shared-bias key (A-1292, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "panel.p_pass_true_gap_5_five_raters_shared_bias": {
+  "value": 0.3445782583896758,
+  "unit": "fraction",
+  "note": "1 - Phi((gap - 3.0)/se), se = sqrt((s_noise^2 + s_bias^2)/n + s_shared^2), 5 raters, noise 8.0, bias 4.0, shared bias sd 3.0 and mean 3.0: what the report leaves out raises every score (A-1292, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ },
+ "decision.break_even_gain": {
+  "value": 0.06,
+  "unit": "fraction",
+  "note": "loss ratio per week 0.02 times a 3-week cycle (A-1293, c)",
+  "tag": "m",
+  "source": "Chapter 65 teaching models (register group ready65, A-1280 ... A-1294, tag c; no standard, plan or project record was opened)",
+  "retrieved": "2026-12-05"
+ }
+}

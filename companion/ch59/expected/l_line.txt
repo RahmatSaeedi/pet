@@ -1,0 +1,39 @@
+EOB activity in the target (Chapter 29 key) .. 127.68 GBq
+target chamber volume (Chapter 29 register) .. 2.2619 cm3
+concentration .................... 56.448 GBq/cm3
+tube volume per metre ............ 0.7854 cm3/m
+plug length ...................... 2.880 m
+activity per metre of plug ....... 44.334 GBq/m
+air-kerma constant F-18 (Chapter 32 key) .. 0.134511 uGy m2/(MBq h)
+
+bare plug, perpendicular distance a from its midpoint
+a m  exact mGy/h  numeric     point  infinite
+---  -----------  -------  --------  --------
+0.3      54.2835  54.2835  190.8310   62.4493
+0.5      29.4977  29.4977   68.6992   37.4696
+1.0      11.4953  11.4953   17.1748   18.7348
+  point-limit over exact at a = 0.3 .. 3.5155
+  point-limit over exact at a = 0.5 .. 2.3290
+  point-limit over exact at a = 1.0 .. 1.4941
+bare rate at 0.5 m if the plug were 3x longer, same per metre .. 34.7209 mGy/h
+
+ID mm  plug m   GBq/m  mGy/h at 0.5 m  point mGy/h
+-----  ------  ------  --------------  -----------
+0.5    11.520   11.08           8.851       68.699
+1.0     2.880   44.33          29.498       68.699
+2.0     0.720  177.34          59.541       68.699
+3.0     0.320  399.01          66.489       68.699
+
+observer opposite the plug end, a = 0.5 m .. 16.6846 mGy/h
+  ratio to the midpoint value .... 0.5656
+observer opposite the plug end, a = 1 m .. 7.3744 mGy/h
+  ratio to the midpoint value .... 0.6415
+point-limit / exact at a = 2 m ... 1.15380
+point-limit / exact at a = 5 m ... 1.02706
+point-limit / exact at a = 10 m .. 1.00687
+point-limit / exact at a = 20 m .. 1.00173
+angle subtended at a = 0.5 m, 2 arctan(ell/2a) .. 2.4732 rad
+
+F-18 half-life (book data) ....... 109.770 min
+transit time of the plug over the line at 1 m/s .. 25.0 s
+decay over that transit .......... 0.00263

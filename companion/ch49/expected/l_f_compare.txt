@@ -1,0 +1,21 @@
+Chapter 49, lesson f2: transfer conductance, wet against dry, same duty
+duty 10 MW, cold water 30 C, hot water 37.21 C, wet tower at L/G = 1
+conductances in kg/s (KaV for wet, UA/c_p for dry); '-' = impossible
+Tdb  Twb  wet KaV  dry k=2  dry k=3  dry k=5  dry k=8
+---  ---  -------  -------  -------  -------  -------
+12     2    107.8      695      581      520      492
+16     6    117.5      987      765      662      618
+20    10    130.8     1771     1120      910      831
+24    14    150.4        -     2104     1458     1271
+28    18    182.1        -        -     3703     2790
+32    22    242.4        -        -        -        -
+
+at the design pair (Tdb 32, Twb 22): effectiveness the dry cooler would need
+  k = 2 .......................... 2.8071 (>= 1 means impossible)
+  k = 3 .......................... 1.8714 (>= 1 means impossible)
+  k = 5 .......................... 1.3839 (>= 1 means impossible)
+  k = 8 .......................... 1.3839 (>= 1 means impossible)
+
+wet fan power (design, 22 C pair) .. 67.54 kW
+dry fan power (k = 3, sizing day) .. 162.09 kW
+ratio dry/wet .................... 2.400

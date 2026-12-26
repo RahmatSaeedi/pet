@@ -1,0 +1,17 @@
+% Chapter 65: mean days to the first vial against the chance p, four plans and the cold rehearsal
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=78mm, xmin=0, xmax=0.42, ymin=0, ymax=9, xtick={0,0.1,0.2,0.3,0.4}, ytick={0,2,4,6,8}, xlabel={احتمال کار نکردن هر واسط، $p$}, ylabel={میانگین روزها تا نخستین ویال}]
+    \addplot[s4, domain=0:0.27, samples=2] {4+18.5*x}; \node[text=cInk, anchor=south east] at (axis cs:0.205,7.75) {نگار};
+    \addplot[s5, domain=0:0.42, samples=2] {1+18.5*x}; \node[text=cInk, anchor=west] at (axis cs:0.375,7.6) {مدیر};
+    \addplot[s2, domain=0:0.42, samples=2] {4.5+3.5*x}; \node[text=cInk, anchor=south west] at (axis cs:0.005,4.6) {آرش};
+    \addplot[s1, domain=0:0.42, samples=2] {3+6.5*x}; \node[text=cInk, anchor=south west] at (axis cs:0.005,3.12) {بهرام};
+    \addplot[cInkB, dashed, line width=0.9pt, domain=0:0.42, samples=2] {2+10.5*x}; \node[text=cInk, anchor=south east] at (axis cs:0.392,6.2) {تمرین سرد};
+    \addplot[only marks, mark=*, mark size=1.9pt, color=cInk] coordinates {(0.125,3.3125) (0.1667,4.0833) (0.2333,5.3167) (0.25,4.625)};
+    \draw[densely dotted, cInkB] (axis cs:0.3,0) -- (axis cs:0.3,6.55); \node[text=cInk, anchor=south west] at (axis cs:0.302,0.05) {معما: $0.3$};
+    \draw[densely dotted, cInkB] (axis cs:0.125,0) -- (axis cs:0.125,3.312); \draw[densely dotted, cInkB] (axis cs:0.1667,0) -- (axis cs:0.1667,4.084); \draw[densely dotted, cInkB] (axis cs:0.2333,0) -- (axis cs:0.2333,5.316);
+    \node[text=cInk, anchor=south east] at (axis cs:0.126,0.05) {$0.125$}; \node[text=cInk, anchor=south] at (axis cs:0.173,0.05) {$0.17$}; \node[text=cInk, anchor=south] at (axis cs:0.240,0.05) {$0.23$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

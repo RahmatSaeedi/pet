@@ -1,0 +1,24 @@
+% Chapter 1: from the label to the patient. 300 MBq at 09:00, injected at
+% 09:30, residual 10 MBq read at 09:36 (10.4 at 09:30).
+% Data: diagrams/data/ch01-label.csv (companion/ch01/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=112mm, height=62mm,
+      xmin=-2, xmax=48, ymin=215, ymax=312,
+      xtick={0,10,20,30}, xticklabels={$09{:}00$,$09{:}10$,$09{:}20$,$09{:}30$},
+      ytick={220,240,260,280,300},
+      xlabel={ساعت}, ylabel={فعالیت (MBq)}]
+    \addplot[s1] table[x=t, y=a, col sep=comma] {data/ch01-label.csv};
+    \draw[draw=c5, line width=1.6pt, -{Stealth[length=2mm]}] (axis cs:30,248.2) -- (axis cs:30,238.2);
+    \fill[c1] (axis cs:0,300) circle (1.2mm);
+    \fill[c1] (axis cs:30,248.2) circle (1.2mm);
+    \fill[c3] (axis cs:30,237.8) circle (1.5mm);
+    \node[note, anchor=west, text=cInk] at (axis cs:1,305) {برچسب: $300$};
+    \node[note, anchor=south, text=cInk, rotate=0] at (axis cs:20,276) {واپاشی در نیم ساعت: $-52$};
+    \node[note, anchor=west, text=cInk] at (axis cs:31.2,252.5) {در سرنگ: $248$};
+    \node[note, anchor=west, text=c5] at (axis cs:31.2,243.6) {مانده در سرنگ: $-10$};
+    \node[note, anchor=west, text=cInk, font=\footnotesize\bfseries] at (axis cs:31.2,234) {به بیمار رسید: $238$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

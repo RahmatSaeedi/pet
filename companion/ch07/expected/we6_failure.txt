@@ -1,0 +1,38 @@
+1. LA-13511 bare systems: exact rc vs one-group diffusion
+case  geometry  rc mfp   rc cm  diff cm  rel err
+----  --------  ------  ------  -------  -------
+PUa       slab   0.605  1.8537   1.7528  -0.0545
+PUb       slab   0.737  2.2568   2.2166  -0.0178
+PUb   cylinder   1.397  4.2800   4.5492  +0.0629
+PUb     sphere   1.985  6.0825   6.6098  +0.0867
+Ua        slab   0.938  2.8729   2.8962  +0.0081
+Ua    cylinder   1.725  5.2849   5.5897  +0.0577
+Ua      sphere   2.425  7.4290   7.9690  +0.0727
+
+case  geometry  phi(rc) exact  phi(rc) diffusion
+----  --------  -------------  -----------------
+PUb       slab         0.4903             0.6917
+PUb     sphere         0.1922             0.3784
+Ua        slab         0.4462             0.6297
+Ua      sphere         0.1718             0.3241
+
+2. Cd plate 0.1 cm in water (per cm2, half cell), uniform S
+water Sigma_t (1/3D), Sigma_a .... 2.0833, 0.0197 1/cm
+Cd Sigma_t, Sigma_a .............. 113.82, 113.56 1/cm
+Cd half-plate in mfp ............. 5.69
+Cd D = 1/(3 Sigma_t) ............. 0.0029 cm
+plate absorption / source, S_N ... 0.24084
+diffusion, Cd as a medium ........ 0.24605
+diffusion, black boundary ........ 0.24127
+error, Cd as a medium ............ +0.0216
+error, black boundary ............ +0.0018
+
+Water flux beside the sheet, diffusion (black) over S_N
+mm from sheet   error
+-------------  ------
+0.0            +0.197
+0.5            +0.076
+1.0            +0.037
+2.0            +0.005
+5.0            -0.012
+10.0           -0.009

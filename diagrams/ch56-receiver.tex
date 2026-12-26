@@ -1,0 +1,14 @@
+% Chapter 56: ring pressure after the compressor stops.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=60, ymin=4, ymax=7.2, ytick={4,4.5,5,5.5,6,6.5,7}, xlabel={زمان پس از ایستادن کمپرسور (دقیقه)}, ylabel={فشار نسبی (بار)}]
+    \draw[sLimit] (axis cs:0,4.5) -- (axis cs:60,4.5);
+    \draw[s2] (axis cs:0,7) -- (axis cs:27,4.5);
+    \draw[s1] (axis cs:0,7) -- (axis cs:49,4.5);
+    \node[note, text=cInk, anchor=west] at (axis cs:26,5.8) {مصرف ضروری، $71$ لیتر در دقیقه};
+    \node[note, text=cInk, anchor=east] at (axis cs:19,5.05) {\shortstack{همه مصرف\\$128$ لیتر در دقیقه}};
+    \node[note, text=cInk, anchor=north east] at (axis cs:59,4.45) {دریچه‌ها بسته می‌شوند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

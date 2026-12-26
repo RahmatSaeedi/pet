@@ -1,0 +1,20 @@
+Waiting before entry: residual activity in the cell (A-1135)
+residual activity ................ 2.00 GBq
+distance ......................... 0.60 m
+entry comparator ................. 5.0 uGy/h
+stay ............................. 2.0 h
+nuclide  T1/2 h  K0 uGy/h  wait h  wait d  stay uGy
+-------  ------  --------  ------  ------  --------
+F-18        1.8     747.3    13.2    0.55      7.01
+Cu-64      12.7     140.2    61.1    2.55      9.47
+Lu-177    159.5      22.7   347.8   14.49      9.96
+I-131     192.6     283.8  1122.2   46.76      9.96
+
+F-18 wait in half-lives .......... 7.22
+Cu-64 wait in half-lives ......... 4.81
+Lu-177 wait in half-lives ........ 2.18
+I-131 wait in half-lives ......... 5.83
+stay dose against comparator x stay (F-18) .. 0.7011
+stay dose against comparator x stay (I-131) .. 0.99641
+I-131 wait after cleaning, stainless .. 0.0 d
+I-131 wait after cleaning, bare concrete .. 41.1 d

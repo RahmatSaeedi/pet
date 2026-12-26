@@ -1,0 +1,39 @@
+area source: nu = 0.45/a, b = 1.0, Mmax = 6.5, disk radius 60.0 km, z = 0.3 g
+the 3 x 3 hand grid: magnitude bins (centre, probability), distance bins
+M centre   P(bin)
+--------  -------
+4.833     0.79248
+5.500     0.17073
+6.167     0.03678
+r centre [km]   P(bin)
+-------------  -------
+10.0           0.11111
+30.0           0.33333
+50.0           0.55556
+median ln-PGA and P[PGA > z | m, r] at the nine centres
+M         r  median g  (ln z-mu)/sig  P exceed  term [1/a]
+-----  ----  --------  -------------  --------  ----------
+4.833  10.0    0.0521         +2.917   0.00177   7.008e-05
+4.833  30.0    0.0175         +4.736   0.00000   1.297e-07
+4.833  50.0    0.0092         +5.804   0.00000   6.421e-10
+5.500  10.0    0.0982         +1.861   0.03136   2.677e-04
+5.500  30.0    0.0330         +3.680   0.00012   2.984e-06
+5.500  50.0    0.0174         +4.748   0.00000   4.379e-08
+6.167  10.0    0.1850         +0.806   0.21023   3.867e-04
+6.167  30.0    0.0621         +2.625   0.00434   2.393e-05
+6.167  50.0    0.0327         +3.693   0.00011   1.020e-06
+sum of the nine terms = 7.5256e-04 per year
+
+refine: n x n midpoint bins; the rule is second order, so each halving
+  divides the error by about 4
+n   lambda [1/a]       step  step ratio  est. error  true error
+--  ------------  ---------  ----------  ----------  ----------
+3    7.52557e-04       +nan         nan        +nan   +1.83e-04
+6    6.76988e-04  -7.56e-05         nan        +nan   +1.08e-04
+12   5.91324e-04  -8.57e-05        0.88        +nan   +2.22e-05
+24   5.74183e-04  -1.71e-05        5.00   +4.29e-06   +5.08e-06
+48   5.70350e-04  -3.83e-06        4.47   +1.10e-06   +1.25e-06
+Gauss reference (64 x 64 nodes) = 5.69101e-04; est. error = -d_k/(q-1), q =
+  d_(k-1)/d_k, valid once q is near 4
+return period of z = 0.3 g from this source alone: 1757 a; with exceedance P
+  over 60 a: 0.0336

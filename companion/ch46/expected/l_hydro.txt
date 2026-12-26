@@ -1,0 +1,29 @@
+Lesson c2: hydrostatic load, water depth 7.0 m, wall 1.50 m
+
+depth z (m)   p (kPa)
+     0.0       0.000
+     1.0       9.807
+     2.0      19.613
+     3.0      29.420
+     4.0      39.227
+     5.0      49.033
+     6.0      58.840
+     7.0      68.647
+
+force per metre of wall F (kN/m) .. 240.263
+line of action above base (m) .... 2.3333
+base moment M (kN m/m) ........... 560.613
+uncracked stress 6M/t^2 (MPa) .... 1.4950
+ratio to tensile strength f_ct ... 0.5980
+t where 6M/t^2 = f_ct (m) ........ 1.1599
+end-wall total force, width b (MN) .. 0.9611
+
+scaling: stress for depth h2 at the same wall (x 8 per doubling)
+  h =   3.5 m: stress   0.1869 MPa
+  h =   7.0 m: stress   1.4950 MPa
+  h =  14.0 m: stress  11.9598 MPa
+
+cracked section: steel force T = M / z, z = 0.9 d, d = t - 0.1 m
+  steel stress   100 MPa: As =   44.49 cm2 per m of wall
+  steel stress   150 MPa: As =   29.66 cm2 per m of wall
+  steel stress   200 MPa: As =   22.25 cm2 per m of wall

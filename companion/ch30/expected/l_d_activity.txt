@@ -1,0 +1,31 @@
+Decay during the count: F = lam T / (1 - exp(-lam T))
+nuclide  T1/2 min   T s    lam T  F exact  F series
+-------  --------  ----  -------  -------  --------
+F-18       109.77  1800  0.18944  1.09771   1.09771
+F-18       109.77   600  0.06315  1.03190   1.03190
+Ga-68       67.71  1800  0.30711  1.16140   1.16141
+Tc-99m     360.43  1800  0.05769  1.02912   1.02912
+Lu-177    9567.79  1800  0.00217  1.00109   1.00109
+Mo-99     3955.44  1800  0.00526  1.00263   1.00263
+
+F-18: decay to the reference time, delay 45 min
+exp(lam dt), dt = 2700 s ......... 1.3286
+
+Synthetic record, Lu-177 vial 5.0e5 Bq, Lu-177m/Lu-177 = 8.1e-4
+true A(Lu-177m) = ratio x A ...... 405.0 Bq
+N net 378.50 keV ................. 1932
+u(N) 378.50 ...................... 45.2
+N net 208.37 keV ................. 1418036
+u(N) 208.37 ...................... 1190.9
+
+A(Lu-177m) from 378.5 keV ........ 410.3 Bq
+share of 208 keV rate from isomer .. 0.433 %
+A(Lu-177) uncorrected ............ 504576 Bq
+A(Lu-177) corrected .............. 502390 Bq
+true A(Lu-177) ................... 500000 Bq
+uncorrected bias vs true ......... 0.915 %
+corrected deviation vs true ...... 0.478 %
+u from counting, 208 keV ......... 0.084 %
+u of the isomer term ............. 0.0102 %
+u of eps(208) from the fit ....... 0.669 %
+eps_fit / eps_true at 208 ........ 0.9967

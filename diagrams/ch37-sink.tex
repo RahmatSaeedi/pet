@@ -1,0 +1,13 @@
+% Chapter 37: when the reactor is shut down decides when the pool reaches 100 C
+% (core after one cycle). Values: expected/l_sink.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=11mm, height=62mm, width=110mm, ymin=0, ymax=140,
+      xtick={1,2,3,4}, xmin=0.4, xmax=4.6, xticklabels={{همان لحظه},{$10$ دقیقه},{$30$ دقیقه},{$60$ دقیقه}},
+      xticklabel style={text=cInk}, xlabel={خاموشی، چه مدت پس از رفتن چاه گرما}, ylabel={زمان تا $100$ درجه (روز)},
+      nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}]
+    \addplot[draw=c1, fill=c1!55] coordinates {(1,121) (2,79) (3,33) (4,7)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+d-trace: requirement, document, test (A-1245)
+requirements with a document ..... 5 of 6
+documents with a test ............ 3 of 4
+requirements with a path to a test .. 4 of 6
+requirements really examined ..... 3 of 6
+
+a larger list drawn at random: 30 requirements, 24 documents, 20 tests
+with a document, with a path to a test .. 0.800, 0.733
+
+a link breaks with 0.02 per change
+changes  one link  two links
+-------  --------  ---------
+0           1.000      1.000
+10          0.817      0.668
+20          0.668      0.446
+50          0.364      0.133
+changes until half of the two-link chains are broken .. 17.2

@@ -1,0 +1,34 @@
+# Chapter 25 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group ch25 (tag c): teaching values of Chapter 25 (activation
+# with burn-out, indirect routes, impurities, optimisation), ledger ids
+# A-480 ... A-489. Nothing here is a target design, a setting, a limit or a
+# procedure: every value is an illustrative planning number that makes a
+# calculation possible. Absolute fluxes are NOT stored here: they are read
+# from companion/ch10/expected/trap_flux_handover.json.
+
+ch25:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۲۵ (معادله فعال‌سازی و بهینه‌سازی تابش)"
+  lu_direct:
+    {value: {theta176: 0.60, element_mass_mg: 10.0, t_irr_d: 7.0, position: "trap"}, unit: "-, mg of element Lu, d", tag: c, name_fa: "هدف آموزشی مسیر مستقیم لوتسیم ۱۷۷: کسر اتمی لوتسیم ۱۷۶ پس از غنی‌سازی (پارامتر داده‌شده)، جرم عنصر لوتسیم، مدت تابش و جایگاه", ledger: A-480, note: "enrichment is a given parameter (scope: no enrichment methods); 0.60 is not a market value (U-246); the natural fraction is data.abundance('Lu-176')"}
+  yb_indirect:
+    {value: {theta176: 0.97, theta174: 0.002, element_mass_mg: 1000.0, t_irr_d: 7.0, position: "trap"}, unit: "-, mg of element Yb, d", tag: c, name_fa: "هدف آموزشی مسیر غیرمستقیم: کسر اتمی ایتربیم ۱۷۶ و ایتربیم ۱۷۴ پس از غنی‌سازی (پارامتر داده‌شده)، جرم عنصر، مدت تابش و جایگاه", ledger: A-481, note: "0.97 and 0.002 are illustrative (U-246); the natural fractions are data.abundance"}
+  delivery:
+    {value: {cool_h: 24.0, turnaround_d: 1.0, ship_h: 36.0}, unit: h, tag: c, name_fa: "زمان‌های آموزشی پس از تابش (فاصله تا برداشت)، فاصله دو تابش پیاپی در یک جایگاه (بارگذاری و تخلیه) و زمان تا تحویل", ledger: A-482, note: "generic planning times; they are not a procedure of the reactor or of any transport chain"}
+  te_target:
+    {value: {teo2_mass_g: 1.0, t_irr_d: 5.0, position: "trap"}, unit: "g, d", tag: c, name_fa: "هدف آموزشی ید ۱۳۱: جرم اکسید تلوریم طبیعی، مدت تابش و جایگاه", ledger: A-483, note: "natural tellurium (Te-130 fraction from data.abundance); TeO2 molar mass from the atomic weights"}
+  cu_targets:
+    {value: {cu_mass_mg: 100.0, zn_mass_mg: 1000.0, t_irr_d: 2.0, ni64_enrichment: 0.95, ni_window: "12 to 9 MeV (Chapter 3 A-041)"}, unit: "mg, d", tag: c, name_fa: "هدف‌های آموزشی مس ۶۴: مس طبیعی و فلز روی طبیعی در رآکتور و غنای نیکل ۶۴ در مسیر سیکلوترون (فصل ۳)", ledger: A-484, note: "reactor masses illustrative; cyclotron numbers are quoted from Chapter 3 and owned by Chapters 28 and 29"}
+  fast_share:
+    {value: 1.0, unit: "", tag: c, name_fa: "سهم شار گروه سریع ANL که در واکنش (n,p) در Zn-64 به کار می‌رود، با طیف شکافت", ledger: A-485, note: "1.0 is an UPPER BOUND: the ANL fast group (> 5.531 keV) also holds neutrons below the threshold; the trap has no published fast flux (U-245), so the core average is used"}
+  trace_ppm:
+    {value: {Co: 10.0, Zn: 50.0, Mn: 10.0, Au: 0.1, Al: 500.0}, unit: "ppm by mass of the target element", tag: c, name_fa: "ناخالصی‌های عنصری کمیاب آموزشی در هدف (کسر جرمی)", ledger: A-486, note: "illustrative levels; they are not the specification of any supplier or a pharmacopoeia limit"}
+  schedule:
+    {value: {week_d: 7.0, slots_trap: 3, slots_core: 6, demand_lu_GBq: 3000.0, demand_i131_GBq: 400.0, demand_cu_GBq: 600.0, demand_mo_GBq: 100.0, unit_lu_mg: 10.0, unit_te_g: 20.0, unit_cu_mg: 500.0, unit_mo_g: 20.0, deliv_lu_h: 60.0, deliv_i_h: 60.0, deliv_cu_h: 6.0, deliv_mo_h: 24.0}, unit: "d, count, GBq at delivery, mg or g of target per unit, h", tag: c, name_fa: "مسئله آموزشی برنامه‌ریزی هفتگی: طول هفته، جایگاه‌های هدف در تله شار و در قلب، تقاضای هفتگی چهار فراورده در لحظه تحویل، جرم هر هدف و زمان تا تحویل", ledger: A-487, note: "illustrative demand; the number of positions is NOT a statement about what the reactor offers (Chapter 26)"}
+  uncertainty:
+    {value: {phi_rel: 0.10, sigma_rel: 0.035, g_rel: 0.03, sigma_lu177_factor: 2.0, f_rel: 0.13, seed: 25, samples: 20000}, unit: "relative 1 sd, factor", tag: c, name_fa: "عدم قطعیت‌های آموزشی ورودی‌ها در درس حساسیت: شار حرارتی، سطح مقطع هدف، ضریب وستکات، ضریب عامل سطح مقطع لوتسیم ۱۷۷، نسبت f، بذر و شمار نمونه", ledger: A-488, note: "phi 10 % = the model residual against ANL (Chapter 10); sigma 3.5 % = Atlas versus ENDF/B-VII.1 for Lu-176 (Chapter 6); factor 2 = the unsettled burn-out cross section (U-240); f 13 % = 3/23, the spread of the Chapter 17 Monte Carlo trap mean f = 23 +- 3 (A-100)"}
+  enrichment_cases:
+    {value: {lu176: [0.02586, 0.60, 0.99], yb176: [0.12887, 0.97, 0.995]}, unit: "atom fraction", tag: c, name_fa: "سطح‌های غنای آموزشی برای حساب‌های وابسته (طبیعی، میانی، بالا)", ledger: A-489, note: "arithmetic only; availability and price of such material are open (U-246)"}
+  mo_target:
+    {value: {mass_g: 5.0, t_irr_d: 7.0, position: "trap"}, unit: "g of element Mo, d", tag: c, name_fa: "هدف آموزشی مولیبدن ۹۹ از مولیبدن طبیعی: جرم عنصر، مدت تابش و جایگاه", ledger: A-490, note: "natural molybdenum; the Mo-98 fraction is data.abundance; the mass is the basis of the Mo-99 hand-over keys (it was typed in handover.py before)"}
+  trap_centre_f:
+    {value: 35.0, unit: "", tag: c, name_fa: "نسبت شار حرارتی به اپی‌ترمال f در مرکز تله شار پر از آب (بی هدف)", ledger: A-491, note: "the value 'about 35 at the trap centre' of register A-100 (spectra06.f_ratio note), from the book's continuous-energy Monte Carlo of the whole core (Chapter 17, sec-ch17-i-flux); kept as a rounded number because A-100 states it only in its note; a target lowers it"}

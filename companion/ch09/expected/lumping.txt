@@ -1,0 +1,17 @@
+scale  meat mm       C  I_eff b       f       p   k_inf
+-----  -------  ------  -------  ------  ------  ------
+0.25     0.128  0.8416    59.14  0.9073  0.9236  1.7159
+0.50     0.255  0.7183    56.37  0.9061  0.9270  1.7201
+1.00     0.510  0.5343    51.62  0.9036  0.9330  1.7264
+2.00     1.020  0.3093    44.49  0.8983  0.9419  1.7328
+4.00     2.040  0.1133    35.62  0.8862  0.9532  1.7298
+8.00     4.080  0.0178    26.87  0.8551  0.9645  1.6890
+
+scale of maximum k_inf ........... 2.61
+meat thickness at the maximum .... 1.33 mm
+maximum k_inf .................... 1.7337
+
+ln k, homogeneous -> plates, four factors .. +0.0089
+ln k, homogeneous -> plates, Monte Carlo .. +0.0085
+  one standard error ............. 0.0003
+k_inf of the homogeneous cell, Monte Carlo .. 1.6434

@@ -1,0 +1,29 @@
+% Chapter 16, WE 16-6: k of the LEU benchmark core from the seven laboratories
+% of IAEA-TECDOC-233 (Table 2-16) for the fresh, BOL and EOL states, with the
+% mean of each state as a line. Data: diagrams/data/ch16-codes.csv and
+% ch16-codes-mean.csv (p_trust.py, out_codes).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=120mm, height=58mm, xmin=0.5, xmax=7.5, ymin=0.99, ymax=1.20,
+      table/col sep=comma, xtick={1,...,7},
+      xticklabels from table={data/ch16-codes.csv}{lab},
+      x tick label style={rotate=30, anchor=north east, font=\scriptsize},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      ylabel={ضریب تکثیر $k$}, legend style={at={(0.5,-0.30)}}]
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c1]
+      table[x expr=\coordindex+1, y=fresh] {data/ch16-codes.csv};
+    \addplot[only marks, mark=square*, mark size=1.7pt, color=c2]
+      table[x expr=\coordindex+1, y=bol] {data/ch16-codes.csv};
+    \addplot[only marks, mark=triangle*, mark size=2.1pt, color=c3]
+      table[x expr=\coordindex+1, y=eol] {data/ch16-codes.csv};
+    \addplot[color=c1, line width=0.6pt, dashed, forget plot] table[x=x, y=fresh] {data/ch16-codes-mean.csv};
+    \addplot[color=c2, line width=0.6pt, dashed, forget plot] table[x=x, y=bol] {data/ch16-codes-mean.csv};
+    \addplot[color=c3, line width=0.6pt, dashed, forget plot] table[x=x, y=eol] {data/ch16-codes-mean.csv};
+    \legend{{قلب تازه}, {آغاز چرخه}, {پایان چرخه}}
+    \node[note, anchor=west] at (axis cs:7.55,1.1756) {میانگین};
+    \node[note, anchor=west] at (axis cs:7.55,1.0328) {میانگین};
+    \node[note, anchor=west] at (axis cs:7.55,1.0137) {میانگین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

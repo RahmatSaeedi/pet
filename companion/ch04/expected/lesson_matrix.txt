@@ -1,0 +1,11 @@
+Matrix of the Mo-99/Tc-99m pair (1/h):
+  [-0.010514   0.000000 ]
+  [ 0.009215  -0.115386 ]
+eigenvalue 1, eigenvector ........ -0.010514, (1, 0.087867)
+eigenvalue 2, eigenvector ........ -0.115386, (0, 1)
+numpy eigenvalues ................ -0.115386+0.000000j, -0.010514+0.000000j
+N2(24 h): expm, analytic ......... 0.0627605253, 0.0627605253
+
+Augmented matrix, R = 1 atom/h into Yb-177, 24 h:
+N(Yb-177), R/l1 (1 - e^-l1 t) .... 2.756533, 2.756533
+N(Lu-177): expm, source formula .. 20.277021, 20.277021

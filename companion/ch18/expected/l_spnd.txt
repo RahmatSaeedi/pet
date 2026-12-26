@@ -1,0 +1,41 @@
+Rhodium emitter of the teaching SPND
+Rh atoms per cm3 ................. 7.2625e+22
+emitter volume ................... 0.01963 cm3
+sigma_0 Rh-103 (Atlas) ........... 143.5 b
+Sigma = N sigma_0 ................ 10.422 1/cm
+optical diameter Sigma d ......... 0.521
+captures per unit flux N V sigma .. 0.2046 1/s per nv
+delayed sensitivity s_D .......... 1.6393e-20 A per nv
+current at phi = 1e14 ............ 1.6393e-06 A
+
+Emitter burnup at 1e14 nv (sensitivity falls with N)
+days     N/N0     lost
+----  -------  -------
+1     0.99876  0.00124
+7     0.99136  0.00864
+30    0.96349  0.03651
+90    0.89441  0.10559
+365   0.63601  0.36399
+loss per day (first day) ......... 0.00124
+
+Step response i(t)/i_inf after a flux step 0 -> 1 at t = 0
+lambda_1 Rh-104 .................. 0.01639 1/s
+lambda_2 Rh-104m ................. 0.002662 1/s
+isomer feed b_m (teaching) ....... 0.080
+IT branch of Rh-104m ............. 0.9987
+prompt share p_p (teaching) ...... 0.070
+t s     with Rh-104m  Rh-104 only
+------  ------------  -----------
+1.0           0.0839       0.0851
+10.0          0.1995       0.2106
+42.3          0.5001       0.5350
+60.0          0.6096       0.6521
+120.0         0.8178       0.8698
+300.0         0.9539       0.9932
+600.0         0.9820       1.0000
+1200.0        0.9964       1.0000
+fraction  t with iso s  t no iso s
+--------  ------------  ----------
+0.6321            64.3        56.6
+0.9000           178.9       136.1
+0.9900           820.1       276.6

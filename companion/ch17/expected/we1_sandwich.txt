@@ -1,0 +1,37 @@
+toy covariance (relative), units 1e-4:
+         nuSf2      Sa2      S12
+-----  -------  -------  -------
+nuSf2  +1.0000  +1.0000  +0.0000
+Sa2    +1.0000  +4.0000  -0.9000
+S12    +0.0000  -0.9000  +2.2500
+sensitivities S .................. +0.90  -0.85  +0.25
+the nine terms S_i C_ij S_j (1e-4):
+         nuSf2      Sa2      S12
+-----  -------  -------  -------
+nuSf2  +0.8100  -0.7650  +0.0000
+Sa2    -0.7650  +2.8900  +0.1912
+S12    +0.0000  +0.1912  +0.1406
+diagonal sum (1e-4) .............. 3.8406
+off-diagonal sum (1e-4) .......... -1.1475
+variance (1e-4) .................. 2.6931
+u(R) with correlations (%) ....... 1.6411
+u(R) correlations ignored (%) .... 1.9598
+
+eigenvalues of C (1e-4) and the projections q_k . S:
+k  kappa_k  q_k . S  kappa (q.S)^2
+-  -------  -------  -------------
+1   4.6184  -0.6302         1.8340
+2   1.9830  +0.2481         0.1221
+3   0.6486  +1.0660         0.7370
+sum of the last column (1e-4) .... 2.6931
+all eigenvalues > 0 .............. True
+
+one correlation at a time set to zero:
+case              u(R) %
+----------------  ------
+r(nuSf2,Sa2) = 0  2.0550
+r(Sa2,S12) = 0    1.5201
+r(nuSf2,S12) = 0  1.6411
+
+sampling check, 4000 samples: sd (%) .. 1.6465
+se of that sd (%) ................ 0.0184

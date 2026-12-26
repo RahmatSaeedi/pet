@@ -1,0 +1,108 @@
+# Chapter 6 additions to the Homayoun register (Appendix D).
+# Tag b: material properties from open reference tables (research/ch06-notes.md).
+# Tag c: «مقدار فرضی آموزشی», ledger ids A-100 ... A-119.
+# The IAEA benchmark publishes no point spectra at irradiation positions:
+# every spectrum parameter at an HRR position below is illustrative (tag c).
+
+materials06:
+  title_fa: "خواص مواد برای چگالی عددی (فصل ۶)"
+  water_density_20C:
+    {value: 0.998239, unit: "g/cm3", tag: b, name_fa: "چگالی آب سبک در ۲۰ درجه و ۱٫۷ بار", source: "NIST Chemistry WebBook, fluid properties of water (IAPWS-95), isobar 1.7 bar, accessed 2026-11-19"}
+  water_density_38C:
+    {value: 0.992996, unit: "g/cm3", tag: b, name_fa: "چگالی آب سبک در ۳۸ درجه و ۱٫۷ بار (دمای ورودی HRR)", source: "NIST Chemistry WebBook (IAPWS-95), accessed 2026-11-19"}
+  water_density_50C:
+    {value: 0.988065, unit: "g/cm3", tag: b, name_fa: "چگالی آب سبک در ۵۰ درجه و ۱٫۷ بار", source: "NIST Chemistry WebBook (IAPWS-95), accessed 2026-11-19"}
+  water_density_60C:
+    {value: 0.983226, unit: "g/cm3", tag: b, name_fa: "چگالی آب سبک در ۶۰ درجه و ۱٫۷ بار", source: "NIST Chemistry WebBook (IAPWS-95), accessed 2026-11-19"}
+  d2o_density_20C:
+    {value: 1.10537, unit: "g/cm3", tag: b, name_fa: "چگالی آب سنگین خالص در ۲۰ درجه و ۱٫۷ بار", source: "NIST Chemistry WebBook, fluid properties of heavy water, isobar 1.7 bar, accessed 2026-11-19"}
+  density_Be:
+    {value: 1.848, unit: "g/cm3", tag: b, name_fa: "چگالی بریلیم فلزی", source: "NIST XrayMassCoef Table 1 (Hubbell and Seltzer, NISTIR 5632), accessed 2026-11-19"}
+  density_Al:
+    {value: 2.699, unit: "g/cm3", tag: b, name_fa: "چگالی آلومینیم", source: "NIST XrayMassCoef Table 1"}
+  density_Co:
+    {value: 8.900, unit: "g/cm3", tag: b, name_fa: "چگالی کبالت", source: "NIST XrayMassCoef Table 1"}
+  density_Zr:
+    {value: 6.506, unit: "g/cm3", tag: b, name_fa: "چگالی زیرکونیم", source: "NIST XrayMassCoef Table 1"}
+  density_Cd:
+    {value: 8.650, unit: "g/cm3", tag: b, name_fa: "چگالی کادمیم", source: "NIST XrayMassCoef Table 1"}
+  density_In:
+    {value: 7.310, unit: "g/cm3", tag: b, name_fa: "چگالی ایندیم", source: "NIST XrayMassCoef Table 1"}
+  density_Lu:
+    {value: 9.840, unit: "g/cm3", tag: b, name_fa: "چگالی لوتسیم", source: "NIST XrayMassCoef Table 1"}
+  density_Au:
+    {value: 19.32, unit: "g/cm3", tag: b, name_fa: "چگالی طلا", source: "NIST XrayMassCoef Table 1"}
+
+spectra06:
+  title_fa: "طیف‌های آموزشی جایگاه‌های تابش HRR (فصل ۶)"
+  positions:
+    {value: ["flux trap", "in-core", "graphite reflector", "pneumatic"], unit: "", tag: c, name_fa: "چهار جایگاه آموزشی", ledger: A-100}
+  phi_th:
+    {value: [1.6e+14, 3.1e+13, 6.0e+13, 1.0e+13], unit: "n/(cm2 s)", tag: c, name_fa: "شار حرارتی قراردادی (۲۲۰۰ متر بر ثانیه) در چهار جایگاه", ledger: A-100, note: "revised 2026-11-20 (review 1): trap and in-core rounded from the ANL benchmark group fluxes (hrr_anl.flux_leu_bol) split into Maxwellian + joined 1/E tail below 0.625 eV and converted to n_th v0 in lesson sec-ch06-f-composite (trap 1.589e14 with f = 23, revised 2026-12-11 from 1.629e14 with f = 40; core 3.142e13); graphite reflector and pneumatic illustrative; the benchmark publishes no point spectra at these positions"}
+  f_ratio:
+    {value: [23, 5.4, 60, 150], unit: "", tag: c, name_fa: "نسبت شار حرارتی به اپی‌ترمال f در چهار جایگاه", ledger: A-100, note: "revised 2026-12-11 (coordinator decision on the Chapter 18 physicist review, section 'One value of f in the flux trap'): the row tag is c because the row mixes provenances; per value: trap 23 +/- 3 (one standard deviation) is COMPUTED (m), the volume mean over the water-filled trap from the book's own continuous-energy Monte Carlo of the whole core (Chapter 17 program, sec-ch17-i-flux), with phi_th defined as in Chapter 6 (1/E tail above 0.126 eV removed; 23.0); about 35 at the trap centre, about 13 at the corner beside the fuel, 16 to 17 when aluminium fills 30 per cent of the trap; the benchmark publishes no spectrum at the irradiation positions and none was measured (U-051); replaces the earlier teaching value 40, which was close to the centre value and was wrongly paired with the trap mean flux; in-core 5.4 rounded from the benchmark core average (5.41 with the 1/E tail of the thermal group removed; 6.83 if the whole group is taken as Maxwellian), lesson sec-ch06-f-composite; graphite reflector 60 and pneumatic 150 are illustrative teaching values (c) with no calculation behind them"}
+  anl_bounds_eV:
+    {value: [0.625, 5531.0], unit: eV, tag: b, name_fa: "مرزهای گروه میانی ANL (۰٫۶۲۵ الکترون‌ولت تا ۵٫۵۳۱ کیلوالکترون‌ولت) در شارهای گروهی محک", source: "IAEA-TECDOC-233 App. F-1 Tables 9 and 11 (group structure of hrr_anl.flux_leu_bol)"}
+  alpha:
+    {value: [0.03, 0.06, 0.0, -0.02], unit: "", tag: c, name_fa: "پارامتر شکل اپی‌ترمال alpha در چهار جایگاه", ledger: A-100}
+  T_moderator_C:
+    {value: [20, 38, 50, 60], unit: "C", tag: c, name_fa: "دماهای کندکننده برای میانگین ماکسولی (۳۸ = دمای ورودی محک)", ledger: A-101}
+  joining_kT:
+    {value: 5, unit: "kT", tag: c, name_fa: "انرژی اتصال ماکسولی به 1/E بر حسب kT در طیف مرکب آموزشی", ledger: A-102}
+  fission_join_eV:
+    {value: 1.0e+6, unit: eV, tag: c, name_fa: "انرژی اتصال 1/E به طیف شکافت در طیف مرکب آموزشی (پیوسته در شار بر واحد لتارژی)", ledger: A-102}
+
+cdratio06:
+  title_fa: "پوشش کادمیم، پایش‌گرها و اندازه‌گیری آموزشی (فصل ۶)"
+  cd_thickness_mm:
+    {value: 1.0, unit: mm, tag: c, name_fa: "ضخامت پوشش کادمیم", ledger: A-103}
+  cd_thickness_scan_mm:
+    {value: [0.5, 1.0, 2.0], unit: mm, tag: c, name_fa: "ضخامت‌های کادمیم در مطالعه عبور", ledger: A-103}
+  cd_incidence:
+    {value: "normal beam exp(-tau) and isotropic incidence 2 E3(tau)", unit: "", tag: c, name_fa: "دو حالت تابش روی پوشش کادمیم در مطالعه عبور", ledger: A-103}
+  monitors:
+    {value: ["Au-197", "Co-59", "In-115", "Zr-94", "Zr-96", "Lu-176"], unit: "", tag: c, name_fa: "پایش‌گرهای شار در مقایسه", ledger: A-104}
+  meas_position:
+    {value: "in-core", unit: "", tag: c, name_fa: "جایگاه اندازه‌گیری آموزشی", ledger: A-105}
+  meas_rcd_au:
+    {value: 1.349, unit: "", tag: c, name_fa: "نسبت کادمیم اندازه‌گیری‌شده ساختگی طلا", ledger: A-105, note: "synthetic record for the measurement example (revised 2026-11-20, review 1, with the in-core f = 5.4)"}
+  meas_rcd_co:
+    {value: 3.68, unit: "", tag: c, name_fa: "نسبت کادمیم اندازه‌گیری‌شده ساختگی کبالت", ledger: A-105}
+  meas_rel_unc:
+    {value: 0.02, unit: "", tag: c, name_fa: "عدم قطعیت نسبی هر شمارش (یک انحراف معیار)", ledger: A-105}
+  meas_rate_bare_au:
+    {value: 1.20e-8, unit: "1/s per atom", tag: c, name_fa: "آهنگ واکنش ساختگی هر اتم طلای بی‌پوشش", ledger: A-105}
+  data_unc_rel:
+    {value: 0.03, unit: "", tag: c, name_fa: "عدم قطعیت نسبی فرضی I0 در تحلیل عدم قطعیت", ledger: A-105, note: "used only when the data file prints no uncertainty"}
+  mc_samples:
+    {value: 20000, unit: "", tag: c, name_fa: "تعداد نمونه مونت‌کارلو در تحلیل عدم قطعیت", ledger: A-106}
+
+slowing06:
+  title_fa: "تنظیمات شبیه‌سازی کندشدن و هدف‌ها (فصل ۶)"
+  mc_histories:
+    {value: 20000, unit: "", tag: c, name_fa: "تعداد تاریخچه در شبیه‌سازی کندشدن", ledger: A-106}
+  mc_seed:
+    {value: 20261119, unit: "", tag: c, name_fa: "دانه مولد عدد تصادفی", ledger: A-106}
+  E_source_eV:
+    {value: 2.0e+6, unit: eV, tag: c, name_fa: "انرژی چشمه برای شمارش برخوردها (میانگین طیف شکافت گرد شده)", ledger: A-107}
+  E_thermal_eV:
+    {value: 0.025, unit: eV, tag: c, name_fa: "انرژی پایان کندشدن در شمارش برخوردها", ledger: A-107, note: "Lamarsh-style convention 2 MeV to 0.025 eV"}
+  meat_model:
+    {value: "UAlx-Al meat = U + Al only (72 wt% U); U = 20 wt% U-235 + 80 wt% U-238; no U-234/236, no voids or impurities", unit: "", tag: c, name_fa: "مدل ترکیب مغز سوخت در مثال سطح مقطع", ledger: A-108}
+  targets_we3:
+    {value: ["Lu-176", "Mo-98", "Co-59", "Te-130"], unit: "", tag: c, name_fa: "هسته‌های هدف مثال آهنگ واکنش", ledger: A-109}
+  temperatures_K:
+    {value: [293.6, 600, 900, 1200], unit: K, tag: c, name_fa: "دماهای مطالعه پهن‌شدگی دوپلر", ledger: A-110}
+
+teach06:
+  title_fa: "تنظیمات آموزشی درس‌های فصل ۶"
+  inelastic_level_MeV:
+    {value: 1.0, unit: MeV, tag: c, name_fa: "انرژی یک تراز برانگیخته فرضی برای نمایش آستانه پراکندگی ناکشسان", ledger: A-111, note: "illustrative; real first levels come from ENSDF"}
+  lesson_mc_samples:
+    {value: 200000, unit: "", tag: c, name_fa: "تعداد نمونه مونت‌کارلو در وارسی‌های درس‌ها", ledger: A-112}
+  lesson_mc_seed:
+    {value: 20261120, unit: "", tag: c, name_fa: "دانه مولد عدد تصادفی وارسی‌های درس‌ها", ledger: A-112}
+  water_layer_mm:
+    {value: [1.0, 2.23, 10.0], unit: mm, tag: c, name_fa: "ضخامت‌های لایه آب در محاسبه احتمال برخورد (۲٫۲۳ میلی‌متر = پهنای کانال آب سوخت)", ledger: A-112}
+  energies_eV:
+    {value: [1.0e-3, 0.0253, 1.0, 1.0e+3, 2.0e+6, 1.0e+7], unit: eV, tag: c, name_fa: "انرژی‌های نمونه در جدول سرعت و طول موج نوترون", ledger: A-112}

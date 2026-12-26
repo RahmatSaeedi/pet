@@ -1,0 +1,35 @@
+power ............................ 10.0 MW
+fissions per joule (benchmark) ... 3.100e+10
+fission rate F ................... 3.1000e+17 1/s
+nu-bar (U-235 thermal, Ch 6) ..... 2.4298
+neutrons born per second ......... 7.5324e+17 1/s
+per MW ........................... 7.5324e+16 1/s/MW
+mean fission-neutron energy ...... 2.000 MeV
+
+share of fission neutrons above an energy (PFNS, Ch 6 data)
+E MeV     fraction
+-------  ---------
+0.1000   9.863e-01
+1.0000   6.927e-01
+2.0000   3.977e-01
+5.0000   5.330e-02
+10.2445  1.156e-03
+
+core volume (Ch 23) .............. 93555 cm3
+neutron source density, average .. 8.051e+12 1/(cm3 s)
+
+photon energy per fission, from Chapter 23 (MeV)
+part                 MeV/fission  MW at F
+-------------------  -----------  -------
+prompt EGP                 7.281   0.3616
+delayed EGD                6.330   0.3144
+capture, core              2.663   0.1323
+born in core              16.350   0.8121
+outside (H capture)        2.052   0.1019
+
+ANL core-average flux E>5.531 keV .. 1.1292e+14 n/(cm2 s)
+fast flux E>0.1 MeV at core edge (Ch 24) .. 9.4984e+13 n/(cm2 s)
+edge / core-average (different cut) .. 0.841
+
+bare-point ceiling of the core photons .. 6.49e+05 Gy/h at 1 m
+(mu_en at 1 MeV; no fuel, no water in the way: a ceiling, not a rate)

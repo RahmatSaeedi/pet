@@ -1,0 +1,19 @@
+Potential scattering of the regions (1/cm)
+  meat_other ..................... 0.0793
+  clad ........................... 0.0850
+  water .......................... 1.4931
+  extra .......................... 0.4456
+
+T_m, ANL cell (clad+water+XTRA) .. 0.3752
+C = 2 E3(T_m), ANL cell .......... 0.5343
+C published by ANL ............... 0.5349
+T_m that gives the ANL value ..... 0.3745
+relative difference in C ......... -1.14e-03
+
+T_m, plate gap only (clad+water) .. 0.3394
+C, plate gap only ................ 0.5645
+sigma_d (a = 1), ANL cell ........ 521.9 b
+sigma_d (a = 1), plate gap only .. 488.7 b
+  relative change ................ -0.0637
+C, ANL cell, water density -10 % .. 0.5649
+mean chord of the meat slab 2t ... 0.102 cm

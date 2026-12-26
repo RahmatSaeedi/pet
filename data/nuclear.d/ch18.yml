@@ -1,0 +1,171 @@
+# =====================================================================
+#  Chapter 18 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Research note: research/ch18-notes.md.
+#  * nuclides: half-lives, branchings and main gamma lines of the activation
+#    and detector products, ENSDF via the IAEA LiveChart API
+#    (https://nds.iaea.org/relnsd/v1/data, fields ground_states / levels /
+#    decay_rads), accessed 2026-11-21. Intensities are % per decay of the
+#    state named.
+#  * neutron_xs.nuclides: thermal (2200 m/s) capture cross sections,
+#    Westcott g (293.6 K) and resonance integrals of Rh-103 and Dy-164
+#    (Atlas 2006 via Pritychenko & Mughabghab 2012, ar5iv tables 4, 7, 10;
+#    ENDF/B-VII.1 kept as endf71) and the detector reactions He-3(n,p) and
+#    Li-6(n,t) (absorption cross sections of Sears 1992 as printed in the
+#    NIST NCNR table; Li-6(n,t) and B-10(n,alpha) 2017 standards of Carlson
+#    et al. 2018, Table XIII/XIV, kept as std2017).
+#  * photon_attenuation.ch18_foils: NIST XrayMassCoef mu/rho of gold and
+#    aluminium, accessed 2026-11-21.
+# =====================================================================
+
+nuclides:
+  Au-198:
+    half_life: {value: 2.6941, unc: 0.0002, unit: d, source: "ENSDF via LiveChart (Huang Xiaolong and Kang Mengxiao, cut-off 1-Dec-2015)"}
+    decay:
+      - {mode: B-, br: 100}
+    gammas:
+      - {E_keV: 411.80205, I_pct: 95.62, I_unc: 0.06}
+      - {E_keV: 675.8836, I_pct: 0.805, I_unc: 0.005}
+    beta_minus: {endpoint_keV: 961.1, mean_keV: 314.78, intensity: 98.99}
+  Co-60:
+    half_life: {value: 1925.28, unc: 0.14, unit: d, source: "ENSDF via LiveChart (E. Browne and J. K. Tuli, cut-off 31-Dec-2012)"}
+    decay:
+      - {mode: B-, br: 100}
+    gammas:
+      - {E_keV: 1173.228, I_pct: 99.85, I_unc: 0.03}
+      - {E_keV: 1332.492, I_pct: 99.9826, I_unc: 0.0006}
+    beta_minus: {endpoint_keV: 317.88, mean_keV: 95.77, intensity: 99.88}
+  Co-60m:
+    half_life: {value: 10.467, unc: 0.006, unit: min, source: "ENSDF via LiveChart levels (E. Browne and J. K. Tuli)"}
+    decay:
+      - {mode: IT, br: 99.75}
+      - {mode: B-, br: 0.25}
+    level_keV: 58.59
+  Mn-56:
+    half_life: {value: 2.5789, unc: 0.0001, unit: h, source: "ENSDF via LiveChart (Huo Junde, Huo Su and Yang Dong, cut-off 29-Oct-2009)"}
+    decay:
+      - {mode: B-, br: 100}
+    gammas:
+      - {E_keV: 846.7638, I_pct: 98.85, I_unc: 0.03}
+      - {E_keV: 1810.726, I_pct: 26.9, I_unc: 0.4}
+      - {E_keV: 2113.092, I_pct: 14.2, I_unc: 0.3}
+  Na-24:
+    half_life: {value: 14.956, unc: 0.003, unit: h, source: "ENSDF via LiveChart (M. S. Basunia and A. Chakraborty, cut-off 31-Mar-2022)"}
+    decay:
+      - {mode: B-, br: 100}
+    gammas:
+      - {E_keV: 1368.625, I_pct: 99.994, I_unc: 0.002}
+      - {E_keV: 2754.008, I_pct: 99.867, I_unc: 0.010}
+  In-116m:
+    half_life: {value: 54.29, unc: 0.17, unit: min, source: "ENSDF via LiveChart levels (Jean Blachot, cut-off 1-Dec-2009); isomer 1 at 127.267 keV"}
+    decay:
+      - {mode: B-, br: 100}
+    gammas:
+      - {E_keV: 1293.56, I_pct: 84.8, I_unc: 1.2}
+      - {E_keV: 1097.28, I_pct: 58.5, I_unc: 0.8}
+      - {E_keV: 416.90, I_pct: 27.2, I_unc: 0.4}
+    level_keV: 127.267
+  In-116:
+    half_life: {value: 14.10, unc: 0.03, unit: s, source: "ENSDF via LiveChart (Jean Blachot)"}
+    decay:
+      - {mode: B-, br: 99.977}
+      - {mode: EC, br: 0.023}
+  In-115m:
+    half_life: {value: 4.486, unc: 0.004, unit: h, source: "ENSDF via LiveChart levels (Jean Blachot, cut-off 1-Sep-2012); level 336.244 keV"}
+    decay:
+      - {mode: IT, br: 95.0}
+      - {mode: B-, br: 5.0}
+    gammas:
+      - {E_keV: 336.241, I_pct: 45.9, I_unc: 0.1}
+    level_keV: 336.244
+  Dy-165:
+    half_life: {value: 2.331, unc: 0.004, unit: h, source: "ENSDF via LiveChart (Balraj Singh and Jun Chen, cut-off 31-Oct-2022)"}
+    decay:
+      - {mode: B-, br: 100}
+    gammas:
+      - {E_keV: 94.700, I_pct: 3.80, I_unc: 0.05}
+      - {E_keV: 361.68, I_pct: 0.904, I_unc: 0.013}
+  Rh-104:
+    half_life: {value: 42.3, unc: 0.4, unit: s, source: "ENSDF via LiveChart (Jean Blachot, cut-off 30-Mar-2007)"}
+    decay:
+      - {mode: B-, br: 99.55}
+      - {mode: EC, br: 0.45}
+    gammas:
+      - {E_keV: 555.81, I_pct: 2.0, I_unc: 0.5}
+    beta_minus: {endpoint_keV: 2440, mean_keV: 995, intensity: 98.0}
+  Rh-104m:
+    half_life: {value: 4.34, unc: 0.03, unit: min, source: "ENSDF via LiveChart levels (Jean Blachot); level 128.9679 keV"}
+    decay:
+      - {mode: IT, br: 99.87}
+      - {mode: B-, br: 0.13}
+    gammas:
+      - {E_keV: 51.4225, I_pct: 48.28}
+      - {E_keV: 97.1137, I_pct: 2.99, I_unc: 0.14}
+    level_keV: 128.9679
+  Mn-54:
+    half_life: {value: 312.20, unc: 0.20, unit: d, source: "ENSDF via LiveChart (Yang Dong and Huo Junde, cut-off 20-Jun-2014)"}
+    decay:
+      - {mode: EC, br: 100}
+    gammas:
+      - {E_keV: 834.848, I_pct: 99.976, I_unc: 0.001}
+  Co-58:
+    gammas:
+      - {E_keV: 810.7593, I_pct: 99.45, I_unc: 0.01}
+
+atomic_weight:
+  Rh: {value: 102.90549, unc: 0.00002, source: "CIAAW standard (since 2017; monoisotopic), https://www.ciaaw.org/rhodium.htm, accessed 2026-11-21"}
+
+levels_ch18:
+  Li-7_first_excited: {value: 477.612, unc: 0.003, unit: keV, source: "ENSDF via LiveChart levels (Tilley et al., cut-off 23-Aug-2001)"}
+
+neutron_xs:
+  nuclides:
+    Rh-103:
+      role: "monitor, SPND emitter"
+      sigma_g: {value: 143.5, unc: 1.5, source: "Atlas2006 via PM2012 Table IV (ar5iv table 4)"}
+      g_g: {value: 1.022, source: "ENDF/B-VII.1 via PM2012 Table VII (ar5iv table 7)"}
+      I_g: {value: 1012, unc: 50, source: "Atlas2006 via PM2012 Table X (ar5iv table 10)"}
+      endf71: {sigma_g: 142.1, I_g: 968.4}
+    Dy-164:
+      role: monitor
+      sigma_g: {value: 2650, unc: 70, source: "Atlas2006 via PM2012 Table IV (ar5iv table 4)"}
+      g_g: {value: 0.987, source: "Atlas2006 via PM2012 Table VII (ar5iv table 7)"}
+      I_g: {value: 341, unc: 20, source: "Atlas2006 via PM2012 Table X (ar5iv table 10)"}
+      endf71: {sigma_g: 2654, g_g: 0.988, I_g: 343.1}
+    He-3:
+      role: "detector gas, (n,p)"
+      sigma_a: {value: 5333, unc: 7, source: "Sears1992 (as printed in the NIST NCNR scattering-length table, accessed 2026-11-21); (n,p) dominates, capture 5.5e-5 b"}
+    Li-6:
+      role: "detector converter, (n,t)"
+      sigma_a: {value: 940, unc: 4, source: "Sears1992 (as printed in the NIST NCNR scattering-length table, accessed 2026-11-21)"}
+      std2017: {n_t: 937.998, rel_unc: 0.0051, source: "Carlson et al. 2018 (IAEA 2017 standards) Table XIII, 0.0253 eV"}
+    Au-198:
+      role: "product of the gold monitor; its own capture burns it during long irradiations"
+      sigma_g: {value: 26000, unc: 1200, source: "Bell, Graham and Yaffe 1955, Can. J. Phys. 33, 457, doi 10.1139/p55-054 (abstract read via Crossref, accessed 2026-11-28); reactor thermal value by activation, assuming 99 b for Au-197; not a modern evaluation"}
+    B-10:
+      std2017: {n_alpha_total: 3844.121, n_alpha1: 3602.029, rel_unc: 0.0082, source: "Carlson et al. 2018 (IAEA 2017 standards) Table XIV, 0.0253 eV; alpha1 = to the 477.6 keV level of Li-7"}
+
+dosimetry_ch18:
+  source: "IRDFF-II, Trkov et al., Nucl. Data Sheets 163 (2020) 1-108, arXiv:1909.03336 (accessed 2026-11-21): Table 20 (U-235 thermal-neutron fission spectrum, measured SACS with the measurement reference; E50% = energy above which 50 % of the response lies) and Tables 34/35 (In-115 partial to In-116m1)"
+  sacs_u235_mb:
+    Ni-58(n,p)Co-58: {value: 108.2, rel_unc: 0.0130, E50_MeV: 4.051, calc: 105.19}
+    Al-27(n,a)Na-24: {value: 0.7005, rel_unc: 0.0119, E50_MeV: 8.471, calc: 0.6872}
+    In-115(n,n')In-115m: {value: 187.8, rel_unc: 0.0123, E50_MeV: 2.589, calc: 183.83}
+    Fe-54(n,p)Mn-54: {value: 78.09, rel_unc: 0.0150, E50_MeV: 4.294, calc: 76.659}
+  in115_to_in116m:
+    sigma0_b: {value: 159.8, alt_atlas2016: 162.3, alt_kayzero: 157.5, source: "IRDFF-II Table 34"}
+    I0_b: {value: 2650, alt_kayzero: 2645, source: "IRDFF-II Table 35 (Mughabghab)"}
+
+detector_gas:
+  source: "G. L. Krieger, Relative determination of W-values for alpha particles in tissue-equivalent and other gases, BNL 50730 (1976), https://www.osti.gov/servlets/purl/5085645, accessed 2026-11-21 (alpha particles of Am-241, 5.4 MeV)"
+  W_alpha_eV:
+    Ar: {value: 26.29, unc: 0.05}
+    CH4: {value: 29.08, unc: 0.03}
+    N2: {value: 36.39, unc: 0.04, note: "reference value used for the normalisation in BNL 50730"}
+
+photon_attenuation:
+  ch18_foils:
+    energies_MeV: [0.3, 0.4, 0.5, 0.6, 0.8]
+    source: "NIST XrayMassCoef (Hubbell & Seltzer) ElemTab z79 and z13, accessed 2026-11-21"
+    mu_rho_cm2_g:
+      Au: [3.744e-01, 2.180e-01, 1.530e-01, 1.194e-01, 8.603e-02]
+      Al: [1.042e-01, 9.276e-02, 8.445e-02, 7.802e-02, 6.841e-02]

@@ -1,0 +1,10 @@
+% Chapter 46: measured block against the model. Data: ch46-block.csv; points read from Tia et al. 2010, fig. 5-6.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=300, ymin=20, ymax=72, xlabel={زمان پس از بتن‌ریزی (ساعت)}, ylabel={دمای مرکز بلوک (درجه سلسیوس)}]
+    \addplot[s1, restrict x to domain=0:300] table[x=h, y=T, col sep=comma] {data/ch46-block.csv}; \addlegendentry{مدل فصل}
+    \addplot[only marks, mark=square*, mark size=2.2pt, color=c2] coordinates {(20,67.2) (60,60.1) (100,51.2) (140,43.8) (200,36.2) (240,32.6) (288,29.4)}; \addlegendentry{اندازه‌گیری}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,28 @@
+mean plate: q'' .................. 22.93 W/cm2
+mean plate: K per um of oxide .... 0.1019 K/um
+mean plate: film drop ............ 13.48 K
+spec hot spot: q'' ............... 57.77 W/cm2
+spec hot spot: K per um of oxide .. 0.2568 K/um
+spec hot spot: film drop ......... 33.96 K
+oxide um equal to the film drop, hot .. 132.3 um
+K per um, -1 sigma k_ox (hot) .... 0.2225 K/um
+K per um, +1 sigma k_ox (hot) .... 0.3035 K/um
+oxide BAND at the hot spot, read from Ch 24 (D-912)
+Ch 24 thermal state: T_s ......... 79.50 C
+Ch 24 thermal state: q'' ......... 57.78 W/cm2
+Ch 24 thermal state: h ........... 17011 W/(m2 K)
+Ch 24 mixed (reference) method: T_s .. 89.04 C
+  its Griess oxide, 1 cycle ...... 16.73 um
+  its Griess oxide, end of life .. 116.83 um
+Griess / Pawel, one cycle ........ 103
+Griess / Pawel, end of life ...... 114
+band end                 oxide um   dT K  of film
+-----------------------  --------  -----  -------
+1 cycle, Pawel              0.115   0.03    0.001
+1 cycle, Griess            11.870   3.05    0.090
+end of life, Pawel          0.729   0.19    0.006
+end of life, Griess        82.860  21.28    0.626
+1 cycle, mixed ref.        16.730   4.30    0.126
+end of life, mixed ref.   116.830  30.00    0.883
+dT at this chapter's spec hot spot; 'of film' = oxide R / film R;
+'mixed ref.' = Griess at the reference hot-channel method (D-913c)

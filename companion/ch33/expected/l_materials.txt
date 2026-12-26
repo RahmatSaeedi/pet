@@ -1,0 +1,66 @@
+Five media, narrow beam, no coherent scattering (10 TVL = 1e-10)
+E MeV      medium   mu/rho  HVL cm  TVL cm  10TVL g/cm2
+-----  ----------  -------  ------  ------  -----------
+0.100        lead  5.33694   0.011    0.04          4.3
+0.100        iron  0.33410   0.263    0.88         68.9
+0.100    concrete  0.16358   1.842    6.12        140.8
+0.100       water  0.16533   4.192   13.93        139.3
+0.100  lead_glass  4.05265   0.027    0.09          5.7
+0.300        lead  0.37344   0.164    0.54         61.7
+0.300        iron  0.10514   0.837    2.78        219.0
+0.300    concrete  0.10852   2.777    9.23        212.2
+0.300       water  0.11802   5.873   19.51        195.1
+0.300  lead_glass  0.30715   0.363    1.21         75.0
+0.511        lead  0.14521   0.421    1.40        158.6
+0.511        iron  0.08159   1.079    3.58        282.2
+0.511    concrete  0.08790   3.428   11.39        261.9
+0.511       water  0.09577   7.238   24.04        240.4
+0.511  lead_glass  0.13051   0.854    2.84        176.4
+1.000        lead  0.06803   0.898    2.98        338.4
+1.000        iron  0.05951   1.479    4.91        386.9
+1.000    concrete  0.06483   4.648   15.44        355.2
+1.000       water  0.07066   9.809   32.59        325.9
+1.000  lead_glass  0.06687   1.666    5.54        344.3
+2.000        lead  0.04531   1.348    4.48        508.2
+2.000        iron  0.04254   2.070    6.87        541.3
+2.000    concrete  0.04553   6.618   21.99        505.7
+2.000       water  0.04940  14.032   46.61        466.1
+2.000  lead_glass  0.04511   2.471    8.21        510.5
+
+Order at each energy: thinnest first | lightest first
+0.100 thin  lead < lead_glass < iron < concrete < water
+      light lead < lead_glass < iron < water < concrete
+0.300 thin  lead < lead_glass < iron < concrete < water
+      light lead < lead_glass < water < concrete < iron
+0.511 thin  lead < lead_glass < iron < concrete < water
+      light lead < lead_glass < water < concrete < iron
+1.000 thin  lead < iron < lead_glass < concrete < water
+      light water < lead < lead_glass < concrete < iron
+2.000 thin  lead < iron < lead_glass < concrete < water
+      light water < concrete < lead < lead_glass < iron
+
+Lead mu/rho: fall from 1 MeV to its minimum, and the crossings
+minimum of lead mu/rho (0.2 to 10 MeV): 0.04154 cm2/g at 3.54 MeV
+lead mu/rho at 1 MeV: 0.06803; minimum / that - 1 = -38.9%
+lead mu/rho crosses iron between (MeV): none
+lead mu/rho crosses concrete between (MeV): 1.15-1.15; 2.04-2.05
+lead mu/rho crosses water between (MeV): 0.92-0.92; 2.62-2.64
+
+Lead: share of mu by process
+E MeV    incoh   photo    pair
+------  ------  ------  ------
+0.511   0.4599  0.5401  0.0000
+1.000   0.7339  0.2661  0.0000
+2.000   0.7686  0.1111  0.1203
+3.000   0.6534  0.0627  0.2839
+5.000   0.4644  0.0297  0.5059
+10.000  0.2453  0.0105  0.7442
+
+Compton share of mu/rho at 1 MeV, divided by Z/A (electrons)
+medium              Compton cm2/g      Z/A    ratio
+------------------  -------------  -------  -------
+water                     0.07066  0.55508  0.12729
+concrete                  0.06481  0.50932  0.12725
+iron                      0.05916  0.46557  0.12706
+lead (Z/A implied)        0.04993  0.39225  0.12729
+r_e = 2.8179 fm; sigma_KN(1 MeV) = 0.2112 b; N_A sigma_KN = 0.12719 cm2/g

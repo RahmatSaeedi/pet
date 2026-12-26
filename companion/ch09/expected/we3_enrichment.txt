@@ -1,0 +1,23 @@
+fuel        eta       f       p     eps   k_inf     ANL     diff
+-------  ------  ------  ------  ------  ------  ------  -------
+HEU 93%  2.0711  0.8675  0.9956  1.0001  1.7890  1.7370  +0.0520
+MEU 45%  2.0607  0.8825  0.9648  1.0014  1.7569  1.7044  +0.0525
+LEU 20%  2.0361  0.9036  0.9330  1.0057  1.7264  1.6547  +0.0716
+
+LEU / HEU ratio of each factor (HRR model) and of k_inf (ANL)
+eta          f       p     eps  k model   k ANL
+------  ------  ------  ------  -------  ------
+0.9831  1.0416  0.9370  1.0057   0.9650  0.9527
+
+LEU with the resonance integral of HEU: p .. 0.7238
+                                    k_inf .. 1.3394
+                                    k core .. 0.9592
+ratio of -ln p, LEU / HEU ........ 15.9
+
+ASTRA (published): 45 % / 93 % at 280 g U-235 per element
+eta          f       p     eps   k_inf
+------  ------  ------  ------  ------
+1.0000  0.9954  0.9696  1.0015  0.9663
+
+N_Al(meat) = a rho_U + b: a ...... -0.00518 per g/cm3
+                            b .... 0.06116

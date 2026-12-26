@@ -1,0 +1,12 @@
+WE 26-6: position hand-over record (read by Chapters 27, 31, DS-IV)
+position             n     phi_th      f
+------------------  --  ---------  -----
+flux trap, centre    1  2.204e+14   35.0
+flux trap, average   1  1.589e+14   23.0
+in-core (fuel avg)  25  3.142e+13    5.4
+water corner         4          -      -
+graphite row         8  6.000e+13   60.0
+reflector pitch 4    1          -      -
+reflector pitch 5    1          -      -
+pneumatic tube       1  1.000e+13  150.0
+phi_th = n_th v0 (D-904); '-' = no value published

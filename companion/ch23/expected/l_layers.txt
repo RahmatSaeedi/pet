@@ -1,0 +1,16 @@
+Series resistances per metre of the TeO2 capsule (He, 50 um)
+(target: constant kappa at the surface temperature, f_c of l_mc_rings)
+r_target, r_wall_in, r_wall_out .. 6.000 6.050 7.050 mm
+link                         R' m K/W   dT K
+-------------------------  ----------  -----
+target (f_c/(4 pi kappa))  5.7689e-02  99.65
+gap 1/(2 pi R h_gap)       8.7990e-03  15.20
+wall ln(ro/ri)/(2 pi k)    1.4578e-04   0.25
+film 1/(2 pi ro h)         2.0318e-03   4.17
+wall own source q1_w ............. 324.4 W/m
+wall dT with own source .......... 0.2743 K
+wall dT without own source ....... 0.2518 K
+centre, first estimate (sum of the drops + water) .. 159.27 C
+target drop with kappa(T) (lesson e-kappa) .. 104.20 K
+centre with kappa(T) ............. 163.84 C
+share of the rise: target, gap ... 0.836 0.127

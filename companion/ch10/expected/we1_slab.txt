@@ -1,0 +1,22 @@
+Fresh LEU slab, water reflector 24.3 cm each side, B_z^2 included
+mu^2 at k = 1 .................... 0.010863 cm^-2
+nu^2 at k = 1 .................... 0.43538 cm^-2
+bare critical half-thickness ..... 15.071 cm
+reflected critical half-thick. ... 6.110 cm
+reflector savings ................ 8.962 cm
+
+Slab of half-thickness a = 15.0 cm (fluxes: phi1(0) = 1)
+k analytic (determinant) ......... 1.265927
+k finite volume, h = 0.05 cm ..... 1.265923
+difference ....................... -3.75e-06
+phi2(0) / phi1(0) ................ 0.1886
+phi1 at the interface ............ 0.5140
+phi2 at the interface ............ 0.2858
+thermal peak in reflector at x ... 17.67 cm
+  i.e. beyond the interface by ... 2.67 cm
+  thermal peak / phi2(0) ......... 2.6340
+
+Sensitivity of the reflected critical half-thickness (cm)
+no transverse leakage ............ 5.161
+water D2 x 1.05 .................. 6.075
+water Sa2 x 1.05 ................. 6.222

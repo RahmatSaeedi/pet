@@ -1,0 +1,19 @@
+20000 histories from 2e+06 eV until E < 0.025 eV
+
+medium        xi  xi (MC)  ln(E1/E2)/xi  mean n  sd n  se mean
+--------  ------  -------  ------------  ------  ----  -------
+H         1.0000   1.0011         18.20   19.18  4.28    0.030
+H2O       0.9262   0.9244         19.65   20.75  4.74    0.034
+D2O       0.5103   0.5098         35.66   36.77  6.37    0.045
+graphite  0.1591   0.1592        114.41  115.01  6.56    0.046
+
+H: mean n minus formula .......... 0.99
+H: 1 + ln(E1/E2) (first passage) .. 19.20
+
+First-passage formula L/xi + <du^2>/(2 xi^2), no sampling
+medium     <du2>  sd step  n pred  sd pred  (MC-pred)/se
+--------  ------  -------  ------  -------  ------------
+H         2.0000    1.000   19.20     4.27          -0.5
+H2O       1.8337    0.988   20.72     4.73          +0.8
+D2O       0.5535    0.541   36.73     6.34          +1.0
+graphite  0.0347    0.097  115.09     6.52          -1.8

@@ -1,0 +1,9 @@
+One-group albedo of each group alone, T = 5, 10, 24.3 cm, inf
+material    group    T=5   T=10  T=24.3  T=inf
+--------  -------  -----  -----  ------  -----
+water        fast  0.228  0.322   0.334  0.334
+water     thermal  0.790  0.802   0.803  0.803
+graphite     fast  0.269  0.526   0.692  0.723
+graphite  thermal  0.471  0.683   0.820  0.856
+Be           fast  0.508  0.682   0.764  0.771
+Be        thermal  0.690  0.821   0.894  0.907

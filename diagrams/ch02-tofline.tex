@@ -1,0 +1,33 @@
+% Chapter 2: time of flight. Top: unequal paths of the two photons; bottom: what
+% the scanner believes about the position without a clock and with two clocks
+% (FWHM 75 mm at 500 ps, 32 mm at 214 ps; scale 1 cm = 40 mm).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % scale: 1 unit = 60 mm ; body 300 mm = 5 ; line 840 mm = 14
+  \fill[cFill, draw=cRule] (0,0) ellipse (2.5 and 1.15);
+  \draw[cMuted, line width=0.5pt] (-6.6,0) -- (6.6,0);
+  \fill[c1!35, draw=c1] (-7.1,-0.35) rectangle (-6.6,0.35);
+  \fill[c1!35, draw=c1] (6.6,-0.35) rectangle (7.1,0.35);
+  \node[text=cInk, anchor=south] at (-6.85,0.38) {بلور $2$};
+  \node[text=cInk, anchor=south] at (6.85,0.38) {بلور $1$};
+  \fill[c5] (1.67,0) circle (0.09);
+  \draw[c5, line width=1.3pt, -{Latex[length=2.4mm]}] (1.67,0) -- (6.55,0);
+  \draw[c2, line width=1.3pt, -{Latex[length=2.4mm]}] (1.67,0) -- (-6.55,0);
+  \node[text=c5, anchor=south] at (4.3,0.08) {زودتر};
+  \node[text=c2, anchor=south] at (-4.3,0.08) {دیرتر};
+  \draw[cInkB, densely dotted, line width=0.6pt] (0,1.3) -- (0,-4.0);
+  \draw[cInkB, line width=0.6pt, {Latex[length=1.6mm]}-{Latex[length=1.6mm]}] (0,0.55) -- node[above, text=cInk, font=\footnotesize, inner sep=1.5pt] {$x=10\,\mathrm{cm}$} (1.67,0.55);
+  \node[text=cInkB, font=\footnotesize, anchor=south] at (0,1.3) {وسط خط};
+  % beliefs
+  \foreach \y/\l in {-2.0/{بدون زمان پرواز}, -3.0/{$\mathrm{CTR}=500\,\mathrm{ps}$}, -4.0/{$\mathrm{CTR}=214\,\mathrm{ps}$}} {
+    \draw[cRule] (-3.6,\y) -- (4.4,\y);
+    \node[text=cInk, anchor=west] at (4.6,{\y+0.22}) {\l};
+  }
+  \fill[cMuted!30, draw=cMuted] (-2.5,-2.0) rectangle (2.5,-1.8);
+  \fill[c1!25, draw=c1, line width=0.8pt] plot[domain=-0.2:3.54, samples=70] (\x,{-3.0+0.45*exp(-(\x-1.67)^2/(2*0.53^2))}) -- cycle;
+  \fill[c1!45, draw=c1, line width=0.8pt] plot[domain=0.8:2.54, samples=70] (\x,{-4.0+0.85*exp(-(\x-1.67)^2/(2*0.227^2))}) -- cycle;
+  \draw[c5, densely dashed, line width=0.6pt] (1.67,-0.12) -- (1.67,-4.0);
+  \node[text=cInkB, font=\footnotesize, anchor=north] at (0.4,-4.1) {برآورد محل نابودی روی خط پاسخ};
+\end{tikzpicture}}
+\end{document}

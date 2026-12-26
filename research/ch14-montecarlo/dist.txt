@@ -1,0 +1,8 @@
+diffusion model, mesh parameter 2: k without xenon 1.09821
+power of the diffusion model at the mean thermal flux 4.4719e13: 10.93 MW (3.1e16 fissions per MWs); all densities times 0.9149
+equilibrium  worth 3188 pcm  atoms in the Monte Carlo core 1.9970e+20  mean density 1.8834e-08
+peak         worth 6601 pcm  added 3413  same atoms evenly: added 2861  with block averages: added 3373  atoms ratio 1.9087 (block, MC lattice 1.9072)
+             worth per added atom / worth per equilibrium atom: by position 1.178, evenly 0.988
+sat          worth 6063 pcm  added 2875  same atoms evenly: added 2320  with block averages: added 2836  atoms ratio 1.7369 (block, MC lattice 1.7354)
+             worth per added atom / worth per equilibrium atom: by position 1.224, evenly 0.988
+meat volume of the Monte Carlo core 10603 cm3 (nominal 10623)

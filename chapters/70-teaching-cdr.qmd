@@ -1,0 +1,58 @@
+# گزارش طراحی مفهومی آموزشی پردیس همایون {#sec-ch70}
+
+<!--
+  Chapter 70 (v5, readability rewrite). Plan and log: outline/plans/ch70-rewrite.md. Companion: companion/ch70/.
+  Ids of this chapter (ledger only, never in reader text): A-1380...A-1389, U-690...U-699.
+-->
+
+{{< include /chapters/70/_70-a-goals.qmd >}}
+
+## نظریه {#sec-ch70-theory}
+
+{{< include /chapters/70/_70-b-map.qmd >}}
+
+{{< include /chapters/70/_70-c-cdr.qmd >}}
+
+{{< include /chapters/70/_70-d-sec13.qmd >}}
+
+{{< include /chapters/70/_70-e-sec45.qmd >}}
+
+{{< include /chapters/70/_70-f-sec67.qmd >}}
+
+{{< include /chapters/70/_70-h-sec1011.qmd >}}
+
+{{< include /chapters/70/_70-i-chain.qmd >}}
+
+{{< include /chapters/70/_70-i-real.qmd >}}
+
+{{< include /chapters/70/_70-i-consist.qmd >}}
+
+{{< include /chapters/70/_70-j3-review.qmd >}}
+
+{{< include /chapters/70/_70-j2-unres.qmd >}}
+
+{{< include /chapters/70/_70-j4-close.qmd >}}
+
+{{< include /chapters/70/_70-j5-chance.qmd >}}
+
+{{< include /chapters/70/_70-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch70-examples}
+
+{{< include /chapters/70/_70-m-examples.qmd >}}
+
+{{< include /chapters/70/_70-u-homayoun.qmd >}}
+
+{{< include /chapters/70/_70-w-pitfalls.qmd >}}
+
+{{< include /chapters/70/_70-w2-summary.qmd >}}
+
+{{< include /chapters/70/_70-x-exercises.qmd >}}
+
+{{< include /chapters/70/_70-v1-data.qmd >}}
+
+{{< include /chapters/70/_70-v-tools.qmd >}}
+
+{{< include /chapters/70/_70-y-references.qmd >}}
+
+{{< include /chapters/70/_70-z-scope.qmd >}}

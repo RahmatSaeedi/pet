@@ -1,0 +1,53 @@
+One shared delay: q = 0.15, D = 45 d added to EVERY item (A-1223)
+T d  no shock  product   joint  Frechet lo  Frechet hi
+---  --------  -------  ------  ----------  ----------
+220    0.3495   0.2639  0.3007      0.0000      0.5350
+240    0.5599   0.4642  0.4934      0.3300      0.7063
+260    0.7289   0.6481  0.6640      0.6006      0.8233
+280    0.8416   0.7852  0.7918      0.7700      0.8807
+300    0.9092   0.8743  0.8766      0.8699      0.9212
+330    0.9601   0.9450  0.9454      0.9444      0.9588
+  product = product of the MARGINAL probabilities (shock included in each)
+
+at T = 260 d: joint P(all in) .... 0.66401
+product of marginals ............. 0.64808
+joint minus product .............. 0.01593
+joint over product ............... 1.0246
+
+Number of items LATE at T = 260 d: shared shock against independence
+late k    P joint  P product    ratio
+------  ---------  ---------  -------
+0       6.640e-01  6.481e-01    1.025
+1       2.782e-01  3.063e-01    0.908
+2       5.238e-02  4.382e-02    1.195
+3       5.207e-03  1.808e-03    2.880
+4       2.113e-04  2.215e-05    9.542
+5       9.541e-08  1.583e-09   60.276
+6       5.308e-12  1.415e-14  375.253
+mean number late, joint .......... 0.39942
+mean number late, independent marginals .. 0.39942
+variance of the number late, joint .. 0.37843
+variance, independent marginals .. 0.33864
+sum over pairs of (a_i - b_i)(a_j - b_j) .. 0.15602
+2 q (1-q) times that sum ......... 0.03979
+variance joint minus independent .. 0.03979
+difference of the two lines above .. 6.25e-17
+P(two or more late), joint ....... 0.05780
+P(two or more late), independent .. 0.04565
+P(three or more late), joint ..... 0.00542
+P(three or more late), independent .. 0.00183
+
+Probability of a shock q against the package probability at T = 260 d
+q       joint  product
+----  -------  -------
+0.00  0.72889  0.72889
+0.05  0.70726  0.70127
+0.15  0.66401  0.64808
+0.30  0.59912  0.57329
+
+Monte Carlo of the shared-shock model (draws of every item and of the shock)
+histories n ...................... 200000
+estimate of P(all in by T) ....... 0.66456
+standard error of that estimate .. 0.00106
+exact mixture value .............. 0.66401
+difference in standard errors .... 0.53

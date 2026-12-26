@@ -1,0 +1,28 @@
+% Chapter 28: force on a positive charge. Top: the electric field pushes along
+% itself. Bottom: the magnetic field points out of the page, towards the
+% viewer, so F = q v x B on a positive charge that moves to the LEFT at the
+% bottom of its circle points UP, to the centre: the charge turns clockwise.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % top: electric
+  \node[note, anchor=west] at (4.0,2.75) {میدان الکتریکی};
+  \fill[c1] (0,2.6) circle (0.12);
+  \draw[flow, c1] (0.2,2.6) -- (2.2,2.6) node[below, text=cInk] {$\vec F=q\vec E$};
+  \draw[flowinfo] (-1.0,3.3) -- (3.0,3.3) node[right] {$\vec E$};
+  % bottom: magnetic
+  \node[note, anchor=west, align=right] at (4.0,0) {میدان مغناطیسی\\[2pt] $\vec B$ رو به بیننده ($\odot$)};
+  \draw[sInk, densely dashed] (1.4,0) circle (1.4);
+  % clockwise sense: an arc just outside the circle, from the left to the top
+  \draw[flow, draw=cInkB] ({1.4+1.6*cos(165)},{1.6*sin(165)}) arc (165:115:1.6);
+  \draw[flow] (1.4,-1.4) -- (-0.1,-1.4) node[left] {$\vec v$};
+  \draw[flow, c2] (1.4,-1.4) -- (1.4,-0.25);
+  \node[note, anchor=west] at (1.45,-0.65) {$\vec F$};
+  \fill[c1] (1.4,-1.4) circle (0.12);
+  \node[note, anchor=north] at (1.4,-1.52) {$q>0$};
+  \fill[cInk] (1.4,0) circle (0.03);
+  \foreach \x/\y in {-0.75/1.25,3.15/1.25,3.15/-1.25,0.65/0.55,2.15/0.55}{
+    \draw[cInkB, line width=0.5pt] (\x,\y) circle (0.10);
+    \fill[cInkB] (\x,\y) circle (0.035);}
+\end{tikzpicture}}
+\end{document}

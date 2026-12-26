@@ -1,0 +1,13 @@
+Filter: survivors, what comes after it, and the wet-filter test
+units before the filter .......... 500
+LRV  mean survivors  filter /1000  with 14 after  with 3 after
+---  --------------  ------------  -------------  ------------
+3           5.0e-01       393.469         410.23        397.10
+5           5.0e-03         4.988          32.49         10.95
+7           5.0e-05         0.050          27.69          6.04
+holdup share ..................... 6 %
+opening pressure, 0.2 um ......... 1440.0 kPa
+opening pressure, 0.5 um ......... 576.0 kPa
+opening pressure, 1 um ........... 288.0 kPa
+opening pressure, 5 um ........... 57.6 kPa
+opening pressure, 20 um .......... 14.4 kPa

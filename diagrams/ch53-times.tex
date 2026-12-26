@@ -1,0 +1,15 @@
+% Chapter 53: one dose, three times on the decay curve; a wrong stamp moves the point.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=-5, xmax=62, ymin=195, ymax=325, xtick={0,30,50}, xticklabels={{$13{:}30$},{$14{:}00$},{$14{:}20$}}, xlabel={ساعت}, ylabel={اکتیویته (مگابکرل)}, tick label style={text=cInk}]
+    \addplot[s1, domain=-4:61, samples=60] {250*2^((30-x)/109.77)};
+    \addplot[s5, domain=-2:61, samples=60] {250*2^((28-x)/109.77)};
+    \filldraw[cInk] (axis cs:0,302.1) circle (1.5pt); \node[note, anchor=west] at (axis cs:2,308) {اندازه‌گیری: $302$};
+    \filldraw[cInk] (axis cs:30,250) circle (1.5pt); \node[note, anchor=south west] at (axis cs:30,252) {زمان مرجع: $250$};
+    \filldraw[c5] (axis cs:30,246.9) circle (1.5pt); \node[note, anchor=north east] at (axis cs:29,244) {با مهر دو دقیقه زودتر: $247$};
+    \filldraw[cInk] (axis cs:50,220.3) circle (1.5pt); \node[note, anchor=south west] at (axis cs:50,222) {تزریق};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

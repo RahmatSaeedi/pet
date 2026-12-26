@@ -1,0 +1,16 @@
+film coefficient h (Ch 13) ....... 18485 W/(m2 K)
+mean film drop q/h ............... 12.99 K
+mean coolant rise (Ch 13) ........ 8.68 K
+peaking product  q W/cm2  film drop K
+---------------  -------  -----------
+1.000               24.0        12.99
+1.311               31.5        17.03
+2.000               48.0        25.97
+2.520               60.5        32.73
+3.000               72.0        38.96
+hot channel rise to the midplane .. 7.29 K
+hot-spot film drop ............... 32.73 K
+teaching wall temperature ........ 78.0 C
+saturation at 1.7 bar (Ch 13) .... 115.15 C
+difference ....................... 37.1 K
+wall change per +0.1 of R x L .... 2.86 K

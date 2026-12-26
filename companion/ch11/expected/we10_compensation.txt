@@ -1,0 +1,16 @@
+worth of the compensating rod .... 0.02530
+Te target absorption ............. -14.46 pcm
+capsule displacement ............. 10.67 pcm
+net sample worth (truth) ......... -3.79 pcm
+true rod depths z1, z2 ........... 38.000, 37.926 cm
+mean readings z1, z2 ............. 37.985, 37.910 cm
+differential worth near z ........ 66.6 pcm/cm
+measured worth (sin^2 law) ....... -5.01 pcm
+
+uncertainty (1 sigma)            pcm
+------------------------------  ----
+position readings               1.26
+rod total worth                 0.25
+S-curve shape (sin^2 vs exact)  1.18
+combined                        1.74
+|measured| / combined sigma ...... 2.87

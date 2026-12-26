@@ -1,0 +1,32 @@
+Classroom furnace curve T0 + 345 log10(8 t + 1)  (A-1064)
+t min  T gas C
+-----  -------
+5        576.4
+15       738.6
+30       841.8
+60       945.3
+120     1049.0
+180     1109.7
+
+time for the back face to rise by the criterion (A-1064)
+L m   t_hit min  L2/alpha min
+----  ---------  ------------
+0.10       41.5         215.6
+0.15       85.8         485.2
+0.20      144.9         862.5
+0.30      306.2        1940.6
+
+hit(0.20)/hit(0.10) .............. 3.492
+hit(0.30)/hit(0.15) .............. 3.568
+a pure L^2 law would give ........ 4.000
+
+one input at a time, L = 0.20 m
+case             t_hit min
+---------------  ---------
+criterion 100 K      125.0
+criterion 140 K      144.9
+criterion 180 K      164.1
+curve 300            155.2
+curve 390            137.2
+burn time of the load (d_vent) ... 35.19 min
+insulation time / burn time ...... 4.12

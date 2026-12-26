@@ -1,0 +1,29 @@
+No growth: what it bounds
+n     bound %    3/n %
+----  -------  -------
+1      95.000  300.000
+3      63.160  100.000
+10     25.887   30.000
+30      9.503   10.000
+59      4.951    5.085
+100     2.951    3.000
+299     0.997    1.003
+700     0.427    0.429
+3000    0.100    0.100
+100 imitated batches: bound ...... 2.95 %
+700 tests, one unit each: bound .. 14.2 %
+imitated batches worth of 700 tests .. 21
+chance of no growth in 100 imitations .. 0.061
+contaminated batches a year ...... 19.3
+positive tests expected in a year .. 0.58
+  same, if 7 of 10 units grow .... 0.142
+chance that no test of a year is positive .. 0.560
+three runs all good if rate is 0.3 .. 0.343
+three runs all good if rate is 0.0276 .. 0.919
+rate  3 runs all clean %  59 runs all clean %
+----  ------------------  -------------------
+0.01                97.0                 55.3
+0.05                85.7                  4.8
+0.10                72.9                  0.2
+0.30                34.3                  0.0
+0.50                12.5                  0.0

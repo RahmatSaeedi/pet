@@ -1,0 +1,24 @@
+Phases of the slow LOF (exponential tau = 25 s, 12 MW, scram)
+trip (pump flow 0.85) ............ 4.063 s
+reactivity insertion starts ...... 4.263 s
+first fuel maximum (before the scram bites) .. 61.19 C at 4.26 s
+core flow passes zero ............ 85.90 s
+second fuel maximum .............. 62.79 C at 89.65 s
+coolant-node maximum ............. 55.53 C at 88.25 s
+outlet maximum 2 Tc - Tin ........ 73.05 C
+most negative core flow .......... -3.539 kg/s
+core flow at 300 s ............... -3.008 kg/s
+t s  pump c      W/W0  P/P_init   Tf C   Tc C
+---  ------  --------  --------  -----  -----
+2    0.9231   0.92151   0.98521  59.99  43.53
+4    0.8521   0.84376   0.96362  61.06  43.91
+5    0.8187   0.80085   0.12819  41.91  39.10
+10   0.6703   0.63999   0.08339  40.60  38.68
+30   0.3012   0.26362   0.05042  41.25  38.98
+60   0.0907   0.06454   0.03807  45.62  40.71
+80   0.0408   0.01001   0.03392  55.01  47.78
+90   0.0273  -0.01169   0.03241  62.77  55.16
+100  0.0183  -0.01260   0.03123  59.93  52.42
+150  0.0025  -0.01197   0.02743  56.52  50.08
+300  0.0000  -0.01091   0.02303  54.44  49.04
+steady NC at the 300 s power ..... 3.000 kg/s

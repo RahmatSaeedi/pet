@@ -1,0 +1,146 @@
+{
+ "spectrum.peak_Sa_5pct": {
+  "value": 1.0401927545819158,
+  "unit": "g",
+  "note": "peak pseudo-acceleration of the 5 percent spectrum of the synthetic record of 300 harmonics, seed 45 (tag c, A-880), scaled to the peak ground acceleration 0.4209 g read from Chapter 42 (tag m there), at T = 0.256 s; one realisation, not a design spectrum",
+  "tag": "m",
+  "source": "Chapter 45 teaching models (register st, tag c inputs; PGA read from Chapter 42)",
+  "retrieved": "2026-12-04"
+ },
+ "spectrum.peak_over_pga": {
+  "value": 2.47110148397446,
+  "unit": "1",
+  "note": "same peak divided by the peak ground acceleration 0.4209 g read from Chapter 42 (tag m there); one realisation (the mean over 40 other records of the same recipe is larger, lesson j-tuned)",
+  "tag": "m",
+  "source": "Chapter 45 teaching models (register st, tag c inputs; PGA read from Chapter 42)",
+  "retrieved": "2026-12-04"
+ },
+ "modal.bldg3.f1": {
+  "value": 3.1830988618379057,
+  "unit": "Hz",
+  "note": "first frequency of the three-storey shear building (masses and stiffnesses tag c, A-882); omega_1 = 20.0000 rad/s",
+  "tag": "m",
+  "source": "Chapter 45 pure k/m eigenproblem of the three-storey shear building (A-882, tag c); no ground motion enters",
+  "retrieved": "2026-12-04"
+ },
+ "modal.bldg3.eff_mass_fraction_1": {
+  "value": 0.8797653958944285,
+  "unit": "1",
+  "note": "effective modal mass of mode 1 over total mass for the same building (A-882)",
+  "tag": "m",
+  "source": "Chapter 45 mode shape of the three-storey building (A-882, tag c); a mass ratio, no ground motion enters",
+  "retrieved": "2026-12-04"
+ },
+ "modal.bldg3.base_shear_cqc": {
+  "value": 4119.922721290574,
+  "unit": "kN",
+  "note": "CQC combination of three modal base shears at 5 percent damping (A-883) for the synthetic record of 300 harmonics, seed 45 (tag c, A-880), scaled to the peak ground acceleration 0.4209 g read from Chapter 42 (tag m there)",
+  "tag": "m",
+  "source": "Chapter 45 teaching models (register st, tag c inputs; PGA read from Chapter 42)",
+  "retrieved": "2026-12-04"
+ },
+ "modal.bldg3.base_shear_history": {
+  "value": 4210.346197302999,
+  "unit": "kN",
+  "note": "peak base shear by exact modal superposition of the full histories; same building and record; CQC / history = 0.9785",
+  "tag": "m",
+  "source": "Chapter 45 teaching models (register st, tag c inputs; PGA read from Chapter 42)",
+  "retrieved": "2026-12-04"
+ },
+ "damping.spectrum_exponent_2_to_5": {
+  "value": 0.4059973112464492,
+  "unit": "1",
+  "note": "exponent p with Sa(2 %)/Sa(5 %) = (5/2)^p, mean over T = 0.2 .. 1.0 s of the same record (A-880, A-883); a property of this record",
+  "tag": "m",
+  "source": "Chapter 45 ratio of two spectra of one record (A-880, A-883, tag c); the Chapter 42 PGA scales both and cancels",
+  "retrieved": "2026-12-04"
+ },
+ "ssi.period_ratio_vs400": {
+  "value": 1.315959508234607,
+  "unit": "1",
+  "note": "T~/T of the column-of-soil model for Vs = 400 m/s, rho 2000 kg/m3, R 10 m, H 10 m, fixed-base T 0.25 s (all tag c, A-884); concept level",
+  "tag": "m",
+  "source": "Chapter 45 soil-column model (A-884, tag c); no ground motion enters",
+  "retrieved": "2026-12-04"
+ },
+ "ssi.zeta_eff_vs400": {
+  "value": 0.09047297978518955,
+  "unit": "1",
+  "note": "damping of the lowest complex mode of the same model with radiation dashpots rho Vs A and rho Vp I (tag c, A-884, A-883); not an impedance-function result",
+  "tag": "m",
+  "source": "Chapter 45 soil-column model with radiation dashpots (A-884, A-883, tag c); no ground motion enters",
+  "retrieved": "2026-12-04"
+ },
+ "isrs.top_floor_zpa_over_ground": {
+  "value": 2.496798269420495,
+  "unit": "1",
+  "note": "peak top-floor acceleration over the peak ground acceleration 0.4209 g read from Chapter 42 (tag m there), exact modal superposition at 5 percent structural damping (A-882, A-883)",
+  "tag": "m",
+  "source": "Chapter 45 ratio of two accelerations of the same record, so the Chapter 42 PGA cancels (A-882, A-883, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "isrs.tuned_top_floor_Sa_mean_3pct": {
+  "value": 12.157328512790022,
+  "unit": "g",
+  "note": "mean over 40 records of the top-floor spectrum value at mode 1 for 3 percent equipment damping; standard error of the mean 0.431 g; records differ only by seed",
+  "tag": "m",
+  "source": "Chapter 45 teaching models (register st, tag c inputs; PGA read from Chapter 42)",
+  "retrieved": "2026-12-04"
+ },
+ "anchor.skid.tension_per_far_anchor": {
+  "value": 5.960303480322075,
+  "unit": "kN",
+  "note": "model A (rigid plate bearing on the concrete) for a 4000 kg skid, h_cg 1.0 m, anchors 1.4 x 0.8 m, horizontal acceleration 0.8969 g (floor-2 ZPA of Chapter 45) and vertical 0.5 of it (A-887)",
+  "tag": "m",
+  "source": "Chapter 45 teaching models (register st, tag c inputs; PGA read from Chapter 42)",
+  "retrieved": "2026-12-04"
+ },
+ "anchor.skid.shear_per_anchor": {
+  "value": 8.798734007315398,
+  "unit": "kN",
+  "note": "same skid and acceleration; the horizontal force shared by four anchors",
+  "tag": "m",
+  "source": "Chapter 45 teaching models (register st, tag c inputs; PGA read from Chapter 42)",
+  "retrieved": "2026-12-04"
+ },
+ "anchor.skid.uplift_onset": {
+  "value": 0.5714285714285715,
+  "unit": "g",
+  "note": "horizontal acceleration at which the overturning moment equals the restoring moment, with vertical = 0.5 x horizontal (A-887)",
+  "tag": "m",
+  "source": "Chapter 45 pure geometry and statics of the skid (A-887, tag c); no ground motion enters",
+  "retrieved": "2026-12-04"
+ },
+ "qual.enveloping_scale": {
+  "value": 3.4180908910304604,
+  "unit": "1",
+  "note": "factor by which a unit-g synthetic table motion (seed 4502, 30 s, A-889) must be scaled for its 5 percent spectrum to envelope the broadened top-floor spectrum at 45 frequencies",
+  "tag": "m",
+  "source": "Chapter 45 teaching models (register st, tag c inputs; PGA read from Chapter 42)",
+  "retrieved": "2026-12-04"
+ },
+ "category.median_capacity_over_design_SC_D": {
+  "value": 2.55212688347159,
+  "unit": "1",
+  "note": "10^(1/p) exp(p beta^2/2) with the local slope p of the Chapter 42 hazard curve above 1/2475 per year, beta 0.4 and a failure target of one tenth of the exceedance rate (A-891, A-883); invented category",
+  "tag": "m",
+  "source": "Chapter 45 power-law slope of the Chapter 42 hazard curve (tag m there) with teaching beta and failure target (A-891, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "combination.directional_rule_over_srss": {
+  "value": 1.127242960381356,
+  "unit": "1",
+  "note": "1.0/0.4/0.4 combination over SRSS for components 45, 30 and 20 kN (teaching values, A-886)",
+  "tag": "m",
+  "source": "Chapter 45 combination rule on teaching component forces (A-886, tag c); no ground motion enters",
+  "retrieved": "2026-12-04"
+ },
+ "loads.gamma_L": {
+  "value": 1.423974639071583,
+  "unit": "1",
+  "note": "design value over mean of the live load at a reliability index 3.0 for a member with resistance COV 0.1 (A-885)",
+  "tag": "m",
+  "source": "Chapter 45 design-point reliability on teaching load statistics (A-885, tag c); no ground motion enters",
+  "retrieved": "2026-12-04"
+ }
+}

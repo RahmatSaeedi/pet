@@ -1,0 +1,32 @@
+partition model: beta = beta0 x sum_i w_i (1 - d_i); w from A-1042
+cause class      w_i     d_i   kept w(1-d)
+------------  ------  ------  ------------
+design          0.30    0.80         0.060
+manufacture     0.20    0.80         0.040
+environment     0.25    0.20         0.200
+maintenance     0.15    0.30         0.105
+software        0.10    0.80         0.020
+sum of weights ................... 1.00
+kept fraction .................... 0.425
+beta0 (Chapter 5 key, tag c) ..... 0.100
+beta with diversity .............. 0.0425
+
+channel q = 3.5232e-03; options for the trip function
+(A) 1oo2 identical          (B) 2oo3 identical
+(C) 2oo4 identical          (D) 2oo3, every pair diverse: beta_div
+(E) two diverse 1oo2 groups in parallel, each internally beta0,
+    the two groups sharing only beta_div
+A: 1oo2 with beta0 ............... 3.6237e-04
+B: 2oo3 with beta0 ............... 3.8242e-04
+C: 2oo4 with beta0 ............... 3.5245e-04
+D: 2oo3 with beta_div ............ 1.8380e-04
+E: two diverse 1oo2: g^2 + beta_div g .. 1.5532e-05
+A / B ............................ 0.9476
+B / C ............................ 1.0850
+B / D (diversity inside the vote) .. 2.081
+B / E ............................ 24.621
+C / E (same four channels) ....... 22.691
+
+floor reading: beta q for each beta
+beta0 q .......................... 3.5232e-04
+beta_div q ....................... 1.4974e-04

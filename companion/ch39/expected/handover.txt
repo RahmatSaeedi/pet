@@ -1,0 +1,73 @@
+Chapter 39 hand-over: tags b m; source and date in the JSON
+inventory.total_activity.shutdown
+   1.7661e+18 Bq (m)
+inventory.group.noble.after_hold
+   6.266e+16 Bq (m)
+inventory.group.halogen.after_hold
+   8.1194e+16 Bq (m)
+inventory.group.alkali.after_hold
+   1.9969e+16 Bq (m)
+inventory.group.tellurium.after_hold
+   3.5515e+16 Bq (m)
+inventory.group.other.after_hold
+   4.5059e+17 Bq (m)
+inventory.Xe-133.shutdown
+   2.0786e+16 Bq (m)
+inventory.I-131.shutdown
+   8.9896e+15 Bq (m)
+inventory.I-133.shutdown
+   2.0847e+16 Bq (m)
+inventory.Cs-137.shutdown
+   3.3507e+14 Bq (m)
+inventory.Kr-88.shutdown
+   1.0363e+16 Bq (m)
+release.RC1.vented.noble_total
+   6.4985e+13 Bq (m)
+release.RC1.vented.I-131
+   3.5805e+09 Bq (m)
+release.RC1.isolated.noble_total
+   4.3733e+13 Bq (m)
+release.RC1.isolated.I-131
+   6.9371e+10 Bq (m)
+release.RC2.vented.noble_total
+   2.1662e+15 Bq (m)
+release.RC2.vented.I-131
+   8.9512e+10 Bq (m)
+release.RC2.isolated.noble_total
+   1.4578e+15 Bq (m)
+release.RC2.isolated.I-131
+   1.7343e+12 Bq (m)
+ar41.release_rate.stack
+   38561 Bq/s (m)
+chi_q.stack.C.500m
+   2.2101e-05 s/m3 (m)
+chi_q.stack.D.500m
+   1.9691e-05 s/m3 (m)
+chi_q.stack.E.500m
+   3.7713e-06 s/m3 (m)
+ar41.concentration.D.500m
+   0.75256 Bq/m3 (m)
+dose.RC1.vented.cloud_kerma.300m
+   1.1536e-05 Gy (m)
+dose.RC1.vented.effective_inhalation.300m
+   4.1921e-07 Sv (m)
+dose.RC1.vented.thyroid_inhalation.300m
+   1.0798e-05 Gy (m)
+dose.RC1.isolated.cloud_kerma.300m
+   1.3221e-05 Gy (m)
+dose.RC1.isolated.effective_inhalation.300m
+   9.6061e-05 Sv (m)
+dose.RC1.isolated.thyroid_inhalation.300m
+   0.0023957 Gy (m)
+dose.RC2.vented.cloud_kerma.300m
+   0.00038441 Gy (m)
+dose.RC2.vented.effective_inhalation.300m
+   1.048e-05 Sv (m)
+dose.RC2.vented.thyroid_inhalation.300m
+   0.00026996 Gy (m)
+dose.RC2.isolated.cloud_kerma.300m
+   0.00043784 Gy (m)
+dose.RC2.isolated.effective_inhalation.300m
+   0.0024015 Sv (m)
+dose.RC2.isolated.thyroid_inhalation.300m
+   0.059892 Gy (m)

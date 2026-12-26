@@ -1,0 +1,42 @@
+WE 48-3 (part 3): net positive suction head
+Vapour pressure: the IF97 equation against the book's own table
+table rows compared (water22) .... 26
+largest |IF97 / table - 1| ....... 2.08e-04
+fit lnp = A - B/T, A ............. 13.2076
+fit B ............................ 4922.8 K
+largest |fit / table - 1| inside the table .. 1.96e-03
+outside the table: fit against IF97 (the fit overestimates):
+   T C    IF97 kPa   fit kPa   fit / IF97 - 1
+   38.0     6.632     7.326   +0.1046
+   40.0     7.384     8.105   +0.0976
+   46.7    10.465    11.266   +0.0765
+   60.0    19.946    20.826   +0.0441
+   80.0    47.415    48.088   +0.0142
+  100.0   101.418   101.512   +0.0009
+
+Suction side: the pump is 3 m below the core top, pool surface at atmosphere
+depth of pump suction below surface .. 11.50 m
+core loss before the pump ........ 2.632 m
+suction pipe 20 m + fittings K=4 .. 3.867 m
+T pool   p_v kPa   NPSHa m   NPSHr m   margin m   NPSHa/NPSHr
+  38.0      6.63     14.73      4.00      10.73       3.68
+  47.0     10.63     14.35      4.00      10.35       3.59
+  60.0     19.95     13.44      4.00       9.44       3.36
+  80.0     47.41     10.66      4.00       6.66       2.66
+ 100.0    101.42      4.99      4.00       0.99       1.25
+ 110.0    143.38      0.53      4.00      -3.47       0.13
+
+At 47 C: how far can the level or the flow move?
+pool level lowered by x m (suction depth shrinks):
+   x  0.0 m   NPSHa  14.35 m   NPSHa - NPSHr  10.35 m
+   x  2.0 m   NPSHa  12.35 m   NPSHa - NPSHr   8.35 m
+   x  5.0 m   NPSHa   9.35 m   NPSHa - NPSHr   5.35 m
+   x  8.0 m   NPSHa   6.35 m   NPSHa - NPSHr   2.35 m
+   x 10.0 m   NPSHa   4.35 m   NPSHa - NPSHr   0.35 m
+flow raised, NPSHr ~ Q^2 and the suction loss ~ Q^2:
+   Q x 1.0   NPSHa  14.35   NPSHr   4.00   margin  10.35 m
+   Q x 1.2   NPSHa  11.49   NPSHr   5.76   margin   5.73 m
+   Q x 1.5   NPSHa   6.23   NPSHr   9.00   margin  -2.77 m
+   Q x 2.0   NPSHa  -5.15   NPSHr  16.00   margin -21.15 m
+water temperature where margin = 0 .. 102.5 C
+saturation pressure there ........ 110.7 kPa

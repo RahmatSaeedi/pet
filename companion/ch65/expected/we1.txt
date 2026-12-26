@@ -1,0 +1,25 @@
+commissioning network of twelve systems
+  EL: feeders [], pre 8, test 10, review 5
+  HV: feeders ['EL'], pre 10, test 14, review 3
+  CW: feeders ['EL'], pre 6, test 8, review 3
+  CA: feeders ['EL'], pre 4, test 5, review 2
+  GS: feeders ['EL'], pre 5, test 6, review 2
+  RM: feeders ['EL', 'HV'], pre 5, test 7, review 3
+  FD: feeders ['EL', 'HV'], pre 4, test 6, review 2
+  TT: feeders ['EL', 'CW', 'CA', 'GS'], pre 7, test 9, review 3
+  DR: feeders ['EL', 'HV', 'RM'], pre 5, test 8, review 3
+  HC: feeders ['EL', 'HV', 'CA', 'GS', 'TT'], pre 9, test 12, review 4
+  WS: feeders ['EL', 'HC'], pre 5, test 7, review 2
+  IT: feeders ['EL', 'RM', 'DR', 'FD'], pre 8, test 12, review 3
+length, both witness days ........ 116 d
+  test start/review end: EL 8/23 HV 46/63 CW 23/34 CA 23/30 GS 23/31 RM 63/73
+  FD 63/71 TT 34/46 DR 75/86 HC 63/79 WS 79/88 IT 86/101
+length, no witness day ........... 91 d
+  test start/review end: EL 8/23 HV 23/40 CW 23/34 CA 23/30 GS 23/31 RM 40/50
+  FD 40/48 TT 34/46 DR 50/61 HC 46/62 WS 62/71 IT 61/76
+length, only HV .................. 114 d
+  test start/review end: EL 8/23 HV 46/63 CW 23/34 CA 23/30 GS 23/31 RM 63/73
+  FD 63/71 TT 34/46 DR 73/84 HC 63/79 WS 79/88 IT 84/99
+length, only DR .................. 116 d
+  test start/review end: EL 8/23 HV 23/40 CW 23/34 CA 23/30 GS 23/31 RM 40/50
+  FD 40/48 TT 34/46 DR 75/86 HC 46/62 WS 62/71 IT 86/101

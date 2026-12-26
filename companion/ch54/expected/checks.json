@@ -1,0 +1,121 @@
+{
+ "rows": [
+  {
+   "what": "temperature 50 mm into a slab after 1 h, face held at 800 C",
+   "a": 412.1108291167122,
+   "b": 411.98607330027164,
+   "diff": 0.0003027239461480127,
+   "differs": "closed-form erfc solution against explicit finite differences (120 cells, r = 1/6)",
+   "label": "same_num",
+   "unit": "C"
+  },
+  {
+   "what": "time for the smoke layer to reach 2.0 m (fast growth)",
+   "a": 75.23230848588767,
+   "b": 72.00000000000018,
+   "diff": 0.042964366652311535,
+   "differs": "separable equation without expansion against the two-layer model with it",
+   "label": "same_trunc",
+   "unit": "s"
+  },
+  {
+   "what": "room pressure before the fire",
+   "a": -5.425223211584176,
+   "b": -5.425223212361328,
+   "diff": 1.4324803500518105e-10,
+   "differs": "Chapter 51's three-room solution against this chapter's one-room balance with the same gaps",
+   "label": "consistency",
+   "unit": "Pa"
+  },
+  {
+   "what": "heat given to the gas in 300 s against heat that left with it plus heat still in the layer",
+   "a": 8077.468709025005,
+   "b": 8012.384314858997,
+   "diff": 0.008057523527548857,
+   "differs": "fire power summed against rho cp (T - T_a) of the gas that left and of the layer",
+   "label": "consistency",
+   "unit": "kJ"
+  },
+  {
+   "what": "time for a detector element to reach 48 K in a steady 800 kW jet",
+   "a": 51.3089060215807,
+   "b": 51.29999999999922,
+   "diff": 0.00017357652446785981,
+   "differs": "closed-form first-order response against 0.05 s steps",
+   "label": "same_num",
+   "unit": "s"
+  },
+  {
+   "what": "agent volume per room volume to reach 14 % oxygen (vented)",
+   "a": 0.40069182935550657,
+   "b": 0.4006935887982917,
+   "diff": 4.391012384659647e-06,
+   "differs": "analytic logarithm against 200000 small additions to the mixing equation",
+   "label": "same_num",
+   "unit": ""
+  },
+  {
+   "what": "share of the fire power left in the gas",
+   "a": 0.3,
+   "b": 0.3733279948040185,
+   "diff": 0.24442664934672842,
+   "differs": "the share taken from a guide against the share that the measured peak pressure of a closed test room asks for",
+   "label": "independent",
+   "unit": ""
+  },
+  {
+   "what": "coefficient of the plume flow",
+   "a": 0.071,
+   "b": 0.0713160303409534,
+   "diff": 0.00445113156272413,
+   "differs": "rounded coefficient in kW, m, kg/s against the dimensional form with g, rho, cp, T",
+   "label": "rerun",
+   "unit": ""
+  },
+  {
+   "what": "ceiling-jet rise at the switch radius, 400 kW",
+   "a": 132.03124999999994,
+   "b": 131.84306862968575,
+   "diff": 0.0014252790177643347,
+   "differs": "the near-axis form against the far form at the radius where they should meet",
+   "label": "consistency",
+   "unit": "K"
+  },
+  {
+   "what": "Chapter 47 retention volume, regenerated here",
+   "a": 531.7721139220984,
+   "b": 531.7721139220984,
+   "diff": 0.0,
+   "differs": "published key against the same function called with the same inputs",
+   "label": "rerun",
+   "unit": "m3"
+  },
+  {
+   "what": "radius where the ceiling-jet rise falls to 48 K (922 kW)",
+   "a": 6.04297328365924,
+   "b": 6.042000000000352,
+   "diff": 0.0001610603941472738,
+   "differs": "inverted power law against stepping outward 1 mm at a time",
+   "label": "same_num",
+   "unit": "m"
+  }
+ ],
+ "values": {
+  "chk.tau": 43.915455905231866,
+  "chk.t_exact": 51.3089060215807,
+  "chk.dtg": 69.65379534179898,
+  "chk.shares": [
+   0.2283604372799894,
+   0.3733279948040185,
+   0.3733686182293144,
+   0.38060072879998236,
+   0.3840401251171839,
+   0.41939660826057046,
+   0.6222133246733643,
+   0.6222810303821906,
+   0.6400668751953065,
+   0.6989943471009508
+  ],
+  "chk.n": 11
+ }
+}

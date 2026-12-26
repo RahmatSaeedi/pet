@@ -1,0 +1,13 @@
+% Chapter 43: lesson g1: expected meetings in the peak hour (l_g1_gates, eq-ch43-overlap).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, width=105mm, height=58mm, xbar, bar width=4.5mm, xmin=0, xmax=5.6, ymin=-0.6, ymax=4.6, ymajorgrids=false, xmajorgrids=true, ytick={0,1,2,3,4}, yticklabels={{دو دروازه، یا بار پیش از اوج},{هر دو با هم},{بار در شش ساعت},{کامیون سریع‌تر},{دروازه مشترک}}, yticklabel style={text=cInk}, xlabel={دیدار در ساعت اوج}]
+\addplot[draw=c3, fill=c3!30, bar shift=0pt] coordinates {(0,0)}; \node[note, text=cInk, anchor=west] at (axis cs:0,0) {$0.0$};
+\addplot[draw=cInkB, fill=cInkB!30, bar shift=0pt] coordinates {(1.5,1)}; \node[note, text=cInk, anchor=west] at (axis cs:1.5,1) {$1.5$};
+\addplot[draw=cInkB, fill=cInkB!30, bar shift=0pt] coordinates {(2.4,2)}; \node[note, text=cInk, anchor=west] at (axis cs:2.4,2) {$2.4$};
+\addplot[draw=cInkB, fill=cInkB!30, bar shift=0pt] coordinates {(3.0,3)}; \node[note, text=cInk, anchor=west] at (axis cs:3.0,3) {$3.0$};
+\addplot[draw=c2, fill=c2!30, bar shift=0pt] coordinates {(4.8,4)}; \node[note, text=cInk, anchor=west] at (axis cs:4.8,4) {$4.8$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

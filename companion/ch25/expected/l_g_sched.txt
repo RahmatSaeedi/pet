@@ -1,0 +1,44 @@
+GBq at delivery from ONE unit; unit masses (element, TeO2 for Te):
+Lu 10 mg, Te 20 g, Cu 500 mg, Mo 20 g
+product  position    1 d    3 d    5 d    7 d
+-------  --------  -----  -----  -----  -----
+Lu-177       trap  903.4   2291   3234   3839
+Lu-177       core    191  510.9  761.8    957
+I-131        trap  57.55  159.5  245.6    318
+I-131        core  14.43     40  61.64  79.89
+Cu-64        trap   1292   1734   1766   1769
+Cu-64        core  293.7  394.3  401.7  402.2
+Mo-99        trap  353.8  842.2   1137   1315
+Mo-99        core  227.6  541.9  731.6  846.1
+
+Weekly demand at delivery, GBq: Lu-177 3000, I-131 400, Cu-64 600, Mo-99 100
+capacity (slot-days): trap 21, core 42; turnaround 1 d per unit
+
+combinations examined ............ 38416
+feasible combinations ............ 9282
+
+Plan: fewest target units, then fewest slot-days
+product  position  T d  units  GBq/unit  GBq total  slot-d
+-------  --------  ---  -----  --------  ---------  ------
+Lu-177       trap    5      1      3234       3234     6.0
+I-131        trap    4      2     204.4      408.7    10.0
+Cu-64        trap    1      1      1292       1292     2.0
+Mo-99        trap    1      1     353.8      353.8     2.0
+total units ...................... 5
+trap slot-days used of capacity .. 20.0
+core slot-days used of capacity .. 0.0
+
+Plan: fewest TRAP slot-days, then fewest units
+product  position  T d  units  GBq/unit  GBq total  slot-d
+-------  --------  ---  -----  --------  ---------  ------
+Lu-177       trap    5      1      3234       3234     6.0
+I-131        core    4      8     51.28      410.2    40.0
+Cu-64        trap    1      1      1292       1292     2.0
+Mo-99        core    1      1     227.6      227.6     2.0
+total units ...................... 11
+trap slot-days used of capacity .. 8.0
+core slot-days used of capacity .. 42.0
+
+naive: all 7 d in the trap: units .. 5
+naive: trap slot-days needed ..... 40.0
+naive feasible ................... 0

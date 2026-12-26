@@ -1,0 +1,554 @@
+{
+ "gammaK.F-18": {
+  "value": 0.1345109529951059,
+  "unit": "uGy m2/(MBq h)",
+  "note": "THE single published name of the F-18 air-kerma-rate constant (the patient lesson reads it by this name); unshielded air kerma rate at 1 m per MBq of F-18: sum y E (mu_en/rho)_air /(4 pi) over 1 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.C-11": {
+  "value": 0.13872302449952206,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of C-11: sum y E (mu_en/rho)_air /(4 pi) over 1 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Ga-68": {
+  "value": 0.1288840855946826,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Ga-68: sum y E (mu_en/rho)_air /(4 pi) over 6 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Cu-64": {
+  "value": 0.025242483676571958,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Cu-64: sum y E (mu_en/rho)_air /(4 pi) over 2 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Zr-89": {
+  "value": 0.033716091202613326,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Zr-89: sum y E (mu_en/rho)_air /(4 pi) over 5 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Tc-99m": {
+  "value": 0.014166897472159363,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Tc-99m: sum y E (mu_en/rho)_air /(4 pi) over 2 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Mo-99": {
+  "value": 0.019629996115886787,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Mo-99: sum y E (mu_en/rho)_air /(4 pi) over 14 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.I-131": {
+  "value": 0.05107684495631466,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of I-131: sum y E (mu_en/rho)_air /(4 pi) over 18 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Lu-177": {
+  "value": 0.004078577620677278,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Lu-177: sum y E (mu_en/rho)_air /(4 pi) over 12 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Co-60": {
+  "value": 0.30563274176439403,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Co-60: sum y E (mu_en/rho)_air /(4 pi) over 2 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Na-24": {
+  "value": 0.4308715281607339,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Na-24: sum y E (mu_en/rho)_air /(4 pi) over 3 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Ar-41": {
+  "value": 0.15572331551108834,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Ar-41: sum y E (mu_en/rho)_air /(4 pi) over 2 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.N-16": {
+  "value": 0.3373422768819809,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of N-16: sum y E (mu_en/rho)_air /(4 pi) over 8 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Mn-56": {
+  "value": 0.20219759667303966,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Mn-56: sum y E (mu_en/rho)_air /(4 pi) over 10 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Al-28": {
+  "value": 0.19797384731456996,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Al-28: sum y E (mu_en/rho)_air /(4 pi) over 1 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Fe-59": {
+  "value": 0.1468352296380878,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Fe-59: sum y E (mu_en/rho)_air /(4 pi) over 7 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Co-57": {
+  "value": 0.01333876800123667,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Co-57: sum y E (mu_en/rho)_air /(4 pi) over 4 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Co-58": {
+  "value": 0.1289257031485048,
+  "unit": "uGy m2/(MBq h)",
+  "note": "unshielded air kerma rate at 1 m per MBq of Co-58: sum y E (mu_en/rho)_air /(4 pi) over 4 photon lines >= 30 keV; lines (a) ENDF/B-VIII.0, mu_en (a) NIST; point source in air",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST X-ray coefficients (air)",
+  "retrieved": "2026-12-23"
+ },
+ "gammaK.Cs-137_with_Ba-137m": {
+  "value": 0.07695863129770593,
+  "unit": "uGy m2/(MBq h)",
+  "note": "per MBq of Cs-137 including its Ba-137m daughter (branch 0.9469945 from the ENDF Cs-137 file); same method as gammaK.*",
+  "tag": "m",
+  "source": "Chapter 32 lesson b2; ENDF/B-VIII.0 decay sublibrary + NIST",
+  "retrieved": "2026-12-23"
+ },
+ "core.fission_rate": {
+  "value": 3.1e+17,
+  "unit": "1/s",
+  "note": "P = 10 MW times 3.1e+10 fissions/J; both inputs (b) benchmark (TECDOC-233/643 convention)",
+  "tag": "m",
+  "source": "Chapter 32 lesson c; register hrr.power, hrr.fissions_per_joule",
+  "retrieved": "2026-12-23"
+ },
+ "core.neutron_birth_rate": {
+  "value": 7.53238e+17,
+  "unit": "1/s",
+  "note": "nu-bar 2.4298 (a, ENDF/B-VIII.0 U-235 thermal) times the fission rate; mixed fissions raise nu-bar by a few percent (not applied)",
+  "tag": "m",
+  "source": "Chapter 32 lesson c; Chapter 6 data",
+  "retrieved": "2026-12-23"
+ },
+ "core.photon_power_born_in_core": {
+  "value": 0.8120632269429,
+  "unit": "MW",
+  "note": "16.350 MeV per fission (Chapter 23's balance, model result m) times the fission rate",
+  "tag": "m",
+  "source": "Chapter 23 l_capture_budget output, read by name",
+  "retrieved": "2026-12-23"
+ },
+ "core.fast_flux_E_above_0p1MeV.core_edge": {
+  "value": 94984000000000.0,
+  "unit": "n/(cm2 s)",
+  "note": "read from Chapter 24 (its own model of the benchmark core edge; tag m there); not recomputed here",
+  "tag": "m",
+  "source": "Chapter 24 l_concrete output, read by name",
+  "retrieved": "2026-12-23"
+ },
+ "n16.rate_per_O16_atom": {
+  "value": 3.4188e-15,
+  "unit": "1/s",
+  "note": "ENDF/B-VIII.0 O-16(n,p) (a) averaged over the Chapter 6 PFNS (a) and scaled by the ANL core-average flux E>5.531 keV (b); the fission-like shape of the flux above 10 MeV is a teaching assumption (c)",
+  "tag": "m",
+  "source": "Chapter 32 lesson d",
+  "retrieved": "2026-12-23"
+ },
+ "n16.concentration_core_exit": {
+  "value": 2218200.0,
+  "unit": "Bq/cm3",
+  "note": "n_O R (1-exp(-lam t)) with the core transit time = active height / ANL channel speed (both b), half-life 7.13 s (a)",
+  "tag": "m",
+  "source": "Chapter 32 lesson d",
+  "retrieved": "2026-12-23"
+ },
+ "n16.photons_per_decay": {
+  "value": 0.73123,
+  "unit": "1",
+  "note": "sum of ENDF/B-VIII.0 N-16 photon line intensities >= 30 keV and >= 1e-4 (6.129 MeV line 0.670)",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 decay sublibrary, dec-007_N_016",
+  "retrieved": "2026-12-23"
+ },
+ "n16.hold_time_per_decade": {
+  "value": 23.6853473165469,
+  "unit": "s",
+  "note": "ln(10)/lam, half-life 7.13 s (a): the water hold time that lowers the N-16 source by a factor of ten",
+  "tag": "m",
+  "source": "Chapter 32 lesson d",
+  "retrieved": "2026-12-23"
+ },
+ "ar41.sigma_th_Ar40": {
+  "value": 0.66,
+  "unit": "b",
+  "note": "absorption cross section at 2200 m/s, 0.660 +- 0.010 b; the same value stands in the NIST neutron table (Sears 1992) and in an EXFOR entry quoting the Atlas",
+  "tag": "b",
+  "source": "NIST neutron scattering lengths and cross sections (Sears 1992); IAEA-NDS EXFOR entry 14568",
+  "retrieved": "2026-12-23"
+ },
+ "ar41.half_life": {
+  "value": 6576.6,
+  "unit": "s",
+  "note": "ENDF/B-VIII.0 (109.61 min)",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 decay sublibrary, dec-018_Ar_041",
+  "retrieved": "2026-12-23"
+ },
+ "ar41.production_rate.open_beam_tube_D_6_cm.section_integrated": {
+  "value": 504690000.0,
+  "unit": "1/s",
+  "note": "PREFERRED of the two open-beam-tube values: isotropic one-sided inlet flux 9.1799e+13 n/(cm2 s) (Chapter 26 key, m) integrated over the whole cross-section of a tube of diameter 6 cm and length 600 cm (Chapter 31 teaching geometry, c) by the exact distance integral (ratio to the axis-disc value 0.8484475; ray-tracing check 0.84810 +- 0.00072, 4,000,000 histories); sigma Ar-40 (b, U-311); n(Ar-40) = air density (a) x Ar mass fraction (a) x abundance (b; the NIST neutron table gives 99.6 %). Valid for no wall return and an isotropic inlet: wall albedo and inlet angle are not known and their direction is not established; scattering and capture in the tube air (mean free path about 20 m) not counted, negligible in the first centimetres where most of it is made",
+  "tag": "m",
+  "source": "Chapter 32 lesson f2 (l_d4_offaxis)",
+  "retrieved": "2026-12-23"
+ },
+ "ar41.production_rate.open_beam_tube_D_6_cm.axis_disc": {
+  "value": 594840000.0,
+  "unit": "1/s",
+  "note": "FIRST PASS, superseded by .section_integrated: the axis flux of a disc source (inlet 9.1799e+13 n/(cm2 s), m; diameter 6 cm and length 600 cm, c) applied to the whole cross-section. It runs 17.9% above .section_integrated (that base) because the flux is smaller near the wall; same sigma (b) and n(Ar-40) as there",
+  "tag": "m",
+  "source": "Chapter 32 lesson d2",
+  "retrieved": "2026-12-23"
+ },
+ "ar41.production_rate.vault_air": {
+  "value": 48130000.0,
+  "unit": "1/s",
+  "note": "vault.thermal_flux.room_balance (m; room size c; an order-of-magnitude estimate, defensible range 0.9e6 to 7e6, so this rate shares a factor of about 4 down and 2 up) times Ar-40 density (a, b), sigma (b) and the air volume; unventilated, production only. Until 2026-12-23 it was 3.915e8, on a flux that counted every neutron as slow inside the room",
+  "tag": "m",
+  "source": "Chapter 32 lesson h2",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_yield.whole_water_target.simulated_low": {
+  "value": 29900000000.0,
+  "unit": "1/(s uA)",
+  "note": "neutrons per second and microampere, whole water target (all channels), 18 MeV protons stopped in water with 97 % O-18, the water alone (no foil, body or collimator); simulation with MCNP6. Main reaction only, this chapter: 8.20e+09. Simulation and measurement disagree by a factor of 2 to 3: carry both",
+  "tag": "b",
+  "source": "Konheiser et al., arXiv:1903.02453; data doi 10.14278/rodare.114 (CC BY 4.0)",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_yield.whole_water_target.simulated_high": {
+  "value": 32100000000.0,
+  "unit": "1/(s uA)",
+  "note": "neutrons per second and microampere, whole water target (all channels), 18 MeV protons stopped in water with 97 % O-18, the water alone (no foil, body or collimator); simulation with FLUKA. Main reaction only, this chapter: 8.20e+09. Simulation and measurement disagree by a factor of 2 to 3: carry both",
+  "tag": "b",
+  "source": "Konheiser et al., arXiv:1903.02453; data doi 10.14278/rodare.114 (CC BY 4.0)",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_yield.whole_water_target.measured_low": {
+  "value": 11150000000.0,
+  "unit": "1/(s uA)",
+  "note": "neutrons per second and microampere, whole water target (all channels), 18 MeV protons stopped in water with 97 % O-18, the water alone (no foil, body or collimator); the paper says that two measurements (Mendez et al. 2005; Hagiwara et al. 2011) lie close to this value, which is the IAEA yield of the 18F channel alone; those papers were not opened. Main reaction only, this chapter: 8.20e+09. Simulation and measurement disagree by a factor of 2 to 3: carry both",
+  "tag": "b",
+  "source": "Konheiser et al., arXiv:1903.02453; data doi 10.14278/rodare.114 (CC BY 4.0)",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_yield.whole_water_target.measured_high": {
+  "value": 15500000000.0,
+  "unit": "1/(s uA)",
+  "note": "neutrons per second and microampere, whole water target (all channels), 18 MeV protons stopped in water with 97 % O-18, the water alone (no foil, body or collimator); measurement of Hagiwara et al. 2011 with the correction printed in a footnote of the paper, +- 1.03e9; that paper was not opened. Main reaction only, this chapter: 8.20e+09. Simulation and measurement disagree by a factor of 2 to 3: carry both",
+  "tag": "b",
+  "source": "Konheiser et al., arXiv:1903.02453; data doi 10.14278/rodare.114 (CC BY 4.0)",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_mean_energy.whole_water_target.simulated_low": {
+  "value": 2.73,
+  "unit": "MeV",
+  "note": "mean neutron energy, whole water target (all channels), 18 MeV protons stopped in water with 97 % O-18, the water alone (no foil, body or collimator); FLUKA; integrated by this book from the published bins",
+  "tag": "b",
+  "source": "Konheiser et al., arXiv:1903.02453; data doi 10.14278/rodare.114 (CC BY 4.0)",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_share_above_5MeV.whole_water_target.simulated_low": {
+  "value": 0.147,
+  "unit": "1",
+  "note": "share of the neutrons above 5 MeV, whole water target (all channels), 18 MeV protons stopped in water with 97 % O-18, the water alone (no foil, body or collimator); FLUKA; integrated by this book from the published bins. The NUMBER above 5 MeV per proton agrees with this chapter's main reaction within 3 %",
+  "tag": "b",
+  "source": "Konheiser et al., arXiv:1903.02453; data doi 10.14278/rodare.114 (CC BY 4.0)",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_mean_energy.whole_water_target.simulated_high": {
+  "value": 2.92,
+  "unit": "MeV",
+  "note": "mean neutron energy, whole water target (all channels), 18 MeV protons stopped in water with 97 % O-18, the water alone (no foil, body or collimator); MCNP6; integrated by this book from the published bins",
+  "tag": "b",
+  "source": "Konheiser et al., arXiv:1903.02453; data doi 10.14278/rodare.114 (CC BY 4.0)",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_share_above_5MeV.whole_water_target.simulated_high": {
+  "value": 0.163,
+  "unit": "1",
+  "note": "share of the neutrons above 5 MeV, whole water target (all channels), 18 MeV protons stopped in water with 97 % O-18, the water alone (no foil, body or collimator); MCNP6; integrated by this book from the published bins. The NUMBER above 5 MeV per proton agrees with this chapter's main reaction within 3 %",
+  "tag": "b",
+  "source": "Konheiser et al., arXiv:1903.02453; data doi 10.14278/rodare.114 (CC BY 4.0)",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_rate.O18_water_target_after_foil": {
+  "value": 410030000000.0,
+  "unit": "1/s",
+  "note": "one neutron per 18O(p,n)18F event = F-18 per proton after one foil (1.3139e-03, Chapter 28 m) times the protons per second for 50 uA (c); other neutron sources (foil, target body, collimators) and other channels of 18O and 16O are not included, so it is a LOWER value for the whole machine. Published yields of the whole water target are 1.4 to 3.9 times this value: see cyclotron.neutron_yield.whole_water_target.*. IAEA recommended (p,n) cross section since 2026-12-23 (TENDL before: 4.473e11)",
+  "tag": "m",
+  "source": "Chapter 32 lesson h; Chapter 28 hand-over, read by name",
+  "retrieved": "2026-12-23"
+ },
+ "vault.thermal_flux.ceiling_all_slow": {
+  "value": 11540000.0,
+  "unit": "n/(cm2 s)",
+  "note": "the same balance with p = 1: every neutron of the source becomes slow INSIDE the room. A ceiling of the model, not an estimate",
+  "tag": "m",
+  "source": "Chapter 32 lesson j2",
+  "retrieved": "2026-12-23"
+ },
+ "vault.thermal_flux.measured_rule_low": {
+  "value": 866000.0,
+  "unit": "n/(cm2 s)",
+  "note": "phi = c S / A with the lowest average c measured in concrete rooms for source energies 0.5 to 14 MeV, c = 1.33 (b, Ishikawa, Sugita and Nakamura 1989, Table 1; an average over positions); S is the main reaction only, a lower value",
+  "tag": "m",
+  "source": "Chapter 32 lesson j2; ishikawa1989",
+  "retrieved": "2026-12-23"
+ },
+ "vault.thermal_flux.measured_rule_high": {
+  "value": 1820000.0,
+  "unit": "n/(cm2 s)",
+  "note": "phi = c S / A with the highest average c measured in concrete rooms for source energies 0.5 to 14 MeV, c = 2.80 (b, Ishikawa, Sugita and Nakamura 1989, Table 1; an average over positions); S is the main reaction only, a lower value",
+  "tag": "m",
+  "source": "Chapter 32 lesson j2; ishikawa1989",
+  "retrieved": "2026-12-23"
+ },
+ "cyclotron.neutron_mean_energy.O18_water_target": {
+  "value": 6.0,
+  "unit": "MeV",
+  "note": "yield-weighted mean of the isotropic-CM lab energy over the slowing-down path; cross-section table of Chapter 28 (TENDL-2019 shape; only the shape enters a mean), PSTAR (b); no angular distribution. Ground-state F-18 only and 18O(p,n) only: UPPER side; published spectra of the whole target have a mean of 2.7 to 2.9 MeV (cyclotron.neutron_yield.whole_water_target.*)",
+  "tag": "m",
+  "source": "Chapter 32 lesson h",
+  "retrieved": "2026-12-23"
+ },
+ "vault.thermal_flux.room_balance": {
+  "value": 3492000.0,
+  "unit": "n/(cm2 s)",
+  "note": "4 p S / (A (1 - albedo)); S = cyclotron.neutron_rate x targets, wall area c (A-622); slow albedo 0.774 and return fraction p = 0.302 from Chapter 33's constants of the NIST concrete (m). Not a bound in either direction: c is on the upper side, S is a lower value. With measured c and published S the range is 0.9e6 to 7e6. The coefficient c = phi A / S is 5.36, measured rooms gave 1.33 to 2.80 (Ishikawa et al. 1989, averages over positions). Until 2026-12-23 the value was 2.84e7 (p = 1, assumed albedo 0.90)",
+  "tag": "m",
+  "source": "Chapter 32 lesson h2",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photon_power_per_element.cooling_1_d": {
+  "value": 966.67,
+  "unit": "W",
+  "note": "summation of the Chapter 22 network (ENDF/B-VIII.0, a) for one standard element after the ten-cycle history of Chapter 22's register; nuclide coverage by line data 0.917; U-239/Np-239 photons not included; no self-absorption in the fuel; fission products only: Cs-134 and Eu-154 (neutron capture) absent",
+  "tag": "m",
+  "source": "Chapter 32 lesson g; Chapter 22 network",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photons_per_s_per_element.cooling_1_d": {
+  "value": 9883000000000000.0,
+  "unit": "1/s",
+  "note": "same inventory, photons per second from the line data of the covered nuclides",
+  "tag": "m",
+  "source": "Chapter 32 lesson g",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photon_power_per_element.cooling_7_d": {
+  "value": 521.78,
+  "unit": "W",
+  "note": "summation of the Chapter 22 network (ENDF/B-VIII.0, a) for one standard element after the ten-cycle history of Chapter 22's register; nuclide coverage by line data 0.995; U-239/Np-239 photons not included; no self-absorption in the fuel; fission products only: Cs-134 and Eu-154 (neutron capture) absent",
+  "tag": "m",
+  "source": "Chapter 32 lesson g; Chapter 22 network",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photons_per_s_per_element.cooling_7_d": {
+  "value": 5188000000000000.0,
+  "unit": "1/s",
+  "note": "same inventory, photons per second from the line data of the covered nuclides",
+  "tag": "m",
+  "source": "Chapter 32 lesson g",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photon_power_per_element.cooling_30_d": {
+  "value": 242.6,
+  "unit": "W",
+  "note": "summation of the Chapter 22 network (ENDF/B-VIII.0, a) for one standard element after the ten-cycle history of Chapter 22's register; nuclide coverage by line data 0.997; U-239/Np-239 photons not included; no self-absorption in the fuel; fission products only: Cs-134 and Eu-154 (neutron capture) absent; Cs-134 would add about 1% to 2% to the air kerma rate (own estimate, l_g5_cs134)",
+  "tag": "m",
+  "source": "Chapter 32 lesson g; Chapter 22 network",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photons_per_s_per_element.cooling_30_d": {
+  "value": 2284000000000000.0,
+  "unit": "1/s",
+  "note": "same inventory, photons per second from the line data of the covered nuclides",
+  "tag": "m",
+  "source": "Chapter 32 lesson g",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photon_power_per_element.cooling_100_d": {
+  "value": 93.25,
+  "unit": "W",
+  "note": "summation of the Chapter 22 network (ENDF/B-VIII.0, a) for one standard element after the ten-cycle history of Chapter 22's register; nuclide coverage by line data 0.998; U-239/Np-239 photons not included; no self-absorption in the fuel; fission products only: Cs-134 and Eu-154 (neutron capture) absent",
+  "tag": "m",
+  "source": "Chapter 32 lesson g; Chapter 22 network",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photons_per_s_per_element.cooling_100_d": {
+  "value": 894500000000000.0,
+  "unit": "1/s",
+  "note": "same inventory, photons per second from the line data of the covered nuclides",
+  "tag": "m",
+  "source": "Chapter 32 lesson g",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photon_power_per_element.cooling_1_a": {
+  "value": 9.24,
+  "unit": "W",
+  "note": "summation of the Chapter 22 network (ENDF/B-VIII.0, a) for one standard element after the ten-cycle history of Chapter 22's register; nuclide coverage by line data 0.998; U-239/Np-239 photons not included; no self-absorption in the fuel; fission products only: Cs-134 and Eu-154 (neutron capture) absent; Cs-134 would add about 16% to 31% to the air kerma rate (own estimate, l_g5_cs134)",
+  "tag": "m",
+  "source": "Chapter 32 lesson g; Chapter 22 network",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photons_per_s_per_element.cooling_1_a": {
+  "value": 111000000000000.0,
+  "unit": "1/s",
+  "note": "same inventory, photons per second from the line data of the covered nuclides",
+  "tag": "m",
+  "source": "Chapter 32 lesson g",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photon_power_per_element.cooling_10_a": {
+  "value": 1.44,
+  "unit": "W",
+  "note": "summation of the Chapter 22 network (ENDF/B-VIII.0, a) for one standard element after the ten-cycle history of Chapter 22's register; nuclide coverage by line data 0.998; U-239/Np-239 photons not included; no self-absorption in the fuel; fission products only: Cs-134 and Eu-154 (neutron capture) absent; Cs-134 would add about 5% to 10% to the air kerma rate (own estimate, l_g5_cs134)",
+  "tag": "m",
+  "source": "Chapter 32 lesson g; Chapter 22 network",
+  "retrieved": "2026-12-23"
+ },
+ "spent.photons_per_s_per_element.cooling_10_a": {
+  "value": 14660000000000.0,
+  "unit": "1/s",
+  "note": "same inventory, photons per second from the line data of the covered nuclides",
+  "tag": "m",
+  "source": "Chapter 32 lesson g",
+  "retrieved": "2026-12-23"
+ },
+ "hotcell.peak_activity.teaching_week": {
+  "value": 71.9,
+  "unit": "GBq",
+  "note": "sum of the entries of the teaching week (A-624; FDG batch (c) with its activity ON ARRIVAL, 80 min after the end of bombardment; until 2026-12-24 the end-of-bombardment activity was used; Ch 5-basis demand per cycle (m) divided by weeks per cycle)",
+  "tag": "m",
+  "source": "Chapter 32 lesson i",
+  "retrieved": "2026-12-23"
+ },
+ "hotcell.peak_kerma_yardstick.teaching_week": {
+  "value": 0.002742,
+  "unit": "Gy/h",
+  "note": "sum over entries of A x Gamma_K at 1 m, one shared cell, no shield; FDG activity on arrival (until 2026-12-24: end of bombardment, 4.22e-3). It falls on another day than hotcell.peak_activity",
+  "tag": "m",
+  "source": "Chapter 32 lesson i",
+  "retrieved": "2026-12-23"
+ },
+ "patient.self_shield_factor.uncollided_lower": {
+  "value": 0.44722603892748103,
+  "unit": "1",
+  "note": "patient-to-bare-point ratio, LOWER member of the bracket: uniform water cylinder of radius 12 cm (c) with mu 0.0958 /cm (Chapter 2, a), uncollided photons only, chord integral of the printed torso equation; scattered photons are not counted, so the true ratio is higher. Carry the bracket [this, .comparator_implied], not a point. Applied to gammaK.F-18 it gives the patient air-kerma constant",
+  "tag": "m",
+  "source": "Chapter 32 lesson l",
+  "retrieved": "2026-12-23"
+ },
+ "patient.self_shield_factor.comparator_implied": {
+  "value": 0.6839591717363519,
+  "unit": "1",
+  "note": "patient-to-bare-point ratio, published member: comparator_tg108 0.092 uSv m2/(MBq h) (b, quoted by Soliman et al. 2018 and Alfuraih et al. 2021; the report itself was not opened, U-310) over gammaK.F-18 (m: lines (a), mu_en (a)); it divides an EFFECTIVE dose by an air kerma, so it is not a pure body factor: TG-108 itself uses 0.143 uSv m2/(MBq h) for the bare point and a body factor 0.64 (patient.self_shield_factor.tg108_quoted; Alfuraih et al. 2021). Own Monte Carlo: patient.self_shield_factor.mc_*",
+  "tag": "m",
+  "source": "Chapter 32 lesson l",
+  "retrieved": "2026-12-23"
+ },
+ "patient.self_shield_factor.mc_far": {
+  "value": 0.7446793858612175,
+  "unit": "1",
+  "note": "air kerma of ALL photons, body over bare point, far away and square to the axis; Monte Carlo of a water cylinder of radius 12 cm and length 155 cm (c), n = 4000000, standard error 0.0011",
+  "tag": "m",
+  "source": "Chapter 32 lesson l (l_patient_mc)",
+  "retrieved": "2026-12-23"
+ },
+ "patient.self_shield_factor.mc_at_1m": {
+  "value": 0.6210715701718053,
+  "unit": "1",
+  "note": "same body, detector 1 m from the axis at mid height; includes the extent of the body as well as absorption and scatter; standard error 0.0013",
+  "tag": "m",
+  "source": "Chapter 32 lesson l (l_patient_mc)",
+  "retrieved": "2026-12-23"
+ },
+ "patient.self_shield_factor.tg108_quoted": {
+  "value": 0.64,
+  "unit": "1",
+  "note": "body factor of AAPM TG-108 as quoted in the open full text of Alfuraih et al. 2021 (0.143 uSv m2/(MBq h) for the bare point x 0.64 = 0.092); their own phantom with an FDG distribution gives 0.65. TG-108 itself was not opened (U-310)",
+  "tag": "b",
+  "source": "alfuraih2021, quoting tg108",
+  "retrieved": "2026-12-23"
+ },
+ "n16.pipe_kerma_rate.maximum": {
+  "value": 133020.0,
+  "unit": "uGy/h",
+  "note": "largest air kerma rate 1 m from the axis of the teaching outlet pipe (30 cm, 40 m, c); line source, no wall, no absorption in the water: UPPER end; lower end = n16.pipe_kerma_rate.maximum_uncollided",
+  "tag": "m",
+  "source": "Chapter 32 lesson e2",
+  "retrieved": "2026-12-23"
+ },
+ "n16.pipe_kerma_rate.maximum_uncollided": {
+  "value": 80900.0,
+  "unit": "uGy/h",
+  "note": "the same place, only the photons that cross the water without a collision: 0.606 of the kerma without water, averaged over all points of the pipe and all directions; no wall",
+  "tag": "m",
+  "source": "Chapter 32 lesson e2",
+  "retrieved": "2026-12-23"
+ },
+ "bolt.kerma_rate.at_exit": {
+  "value": 182350.0,
+  "unit": "uGy/h",
+  "note": "10 g plain steel bolt (0.01 % Co, 1 % Mn, c) after one cycle in the graphite row; Mn-56, Fe-59, Co-60 and Mn-54 (Mn-54 with a declared teaching fast flux of 1e13, A-633)",
+  "tag": "m",
+  "source": "Chapter 32 lesson g",
+  "retrieved": "2026-12-23"
+ },
+ "bolt.kerma_rate.after_1_a": {
+  "value": 115.89,
+  "unit": "uGy/h",
+  "note": "the same bolt a year later; Mn-54 is 20 of it with the declared fast flux 1e13 (c), 10 to 60 for 0.5 to 3e13. Until 2026-12-24 without Mn-54: 95.8",
+  "tag": "m",
+  "source": "Chapter 32 lesson g",
+  "retrieved": "2026-12-23"
+ }
+}

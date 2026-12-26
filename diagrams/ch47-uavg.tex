@@ -1,0 +1,11 @@
+% Chapter 47: average degree of consolidation against Tv, data ch47-uavg.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{axis}[bookplot, width=105mm, height=66mm, xmin=0, xmax=1.5, ymin=0, ymax=105, xlabel={زمان بی‌یکا $T_\mathrm v$}, ylabel={درجه تحکیم (درصد)}]
+ \addplot[s1] table[x=Tv, y=U, col sep=comma] {data/ch47-uavg.csv};
+ \foreach \x/\y in {0.197/50,0.848/90} {\edef\t{\noexpand\draw[cInkB, densely dotted] (axis cs:\x,0) -- (axis cs:\x,\y) -- (axis cs:0,\y);\noexpand\fill[c5] (axis cs:\x,\y) circle (1.8pt);}\t}
+ \node[note, text=cInk, anchor=west] at (axis cs:0.22,48) {$T_\mathrm v=0.197$}; \node[note, text=cInk, anchor=north west] at (axis cs:0.86,88) {$T_\mathrm v=0.848$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

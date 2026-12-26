@@ -1,0 +1,12 @@
+scanner                 AFOV cm  TOF ps  s cps/kBq  NECR kcps  at kBq/mL
+----------------------  -------  ------  ---------  ---------  ---------
+Discovery MI (5 rings)     25.0     382       20.8        266       20.8
+Biograph Vision            26.1     214       16.4        306       32.0
+Omni Legend                32.0    none       44.4        501       17.8
+Quadra, MRD 85            106.0     228       83.0       1613       27.5
+Quadra, MRD 322           106.0     230      176.0       2956       27.5
+uMI Panorama GS           148.2     189      176.3       3350       57.6
+uEXPLORER                 194.0       -      174.0       2000          -
+HS-1 (teaching, k = 1)     26.1       -          -        262       33.9
+- = not read in a verified source (HS-1: not defined); none = the
+scanner has no time of flight

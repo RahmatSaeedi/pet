@@ -1,0 +1,25 @@
+U-235 thermal fission, ENDF/B-VIII.0: group half-lives (s)
+group  lambda 1/s  T1/2 s     a_i
+-----  ----------  ------  ------
+1        0.013336  51.976  0.0350
+2        0.032739  21.172  0.1807
+3         0.12078   5.739  0.1725
+4         0.30278   2.289  0.3868
+5         0.84949   0.816  0.1586
+6           2.853   0.243  0.0664
+
+Precursors (ENSDF via LiveChart): half-life, P_n, nearest group
+nuclide  T1/2 s  lambda 1/s  P_n %  group
+-------  ------  ----------  -----  -----
+Br-87     55.68     0.01245    2.6      1
+I-137      24.5     0.02829   7.14      2
+Br-88     16.34     0.04242   6.58      2
+I-138      6.26      0.1107   5.44      3
+Rb-93      5.84      0.1187   1.39      3
+Br-89     4.357      0.1591   13.7      3
+Rb-94     2.702      0.2565   10.5      4
+As-85     2.021       0.343   62.9      4
+
+longest group half-life .......... 51.98 s
+Br-87 half-life .................. 55.68 s
+group 1 of the ANL set, half-life .. 54.6 s

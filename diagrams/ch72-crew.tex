@@ -1,0 +1,16 @@
+% Chapter 72: three plans, six people, week by week
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \foreach \w/\a/\b/\d in {1/4/0/0,2/4/3/0,3/4/3/3,4/4/3/3,5/0/0/3,6/0/0/3} {
+    \pgfmathsetmacro\x{1.7*(\w-1)}
+    \ifnum\a>0 \filldraw[draw=c1, fill=c1!25] (\x,0) rectangle (\x+1.2,0.45*\a); \node at (\x+0.6,0.225*\a) {$\a$}; \fi
+    \ifnum\b>0 \filldraw[draw=c2, fill=c2!25] (\x,0.45*\a) rectangle (\x+1.2,0.45*\a+0.45*\b); \node at (\x+0.6,0.45*\a+0.225*\b) {$\b$}; \fi
+    \ifnum\d>0 \filldraw[draw=c4, fill=c4!20] (\x,0.45*\a+0.45*\b) rectangle (\x+1.2,0.45*\a+0.45*\b+0.45*\d); \node at (\x+0.6,0.45*\a+0.45*\b+0.225*\d) {$\d$}; \fi
+    \node[note] at (\x+0.6,-0.3) {هفته $\w$};}
+  \draw[cRule] (-0.3,0) -- (10,0); \draw[sLimit, line width=1.1pt] (-0.3,2.7) -- (10,2.7); \node[anchor=south east, text=cInk] at (10,2.72) {شش نفر};
+  \filldraw[draw=c1, fill=c1!25] (10.6,3.9) rectangle (10.95,4.2); \node[anchor=west] at (11.0,4.05) {آزمون‌ها};
+  \filldraw[draw=c2, fill=c2!25] (10.6,3.3) rectangle (10.95,3.6); \node[anchor=west] at (11.0,3.45) {آموزش};
+  \filldraw[draw=c4, fill=c4!20] (10.6,2.7) rectangle (10.95,3.0); \node[anchor=west] at (11.0,2.85) {بستن بندهای باز};
+\end{tikzpicture}}
+\end{document}

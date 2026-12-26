@@ -1,0 +1,23 @@
+DS-VI tasks 1 and 2: the loss of the grid in the catalogue
+events in the catalogue .......... 26
+  (published key) ................ 26
+sum of their frequencies ......... 1.4111 /a
+E1: frequency .................... 1 /a
+E1: functions touched directly ... RC,HR
+E2: frequency .................... 0.001 /a
+E2: functions touched directly ... RC,HR
+E1 / E2 plant state .............. AOO / DBA
+
+three frequencies of the same event, and a life of 40 a
+chapter  f /a  mean number  P(>=1 in 1 a)  state
+-------  ----  -----------  -------------  -----
+37        1.0           40          0.632    AOO
+38        0.2            8          0.181    AOO
+36        0.1            4          0.095    AOO
+
+share of the catalogue that this ONE event is
+counted by events ................ 0.0385
+counted by frequency ............. 0.7087
+sum of the other 25 .............. 0.4111 /a
+by frequency, with 0.2 in place of 1 .. 0.3273
+by frequency, with 0.1 in place of 1 .. 0.1956

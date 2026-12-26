@@ -1,0 +1,21 @@
+% Chapter 31: the campus allocation in two variables (analysis fixed at 0.375 place). Data: expected/l_g_alloc.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=112mm, height=66mm, xmin=0, xmax=8, ymin=0, ymax=2.8, xmajorgrids=true,
+      xlabel={جایگاه‌های سیلیکون، $x$}, ylabel={لوله باریکه، $z$}, xtick={0,...,8}, ytick={0,1,2}]
+    \addplot[draw=none, fill=c3!18] coordinates {(0,0)(6.410,0)(6.410,0.215)(4.625,2)(0,2)} \closedcycle;
+    \addplot[s2] coordinates {(6.410,0)(6.410,2.5)};
+    \addplot[s4] coordinates {(0,2)(7.2,2)};
+    \addplot[s1] coordinates {(4.125,2.5)(6.625,0)};
+    \foreach \x/\y in {6.410/0,5.625/1,4.625/2} \edef\tmp{\noexpand\fill[c1] (axis cs:\x,\y) circle (2.2pt);}\tmp;
+    \node[draw=cInk, fill=white, circle, inner sep=1.6pt, line width=0.9pt] at (axis cs:6.410,0.215) {};
+    \node[note, anchor=west] at (axis cs:6.52,0.33) {رأس $(6.41,0.215)$};
+    \node[note, anchor=south] at (axis cs:6.42,2.5) {تقاضای سیلیکون};
+    \node[note, anchor=south] at (axis cs:1.6,2.02) {بیشترین تعداد لوله};
+    \node[note, anchor=south] at (axis cs:3.9,2.48) {هفت جایگاه};
+    \node[note, anchor=east] at (axis cs:5.5,1.0) {یک لوله کامل};
+    \node[note] at (axis cs:2.2,0.8) {ناحیه شدنی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

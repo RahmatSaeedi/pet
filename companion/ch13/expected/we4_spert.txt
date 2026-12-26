@@ -1,0 +1,30 @@
+SPERT I D-12/25 step tests (IDO-16883 Table C-I)
+runs in the table (kept) ......... 47
+runs above 1.1 $ ................. 37
+l/beta from (rho$ - 1)/alpha0 .... 8.088 ms
+  the report's fit of the same tests .. 8.16 ms
+  from noise, sub-critical core .. 8.3 +- 0.4 ms
+
+runs with 10 <= alpha0 <= 300 .... 38
+P_max = c alpha0^n: n ............ 1.688
+                    c ............ 0.1508 MW
+published fit: n ................. 1.72
+               c ................. 0.13 MW
+best c with n fixed at 2 (NF) .... 0.03776 MW
+E_peak = c alpha0^n: n ........... 0.563
+                     c ........... 0.3814 MW s
+E_peak at the two ends ........... 1.34 and 8.90 MW s at 10.2 and 218 1/s
+
+NF reading of the energy coefficient gamma$ ($ per MW s)
+alpha0 1/s  from P_max  from E_peak
+----------  ----------  -----------
+10.2            0.0643       0.0621
+40.0            0.0750       0.1020
+53.0            0.0813       0.1068
+104.0           0.1161       0.1664
+115.0           0.1148       0.1787
+139.0           0.1251       0.1890
+145.0           0.1243       0.1834
+167.0           0.1279       0.1893
+218.0           0.1527       0.1999
+exponent of gamma$ ~ alpha0^m, m = 2 - n .. 0.312

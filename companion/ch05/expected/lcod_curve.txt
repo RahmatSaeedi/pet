@@ -1,0 +1,33 @@
+annual fixed cost A (million) .... 0.8337
+annual fixed cost B (million) .... 3.6259
+break-even volume D* ............. 10154 doses/a
+catchment FDG need (Ch 1) ........ 4310 doses/a
++ hospitals A, B (reachable) ..... 7810 doses/a
++ hospital C as well ............. 8810 doses/a
+
+doses/a  A per dose  B per dose
+-------  ----------  ----------
+2000            737        1858
+4310            513         886
+6000            459         649
+7810            427         509
+8810            415         457
+10154           402         402
+15000           376         287
+20000           362         226
+
+Annual cost of B over A (million) on each volume basis
+basis          doses/a  B - A
+-------------  -------  -----
+catchment         4310   1.61
+reachable net     7810   0.64
+all hospitals     8810   0.37
+catchment with the 10-a demand ramp .. 1.89 M/a
+
+Thought experiment: volume 4310 or 15000 (1/2 each)
+policy        E[cost] M/a  per E[dose]
+------------  -----------  -----------
+build B now          4.06        420.6
+buy A now            3.92        406.3
+wait, choose         3.26        337.3
+value of waiting (best now - wait) .. 0.67 M/a

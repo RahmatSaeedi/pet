@@ -1,0 +1,92 @@
+Two walls of 120 pieces: 20 measured, 0 bad; 60 measured, 2 bad and put right
+  (A-1276)
+east: at most left ............... 15
+west: at most in the wall, left .. 9, 7
+
+bad M  east: 0 of 20  west: 2 or fewer of 60
+-----  -------------  ----------------------
+5             0.3950                  0.5000
+7             0.2691                  0.2195
+8             0.2215                  0.1361
+9             0.1819                  0.0815
+10            0.1491                  0.0473
+11            0.1220                  0.0267
+14            0.0660                  0.0042
+15            0.0536                  0.0022
+16            0.0434                  0.0011
+
+the three terms of the west wall
+  M = 9: 0.0014  0.0147  0.0654
+  M = 10: 0.0006  0.0076  0.0390
+
+twenty more measurements, no bad piece among them: at most left (east, west)
+nothing .......................... 15, 7
+the same twenty of the east again .. 15, 7
+twenty new ones in the west ...... 15, 4
+twenty new ones in the east ...... 7, 7
+
+an inspector who recognises only a share s of the bad pieces: at most left
+s    east  west  same 20 again  20 new east  20 new west
+---  ----  ----  -------------  -----------  -----------
+1.0    15     7             15            7            4
+0.9    17     9             15            8            5
+0.8    19    11             16            9            7
+0.7    22    13             17           10            8
+
+first look with 0.7, then a perfect tool: same 20, 20 new east .. 15, 8
+finds in the west (of 60) for which its bound is still below 15
+  0:4  1:6  2:7  3:9  4:10  5:12  6:13  7:14  8:16  9:17
+pieces measured in the west, with two finds
+  30:19  35:16  40:13  45:11  50:10  60:7
+
+mean number left (east, west); walls differ from each other with correlation
+  rho
+mean share  rho 0.001  rho 0.02  rho 0.05   rho 0.2
+----------  ---------  --------  --------  --------
+0.01         1.0, 0.7  0.7, 1.4  0.5, 1.7  0.2, 1.9
+0.02         2.0, 1.2  1.4, 1.6  1.0, 1.8  0.3, 2.0
+0.05         4.9, 2.9  3.6, 2.4  2.4, 2.2  0.8, 2.1
+0.10         9.8, 5.8  7.1, 3.8  4.9, 3.0  1.7, 2.2
+every number of bad pieces equally likely beforehand .. 4.5, 2.9
+the two crews: upper 95 % value of the share, 0 of 20, 2 of 60 .. 0.139, 0.101
+
+All inputs varied at once, 5000 cases, sees every bad piece
+statement                                      10 %   25 %   50 %
+--------------------------------------------  -----  -----  -----
+more may be left in the east                  1.000  0.969  0.856
+at least twice as many                        0.784  0.718  0.651
+twenty new pieces lower the east bound more   1.000  0.992  0.905
+twenty new pieces in the east lower its boun  1.000  1.000  1.000
+
+All inputs varied at once, 5000 cases, sees 0.7 to 1 of the bad, own value per
+  wall
+statement                                      10 %   25 %   50 %
+--------------------------------------------  -----  -----  -----
+more may be left in the east                  0.987  0.948  0.844
+at least twice as many                        0.684  0.645  0.614
+twenty new pieces lower the east bound more   1.000  0.989  0.907
+twenty new pieces in the east lower its boun  1.000  1.000  0.999
+finds in the east: 0 or 1; in the west: 2 plus or minus 1 (10 and 25 %), plus
+  or minus 2 (50 %)
+the last statement cannot fail with a perfect inspector: it is a theorem, not
+  a finding
+
+The other aim: bad pieces found tonight, mean of twenty new pieces, mean share
+  0.02 (east, west)
+  correlation 0.0001: left; found tonight .. 2.00, 1.20; 0.40, 0.40
+  correlation 0.05: left; found tonight .. 0.97, 1.81; 0.19, 0.60
+  twenty new in the east, finds 0, 1, 2, 3: at most left 7, 10, 13, 16
+
+What a plan decided after the first result does to the rule (worst case over
+  all numbers of bad pieces)
+  tonight's plan: at least one of two sentences false .. 0.1200 at 16, 22
+  tonight's plan: sentence on the east false .. 0.0737 at 16
+  two walls, numbers fixed before: at least one false .. 0.0974
+  one in forty for each wall: at least one false .. 0.0478
+  one in forty for each wall: at most left .. 18, 9
+
+By hand: one fraction per step
+  east, from 10 bad: 10: 0.1491  11: 0.1220  12: 0.0996  13: 0.0812  14:
+  0.0660  15: 0.0536  16: 0.0434
+  west, 9 bad: 0.0014, times 10.38 = 0.0147, times 4.45 = 0.0654; sum 0.0815
+  west, 10 bad: 0.0006, times 11.76 = 0.0076, times 5.11 = 0.0390; sum 0.0473

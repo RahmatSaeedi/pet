@@ -1,0 +1,17 @@
+Lesson e3: the purification loop as a well-mixed tank with removal
+(bypass flow and removal efficiency from Chapter 55's A-1085)
+flow 5.0 m3/h, efficiency per pass 0.9
+pool volume     V m3  turnover h  removal 1/h   e-fold h  10x h  100x h
+register        200.0      40.00     0.02250     44.44  102.34  204.67
+geometry        240.0      48.00     0.01875     53.33  122.80  245.61
+
+geometry volume / register volume .. 1.200
+clean-up time ratio (same ratio, tau ~ V) .. 1.200
+
+steady state for a long-lived species fed at S (Bq/s): C = S / (eta Q)
+  register  C = 800.0 Bq/m3 per Bq/s, inventory C V = 160000.0 Bq per Bq/s
+  geometry  C = 800.0 Bq/m3 per Bq/s, inventory C V = 192000.0 Bq per Bq/s
+
+two beds in series, each with eta = 0.9
+  one pass ....................... 0.900
+  two passes ..................... 0.990

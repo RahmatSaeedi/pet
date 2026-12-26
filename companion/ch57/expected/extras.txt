@@ -1,0 +1,43 @@
+Numbers of the text outside the lesson programs
+share of lines below 0.45 MeV and above .. 0.8304, 0.1622
+behind the wall, share of the lines above 0.45 MeV .. 97.5 %
+lead 0 mm: low group, high group .. 8.304e-01, 1.622e-01
+lead 10 mm: low group, high group .. 3.467e-02, 4.504e-02
+lead 20 mm: low group, high group .. 1.513e-03, 1.265e-02
+lead 30 mm: low group, high group .. 6.648e-05, 3.587e-03
+
+shell of 35 mm lead: mass ........ 1707 kg
+   load over the whole foot, over the ring .. 18.0, 128 kPa
+
+pressure of 1 K at constant volume .. 345.6 Pa
+temperature change that fakes the whole 50 Pa .. 0.145 K
+true leak, pressure after 600 s .. 46.3 Pa
+same, 0.1 K warmer / cooler ...... 80.8, 11.7 Pa
+leak at 100 Pa ................... 2.88 L/h
+air to lose for 50 Pa ............ 0.355 L
+cell and laboratory, against outside .. -10.08, -5.43 Pa
+inflow if the leaks open to the laboratory .. 0.39 L/h
+Chapter 39 hall leak of 3 % per day, per hour .. 0.125 %/h
+
+iodine to the bed per week ....... 27.16 MBq
+peak and trough of the sawtooth .. 59.9, 32.7 MBq
+share of the plateau after 4 weeks (constant feed) .. 91.1 %
+bed DF with the bypass: share captured .. 99.87 %
+
+availability, product ............ 0.98077
+availability, parts wait while the cell stands .. 0.98087
+load at which one cell is full, two, three .. 31.4, 62.8, 94.2 cell-h/week
+mean wait at the load of the lesson, 2 and 3 cells .. 1.84, 0.25 h
+F-18 left after the mean wait, 2 and 3 cells .. 0.498, 0.909
+mean wait at the ceiling load, 1, 2, 3 cells .. 20.3, 9.0, 5.5 h
+load for a mean wait of 0.5 h, 1, 2, 3 cells .. 3.5, 23.5, 50.8 cell-h/week
+load for a mean wait of 1 h, 1, 2, 3 cells .. 6.5, 31.9, 63.0 cell-h/week
+F-18 left after 0.5 h ............ 0.827
+cells when the load is multiplied by 0.5, 0.75, 0.9, 1.1, 1.25, 1.5
+load ............................. 1, 1, 2, 2, 2, 2
+
+hole, front: straight, scattered, sum .. 3.14, 2.79, 5.94 uGy/h
+hole, desk: straight, scattered, sum .. 249.41, 0.20, 249.62 uGy/h
+wall, front: straight, scattered, sum .. 3.14, 2.52, 5.66 uGy/h
+wall, desk: straight, scattered, sum .. 0.18, 0.17, 0.35 uGy/h
+desk / front with scatter ........ 42.0

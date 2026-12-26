@@ -1,0 +1,26 @@
+% Chapter 14: excess reactivity of the benchmark core with the rods out over
+% two cycles (40.14 full-power days, 7-day outage): linear burnup loss between
+% the published start and end values, xenon (worth in the core, 1.5 x share)
+% and samarium. Grey: what xenon takes.
+% Data: diagrams/data/ch14-cycle.csv (companion/ch14/l_cycle.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=0, xmax=88, ymin=0, ymax=5800,
+      xlabel={زمان ($\mathrm{d}$)}, ylabel={واکنش‌پذیری اضافی ($\mathrm{pcm}$)},
+      xtick={0,10,20,30,40,50,60,70,80}, ytick={0,1000,2000,3000,4000,5000}]
+    \path[name path=topa] (axis cs:0,5280) -- (axis cs:40.14,3339);
+    \path[name path=topb] (axis cs:47.14,4986) -- (axis cs:87.28,3339);
+    \addplot[name path=ca, s1, restrict x to domain=0:40.2] table[x=t_d, y=core_pcm, col sep=comma] {data/ch14-cycle.csv};
+    \addplot[name path=cb, s1, restrict x to domain=47.1:88] table[x=t_d, y=core_pcm, col sep=comma] {data/ch14-cycle.csv};
+    \addplot[cInkB!22] fill between[of=topa and ca];
+    \addplot[cInkB!22] fill between[of=topb and cb];
+    \node[text=cInk, font=\small] at (axis cs:20,3000) {زنون};
+    \node[text=cInk, font=\small] at (axis cs:67,2900) {زنون};
+    \node[note, text=cInk, anchor=north] at (axis cs:13,900) {سوختگی: روزی $48\ \mathrm{pcm}$};
+    \draw[sLimit] (axis cs:40.14,0) -- (axis cs:40.14,5800); \draw[sLimit] (axis cs:47.14,0) -- (axis cs:47.14,5800);
+    \node[note, rotate=90] at (axis cs:43.6,3300) {توقف هفت‌روزه};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.8,5330) {$5300$: راه‌اندازی بی‌زنون};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

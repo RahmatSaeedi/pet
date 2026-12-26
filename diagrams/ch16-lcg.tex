@@ -1,0 +1,18 @@
+% Chapter 16, lesson g-random: the generator x' = (5x + 3) mod 16 from seed 7
+% walks through all sixteen remainders before it repeats.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \foreach \v in {0,...,15} {
+    \node[draw=cInkB, fill=cFill, circle, minimum size=7mm, inner sep=0pt, text=cInk] (n\v) at ({90-22.5*\v}:31mm) {$\v$};}
+  \node[draw=c2, fill=c2!20, line width=1.1pt, circle, minimum size=7mm, inner sep=0pt, text=cInk] at ({90-22.5*7}:31mm) {$7$};
+  \foreach \a/\b/\i in {7/6/1,6/1/2,1/8/3,8/11/4,11/10/5,10/5/6}
+    \draw[-{Stealth[length=2mm]}, c1, line width=0.9pt] (n\a) -- (n\b);
+  \foreach \a/\b in {5/12,12/15,15/14,14/9,9/0,0/3,3/2,2/13,13/4,4/7}
+    \draw[-{Stealth[length=1.6mm]}, cRule, line width=0.6pt] (n\a) -- (n\b);
+  \node[note, anchor=west] at (4.1,-1.1) {نارنجی: دانه، $7$};
+  \node[note, anchor=west, text=cInk] at (4.1,0.9) {$x'=(5x+3)\bmod 16$};
+  \node[note, anchor=west] at (4.1,0.2) {آبی: شش عدد اول};
+  \node[note, anchor=west] at (4.1,-0.4) {$6,\ 1,\ 8,\ 11,\ 10,\ 5$};
+\end{tikzpicture}}
+\end{document}

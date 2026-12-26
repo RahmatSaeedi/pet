@@ -1,0 +1,24 @@
+dp Pa  v m/s  Q m3/s  Q m3/h
+-----  -----  ------  ------
+5.0     2.89    3.46   12471
+12.5    4.56    5.48   19718
+25.0    6.45    7.75   27885
+50.0    9.13   10.95   39436
+
+door area ........................ 2.0 m2
+Cd ............................... 0.60
+rho air .......................... 1.20 kg/m3
+
+target reduction ratio ........... 100
+N 1/h  t_mix min  t_half  t_plug  openings/h
+-----  ---------  ------  ------  ----------
+10          27.6     4.2     6.0         2.2
+20          13.8     2.1     3.0         4.3
+40           6.9     1.0     1.5         8.7
+t_mix = ln(ratio)/N: perfectly mixed room, the REFERENCE case.
+t_plug = 1/N: ideal one-way (piston) flow; faster by ln(ratio) = 4.61.
+openings/h = 60/t_mix: a MIXED-room ceiling (plug flow: 60 / t_plug = N).
+
+two-way exchange through an open door, 3 K (Chapter 51, read by name)
+net flow that just stops it ...... 0.507 m3/s
+the same flow over the door area .. 0.253 m/s

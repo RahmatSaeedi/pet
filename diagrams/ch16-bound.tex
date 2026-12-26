@@ -1,0 +1,31 @@
+% Chapter 16, lesson d-bound: a slow neutron meets a free proton (left) and a
+% proton held in a water molecule (right). Schematic, not to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1mm, y=1mm]
+  \tikzset{np/.style={circle, draw=cInk, line width=0.8pt, inner sep=0pt}}
+  % free
+  \node[np, fill=c1!35, minimum size=6mm] (n1) at (0,0) {$n$};
+  \node[np, fill=c2!40, minimum size=6mm] (p1) at (24,0) {$\mathrm H$};
+  \draw[flow] (n1.east) -- (p1.west);
+  \draw[flow, c2] (p1.east) -- +(16,0);
+  \draw[flow, c1] (p1.north west) -- +(-7,10);
+  \node[note, text=cInk, anchor=north] at (22,-7) {هیدروژن آزاد: به‌تنهایی پس می‌زند};
+  \node[note, anchor=north] at (22,-13) {انرژی چند الکترون‌ولت و بالاتر};
+  % bound
+  \begin{scope}[xshift=76mm]
+    \node[np, fill=c1!35, minimum size=6mm] (n2) at (-8,0) {$n$};
+    \node[np, fill=c2!40, minimum size=6mm] (p2) at (16,0) {$\mathrm H$};
+    \node[np, fill=cFill, minimum size=11mm] (o) at (28,6) {$\mathrm O$};
+    \node[np, fill=c2!40, minimum size=6mm] (p3) at (40,0) {$\mathrm H$};
+    \draw[cInk, line width=1.6pt] (p2) -- (o) -- (p3);
+    \draw[flow] (n2.east) -- (p2.west);
+    \draw[flow, c1] (p2.north west) -- +(-7,10);
+    \draw[cInkB, line width=0.6pt, <->] (12,-5) to[bend right=25] (20,-5);
+    \draw[cInkB, line width=0.6pt, <->] (36,-5) to[bend right=25] (44,-5);
+    \draw[cInkB, line width=0.6pt, <->] (22,14) to[bend left=25] (34,14);
+    \node[note, text=cInk, anchor=north] at (20,-7) {هیدروژن مقید: با کل مولکول پس می‌زند};
+    \node[note, anchor=north] at (20,-13) {زیر حدود یک الکترون‌ولت};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

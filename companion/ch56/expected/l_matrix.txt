@@ -1,0 +1,17 @@
+Screening matrix: class of each load in each zone (placeholders A-1116)
+zone            yoke  plug  cask  drum
+--------------  ----  ----  ----  ----
+corridor           B     B     B     A
+bay                C     C     B     B
+over_equipment     C     C     C     B
+over_pool          C     C     C     B
+
+cells in class A ................. 1
+cells in class B ................. 7
+cells in class C ................. 8
+yoke over the pool: dry energy at 3 m .. 264.8 kJ
+yoke over the pool: energy at core top .. 184.5 kJ
+class of the dry value ........... C
+class of the wet value ........... C
+cells that change class with a 2x lower E_high .. 3
+cells that change class with a 2x higher E_low .. 1

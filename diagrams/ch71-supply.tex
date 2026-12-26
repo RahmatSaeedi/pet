@@ -1,0 +1,19 @@
+% Chapter 71: lesson d-supply: days without FDG, own and common part
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=112mm, height=58mm, xbar stacked, bar width=5mm, xmin=0, xmax=2.15, ymin=0.4, ymax=4.6, y dir=reverse, ytick={1,...,4},
+    yticklabels={دو فروشنده هم‌نوع,دو فروشنده ناهم‌نوع,سیکلوترون (خط فصل ۶۶) و فروشنده,سیکلوترون و فروشنده}, xlabel={روز بدون محصول در سال}]
+    \addplot[draw=c1, fill=c1!30] coordinates {(0.506,1) (0.600,2) (0.568,3) (0.360,4)};
+    \addplot[draw=c5, fill=c5!45] coordinates {(1.250,1) (0.250,2) (0.237,3) (0.150,4)};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.78,1) {$30$ نوبت};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.87,2) {$15$ نوبت};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.83,3) {$14$ نوبت};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.53,4) {$9$ نوبت};
+  \end{axis}
+  \draw[c1, fill=c1!30] (0.6,-1.85) rectangle ++(0.35,0.25);
+  \node[note, text=cInk, anchor=west] at (1.0,-1.73) {دو خرابی جدا};
+  \draw[c5, fill=c5!45] (4.6,-1.85) rectangle ++(0.35,0.25);
+  \node[note, text=cInk, anchor=west] at (5.0,-1.73) {علت مشترک};
+\end{tikzpicture}}
+\end{document}

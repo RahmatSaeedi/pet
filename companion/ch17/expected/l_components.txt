@@ -1,0 +1,32 @@
+thermal absorption shares of the LEU plate cell (flat flux,
+Chapter 9 thermal cell):
+part            share
+-------------  ------
+U-235 fission  0.7517
+U-235 capture  0.1306
+U-238          0.0147
+Al             0.0310
+water          0.0719
+sum .............................. 1.0000
+
+independent components, relative 1 sd (%), and what they move:
+component                       tag    u %  moves (w = water)
+------------------------------  ---  -----  -----------------
+nu-bar U-235 (th)                 a  0.454         nSf1, nSf2
+sigma_f U-235 (th)                a  0.238    nSf2, Sa2x0.752
+sigma_g U-235 (th)                a  1.307          Sa2x0.131
+sigma_g U-238 (th)                a  0.709         Sa2x0.0147
+sigma_g Al-27 (th)                a  1.299          Sa2x0.031
+sigma_g H-1 (th)                  a  0.210   Sa2x0.0719, Sa2w
+I_f U-235 (epithermal fission)    a  1.818               nSf1
+fast absorption of fuel           c  2.000                Sa1
+H slowing-down (common)           c  1.500          S12, S12w
+fuel S12 (own)                    c  0.500                S12
+water S12 (own)                   c  0.500               S12w
+fast transport (common)           c  2.000            D1, D1w
+fuel D1 (own)                     c  1.000                 D1
+water D1 (own)                    c  1.000                D1w
+thermal transport (common)        c  2.000            D2, D2w
+fuel D2 (own)                     c  1.000                 D2
+water D2 (own)                    c  1.000                D2w
+water fast absorption             c  5.000               Sa1w

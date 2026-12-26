@@ -1,0 +1,146 @@
+{
+ "asbuilt.true_count_estimate": {
+  "note": "Chapman estimate of the true item count from two independent inventories (A-1255, c)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "count",
+  "value": 1876.5900056785918
+ },
+ "baseline.consistent_share": {
+  "note": "3 consistent of 7776 sets of editions, each edition fits only the listed editions of its sources (A-1247, c)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "fraction",
+  "value": 0.00038580246913580245
+ },
+ "capture.chapman_se_demo": {
+  "note": "delta-method standard error of n1 n2 / m for 30, 24, 12 (A-1241, c); exact sd of the Chapman form for N = 60 is 10.124; built in Chapter 41, not taught here",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "count",
+  "value": 9.486832980505138
+ },
+ "chain.dose_rate_uncertainty": {
+  "note": "relative uncertainty of the rate behind the lead, delta method with the two model errors; inputs: Chapter 32 gammaK.F-18 (m there), Chapter 34 atten.mu_Pb_511keV_total (m there), half-life (a), relative uncertainties (c, A-1251); not taught in the chapter",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "1",
+  "value": 0.2630242037318513
+ },
+ "closure.factor_per_round": {
+  "note": "1 - p (1 - q), p 0.55, q 0.15 (A-1243, c)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "1",
+  "value": 0.5325
+ },
+ "closure.total_finds_over_R0": {
+  "note": "1 / (1 - q), q 0.15 (A-1243, c); branching-process mean of all defects ever found per initial defect",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "1",
+  "value": 1.1764705882352942
+ },
+ "docs.any_holder_stale_fraction": {
+  "note": "fraction of time at least one of 40 holders is stale, revisions shared, E[max delay] = tau H_k (A-1246, c); the wrong independent-streams answer is 0.98168",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "fraction",
+  "value": 0.348093611897597
+ },
+ "docs.stale_fraction_of_time": {
+  "note": "1 - exp(-r E[D]) for any delay law, r 0.05 per week, E[D] 2.0 weeks (A-1246, c); Chapter 41 A-809 corresponds to r E[D] = 0.02020",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "fraction",
+  "value": 0.09516258196404048
+ },
+ "escape.catch_correlation": {
+  "note": "correlation of two checks' catch events, q 0.1, p 0.6, p_blind 0.1 (A-1240, c)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "1",
+  "value": 0.09090909090909093
+ },
+ "escape.checks_needed_mixture": {
+  "note": "checks to reach escape 0.02 (A-1240, c) when q = 0.1; independent checks need 5",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "count",
+  "value": 16.0
+ },
+ "escape.mixture_at_reference_n": {
+  "note": "escape through n = 5 checks with a shared blind condition: q 0.1 (A-1240, c), p 0.6, p_blind 0.1; (1 - p)^5 is 0.01024, the product of five records of 0.55 is 0.01845",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "fraction",
+  "value": 0.06826500000000002
+ },
+ "graph.spectral_radius": {
+  "note": "growth rate of walk counts on the 12-document graph (A-1250, c); not taught in the chapter",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "1",
+  "value": 1.272019649514069
+ },
+ "graph.we1_AB_affected": {
+  "note": "exact over all subsets of the 17 arrows, p_affect 0.3 (A-1250, c), change of the shield calculation",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "fraction",
+  "value": 0.047836265478187846
+ },
+ "merge.overlap_probability": {
+  "note": "two branches of 12 edits among 400 files, exact (A-1248, c)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "fraction",
+  "value": 0.30975945557375606
+ },
+ "tolerance.three_sigma_over_worst": {
+  "note": "3 sigma of eight uniform contributions over their worst-case sum 17.50 mm (A-1254, c)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "1",
+  "value": 0.6620931557860839
+ },
+ "trace.coverage_requirement_to_test": {
+  "note": "share of requirements that reach a test through two Boolean products, seed 63 (A-1245, c)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "fraction",
+  "value": 0.7333333333333333
+ },
+ "turnover.admissible_orders": {
+  "note": "linear extensions of the ten-package prerequisite order (A-1256, c)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "count",
+  "value": 12816.0
+ },
+ "verification.greedy_minus_exact": {
+  "note": "greedy cover size minus exact minimum on the 24-requirement, 10-activity instance (A-1244, c)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 63 teaching models (register group da63, A-1240 ... A-1258, tag c; A-1242 tag b)",
+  "tag": "m",
+  "unit": "count",
+  "value": 1.0
+ }
+}

@@ -1,0 +1,119 @@
+c-ac: kettle
+I, R ............................. 8.70 A, 26.45 ohm
+1 kg water 20 to 100 C ........... 334 kJ, 167 s, 0.093 kWh
+sin2 at 0,30..150 deg ............ 0.00, 0.25, 0.75, 1.00, 0.75, 0.25
+peak of 230 V .................... 325.3 V
+loss in 1 ohm for 20 kW at 230 V / 20 kV .. 7561 / 1 W
+c-power: one fan of 22.5 kW, pf 0.85
+S, Q, angle, delay ............... 26.5 kVA, 13.9 kvar, 31.8 deg, 1.77 ms
+capacitor to 0.95 ................ 6.55 kvar, S 23.7 kVA, less 10.5 %
+45 kW at 0.85 + 32 kW at 1.0 ..... S 81.9, arithmetic 84.9
+c-three
+  at 0 deg ....................... +0.000, -0.866, +0.866; -0.00; 1.500
+  at 30 deg ...................... +0.500, -1.000, +0.500; +0.00; 1.500
+  at 90 deg ...................... +1.000, -0.500, -0.500; +0.00; 1.500
+  at 200 deg ..................... -0.342, +0.985, -0.643; +0.00; 1.500
+fan current three-phase / single .. 38.2 / 115.1 A
+neutral 40, 10, 10 A ............. 30.0 A
+400 / sqrt3 ...................... 230.9 V
+d-load: kettles and coincidence
+ten kettles, 3 min in 30, mean on .. 1.0
+P(more than 3 of 10 at 0.1) ...... 0.0128
+d-xfmr
+loading, copper loss ............. 0.1148, 0.224 kW
+efficiency at evening load ....... 98.55 %
+no-load energy per year, one / two .. 19.3 / 38.5 MWh
+full-load loss, best loading ..... 19.2 kW, 0.360
+drop at full load pf 0.85, at evening .. 4.01, 0.41 %
+e-cable: 2 fans, 35 mm2, 120 m
+I; R at 20, 70, 90 C ............. 76.4 A; 0.4914, 0.5880, 0.6266 ohm/km
+R, X of the cable ................ 70.6, 9.6 mohm
+drop running ..................... 8.61 V, 2.15 %
+heater of the same kW, fan ....... 32.5 / 38.2 A
+one fan starting ................. 255 A, drop 3.34 %
+drop if pf 0.85 were used ........ 7.17 %
+heat per metre, total ............ 10.30 W/m, 1.24 kW
+ampacity, K = 1 K m/W, 30 to 90 C .. 179 A
+same at 45 C ambient ............. 155 A
+ampacity 70 mm2 .................. 253 A
+drop, 70 mm2 ..................... 1.16 %
+heat per metre with R at 40 C .... 9.3 W/m
+conductor temperature at I ....... 40 C (R at 70 C)
+e-sc
+Z grid, transformer .............. 0.64, 6.00 mohm
+current, magnitudes added, c = 1.00 .. 34.8 kA
+vector Z, I c = 1.00 / 1.05 ...... 6.64 mohm, 34.79 / 36.53 kA
+cable 120 m cold ................. 59.7 mohm
+current at its end, c = 1.00 ..... 3.71 kA
+diesel X, current, ratio ......... 96 mohm, 2.41 kA, 14.5
+end of cable on diesel ........... 1.91 kA
+kappa, peak c = 1.00 / 1.05 ...... 1.582, 77.8 / 81.7 kA
+35 mm2: seconds from 90 to 250 C .. 1.8 s
+35 mm2 at the bus current ........ 0.021 s
+normal evening current / fault ... 265 A, 131 x
+e-earth
+body alone 1000 ohm, 230 V ....... 230 mA
+earth rod 33.5 + 5 ohm: I, frame .. 6.0 A, 200 V, body 200 mA
+35 mm2 return, 120 m: loop, I, frame .. 118 mohm, 1.90 kA, 113 V
+frame current / earth-only current .. 317
+the same loop on the diesel, first instant
+  ................................ 1.40 kA
+depth of the dip at the bus: grid / diesel (g-pq)
+fault at 3/4 of the fan cable, grid: I, bus
+  ................................ 4.87 kA, 95 %
+fault at the cable end: bus grid, diesel .. 96, 49 %
+length below which the bus is under 400/560
+  ................................ 19 m
+f-batt / f-ups
+AC side, DC, at battery .......... 28.2, 7.0, 30.00 kW
+I at end ......................... 79.37 A
+  0.25 h: I t, Peukert ........... 19.8, 36.7 Ah
+  0.5 h: I t, Peukert ............ 39.7, 65.4 Ah
+  1.0 h: I t, Peukert ............ 79.4, 116.5 Ah
+  2.0 h: I t, Peukert ............ 158.7, 207.6 Ah
+  4.0 h: I t, Peukert ............ 317.5, 369.8 Ah
+k = 1.15 at 2 h .................. 195.8 Ah
+design ........................... 285.4 Ah
+after the scanners stop .......... 14.68 kW, energy 37.0 against 60.0 kWh
+sections, 79.4 A 0.5 h then ...... 38.8 A 1.5 h: 65.4, 124.2 Ah
+  terms of section 2 ............. 207.6 - 83.4
+sections, sum of I^k t taken directly .. 21.6 A^k h / H
+  ten-hour capacity from it ...... 129.6 Ah
+peak kVA: second scanner idle / at its mean
+  ................................ 104.53 / 112.11
+battery current in the 3 s ....... 279 A
+10 s of energy ................... 370 kJ, 0.103 kWh, 0.14 % of 2 h
+UPS loading, loss, efficiency .... 0.261, 3.58 kW, 88.7 %
+UPS heat a year .................. 31.4 MWh
+g-harm
+rms of 1, 1/5, 1/7 ............... 1.0298
+THD of these, of 1/h to 13 ....... 24.6, 27.3 %
+one harmonic voltage, grid ....... 0.268 V, 0.116 %
+orders to 49, to 25 .............. 16, 8
+sum to 49: grid, diesel; to 25: diesel .. 0.46, 6.8; 4.8 %
+neutral, third 40 % of 20 A ...... 24 A
+i-timeline
+fridge ........................... 251 kJ, 4180 s = 70 min
+  fan speed share, pressure share at 4 s .. 0.50, 0.25
+  fan speed share, pressure share at 10 s
+  ................................ 0.29, 0.08
+  fan speed share, pressure share at 15 s
+  ................................ 0.21, 0.04
+works / dark in the first 10 s ... 35.2 / 129.0 kW, 21 %
+fuel for 12 h .................... 532 L
+fuel for 1000 L .................. 22.6 h
+c-pu: everything on 250 kVA
+grid, transformer, diesel ........ 0.0010, 0.00937, 0.15; base 360.8 A
+times base: grid side / diesel ... 96.4 / 6.67
+g-harm, g-pq on the diesel
+source reactance ratio ........... 14.67
+voltage distortion, grid / diesel .. 0.465 / 6.8 %
+pulse 90 kVA, grid / diesel ...... 0.37 / 5.1 %
+i-shed: only 100 kW left while 166 kW is carried
+first slope for 50 kW ............ -5.0 Hz/s
+deficit .......................... 66 kW
+  time to 49.0 Hz: 66, 15 kW ..... 0.15, 0.66 s
+  time to 47.5 Hz: 66, 15 kW ..... 0.37, 1.63 s
+  time to 45.0 Hz: 66, 15 kW ..... 0.72, 3.17 s
+  drop 83 kW after 0.3 s: lowest .. 47.98 Hz
+  back after ..................... 1.16 s

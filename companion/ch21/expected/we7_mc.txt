@@ -1,0 +1,20 @@
+WE 21-7: Monte Carlo of the wall temperature at the hottest point
+samples, tolerance = k sigma ..... 20000, k = 2
+nominal hot plate: T_b, T_w (no F_E) .. 45.99  72.92 C
+MC mean and sd of T_w ............ 82.16  3.55 C
+MC quantile at 0.9772 ............ 89.45 C
+mixed method (product x RSS) ..... 89.65 C
+deterministic (all worst) ........ 100.65 C
+fraction of MC above the mixed value .. 0.0210
+Gaussian reading mean + k sd ..... 89.26 C
+  mixed - Gaussian ............... +0.39 K
+  MC quantile - Gaussian (skew + noise) .. +0.19 K
+  sampling sd of the MC quantile .. 0.07 K
+what the mixed formula assumes (linear in the factors):
+  systematic only ................ 82.10 C
+  Gaussian sum, items independent .. 89.22 C
+  bulk and film random parts fully correlated .. 89.65 C
+  correlation effect (full corr - Gaussian sum) .. +0.43 K
+  skew + noise (MC quantile - Gaussian sum) .. +0.24 K
+MC quantile, its sampling sd, n .. 89.45 +- 0.07 C, n = 20000
+mixed factors in the full model (film h at hot T_b) .. 89.04 C

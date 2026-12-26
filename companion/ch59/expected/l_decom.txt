@@ -1,0 +1,52 @@
+inner surface walls + roof ....... 96.0 m2
+active fraction (teaching) ....... 0.50
+concrete  wait a  Co-60 Bq/g  Eu-152 Bq/g  depth cm   m3    t
+--------  ------  ----------  -----------  --------  ---  ---
+ordinary       0    7.02e-01     1.43e+00       5.3  2.6  5.9
+ordinary       5    3.64e-01     1.10e+00       1.5  0.7  1.6
+ordinary      10    1.89e-01     8.55e-01       0.0  0.0  0.0
+ordinary      30    1.36e-02     3.07e-01       0.0  0.0  0.0
+selected       0    7.02e-02     1.43e-01       0.0  0.0  0.0
+selected       5    3.64e-02     1.10e-01       0.0  0.0  0.0
+selected      10    1.89e-02     8.55e-02       0.0  0.0  0.0
+selected      30    1.36e-03     3.07e-02       0.0  0.0  0.0
+Eu-152 / Co-60 ratio after a 0 a wait (ordinary) .. 2.032
+Eu-152 / Co-60 ratio after a 30 a wait (ordinary) .. 22.594
+
+volume of a 10 cm layer over the active area .. 4.8 m3
+volume of a 20 cm layer over the active area .. 9.6 m3
+volume of a 30 cm layer over the active area .. 14.4 m3
+volume of a 40 cm layer over the active area .. 19.2 m3
+volume of a 60 cm layer over the active area .. 28.8 m3
+volume of one centimetre of the whole inner skin (active area) .. 0.48 m3
+wall thickness of zone a (Chapter 34) .. 202.9 cm
+removal depth / wall thickness (ordinary, no wait) .. 0.0263
+Co-60: depth at the end of operation .. 0.00 cm
+  slope Lambda x lambda .......... 1.9725 cm/a
+  years of waiting until the depth is zero .. 0.00 a
+Eu-152: depth at the end of operation .. 5.33 cm
+  slope Lambda x lambda .......... 0.7681 cm/a
+  years of waiting until the depth is zero .. 6.94 a
+Lambda = 12 cm: depth, volume .... 4.26 cm
+  volume over the active area .... 2.05 m3
+Lambda = 15 cm: depth, volume .... 5.33 cm
+  volume over the active area .... 2.56 m3
+Lambda = 18 cm: depth, volume .... 6.40 cm
+  volume over the active area .... 3.07 m3
+
+second hours column, ordinary concrete, 500 h/a against 1000 h/a
+h/a   Co Bq/g  Eu Bq/g  x* cm    m3     t  wait a
+----  -------  -------  -----  ----  ----  ------
+500      0.70     1.43   5.33  2.56   5.9    6.94
+1000     1.40     2.85  15.73  7.55  17.4   20.48
+depth change from doubling the hours .. 10.40 cm
+concrete to remove, 1000 h/a over 500 h/a .. 2.951
+
+SUM RULE (Co-60 and Eu-152 together; this is the published depth), 500 h/a, by
+    flux
+sum rule, flux x 1: depth at the end of operation .. 11.33 cm
+sum rule, flux x 1: mass over the active area .. 12.5 t
+sum rule, flux x 1: years of waiting to zero .. 10.65 a
+sum rule, flux x 2: depth at the end of operation .. 21.73 cm
+sum rule, flux x 2: mass over the active area .. 24.0 t
+sum rule, flux x 2: years of waiting to zero .. 22.05 a

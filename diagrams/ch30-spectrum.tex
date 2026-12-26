@@ -1,0 +1,14 @@
+% Chapter 30: teaching HPGe spectrum of Cs-137 (counts per 1 keV channel,
+% log axis). Data: diagrams/data/ch30-spectrum.csv (companion/ch30/l_d_spectrum.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=800, ymin=1, ymax=1e5, ymode=log,
+      xlabel={انرژی (keV)}, ylabel={شمارش در هر کانال}]
+    \addplot[s1] table[x=E, y=counts, col sep=comma] {data/ch30-spectrum.csv};
+    \node[note, anchor=south west] at (axis cs:500,25000) {قله $661.7\ \mathrm{keV}$};
+    \node[note, anchor=south] at (axis cs:477,4000) {لبه کامپتون};
+    \node[note, anchor=south] at (axis cs:184,4200) {قله پس‌پراکندگی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

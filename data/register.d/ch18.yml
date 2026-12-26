@@ -1,0 +1,68 @@
+# Chapter 18 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group materials18 (tag b): element densities read from NIST
+# XrayMassCoef Table 1 (Hubbell & Seltzer), https://physics.nist.gov/PhysRefData/
+# XrayMassCoef/tab1.html, accessed 2026-11-21 (same source as Chapter 6's
+# materials06). Group ch18 (tag c): teaching values of Chapter 18 (detectors,
+# synthetic measurement records), ledger ids A-340 ... A-359. Nothing here is a
+# setting, a limit or a procedure of any instrument or reactor.
+
+materials18:
+  title_fa: "چگالی عنصرهای پایش‌گر و آشکارساز (فصل ۱۸)"
+  density_Rh:
+    {value: 12.41, unit: "g/cm3", tag: b, name_fa: "چگالی رودیم", source: "NIST XrayMassCoef Table 1"}
+  density_Mn:
+    {value: 7.440, unit: "g/cm3", tag: b, name_fa: "چگالی منگنز", source: "NIST XrayMassCoef Table 1"}
+  density_Ni:
+    {value: 8.902, unit: "g/cm3", tag: b, name_fa: "چگالی نیکل", source: "NIST XrayMassCoef Table 1"}
+  density_Dy:
+    {value: 8.550, unit: "g/cm3", tag: b, name_fa: "چگالی دیسپروزیم", source: "NIST XrayMassCoef Table 1"}
+
+ch18:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۱۸ (آشکارسازها و رکوردهای اندازه‌گیری ساختگی)"
+  gas_tubes:
+    {value: {diameter_cm: 2.54, active_length_cm: 30.0, anode_radius_cm: 0.0025, voltage_V: 1200.0, temperature_K: 293.15, bf3_pressure_kPa: 80.0, b10_fraction: 0.96, he3_pressure_kPa: 400.0}, unit: "cm, V, K, kPa", tag: c, name_fa: "دو لوله شمارنده آموزشی BF3 و He-3 با یک هندسه (قطر، طول فعال، سیم، ولتاژ، فشار، کسر B-10 در بور)", ledger: A-340, note: "illustrative geometry for teaching; voltage only for the field calculation"}
+  townsend_teaching:
+    {value: {alpha_per_cm: [0.0, 150.0, 800.0, 2500.0], field_V_per_cm: [1.0e+4, 2.0e+4, 4.0e+4, 7.7e+4], w_bf3_eV: 35.0}, unit: "1/cm, V/cm, eV", tag: c, name_fa: "ضریب تاونزند آموزشی بر حسب میدان و انرژی آموزشی هر جفت یون در BF3", ledger: A-341, note: "shape only; real alpha(E) and W of BF3 come from gas data (open item)"}
+  wall_ranges:
+    {value: {bf3_alpha_over_r: 0.40, bf3_li_over_r: 0.20, he3_p_over_r: 1.20, he3_t_over_r: 0.40, mc_events: 200000, seed: 18}, unit: "fraction of the tube radius", tag: c, name_fa: "برد فراورده‌ها به نسبت شعاع لوله در مدل آموزشی اثر دیواره", ledger: A-342, note: "teaching ratios; real ranges need stopping-power data (open item)"}
+  fission_chamber:
+    {value: {u235_mass_mg: 1.0, eps_coating: 0.85, phi_excore_full_power: 1.0e+10, phi_incore: 1.0e+14, pulse_charge_fC_fission: 30.0, pulse_charge_fC_gamma: 0.05, pulse_width_s: 1.0e-7, dead_time_s: 1.0e-7}, unit: "mg, -, n/(cm2 s), fC, s", tag: c, name_fa: "محفظه شکافت آموزشی: جرم U-235 پوشش، کسر شکافت‌هایی که پاره‌ای به گاز می‌فرستند، شار در دو جایگاه، بار تپ شکافت و گاما، پهنای تپ و زمان مرده", ledger: A-343, note: "coating described by its U-235 mass only"}
+  ion_chamber:
+    {value: {s_neutron_A_per_nv: 4.0e-14, s_gamma_A_per_Gyh: 6.0e-10, gamma_Gyh_full_power: 100.0, gamma_fraction_after_shutdown: 0.03, compensation_errors: [0.0, 0.02, -0.02, 0.05]}, unit: "A/(n cm-2 s-1), A/(Gy/h), Gy/h, -", tag: c, name_fa: "محفظه یونش آموزشی: حساسیت نوترونی و گامایی، آهنگ دز گاما در توان کامل، کسر گامای مانده پس از خاموشی و خطاهای جبران", ledger: A-344, note: "illustrative; gamma sensitivity of the size of an uncompensated commercial chamber (Reuter-Stokes RS-C1B-1210-135 data sheet: 5.3e-12 A per R/h = 6.0e-10 A per Gy/h, 1 Gy/h in air = 114 R/h), read by the Chapter 18 physicist reviewer 2026-12-11; was 1.0e-11 (R/h read as Gy/h); gamma after shutdown held constant as a teaching simplification"}
+  spnd_rh:
+    {value: {emitter_diameter_cm: 0.050, emitter_length_cm: 10.0, beta_escape: 0.50, prompt_fraction: 0.07, isomer_feed: 0.08, phi_incore: 1.0e+14}, unit: "cm, -, -, -, n/(cm2 s)", tag: c, name_fa: "آشکارساز خودتوان رودیم آموزشی: ابعاد گسیلنده، کسر بتاهای فرارکننده، سهم آنی، کسر گیراندازی که به ایزومر Rh-104m می‌رود، شار درون قلب", ledger: A-345, note: "isomer_feed is a teaching value; the evaluated partial cross section is an open item"}
+  power_span:
+    {value: {phi_source_level: 5.0, phi_full_power: 1.0e+10, bf3_dead_time_s: 2.0e-6, max_loss_fraction: 0.10, min_rate_cps: 1.0, current_floor_A: 1.0e-12, campbell_min_overlap: 0.1}, unit: "n/(cm2 s), s, -, cps, A", tag: c, name_fa: "گستره شار در جایگاه آشکارساز بیرون قلب از تراز چشمه تا توان کامل و معیارهای آموزشی پایان هر حالت", ledger: A-346, note: "physics criteria for teaching, not instrument settings or ranges of any facility; campbell_min_overlap is the mean number of overlapping pulses n t_p where the Campbell mode starts to pay (0.1 to 1 in the literature; Elter, Chalmers thesis), added 2026-12-11 after the physicist review"}
+  counting_stats:
+    {value: {rate_gross_cps: 25.0, rate_bkg_cps: 5.0, target_rel_unc: 0.01, bkg_counts_currie: 400.0, k_alpha: 1.645, k_beta: 1.645}, unit: "cps, -, counts, -", tag: c, name_fa: "آهنگ‌های ناخالص و زمینه، دقت هدف و شمارش زمینه برای حد تصمیم", ledger: A-347}
+  deadtime_record:
+    {value: {tau_true_s: 4.0e-6, n1_cps: 4.0e+4, n2_cps: 6.0e+4, nb_cps: 20.0, t_count_s: 600.0, decay_lambda_per_s: 2.0e-4, decay_n0_cps: 1.2e+5, decay_times_s: [0, 1800, 3600, 5400, 7200, 10800, 14400], seed: 1804}, unit: "s, cps", tag: c, name_fa: "رکورد ساختگی روش دوچشمه و چشمه در حال واپاشی برای زمان مرده", ledger: A-348, note: "synthetic: generated from the non-paralyzable model with Poisson noise"}
+  gold_foils:
+    {value: {alloy_au_mass_fraction: 0.0010, foil_diameter_cm: 0.635, foil_thickness_cm: 0.010, t_irr_s: 600.0, t_d_s: 7200.0, t_c_s: 1800.0, eps_peak_412: 0.0050, live_fraction: 0.98, position: "in-core", phi_th: 3.1e+13, f_ratio: 5.4, power_MW: 10.0}, unit: "-, cm, s, -, n/(cm2 s)", tag: c, name_fa: "دو ورقه آموزشی آلومینیم-طلا (برهنه و زیر کادمیم) در جایگاه درون قلب: ترکیب، ابعاد، زمان‌ها، بازده قله و کسر زنده", ledger: A-349, note: "the synthetic record is built from Chapter 6's in-core teaching position (A-100)"}
+  foil_uncertainties:
+    {value: {mass_rel: 0.005, au_fraction_rel: 0.010, eps_rel: 0.020, live_time_rel: 0.002, timing_s: 2.0, g_th_rel: 0.003, cd_factor_rel: 0.005, mc_samples: 200000, seed: 1810}, unit: "-, s", tag: c, name_fa: "عدم قطعیت‌های آموزشی ورودی‌های اندازه‌گیری ورقه برای بودجه عدم قطعیت", ledger: A-350}
+  cd_pair:
+    {value: {monitors: ["Au-197", "Co-59"], T_moderator_C: 38.0, rcd_au: 1.349, rcd_co: 3.68, rel_unc: 0.02}, unit: "-, C", tag: c, name_fa: "نسبت‌های کادمیم ساختگی طلا و کبالت در جایگاه درون قلب (همان رکورد فصل ۶) برای شاخص اپی‌ترمال", ledger: A-351, note: "rcd_au (Chapter 6 record value) is not used by the Chapter 18 programs: the gold R_Cd comes from the synthetic foil record (1.34483); rcd_co, rel_unc and T_moderator_C are used"}
+  unfolding:
+    {value: {foils: ["Au-197 bare", "Au-197 Cd", "Co-59 bare", "Co-59 Cd", "In-115(n,n')", "Ni-58(n,p)", "Al-27(n,a)"], phi_fast_true: 2.0e+13, prior_scale: [1.3, 0.7, 1.5], prior_rel_unc: 0.5, rate_rel_unc: 0.03, seed: 1806}, unit: "n/(cm2 s), -", tag: c, name_fa: "مسئله آموزشی بازسازی سه‌مؤلفه‌ای طیف از هفت آهنگ: شار سریع شکافتی درست، حدس پیشین و عدم قطعیت‌ها", ledger: A-352, note: "phi_fast is a teaching value of the fission-spectrum component at the in-core position"}
+  axial_map:
+    {value: {z_cm: [-27.0, -21.0, -15.0, -9.0, -3.0, 3.0, 9.0, 15.0, 21.0, 27.0], z0_true_cm: 1.5, noise_rel: 0.02, h_grid_cm: [60.0, 100.0, 0.05], radial_offset_mm: 1.0, seed: 1807, ref_z_cm: 3.0, ref_phi_th: 2.09e+14, ref_u_rel: 0.038, mc_records: 2000, mc_seed: 1813}, unit: "cm, -, mm", tag: c, name_fa: "پیمایش محوری ساختگی در تله شار: جای ورقه‌ها، جابه‌جایی مرکز، نوفه، شبکه جست‌وجوی ارتفاع برون‌یابی و خطای جای شعاعی", ledger: A-353, note: "true shape: chopped cosine with Chapter 10's extrapolated height; the absolute reference foil reading (thermal flux, Hogdahl) is synthetic"}
+  calorimeter:
+    {value: {sample: "Al", q_true_W_per_g: 1.5, loss_W_per_gK: 0.010, t_end_s: 600.0, dt_s: 10.0, noise_K: 0.05, seed: 1811, gt_radius_cm: 0.40, gt_k_W_per_cmK: 1.80}, unit: "W/g, W/(g K), s, K, cm, W/(cm K)", tag: c, name_fa: "گرماسنج آموزشی آلومینیمی: گرمایش گامای درست، ضریب اتلاف گرما، رکورد دما و دماسنج گامایی", ledger: A-354, note: "illustrative heating rate; no benchmark value of gamma heating exists for the HRR positions (open item); gt_k_W_per_cmK is not read: the programs take the rod conductivity from hrr_safety13.clad_k (PARET, tag b, same 1.80)"}
+  fission_pair:
+    {value: {A_light: 95, A_heavy: 139}, unit: "", tag: c, name_fa: "یک جفت پاره شکافت نمونه نزدیک دو قله منحنی بازده جرمی، برای تقسیم انرژی جنبشی پاره‌ها", ledger: A-355, note: "illustrative pair; 236 - 2 prompt neutrons = 234 nucleons"}
+  # --- keys added by the c-group writer (power-range detectors) ---
+  chamber_gamma:
+    {value: {gamma_events_per_s_per_Gyh: 2.0e+7, gamma_Gyh_incore: 1.0e+4, campbell_mc_rate_cps: 1.0e+6, campbell_mc_time_s: 0.05, campbell_mc_dt_s: 1.0e-8, campbell_mc_seed: 1806}, unit: "1/s per (Gy/h), Gy/h, cps, s, s", tag: c, name_fa: "رویدادهای گامای محفظه شکافت آموزشی به ازای آهنگ دز، آهنگ دز گاما درون قلب و تنظیم‌های شبیه‌سازی مونت‌کارلوی قضیه کمپبل", ledger: A-356, note: "illustrative gamma event rate and in-core dose rate; Monte Carlo settings of the Campbell check"}
+  c_group_cases:
+    {value: {spnd_times_s: [1.0, 10.0, 42.3, 60.0, 120.0, 300.0, 600.0, 1200.0], power_fractions: [1.0, 1.0e-2, 1.0e-4, 1.0e-6, 1.0e-7, 1.0e-8], approach_k: [0.90, 0.95, 0.98, 0.99, 0.995], source_k: 0.95, chamber_days: [1.0, 7.0, 30.0, 90.0, 365.0]}, unit: "s, -, -, -, d", tag: c, name_fa: "حالت‌های محاسبه درس‌های گروه گستره توان: زمان‌های پاسخ پله، کسرهای توان، ضریب‌های تکثیر نزدیک شدن و روزهای سوختن پوشش", ledger: A-357, note: "the source-level flux of A-346 is taken at source_k"}
+  # --- keys added by the d/g-group writer (statistics, uncertainty) ---
+  # --- keys added by the f-group writer (mapping, gamma heating) ---
+  gamma_thermometer:
+    {value: {insulated_length_cm: 4.0, fit_points_initial: 4, mc_records: 2000, mc_seed: 1812, reading_K: 4.20}, unit: "cm, -, -, -", tag: c, name_fa: "دماسنج گامایی آموزشی: طول بخش عایق‌شده که گرما در آن محوری رسانده می‌شود، و تنظیم‌های برازش و مونت‌کارلوی رکورد گرماسنج", ledger: A-359, note: "illustrative; no design of a real gamma thermometer"}
+
+# --- design studio DS-II (CDR section 2), added after Chapter 18 was merged ---
+ds2:
+  title_fa: "مبنای کارگاه طراحی DS-II (فصل ۲ گزارش طراحی مفهومی آموزشی)"
+  basis:
+    {value: {cycle: "hot", discharge_burnup_pct: 50.0}, unit: "-, %", tag: c, name_fa: "مبنای سالانه فصل ۲ گزارش: طول چرخه گرم بودجه فصل ۱۵ با توقف آموزشی فصل ۱۴، و سوختگی تخلیه نقشه محک", ledger: A-358, note: "teaching basis for the CDR year; the outage is Chapter 14's A-263; not an operating pattern"}

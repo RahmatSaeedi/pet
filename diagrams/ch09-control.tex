@@ -1,0 +1,19 @@
+% Chapter 9: plates of a standard element (23 fuel) and of a control element
+% (17 fuel, 4 aluminium, 2 gaps for the absorber blades; TECDOC-233). Not to
+% scale: one tick per plate position.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1mm, y=1mm]
+  \foreach \s/\t in {82/{مجموعه استاندارد: ۲۳ صفحه سوخت}, 0/{مجموعه کنترل: ۱۷ صفحه سوخت}} {
+    \begin{scope}[shift={(\s,0)}] \fill[c1!10] (0,0) rectangle (70,30); \draw[cInkB, line width=1pt] (0,0) -- (70,0) (0,30) -- (70,30);
+      \node[text=cInk, font=\small\bfseries, anchor=south] at (35,31) {\t}; \end{scope}}
+  \foreach \i in {0,...,22} { \fill[c2!80] ({82+2.1+\i*2.95},1.5) rectangle ++(1.0,27); }
+  \foreach \i in {3,...,19} { \fill[c2!80] ({2.1+\i*2.95},1.5) rectangle ++(1.0,27); }
+  \foreach \i in {0,2,20,22} { \fill[cInkB!70] ({2.1+\i*2.95},1.5) rectangle ++(1.0,27); }
+  \foreach \i in {1,21} { \draw[c5, densely dashed, line width=0.7pt] ({2.1+\i*2.95-0.5},1.5) rectangle ++(2.0,27); }
+  \node[note, anchor=north] at (6.5,-3) {شکاف جاذب\\ میان دو صفحه آلومینیمی};
+  \draw[cInkB, line width=0.4pt] (5.6,-3) -- (5.6,1);
+  \node[anchor=north, text=cInk] at (46,-3) {$k_\infty=1.669$};
+  \node[anchor=north, text=cInk] at (117,-3) {$k_\infty=1.726$};
+\end{tikzpicture}}
+\end{document}

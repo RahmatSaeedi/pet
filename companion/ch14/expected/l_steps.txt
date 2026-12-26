@@ -1,0 +1,48 @@
+Least-squares sum in pairs about 27.5 %
+dist  low %  high %  k(high)-k(low)  product
+----  -----  ------  --------------  -------
+2.5      25      30        -0.02428  -0.0607
+7.5      20      35        -0.07300  -0.5475
+12.5     15      40        -0.12230  -1.5288
+17.5     10      45        -0.17256  -3.0198
+22.5      5      50        -0.22475  -5.0569
+sum -10.2136; slope -0.004952 per %
+
+Slope model: only U-235 produces, the rest absorbs a constant amount
+eta = nu/(1+alpha) = 2.0240; k at 0 % with Xe, Sm 1.58373; R = 0.2780
+Xe + Sm absorptions per U-235 absorption 0.0521; R without them 0.2258
+B %    all constant  Xe, Sm with fissions  table pcm/%
+-----  ------------  --------------------  -----------
+5-10            161                   130          163
+25-30           261                   212          225
+45-50           498                   405          354
+
+Run-in of a three-batch core, B1 = 30.64 %
+cycle  Bc %  Bd %  oldest  middle  youngest
+-----  ----  ----  ------  ------  --------
+1      30.6  30.6    30.6    30.6      30.6
+2      10.2  40.8    40.8    40.8      10.2
+3      13.6  54.5    54.5    23.8      13.6
+4      18.2  42.0    42.0    31.8      18.2
+5      14.0  45.8    45.8    32.1      14.0
+6      15.3  47.4    47.4    29.2      15.3
+7      15.8  45.1    45.1    31.1      15.8
+
+Fissions per atom and second, fresh element at its power
+U-235 1.2950e-08, Pu-239 1.7525e-08 (l_chain.txt): ratio 1.353
+
+Step from full to half power: xenon over its full-power value
+maximum .......................... 1.279 at 5.4 h
+back to the old value at ......... 19.8 h
+value at 12 h .................... 1.162
+value at 24 h .................... 0.943
+value at 48 h .................... 0.838
+new equilibrium .................. 0.828
+
+Shutdown from a flux of 1e14
+r_X, q ........................... 8.51, 9.14
+kappa = q lam_X/(lam_I - lam_X) .. 23.5
+peak ............................. 3.28 at 9.7 h
+
+Saturation fraction: half the fuel at 0.5, half at 1.5 of the mean flux
+0.656, 0.851; mean 0.753; at the mean flux 0.792

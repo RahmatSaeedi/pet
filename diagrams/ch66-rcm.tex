@@ -1,0 +1,14 @@
+% Chapter 66: from question to task
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blk, minimum width=52mm] (q0) at (8,-0.0) {خرابی پنهان است؟}; \node[blk, draw=c4, fill=c4!12, minimum width=34mm] (a0) at (1.6,-0.0) {آزمون دوره‌ای}; \draw[flow] (q0) -- node[above, font=\footnotesize] {بله} (a0);
+  \node[blk, minimum width=52mm, align=center] (q1) at (8,-1.6) {نشانه‌ای می‌دهد که\\پایش آن به‌صرفه باشد؟}; \node[blk, draw=c3, fill=c3!12, minimum width=34mm] (a1) at (1.6,-1.6) {پایش نشانه}; \draw[flow] (q1) -- node[above, font=\footnotesize] {بله} (a1);
+  \draw[flow] (q0) -- node[right, font=\footnotesize] {نه} (q1);
+  \node[blk, minimum width=52mm] (q2) at (8,-3.2) {فرسوده می‌شود و گران است؟}; \node[blk, draw=c1, fill=c1!12, minimum width=34mm] (a2) at (1.6,-3.2) {تعویض زودتر}; \draw[flow] (q2) -- node[above, font=\footnotesize] {بله} (a2);
+  \draw[flow] (q1) -- node[right, font=\footnotesize] {نه} (q2);
+  \node[blk, minimum width=52mm] (q3) at (8,-4.8) {فقط هزینه خود قطعه؟}; \node[blk, draw=c2, fill=c2!12, minimum width=34mm] (a3) at (1.6,-4.8) {صبر تا خرابی}; \draw[flow] (q3) -- node[above, font=\footnotesize] {بله} (a3);
+  \draw[flow] (q2) -- node[right, font=\footnotesize] {نه} (q3);
+  \node[blkWarn, minimum width=52mm] (z) at (8,-6.4) {تغییر طرح، ساخت یا نصب}; \draw[flow] (q3) -- node[right, font=\footnotesize] {نه} (z);
+\end{tikzpicture}}
+\end{document}

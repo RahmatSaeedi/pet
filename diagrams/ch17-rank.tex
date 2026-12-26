@@ -1,0 +1,13 @@
+% Chapter 17: 250 samples; response R_t against two of its inputs. Fuel
+% Sigma_12 has the largest sensitivity and looks weaker than water D_2.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=66mm, height=60mm, xmin=-5.5, xmax=5.5, ymin=-4, ymax=4, xlabel={تغییر $\Sigma_{12}$ سوخت (\%)}, ylabel={تغییر $R_t$ (\%)}, title={$r=-0.28$}, name=A]
+    \addplot[only marks, mark=*, mark size=0.9pt, color=c2] table[x=s12, y=dR, col sep=comma] {data/ch17-rank.csv};
+  \end{axis}
+  \begin{axis}[bookplot, width=66mm, height=60mm, xmin=-7.5, xmax=7.5, ymin=-4, ymax=4, xlabel={تغییر $D_2$ آب (\%)}, ylabel={تغییر $R_t$ (\%)}, title={$r=-0.67$}, at={(A.east)}, anchor=west, xshift=22mm]
+    \addplot[only marks, mark=*, mark size=0.9pt, color=c1] table[x=d2, y=dR, col sep=comma] {data/ch17-rank.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

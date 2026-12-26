@@ -1,0 +1,28 @@
+twelve systems and their supplier-consumer edges (A-1281)
+systems n ........................ 12
+edges E .......................... 26
+pairs n(n-1)/2 ................... 66
+edge share of pairs .............. 0.3939
+tests: n system tests + E edge tests .. 38
+tests if every pair were tested .. 78
+
+sys  level  in  out  downstream
+---  -----  --  ---  ----------
+EL       0   0   11          11
+HV       1   1    4           6
+CW       1   1    1           3
+CA       1   1    2           3
+GS       1   1    2           3
+RM       2   2    2           2
+FD       2   2    1           1
+TT       2   4    1           2
+DR       3   3    1           1
+HC       3   5    1           1
+WS       4   2    0           0
+IT       4   4    0           0
+
+number of levels ................. 5
+systems at each level ............ 1 4 3 2 2
+system whose failure blocks most others .. EL
+systems blocked by it ............ 11
+share of the other systems ....... 1.0000

@@ -1,0 +1,22 @@
+Beam current, power and heat flux (teaching values)
+protons/s per microampere ........ 6.2415e+12
+I uA  protons/s  P W (18 MeV)
+----  ---------  ------------
+10    6.242e+13           180
+50    3.121e+14           900
+100   6.242e+14          1800
+
+spot diameter .................... 10 mm
+spot area, uniform ............... 0.785 cm2
+beam power, 50 uA 18 MeV ......... 900 W
+power flux on the window (uniform) .. 1146 W/cm2
+Gaussian peak, sigma = d/4 ....... 2292 W/cm2
+peak / uniform ................... 2.00
+
+25 um metal foil, energy lost .... 0.396 MeV
+power left in the foil, 50 uA .... 19.8 W
+foil heat flux (uniform spot) .... 25.2 W/cm2
+foil share of beam power ......... 2.20 %
+power reaching the target ........ 880 W
+
+foil volumetric heating (uniform) .. 10086 W/cm3

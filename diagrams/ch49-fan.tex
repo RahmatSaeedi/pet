@@ -1,0 +1,11 @@
+% Chapter 49: fan power against cold water
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=26.5, xmax=36, ymin=0, ymax=330, xlabel={دمای آب سرد (درجه)}, ylabel={توان بادزن (کیلووات)}]
+    \addplot[s4, mark=*, mark options={solid}, mark size=1.8pt] coordinates {(27.22,312.7) (28.69,131.9) (30,67.5) (31.19,39.1) (32.80,20.0) (35.13,8.4)};
+    \node[note, text=cInk, anchor=west] at (axis cs:27.4,308) {هوا $1.67$ برابر}; \node[note, text=cInk, anchor=west] at (axis cs:28.9,137) {هوا $1.25$ برابر}; \node[note, text=cInk, anchor=south west] at (axis cs:30.1,69) {برج فصل}; \node[note, text=cInk, anchor=south] at (axis cs:34.9,14) {نصف هوا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

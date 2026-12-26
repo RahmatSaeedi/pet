@@ -1,0 +1,19 @@
+WE 54-3: retention of contaminated fire water (demand of WE 54-2)
+held: duration ................... 120 min
+held: rain depth ................. 57.143 mm
+held: catchment x runoff coefficient .. 1350.0 m2
+held: spill and margin ........... 6.0 m3
+fire water, Chapter 47 flow ...... 360.000 m3
+fire water, this demand .......... 111.840 m3
+sum, Chapter 47 flow ............. 443.143 m3
+sum, this demand ................. 194.983 m3
+design, Chapter 47 flow .......... 531.772 m3
+design, this demand .............. 233.980 m3
+saving against Chapter 47 ........ 297.792 m3
+saving, share of Chapter 47 ...... 56.00 %
+hold, all washed, 10 Bq/L ........ 18.299 h
+hold, all washed, 1000 Bq/L ...... 6.145 h
+hold, 10 % washed, 1000 Bq/L ..... 0.067 h
+concentration, all washed ........ 10257.28 Bq/L
+concentration, 10 % washed ....... 1025.73 Bq/L
+pump 10 m3/h, water vol (no freeboard) .. 19.498 h

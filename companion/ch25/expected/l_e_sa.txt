@@ -1,0 +1,23 @@
+Carrier-free specific activity, GBq per mg of the nuclide
+nuclide     T1/2      GBq/mg
+-------  -------  ----------
+Lu-177   6.644 d      4109.4
+Cu-64    12.70 h  1.4281e+05
+I-131    8.025 d      4598.8
+Mo-99    65.92 h       17783
+
+Direct route, 7 d in the trap (per mg of the lutetium left at EOB)
+target       theta176  N177/N_Lu  SA GBq/mg  SA/SA_free  theta M/Mbar
+-----------  --------  ---------  ---------  ----------  ------------
+Lu natural    0.02586    0.00528      21.92     0.00533       0.00533
+Lu enriched   0.60000    0.12787      529.4     0.12882       0.12882
+SA/SA_free = (N_177/N_Lu) M_177 / Mbar_Lu : atom fraction times
+the mass ratio of the nuclide to the element
+
+Other (n,g) routes: element carrier of the same element
+route           atom fraction  SA GBq/mg  SA/SA_free
+--------------  -------------  ---------  ----------
+Cu-63(n,g) 2 d      3.168e-05      4.552   3.188e-05
+Mo-98(n,g) 7 d      4.617e-06    0.08463   4.759e-06
+Te-130(n,g) gives I-131 of ANOTHER element: after the iodine is
+separated its carrier is only stable iodine from other sources

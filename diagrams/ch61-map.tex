@@ -1,0 +1,30 @@
+% Chapter 61: map: lessons in groups, supplementary lessons dashed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=30mm, text width=28.5mm, minimum height=9mm, align=center, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=30mm, text width=28mm] (h0) at (11.4,0) {فعالیت و زمان};
+  \node[lesson, draw=c1] (l00) at (11.4,-1.45) {فعالیت هنگام خروج}; \draw[cInkB, line width=0.5pt] (h0) -- (l00);
+  \node[lesson, draw=c1] (l01) at (11.4,-2.57) {وقتی خودرو دیر می‌رسد}; \draw[cInkB, line width=0.5pt] (l00) -- (l01);
+  \node[blkB, minimum width=30mm, text width=28mm] (h1) at (7.6,0) {بسته};
+  \node[lesson, draw=c2] (l10) at (7.6,-1.45) {دو کار بسته}; \draw[cInkB, line width=0.5pt] (h1) -- (l10);
+  \node[lesson, draw=c2] (l11) at (7.6,-2.57) {سرب و فاصله}; \draw[cInkB, line width=0.5pt] (l10) -- (l11);
+  \node[lesson, draw=c2] (l12) at (7.6,-3.69) {شاخص حمل}; \draw[cInkB, line width=0.5pt] (l11) -- (l12);
+  \node[lesson, draw=c2] (l13) at (7.6,-4.81) {نزدیک بسته}; \draw[cInkB, line width=0.5pt] (l12) -- (l13);
+  \node[extra, draw=c2] (l14) at (7.6,-5.93) {مقدار مرجع هر نوکلئید}; \draw[cInkB, line width=0.5pt] (l13) -- (l14);
+  \draw[flow, draw=cInkB] (h0) -- (h1);
+  \node[blkC, minimum width=30mm, text width=28mm] (h2) at (3.8,0) {راه};
+  \node[lesson, draw=c3] (l20) at (3.8,-1.45) {کرما در جای راننده}; \draw[cInkB, line width=0.5pt] (h2) -- (l20);
+  \node[lesson, draw=c3] (l21) at (3.8,-2.57) {ترتیب مقصدها}; \draw[cInkB, line width=0.5pt] (l20) -- (l21);
+  \node[lesson, draw=c3] (l22) at (3.8,-3.69) {یک خودرو یا دو}; \draw[cInkB, line width=0.5pt] (l21) -- (l22);
+  \node[lesson, draw=c3] (l23) at (3.8,-4.81) {جاده یا هوا}; \draw[cInkB, line width=0.5pt] (l22) -- (l23);
+  \node[extra, draw=c3] (l24) at (3.8,-5.93) {مایع ریخته}; \draw[cInkB, line width=0.5pt] (l23) -- (l24);
+  \draw[flow, draw=cInkB] (h1) -- (h2);
+  \node[blkD, minimum width=30mm, text width=28mm] (h3) at (0.0,0) {تحویل};
+  \node[lesson, draw=c4] (l30) at (0.0,-1.45) {تطبیق دو سنجش}; \draw[cInkB, line width=0.5pt] (h3) -- (l30);
+  \node[lesson, draw=c4] (l31) at (0.0,-2.57) {از بمباران تا تزریق}; \draw[cInkB, line width=0.5pt] (l30) -- (l31);
+  \node[extra, draw=c4] (l32) at (0.0,-3.69) {تأمین‌کننده پشتیبان}; \draw[cInkB, line width=0.5pt] (l31) -- (l32);
+  \draw[flow, draw=cInkB] (h2) -- (h3);
+  \node[note] at (0,-5.0) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,71 @@
+DS-IX task 3: does the longest gap stay with compressed air?
+one input at a time: 102 cases, 0 in which another link leads: {}
+all together, up to 10 percent: air 100.00 %; start below closing pressure
+      0.00 %; air first in the others 100.00 %; tower gap open 0.0 %
+   air store at its longest with all inputs at the helpful end: 0.99 h
+all together, up to 25 percent: air 100.00 %; start below closing pressure
+      0.97 %; air first in the others 100.00 %; tower gap open 0.0 %
+   air store at its longest with all inputs at the helpful end: 2.22 h
+all together, up to 50 percent: air 100.00 %; start below closing pressure
+      16.54 %; air first in the others 100.00 %; tower gap open 9.1 %
+   air store at its longest with all inputs at the helpful end: 7.56 h
+
+air lasts ........................ 31.2 min
+  one at a time, leak  0.00, blowdown shut: another link leads in 0: {}
+  middle leak  0.00, blowdown shut: one night: air; 10 %: air 100.00 %; 25 %:
+      air 100.00 %; 50 %: air 99.95 %
+  one at a time, leak  0.00, blowdown open: another link leads in 0: {}
+  middle leak  0.00, blowdown open: one night: air; 10 %: air 100.00 %; 25 %:
+      air 97.01 %; 50 %: air 82.77 %
+  one at a time, leak  1.48, blowdown shut: another link leads in 0: {}
+  middle leak  1.48, blowdown shut: one night: air; 10 %: air 100.00 %; 25 %:
+      air 100.00 %; 50 %: air 99.96 %
+  one at a time, leak  1.48, blowdown open: another link leads in 0: {}
+  middle leak  1.48, blowdown open: one night: air; 10 %: air 100.00 %; 25 %:
+      air 97.89 %; 50 %: air 84.57 %
+  one at a time, leak 14.00, blowdown shut: another link leads in 0: {}
+  middle leak 14.00, blowdown shut: one night: air; 10 %: air 100.00 %; 25 %:
+      air 100.00 %; 50 %: air 100.00 %
+  one at a time, leak 14.00, blowdown open: another link leads in 0: {}
+  middle leak 14.00, blowdown open: one night: air; 10 %: air 100.00 %; 25 %:
+      air 99.90 %; 50 %: air 93.15 %
+  one at a time, leak 40.11, blowdown shut: another link leads in 0: {}
+  middle leak 40.11, blowdown shut: one night: air; 10 %: air 100.00 %; 25 %:
+      air 100.00 %; 50 %: air 100.00 %
+  one at a time, leak 40.11, blowdown open: another link leads in 0: {}
+  middle leak 40.11, blowdown open: one night: air; 10 %: air 100.00 %; 25 %:
+      air 100.00 %; 50 %: air 98.41 %
+  fan store ends at half: 4.0 s, gap to the diesel 6.0 s, to full speed 9.0 s
+  fan store ends at tenth_of_pressure: 8.6 s, gap to the diesel 1.4 s, to full
+      speed 4.4 s
+  fan store ends at quarter: 12.0 s, gap to the diesel 0.0 s, to full speed
+      1.0 s
+  grid failures longer than the air (listed, 48.9 min): 82 %
+  grid failures longer than the air (listed+puzzle leak, 47.9 min): 82 %
+  grid failures longer than the air (listed+bound, 40.8 min): 84 %
+  grid failures longer than the air (listed+assumed, 31.2 min): 88 %
+  grid failures longer than the air (all+assumed, 20.5 min): 92 %
+  grid failures longer than the air (start 6, 18.7 min): 92 %
+  grid failures longer than the air (start 6, all, 12.3 min): 95 %
+grid failures longer than 12 h ... 5.0 %
+compressor fed again after 45 s: longest gap is fan, 9.0 s
+pressure slope at constant flow .. 0.0801 bar/min
+time between two closing pressures 0.1 bar apart .. 74.9 s
+rooms: corridor, laboratory, cell (Pa against outside)
+  base       +2.90    -5.43   -10.08
+  exhaust   +12.77   +11.01   +10.82
+  supply     -7.63   -12.94   -16.78
+  cell       +4.91    -1.12    -1.10
+  lab        +7.24    +2.99    -5.83
+  all        -0.00    -0.00    -0.00
+
+whole row as one motor: plate 40 kW, lowest none, the diesel stalls, final
+      load 194 kW
+whole row, cyclotron and its pump left off: plate 40 kW, lowest 47.78 Hz,
+      final load 143 kW
+small motor: plate 3 kW, lowest 49.43 Hz, final load 168 kW
+whole row on the full list's diesel: lowest 49.12 Hz, final load 412 of 504
+      kW; before it the frequency was within 0.001 Hz
+starting power of a 40 kW motor 85 kW; engine limit 220 kW; largest plate that
+      runs 27 kW
+isothermal floor of the compressor .. 0.700 kW

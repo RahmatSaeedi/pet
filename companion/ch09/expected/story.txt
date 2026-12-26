@@ -1,0 +1,57 @@
+One generation of 1000 neutrons, endless lattice
+after            homogeneous  plates
+---------------  -----------  ------
+thermal fission       1000.0  1000.0
+fast fission          1005.7  1005.7
+resonances             925.1   938.3
+uranium absorbs        840.3   847.9
+new neutrons          1711.0  1726.4
+absorbed in resonances, homogeneous .. 80.7
+absorbed in resonances, plates ... 67.4
+thermal absorbed outside uranium, homogeneous .. 84.7
+thermal absorbed outside uranium, plates .. 90.4
+uranium absorbs: p of plates, f of homogeneous .. 852.4
+
+1000 neutrons in the core: two-group constants (EIR), ANL buckling
+place                      water 0.993  water 0.900
+-------------------------  -----------  -----------
+leak fast                        270.0        310.5
+absorbed above 0.625 eV          165.0        155.9
+become thermal                   564.9        533.6
+leak thermal                      10.7         11.2
+absorbed thermal                 554.2        522.4
+new, from above 0.625 eV         153.4        144.9
+new, from thermal fission       1021.3        962.8
+new neutrons                    1174.7       1107.7
+leakage per 1000 neutrons, 0.993 .. 280.8
+leakage per 1000 neutrons, 0.900 .. 321.7
+fissions that make them, 0.993 ... 483
+ANL fresh core, rods out ......... 1.1683
+
+Where 1000 neutrons end, ANL LEU core, end of cycle
+fuel nuclides .................... 557.2
+Xe, Sm, fission products ......... 50.6
+water in the elements ............ 54.6
+aluminium ........................ 23.3
+water outside the elements ....... 228.8
+graphite ......................... 0.6
+leakage from the whole device .... 84.9
+outside the fuel region or leaked .. 314
+
+uranium in the meat, g/cm3 ....... 4.40
+aluminium in the meat, g/cm3 ..... 1.71
+uranium share of the mass ........ 0.720
+uranium share of the atoms ....... 0.226
+U-235 share of the atoms ......... 0.046
+
+Flux left at the top of the first U-238 resonance (NR)
+homogeneous LEU cell, sigma_d = 836 b .. 0.099
+LEU plates, sigma_d = 522 b ...... 0.065
+HEU plates, sigma_d = 38806 b .... 0.835
+
+Bare cube of the same lattice, k = k_inf/(1 + M2 B2)
+side 20 cm ....................... 0.350
+side 30 cm ....................... 0.621
+side 40 cm ....................... 0.853
+side 60 cm ....................... 1.162
+side 100 cm ...................... 1.427

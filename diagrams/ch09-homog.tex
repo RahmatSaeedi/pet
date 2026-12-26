@@ -1,0 +1,20 @@
+% Chapter 9: homogenization keeps the count, not the plain average. Numbers of
+% lesson h-weighting: 0.1275 (flux weighted) against 0.1335 1/cm (plain).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1mm, y=1mm]
+  \begin{scope}[shift={(86,0)}]
+    \foreach \k in {0,1,2} { \begin{scope}[shift={(\k*21.5,0)}]
+      \fill[cRule!40] (0,0) rectangle (2,34); \fill[c1!14] (2,0) rectangle (7.6,34); \fill[c4!18] (7.6,0) rectangle (9.5,34);
+      \fill[c2!55] (9.5,0) rectangle (12,34); \fill[c4!18] (12,0) rectangle (13.9,34); \fill[c1!14] (13.9,0) rectangle (19.5,34); \fill[cRule!40] (19.5,0) rectangle (21.5,34);
+      \end{scope}}
+    \draw[cInkB] (0,0) rectangle (64.5,34);
+    \node[text=cInk, font=\small\bfseries, anchor=south] at (32,35) {سلول‌های واقعی};
+  \end{scope}
+  \fill[c3!17] (0,0) rectangle (64.5,34); \draw[cInkB] (0,0) rectangle (64.5,34);
+  \node[text=cInk, font=\small\bfseries, anchor=south] at (32,35) {ماده همگن هم‌ارز};
+  \node[text=cInk] at (32,17) {$\overline{\Sigma}_a=0.1275\ \mathrm{cm^{-1}}$};
+  \draw[flow] (84,17) -- (67,17);
+  \node[anchor=north, text=cInk] at (75.3,-3) {شرط: آهنگ هر واکنش در ماده همگن با آهنگ همان واکنش در سلول‌ها برابر باشد};
+\end{tikzpicture}}
+\end{document}

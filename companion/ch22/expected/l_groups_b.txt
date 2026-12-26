@@ -1,0 +1,6 @@
+Two-group hand fit between 10 s and 1000 s (U-235 pulse):
+f(10 s), f(1000 s) ............... 1.3955e-01, 9.2299e-04 MeV/s
+lam1, lam2 chosen ................ 0.1, 0.001 1/s
+alpha1, alpha2 ................... 3.7259e-01, 2.5090e-03 MeV/s
+two-term f(100 s) ................ 2.2871e-03 MeV/s
+summation f(100 s) ............... 1.2225e-02 MeV/s

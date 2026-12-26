@@ -1,0 +1,15 @@
+% Chapter 51: three ways a particle reaches a fibre.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \x in {0,5.2,10.4} { \fill[cInkB!35] (\x,0) circle (0.62); \draw[cInkB, line width=0.7pt] (\x,0) circle (0.62);
+    \draw[cInkB, line width=0.4pt, densely dotted] (\x+2.0,0.35) .. controls (\x+1.1,0.4) and (\x+0.8,1.0) .. (\x,1.0) .. controls (\x-0.8,1.0) and (\x-1.1,0.45) .. (\x-1.9,0.4);
+    \draw[cInkB, line width=0.4pt, densely dotted] (\x+2.0,-0.35) .. controls (\x+1.1,-0.4) and (\x+0.8,-1.0) .. (\x,-1.0) .. controls (\x-0.8,-1.0) and (\x-1.1,-0.45) .. (\x-1.9,-0.4); }
+  \draw[c1, line width=1pt] (12.3,0.9) -- (12.0,0.55) -- (12.05,1.0) -- (11.75,0.75) -- (11.7,1.05) -- (11.4,0.65) -- (11.45,0.95) -- (11.15,0.72) -- (11.1,0.95) -- (10.92,0.42);
+  \fill[c1] (10.9,0.42) circle (1.6pt); \fill[c1] (12.3,0.9) circle (1.6pt);
+  \draw[c2, line width=1pt] (7.2,0.25) .. controls (6.3,0.3) and (6.0,0.86) .. (5.35,0.86); \fill[c2] (5.3,0.84) circle (5.5pt); \draw[c2, line width=0.8pt, fill=c2!30] (7.2,0.25) circle (5.5pt);
+  \draw[c5, line width=1pt] (2.1,0.18) -- (0.92,0.12); \fill[c5] (0.88,0.12) circle (7pt); \draw[c5, line width=0.8pt, fill=c5!30] (2.1,0.18) circle (7pt);
+  \node[note, text=cInk] at (10.7,-1.65) {\textbf{پخش}\\ذره ریز می‌لرزد}; \node[note, text=cInk] at (5.4,-1.65) {\textbf{تماس}\\لبه ذره به رشته می‌خورد}; \node[note, text=cInk] at (0.2,-1.65) {\textbf{برخورد ناشی از لختی}\\ذره سنگین نمی‌پیچد};
+  \draw[flow, draw=cInkB] (12.6,1.7) -- (10.9,1.7) node[left, note] {هوا};
+\end{tikzpicture}}
+\end{document}

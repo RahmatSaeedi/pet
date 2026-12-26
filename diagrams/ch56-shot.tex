@@ -1,0 +1,13 @@
+% Chapter 56: transit time against tube length.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=130, ymin=0, ymax=7, xlabel={طول لوله (متر)}, ylabel={زمان سفر (ثانیه)}]
+    \addplot[s1] table[x=L, y=t, col sep=comma] {data/ch56-shot.csv};
+    \fill[cInk] (axis cs:60,2.02) circle (2.2pt);
+    \fill[cInk] (axis cs:120,5.8) circle (2.2pt);
+    \node[note, text=cInk, anchor=north west] at (axis cs:62,1.7) {$60$ متر، $2.0$ ثانیه};
+    \node[note, text=cInk, anchor=south east] at (axis cs:117,6.0) {$120$ متر، $5.8$ ثانیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

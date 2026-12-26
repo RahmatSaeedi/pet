@@ -1,0 +1,33 @@
+% Chapter 12: the inhour curve rho(omega)/beta with the ANL groups on a
+% symmetric logarithmic axis u = sgn(omega) log10(1 + |omega|/0.005 1/s): all
+% seven branches are visible. Poles at -lambda_i (dashed); the line at 0.5 $
+% cuts every branch once. Data: diagrams/data/ch12-inhour-branches.csv and
+% ch12-inhour-dots.csv (companion/ch12/l_story.py prints u of every tick).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=130mm, height=76mm, xmin=-5, xmax=3.5, ymin=-4, ymax=4.6,
+      unbounded coords=jump, clip=true,
+      xlabel={$\omega\ (\mathrm{s^{-1}})$، دو سوی صفر لگاریتمی}, ylabel={واکنش‌پذیری (دلار)},
+      xtick={-4.301,-3.301,-2.303,-1.322,-0.477,0,0.477,1.322,2.303,3.301},
+      xticklabels={$-100$,$-10$,$-1$,$-0.1$,{},$0$,{},$0.1$,$1$,$10$},
+      ytick={-4,-2,0,2,4}]
+    \draw[cInkB, line width=0.4pt] (axis cs:0,-4) -- (axis cs:0,4.1);
+    \pgfplotsinvokeforeach{-0.549,-0.866,-1.386,-1.802,-2.448,-2.887}{
+      \draw[sLimit, cMuted] (axis cs:#1,-4) -- (axis cs:#1,4.1);}
+    \addplot[s5, solid, line width=0.9pt] coordinates {(-5,0.5) (3.4,0.5)};
+    \addplot[s1, line width=1.3pt] table[x=u, y=d, col sep=comma] {data/ch12-inhour-branches.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] table[x=u, y=d, col sep=comma] {data/ch12-inhour-dots.csv};
+    \node[note, anchor=south] at (axis cs:-0.45,4.05) {\scriptsize$-\lambda_1$};
+    \node[note, anchor=south] at (axis cs:-0.89,4.05) {\scriptsize$-\lambda_2$};
+    \node[note, anchor=south] at (axis cs:-1.36,4.05) {\scriptsize$-\lambda_3$};
+    \node[note, anchor=south] at (axis cs:-1.83,4.05) {\scriptsize$-\lambda_4$};
+    \node[note, anchor=south] at (axis cs:-2.40,4.05) {\scriptsize$-\lambda_5$};
+    \node[note, anchor=south] at (axis cs:-2.93,4.05) {\scriptsize$-\lambda_6$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:1.55,0.42) {$\omega_1$};
+    \node[note, text=cInk, anchor=south] at (axis cs:-4.3,0.62) {$\omega_7$};
+    \node[note, anchor=south west] at (axis cs:2.2,-0.35) {$\rho=0.5\ \$$};
+    \node[note, anchor=south] at (axis cs:1.9,1.25) {شاخه جمله رشدکننده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

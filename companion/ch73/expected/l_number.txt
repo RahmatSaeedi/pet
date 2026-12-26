@@ -1,0 +1,44 @@
+How many records?
+same rate 0.07, 100 slots each: differ by >= 2 ... 0.675
+sd of one count of 100 at 0.07 ... 2.55
+records in each period for power 0.80 ............ 2553.6
+power, simulated ................. 0.8007
+power with 100 slots each ........ 0.084
+power with 500 slots each ........ 0.233
+power with 2250 slots each ....... 0.749
+days at 18 slots a day ........... 141.9
+days if a whole day is one record .. 2554 days = 10.2 years
+3 of the 8 points are whole days: effect .. 7.05; 1000 days in each period
+
+Comparison region
+naive ............................ -2.5 d
+other ............................ -1.0 d
+did .............................. -1.5 d
+pre .............................. -1.0 d
+same idea in ratios .............. -1.57 d
+
+Step in a series of 48 months
+mean ............................. -3.0108
+sd ............................... 0.9308
+se ............................... 0.5891
+cover ............................ 0.7825
+cover_nw ......................... 0.7973
+runs ............................. 4000.0000
+exact sd of the step ............. 0.9260
+sd if months were independent .... 0.6359
+coverage from the two ............ 0.788
+coverage with correlation 0 ...... 0.946
+coverage with correlation 0.2 .... 0.889
+coverage with correlation 0.7 .... 0.614
+one series: step, se ............. -1.36, 0.69
+
+Small cells
+chance of 1..4 people, month ..... 0.7655
+chance of 1..4 people, quarter ... 0.0548
+chance of 1..4 people, year ...... 0.0000
+
+Many indicators, nothing changed
+1 indicators: at least one 'result' .. 0.050
+5 indicators: at least one 'result' .. 0.226
+20 indicators: at least one 'result' .. 0.642
+20 indicators: at least one looks BETTER .. 0.397

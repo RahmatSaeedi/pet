@@ -1,0 +1,29 @@
+% Chapter 56: the puzzle: a full ring on Friday, too low on Monday.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blk, minimum width=26mm] (k) at (10.4,0) {کمپرسور\\خاموش};
+  \draw[draw=c1, fill=c1!10, line width=0.7pt, rounded corners=8pt] (5.2,-0.9) rectangle (8.2,0.9);
+  \node[note, text=cInk] at (6.7,0) {مخزن هوا};
+  \draw[line width=1.2pt, draw=c1] (k.west) -- (8.2,0);
+  \draw[line width=1.2pt, draw=c1] (5.2,0) -- (-0.8,0);
+  \node[note] at (2.4,0.32) {حلقه هوا};
+  \node[blk, minimum width=21mm, minimum height=9mm, font=\footnotesize] (d) at (6.7,-2.0) {تخلیه‌کننده آب};
+  \draw[line width=0.9pt, draw=c1] (6.7,-0.9) -- (d.north);
+  \foreach \x/\n/\t in {3.6/a/{شیرها\\بسته},1.4/b/{ابزارها\\بسته},-0.8/c/{دریچه‌های\\هوا}}{
+    \node[blk, minimum width=18mm, font=\footnotesize] (\n) at (\x,-1.6) {\t};
+    \draw[line width=0.9pt, draw=c1] (\x,0) -- (\n.north);}
+  \draw[draw=cInk, line width=0.8pt, fill=white] (8.6,3.2) circle (0.8);
+  \draw[draw=c5, line width=0.9pt] (8.6,3.2) ++(78.75:0.62) -- ++(78.75:0.16);
+  \draw[draw=cInk, line width=1.1pt] (8.6,3.2) -- ++(22.5:0.6);
+  \fill[cInk] (8.6,3.2) circle (1.6pt);
+  \node[note, text=cInk] at (8.6,4.35) {جمعه، ساعت ۱۸};
+  \draw[draw=cInk, line width=0.8pt, fill=white] (2.6,3.2) circle (0.8);
+  \draw[draw=c5, line width=0.9pt] (2.6,3.2) ++(78.75:0.62) -- ++(78.75:0.16);
+  \draw[draw=cInk, line width=1.1pt] (2.6,3.2) -- ++(92.25:0.6);
+  \fill[cInk] (2.6,3.2) circle (1.6pt);
+  \node[note, text=cInk] at (2.6,4.35) {دوشنبه، ساعت ۷};
+  \draw[flow] (7.4,3.2) -- node[note, above] {$61$ ساعت} (3.8,3.2);
+  \node[note] at (5.6,2.1) {خط سرخ: فشاری که دریچه‌ها زیر آن بسته می‌شوند};
+\end{tikzpicture}}
+\end{document}

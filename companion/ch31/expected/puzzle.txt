@@ -1,0 +1,8 @@
+Body: 6 cm Al in all, water layer 0.3 cm
+beam            Al 1/cm  water 1/cm  T metal  T water  removed  Al equal cm
+--------------  -------  ----------  -------  -------  -------  -----------
+neutron          0.1036      3.4655   0.5370   0.3536   0.6464       10.034
+photon 0.5 MeV   0.2279      0.0967   0.2547   0.9714   0.0286        0.127
+photon 100 keV   0.4599      0.1704   0.0633   0.9502   0.0498        0.111
+T water: signal behind the layer over the signal beside it
+Al equal: aluminium that removes as much as the water layer

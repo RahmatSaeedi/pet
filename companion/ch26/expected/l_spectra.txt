@@ -1,0 +1,23 @@
+Share of the epithermal part in the capture rate per atom,
+share = I0 / (sigma0 g f + I0), Hogdahl form with the g factor
+reaction         Q0   trap  in-core  graphite  pneumatic
+------------  -----  -----  -------  --------  ---------
+Au-197 (n,g)  15.71  0.405    0.743     0.207      0.094
+Co-59 (n,g)    1.99  0.080    0.269     0.032      0.013
+Cu-63 (n,g)    1.10  0.046    0.170     0.018      0.007
+Mn-55 (n,g)    1.00  0.042    0.157     0.016      0.007
+Te-130 (n,g)   2.05  0.082    0.275     0.033      0.013
+Mo-98 (n,g)   51.54  0.691    0.905     0.462      0.256
+Lu-176 (n,g)   0.54  0.013    0.052     0.005      0.002
+Lu-175 (n,g)  26.61  0.543    0.835     0.313      0.154
+f: trap 23, in-core 5.4, graphite 60, pneumatic 150 (Chapter 6, spectra06)
+Lu-176 uses g = 1.828 (38 C, Chapter 6); Q0 = I0 / sigma_0
+
+Fast-to-thermal group ratio phi1/phi2 (Chapter 10, fixed power)
+trap centre ...................... 0.651
+trap average ..................... 1.008
+fuel inner edge .................. 2.072
+fuel average ..................... 4.382
+fuel outer edge .................. 1.830
+reflector thermal peak ........... 0.607
+phi1 is the whole group above 0.625 eV; threshold reactions see its hard part

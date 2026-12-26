@@ -1,0 +1,31 @@
+infinite medium, 400000 fission neutrons, no absorption
+<r^2>/6 .......................... 55.3 cm2
+statistical error ................ 0.13 cm2
+
+fast non-leakage: simulated box against the mean of sin(Br)/(Br)
+edge distance 3.73 cm; box = factor x (46.2, 40.5, 60.0) cm
+45 counted generations of 40000 for each box
+size      B2 1/cm2    box      +-  kernel      +-  1/(1+x)  exp(-x)  k box
+--------  --------  -----  ------  ------  ------  -------  -------  -----
+0.5        0.03046  0.283  0.0004   0.317  0.0006    0.373    0.186  0.442
+0.7        0.01796  0.453  0.0005   0.469  0.0006    0.502    0.371  0.734
+25 cells   0.01113  0.597  0.0003   0.602  0.0005    0.619    0.541  0.986
+1          0.00989  0.629  0.0004   0.632  0.0005    0.647    0.579  1.043
+1.3        0.00625  0.738  0.0004   0.737  0.0004    0.743    0.708  1.236
+2          0.00286  0.865  0.0004   0.862  0.0003    0.864    0.854  1.461
+box: share that reaches 0.625 eV; kernel: mean of sin(Br)/(Br); x = B2 tau
+largest standard error of k in this table .. 0.0008
+factor 1 with the thermal edge distance 0.57 cm: kernel mean .. 0.566
+
+bare cylinder, height 60 cm, sharp edge
+R cm      k      +-  elements of area
+----  -----  ------  ----------------
+21.4  0.980  0.0007              23.1
+22.7  1.019  0.0007              26.0
+24.4  1.067  0.0007              30.0
+critical radius of the simulation .. 22.1 cm
+its area in grid cells ........... 24.5
+formula, simulated age, fast edge distance: R .. 20.4 cm
+   grid cells .................... 20.9
+formula, theory age, thermal edge distance: R .. 19.7 cm
+   grid cells .................... 19.6

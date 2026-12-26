@@ -1,0 +1,17 @@
+% Chapter 28: mean field of an isochronous H-minus cyclotron relative to the
+% central field, against orbit radius, B(r)/B0 = gamma(r). Data:
+% diagrams/data/ch28-iso.csv (companion/ch28/p_figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=0.5, ymin=0.995, ymax=1.025,
+      xlabel={شعاع مدار $r$ (m)}, ylabel={$B(r)/B_0$},
+      xtick={0,0.1,0.2,0.3,0.4,0.5}, ytick={1,1.01,1.02}]
+    \addplot[s1] table[x=r, y=B_ratio, col sep=comma] {data/ch28-iso.csv};
+    \draw[sLimit] (axis cs:0,1) -- (axis cs:0.5,1);
+    \node[note, anchor=south west] at (axis cs:0.02,1.0015) {میدان یکنواخت $B_0$};
+    \node[note, anchor=north west] at (axis cs:0.02,1.017) {$B=\gamma B_0$};
+    \node[note, anchor=north east] at (axis cs:0.5,1.0225) {$1.0192$ در $0.504\ \mathrm{m}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

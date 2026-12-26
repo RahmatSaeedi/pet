@@ -1,0 +1,12 @@
+% Chapter 59: thresholds against the largest neutron energy of the target (l_air.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!14] (0,0) rectangle (10.61,0.7); \draw[cInkB, line width=0.8pt, ->] (0,0) -- (13.2,0) node[note, anchor=north east, yshift=-6mm] {انرژی نوترون ($\mathrm{MeV}$)};
+  \foreach \x in {0,2,4,6,8,10,12,14,16,18} \draw[cInkB] (\x*0.7,0) -- (\x*0.7,-0.1) node[note, anchor=north] {$\x$};
+  \draw[c1, line width=1.2pt] (10.61,0) -- (10.61,1.0); \node[note, text=cInk] at (4.2,0.35) {نوترون‌های واکنش اصلی هدف}; \node[note, text=cInk, anchor=south] at (10.61,2.5) {بیشترین انرژی: $15.2$}; \draw[cRule] (10.61,1.0) -- (10.61,2.5);
+  \draw[c3, line width=1.4pt] (7.17,-0.0) -- (7.17,1.2); \node[note, text=cInk, anchor=south] at (6.4,1.25) {نیتروژن ۱۶ در آب: $10.2$};
+  \draw[c2, line width=1.4pt] (7.91,0) -- (7.91,1.9); \node[note, text=cInk, anchor=south] at (7.6,1.95) {نیتروژن ۱۳ در هوا: $11.3$};
+  \draw[c5, line width=1.4pt] (11.65,0) -- (11.65,1.2); \node[note, text=cInk, anchor=south] at (12.2,1.25) {اکسیژن ۱۵ در هوا: $16.6$};
+\end{tikzpicture}}
+\end{document}

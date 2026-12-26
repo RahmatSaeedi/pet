@@ -1,0 +1,32 @@
+cycles.loop      rerun       r1=1 r2=1
+                 diff=+7.327e-15 rel
+cobalt.used      same        r1=0.0701799 r2=0.0701799
+                 diff=-7.094e-14 rel
+cycles.duty      same        r1=0.0033391 r2=0.00331367
+                 diff=-0.007616 rel
+concrete.ch59    same        r1=14862.3 r2=14881.2
+                 diff=+0.001271 rel
+ni59.ode         same        r1=0.0218002 r2=0.0218002
+                 diff=-5.397e-13 rel
+ni59.depletion   same        r1=0.0214541 r2=0.0218002
+                 diff=+0.01613 rel
+fund.sum         rerun       r1=1 r2=1
+                 diff=-1.776e-15 abs
+pool.integral    same        r1=113683 r2=113684
+                 diff=+1.441e-05 rel
+pool.count       consistency r1=193.7 r2=194
+                 diff=-0.001546 rel
+records.p95      same        r1=2.96855 r2=3.15254
+                 diff=+0.06198 rel
+currie.closed    consistency r1=76.2727 r2=76.233
+                 diff=-0.0005206 rel
+cut.scan         rerun       r1=1.85 r2=1.851
+                 diff=+0.0009985 m
+waste.mass       consistency r1=72470.3 r2=72470.3
+                 diff=+0 rel
+report.fe55      independent r1=1.73729 r2=1.61538
+                 diff=+0.07546 rel
+report.ni63      independent r1=0.205663 r2=0.138462
+                 diff=+0.4853 rel
+report.ni59      independent r1=0.00728391 r2=0.00611111
+                 diff=+0.1919 rel

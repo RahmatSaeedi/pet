@@ -1,0 +1,25 @@
+% Chapter 26: a neutron that returns to the target, and the same one absorbed at its first entry
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+
+  \begin{scope}[xshift=82mm]
+    \fill[c1!7] (-3.6,-2.6) rectangle (3.6,2.7);
+    \filldraw[fill=c2!20, draw=c2, line width=0.8pt] (0,0) circle (0.8);
+    \draw[flow, draw=c1] (3.0,2.2) -- (1.9,1.3); \draw[flow, draw=c1] (1.9,1.3) -- (-1.6,-0.5); \draw[flow, draw=c1] (-1.6,-0.5) -- (-1.9,-1.9);
+    \draw[flow, draw=c1] (-1.9,-1.9) -- (1.5,1.9); \draw[flow, draw=c1] (1.5,1.9) -- (2.6,0.5); \draw[flow, draw=c1] (2.6,0.5) -- (-2.6,0.55); \draw[flow, draw=c1] (-2.6,0.55) -- (-3.2,1.6);
+    \foreach \x/\y in {0.60/0.61, -0.60/-0.45, 0.63/0.52} \fill[cInk] (\x,\y) circle (0pt);
+    \node[note] at (1.12,0.92) {۱}; \node[note] at (-0.95,-0.72) {۲}; \node[note] at (1.05,0.33) {۳};
+    \node[note, text=cInk] at (0,-3.0) {هدف بدون جذب: سه ورود};
+  \end{scope}
+  \begin{scope}
+    \fill[c1!7] (-3.6,-2.6) rectangle (3.6,2.7);
+    \filldraw[fill=c2!20, draw=c2, line width=0.8pt] (0,0) circle (0.8);
+    \draw[flow, draw=c1] (3.0,2.2) -- (1.9,1.3); \draw[flow, draw=c1] (1.9,1.3) -- (0.1,0.374);
+    \draw[c5, line width=1.4pt] (-0.05,0.22) -- (0.21,0.5) (0.21,0.22) -- (-0.05,0.5);
+    \draw[cMuted, densely dotted, line width=0.8pt] (0.1,0.374) -- (-1.6,-0.5) -- (-1.9,-1.9) -- (1.5,1.9) -- (2.6,0.5) -- (-2.6,0.55) -- (-3.2,1.6);
+    \node[note] at (1.12,0.92) {۱};
+    \node[note, text=cInk] at (0,-3.0) {هدف جاذب: دو ورود دیگر رخ نمی‌دهند};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

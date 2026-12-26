@@ -1,0 +1,7 @@
+Water slab 30 cm, S uniform; phi in units of S/Sigma_a
+surroundings          alpha   phi(0)  edge/ctr     leak  leak FD
+-------------------  ------  -------  --------  -------  -------
+vacuum (Marshak)     0.0000  0.99069    0.1019  0.17080  0.17080
+water, semi-inf.     0.7981  0.99482    0.5026  0.09499  0.09499
+graphite 1.7, 30 cm  0.8954  0.99659    0.6728  0.06260  0.06260
+perfect reflector    1.0000  1.00000    1.0000  0.00000  0.00000

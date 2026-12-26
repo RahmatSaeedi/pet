@@ -1,0 +1,166 @@
+== e-decay
+8 patients, 40 min: on arrival; on leaving; factor of the road .. 5145; 6624;
+    1.287 MBq
+6 patients, 90 min: on arrival; on leaving; factor of the road .. 3066; 5412;
+    1.765 MBq
+4 patients, 160 min: on arrival; on leaving; factor of the road .. 1642; 4510;
+    2.746 MBq
+sum of the three ................. 16545 MBq
+factors of the six patients of B .. 2.133, 2.578, 3.116, 3.766, 4.552, 5.501
+one more minute .................. 0.633 %
+ten more minutes ................. 6.52 %
+Ga-68: half-life; factor of 98 min; minutes for a factor 2 .. 67.7; 2.727; 68
+F-18: half-life; factor of 98 min; minutes for a factor 2 .. 109.8; 1.857; 110
+Cu-64: half-life; factor of 98 min; minutes for a factor 2 .. 762.0; 1.093;
+    762
+Zr-89: half-life; factor of 98 min; minutes for a factor 2 .. 4704.6; 1.015;
+    4705
+S_k for k = 6 ... 1 .............. 10.146, 7.568, 5.434, 3.669, 2.209, 1.000
+== d-shield
+bare, 1 m from the centre; at 1.09 m; at the surface 0.09 m .. 807; 679; 99.6
+    mGy/h uGy/h
+10 mm: narrow, scatter, ratio, kg .. 1/6; 1/4; 1.42; 7.0
+20 mm: narrow, scatter, ratio, kg .. 1/35; 1/19; 1.83; 16.1
+25 mm: narrow, scatter, ratio, kg .. 1/85; 1/41; 2.05; 21.6
+30 mm: narrow, scatter, ratio, kg .. 1/206; 1/91; 2.28; 27.7
+40 mm: narrow, scatter, ratio, kg .. 1/1219; 1/435; 2.80; 42.0
+half-value layer, narrow beam .... 3.90 mm
+half-value layer between 20 and 30 mm, with scatter .. 4.45 mm
+lead with scatter counted for the narrow value of 25 mm .. 29.6 mm
+its mass ......................... 27.2 kg
+buildup of a flat wall, Chapter 57, 25 mm .. 1.534
+== d-ti
+1 m from the surface, narrow: kerma; H; index .. 8.00 uGy/h; 9.84 uSv/h; 0.984
+1 m from the surface, scatter: kerma; H; index .. 16.44 uGy/h; 20.22 uSv/h;
+    2.022
+surface, narrow: kerma; H ........ 1.17 mGy/h; 1.44 mSv/h
+surface, scatter: kerma; H ....... 2.55 mGy/h; 3.14 mSv/h
+empty box round the pot, 0.09 m: surface; index .. 3.14; 2.02
+empty box round the pot, 0.15 m: surface; index .. 1.13; 1.82
+empty box round the pot, 0.20 m: surface; index .. 0.64; 1.67
+index after 98 min ............... 1.09
+== d-near
+0 cm from the surface: rate over the surface rate .. 1.0000
+5 cm from the surface: rate over the surface rate .. 0.4133
+10 cm from the surface: rate over the surface rate .. 0.2244
+30 cm from the surface: rate over the surface rate .. 0.0533
+100 cm from the surface: rate over the surface rate .. 0.0068
+line source 4 cm at 9 cm: over a point .. 0.9840
+line source 4 cm at 109 cm: over a point .. 0.9999
+row of six, terms ................ 0.679, 0.854, 0.981, 0.981, 0.854, 0.679
+row of six in units of one index; six over it .. 5.029; 1.1931
+== f-driver
+narrow: rate at start; start rate x time; with decay .. 3.385 uGy/h; 5.077;
+    3.873 uGy
+scatter: rate at start; start rate x time; with decay .. 6.952 uGy/h; 10.428;
+    7.955 uGy
+mean over start .................. 0.7628
+effective minutes of 90, 40, 160 .. 68.7, 35.3, 100.7
+the most effective minutes ....... 158.4
+same activity on arrival, 160 against 40 min .. 6.078
+same activity on leaving, 160 against 40 min .. 2.849
+0.5 m further back ............... 0.579
+8 min at 1 m, loading, with scatter .. 2.19 uGy
+== e-route
+lesson: best ..................... D-A-B-C 26681 MBq 230 min
+lesson: shortest road ............ D-A-B-C 26681 MBq 230 min
+lesson: worst; own van for each .. C-D-B-A 143889; 19223 MBq
+alt: best ........................ C-B-A-D 1179348 MBq 365 min
+alt: shortest road ............... D-A-B-C 1816528 MBq 230 min
+alt: worst; own van for each ..... B-D-A-C 4535421; 1168005 MBq
+A-B-C ............................ A-B-C 17505 ; A-C-B 26290 ; B-A-C 28299 ;
+    B-C-A 44422 ; C-B-A 52670 ; C-A-B 64571
+   own vans ...................... 16545
+A-D .............................. A-D 11061 ; D-A 11760
+   own vans ...................... 9301
+D-B .............................. D-B 9015 ; B-D 12537
+   own vans ...................... 8089
+D-A-B ............................ D-A-B 19665 ; A-B-D 19978 ; A-D-B 21563 ;
+    D-B-A 24550 ; B-A-D 27566 ; B-D-A 36707
+   own vans ...................... 14713
+star: 2 patients at 30 min, 8 at 60; on arrival .. 667, 5145 MBq
+near first; far first ............ 12499; 9348; 1.337
+== e-fleet
+at least 3 of 3 .................. 0.8574
+at least 3 of 4 .................. 0.9860
+at least 3 of 5 .................. 0.9988
+exactly k of 4 for k = 4, 3, 2 ... 0.8145, 0.1715, 0.0135
+of 250 days without three vans: 3, 4 owned .. 35.7; 3.5
+two vans late with 0.3 each ...... 0: 0.49, 1: 0.42, 2: 0.09
+two vans: patients lost for each pair of delays
+  0 and 0 min: per 100 mornings; lost; waited .. 49.00; 0; 0
+  0 and 10 min: per 100 mornings; lost; waited .. 21.00; 0; 0
+  0 and 30 min: per 100 mornings; lost; waited .. 14.00; 0; 0
+  0 and 60 min: per 100 mornings; lost; waited .. 7.00; 0; 0
+  10 and 10 min: per 100 mornings; lost; waited .. 2.25; 1; 50
+  10 and 30 min: per 100 mornings; lost; waited .. 3.00; 1; 50
+  10 and 60 min: per 100 mornings; lost; waited .. 1.50; 1; 50
+  30 and 30 min: per 100 mornings; lost; waited .. 1.00; 1; 150
+  30 and 60 min: per 100 mornings; lost; waited .. 1.00; 1; 150
+  60 and 60 min: per 100 mornings; lost; waited .. 0.25; 2; 240
+two vans and the margin, per 100 .. 2.25
+Poisson pool; fixed timetable, back after 2 or 3 days .. 22; 17
+the same if the six of a day come back together; if casks arrive after the
+    vans have left .. 18; 23
+P(at most 16), P(at most 17) ..... 0.8906; 0.9844
+== e-air
+minutes per km, road and air ..... 0.7059; 0.10
+equal at ......................... 214.6 km
+time there ....................... 171 min
+30 km: road, air min; factors .... 41, 153; 1.30, 2.63
+100 km: road, air min; factors ... 91, 160; 1.77, 2.75
+200 km: road, air min; factors ... 161, 170; 2.77, 2.93
+300 km: road, air min; factors ... 232, 180; 4.32, 3.12
+600 km: road, air min; factors ... 444, 210; 16.46, 3.77
+1200 km: road, air min; factors .. 867, 270; 238.67, 5.50
++30 min on the ground ............ 264 km
+Winnipeg: ground minutes; equal at .. 220; 330 km
+Winnipeg factor for 300, 330, 360 min .. 6.6, 8.0, 9.7
+road at 60, 100, 110 km/h; aircraft at 1200 .. 144, 260, 292, 198 km
+minutes for a factor 10 .......... 365
+== g-recon
+expected after 95 min ............ 3293 MBq
+relative uncertainty, clocks 0 min .. 2.45 %; 81 MBq
+relative uncertainty, clocks 1 min .. 2.53 %; 83 MBq
+relative uncertainty, clocks 5 min .. 4.00 %; 132 MBq
+relative uncertainty of one meter .. 1.74 %
+reading 3180 ..................... -113 MBq, -3.4 %, -1.36 u
+reading 3560 ..................... 267 MBq, 8.1 %, 3.20 u
+minutes behind 3560 for 3295 ..... 12.3 min
+right records outside 2 .......... 0.0455; per 1500: 68
+right records outside 3 .......... 0.0027; per 1500: 4
+== h-door
+at the door; needed; spare ....... 18690; 16545; 2146 (13.0 %) MBq
+spare as minutes ................. 19.3 min
+injected 18 x 250 over 45.5 GBq .. 9.89 %
+sum on arrival; injected ......... 9853; 4500 MBq
+shares of 45.5: door, needed, arrival, injected .. 41.1, 36.4, 21.7, 9.9 %
+decay only to the door ........... 56.6 %
+sites: injected over leaving, A, B, C .. 30, 28, 22 %
+with what stays in vials and syringes: needed; spare .. 19027 MBq; -2.8 min
+one van: spare without and with the residue .. 10.4; -11.8 min
+everything on the shelf: 30 min before the first .. 0
+== c-aa (invented two-way model)
+F-18: outside; breathed .......... 149; 3333 GBq
+Ga-68: outside; breathed ......... 155; 3333 GBq
+Cu-64: outside; breathed ......... 792; 3333 GBq
+Zr-89: outside; breathed ......... 593; 1111 GBq
+I-131: outside; breathed ......... 392; 48 GBq
+Lu-177: outside; breathed ........ 4904; 222 GBq
+== f-spill
+area; radius ..................... 333 cm2; 10.3 cm
+height 0.1: disc; point .......... 55.01; 80.71 mGy/h; point/disc 1.467
+height 0.3: disc; point .......... 8.48; 8.97 mGy/h; point/disc 1.058
+height 1.0: disc; point .......... 0.80; 0.81 mGy/h; point/disc 1.005
+film 0.1 and 1 mm: radius ........ 17.8, 5.6 cm
+1 m, open over closed ............ 49
+== g-backup
+both, independent; with common cause; only the campus .. 0.0010; 0.0029;
+    0.0171
+days in 250: only the campus; both; sum .. 4.275; 0.725; 5.000
+lead 120: slots; late; both; price; sum .. 1; 4.3; 14.5; 60; 78.8; price of an
+    appointment doubled 97.6
+lead 240: slots; late; both; price; sum .. 5; 21.4; 14.5; 30; 65.9; price of
+    an appointment doubled 101.8
+lead 360: slots; late; both; price; sum .. 9; 38.5; 14.5; 15; 68.0; price of
+    an appointment doubled 121.0

@@ -1,0 +1,19 @@
+% Chapter 37: empirical distribution of the peak power over 200 runs of the
+% 1.50 dollar ramp. Data: data/ch37-bepu.csv; lines from expected/l_bepu.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=64mm, ymin=0, ymax=1.05, xmin=60, xmax=490,
+      xlabel={قله توان ($\mathrm{MW}$)}, ylabel={کسری از اجراها که پایین‌ترند}]
+    \addplot[s1, const plot] table[x=peak_MW, y expr=(\coordindex+1)/200, col sep=comma] {data/ch37-bepu.csv};
+    \draw[sLimit] (axis cs:60,0.95) -- (axis cs:490,0.95);
+    \node[note, anchor=north west] at (axis cs:62,0.945) {$0.95$};
+    \draw[s2] (axis cs:148.5,0) -- (axis cs:148.5,1.02);
+    \node[note, anchor=south west] at (axis cs:151,0.04) {اجرای اسمی: $148.5$};
+    \draw[s2] (axis cs:366.7,0) -- (axis cs:366.7,1.02);
+    \node[note, anchor=east] at (axis cs:363,0.5) {بزرگ‌ترین\\$59$ اجرا: $366.7$};
+    \draw[s5] (axis cs:418.4,0) -- (axis cs:418.4,1.02);
+    \node[note, anchor=west] at (axis cs:421,0.3) {همه ورودی‌ها\\بدبینانه: $418.4$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

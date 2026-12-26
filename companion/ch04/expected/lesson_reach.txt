@@ -1,0 +1,14 @@
+Main beta-fed levels: probability of passing through Tc-99m
+level keV  beta %  P(reach)  beta x P %
+---------  ------  --------  ----------
+1141.862     0.11    0.0000      0.0000
+1004.075     0.15    0.0244      0.0036
+920.637     16.40    0.2613      4.2846
+509.125      1.16    1.0000      1.1600
+142.684     82.20    1.0000     82.2000
+beta feedings, sum ............... 100.09 %
+estimate          as computed  scaled to beta sum 100
+1 inflow                87.78                   87.70
+2 bypass                87.51                   87.52
+3 path by path          87.72                   87.64
+estimate 3 scaled, beta(920.6) + 0.3 .. 87.46 %

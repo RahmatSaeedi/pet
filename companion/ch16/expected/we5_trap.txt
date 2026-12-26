@@ -1,0 +1,24 @@
+WE 16-5: thermal flux tally in the trap of the 1-D core row
+histories x active (inactive) .... 10000 x 200 (40)
+cells: trap / fuel / reflector ... 4 / 16 / 24 of 1.0125 cm
+k (collision estimator) .......... 1.07099 +- 0.00111
+k diffusion, same data (h 0.05) .. 1.06044
+
+Thermal flux per source neutron (track length), analog run
+tally               mean  sd of mean         R
+---------------  -------  ----------  --------
+trap average     1.03124    2.45e-03  2.37e-03
+first trap cell  1.19937    4.03e-03  3.36e-03
+fuel average     0.25846    3.07e-04  1.19e-03
+trap / fuel      3.99113    1.07e-02  2.67e-03
+diffusion trap/fuel (same data) .. 4.2689
+diffusion first cell/fuel ........ 5.0409
+R(first cell)/R(trap), sqrt(4) = 2 .. 1.415
+
+run       histories  events/hist    R trap    FOM all  FOM active
+--------  ---------  -----------  --------  ---------  ----------
+analog      2000000         48.9  2.37e-03  1.513e+03   1.816e+03
+implicit     500000         85.9  3.99e-03  1.044e+03   1.461e+03
+FOM = 1/(R^2 T), T = events in millions; 'all' counts inactive
+generations too, 'active' only the active ones
+histories for R = 1 % (analog) ... 1.13e+05

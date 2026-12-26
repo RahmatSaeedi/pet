@@ -1,0 +1,16 @@
+% Chapter 8: the 6.67 eV capture peak and what a mesh of lethargy step 0.1
+% sees of it. Data: diagrams/data/ch08-mesh*.csv (companion/ch08/figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=62mm, ymode=log, xmin=5.6, xmax=8.0, ymin=1, ymax=2e4,
+      xtick={5.6,6.0,...,8.0}, xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1},
+      ytick={1,10,100,1000,10000}, yticklabels={$1$,$10$,$10^{2}$,$10^{3}$,$10^{4}$},
+      xlabel={انرژی نوترون ($\mathrm{eV}$)}, ylabel={سطح مقطع گیراندازی $^{238}\mathrm{U}$ ($\mathrm{b}$)}]
+    \addplot[s1] table[x=E, y=s, col sep=comma] {data/ch08-mesh.csv};
+    \addplot[s2] coordinates {(8.04384,3.27) (7.27837,3.27) (7.27837,56.7) (6.58574,56.7) (6.58574,21.0) (5.95902,21.0) (5.95902,3.59) (5.6,3.59)};
+    \node[note, anchor=west] at (axis cs:6.82,4000) {سطح مقطع قله: $7200\ \mathrm{b}$};
+    \node[note, anchor=south west] at (axis cs:7.05,62) {شبکه‌بندی درشت: $57\ \mathrm{b}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

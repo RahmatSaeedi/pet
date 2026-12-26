@@ -1,0 +1,17 @@
+% Chapter 43: summary: the four plans among all 720 (diagrams/data/ch43-dept.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, width=122mm, height=84mm, xmin=900, xmax=2450, ymin=-0.7, ymax=10.7, ytick={0,2,...,10}, xlabel={راه رفتن (متر در روز)}, ylabel={جفت راه با تقاطع اجتناب‌ناپذیر}]
+\addplot[only marks, mark=*, mark size=1pt, color=cMuted, opacity=0.6] table[x=walk, y=cross, col sep=comma] {data/ch43-dept.csv};
+\draw[flow, draw=c4, line width=1.2pt] (axis cs:1615,5) -- (axis cs:1220,5);
+\draw[flow, draw=c2, line width=1.2pt, dash pattern=on 5pt off 2.5pt] (axis cs:1630,4.75) -- (axis cs:1571,0.3);
+\draw[flow, draw=c4, line width=0.9pt] (axis cs:1550,0) -- (axis cs:1156,0);
+\draw[flow, draw=c2, line width=0.9pt, dash pattern=on 5pt off 2.5pt] (axis cs:1198,4.7) -- (axis cs:1139,0.3);
+\addplot[only marks, mark=square*, mark size=2.6pt, color=cInk] coordinates {(1632,5) (1136,0)};
+\addplot[only marks, mark=square*, mark size=2.2pt, color=cInkB, mark options={fill=white}] coordinates {(1200,5) (1568,0)};
+\node[note, text=cInk, fill=white, inner sep=0.6mm, anchor=west] at (axis cs:1665,5) {نقشه اول}; \node[note, text=cInk, fill=white, inner sep=0.6mm, anchor=north] at (axis cs:1090,-0.15) {نقشه دوم};
+\node[note, text=cInk, fill=white, inner sep=0.6mm] at (axis cs:1410,5.5) {جذب با داغ}; \node[note, text=cInk, fill=white, inner sep=0.6mm, anchor=west] at (axis cs:1625,2.5) {پسماند با کارکنان};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

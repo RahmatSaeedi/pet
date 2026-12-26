@@ -1,0 +1,23 @@
+% Net counts without and with a source whose mean equals L_D; both error areas shaded.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=-90, xmax=200, ymin=0, ymax=1.75, ytick=\empty, ymajorgrids=false,
+      xtick={-50,0,50,100,150}, xlabel={شمارش خالص}, ylabel={احتمال}]
+    \addplot[draw=none, fill=c1!45] table[x=x, y=y, col sep=comma] {data/ch18-limits-alpha.csv} \closedcycle;
+    \addplot[draw=none, fill=c2!55] table[x=x, y=y, col sep=comma] {data/ch18-limits-beta.csv} \closedcycle;
+    \addplot[s1] table[x=x, y=none, col sep=comma] {data/ch18-limits.csv};
+    \addplot[s2] table[x=x, y=source, col sep=comma] {data/ch18-limits.csv};
+    \draw[sInk, line width=1pt] (axis cs:46.53,0) -- (axis cs:46.53,1.5);
+    \draw[sLimit] (axis cs:95.76,0) -- (axis cs:95.76,1.5);
+    \node[anchor=south, font=\footnotesize, align=center] at (axis cs:46.5,1.5) {حد تصمیم\\ $L_C=46.5$};
+    \node[anchor=south, font=\footnotesize, align=center] at (axis cs:97,1.5) {حد آشکارسازی\\ $L_D=95.8$};
+    \node[font=\footnotesize, anchor=east] at (axis cs:-26,1.15) {فعالیت نیست};
+    \node[font=\footnotesize, anchor=west] at (axis cs:122,1.05) {فعالیت هست};
+    \draw[cInkB, line width=0.5pt] (axis cs:58,0.10) -- (axis cs:150,0.55);
+    \node[note, anchor=south, align=center] at (axis cs:158,0.55) {خطای نوع اول\\ ۵ درصد};
+    \draw[cInkB, line width=0.5pt] (axis cs:33,0.10) -- (axis cs:-58,0.42);
+    \node[note, anchor=south, align=center] at (axis cs:-64,0.42) {خطای نوع دوم\\ ۵ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

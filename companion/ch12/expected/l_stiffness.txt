@@ -1,0 +1,27 @@
+HRR point-kinetics matrix, rho = +0.5 $: eigenvalues (1/s)
+  0.1862  -0.01344  -0.04669  -0.163  -1.115  -3.679  -84.05
+  stiffness ratio max|w|/min|w| .. 6.25e+03
+  explicit Euler stable if h < ... 23.794 ms
+HRR point-kinetics matrix, rho = -0.5 $: eigenvalues (1/s)
+  -0.01143  -0.02249  -0.09148  -0.2298  -1.285  -3.787  -249.8
+  stiffness ratio max|w|/min|w| .. 2.19e+04
+  explicit Euler stable if h < ... 8.007 ms
+
+exact n(1 s) after +0.5 $ ........ 2.734046
+method          h ms  n(1 s)  rel. error
+--------------  ----  ------  ----------
+explicit Euler     1   2.734   -4.16e-06
+backward Euler     1   2.734    4.17e-06
+Crank-Nicolson     1   2.734    4.61e-09
+explicit Euler    10   2.734   -4.10e-05
+backward Euler    10   2.734    4.23e-05
+Crank-Nicolson    10   2.734    4.61e-07
+explicit Euler    25   -43.8   -1.70e+01
+backward Euler    25   2.734    1.08e-04
+Crank-Nicolson    25   2.734    2.88e-06
+
+Factor of the fastest term in one step, +0.5 $ (stable is not accurate)
+explicit Euler, h = 23 ms: 1 + h w .. -0.933
+the same after 20 steps .......... 0.25
+Crank-Nicolson, h = 0.1 s: (1 + hw/2)/(1 - hw/2) .. -0.616
+implicit Euler, h = 0.1 s: 1/(1 - hw) .. 0.106

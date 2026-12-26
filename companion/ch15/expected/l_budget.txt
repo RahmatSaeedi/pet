@@ -1,0 +1,27 @@
+rho BOL (20 C, eq. Xe, rods out) .. 0.02083
+cold clean = rho BOL + |rho_Xe| .. 0.05280
+
+budget item                               drho    pcm      $
+------------------------------------  --------  -----  -----
+excess, cold clean (20 C, no Xe)      +0.05280  +5280  +7.26
+heat 20 -> 38 C (isothermal)          -0.00345   -345  -0.47
+power defect 0 -> 10 MW               -0.00134   -134  -0.18
+equilibrium xenon (worth in core)     -0.03197  -3197  -4.39
+trap experiments (Te + Lu + capsule)  -0.00007     -7  -0.01
+left for burnup .................. 0.01596
+full-power days at the rate ...... 33.0 d
+
+k rods out (ANL 5-group, BOL) .... 1.02353
+its rho (vs 1.02127 above) ....... 0.02299
+four rods (ANL 2D, BOL) .......... -0.14470
+k with four rods in (ANL) ........ 0.89149
+rho with rods in, BOL with Xe .... -0.12172
+same, cold clean (Xe removed) .... -0.08975
+rods / cold-clean excess ......... 2.74
+
+share of the cold-clean excess taken by each item
+heat 20 -> 38 C (isothermal) ..... 6.5 %
+power defect 0 -> 10 MW .......... 2.5 %
+equilibrium xenon (worth in core) .. 60.6 %
+trap experiments (Te + Lu + capsule) .. 0.1 %
+burnup of the fuel ............... 30.2 %

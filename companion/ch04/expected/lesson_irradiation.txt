@@ -1,0 +1,14 @@
+Yb-176(n,g)Yb-177 -> Lu-177, R = 1 atom/h, 24 h:
+saturation factor of Yb-177 ...... 0.99983
+A(Yb-177) at EOB, per h .......... 0.99983
+A(Lu-177) at EOB, per h .......... 0.08814
+N(Lu-177) at EOB, atoms .......... 20.2770
+t_max after EOB, closed form ..... 6.45 h
+t_max after EOB, 1 ms grid ....... 6.45 h
+A2(t_max) / A2(EOB) .............. 1.093
+trap-average thermal flux ........ 1.9017e+14 1/(cm2 s)
+sigma at which sigma phi = lambda(Lu-177) .. 6349 b
+t_max after EOB, t_irr = 0.5 h ... 12.10 h
+t_max after EOB, t_irr = 2 h ..... 11.41 h
+t_max after EOB, t_irr = 24 h .... 6.45 h
+pure precursor t_max ............. 12.35 h

@@ -1,0 +1,15 @@
+fictional inputs: lambda_low = 2e-6 /h read-low failure of one sensor
+lambda_low per year .............. 0.0175 1/a
+other demand frequency ........... 0.30 1/a
+protection channel unavailability q .. 3.5232e-03
+
+shared sensor: unmitigated demands .. 1.8589e-02 1/a
+separate sensors: unmitigated demands .. 1.1187e-03 1/a
+ratio shared / separate .......... 16.62
+share of shared case due to the common sensor .. 0.9431
+
+a protective vote of three sensors that also feed control: 2oo3 against
+the control selecting the median of the same three
+independent 2oo3 missed trip ..... 3.7151e-05
+after a sensor-caused demand: missed trip .. 7.0340e-03
+ratio (loss of one vote) ......... 189.3

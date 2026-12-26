@@ -1,0 +1,21 @@
+% Chapter 14: samarium-149 relative to its equilibrium: clean start at the
+% BOL core-average flux (40 d), shutdown (10 d), restart (30 d).
+% Data: diagrams/data/ch14-sm.csv (companion/ch14/l_samarium.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=80, ymin=0, ymax=1.6,
+      xtick={0,10,20,30,40,50,60,70,80},
+      xlabel={زمان ($\mathrm{d}$)}, ylabel={$S(t)/S_\mathrm{eq}$}]
+    \addplot[s1] table[x=t, y=s, col sep=comma] {data/ch14-sm.csv};
+    \draw[sLimit] (axis cs:0,1) -- (axis cs:80,1);
+    \draw[sInk, densely dotted] (axis cs:40,0) -- (axis cs:40,1.6);
+    \draw[sInk, densely dotted] (axis cs:50,0) -- (axis cs:50,1.6);
+    \node[note] at (axis cs:20,0.35) {کار در توان کامل};
+    \node[note] at (axis cs:45,0.35) {خاموش};
+    \node[note] at (axis cs:65,0.35) {راه‌اندازی دوباره};
+    \draw[sLimit, draw=c5] (axis cs:40,1.4937) -- (axis cs:52,1.4937);
+    \node[note, anchor=west] at (axis cs:52.5,1.4937) {$1+P_\mathrm{eq}/S_\mathrm{eq}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

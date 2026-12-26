@@ -1,0 +1,55 @@
+Ratio q = failures with renewal at 60 d / failures without, from n ages
+true part        n    true q   5 %    50 %    95 %   P(q<1/2)  P(q>1)
+washer           5      0.03   0.00    0.00    0.35     0.998    0.000
+washer          10      0.03   0.00    0.00    0.20     1.000    0.000
+washer          20      0.03   0.00    0.00    0.10     1.000    0.000
+washer          50      0.03   0.00    0.04    0.08     1.000    0.000
+card             5      1.00   0.00    0.85    1.91     0.203    0.371
+card            10      1.00   0.37    0.92    1.66     0.098    0.416
+card            20      1.00   0.56    0.96    1.46     0.030    0.446
+card            50      1.00   0.72    0.98    1.29     0.001    0.463
+valve            5      2.39   0.69    1.39    5.65     0.018    0.687
+valve           10      2.39   0.92    1.82    5.04     0.001    0.900
+valve           20      2.39   1.17    2.07    4.31     0.000    0.988
+valve           50      2.39   1.51    2.24    3.62     0.000    1.000
+
+Weibull shape from ten ages (maximum likelihood), 2000 samples each: 5 %, 50
+     %, 95 %
+  true k 5.5:  4.10  6.10  10.12
+  true k 1.0:  0.75  1.11  1.79
+  true k 0.5:  0.38  0.55  0.93
+  the three lists themselves: washer 5.56  card 1.05  valve 0.58
+
+Pieces still running: 40 washers installed on one day, record closed after
+    some days
+(mean of the ages of the failed ones; days run / failures; true mean 120)
+  washer  closed at  60 d: failed ones   50.7   days run / failures  2388.9
+    (median)
+  washer  closed at 100 d: failed ones   83.8   days run / failures   479.9
+    (median)
+  washer  closed at 150 d: failed ones  115.1   days run / failures   133.3
+    (median)
+  card    closed at  60 d: failed ones   27.5   days run / failures   119.9
+    (median)
+  card    closed at 100 d: failed ones   43.1   days run / failures   119.9
+    (median)
+  card    closed at 150 d: failed ones   59.8   days run / failures   119.7
+    (median)
+
+Two kinds of card in one record, each with a constant rate, half and half
+  age   0 d: share of weak ones 0.500   hazard 0.0273 per d
+  age  20 d: share of weak ones 0.287   hazard 0.0176 per d
+  age  60 d: share of weak ones 0.061   hazard 0.0073 per d
+  age 120 d: share of weak ones 0.004   hazard 0.0047 per d
+  age 240 d: share of weak ones 0.000   hazard 0.0045 per d
+
+exposure ......................... 100800 h
+3 failures: n/T .................. 2.976 per 1e5 h
+upper 90 % bound ................. 6.628 per 1e5 h
+lower 90 % bound ................. 1.093 per 1e5 h
+check: P(N <= 3) at the upper bound .. 0.1000
+exact coverage of the upper bound against the true expected count
+  0.5: 1.000  1: 1.000  2: 1.000  3: 0.950  6.05: 0.940  10: 0.933  30:
+    0.919  100: 0.914
+lowest coverage, expected count 0 to 60 .. 0.9000
+highest, expected count 2.31 to 60 .. 0.9794

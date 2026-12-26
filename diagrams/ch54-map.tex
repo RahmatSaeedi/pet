@@ -1,0 +1,60 @@
+% Chapter 54: map: lessons in groups, supplementary lessons dashed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lesson/.style={blk, minimum width=28mm, text width=26.5mm, minimum height=9mm, align=center, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=28mm, text width=26mm] (h0) at (12.8,0) {آتش};
+  \node[lesson, draw=c1] (l00) at (12.8,-1.50) {سه خروجی};
+  \draw[cInkB, line width=0.5pt] (h0) -- (l00);
+  \node[lesson, draw=c1] (l01) at (12.8,-2.65) {رشد با زمان};
+  \draw[cInkB, line width=0.5pt] (l00) -- (l01);
+  \node[blkB, minimum width=28mm, text width=26mm] (h1) at (9.6,0) {سوخت و هوا};
+  \node[lesson, draw=c2] (l10) at (9.6,-1.50) {بار آتش};
+  \draw[cInkB, line width=0.5pt] (h1) -- (l10);
+  \node[lesson, draw=c2] (l11) at (9.6,-2.65) {در باز};
+  \draw[cInkB, line width=0.5pt] (l10) -- (l11);
+  \draw[flow, draw=cInkB] (h0) -- (h1);
+  \node[blkC, minimum width=28mm, text width=26mm] (h2) at (6.4,0) {مرز};
+  \node[lesson, draw=c3] (l20) at (6.4,-1.50) {گرما در دیوار};
+  \draw[cInkB, line width=0.5pt] (h2) -- (l20);
+  \node[extra, draw=c3] (l21) at (6.4,-2.65) {دیوار در کوره};
+  \draw[cInkB, line width=0.5pt] (l20) -- (l21);
+  \node[lesson, draw=c3] (l22) at (6.4,-3.80) {کوتاه‌ترین زمان};
+  \draw[cInkB, line width=0.5pt] (l21) -- (l22);
+  \draw[flow, draw=cInkB] (h1) -- (h2);
+  \node[blkD, minimum width=28mm, text width=26mm] (h3) at (3.2,0) {خبر};
+  \node[lesson, draw=c4] (l30) at (3.2,-1.50) {ستون و جت سقفی};
+  \draw[cInkB, line width=0.5pt] (h3) -- (l30);
+  \node[lesson, draw=c4] (l31) at (3.2,-2.65) {تأخیر آشکارساز};
+  \draw[cInkB, line width=0.5pt] (l30) -- (l31);
+  \node[extra, draw=c4] (l32) at (3.2,-3.80) {رأی دو آشکارساز};
+  \draw[cInkB, line width=0.5pt] (l31) -- (l32);
+  \draw[flow, draw=cInkB] (h2) -- (h3);
+  \node[blkWarn, minimum width=28mm, text width=26mm] (h4) at (0.0,0) {دود و حجم};
+  \node[lesson, draw=c5] (l40) at (0.0,-1.50) {لایه دود};
+  \draw[cInkB, line width=0.5pt] (h4) -- (l40);
+  \node[lesson, draw=c5] (l41) at (0.0,-2.65) {انبساط};
+  \draw[cInkB, line width=0.5pt] (l40) -- (l41);
+  \node[lesson, draw=c5] (l42) at (0.0,-3.80) {فیلتر در دود};
+  \draw[cInkB, line width=0.5pt] (l41) -- (l42);
+  \draw[flow, draw=cInkB] (h3) -- (h4);
+  \node[blk, minimum width=28mm, text width=26mm] (r0) at (12.8,-5.6) {آدم‌ها و چهار راه};
+  \node[lesson, draw=cInkB] (m00) at (9.6,-5.6) {زمان لازم و موجود};
+  \draw[cInkB, line width=0.5pt] (r0) -- (m00);
+  \node[lesson, draw=cInkB] (m01) at (6.4,-5.6) {چهار راه};
+  \draw[cInkB, line width=0.5pt] (m00) -- (m01);
+  \node[blk, minimum width=28mm, text width=26mm] (r1) at (12.8,-7.0) {آب، گاز، انتخاب};
+  \node[lesson, draw=cInkB] (m10) at (9.6,-7.0) {آب بخارشده و ریخته};
+  \draw[cInkB, line width=0.5pt] (r1) -- (m10);
+  \node[extra, draw=cInkB] (m11) at (6.4,-7.0) {نگه داشتن آب آلوده};
+  \draw[cInkB, line width=0.5pt] (m10) -- (m11);
+  \node[extra, draw=cInkB] (m12) at (3.2,-7.0) {گاز};
+  \draw[cInkB, line width=0.5pt] (m11) -- (m12);
+  \node[extra, draw=cInkB] (m13) at (-0.0,-7.0) {جدول امتیاز};
+  \draw[cInkB, line width=0.5pt] (m12) -- (m13);
+  \node[blk, minimum width=28mm, text width=26mm] (r2) at (12.8,-8.4) {سند};
+  \node[extra, draw=cInkB] (m20) at (9.6,-8.4) {یک سند باز};
+  \draw[cInkB, line width=0.5pt] (r2) -- (m20);
+  \node[note] at (1.4,-8.4) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

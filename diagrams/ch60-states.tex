@@ -1,0 +1,18 @@
+% Chapter 60: chain of states: number of rooms in use
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[draw=c1, fill=c1!12, circle, minimum size=13mm, line width=0.8pt, text=cInk] (s0) at (9.6,0) {$0$};
+  \node[draw=c1, fill=c1!12, circle, minimum size=13mm, line width=0.8pt, text=cInk] (s1) at (6.4,0) {$1$};
+  \node[draw=c1, fill=c1!12, circle, minimum size=13mm, line width=0.8pt, text=cInk] (s2) at (3.2,0) {$2$};
+  \node[draw=c1, fill=c1!12, circle, minimum size=13mm, line width=0.8pt, text=cInk] (s3) at (-0.0,0) {$3$};
+  \draw[flow, draw=c3] (s0.north west) to[bend right=28] node[above, text=cInk] {$\lambda$} (s1.north east);
+  \draw[flow, draw=c5] (s1.south east) to[bend right=28] node[below, text=cInk] {$\mu$} (s0.south west);
+  \draw[flow, draw=c3] (s1.north west) to[bend right=28] node[above, text=cInk] {$\lambda$} (s2.north east);
+  \draw[flow, draw=c5] (s2.south east) to[bend right=28] node[below, text=cInk] {$2\mu$} (s1.south west);
+  \draw[flow, draw=c3] (s2.north west) to[bend right=28] node[above, text=cInk] {$\lambda$} (s3.north east);
+  \draw[flow, draw=c5] (s3.south east) to[bend right=28] node[below, text=cInk] {$3\mu$} (s2.south west);
+  \node[text=cInk, anchor=east] at (-1.0,0) {$\cdots$};
+  \node[note] at (4.8,1.75) {بالا، سبز: یک نفر رسید}; \node[note] at (4.8,-1.75) {پایین، قرمز: یکی از اتاق‌ها خالی شد};
+\end{tikzpicture}}
+\end{document}

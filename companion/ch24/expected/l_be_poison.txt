@@ -1,0 +1,28 @@
+Lesson g-poison: helium-3 after shutdown (after 10 years at power)
+He-3 at shutdown ................. 2.853e+17 1/cm3
+tritium at shutdown .............. 5.726e+19 1/cm3
+Li-6 at shutdown ................. 3.075e+18 1/cm3
+He-3 equilibrium lam T/(sigma phi) .. 2.880e+17 1/cm3
+reflector average / position, phi1 .. 0.529
+clean Be Sigma_a2 (Ch 10 slab, group 2) .. 1.3182e-03 1/cm
+He-3 at shutdown, time-averaged flux (used) .. 2.853e+17 1/cm3
+cycle-resolved: outage between runs .. 6.99 d
+cycle-resolved: He-3 at the end of a run .. 2.633e+17 1/cm3
+  vs time-averaged, base time-averaged .. -7.7 %
+cycle-resolved: He-3 after an outage .. 3.250e+17 1/cm3
+poison Sigma_a2 at shutdown ...... 2.008e-03 1/cm
+its reactivity (model change) .... -863.1 pcm
+poison / clean Be Sigma_a2 ....... 1.52
+  same with He-3 at the end of a run .. -844.3 pcm
+tritium activity at shutdown ..... 102.1 GBq/cm3
+outage d  He-3 /cm3  x at stop  dSigma_a2  rho pcm  vs stop
+--------  ---------  ---------  ---------  -------  -------
+30        5.493e+17       1.93  2.648e-03  -1075.4   -212.4
+96        1.126e+18       3.95  4.047e-03  -1469.0   -606.0
+192       1.954e+18       6.85  6.057e-03  -1914.0  -1050.9
+384       3.574e+18      12.53  9.989e-03  -2537.4  -1674.3
+730       6.375e+18      22.35  1.679e-02  -3225.2  -2362.1
+rho: all Li-6 + He-3 poison vs clean Be; vs stop: change in the outage
+linear growth lam T0 per day ..... 8.821e+15 1/cm3/d
+HFIR (SCALE, ORNL/TM-2009/188 Table 3), dk/k %:
+  96 d -0.425, 192 d -0.919, 384 d -1.689, 730 d -2.693

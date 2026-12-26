@@ -1,0 +1,32 @@
+N-16 at the core exit and along the primary loop (Chapter 32 keys by name)
+half-life from Chapter 32 data ... 7.13 s
+decay constant ................... 0.09722 1/s
+concentration at the core exit (key) .. 2.2182e+06 Bq/cm3
+rate per O-16 atom (key) ......... 3.4188e-15 1/s
+hold time per decade (key) ....... 23.6853 s
+ln10 / lambda (our own arithmetic) .. 23.6853 s
+flow basis of that concentration (Ch 32) .. 855.9 m3/h
+benchmark loop flow .............. 1000.0 m3/h
+flow ratio channels / loop ....... 0.8559
+
+activity leaving the core per second .. 5.2738e+11 Bq
+inventory N-16 in an endless pipe: rate / lambda .. 5.4248e+12 Bq
+same, in TBq ..................... 5.42
+bound with the whole loop flow ... 6.34 TBq
+bound / value - 1 (loose by) ..... 0.1684
+
+fraction left after a delay (plug flow), by position along the loop
+delay s   exp(-lam t)   decades   Bq/cm3 (no dilution)
+    0.0   1.0000e+00    0.000     2.2182e+06
+    4.0   6.7783e-01    0.169     1.5036e+06
+   10.0   3.7827e-01    0.422     8.3907e+05
+   30.0   5.4125e-02    1.267     1.2006e+05
+   60.0   2.9295e-03    2.533     6.4981e+03
+  120.0   8.5818e-06    5.066     1.9036e+01
+  240.0   7.3647e-11   10.133     1.6336e-04
+
+the loop is long compared with the half-life:
+pool turn-over time .............. 720 s
+lambda x turn-over ............... 70.0
+exp(-lambda x turn-over): plug flow through the pool .. 3.99e-31
+1/(1 + lambda x turn-over): fully mixed pool .. 0.0141

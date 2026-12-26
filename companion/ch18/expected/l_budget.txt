@@ -1,0 +1,17 @@
+GUM budget of the bare-foil rate per Au nucleus (independent inputs)
+rate r_bare ...................... 1.19586e-08 1/s
+input      type  u_rel %    c_rel  contrib %  var share %
+---------  ----  -------  -------  ---------  -----------
+C_bare        A   0.0467   1.0000     0.0467         0.04
+m_bare        B   0.5000  -1.0000     0.5000         4.69
+w_au          B   1.0000  -1.0000     1.0000        18.75
+eps           B   2.0000  -1.0000     2.0000        75.00
+I_g           B   0.0627  -1.0000     0.0627         0.07
+T_half        B   0.0074   0.9750     0.0072         0.00
+live_bare     B   0.2000  -1.0000     0.2000         0.75
+t_irr         B   0.1925  -0.9991     0.1923         0.69
+combined relative u_c ............ 2.309 %
+expanded, k_cov = 2 .............. 4.619 %
+product rule, counts..live only .. 2.301 %
+timing half-width (rectangular) .. 2.0 s
+timing standard uncertainty ...... 1.1547 s

@@ -1,0 +1,10 @@
+S_N (Chapter 7) transmission 3.0708e-06
+method                 T  rel se    hits  Mflights   FOM
+-------------  ---------  ------  ------  --------  ----
+analog         1.500e-05   0.711       3      0.55  3.61
+implicit       3.750e-06   0.509       3      1.03  3.76
+window 0.3000  2.854e-06   0.066      30      0.73  20.1
+window 0.6000  2.916e-06   0.027    1999      1.31  66.7
+window 0.8286  2.994e-06   0.021   51875      3.93  35.7
+window 0.9000  3.081e-06   0.031  142996      6.71  9.72
+FOM = 1/(rel se^2 x Mflights); cost = flights tracked (reproducible)

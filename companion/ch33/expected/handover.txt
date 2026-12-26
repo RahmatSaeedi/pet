@@ -1,0 +1,17 @@
+Hand-over: 123 keys, all tag m; JSON carries six fields each.
+Chapter-wide convention: tag m (book's own arithmetic); inputs' tags
+are named in each note.  Selected keys:
+key                                   value   unit
+----------------------------------  -------  -----
+buildup.water.0p5MeV.at_4mfp         13.076      -
+buildup.water.1MeV.at_4mfp           7.7722      -
+buildup.water.2MeV.at_4mfp           5.0454      -
+buildup.concrete.0p5MeV.at_4mfp      9.5901      -
+buildup.concrete.1MeV.at_4mfp        6.6341      -
+buildup.concrete.2MeV.at_4mfp        4.6978      -
+buildup.iron.1MeV.at_4mfp            5.3866      -
+buildup.lead.1MeV.at_4mfp            2.2128      -
+buildup.lead.2MeV.at_4mfp            2.6041      -
+kernel.water.1p25MeV.bratio.r_20cm   1.1937      -
+removal.H.per_mass                  0.59904  cm2/g
+removal.concrete.sigma_R.H_0.022wt  0.10952   1/cm

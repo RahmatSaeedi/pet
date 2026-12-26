@@ -1,0 +1,27 @@
+% Chapter 72: map; supplementary lessons in dashed boxes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{lesson/.style={blk, minimum width=28mm, text width=26mm, minimum height=9mm, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}, hd/.style={minimum width=28mm, text width=26mm, font=\footnotesize}}
+  \node[blkA, hd] (A) at (10.8,0) {چه کسی؟};
+  \node[lesson, draw=c1] (A0) at (10.8,-1.6) {واسط بی‌مسئول};
+  \node[lesson, draw=c1] (A1) at (10.8,-2.8) {عددی که دیر می‌رسد};
+  \node[blkB, hd] (B) at (7.2,0) {بر چه پایه‌ای؟};
+  \node[lesson, draw=c2] (B0) at (7.2,-1.6) {فرضی که الزام شد};
+  \node[lesson, draw=c2] (B1) at (7.2,-2.8) {داده ناقص سایت};
+  \node[lesson, draw=c2] (B2) at (7.2,-4.0) {رشد گستره کار};
+  \node[extra, draw=c2] (B3) at (7.2,-5.2) {قرارداد بازه};
+  \node[blkC, hd] (C) at (3.6,0) {چه روز و\\چه ساعتی؟};
+  \node[lesson, draw=c3] (C0) at (3.6,-1.6) {دوز بی‌نوبت};
+  \node[lesson, draw=c3] (C1) at (3.6,-2.8) {شش نفر در\\سه برنامه};
+  \node[lesson, draw=c3] (C2) at (3.6,-4.0) {یک عدد، چهار جمله};
+  \node[blkD, hd] (D) at (0,0) {چرا کسی ندید؟};
+  \node[lesson, draw=c4] (D0) at (0,-1.6) {شرطی که در\\رونویسی نماند};
+  \node[lesson, draw=c4] (D1) at (0,-2.8) {چهار امضا};
+  \node[extra, draw=c4] (D2) at (0,-4.0) {برابر چند شاهد\\مستقل؟};
+  \foreach \u/\v in {A/A0,B/B0,C/C0,D/D0} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \foreach \u/\v in {A0/A1,B0/B1,B1/B2,B2/B3,C0/C1,C1/C2,D0/D1,D1/D2} \draw[cInkB, line width=0.5pt] (\u) -- (\v);
+  \foreach \u/\v in {A/B,B/C,C/D} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (1.8,-5.2) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

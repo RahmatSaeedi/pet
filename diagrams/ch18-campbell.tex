@@ -1,0 +1,18 @@
+% Two currents with the same mean: few large pulses, many small pulses.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \pgfplotsset{tr/.style={bookplot, width=112mm, height=46mm, xmin=0, xmax=1, xtick=\empty, ytick={0,1}, yticklabels={$0$,$\bar I$}, ymin=0, ymax=2.1}}
+  \begin{axis}[tr, at={(0,0)}]
+    \addplot[c2, line width=0.8pt] table[x=t, y=y, col sep=comma] {data/ch18-campbell-big.csv};
+    \addplot[sInk, densely dashed, line width=0.7pt] coordinates {(0,1) (1,1)};
+  \end{axis}
+  \begin{axis}[tr, at={(0,-39mm)}, xlabel={زمان}]
+    \addplot[c1, line width=0.8pt] table[x=t, y=y, col sep=comma] {data/ch18-campbell-small.csv};
+    \addplot[sInk, densely dashed, line width=0.7pt] coordinates {(0,1) (1,1)};
+  \end{axis}
+  \node[anchor=west, align=right] at (10.2,1.5) {\textbf{۶۰۰ تپ بزرگ}\\ \footnotesize افت‌وخیز: ۲۴ درصد};
+  \node[anchor=west, align=right] at (10.2,-2.4) {\textbf{۶۰٬۰۰۰ تپ کوچک}\\ \footnotesize بار هر تپ یک‌صدم\\ \footnotesize افت‌وخیز: ۳ درصد};
+  \node[rotate=90, font=\footnotesize, text=cInkB] at (-0.95,-0.6) {جریان};
+\end{tikzpicture}}
+\end{document}

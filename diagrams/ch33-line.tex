@@ -1,0 +1,12 @@
+% Chapter 33: line source of 2 m: exact over point approximation (data/ch33-line.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=60mm, xmin=0.2, xmax=10, ymin=0, ymax=1.08, xmode=log, xtick={0.2,0.5,1,2,5,10}, xticklabels={$0.2$,$0.5$,$1$,$2$,$5$,$10$}, xlabel={فاصله عمودی $a$ ($\mathrm{m}$)}, ylabel={دقیق تقسیم بر تقریب نقطه‌ای}]
+    \addplot[s1] table[x=a_m, y=ratio, col sep=comma] {data/ch33-line.csv};
+    \draw[sLimit] (axis cs:2,0) -- (axis cs:2,0.927);
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] coordinates {(0.5,0.5536) (1,0.7854) (2,0.9273) (5,0.9870)};
+    \node[note, anchor=north west] at (axis cs:2.1,0.55) {فاصله برابر طول خط};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,8 @@
+prior data-induced u of R_t (%) .. 1.130
+prior data-induced u of E2 (%) ... 1.169
+one experiment E2, three measurement cases:
+case               d %  u_E %    chi2  p-value  dR_t %  post u %
+--------------  ------  -----  ------  -------  ------  --------
+lesson case      -3.00   2.00   1.677   0.1953  -0.707     0.989
+precise foil     -1.00   0.50   0.618   0.4316  -0.782     0.537
+inconsistent    -15.00   2.00  41.924   0.0000  -3.533     0.989

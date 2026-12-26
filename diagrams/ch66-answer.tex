@@ -1,0 +1,13 @@
+% Chapter 66: failures a year in the three periods
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=70mm, ybar stacked, bar width=16mm, xmin=0.4, xmax=3.6, ymin=0, ymax=8, xtick={1,2,3}, xticklabels={بی‌برنامه,فقط واشر,هر سه}, ylabel={خرابی در سال}, legend image code/.code={\draw[#1] (0,-0.8mm) rectangle (4mm,0.8mm);}]
+    \addplot[draw=c1, fill=c1!45] coordinates {(1,2.08) (2,0) (3,0)};
+    \addplot[draw=c3, fill=c3!20] coordinates {(1,2.08) (2,2.08) (3,2.11)};
+    \addplot[draw=c2, fill=c2!70] coordinates {(1,2.08) (2,2.08) (3,4.75)};
+    \legend{واشر,کارت,شیر}
+    \node[note, text=cInk, anchor=south] at (axis cs:1,6.25) {$6.3$}; \node[note, text=cInk, anchor=south] at (axis cs:2,4.17) {$4.2$}; \node[note, text=cInk, anchor=south] at (axis cs:3,6.86) {$6.9$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

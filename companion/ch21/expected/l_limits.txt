@@ -1,0 +1,18 @@
+Limits: transition, entrance length and the mean-h correction
+L / D_h .......................... 139.0
+Gnielinski length factor 1+(D/L)^(2/3) .. 1.0373
+hydrodynamic entrance, laminar slot, Re 2300 .. 10.9 cm
+thermal entrance, laminar slot (H), Re 2300 .. 47.5 cm
+  Prandtl number used ............ 4.144
+flow     Re      regime  Nu DB  Nu Gn  Nu lam  Nu rule
+----  -----  ----------  -----  -----  ------  -------
+1.00  23227   turbulent  126.3  136.4    7.97    126.3
+0.50  11613   turbulent   72.6   74.4    7.97     72.6
+0.30   6968  transition   48.2   46.4    7.97     46.4
+0.20   4645  transition   34.9   31.0    7.97     31.0
+0.12   2787  transition   23.2      -    7.97     15.5
+0.10   2323  transition   20.0      -    7.97      8.3
+0.05   1161     laminar   11.5      -    7.97      8.0
+Nu on D_h; '-': below 3000, outside the Gnielinski range
+Re where Gnielinski = Dittus-Boelter (Pr above) .. 9209
+viscosity of water at 40 / 60 / 80 C .. 6.53 / 4.66 / 3.54 1e-4 Pa s

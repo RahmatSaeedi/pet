@@ -1,0 +1,650 @@
+{
+ "shield.Au_foil_25_um.G_th": {
+  "value": 0.9613124679339923,
+  "unit": "-",
+  "note": "phi_th-type factor: shielded/thin thermal capture per atom, Maxwellian 38 C, scattering by the escape closure; measured at the body, flux = incident isotropic; inputs (tag c): the body as the book chose it (Au foil 25 um), Maxwellian temperature 38 C; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_foil_25_um.G_epi_trap": {
+  "value": 0.3716702053682828,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the trap; inputs (tag c): the body as the book chose it (Au foil 25 um) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_foil_25_um.G_total_trap": {
+  "value": 0.727223478297094,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, trap spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Au foil 25 um) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_foil_25_um.G_epi_in-core": {
+  "value": 0.3716701728428308,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the in-core; inputs (tag c): the body as the book chose it (Au foil 25 um) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_foil_25_um.G_total_in-core": {
+  "value": 0.5340908677232408,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, in-core spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Au foil 25 um) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_foil_100_um.G_th": {
+  "value": 0.8882426226036454,
+  "unit": "-",
+  "note": "phi_th-type factor: shielded/thin thermal capture per atom, Maxwellian 38 C, scattering by the escape closure; measured at the body, flux = incident isotropic; inputs (tag c): the body as the book chose it (Au foil 100 um), Maxwellian temperature 38 C; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_foil_100_um.G_epi_trap": {
+  "value": 0.20646354648680484,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the trap; inputs (tag c): the body as the book chose it (Au foil 100 um) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_foil_100_um.G_total_trap": {
+  "value": 0.6180776998185605,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, trap spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Au foil 100 um) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_foil_100_um.G_epi_in-core": {
+  "value": 0.20646350662566965,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the in-core; inputs (tag c): the body as the book chose it (Au foil 100 um) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_foil_100_um.G_total_in-core": {
+  "value": 0.39507768574349617,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, in-core spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Au foil 100 um) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_wire_R_0_25_mm.G_th": {
+  "value": 0.835924387598331,
+  "unit": "-",
+  "note": "phi_th-type factor: shielded/thin thermal capture per atom, Maxwellian 38 C, scattering by the escape closure; measured at the body, flux = incident isotropic; inputs (tag c): the body as the book chose it (Au wire R 0.25 mm), Maxwellian temperature 38 C; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_wire_R_0_25_mm.G_epi_trap": {
+  "value": 0.14422109376945855,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the trap; inputs (tag c): the body as the book chose it (Au wire R 0.25 mm) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_wire_R_0_25_mm.G_total_trap": {
+  "value": 0.5622567528329668,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, trap spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Au wire R 0.25 mm) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_wire_R_0_25_mm.G_epi_in-core": {
+  "value": 0.14422105113814088,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the in-core; inputs (tag c): the body as the book chose it (Au wire R 0.25 mm) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Au_wire_R_0_25_mm.G_total_in-core": {
+  "value": 0.33635651729618987,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, in-core spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Au wire R 0.25 mm) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Co_wire_R_0_5_mm.G_th": {
+  "value": 0.8149076103556014,
+  "unit": "-",
+  "note": "phi_th-type factor: shielded/thin thermal capture per atom, Maxwellian 38 C, scattering by the escape closure; measured at the body, flux = incident isotropic; inputs (tag c): the body as the book chose it (Co wire R 0.5 mm), Maxwellian temperature 38 C; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Co_wire_R_0_5_mm.G_epi_trap": {
+  "value": 0.481798914826095,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the trap; inputs (tag c): the body as the book chose it (Co wire R 0.5 mm) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Co_wire_R_0_5_mm.G_total_trap": {
+  "value": 0.7903641545304171,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, trap spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Co wire R 0.5 mm) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Co_wire_R_0_5_mm.G_epi_in-core": {
+  "value": 0.48179875766176433,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the in-core; inputs (tag c): the body as the book chose it (Co wire R 0.5 mm) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Co_wire_R_0_5_mm.G_total_in-core": {
+  "value": 0.7350187914404166,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, in-core spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Co wire R 0.5 mm) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Cu_rod_R_1_5_mm.G_th": {
+  "value": 0.9373294652591105,
+  "unit": "-",
+  "note": "phi_th-type factor: shielded/thin thermal capture per atom, Maxwellian 38 C, scattering by the escape closure; measured at the body, flux = incident isotropic; inputs (tag c): the body as the book chose it (Cu rod R 1.5 mm), Maxwellian temperature 38 C; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_natural_Lu.G_th": {
+  "value": 0.8909154422075892,
+  "unit": "-",
+  "note": "thermal part (below 0.5 eV) of the energy-dependent lump integral on the trap spectrum, Lu-176 0.142 eV level included (g = 1.828); Sigma_a = 1.26350 /cm summed over Lu-176, Lu-175 and O (Lu-175 share 27.7 % of the absorption at 2200 m/s, continued as 1/v); phi_th-type factor: shielded/thin thermal capture per atom, Maxwellian 38 C, scattering by the escape closure; measured at the body, flux = incident isotropic; inputs (tag c): the body as the book chose it (Lu2O3 pellet, natural Lu; for Lu the pellet relative density 0.6 and the enrichment of the name), Maxwellian temperature 38 C; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_natural_Lu.G_th_1v_comparison_only": {
+  "value": 0.9344823989056572,
+  "unit": "-",
+  "note": "WARNING: 1/v Maxwell value, WRONG for Lu-176 (it overstates G); kept only to show the error, never use it for Lu-176 (D-260); inputs (tag c): the body as the book chose it (Lu2O3 pellet, natural Lu; for Lu the pellet relative density 0.6 and the enrichment of the name), Maxwellian temperature 38 C; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_natural_Lu.G_epi_trap": {
+  "value": 0.9573503717452383,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the trap; inputs (tag c): the body as the book chose it (Lu2O3 pellet, natural Lu) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a); LIMITATION (open item): Lu-175's own resonances (I0 620 b, no parameters stored) are NOT modelled, so this is the shielding of Lu-176's capture with Lu-175 as a 1/v absorber only",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_natural_Lu.G_total_trap": {
+  "value": 0.8915270430118927,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, trap spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Lu2O3 pellet, natural Lu) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a); LIMITATION (open item): Lu-175's own resonances (I0 620 b, no parameters stored) are NOT modelled, so this is the shielding of Lu-176's capture with Lu-175 as a 1/v absorber only",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_natural_Lu.G_epi_in-core": {
+  "value": 0.9573503642304766,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the in-core; inputs (tag c): the body as the book chose it (Lu2O3 pellet, natural Lu) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a); LIMITATION (open item): Lu-175's own resonances (I0 620 b, no parameters stored) are NOT modelled, so this is the shielding of Lu-176's capture with Lu-175 as a 1/v absorber only",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_natural_Lu.G_total_in-core": {
+  "value": 0.8878945733117575,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, in-core spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Lu2O3 pellet, natural Lu) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a); LIMITATION (open item): Lu-175's own resonances (I0 620 b, no parameters stored) are NOT modelled, so this is the shielding of Lu-176's capture with Lu-175 as a 1/v absorber only",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_80_Lu-176.G_th": {
+  "value": 0.24396560179365778,
+  "unit": "-",
+  "note": "thermal part (below 0.5 eV) of the energy-dependent lump integral on the trap spectrum, Lu-176 0.142 eV level included (g = 1.828); Sigma_a = 28.33276 /cm summed over Lu-176, Lu-175 and O (Lu-175 share 0.3 % of the absorption at 2200 m/s, continued as 1/v); phi_th-type factor: shielded/thin thermal capture per atom, Maxwellian 38 C, scattering by the escape closure; measured at the body, flux = incident isotropic; inputs (tag c): the body as the book chose it (Lu2O3 pellet, 80 % Lu-176; for Lu the pellet relative density 0.6 and the enrichment of the name), Maxwellian temperature 38 C; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_80_Lu-176.G_th_1v_comparison_only": {
+  "value": 0.39345942934747274,
+  "unit": "-",
+  "note": "WARNING: 1/v Maxwell value, WRONG for Lu-176 (it overstates G); kept only to show the error, never use it for Lu-176 (D-260); inputs (tag c): the body as the book chose it (Lu2O3 pellet, 80 % Lu-176; for Lu the pellet relative density 0.6 and the enrichment of the name), Maxwellian temperature 38 C; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_80_Lu-176.G_epi_trap": {
+  "value": 0.5353019829770259,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the trap; inputs (tag c): the body as the book chose it (Lu2O3 pellet, 80 % Lu-176) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a); LIMITATION (open item): Lu-175's own resonances (I0 620 b, no parameters stored) are NOT modelled, so this is the shielding of Lu-176's capture with Lu-175 as a 1/v absorber only",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_80_Lu-176.G_total_trap": {
+  "value": 0.24664764821554286,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, trap spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Lu2O3 pellet, 80 % Lu-176) and the Chapter 6 teaching spectrum at the trap (phi_th and f = 23 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a); LIMITATION (open item): Lu-175's own resonances (I0 620 b, no parameters stored) are NOT modelled, so this is the shielding of Lu-176's capture with Lu-175 as a 1/v absorber only",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_80_Lu-176.G_epi_in-core": {
+  "value": 0.535301897359627,
+  "unit": "-",
+  "note": "resonance part above 0.5 eV, lump integral, Ch 6 composite spectrum at the in-core; inputs (tag c): the body as the book chose it (Lu2O3 pellet, 80 % Lu-176) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a); LIMITATION (open item): Lu-175's own resonances (I0 620 b, no parameters stored) are NOT modelled, so this is the shielding of Lu-176's capture with Lu-175 as a 1/v absorber only",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "shield.Lu2O3_pellet_80_Lu-176.G_total_in-core": {
+  "value": 0.24658557289484107,
+  "unit": "-",
+  "note": "all captures per atom, shielded/thin, in-core spectrum (f 23 trap, 5.4 in-core); inputs (tag c): the body as the book chose it (Lu2O3 pellet, 80 % Lu-176) and the Chapter 6 teaching spectrum at the in-core (phi_th and f = 5.4 of the position WITHOUT a target); cross sections and resonance parameters are evaluated data (tag a); LIMITATION (open item): Lu-175's own resonances (I0 620 b, no parameters stored) are NOT modelled, so this is the shielding of Lu-176's capture with Lu-175 as a 1/v absorber only",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Lu.G_th": {
+  "value": 0.3220633333333333,
+  "unit": "-",
+  "note": "Ch 25 teaching target, self-shielding G (Lu: thermal and resonance part together; Te, Cu: Maxwellian 1/v); for the real cylinder, 4.0 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.3059, F_inc 0.8672, S 0.2653, array4 0.9358; inputs (tag c): the Ch 25 teaching target as the book chose it (10 mg of lutetium as a Lu2O3 cylinder, 60 % Lu-176 (R 0.4 mm)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Lu.F_inc": {
+  "value": 0.9432461524130866,
+  "unit": "-",
+  "note": "incident flux at the body / undisturbed flux (= S / G); until 2026-12-23 a diffusion (Robin) value that was above 1 for thin bodies; for the real cylinder, 4.0 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.3059, F_inc 0.8672, S 0.2653, array4 0.9358; inputs (tag c): the Ch 25 teaching target as the book chose it (10 mg of lutetium as a Lu2O3 cylinder, 60 % Lu-176 (R 0.4 mm)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Lu.S": {
+  "value": 0.303785,
+  "unit": "-",
+  "note": "S = G F_inc, multiplies the Ch 25 capture RATE; the activity of a target that is used up (Lu) is NOT proportional to it; for the real cylinder, 4.0 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.3059, F_inc 0.8672, S 0.2653, array4 0.9358; inputs (tag c): the Ch 25 teaching target as the book chose it (10 mg of lutetium as a Lu2O3 cylinder, 60 % Lu-176 (R 0.4 mm)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Lu.array4": {
+  "value": 0.9954079365340618,
+  "unit": "-",
+  "note": "mean mutual factor of a 2 x 2 layout, 2.2 cm spacing, infinite water; do not multiply by the whole-trap loss 1/(1 + dSigma/Sigma_eff): both count the same missing neutrons; for the real cylinder, 4.0 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.3059, F_inc 0.8672, S 0.2653, array4 0.9358; inputs (tag c): the Ch 25 teaching target as the book chose it (10 mg of lutetium as a Lu2O3 cylinder, 60 % Lu-176 (R 0.4 mm)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Te.G_th": {
+  "value": 0.9483266666666667,
+  "unit": "-",
+  "note": "Ch 25 teaching target, self-shielding G (Lu: thermal and resonance part together; Te, Cu: Maxwellian 1/v); for the real cylinder, 42.8 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.9423, F_inc 0.8985, S 0.8467, array4 0.8974; inputs (tag c): the Ch 25 teaching target as the book chose it (20 g natural TeO2 (R 6 mm, relative density 0.7)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Te.F_inc": {
+  "value": 0.9320065518914017,
+  "unit": "-",
+  "note": "incident flux at the body / undisturbed flux (= S / G); until 2026-12-23 a diffusion (Robin) value that was above 1 for thin bodies; for the real cylinder, 42.8 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.9423, F_inc 0.8985, S 0.8467, array4 0.8974; inputs (tag c): the Ch 25 teaching target as the book chose it (20 g natural TeO2 (R 6 mm, relative density 0.7)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Te.S": {
+  "value": 0.8838466666666667,
+  "unit": "-",
+  "note": "S = G F_inc, multiplies the Ch 25 capture RATE; the activity of a target that is used up (Lu) is NOT proportional to it; for the real cylinder, 42.8 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.9423, F_inc 0.8985, S 0.8467, array4 0.8974; inputs (tag c): the Ch 25 teaching target as the book chose it (20 g natural TeO2 (R 6 mm, relative density 0.7)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Te.array4": {
+  "value": 0.9404647865014294,
+  "unit": "-",
+  "note": "mean mutual factor of a 2 x 2 layout, 2.2 cm spacing, infinite water; do not multiply by the whole-trap loss 1/(1 + dSigma/Sigma_eff): both count the same missing neutrons; for the real cylinder, 42.8 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.9423, F_inc 0.8985, S 0.8467, array4 0.8974; inputs (tag c): the Ch 25 teaching target as the book chose it (20 g natural TeO2 (R 6 mm, relative density 0.7)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Cu.G_th": {
+  "value": 0.9463183333333334,
+  "unit": "-",
+  "note": "Ch 25 teaching target, self-shielding G (Lu: thermal and resonance part together; Te, Cu: Maxwellian 1/v); for the real cylinder, 7.9 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.9373, F_inc 0.9535, S 0.8938, array4 0.9680; inputs (tag c): the Ch 25 teaching target as the book chose it (500 mg natural Cu rod (R 1.5 mm)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Cu.F_inc": {
+  "value": 0.982116659122811,
+  "unit": "-",
+  "note": "incident flux at the body / undisturbed flux (= S / G); until 2026-12-23 a diffusion (Robin) value that was above 1 for thin bodies; for the real cylinder, 7.9 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.9373, F_inc 0.9535, S 0.8938, array4 0.9680; inputs (tag c): the Ch 25 teaching target as the book chose it (500 mg natural Cu rod (R 1.5 mm)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Cu.S": {
+  "value": 0.929395,
+  "unit": "-",
+  "note": "S = G F_inc, multiplies the Ch 25 capture RATE; the activity of a target that is used up (Lu) is NOT proportional to it; for the real cylinder, 7.9 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.9373, F_inc 0.9535, S 0.8938, array4 0.9680; inputs (tag c): the Ch 25 teaching target as the book chose it (500 mg natural Cu rod (R 1.5 mm)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "target.Cu.array4": {
+  "value": 0.995936424591625,
+  "unit": "-",
+  "note": "mean mutual factor of a 2 x 2 layout, 2.2 cm spacing, infinite water; do not multiply by the whole-trap loss 1/(1 + dSigma/Sigma_eff): both count the same missing neutrons; for the real cylinder, 7.9 mm long, by the reversed Monte Carlo of l_finite.py (standard error below 0.0007); infinitely long cylinder: G 0.9373, F_inc 0.9535, S 0.8938, array4 0.9680; inputs (tag c): the Ch 25 teaching target as the book chose it (500 mg natural Cu rod (R 1.5 mm)), the 2.2 cm spacing; cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "position.flux_trap_centre.phi_th": {
+  "value": 220354481538506.84,
+  "unit": "n/(cm2 s)",
+  "note": "Chapter 10 conversion of the ANL phi2 with the Chapter 6 spectrum form (computed; inputs tag c: the joining energy and form of the teaching spectrum, A-100); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "m",
+  "source": "Chapter 10 conversion of the ANL phi2 with the Chapter 6 spectrum form (computed; inputs tag c: the joining energy and form of the teaching spectrum, A-100)",
+  "retrieved": "2026-12-23"
+ },
+ "position.flux_trap_centre.phi2": {
+  "value": 258520000000000.0,
+  "unit": "n/(cm2 s)",
+  "note": "ANL BOL benchmark flux, read from the Chapter 10 hand-over; phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "b",
+  "source": "ANL BOL benchmark flux, read from the Chapter 10 hand-over",
+  "retrieved": "2026-12-23"
+ },
+ "position.flux_trap_centre.f": {
+  "value": 35.0,
+  "unit": "-",
+  "note": "trap centre line of the same Monte Carlo, about 35 (Chapter 25, A-491), empty trap (computed; inputs tag c: the burned-fuel composition of that calculation); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "m",
+  "source": "trap centre line of the same Monte Carlo, about 35 (Chapter 25, A-491), empty trap (computed; inputs tag c: the burned-fuel composition of that calculation)",
+  "retrieved": "2026-12-23"
+ },
+ "position.flux_trap_average.phi_th": {
+  "value": 158870000000000.0,
+  "unit": "n/(cm2 s)",
+  "note": "Chapter 10 conversion of the ANL phi2 with the Chapter 6 spectrum form (computed; inputs tag c: the joining energy and form of the teaching spectrum, A-100); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "m",
+  "source": "Chapter 10 conversion of the ANL phi2 with the Chapter 6 spectrum form (computed; inputs tag c: the joining energy and form of the teaching spectrum, A-100)",
+  "retrieved": "2026-12-23"
+ },
+ "position.flux_trap_average.phi2": {
+  "value": 190170000000000.0,
+  "unit": "n/(cm2 s)",
+  "note": "ANL BOL benchmark flux, read from the Chapter 10 hand-over; phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "b",
+  "source": "ANL BOL benchmark flux, read from the Chapter 10 hand-over",
+  "retrieved": "2026-12-23"
+ },
+ "position.flux_trap_average.f": {
+  "value": 23.0,
+  "unit": "-",
+  "note": "mean over the water-filled trap from the book's own Monte Carlo (Chapter 17), 23 +- 3; a target lowers it (computed; inputs tag c: the burned-fuel composition of that calculation); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "m",
+  "source": "mean over the water-filled trap from the book's own Monte Carlo (Chapter 17), 23 +- 3; a target lowers it (computed; inputs tag c: the burned-fuel composition of that calculation)",
+  "retrieved": "2026-12-23"
+ },
+ "position.in-core_fuel_avg.phi_th": {
+  "value": 31424000000000.0,
+  "unit": "n/(cm2 s)",
+  "note": "Chapter 10 conversion of the ANL phi2 with the Chapter 6 spectrum form (computed; inputs tag c: the joining energy and form of the teaching spectrum, A-100); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "m",
+  "source": "Chapter 10 conversion of the ANL phi2 with the Chapter 6 spectrum form (computed; inputs tag c: the joining energy and form of the teaching spectrum, A-100)",
+  "retrieved": "2026-12-23"
+ },
+ "position.in-core_fuel_avg.phi2": {
+  "value": 44719000000000.0,
+  "unit": "n/(cm2 s)",
+  "note": "ANL BOL benchmark flux, read from the Chapter 10 hand-over; phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "b",
+  "source": "ANL BOL benchmark flux, read from the Chapter 10 hand-over",
+  "retrieved": "2026-12-23"
+ },
+ "position.in-core_fuel_avg.f": {
+  "value": 5.4,
+  "unit": "-",
+  "note": "Chapter 6 teaching value (A-100); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "c",
+  "source": "Chapter 6 teaching value (A-100)",
+  "retrieved": "2026-12-23"
+ },
+ "position.graphite_row.phi_th": {
+  "value": 60000000000000.0,
+  "unit": "n/(cm2 s)",
+  "note": "Chapter 6 teaching value (A-100); phi_th = n_th v0, phi2 = n vbar kind (D-904); phi_th and phi2 here come from independent sources, so their ratio is NOT a spectrum conversion factor",
+  "tag": "c",
+  "source": "Chapter 6 teaching value (A-100)",
+  "retrieved": "2026-12-23"
+ },
+ "position.graphite_row.phi2": {
+  "value": 63724575000000.0,
+  "unit": "n/(cm2 s)",
+  "note": "Chapter 10 two-group model, no published benchmark (computed from the ANL fuel-average phi2, tag b; inputs tag c: the teaching reflector model and the pitch positions chosen here); phi_th = n_th v0, phi2 = n vbar kind (D-904); phi_th and phi2 here come from independent sources, so their ratio is NOT a spectrum conversion factor",
+  "tag": "m",
+  "source": "Chapter 10 two-group model, no published benchmark (computed from the ANL fuel-average phi2, tag b; inputs tag c: the teaching reflector model and the pitch positions chosen here)",
+  "retrieved": "2026-12-23"
+ },
+ "position.graphite_row.f": {
+  "value": 60.0,
+  "unit": "-",
+  "note": "Chapter 6 teaching value (A-100); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "c",
+  "source": "Chapter 6 teaching value (A-100)",
+  "retrieved": "2026-12-23"
+ },
+ "position.reflector_pitch_4.phi2": {
+  "value": 91798719363924.97,
+  "unit": "n/(cm2 s)",
+  "note": "Chapter 10 two-group model, no published benchmark (computed from the ANL fuel-average phi2, tag b; inputs tag c: the teaching reflector model and the pitch positions chosen here); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "m",
+  "source": "Chapter 10 two-group model, no published benchmark (computed from the ANL fuel-average phi2, tag b; inputs tag c: the teaching reflector model and the pitch positions chosen here)",
+  "retrieved": "2026-12-23"
+ },
+ "position.reflector_pitch_5.phi2": {
+  "value": 26015409835657.465,
+  "unit": "n/(cm2 s)",
+  "note": "Chapter 10 two-group model, no published benchmark (computed from the ANL fuel-average phi2, tag b; inputs tag c: the teaching reflector model and the pitch positions chosen here); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "m",
+  "source": "Chapter 10 two-group model, no published benchmark (computed from the ANL fuel-average phi2, tag b; inputs tag c: the teaching reflector model and the pitch positions chosen here)",
+  "retrieved": "2026-12-23"
+ },
+ "position.pneumatic_tube.phi_th": {
+  "value": 10000000000000.0,
+  "unit": "n/(cm2 s)",
+  "note": "illustrative value of this chapter (A-503); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "c",
+  "source": "illustrative value of this chapter (A-503)",
+  "retrieved": "2026-12-23"
+ },
+ "position.pneumatic_tube.f": {
+  "value": 150.0,
+  "unit": "-",
+  "note": "illustrative value of this chapter (A-503); phi_th = n_th v0, phi2 = n vbar kind (D-904)",
+  "tag": "c",
+  "source": "illustrative value of this chapter (A-503)",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.Lu-177.per_capsule_GBq": {
+  "value": 1372.0281976251151,
+  "unit": "GBq",
+  "note": "activity of ONE capsule at delivery; one capsule = 10 mg of lutetium as a Lu2O3 cylinder, 60 % Lu-176 (R 0.4 mm); delivery = EOB + 24 h cooling + 36 h shipping = 60 h after EOB; Ch 25 key lu_direct.Lu-177.phi_th_trap.delivery.A_GBq = 3839.13 GBq for 10 mg at 7 d, scaled to the capsule mass; capture rate x S = 0.3038 (Sigma_a = 21.3394 /cm of the 60%-enriched pellet, summed over Lu-176, Lu-175 and O (Lu-175 and O add +0.68% to the retired Lu-176-only 21.1957; S of an infinite cylinder 0.2653, on that retired basis 0.2662)) x 4-array factor 0.9954; activity by Chapter 25's two-step solution at the reduced rate (target consumption included, S held at its start value); Lu chain rests on open U-050 (Lu-176 sigma0 and I0 differ 3.8 % and 18 % between Atlas and ENDF/B-VII.1): +-3.8 % in the Lu-176 Sigma_a moves G by -2.6 % / +2.8 % (l_shield.txt); S and the 4-array factor are those of the real cylinder (4.0 mm long, l_finite.txt), their product is 21.8 % above that of infinitely long cylinders; inputs (tag c): capsule mass, geometry and enrichment as the book chose them, the delivery clock, the 1 d turnaround, the Chapter 25 teaching key (itself built from the ANL BOL trap flux, tag b); cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model on the Chapter 25 hand-over (tag c on the Chapter 25 teaching inputs)",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.Lu-177.per_cycle_GBq": {
+  "value": 82321.69185750691,
+  "unit": "GBq",
+  "note": "all capsules of one cycle with the whole trap given to this isotope: 4 lateral x 3 axial sites, axial weights 1.274/0.863/0.863, 5 batches per cycle = floor(40.14 / (7 d + 1 d turnaround)); one capsule = 10 mg of lutetium as a Lu2O3 cylinder, 60 % Lu-176 (R 0.4 mm); delivery = EOB + 24 h cooling + 36 h shipping = 60 h after EOB; Ch 25 key lu_direct.Lu-177.phi_th_trap.delivery.A_GBq = 3839.13 GBq for 10 mg at 7 d, scaled to the capsule mass; capture rate x S = 0.3038 (Sigma_a = 21.3394 /cm of the 60%-enriched pellet, summed over Lu-176, Lu-175 and O (Lu-175 and O add +0.68% to the retired Lu-176-only 21.1957; S of an infinite cylinder 0.2653, on that retired basis 0.2662)) x 4-array factor 0.9954; activity by Chapter 25's two-step solution at the reduced rate (target consumption included, S held at its start value); Lu chain rests on open U-050 (Lu-176 sigma0 and I0 differ 3.8 % and 18 % between Atlas and ENDF/B-VII.1): +-3.8 % in the Lu-176 Sigma_a moves G by -2.6 % / +2.8 % (l_shield.txt); S and the 4-array factor are those of the real cylinder (4.0 mm long, l_finite.txt), their product is 21.8 % above that of infinitely long cylinders; inputs (tag c): capsule mass, geometry and enrichment as the book chose them, the delivery clock, the 1 d turnaround, the Chapter 25 teaching key (itself built from the ANL BOL trap flux, tag b); cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model on the Chapter 25 hand-over (tag c on the Chapter 25 teaching inputs)",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.I-131.per_capsule_GBq": {
+  "value": 199.02677966900706,
+  "unit": "GBq",
+  "note": "activity of ONE capsule at delivery; one capsule = 20 g natural TeO2 (R 6 mm, relative density 0.7); delivery 60 h after EOB, I-131 decayed from EOB to delivery; Ch 25 key i131_te.I-131.phi_th_trap.eob.A_GBq = 14.8573 GBq for 1000 mg at 5 d, scaled to the capsule mass; capture rate x S = 0.8838 (Sigma_a = 0.0732 /cm summed over natural Te and two O) x 4-array factor 0.9405; activity proportional to the rate; rests on sigma(I-131) 80 b recalled (U-244) inherited from the Chapter 25 key; Te-131m ingrowth after EOB not counted; S and the 4-array factor are those of the real cylinder (42.8 mm long, l_finite.txt), their product is 9.4 % above that of infinitely long cylinders; inputs (tag c): capsule mass, geometry and enrichment as the book chose them, the delivery clock, the 1 d turnaround, the Chapter 25 teaching key (itself built from the ANL BOL trap flux, tag b); cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model on the Chapter 25 hand-over (tag c on the Chapter 25 teaching inputs)",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.I-131.per_cycle_GBq": {
+  "value": 14329.928136168508,
+  "unit": "GBq",
+  "note": "all capsules of one cycle with the whole trap given to this isotope: 4 lateral x 3 axial sites, axial weights 1.274/0.863/0.863, 6 batches per cycle = floor(40.14 / (5 d + 1 d turnaround)); one capsule = 20 g natural TeO2 (R 6 mm, relative density 0.7); delivery 60 h after EOB, I-131 decayed from EOB to delivery; Ch 25 key i131_te.I-131.phi_th_trap.eob.A_GBq = 14.8573 GBq for 1000 mg at 5 d, scaled to the capsule mass; capture rate x S = 0.8838 (Sigma_a = 0.0732 /cm summed over natural Te and two O) x 4-array factor 0.9405; activity proportional to the rate; rests on sigma(I-131) 80 b recalled (U-244) inherited from the Chapter 25 key; Te-131m ingrowth after EOB not counted; S and the 4-array factor are those of the real cylinder (42.8 mm long, l_finite.txt), their product is 9.4 % above that of infinitely long cylinders; inputs (tag c): capsule mass, geometry and enrichment as the book chose them, the delivery clock, the 1 d turnaround, the Chapter 25 teaching key (itself built from the ANL BOL trap flux, tag b); cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model on the Chapter 25 hand-over (tag c on the Chapter 25 teaching inputs)",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.Cu-64.per_capsule_GBq": {
+  "value": 1518.4102989208377,
+  "unit": "GBq",
+  "note": "activity of ONE capsule at delivery; one capsule = 500 mg natural Cu rod (R 1.5 mm); delivery 6 h after EOB, Cu-64 decayed from EOB to delivery; Ch 25 key cu_ng.Cu-64.phi_th_trap.eob.A_GBq = 455.197 GBq for 100 mg at 2 d, scaled to the capsule mass; capture rate x S = 0.9294 (Sigma_a = 0.3210 /cm of natural Cu (both isotopes)) x 4-array factor 0.9959; activity proportional to the rate; S and the 4-array factor are those of the real cylinder (7.9 mm long, l_finite.txt), their product is 7.0 % above that of infinitely long cylinders; inputs (tag c): capsule mass, geometry and enrichment as the book chose them, the delivery clock, the 1 d turnaround, the Chapter 25 teaching key (itself built from the ANL BOL trap flux, tag b); cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model on the Chapter 25 hand-over (tag c on the Chapter 25 teaching inputs)",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.Cu-64.per_cycle_GBq": {
+  "value": 236872.00663165067,
+  "unit": "GBq",
+  "note": "all capsules of one cycle with the whole trap given to this isotope: 4 lateral x 3 axial sites, axial weights 1.274/0.863/0.863, 13 batches per cycle = floor(40.14 / (2 d + 1 d turnaround)); one capsule = 500 mg natural Cu rod (R 1.5 mm); delivery 6 h after EOB, Cu-64 decayed from EOB to delivery; Ch 25 key cu_ng.Cu-64.phi_th_trap.eob.A_GBq = 455.197 GBq for 100 mg at 2 d, scaled to the capsule mass; capture rate x S = 0.9294 (Sigma_a = 0.3210 /cm of natural Cu (both isotopes)) x 4-array factor 0.9959; activity proportional to the rate; S and the 4-array factor are those of the real cylinder (7.9 mm long, l_finite.txt), their product is 7.0 % above that of infinitely long cylinders; inputs (tag c): capsule mass, geometry and enrichment as the book chose them, the delivery clock, the 1 d turnaround, the Chapter 25 teaching key (itself built from the ANL BOL trap flux, tag b); cross sections are evaluated data (tag a)",
+  "tag": "m",
+  "source": "Chapter 26 model on the Chapter 25 hand-over (tag c on the Chapter 25 teaching inputs)",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.place_2x2.this_model": {
+  "value": 1.355,
+  "unit": "-",
+  "note": "thermal flux at each of the four places of the 2 x 2 layout over the mean of the empty trap: this chapter's 2-D trap model (centre over mean 1.461). NOT contained in capacity.*.per_capsule_GBq, per_cycle_GBq or demand.*.share_of_trap, which stand on the trap mean flux; it applies to the thermal part only; inputs (tag c): the 2.2 cm spacing and the fixed edge flux of the model",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.place_2x2.anl_peak": {
+  "value": 1.2764533622559653,
+  "unit": "-",
+  "note": "thermal flux at each of the four places of the 2 x 2 layout over the mean of the empty trap: the same flux shape made flatter until its centre has the ANL value 1.359. NOT contained in capacity.*.per_capsule_GBq, per_cycle_GBq or demand.*.share_of_trap, which stand on the trap mean flux; it applies to the thermal part only; inputs (tag c): the 2.2 cm spacing and the fixed edge flux of the model",
+  "tag": "m",
+  "source": "Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "demand.Lu_Ch_5_basis.GBq_per_cycle": {
+  "value": 354.5296167247387,
+  "unit": "GBq",
+  "note": "modelled clinical demand; annual delivered activity = 297 doses per year (Chapter 5 therapy count, tag c) x 7.4 GBq per dose (A-087, tag c), divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 5 therapy count and dose (A-087, tag c) with Chapter 14 cycle data; Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "demand.Lu_Ch_5_basis.share_of_trap": {
+  "value": 0.00430663666799274,
+  "unit": "-",
+  "note": "demand / per_cycle capacity of the whole trap given entirely to one isotope (the same one); modelled clinical demand; annual delivered activity = 297 doses per year (Chapter 5 therapy count, tag c) x 7.4 GBq per dose (A-087, tag c), divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 5 therapy count and dose (A-087, tag c) with Chapter 14 cycle data; Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "demand.Lu_Ch_25_week.GBq_per_cycle": {
+  "value": 25250.954040152646,
+  "unit": "GBq",
+  "note": "WARNING: built on the Ch 25 scheduling-exercise input (register A-487, tag c, illustrative), NOT a demand estimate; annual delivered activity = Chapter 25 scheduling weekly figure 3000 GBq per 7 d x 365.25/7, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 model; inputs Chapter 5 / 14 / 25 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "demand.Lu_Ch_25_week.share_of_trap": {
+  "value": 0.30673512011706805,
+  "unit": "-",
+  "note": "demand / per_cycle capacity of the whole trap given entirely to one isotope (the same one); WARNING: built on the Ch 25 scheduling-exercise input (register A-487, tag c, illustrative), NOT a demand estimate; annual delivered activity = Chapter 25 scheduling weekly figure 3000 GBq per 7 d x 365.25/7, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 model; inputs Chapter 5 / 14 / 25 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "demand.I-131_Ch_5_basis.GBq_per_cycle": {
+  "value": 155.71421658094133,
+  "unit": "GBq",
+  "note": "modelled clinical demand; annual delivered activity = 5 doses per week x 3.7 GBq per dose (planning values, tag c) x 365.25/7 weeks per year, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 planning doses per week (tag c; Chapter 5 fixes no I-131 or Cu-64 dose) with Chapter 14 cycle data; Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "demand.I-131_Ch_5_basis.share_of_trap": {
+  "value": 0.01086636409487087,
+  "unit": "-",
+  "note": "demand / per_cycle capacity of the whole trap given entirely to one isotope (the same one); modelled clinical demand; annual delivered activity = 5 doses per week x 3.7 GBq per dose (planning values, tag c) x 365.25/7 weeks per year, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 planning doses per week (tag c; Chapter 5 fixes no I-131 or Cu-64 dose) with Chapter 14 cycle data; Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "demand.I-131_Ch_25_week.GBq_per_cycle": {
+  "value": 3366.793872020353,
+  "unit": "GBq",
+  "note": "WARNING: built on the Ch 25 scheduling-exercise input (register A-487, tag c, illustrative), NOT a demand estimate; annual delivered activity = Chapter 25 scheduling weekly figure 400 GBq per 7 d x 365.25/7, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 model; inputs Chapter 5 / 14 / 25 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "demand.I-131_Ch_25_week.share_of_trap": {
+  "value": 0.23494841286207285,
+  "unit": "-",
+  "note": "demand / per_cycle capacity of the whole trap given entirely to one isotope (the same one); WARNING: built on the Ch 25 scheduling-exercise input (register A-487, tag c, illustrative), NOT a demand estimate; annual delivered activity = Chapter 25 scheduling weekly figure 400 GBq per 7 d x 365.25/7, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 model; inputs Chapter 5 / 14 / 25 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "demand.Cu-64_Ch_5_basis.GBq_per_cycle": {
+  "value": 24.914274652950613,
+  "unit": "GBq",
+  "note": "modelled clinical demand; annual delivered activity = 20 doses per week x 0.148 GBq per dose (planning values, tag c) x 365.25/7 weeks per year, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 planning doses per week (tag c; Chapter 5 fixes no I-131 or Cu-64 dose) with Chapter 14 cycle data; Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "demand.Cu-64_Ch_5_basis.share_of_trap": {
+  "value": 0.000105180325050793,
+  "unit": "-",
+  "note": "demand / per_cycle capacity of the whole trap given entirely to one isotope (the same one); modelled clinical demand; annual delivered activity = 20 doses per week x 0.148 GBq per dose (planning values, tag c) x 365.25/7 weeks per year, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 planning doses per week (tag c; Chapter 5 fixes no I-131 or Cu-64 dose) with Chapter 14 cycle data; Chapter 26 model",
+  "retrieved": "2026-12-23"
+ },
+ "demand.Cu-64_Ch_25_week.GBq_per_cycle": {
+  "value": 5050.190808030529,
+  "unit": "GBq",
+  "note": "WARNING: built on the Ch 25 scheduling-exercise input (register A-487, tag c, illustrative), NOT a demand estimate; annual delivered activity = Chapter 25 scheduling weekly figure 600 GBq per 7 d x 365.25/7, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 model; inputs Chapter 5 / 14 / 25 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "demand.Cu-64_Ch_25_week.share_of_trap": {
+  "value": 0.021320336158944526,
+  "unit": "-",
+  "note": "demand / per_cycle capacity of the whole trap given entirely to one isotope (the same one); WARNING: built on the Ch 25 scheduling-exercise input (register A-487, tag c, illustrative), NOT a demand estimate; annual delivered activity = Chapter 25 scheduling weekly figure 600 GBq per 7 d x 365.25/7, divided by processing yield 0.80 (tag c) and by 7.749 cycles per year (Chapter 14: the 40.14 d cycle is computed from ANL data, tag b, plus the 7 d teaching outage, tag c)",
+  "tag": "m",
+  "source": "Chapter 26 model; inputs Chapter 5 / 14 / 25 (tag c)",
+  "retrieved": "2026-12-23"
+ }
+}

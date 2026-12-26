@@ -1,0 +1,11 @@
+% Chapter 59: cobalt and europium in the concrete: 20 years of beam, then waiting (data/ch59-years.csv)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=74mm, xmin=0, xmax=60, ymin=0, ymax=1.7, xlabel={سال از آغاز کار}, ylabel={فعالیت در رویه بتن ($\mathrm{Bq/g}$)}]
+    \addplot[s1] table[x=t, y=eu, col sep=comma] {data/ch59-years.csv}; \addplot[s2] table[x=t, y=co, col sep=comma] {data/ch59-years.csv};
+    \draw[sLimit] (axis cs:20,0) -- (axis cs:20,1.6); \node[note, text=cInk, anchor=south west] at (axis cs:20.6,1.48) {پایان کار سیکلوترون};
+    \node[note, text=cInk, anchor=west] at (axis cs:33,0.85) {اروپیم ۱۵۲، نیمه‌عمر $13.5$ سال}; \node[note, text=cInk, anchor=west] at (axis cs:29.5,0.32) {کبالت ۶۰، $5.3$ سال};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

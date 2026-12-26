@@ -1,0 +1,13 @@
+primary flow, lumped as one pump
+flow (HRR, tag b) ................ 1000 m3/h
+head (Ch 22, tag c) .............. 25.0 m
+hydraulic power .................. 67.99 kW
+shaft power ...................... 84.99 kW
+motor electrical input ........... 91.38 kW
+
+decay-heat circulation pump at 1 h
+decay power at 1 h (Ch 22 table) .. 114.2 kW
+flow for a 5 K rise .............. 19.71 m3/h
+hydraulic power .................. 804.0 W
+motor electrical input ........... 1.729 kW
+share of primary pump power ...... 1.89 %

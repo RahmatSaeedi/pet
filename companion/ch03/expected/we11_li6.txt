@@ -1,0 +1,15 @@
+Q of Li-6(n,a)t .................. 4.7835 MeV
+triton energy (thermal neutron) .. 2.7279 MeV
+alpha energy ..................... 2.0555 MeV
+Q of O-16(t,n)F-18 ............... 1.2684 MeV
+natural abundance of Li-6 (NIST rep.) .. 0.0759
+natural abundance of O-16 (NIST rep.) .. 0.99757
+
+t + O-16 while the triton slows down (r0 = 1.2 fm)
+T_t lab MeV   E_cm  V_C cm  E/V_C       WKB
+-----------  -----  ------  -----  --------
+2.73         2.297   2.423  0.948  9.58e-01
+2.00         1.683   2.423  0.694  4.61e-01
+1.50         1.262   2.423  0.521  1.51e-01
+1.00         0.841   2.423  0.347  1.72e-02
+0.50         0.421   2.423  0.174  7.99e-05

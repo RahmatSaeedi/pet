@@ -1,0 +1,15 @@
+each quantity relative to the benchmark core (= 1)
+core        N  trap/MW  core/MW    RxL  U-235     W4
+---------  --  -------  -------  -----  -----  -----
+compact    20    1.199    1.238  0.953  0.827  1.395
+benchmark  25    1.000    1.000  1.000  1.000  1.000
+larger     30    0.863    0.839  1.043  1.173  0.722
+
+dominance on (trap flux up, RxL down, days up)
+compact dominated by ............. none
+benchmark dominated by ........... none
+larger dominated by .............. none
+
+sensitivity: model bias +-0.005 on every corrected excess
+days with bias -0.005 ............ compact -0.1, benchmark 43.4, larger 90.0
+days with bias +0.005 ............ compact -16.2, benchmark 22.7, larger 64.7

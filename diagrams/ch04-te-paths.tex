@@ -1,0 +1,19 @@
+% Chapter 4: I-131 atoms from one Te-131m atom, by two paths, and their sum.
+% Data: diagrams/data/ch04-te.csv (companion/ch04/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=62mm, xmin=0, xmax=240, ymin=0, ymax=1.0,
+      xlabel={زمان (ساعت)}, ylabel={تعداد اتم به ازای یک $^{131m}\mathrm{Te}$},
+      xtick={0,24,48,72,96,120,144,168,192,216,240}, ytick={0,0.25,0.5,0.75,1}]
+    \addplot[s1] table[x=t, y=te, col sep=comma] {data/ch04-te.csv};
+    \addplot[s2] table[x=t, y=direct, col sep=comma] {data/ch04-te.csv};
+    \addplot[s3] table[x=t, y=via, col sep=comma] {data/ch04-te.csv};
+    \addplot[sInk] table[x=t, y=sum, col sep=comma] {data/ch04-te.csv};
+    \node[note, anchor=south west, text=cInk] at (axis cs:10,0.82) {$^{131m}\mathrm{Te}$};
+    \node[note, anchor=south, text=cInk] at (axis cs:130,0.70) {جمع $^{131}\mathrm{I}$};
+    \node[note, anchor=north, text=cInk] at (axis cs:150,0.46) {مستقیم از $^{131m}\mathrm{Te}$};
+    \node[note, anchor=south, text=cInk] at (axis cs:190,0.15) {از راه $^{131}\mathrm{Te}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

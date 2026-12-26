@@ -1,0 +1,159 @@
+Radius R = r0 A^(1/3), r0 = 1.2 fm
+Z =  8, A =  18 .... R = 3.14 fm, nucleons per fm3 = 0.1382
+Z = 28, A =  64 .... R = 4.80 fm, nucleons per fm3 = 0.1382
+Z = 71, A = 176 .... R = 6.72 fm, nucleons per fm3 = 0.1382
+
+Allowed beta spectrum of F-18 (positron), end point 633.9 keV
+without Fermi factor: mean 240.6 keV, most likely 189 keV, mean/max 0.380
+with Fermi factor: mean 250.5 keV, most likely 204 keV, mean/max 0.395
+ENSDF mean positron energy ....... 249.8 keV
+
+What can come out of p + O-18 (and one door of O-16)
+reaction         Q MeV  T_th MeV    product
+--------------  ------  --------  ---------
+O-18(p,g)F-19   +7.994     0.000     stable
+O-18(p,a)N-15   +3.980     0.000     stable
+O-18(p,n)F-18   -2.438     2.575  109.8 min
+O-18(p,t)O-16   -3.707     3.915     stable
+O-18(p,d)O-17   -5.821     6.148     stable
+O-18(p,np)O-17  -8.045     8.498     stable
+O-16(p,a)N-13   -5.218     5.548   9.97 min
+
+An 18 MeV proton in the enriched water of the target
+(sigma: IAEA recommended table, TECDOC-1211)
+slowed to 14.00 MeV at 1.28 mm; F-18 so far 216 per million protons
+slowed to 10.00 MeV at 2.29 mm; F-18 so far 547 per million protons
+slowed to  5.00 MeV at 3.16 mm; F-18 so far 1220 per million protons
+slowed to  2.58 MeV at 3.40 mm; F-18 so far 1334 per million protons
+stops at (PSTAR range) .......... 3.52 mm
+protons per F-18 ................ 750
+beam energy per F-18 ............ 13496 MeV
+
+The same water with a beam that enters at a lower energy
+IAEA recommended table
+E_in MeV  F-18/1e6 p  share of 18  GBq/uA  GBq per W
+--------  ----------  -----------  ------  ---------
+5                114        0.085    0.71      0.142
+8                533        0.400    3.33      0.416
+11               888        0.666    5.54      0.504
+14              1118        0.838    6.98      0.498
+18              1334        1.000    8.32      0.462
+TENDL-2019 (model)
+E_in MeV  F-18/1e6 p  share of 18  GBq/uA  GBq per W
+--------  ----------  -----------  ------  ---------
+5                129        0.089    0.81      0.161
+8                580        0.400    3.62      0.453
+11              1041        0.718    6.50      0.591
+14              1285        0.887    8.02      0.573
+18              1449        1.000    9.04      0.502
+
+A 5 MeV beam on the two metals, against the campus windows
+(sigma: TENDL-2019; slope of S/rho: PSTAR copper, ratio only)
+Ni-64(p,n)Cu-64: 5 MeV to threshold / 12 to 9 MeV = 8.3 %
+Y-89(p,n)Zr-89: 5 MeV to threshold / 14 to 9 MeV = 0.4 %
+
+F-18 in one target, 50 microampere
+beam h  share  added in this hour
+------  -----  ------------------
+1       0.315               0.315
+2       0.531               0.216
+3       0.679               0.148
+4       0.780               0.101
+5       0.850               0.069
+6       0.897               0.047
+7       0.929               0.032
+8       0.952               0.022
+IAEA cross-section table: ceiling 416 GBq = 8.3 per uA;
+    45.5 GBq takes 18.4 min
+TENDL-2019 (model): ceiling 451 GBq = 9.0 per uA;
+    45.5 GBq takes 16.8 min
+measured target, low: ceiling 414 GBq = 8.3 per uA;
+    45.5 GBq takes 18.4 min
+measured target, high: ceiling 435 GBq = 8.7 per uA;
+    45.5 GBq takes 17.5 min
+IAEA guide, 166.5 GBq in 1 h: ceiling 528 GBq = 10.6 per uA;
+    45.5 GBq takes 14.3 min
+with the IAEA cross-section table, 50 uA, 45.5 GBq wanted
+beam h  in target GBq  last hour GBq
+------  -------------  -------------
+1               131.1          131.1
+2               220.9           89.8
+4               324.5           42.1
+8               395.8            9.2
+uA    beam min  charge uA h  heat W
+----  --------  -----------  ------
+50.0      18.4         15.3     900
+25.0      39.1         16.3     450
+17.5      59.4         17.3     315
+18 min gives 0.107 of the ceiling; one hour more 0.389, 3.6 times as much
+natural water, O-18 fraction 0.00205: ceiling 0.87 GBq, ratio 478
+measured target (2013) 224 mCi/uA = 8.29 GBq/uA
+measured target (2013) 235 mCi/uA = 8.70 GBq/uA
+
+Purity after the end of bombardment, percent
+h  Cu-64  Ga-68
+-  -----  -----
+0  92.74  99.75
+1  98.79  99.55
+2  99.72  99.20
+3  99.90  98.57
+4  99.94  97.44
+6  99.96  92.14
+8  99.97  78.22
+
+Carrier: share of product atoms, 1e14 n/(cm2 s)
+Lu-176: k = 3.55e-07 /s; 10 d: target used 2.64e-01
+    Lu-177 share 1.60e-01 = 1 atom in 6 (pure target isotope)
+    target with 2.6 % Lu-176: 1 atom in 242
+    target with 80.0 % Lu-176: 1 atom in 8
+Cu-63: k = 4.50e-10 /s; 2 d: target used 7.78e-05
+    Cu-64 share 2.75e-05 = 1 atom in 36337 (pure target isotope)
+    target with 69.2 % Cu-63: 1 atom in 52548
+Mo-98: k = 1.30e-11 /s; 10 d: target used 1.12e-05
+    Mo-99 share 4.09e-06 = 1 atom in 244252 (pure target isotope)
+    target with 24.3 % Mo-98: 1 atom in 1005483
+rate per atom, Lu-176 over Yb-176 (2.85 b) .. 1246
+
+Zr-88 in Zr-89, yttrium target 14 -> 9 MeV
+atoms Zr-88 per Zr-89 at the end of beam .. 1.19 %
+activity Zr-88 over Zr-89 after  0 d .. 0.047 %
+activity Zr-88 over Zr-89 after  7 d .. 0.195 %
+activity Zr-88 over Zr-89 after 14 d .. 0.811 %
+activity Zr-88 over Zr-89 after 21 d .. 3.381 %
+activity Zr-88 over Zr-89 after 28 d .. 14.083 %
+
+Same half-life in two evaluations (ENSDF, NUBASE2020)
+F-18      109.770 +- 0.050  109.734 +- 0.008 -0.03 % z = -0.7
+C-11       20.364 +- 0.014   20.340 +- 0.005 -0.12 % z = -1.6
+Ga-68      67.710 +- 0.080   67.842 +- 0.016 +0.19 % z = +1.6
+Te-131m    33.250 +- 0.250   32.480 +- 0.110 -2.32 % z = -2.8
+Tb-161      6.890 +- 0.020    6.948 +- 0.005 +0.84 % z = +2.8
+Ga-66       9.490 +- 0.030    9.304 +- 0.008 -1.96 % z = -6.0
+
+Branching: activity that gives as many positrons as 1 MBq F-18
+F-18 1.00 MBq  Ga-68 1.09 MBq  Rb-82 1.01 MBq  Cu-64 5.53 MBq  Zr-89 4.25 MBq
+
+Example 4: lab energy at which half of head-on protons get in
+p + Ni-64 ........ 5.14 MeV
+p + Y-89 ........ 6.77 MeV
+
+Example 5: Cu-64 purity against enrichment and waiting time
+theta  Cu-64     EOB    +1 h    +2 h    +4 h
+-----  -----  ------  ------  ------  ------
+0.90   1.000  0.8581  0.9748  0.9941  0.9987
+0.95   1.056  0.9274  0.9879  0.9972  0.9994
+0.99   1.100  0.9852  0.9977  0.9995  0.9999
+
+Example 9: IAEA thresholds against the non-relativistic formula,
+cut (not rounded) after the third decimal
+reaction           exact  non-rel    cut   IAEA
+----------------  ------  -------  -----  -----
+N-14(p,a)C-11     3.1325   3.1322  3.132  3.132
+O-16(p,a)N-13     5.5482   5.5472  5.547  5.547
+N-14(d,n)O-15     5.0722   5.0722  5.072  5.072
+N-15(p,n)O-15     3.7746   3.7741  3.774  3.774
+O-18(p,n)F-18     2.5750   2.5748  2.574  2.574
+Ni-64(p,n)Cu-64   2.4957   2.4957  2.495  2.495
+Ni-64(d,2n)Cu-64  4.8292   4.8290  4.829  4.828
+Te-124(p,n)I-124  3.9741   3.9740  3.973  3.973
+

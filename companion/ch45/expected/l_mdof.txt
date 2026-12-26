@@ -1,0 +1,38 @@
+two storeys: m = 1.0e5 kg each, story stiffness 1.0e8 N/m each
+K =[[200000000.0, -100000000.0], [-100000000.0, 100000000.0]]
+closed form w1^2 = (k/m)(3 - sqrt5)/2 .. 381.9660 rad2/s2
+closed form w2^2 = (k/m)(3 + sqrt5)/2 .. 2618.0340 rad2/s2
+eigen solver w1^2 ................ 381.9660
+eigen solver w2^2 ................ 2618.0340
+f1 ............................... 3.1105 Hz
+f2 ............................... 8.1434 Hz
+w2 / w1 .......................... 2.6180
+mass-normalised shapes (columns), top positive:
+  mode1    1.6625   2.6900  (x1e-3)
+  mode2   -2.6900   1.6625  (x1e-3)
+ratio phi_11/phi_21 (golden) ..... 0.61803
+ratio phi_12/phi_22 .............. -1.61803
+orthogonality phi1^T M phi2 ...... -5.55e-17
+orthogonality phi1^T K phi2 ...... 3.13e-13
+phi1^T K phi1 / w1^2 ............. 1.000000
+Gamma_1 .......................... 435.2502
+Gamma_2 .......................... -102.7486
+effective mass fraction, mode 1 .. 0.9472
+effective mass fraction, mode 2 .. 0.0528
+
+three storeys: m = 2.0e5 2.0e5 1.5e5 kg, k = 4.0e8 3.2e8 2.4e8 N/m
+mode     f Hz   T s    Gamma     eff.mass frac   cumulative
+   1    3.1831  0.3142   695.608       0.8798       0.8798
+   2    7.9885  0.1252  -224.880       0.0919       0.9717
+   3   11.3443  0.0881   124.731       0.0283       1.0000
+shapes, normalised to top = 1:
+  mode 1:   0.3750   0.7500   1.0000
+  mode 2:  -0.8508  -0.5746   1.0000
+  mode 3:   2.3508  -2.1754   1.0000
+omega_1 .......................... 20.000000 rad/s
+sum of phi_ji Gamma_i, floor 1 ... 1.000000
+sum of phi_ji Gamma_i, floor 3 ... 1.000000
+
+Rayleigh quotient, shape 1-2-3 ... 20.2116 rad/s
+exact w1 ......................... 20.0000 rad/s
+relative error of the quotient ... +0.0106

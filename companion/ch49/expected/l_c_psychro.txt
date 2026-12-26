@@ -1,0 +1,29 @@
+Chapter 49, lesson c2: moist air from the book's own saturation law
+R = N_A k_B e .................... 8.314463 J/(mol K)
+R_v = R/M_water .................. 461.530 J/(kg K)
+eps = M_w/M_air .................. 0.62196
+
+T degC  p_s Pa  h_fg kJ/kg    w_sat
+------  ------  ----------  -------
+0.01     611.7     2502.44  0.00378
+10.00   1228.2     2479.39  0.00763
+22.00   2645.2     2452.36  0.01667
+30.00   4246.7     2434.70  0.02721
+32.00   4759.2     2430.32  0.03065
+40.00   7384.4     2412.98  0.04889
+
+h_fg(100 degC) from p_s(T) ....... 2293.81 kJ/kg
+h_fg(99.73) NIST table ........... 2257.09 kJ/kg
+difference, base = table ......... 1.63 %
+latent heat at 0.01 degC ......... 2502.44 kJ/kg
+
+design air: dry-bulb 32.0 C, wet-bulb 22.0 C (assumed, A-960)
+humidity ratio w ................. 0.01247 kg/kg
+relative humidity ................ 41.85 %
+enthalpy h_in .................... 64.171 kJ/kg dry air
+wet-bulb recovered ............... 22.0000 degC
+
+gamma-form coefficient A ......... 0.000645 1/K
+20 C/30 %: thermo wet-bulb ....... 10.8542 degC
+20 C/30 %: gamma wet-bulb ........ 10.8496 degC
+same dry-bulb/RH at 90 kPa ....... 21.6573 degC

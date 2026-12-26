@@ -1,0 +1,37 @@
+Burnable absorbers in the ANL BOL core-average thermal flux
+thermal-group flux phi ........... 4.4719e+13 1/(cm2 s)
+sigma B-10 (thermal group) ....... 2237.6 b
+sigma Gd-157 (thermal group) ..... 1.2555e+05 b
+sigma_a U-235 (thermal group, ANL) .. 392.61 b
+burnout rate B-10 sigma phi ...... 1.0006e-07 1/s
+  e-folding time ................. 115.7 d
+burnout rate Gd-157 (dilute) ..... 5.6146e-06 1/s
+  e-folding time (dilute) ........ 2.06 d
+  dilute Gd-157 left after 2 d ... 37.9 %
+  dilute Gd-157 left after 7 d ... 3.4 %
+  dilute Gd-157 left after 10 d .. 0.8 %
+U-235 thermal-group rate ......... 1.7557e-08 1/s
+ratio B-10 / U-235 rates ......... 5.70
+
+Gd-157 layer (areal density from the register)
+areal density n_s0 ............... 6.000e+19 1/cm2
+optical thickness tau0 = sigma n_s0 .. 7.533
+absorption probability P(tau0) ... 0.99990
+black burn-through n_s0/(phi/2) .. 31.06 d
+single layer in the fuel: D2, L .. 0.307, 1.57 cm
+  current per face over phi (0.25 without depression) .. 0.140
+  burn-through then longer by .... 1.78
+worth falls to 50 % at ........... 31.45 d
+worth falls to 10 % at ........... 36.90 d
+
+Worth (pcm) of the two absorbers, same initial worth
+day   B-10  Gd layer  n_s/n_s0
+---  -----  --------  --------
+0    -1500     -1500    1.0000
+5    -1437     -1500    0.8390
+10   -1376     -1498    0.6782
+20   -1262     -1462    0.3589
+30   -1157      -935    0.0812
+40   -1061       -39    0.0018
+50    -974         0    0.0000
+60    -893         0    0.0000

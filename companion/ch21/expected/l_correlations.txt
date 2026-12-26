@@ -1,0 +1,29 @@
+Single-phase correlations: mean channel and hot spot (midplane)
+mean:
+  bulk temperature ............... 42.34 C
+  Re, Pr ......................... 23227  4.144
+  heat flux through the clad ..... 229.3 kW/m2
+  h Dittus-Boelter ............... 18485 W/(m2 K)
+  h Sieder-Tate .................. 20284 W/(m2 K)
+  h Gnielinski ................... 19957 W/(m2 K)
+  wall temperature (Sieder-Tate) .. 53.64 C
+  (mu_b/mu_w)^0.14 ............... 1.0276
+correlation         h  film K  vs DB
+--------------  -----  ------  -----
+Dittus-Boelter  18485   12.40  1.000
+Sieder-Tate     20284   11.30  1.097
+Gnielinski      19957   11.49  1.080
+hot spot:
+  bulk temperature ............... 46.08 C
+  Re, Pr ......................... 22440  3.845
+  heat flux through the clad ..... 577.8 kW/m2
+  h Dittus-Boelter ............... 17580 W/(m2 K)
+  h Sieder-Tate .................. 20055 W/(m2 K)
+  h Gnielinski ................... 18905 W/(m2 K)
+  wall temperature (Sieder-Tate) .. 74.90 C
+  (mu_b/mu_w)^0.14 ............... 1.0631
+correlation         h  film K  vs DB
+--------------  -----  ------  -----
+Dittus-Boelter  17580   32.87  1.000
+Sieder-Tate     20055   28.81  1.141
+Gnielinski      18905   30.56  1.075

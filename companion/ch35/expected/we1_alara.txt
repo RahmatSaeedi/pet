@@ -1,0 +1,35 @@
+individual dose against the constraint (mSv/a)
+  none   12.00  exceeds 3.0
+  A       2.40  meets 3.0
+  B       0.60  meets 3.0
+  C       0.24  meets 3.0
+
+annual total cost X + alpha S, by alpha (per person-Sv)
+alpha   none      A      B      C  best
+-----  -----  -----  -----  -----  ----
+1e+03     72   3917   6834  12361     A
+1e+04    720   4047   6866  12374     A
+1e+05   7200   5343   7190  12504     A
+1e+06  72000  18303  10430  13800     B
+
+A -> B extra annual cost ......... 2927
+A -> B collective dose averted (p-mSv/a) .. 10.80
+break-even alpha A->B (per person-Sv) .. 271048
+none -> A break-even alpha (per person-Sv) .. 67762
+
+percentages with base and quantity (D-915)
+capital: B above A, base A ....... 0.7500
+capital: A below B, base B ....... -0.4286
+collective dose: B below A, base A .. -0.7500
+collective dose: A above B, base B .. 3.0000
+ratio of doses A/B ............... 4.00
+total cost at alpha 1e5: B above A, base A .. 0.3457
+
+a late offer: wall D, transmission 0.10, capital 75000 (teaching)
+annual cost of D ................. 4879
+collective dose with D (p-mSv/a) .. 7.20
+break-even alpha A->D (per person-Sv) .. 135524
+break-even alpha D->B (per person-Sv) .. 542095
+total cost at alpha 1e+05: A, D, B .. 5343  5599  7190
+total cost at alpha 3e+05: A, D, B .. 8223  7039  7910
+cheapest of A, D, B with the share 0.9 mSv/a (doses 2.4, 1.2, 0.6) .. B

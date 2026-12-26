@@ -1,0 +1,52 @@
+Decay factor to the first injection (Chapter 5 hospitals)
+hospital   km  road min  F-18  Ga-68  Cu-64
+--------  ---  --------  ----  -----  -----
+A          30        40  2.75   3.78  1.479
+B         100        90  3.77   6.31  1.547
+C         200       160  5.86  12.93  1.649
+
+cap on the decay factor (Chapter 5) .. 5
+
+share of the activity that decays before the first injection
+hospital   F-18  Ga-68  Cu-64
+--------  -----  -----  -----
+A         0.636  0.736  0.324
+B         0.734  0.842  0.354
+C         0.829  0.923  0.394
+
+longest road time that keeps the factor within the cap, min
+F-18 road time allowed ........... 134.9 min
+Ga-68 road time allowed .......... 67.2 min
+Cu-64 road time allowed .......... 1379.4 min
+
+road speed needed to reach each hospital within the cap, km/h
+hospital   km  F-18  Ga-68  Cu-64
+--------  ---  ----  -----  -----
+A          30    13     27      1
+B         100    44     89      4
+C         200    89    179      9
+
+hospital  F-18  Ga-68  Cu-64
+--------  ----  -----  -----
+A          yes    yes    yes
+B          yes     no    yes
+C           no     no    yes
+
+F-18: hospitals inside each of Chapter 5's three caps (A-082)
+cap    A    B   C
+---  ---  ---  --
+2     no   no  no
+3    yes   no  no
+5    yes  yes  no
+
+process time to dispatch and wait before the first injection, min
+F-18 process to dispatch ......... 90 min
+Ga-68 process to dispatch ........ 60 min
+Cu-64 process to dispatch ........ 360 min
+wait before the first injection .. 30 min
+F-18 half-life ................... 109.77 min
+Ga-68 half-life .................. 67.71 min
+Cu-64 half-life .................. 762.0 min
+F-18 road time of the far hospital, min .. 160
+F-18 road time allowed, min ...... 134.9
+excess road time of the far hospital, min .. 25.1

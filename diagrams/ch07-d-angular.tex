@@ -1,0 +1,23 @@
+% Chapter 7, lesson d-legendre: angular flux psi(x, mu)/phi(x) of the
+% LA-13511 Ua critical slab (one speed, c = 1.30) from S_N (32 directions)
+% at the centre (x/rc = 0.02) and near the vacuum face (x/rc = 0.98), with
+% the P1 line phi/2 + (3/2) mu J at the same points.
+% Data: diagrams/data/ch07-d-angular.csv (companion/ch07/lesson_d_angular.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-1, xmax=1, ymin=-0.3, ymax=1.5,
+      xlabel={$\mu$}, ylabel={$\psi(x,\mu)/\phi(x)$},
+      legend pos=north west, legend cell align=right]
+    \addplot[s1, mark=*, mark size=1.0pt] table[x=mu, y=c_sn, col sep=comma] {data/ch07-d-angular.csv};
+    \addplot[s1, dash pattern=on 4pt off 2pt, line width=0.8pt] table[x=mu, y=c_p1, col sep=comma] {data/ch07-d-angular.csv};
+    \addplot[s2, solid, mark=square*, mark size=1.0pt] table[x=mu, y=e_sn, col sep=comma] {data/ch07-d-angular.csv};
+    \addplot[s2, dash pattern=on 4pt off 2pt, line width=0.8pt] table[x=mu, y=e_p1, col sep=comma] {data/ch07-d-angular.csv};
+    \draw[sLimit] (axis cs:-1,0) -- (axis cs:1,0);
+    \node[note, anchor=south] at (axis cs:-0.45,0.58) {مرکز};
+  \node[note, anchor=north] at (axis cs:0.82,0.9) {مرز خلأ};
+    \node[note, anchor=west] at (axis cs:-0.97,-0.2) {$\mathrm{P_1}$ منفی می‌شود};
+  \legend{مرکز\,-\,ترابرد, مرکز\,-\,$\mathrm{P_1}$, مرز خلأ\,-\,ترابرد, مرز خلأ\,-\,$\mathrm{P_1}$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 13: a Nordheim-Fuchs burst, 1.50 $ step from 1 W with the
+% Doppler-only energy coefficient: numerical prompt-only power and the
+% closed-form sech^2 shape, time measured from the peak (ms).
+% Data: diagrams/data/ch13-nf.csv (we3_nf.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-80, xmax=80, ymin=0, ymax=400,
+      xlabel={زمان نسبت به قله ($\mathrm{ms}$)}, ylabel={توان ($\mathrm{MW}$)},
+      xtick={-80,-40,0,40,80}, legend pos=north east]
+    \addplot[s1] table[x=t, y=p, col sep=comma] {data/ch13-nf.csv};
+    \addplot[s2, densely dashed] table[x=t, y=nf, col sep=comma] {data/ch13-nf.csv};
+    \legend{{حل عددی}, {شکل بسته $\mathrm{sech}^2$}}
+    \draw[sLimit] (axis cs:-21.2,176.4) -- (axis cs:21.2,176.4);
+    \node[note, anchor=south] at (axis cs:0,180) {پهنای نیم‌بیشینه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

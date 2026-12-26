@@ -1,0 +1,22 @@
+% Chapter 27: specific activity of Mo-99 (Ci per gram of Mo) on a log axis: carrier free, fission product (published lower bound), capture routes in the trap of the paper reactor.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, xmin=0.3, xmax=3e6, ymin=0.3, ymax=5.6, height=74mm,
+      ymajorgrids=false, xmajorgrids=true, ytick={1,2,3,4,5},
+      yticklabels={بی‌حامل, از شکافت, گیراندازی؛ هدف ۹۸ درصد غنی, گیراندازی؛ مولیبدن طبیعی, گیراندازی؛ بازه منتشرشده},
+      y dir=reverse, yticklabel style={font=\footnotesize, text=cInk},
+      xlabel={فعالیت ویژه ($\mathrm{Ci}$ بر گرم مولیبدن)}]
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c1] coordinates {(480600,1)};
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c2] coordinates {(7.817,3) (1.977,4)};
+    \draw[c1, line width=2.4pt] (axis cs:10000,2) -- (axis cs:480600,2);
+    \draw[c1, line width=1pt] (axis cs:10000,1.8) -- (axis cs:10000,2.2);
+    \draw[c2, line width=2.4pt] (axis cs:1,5) -- (axis cs:10,5);
+    \node[note, anchor=south] at (axis cs:480600,0.88) {$480\,600$};
+    \node[note, anchor=east] at (axis cs:8000,2) {بیش از $10\,000$};
+    \node[note, anchor=west] at (axis cs:12,3) {$7.82$};
+    \node[note, anchor=west] at (axis cs:3,4) {$1.98$};
+    \node[note, anchor=west] at (axis cs:14,5) {$1$ تا $10$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

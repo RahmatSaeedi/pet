@@ -1,0 +1,28 @@
+% Chapter 4: the regime map as a one-dimensional axis of log10(l2/l1) with
+% the seven parent/daughter pairs of the chapter. Positions: diagrams/data/
+% ch04-regime-axis.csv (companion/ch04/lessons.py; i = row of tbl-ch04-pairs).
+% Region borders at l2/l1 = 1 (log 0) and 100 (log 2).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=52mm, xmin=-3.2, xmax=5, ymin=-0.2, ymax=2.0,
+      axis y line=none, ymajorgrids=false,
+      xlabel={$\log_{10}(\lambda_2/\lambda_1)=\log_{10}(T_1/T_2)$},
+      xtick={-3,-2,-1,0,1,2,3,4,5}]
+    \fill[c5!8] (axis cs:-3.2,-0.2) rectangle (axis cs:0,2.0);
+    \fill[c3!8] (axis cs:0,-0.2) rectangle (axis cs:2,2.0);
+    \fill[c1!8] (axis cs:2,-0.2) rectangle (axis cs:5,2.0);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] table[x=x, y expr=0, col sep=comma] {data/ch04-regime-axis.csv};
+    \node[note] at (axis cs:-1.6,1.85) {عدم تعادل};
+    \node[note] at (axis cs:1,1.85) {تعادل گذرا};
+    \node[note] at (axis cs:3.5,1.85) {تعادل دیرپا};
+    \node[note, anchor=west, rotate=90] at (axis cs:1.04,0.08) {$^{99}\mathrm{Mo}\to^{99m}\mathrm{Tc}$};
+    \node[note, anchor=west, rotate=90] at (axis cs:1.38,0.08) {$^{177m}\mathrm{Lu}\to^{177}\mathrm{Lu}$};
+    \node[note, anchor=west, rotate=90] at (axis cs:1.90,0.08) {$^{131m}\mathrm{Te}\to^{131}\mathrm{Te}$};
+    \node[note, anchor=west, rotate=90] at (axis cs:3.76,0.08) {$^{68}\mathrm{Ge}\to^{68}\mathrm{Ga}$};
+    \node[note, anchor=west, rotate=90] at (axis cs:4.46,0.08) {$^{82}\mathrm{Sr}\to^{82}\mathrm{Rb}$};
+    \node[note, anchor=west, rotate=90] at (axis cs:-1.92,0.08) {$^{177}\mathrm{Yb}\to^{177}\mathrm{Lu}$};
+    \node[note, anchor=west, rotate=90] at (axis cs:-2.66,0.08) {$^{131}\mathrm{Te}\to^{131}\mathrm{I}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

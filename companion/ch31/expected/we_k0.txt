@@ -1,0 +1,47 @@
+in-core teaching position: f = 5.4 (Chapter 6 spectrum)
+f of the Chapter 6 spectrum equals the Chapter 26 key f: True (5.4)
+k0,Au(Co-60) from library data ... 1.31711
+direct-integral rate ratio Co/Au .. 0.13775
+measured specific-activity ratio A_Co/A_Au (w ratio 1) .. 4.814013e-01
+
+sigma0 Au, Co of the library (b) .. 98.6500
+  Co ............................. 37.1800
+sigma0 Au, Co of the rebuilt cross sections (b) .. 98.6069
+  Co ............................. 37.0989
+k0,Au(Co-60), library sigma0 ..... 1.31711
+k0,Au(Co-60), rebuilt sigma0 ..... 1.31481
+Hogdahl, f = 5.4             k0   Q0 Au  Q0 Co    w est  bias %
+----------------------  -------  ------  -----  -------  ------
+library k0, library Q0  1.31711  15.712  1.990  1.04413   +4.41
+rebuilt k0, rebuilt Q0  1.31481  15.569  2.031  1.03321   +3.32
+data effect (library minus rebuilt Hogdahl), percentage points .. 1.09
+bias = (w est / w true - 1) x 100, base: the true mass ratio (1)
+
+Westcott: g + r s0 for Au, Co .... 3.4186
+  Co ............................. 1.2525
+Westcott route estimate of w ratio .. 0.99934
+Westcott bias (base: true mass ratio) .. -0.07
+hand closure: A ratio / k0(rebuilt) x (g+rs)Au / (g+rs)Co .. 0.99934
+same with the LIBRARY k0 (mixed data sets, not used) .. 0.99759
+  its bias (percent) ............. -0.24
+
+f used    w est  bias %
+------  -------  ------
+4.0     1.20274  +20.27
+5.0     1.08296   +8.30
+5.4     1.04413   +4.41
+6.0     0.99317   -0.68
+7.0     0.92336   -7.66
+f that makes the k0 route exact (effective f) .. 5.9140
+effective f over nominal f ....... 1.0952
+
+f from the cadmium ratio of thin gold on the same spectrum
+R_Cd, integral of all energies over integral above 0.5 eV .. 1.3787
+R_Cd that the Hogdahl formula expects, 1 + f/Q0 .. 1.3437
+data set  f = (R_Cd - 1) Q0    w est  bias %
+--------  -----------------  -------  ------
+library              5.9497  0.99715   -0.29
+rebuilt              5.8957  0.99149   -0.85
+
+slope d ln w / d ln f, finite difference (f 5 and 5.4) .. -0.47448
+slope d ln w / d ln f, closed form (eq-ch31-slope) .. -0.47491

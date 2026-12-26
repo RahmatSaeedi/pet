@@ -1,0 +1,35 @@
+diffusivity alpha = k/(rho c) .... 7.729e-07 m2/s
+penetration depth sqrt(alpha t) and the time L^2/alpha
+t min  sqrt(alpha t) cm
+-----  ----------------
+10                 2.15
+30                 3.73
+60                 5.28
+120                7.46
+L^2/alpha for L = 0.20 m ......... 14.38 h
+L^2/alpha for L = 0.10 m ......... 3.59 h
+
+x = 0.02 m, 1 h: erfc ............ 635.128 C
+x = 0.02 m, 1 h: finite diff ..... 635.068 C
+x = 0.05 m, 1 h: erfc ............ 412.111 C
+x = 0.05 m, 1 h: finite diff ..... 411.986 C
+x = 0.10 m, 1 h: erfc ............ 160.471 C
+x = 0.10 m, 1 h: finite diff ..... 160.344 C
+
+complementary error function
+eta    erfc
+----  -----
+0.00  1.000
+0.25  0.724
+0.50  0.480
+0.75  0.289
+1.00  0.157
+1.25  0.077
+1.50  0.034
+2.00  0.005
+
+depth 0.20 m, face held at 800 C, wall treated as semi-infinite
+eta where erfc = 1 % of the step .. 1.8214
+time at 0.20 m for 1 % of the step .. 65.0 min
+eta where erfc = 140 K of the 780 K step .. 0.9492
+time at 0.20 m for 140 K of the 780 K step .. 239.3 min

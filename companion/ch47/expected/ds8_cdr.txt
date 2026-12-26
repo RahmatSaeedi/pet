@@ -1,0 +1,37 @@
+DS-VIII task 5: the same input ratio at every station
+output        SC-A      SC-D   D over A   +10 percent in -> percent out
+a             0.246     0.627     2.544        10.00
+V             6.034    15.350     2.544        10.00
+T             0.000    10.002   from 0         20.46
+Tsoft        22.166    72.539     3.272        11.44
+eta           0.067     0.170     2.544        10.00
+wet           2.441     3.903     1.598         6.17
+nobend        1.575     1.575     1.000         0.00
+f_const       0.919     0.720     0.783        -4.56
+f_both        1.048     1.048     1.000         0.00
+
+SC-D, building frequency 15 percent; one assumption changed
+  stiffer   coef    6.346 ->  10.993   ratio  1.73   class ratio  2.54
+  softer    coef    6.346 ->   3.245   ratio  1.96   class ratio  2.54
+  flexible  coef    3.903 ->   5.089   ratio  1.30   class ratio  1.60
+  no_own    coef    3.903 ->   2.517   ratio  1.55   class ratio  1.60
+  half      coef    0.121 ->   0.242   ratio  2.00   class ratio  2.54
+  held      form    3.903 ->   1.575   ratio  2.48   class ratio  1.60 -> 1.00
+  water     form    0.720 ->   1.048   ratio  1.46   class ratio  1.28 -> 1.00
+SC-A, building frequency 15 percent; one assumption changed
+  stiffer   coef    2.495 ->   4.321   ratio  1.73   class ratio  2.54
+  softer    coef    2.495 ->   1.276   ratio  1.96   class ratio  2.54
+  flexible  coef    2.441 ->   2.908   ratio  1.19   class ratio  1.60
+  no_own    coef    2.441 ->   1.897   ratio  1.29   class ratio  1.60
+  half      coef    0.121 ->   0.242   ratio  2.00   class ratio  2.54
+  held      form    2.441 ->   1.575   ratio  1.55   class ratio  1.60 -> 1.00
+  water     form    0.919 ->   1.048   ratio  1.14   class ratio  1.28 -> 1.00
+SC-D, building frequency 10 percent; one assumption changed
+  stiffer   coef    6.346 ->   9.408   ratio  1.48   class ratio  2.54
+  softer    coef    6.346 ->   4.411   ratio  1.44   class ratio  2.54
+  flexible  coef    3.903 ->   5.089   ratio  1.30   class ratio  1.60
+  no_own    coef    3.903 ->   2.517   ratio  1.55   class ratio  1.60
+  half      coef    0.121 ->   0.242   ratio  2.00   class ratio  2.54
+  held      form    3.903 ->   1.575   ratio  2.48   class ratio  1.60 -> 1.00
+  water     form    0.720 ->   1.048   ratio  1.46   class ratio  1.28 -> 1.00
+box, one end to the other (30 percent) .. 3.39

@@ -1,0 +1,22 @@
+% Chapter 6: what can happen when a neutron meets a nucleus. Read right to
+% left: the collision (right) and its outcomes (left), grouped into
+% scattering (the neutron leaves) and absorption (the neutron disappears).
+% Schematic, no data.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{o/.style={minimum width=58mm, text width=56mm, minimum height=9mm, align=center}}
+  \node[blk, minimum width=34mm, text width=32mm, align=center, minimum height=16mm] (in) at (9.2,-2.6)
+    {نوترون با انرژی $E$\\ به هسته $^{A}X$ می‌رسد};
+  \node[blkA, o] (el) at (2.4,0) {پراکندگی کشسان $(n,n)$:\\ نوترون می‌ماند، انرژی جنبشی کل پایسته};
+  \node[blkA, o] (in2) at (2.4,-1.3) {پراکندگی ناکشسان $(n,n')$:\\ هسته برانگیخته می‌ماند و گاما می‌دهد};
+  \node[blkD, o] (cap) at (2.4,-2.6) {گیراندازی $(n,\gamma)$:\\ $^{A+1}X$ و پرتوهای گاما};
+  \node[blkD, o] (ch) at (2.4,-3.9) {گسیل ذره باردار $(n,p)$، $(n,\alpha)$};
+  \node[blkD, o] (fi) at (2.4,-5.2) {شکافت $(n,f)$:\\ دو تکه، $2$ تا $3$ نوترون و انرژی};
+  \foreach \t in {el,in2,cap,ch,fi} \draw[flow] (in.west) -- (\t.east);
+  \draw[boundary] (-0.6,0.65) rectangle (5.4,-1.95);
+  \draw[boundary] (-0.6,-1.95) rectangle (5.4,-5.85);
+  \node[note, anchor=east] at (-0.7,-0.65) {پراکندگی: $\sigma_s$};
+  \node[note, anchor=east] at (-0.7,-3.9) {جذب: $\sigma_a$};
+\end{tikzpicture}}
+\end{document}

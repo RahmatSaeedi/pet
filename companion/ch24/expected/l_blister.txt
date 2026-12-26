@@ -1,0 +1,14 @@
+Lesson f-blister: pressure in fission-gas bubbles
+bubble d um  2 gamma/r MPa  atoms at 100 C
+-----------  -------------  --------------
+0.4                  11.40       7.415e+07
+0.8                   5.70       2.966e+08
+surface energy gamma (register) .. 1.14 J/m2
+0.4 um bubbles needed per cm3 .... 3.436e+12
+their volume fraction of the meat .. 0.115
+all gas in 1 % of the meat at 100 C .. 131 MPa
+all gas in 5 % of the meat at 100 C .. 26 MPa
+ratio of p at 820 K to 373 K (fixed V) .. 2.198
+vacancy jump-rate ratio 820 K / 373 K .. 6.081e+04
+blister tests, U3Si2 plates ...... 788-848 K
+clad solidus (NUREG-1313) ........ 855 K

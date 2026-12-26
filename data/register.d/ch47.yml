@@ -1,0 +1,175 @@
+# Chapter 47 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group gt (tag c, except `field_test`, tag b): TEACHING values of Chapter 47
+# (geotechnics, groundwater, drainage, pavements and firewater retention).
+# Ledger ids A-909, A-910 and A-920 ... A-932 (A-933 ... A-939 are used by the design studio DS-VIII, group ds8 at the end of this file).
+#
+# PROVENANCE, stated once and plainly (D-937): except for `field_test` (published load
+# tests and bearing factors that were read, tag b), NO soil parameter, permeability,
+# rainfall intensity, runoff coefficient, pipe roughness, distribution coefficient,
+# wheel load, subgrade modulus, fire-water demand or detection-efficiency value
+# below was read from a document. EN 1997, ASTM soil standards, the IAEA site
+# evaluation guides and national drainage codes were NOT opened by this chapter. Every value is a plausible round
+# number chosen so that the arithmetic has a realistic order of magnitude; none is
+# recalled from a named source and none may be attributed to one. They are
+# teaching assumptions (tag c), open items U-460 ... U-466. What this chapter
+# READS: half-lives of the nuclear data file (tag a), the site area of Chapter 43,
+# the 100-year and 10^4-year flood levels of Chapter 42 (both carry a standard
+# error in their note), the 475-year peak ground acceleration of Chapter 42 (pseudo-static step of WE 47-1) and the plug mass of Chapter 44 (all by
+# name, tag m there). Nothing here is a limit, a set point, a procedure or an
+# adequacy claim, and no value locates a barrier, an access point or a distance
+# of any protective measure.
+
+gt:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۴۷ (عمران، پی و زهکشی)"
+  soil_layers:
+    {value: {names: [fill, sand, clay, gravel],
+             top_m: [0.0, 2.0, 8.0, 14.0], bottom_m: [2.0, 8.0, 14.0, 40.0],
+             Gs: [2.65, 2.66, 2.72, 2.68], e: [0.70, 0.62, 1.05, 0.35],
+             Sr_above: 0.50,
+             phi_deg: [30.0, 34.0, 24.0, 40.0], c_kPa: [0.0, 0.0, 5.0, 0.0],
+             cu_clay_kPa: 40.0, Cc_clay: 0.30, ocr_clay: 1.0, z_water_m: 2.0,
+             gamma_w: 9.81},
+     unit: "m, -, deg, kPa, kN/m3", tag: c,
+     name_fa: "لایه‌های خاک ساختگاه فرضی: عمق بالا و پایین، چگالی ذره، نسبت تخلخل، زاویه اصطکاک مؤثر، چسبندگی، مقاومت زهکشی‌نشده و عمق سطح آب",
+     ledger: A-920, note: "four layers read from no borehole; unit weights are computed from Gs, e and the degree of saturation above the water table (phase relations); chosen inside plausible ranges for sand, soft clay and gravel (U-460)"}
+  shear_series:
+    {value: {sigma_kPa: [50.0, 100.0, 150.0, 200.0, 300.0, 400.0, 500.0, 600.0],
+             phi_true_deg: 28.0, c_true_kPa: 8.0, noise_sd_kPa: 7.0, seed: 47,
+             mc_n: 20000},
+     unit: "kPa, deg", tag: c,
+     name_fa: "سری آزمایش برش مستقیم ساختگی: تنش‌های قائم، پارامترهای واقعی مولد، انحراف معیار نویز و بذر",
+     ledger: A-921, note: "generated data: tau = c + sigma tan(phi) + noise; the true generator parameters are known only because the series is synthetic"}
+  borehole_grid:
+    {value: {spacing_m: 40.0, lens_diameter_m: 12.0, site_x_m: 200.0, site_y_m: 120.0, mc_n: 200000, seed: 471},
+     unit: "m", tag: c,
+     name_fa: "شبکه گمانه، قطر عدسی نرم و ابعاد زمین بررسی",
+     ledger: A-922, note: "a circular soft pocket of unknown position; the investigated block is a rectangle"}
+  groundwater:
+    {value: {k_sand_m_s: 1.0e-4, k_clay_m_s: 4.0e-10, k_gravel_m_s: 5.0e-3, n_sand: 0.38,
+             pit_x_m: 24.0, pit_y_m: 16.0, pit_depth_m: 4.5, drawdown_margin_m: 0.5,
+             aquifer_base_m: 8.0, R_m: 150.0, r_well_m: 0.15},
+     unit: "m/s, m", tag: c,
+     name_fa: "نفوذپذیری لایه‌ها، تخلخل ماسه، گودبرداری فرضی، عمق زیر آبخوان و شعاع تأثیر",
+     ledger: A-923, note: "radius of influence R is an assumption; Q depends on it only through ln R (lesson g-dewat)"}
+  footing:
+    {value: {B_m: 2.0, depth_m: 1.0, column_kN_per_m: 300.0, FS: 3.0, ecc_m: 0.25,
+             raft_x_m: 20.0, raft_y_m: 30.0, raft_gross_kPa: 120.0, raft_depth_m: 3.0,
+             tank_x_m: 10.0, tank_y_m: 6.0, tank_inner_depth_m: 4.0, wall_t_m: 0.35,
+             slab_t_m: 0.40, tank_cover_m: 0.5, gamma_concrete: 24.0,
+             we1_B_m: 2.5, we1_depth_m: 1.2, we1_Q_kN_per_m: 400.0, we1_ecc_m: 0.30},
+     unit: "m, kN/m, kPa", tag: c,
+     name_fa: "نواری، شالوده پهن، و مخزن زیرزمینی نگهداشت: ابعاد و بارها",
+     ledger: A-924, note: "values for worked examples; FS is a teaching factor, not a code partial factor"}
+  settlement:
+    {value: {E_sand_kPa: 25000.0, nu_sand: 0.30, cv_m2_per_yr: 2.5, drainage_paths: 2,
+             limit_angular_distortion: 0.002, sub_n: 12, adjacent_gross_kPa: 40.0,
+             adjacent_x_m: 10.0, adjacent_y_m: 10.0, centre_distance_m: 20.0, adjacent_depth_m: 1.0, raft_ecc_m: 0.5,
+             we2_x_m: 40.0, we2_y_m: 40.0, we2_net_kPa: 50.0, we2_sub_n: 6, we2_t_yr: 2.0},
+     unit: "kPa, m2/yr", tag: c,
+     name_fa: "مدول ماسه، ضریب پواسون، ضریب تحکیم، شمار مسیرهای زهکشی و آستانه آموزشی چرخش زاویه‌ای",
+     ledger: A-925, note: "the angular-distortion threshold is a TEACHING number chosen to make the comparison readable; no code value was read (U-460)"}
+  transport:
+    {value: {gradient: 0.005, distance_m: 120.0, rho_b_kg_m3: 1640.0,
+             Kd_mL_g: {F-18: 0.0, H-3: 0.0, Co-60: 10.0, Zr-89: 100.0},
+             k_aquifer_m_s: 1.0e-4, n: 0.38},
+     unit: "-, m, mL/g", tag: c,
+     name_fa: "شیب هیدرولیکی، فاصله مسیر، چگالی توده و ضریب توزیع سه هسته در ماسه فرضی",
+     ledger: A-926, note: "Kd values are teaching numbers (U-464); the nuclides are only examples of fast, medium and very strong sorption"}
+  rainfall:
+    {value: {idf_a_mm_h: 1100.0, idf_b_min: 10.0, idf_c: 0.75, grade_m: 7.5,
+             classes: [roof, hardstanding, landscape], area_share: [0.18, 0.32, 0.50],
+             runoff_C: [0.95, 0.90, 0.30], apron_area_m2: 900.0,
+             sheet_n: 0.015, sheet_L_m: 60.0, sheet_S: 0.01,
+             we3_area_ha: 1.2, we3_C: 0.80, we3_n: 0.016, we3_L_m: 80.0, we3_S: 0.015, we3_pipe_L_m: 180.0, we3_pipe_v_m_s: 1.5, we3_pipe_S: 0.005},
+     unit: "mm/h, min, -", tag: c,
+     name_fa: "منحنی شدت–مدت–بسامد فرضی، تراز زمین، سهم و ضریب رواناب سه رده، سطح محوطه احتمالاً آلوده و ورقه سطحی",
+     ledger: A-927, note: "i = a/(t+b)^c is invented (U-463); the grade is in the datum of Chapter 42"}
+  pipes:
+    {value: {manning_n: 0.013, slope: 0.005, diameters_mm: [300, 375, 450, 525, 600, 750, 900],
+             orifice_Cd: 0.6, orifice_d_mm: 60.0, basin_area_m2: 40.0, hydrograph_tb_min: 40.0,
+             network_length_m: 350.0, network_velocity_m_s: 1.5},
+     unit: "mm, -", tag: c,
+     name_fa: "ضریب مانینگ، شیب لوله، قطرهای موجود، روزنه خروجی و سطح حوضچه نگهداشت",
+     ledger: A-928, note: "commercial pipe diameters are a teaching list, not a catalogue"}
+  holdup:
+    {value: {event_activity_MBq: 2000.0, event_volume_m3: 40.0, reference_Bq_per_m3: 1.0e+4,
+             tank_flow_m3_per_h: 3.0, count_background: 400.0, efficiency: 0.20,
+             count_time_s: 600.0, sample_L: 1.0, k_alpha: 1.645, k_beta: 1.645,
+             mc_n: 200000, seed: 472},
+     unit: "MBq, m3, Bq/m3", tag: c,
+     name_fa: "رخداد فرضی ریزش، حجم آب، غلظت مرجع آموزشی، دبی ورودی مخزن و پارامترهای شمارش",
+     ledger: A-929, note: "the reference concentration is NOT a discharge limit; no regulatory value was read (U-464)"}
+  night:
+    {value: {duration_h: 8.0, ring_m: 1.0, yard_m2: 1800.0, air_gravel: 0.206},
+     unit: "h, m, m2, -", tag: c,
+     name_fa: "شب بارانی معما: مدت بارش، پهنای خاک‌ریز شنی دور مخزن، مساحت حیاط سنگ‌فرشی که آبش به آن می‌رسد و سهم فضای خالی زهکش‌پذیر شن",
+     ledger: A-909, note: "invented for the puzzle of Chapter 47; air_gravel is the drainable pore space ASSUMED for the loose coarse gravel around the tank, not a property of the made ground; the yard is chosen so that the modelled rise is close to 20 cm; the intensity is the invented curve of A-927 at 480 min"}
+  field_test:
+    {value: {B_m: [1.0, 1.5, 2.5, 3.0], Q150_kN: [1740.0, 3400.0, 7100.0, 9625.0], Q25_kN: [850.0, 1500.0, 3600.0, 4850.0],
+             depth_m: 0.76, gamma: 15.5, phi_deg: 32.0, Nq: 23.2, Ngamma: 30.2, Ng30_exact: 14.75, Ng30_max: 30.38, Ng30_table: 22.4},
+     unit: "m, kN, kN/m3, deg", tag: b,
+     name_fa: "پنج پی مربعی بارگذاری‌شده روی ماسه (تگزاس) و ضریب‌های جدول برای مقایسه",
+     source: "Briaud and Gibbens 1997, FHWA-RD-97-068; FHWA NHI-06-089 (2006), Table 8-2; Han et al. 2016, SpringerPlus 5:1482, doi 10.1186/s40064-016-3084-6",
+     ledger: A-910, note: "loads, embedment, mean friction angle: Briaud and Gibbens 1997, FHWA-RD-97-068, summary items 2 and 6 (3 m: mean of two footings); unit weight between 15.28 and 15.65 of Table 4.3; factors: FHWA NHI-06-089 (2006) Table 8-2; rough N_gamma(30) = 14.75 WITHOUT surcharge and 30.38 for a very large surcharge ratio: Han et al. 2016, SpringerPlus 5:1482, Table 2; between them its eqs. 27 and 30"}
+  pseudo_static:
+    {value: {kh_fraction_of_pga: 0.5, pier_height_m: 2.0},
+     unit: "-, m", tag: c,
+     name_fa: "گام شبه‌ایستا: کسر شتاب افقی از بیشینه شتاب زمین و ارتفاع بار بالای کف پی",
+     ledger: A-932, note: "k_h = fraction x PGA(g) is a CONVENTION of this book, not a derived or read result; it covers no liquefaction, no cyclic strength loss and no inertia of the soil wedge (U-462)"}
+  pavement:
+    {value: {transporter_mass_t: 18.0, axle_share_max: 0.40, wheels_per_axle: 2, tyre_pressure_kPa: 800.0,
+             subgrade_allow_kPa: 60.0, damage_exponent: 4.0, reference_axle_kN: 80.0,
+             passes_per_week: 5, years: 30,
+             slab_h_m: 0.25, E_slab_kPa: 3.0e+7, nu_slab: 0.2, k_sub_kN_m3: 5.0e+4, beam_b_m: 1.0},
+     unit: "t, kPa, kN", tag: c,
+     name_fa: "ترابری سنگین، فشار تایر، تنش مجاز بستر، نمای خسارت و ورقه بتنی روی بستر",
+     ledger: A-930, note: "the transporter carries the Chapter 44 plug; the damage exponent is an assumption (U-465)"}
+  firewater:
+    {value: {flow_L_min: 3000.0, duration_min: 120.0, catchment_m2: 1500.0, runoff_C: 0.90,
+             spill_m3: 6.0, freeboard_fraction: 0.20, p_close_fail: 1.0e-2, p_close_fail2: 2.0e-2,
+             beta_ccf: 0.10, p_fire_per_yr: 1.0e-3, return_period_yr: 10.0,
+             invert_m: 5.8,
+             we4_flow_L_min: 4000.0, we4_duration_min: 90.0, we4_apron_m2: 900.0, we4_spill_m3: 4.0, we4_inner_depth_m: 2.5, we4_pump_m3_h: 10.0,
+             we4_inventory_MBq: 2000.0},
+     unit: "L/min, min, m2", tag: c,
+     name_fa: "دبی و مدت آب آتش، سطح آبگیر، حجم نشت، حاشیه آزاد، احتمال بسته نشدن دو وسیله جداسازی و تراز کف لوله خروجی",
+     ledger: A-931, note: "teaching values for retention volume and for the coincidence argument; no design basis fire was read"}
+
+# Design studio DS-VIII (CDR section 8, the structural and civil concept). Group ds8,
+# tag c throughout, ledger ids A-933 ... A-939. Every value below is a TEACHING
+# assumption of the studio: no code, standard or consequence analysis was read
+# (U-958, U-468, U-956, U-962). What the studio READS is named in
+# companion/ch47/ds8_*.py (Chapters 42, 45, 46 and 47, by key, by register or by the
+# owner's own function; no printed row). Since the rewrite of 2026-12-24 the programs read only
+# pool_rigid (A-935) and vertical_ratio (A-936); A-933 and A-937 are described in the text;
+# A-934, A-938 and A-939 are no longer used.
+ds8:
+  title_fa: "مقدارهای فرضی آموزشی کارگاه DS-VIII (مفهوم سازه‌ای و عمرانی)"
+  class_rule:
+    {value: {SC-D: [R], SC-C: [C, P, W], SC-B: [F, T, A], SC-A: [L, M]}, unit: "-", tag: c,
+     name_fa: "قاعده آموزشی رده‌بندی لرزه‌ای نه واحد پردیس: پیامد خرابی (رآکتور و استخر بسیار زیاد؛ سیکلوترون، فرآوری و پسماند زیاد؛ رادیوداروسازی، PET و اداری متوسط؛ لجستیک و نگهداری کم)",
+     ledger: A-933, note: "the four categories are the invented ones of Chapter 45, not any code's classes; the assignment follows the radiological class and the presence of open inventory or members of the public, and was not derived from a consequence analysis (U-958)"}
+  dead_live:
+    {value: {dead_share: 0.6, live_share: 0.4, dead_factor: 1.0}, unit: "-", tag: c,
+     name_fa: "سهم بار مرده و زنده در بار خطی پی نواری فصل ۴۷ و ضریب بار مرده برای مقایسه مبنای ضریب اطمینان",
+     ledger: A-934, note: "only Chapter 45's live-load design-value ratio is read from a key; the split and the unit dead-load factor are assumptions and no partial-factor table was read (U-963)"}
+  pool_rigid:
+    {value: {rigid_period_s: 0.02, ground_level: true, base_fixed: true, damping_convective: 0.005}, unit: "s", tag: c,
+     name_fa: "استخر سخت و در تراز زمین با دیوار گیردار در پایه: شتاب ضربه‌ای برابر مقدار طیف رکورد در ۰٫۰۲ ثانیه و میرایی مایع ۰٫۵ درصد برای خیز سطح",
+     ledger: A-935, note: "the wall flexibility, the pool floor slab and a pool carried by upper floors are not modelled (U-957); 0.5 percent liquid damping is an assumption and Chapter 45 spectra at 2 and 5 percent bracket it (A-938 names the bracket)"}
+  vertical_ratio:
+    {value: {vert_over_horiz: 0.5}, unit: "-", tag: c,
+     name_fa: "شتاب قائم نصف شتاب افقی (همان نسبت اسکید فصل ۴۵) برای کاهش وزن مخزن مدفون",
+     ledger: A-936, note: "the ratio is the one Chapter 45 uses for the skid; a real vertical spectrum differs by period and site (U-960); the flood level and the earthquake are not assumed independent or coincident, only compared"}
+  release_scenario:
+    {value: {pool_release_fraction: 1.0, with_fire: true}, unit: "-", tag: c,
+     name_fa: "سناریوی کران: همه آب حوضچه همراه با آب آتش‌نشانی به حوضچه نگه‌داشت می‌رود",
+     ledger: A-937, note: "a sizing bound, not a likelihood; the release mechanism, the earthquake-fire coincidence frequency and the routing of pool water are not analysed (U-961)"}
+  slosh_bracket:
+    {value: {zeta_low: 0.005, zeta_mid: 0.02, zeta_high: 0.05}, unit: "-", tag: c,
+     name_fa: "سه میرایی برای طیف رکورد در دوره سطح‌جنبی اول: ۰٫۵ و ۲ و ۵ درصد",
+     ledger: A-938, note: "the record is one 20 s synthetic realisation whose long-period content is not that of a site (U-468)"}
+  hazard_extrapolation:
+    {value: {beyond_last_point: chord_slope_23, below_first_row: first_row_slope}, unit: "-", tag: c,
+     name_fa: "برون‌یابی منحنی خطر: پس از آخرین نقطه با شیب وتری آخر و برای انتگرال ظرفیت با شیب‌های دو سر جدول هشت‌ردیفی",
+     ledger: A-939, note: "the Chapter 42 curve is tabulated to 1.5 g and 0.05 g; any rate outside that range is an extrapolation of this assumption (U-962)"}

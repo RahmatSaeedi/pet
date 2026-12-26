@@ -1,0 +1,77 @@
+# =====================================================================
+#  Chapter 7 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). NEW top-level key `diffusion_data`: textbook diffusion
+#  and one-group constants (tag b, "as published") and the LA-13511
+#  one-group analytic transport benchmark set. Appendix C generator: print
+#  as "textbook diffusion parameters" or skip.
+#  Research notes with access dates: research/ch07-notes.md.
+# =====================================================================
+meta:
+  sources:
+    Lamarsh2001: "Lamarsh JR, Baratta AJ, Introduction to Nuclear Engineering, 3rd ed., Prentice Hall 2001 (tables based on ANL-5800, 2nd ed., 1963); course copy https://www.engr.psu.edu/conedmat/courses/nuce497a/ read 2026-11-19"
+    LA13511: "Sood A, Forster RA, Parsons DK, Analytical Benchmark Test Set for Criticality Code Verification, LA-13511, Los Alamos 1999, https://www.osti.gov/servlets/purl/10601 read 2026-11-19"
+
+diffusion_data:
+  # Lamarsh Table 5.2: thermal (Maxwellian, 20 C) one-group parameters.
+  moderators_20C:
+    H2O:      {density: 1.00, D_cm: 0.16, sigma_a_cm: 0.0197,   L2_cm2: 8.1,     L_cm: 2.85, source: "Lamarsh2001 Table 5.2"}
+    D2O:      {density: 1.10, D_cm: 0.87, sigma_a_cm: 9.3e-5,   L2_cm2: 9.4e+3,  L_cm: 97,   source: "Lamarsh2001 Table 5.2", note: "D2O with 0.25 wt% H2O; very sensitive to the H2O content"}
+    Be:       {density: 1.85, D_cm: 0.50, sigma_a_cm: 1.04e-3,  L2_cm2: 480,     L_cm: 21,   source: "Lamarsh2001 Table 5.2"}
+    graphite: {density: 1.60, D_cm: 0.84, sigma_a_cm: 2.4e-4,   L2_cm2: 3500,    L_cm: 59,   source: "Lamarsh2001 Table 5.2"}
+  # Lamarsh Table 5.3: fast-group constants (two-group fast group) and Fermi age to thermal.
+  fast_group:
+    H2O:      {D1_cm: 1.13,  sigma_1_cm: 0.0419,  tau_cm2: 27,  source: "Lamarsh2001 Table 5.3", note: "tau printed as ~27"}
+    D2O:      {D1_cm: 1.29,  sigma_1_cm: 0.00985, tau_cm2: 131, source: "Lamarsh2001 Table 5.3"}
+    Be:       {D1_cm: 0.562, sigma_1_cm: 0.00551, tau_cm2: 102, source: "Lamarsh2001 Table 5.3"}
+    graphite: {D1_cm: 1.016, sigma_1_cm: 0.00276, tau_cm2: 368, source: "Lamarsh2001 Table 5.3"}
+  # Lamarsh Table 6.1: nominal one-group constants for a fast reactor (barns).
+  one_group_fast:
+    Na:     {sigma_g: 0.0008, sigma_f: 0,     sigma_a: 0.0008, sigma_tr: 3.3, source: "Lamarsh2001 Table 6.1"}
+    Al:     {sigma_g: 0.002,  sigma_f: 0,     sigma_a: 0.002,  sigma_tr: 3.1, source: "Lamarsh2001 Table 6.1"}
+    Fe:     {sigma_g: 0.006,  sigma_f: 0,     sigma_a: 0.006,  sigma_tr: 2.7, source: "Lamarsh2001 Table 6.1"}
+    U-235:  {sigma_g: 0.25,   sigma_f: 1.4,   sigma_a: 1.65,   sigma_tr: 6.8, nu: 2.6,  eta: 2.2,  source: "Lamarsh2001 Table 6.1"}
+    U-238:  {sigma_g: 0.16,   sigma_f: 0.095, sigma_a: 0.255,  sigma_tr: 6.9, nu: 2.6,  eta: 0.97, source: "Lamarsh2001 Table 6.1"}
+    Pu-239: {sigma_g: 0.26,   sigma_f: 1.85,  sigma_a: 2.11,   sigma_tr: 6.8, nu: 2.98, eta: 2.61, source: "Lamarsh2001 Table 6.1"}
+  # Lamarsh Table 6.3: eta_T in a thermal (Maxwellian) flux at 20 C.
+  eta_thermal_20C:
+    U-233:  {value: 2.284, source: "Lamarsh2001 Table 6.3"}
+    U-235:  {value: 2.065, source: "Lamarsh2001 Table 6.3"}
+    Pu-239: {value: 2.035, source: "Lamarsh2001 Table 6.3"}
+  # Lamarsh Table II.3 (2200 m/s cross sections, barns; N in 1e24 per cm3).
+  elements_2200:
+    Al:       {M: 26.9815,  density: 2.699, N: 0.06024, sigma_a: 0.230,   sigma_s: 1.49, source: "Lamarsh2001 Table II.3"}
+    Be:       {M: 9.0122,   density: 1.85,  N: 0.1236,  sigma_a: 0.0092,  sigma_s: 6.14, source: "Lamarsh2001 Table II.3"}
+    C:        {M: 12.01115, density: 1.60,  N: 0.08023, sigma_a: 0.0034,  sigma_s: 4.75, source: "Lamarsh2001 Table II.3", note: "graphite"}
+    H2O:      {M: 18.0153,  density: 1.0,   N: 0.03343, sigma_a: 0.664,   sigma_s: 103,  source: "Lamarsh2001 Table II.3", note: "per molecule"}
+    D2O:      {M: 20.0276,  density: 1.105, N: 0.03323, sigma_a: 0.00133, sigma_s: 13.6, source: "Lamarsh2001 Table II.3", note: "per molecule"}
+    H:        {M: 1.00797,  sigma_a: 0.332, source: "Lamarsh2001 Table II.3"}
+    O:        {M: 15.9994,  sigma_a: 0.00027, sigma_s: 3.76, source: "Lamarsh2001 Table II.3"}
+    Cd:       {M: 112.40,   density: 8.65,  N: 0.04635, sigma_a: 2450,    sigma_s: 5.6,  source: "Lamarsh2001 Table II.3", note: "non-1/v absorber"}
+  # U-235 thermal values as used in Lamarsh Examples 6.4-6.6 (Table II.2 and Table 3.2 non-1/v factors).
+  u235_thermal_lamarsh:
+    {sigma_a_b: 681, sigma_f_b: 582, g_a_20C: 0.978, g_f_20C: 0.976, M: 235, source: "Lamarsh2001 Examples 6.4 and 6.6"}
+  extrapolation_coefficient:
+    {value: 0.71, source: "Lamarsh2001 Eq. 5.21: d = 0.71 lambda_tr = 2.13 D"}
+  # LA-13511 one-group, isotropic-scattering analytic benchmarks (cm^-1; rc in cm;
+  # slab rc is the half-thickness; cylinder and sphere rc are radii; k_eff = 1).
+  la13511:
+    PUa: {nu: 3.24, sigma_f: 0.081600, sigma_c: 0.019584, sigma_s: 0.225216, sigma_t: 0.32640, c: 1.50, kinf: 2.612903,
+          rc_slab: 1.853722, source: "LA13511 Tables 5-6"}
+    PUb: {nu: 2.84, sigma_f: 0.081600, sigma_c: 0.019584, sigma_s: 0.225216, sigma_t: 0.32640, c: 1.40, kinf: 2.290323,
+          rc_slab: 2.256751, rc_cylinder: 4.279960, rc_sphere: 6.082547,
+          flux_slab: [0.9701734, 0.8810540, 0.7318131, 0.4902592],
+          flux_sphere: [0.93538006, 0.75575352, 0.49884364, 0.19222603],
+          source: "LA13511 Tables 5, 7, 8; flux at r/rc = 0.25, 0.5, 0.75, 1.0"}
+    Ua:  {nu: 2.70, sigma_f: 0.065280, sigma_c: 0.013056, sigma_s: 0.248064, sigma_t: 0.32640, c: 1.30, kinf: 2.25,
+          rc_slab: 2.872934, rc_cylinder: 5.284935, rc_sphere: 7.428998,
+          flux_slab: [0.9669506, 0.8686259, 0.7055218, 0.4461912],
+          flux_sphere: [0.93244907, 0.74553332, 0.48095413, 0.17177706],
+          source: "LA13511 Tables 12-14"}
+    H2O_refl: {sigma_c: 0.032640, sigma_s: 0.293760, sigma_t: 0.32640, c: 0.90, source: "LA13511 Tables 5, 12"}
+  # Lamarsh worked examples used as textbook checks (inputs and printed answers).
+  lamarsh_examples:
+    ex5_6: {S: 1.0e+7, r_cm: 15, phi: 1.72e+3, source: "Lamarsh2001 Example 5.6 (point source in water)"}
+    ex6_3: {N_Pu239: 0.00395, N_Na: 0.0234, D_cm: 3.21, d_cm: 6.84, L2_cm2: 384, Rc_ext_cm: 49.5, Rc_cm: 42.7, source: "Lamarsh2001 Example 6.3 (bare Pu-239/Na sphere)"}
+    ex6_5: {R_cm: 100, Z: 6.87, f: 0.873, kinf: 1.803, mF_kg: 4.60, source: "Lamarsh2001 Example 6.5 (bare U-235/graphite sphere, modified one-group)"}
+    ex6_6: {rho_U235: 0.0145, H_over_R: 1.82, R_cm: 55.9, H_cm: 101.7, mF_kg: 14.5, kinf: 1.0862, M2_cm2: 30.8, source: "Lamarsh2001 Example 6.6 (bare U-235/H2O cylinder, modified one-group)"}
+    ex6_8: {rho_U235: 2.0e-4, f: 0.556, kinf: 1.148, L2_cm2: 1554, B2: 9.52e-5, R_refl_cm: 268, R_bare_cm: 322, savings_cm: 54, source: "Lamarsh2001 Example 6.8 (U-235/graphite sphere in an infinite graphite reflector, one-group)"}

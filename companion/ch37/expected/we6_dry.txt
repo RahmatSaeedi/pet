@@ -1,0 +1,13 @@
+WE 37-6: heat-up of the uncovered core after the drain
+uncovery after shutdown .......... 1.198 h
+decay power then ................. 107.0 kW
+heat capacity of fuel + clad ..... 60.2 kJ/K
+hand: rate at uncovery ........... 1.778 K/s
+hand: constant-rate time to 200 C .. 1.52 min
+hand: constant-rate time to 582 C .. 5.10 min
+code: adiabatic time to 200 C .... 1.52 min
+code: adiabatic time to 582 C .... 5.17 min
+decay power fall during those minutes (5 min) .. 0.9758
+5 min: adiabatic C ............... 564.9
+5 min: lossy bracket C ........... 259.6
+5 min: rise ratio (looseness of the bound) .. 2.38

@@ -1,0 +1,72 @@
+Thick-target yield of O-18(p,n)F-18, water, 18 -> 3 MeV
+sigma: TENDL-2019 (teaching only); S/rho: NIST PSTAR (water)
+
+E MeV  sigma mb  S/rho MeV cm2/g  sigma/S
+-----  --------  ---------------  -------
+3          71.0           117.20    0.605
+4         184.7            94.04    1.964
+5         260.8            79.11    3.296
+6         286.4            68.58    4.176
+7         310.1            60.71    5.107
+8         314.8            54.60    5.766
+9         268.2            49.69    5.397
+10        186.6            45.67    4.085
+11        140.7            42.30    3.326
+12        105.5            39.43    2.676
+13         82.7            36.96    2.237
+14         60.6            34.81    1.741
+15         47.8            32.92    1.452
+16         37.5            31.24    1.200
+17         30.7            29.74    1.033
+18         24.4            28.40    0.859
+
+integral, 1 MeV trapezoid ........ 44.19 mb g/cm2
+molar mass of water .............. 18.015 g/mol
+O-18 atom fraction (teaching value) .. 0.98
+Y per proton, 1 MeV trapezoid .... 1.4476e-03
+Y per proton, fine grid (0.01 MeV) .. 1.4450e-03
+protons per second in 1 microampere .. 6.2415e+12
+saturation activity per microampere .. 9.02 GBq
+
+The same integral, IAEA recommended table (TECDOC-1211, 2001)
+highest value of the table ....... 501 mb
+Y per proton ..................... 1.3325e-03
+protons per F-18 ................. 750
+saturation activity per microampere .. 8.32 GBq
+model table / recommended table .. 1.084
+pure O-18 water, 18 -> 3 MeV ..... 8.49 GBq/uA
+pure O-18 water, 19 -> 3 MeV ..... 8.77 GBq/uA
+share made between 3.5 and 3 MeV .. 0.007
+share made between 11 and 3.5 MeV .. 0.659
+share made between 18 and 11 MeV .. 0.335
+
+Beam loss by nuclear reactions in water, 18 MeV protons
+CSDA range at 18 MeV (PSTAR) ..... 0.3524 g/cm2
+water molecules per gram ......... 3.3428e+22
+geometric sigma, p + O-18 ........ 0.59 b
+mean free path, geometric ........ 50.4 g/cm2
+fraction lost in range, geometric .. 0.70 %
+mean free path, 1 b (upper) ...... 29.9 g/cm2
+fraction lost in range, 1 b (upper) .. 1.18 %
+
+PSTAR stopping power S/rho (MeV cm2/g) at a few energies
+E MeV   water  copper
+-----  ------  ------
+3      117.20   61.99
+6       68.58   38.97
+9       49.69   29.24
+12      39.43   23.71
+18      28.40   17.53
+
+Ni-64, 12 -> 9 MeV: (p,2n)/(p,n) with S constant and with
+S(E) of copper (PSTAR; no nickel table)
+ratio, S constant ................ 0.0919
+ratio, S(E) of copper ............ 0.0989
+relative change .................. +7.6 %
+S(9 MeV)/S(12 MeV), copper ....... 1.233
+
+Nickel layer that slows protons from 12 to 9 MeV, integral of
+dE/(S/rho) with the copper table, density of nickel 8.90 g/cm3
+areal density .................... 114.6 mg/cm2
+thickness ........................ 129 micrometre
+shortcut, 3 MeV over the mean of two slopes .. 127 micrometre

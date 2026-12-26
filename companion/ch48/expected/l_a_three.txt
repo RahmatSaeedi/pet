@@ -1,0 +1,23 @@
+Three clocks of the pool; each answers a different question
+(a) full pool, 38 C, to 100 C, NO heat loss:
+    core after one cycle ......... 121.3 d
+    equilibrium core (Chapter 36 key) .. 38.0 d
+    core after 10 cycles ......... 30.8 d
+    equilibrium core and full rack (Chapter 36 key) .. 23.6 d
+(b) 2 m already lost, decay heat of 10 cycles alone heats and boils the water
+      to the core top:
+    time ......................... 46.5 a
+(c) same start, NO boiling, evaporation without make-up to the core top:
+       1 cycle(s), hall keeps the water at 25 C or warmer      5.4 a   last
+      25 C
+       1 cycle(s), air heats it through h = 3 W/(m2 K)        17.2 a   last
+      17 C
+       1 cycle(s), air gives no heat                        not in 400 a
+      last 13 C
+      10 cycle(s), hall keeps the water at 25 C or warmer      3.9 a   last
+      25 C
+      10 cycle(s), air heats it through h = 3 W/(m2 K)         8.9 a   last
+      18 C
+      10 cycle(s), air gives no heat                          32.3 a   last
+      14 C
+(air 25 C, 50 % humidity all the time; free area 19 m2, as in lesson g4)

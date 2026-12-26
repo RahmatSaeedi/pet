@@ -1,0 +1,11 @@
+Point kinetics, HRR: coefficient of n in dn/dt (prompt part)
+rho $  (rho-beta)/Lam 1/s  time const ms
+-----  ------------------  -------------
+0.0               -166.32          6.012
+0.1               -149.69          6.680
+0.5                -83.16         12.025
+
+critical equilibrium: c_i = beta_i/lambda_i (seconds of power)
+  0.02199  0.04788  0.01177  0.00949  0.00068  0.00005
+sum c_i (s) ...................... 0.09185
+precursors per neutron sum C_i/n .. 2100

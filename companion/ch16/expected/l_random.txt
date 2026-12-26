@@ -1,0 +1,26 @@
+Random numbers: linear congruential generators
+toy LCG x' = (5 x + 3) mod 16, seed 7:
+  6 1 8 11 10 5 12 15 14 9 0 3 2 13 4 7
+period (5, 3, 16) ................ 16
+period (5, 0, 16), seed 7 ........ 4
+period (4, 3, 16), seed 7 ........ 1
+
+Park-Miller x' = 16807 x mod (2^31 - 1), seed 12345:
+i         x_i  u_i = x_i/m
+-  ----------  -----------
+1   207482415     0.096617
+2  1790989824     0.833995
+3  2035175616     0.947702
+4    77048696     0.035879
+5    24794531     0.011546
+16807 x 12345 .................... 207482415
+modulus m = 2^31 - 1 ............. 2147483647
+x_1000 by 1000 steps ............. 1408436056
+x_1000 = 16807^1000 x0 mod m ..... 1408436056
+
+200000 Park-Miller numbers from the same seed:
+mean (exact 1/2) ................. 0.50015
+variance (exact 1/12 = 0.08333) .. 0.08339
+lag-1 correlation (exact 0) ...... +0.00063
+chi-square, 10 bins (9 dof) ...... 2.63
+P(chi-square this small or smaller) .. 0.023

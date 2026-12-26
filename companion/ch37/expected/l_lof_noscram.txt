@@ -1,0 +1,8 @@
+The same flow decay with no shutdown at all (model, no boiling)
+tau   mean max C  at s  n at max  n 120 s
+----  ----------  ----  --------  -------
+1 s        147.8   7.4    0.2147   0.0448
+25 s       110.7  74.6    0.0877   0.0623
+(n = fission power over its initial value, brought down by the
+ feedback alone; the hot channel would boil long before the mean
+ reaches these temperatures: outside the model)

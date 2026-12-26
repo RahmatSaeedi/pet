@@ -1,0 +1,12 @@
+meat: Sigma_a, D ................. 1.02941 1/cm, 0.27881 cm
+moderator (clad+water+extra) width .. 0.1897 cm
+moderator: Sigma_a, Sigma_tr ..... 0.013066, 1.28197 1/cm
+moderator: D ..................... 0.26002 cm
+kappa_F, kappa_M ................. 1.9215, 0.22417 1/cm
+kappa_F w_F, kappa_M w_M ......... 0.04900, 0.04252
+lattice function F ............... 1.000800
+lattice function E ............... 1.000603
+R = Sa_F w_F / (Sa_M w_M) ........ 10.5907
+zeta (diffusion) ................. 1.00718
+f (diffusion, two regions) ....... 0.90785
+transport mean free path, water .. 0.515 cm

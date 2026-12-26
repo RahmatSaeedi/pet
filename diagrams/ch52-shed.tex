@@ -1,0 +1,12 @@
+% Chapter 52: Load shedding after losing part of the source.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=2, ymin=30, ymax=51, legend cell align=right, xlabel={زمان (ثانیه)}, ylabel={بسامد (هرتز)}]
+    \addplot[s5] table[x=t, y=f0, col sep=comma] {data/ch52-shed.csv};
+    \addplot[s3] table[x=t, y=f1, col sep=comma] {data/ch52-shed.csv};
+    \legend{همه بارها می‌مانند, بخشی از بارها پس از $0.3$ ثانیه جدا می‌شوند}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

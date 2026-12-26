@@ -1,0 +1,121 @@
+# Chapter 40 overlay of the Homayoun register (adds keys only).
+# Group ch40 (tag c): teaching values of a FRAMEWORK chapter, ledger A-780 ... A-796.
+# Nothing here is a regulatory criterion, a limit, a setpoint, a statement about
+# any real regulator or standard, or a claim of adequacy. The IAEA documents the
+# chapter cites were opened on 2026-12-24 (refs/ch40.bib); no value here comes from
+# them. Authored 2026-12-03, notes revised 2026-12-24.
+
+ch40:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۴۰ (مجوز، استانداردها و گزارش تحلیل ایمنی)"
+  instrument_ladder:
+    {value: {levels: [statute, regulation, licence_condition, technical_specification, procedure], revision_interval_years: [15, 8, 3, 1.5, 0.5], plant_life_years: 40}, unit: "a", tag: c, name_fa: "سلسله‌مراتب سندها و فاصله فرضی تغییر هر سند", ledger: A-780, note: "teaching values; real revision rates are jurisdiction facts and were not read"}
+  decision_rights:
+    {value: {rules: [R1_review_not_proposer, R2_verify_not_proposer], activities: [
+      {id: d1, fa: "تغییر طراحی", propose: O, review: I, approve: R, verify: R},
+      {id: d2, fa: "تحلیل ایمنی", propose: V, review: I, approve: R, verify: R},
+      {id: d3, fa: "نتایج راه‌اندازی", propose: O, review: I, approve: R, verify: R},
+      {id: d4, fa: "تغییر کم‌اهمیت رویه", propose: O, review: I, approve: O, verify: R},
+      {id: d5, fa: "علت ریشه‌ای رویداد", propose: O, review: O, approve: O, verify: R},
+      {id: d6, fa: "کالیبراسیون ابزار ایمنی", propose: O, review: O, approve: O, verify: O},
+      {id: d7, fa: "بازرسی ساخت", propose: V, review: O, approve: O, verify: R},
+      {id: d8, fa: "بازنگری ایمنی دوره‌ای", propose: O, review: I, approve: R, verify: R}]}, unit: "-", tag: c, name_fa: "ماتریس فرضی حق تصمیم میان متصدی (O) سازنده (V) بازبین مستقل (I) و نهاد نظارتی (R)", ledger: A-781, note: "two rows are deliberately flawed so that the independence test has something to find"}
+  stage_maturity:
+    {value: {stages_fa: ["ساختگاه", "درخواست مجوز ساخت", "ساخت", "راه‌اندازی", "بهره‌برداری"], stages_en: [siting, application, construction, commissioning, operation], maturity: [0.12, 0.45, 0.70, 0.95, 1.00]}, unit: "-", tag: c, name_fa: "کسر شواهد پرونده ایمنی که در پایان هر مرحله باید در دست باشد", ledger: A-782, note: "illustrative profile, not a requirement of any regulator"}
+  chain_links:
+    {value: {reference_n: 12, reference_p: 0.95, sweep_p: [0.90, 0.95, 0.99], sweep_n: [1, 2, 4, 8, 12, 20]}, unit: "-", tag: c, name_fa: "اطمینان فرضی هر برگ زنجیره شواهد و تعداد برگ‌ها", ledger: A-783, note: "subjective teaching confidences; they illustrate erosion with chain length, not any real claim"}
+  graded:
+    {value: {hazard_index: [1, 10, 100, 1000], k_per_unit: 0.5, cost_per_unit: 1.0}, unit: "-", tag: c, name_fa: "پارامترهای مدل رویکرد درجه‌بندی‌شده: شاخص پتانسیل خطر، کارایی تحلیل و هزینه هر واحد کوشش", ledger: A-784, note: "dimensionless model; hazard index is a ratio to the smallest case, not a measured inventory"}
+  defence:
+    {value: {q: 0.01, n_levels: 3, betas: [0.0, 0.01, 0.05, 0.10, 0.20]}, unit: "-", tag: c, name_fa: "احتمال خرابی هر سطح و کسر علت مشترک (مدل بتا)", ledger: A-785, note: "illustrative; the principle of defence in depth belongs to the safety-principles chapter"}
+  sar_outline:
+    {value: {chapters: [
+      {id: s1, fa: "مقدمه و توصیف کلی تأسیسات", en: "Introduction and general description", feeders: [1, 5, 41, 70], kind: doc, avail: 0},
+      {id: s2, fa: "هدف‌ها و اصول ایمنی و مبنای طراحی", en: "Safety objectives, principles, design basis", feeders: [36, 41], kind: doc, avail: 1},
+      {id: s3, fa: "ویژگی‌های ساختگاه", en: "Site characteristics", feeders: [42, 43], kind: calc, avail: 0},
+      {id: s4, fa: "طراحی سازه‌ها، سامانه‌ها و اجزا", en: "Design of structures, systems and components", feeders: [24, 41, 45, 46, 47], kind: calc, avail: 1},
+      {id: s5, fa: "قلب رآکتور و طراحی نوترونی", en: "Reactor core and nuclear design", feeders: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], kind: calc, avail: 1},
+      {id: s6, fa: "سامانه‌های خنک‌کننده و حوضچه", en: "Coolant systems and pool", feeders: [19, 20, 21, 22, 48, 49, 50], kind: calc, avail: 1},
+      {id: s7, fa: "ویژگی‌های ایمنی مهندسی‌شده و محصورسازی", en: "Engineered safety features and confinement", feeders: [36, 51], kind: calc, avail: 1},
+      {id: s8, fa: "ابزار دقیق، کنترل و حفاظت", en: "Instrumentation, control and protection", feeders: [18, 53], kind: test, avail: 3},
+      {id: s9, fa: "برق", en: "Electrical power", feeders: [52], kind: test, avail: 3},
+      {id: s10, fa: "سامانه‌های کمکی و حفاظت از آتش", en: "Auxiliary systems and fire protection", feeders: [54, 56], kind: test, avail: 3},
+      {id: s11, fa: "بهره‌برداری: پرتودهی، تولید ایزوتوپ و تأسیسات تجربی", en: "Utilisation: irradiation and isotope production", feeders: [25, 26, 27, 28, 29, 30, 31, 57, 58], kind: demo, avail: 3},
+      {id: s12, fa: "حفاظت پرتویی و مدیریت پسماند", en: "Radiation protection and waste management", feeders: [32, 33, 34, 35, 55], kind: calc, avail: 1},
+      {id: s13, fa: "سازمان، بهره‌برداری و نظام مدیریت", en: "Organisation, conduct of operations, management system", feeders: [40, 62, 63, 66], kind: doc, avail: 1},
+      {id: s14, fa: "تحلیل حادثه (قطعی‌گرا، احتمالاتی، عبارت چشمه، پیامد)", en: "Accident analysis", feeders: [12, 13, 22, 37, 38, 39], kind: calc, avail: 1},
+      {id: s15, fa: "حدود و شرایط عملیاتی", en: "Operational limits and conditions", feeders: [37, 66], kind: doc, avail: 2},
+      {id: s16, fa: "برنامه راه‌اندازی", en: "Commissioning programme", feeders: [64, 65], kind: demo, avail: 3},
+      {id: s17, fa: "پیرشدگی، آمادگی اضطراری و برچیدن", en: "Ageing, emergency preparedness, decommissioning", feeders: [66, 67, 68], kind: doc, avail: 2}]}, unit: "-", tag: c, name_fa: "طرح پیشنهادی همین کتاب برای فصل‌بندی گزارش تحلیل ایمنی؛ نه فهرست فصل‌های SSG-20 یا NUREG-1537", ledger: A-786, note: "the book's own teaching outline; the real documents were not read and must be compared before use (U-390, U-391)"}
+  margin:
+    {value: {analysis: 0.06, instrument: 0.02, drift: 0.01, response: 0.015}, unit: "fraction of the distance from normal value to limit", tag: c, name_fa: "مؤلفه‌های فرضی حاشیه در یک متغیر بی‌بعد", ledger: A-788, note: "normalised illustration; no real quantity, limit or setpoint of any facility"}
+  review:
+    {value: {first_round_questions: 400, residual_fraction: 0.35, floor_questions: 5, hours_per_question: 6, reviewers: 4, hours_per_reviewer_year: 1600}, unit: "questions; h", tag: c, name_fa: "مدل فرضی دورهای پرسش و پاسخ در بررسی نهاد نظارتی", ledger: A-789, note: "teaching values for the geometric series; real review effort is not known to this book"}
+  inspection:
+    {value: {defect_fractions: [0.02, 0.05, 0.10], target_detection: 0.95, population_note: "large population", finite_population_example: {N: 100, K: 5}}, unit: "-", tag: c, name_fa: "کسر عدم انطباق و احتمال هدف آشکارسازی در نمونه‌گیری بازرسی", ledger: A-790, note: "illustrative sampling arithmetic; not an inspection plan"}
+  nonconformance:
+    {value: {stages_fa: ["طراحی", "تدارک", "ساخت", "راه‌اندازی", "بهره‌برداری"], stages_en: [design, procurement, construction, commissioning, operation], relative_cost: [1, 5, 25, 100, 500], catch_probability: [0.5, 0.5, 0.5, 0.5, 0.5], strong_design_catch: 0.8}, unit: "relative", tag: c, name_fa: "هزینه نسبی رفع یک عدم انطباق در هر مرحله و احتمال گرفتن آن", ledger: A-791, note: "illustrative ladder; real multipliers vary by project and were not measured"}
+  modification:
+    {value: {classes_fa: ["جزئی", "متوسط", "عمده"], share: [0.80, 0.17, 0.03], review_hours: [4, 60, 800], changes_per_year: 120, major_screened_as_moderate: 0.10}, unit: "-; h; 1/a", tag: c, name_fa: "طبقه‌بندی فرضی تغییرها و کار بازبینی هر طبقه", ledger: A-792, note: "teaching values; no real facility's change history"}
+  psr:
+    {value: {review_cost: 240, cost_per_change_year: 1.0, changes_per_year: 6.0}, unit: "cost units; cost units per change-year; 1/a", tag: c, name_fa: "پارامترهای فرضی مدل فاصله بازنگری دوره‌ای ایمنی", ledger: A-793, note: "the interval of a real periodic review is set by the jurisdiction, not by this model"}
+  closure_route:
+    {value: {classes: [R, V, J, G, M, D], latest_stage_index: [1, 1, 1, 2, 2, 3], blocks_claim: [true, true, true, false, false, false], label_fa: ["سند خوانده نشده", "مقدار تأییدنشده", "تصمیم حوزه قضایی یا مالک", "داده منتشرنشده یا موجودنبودن", "محدودیت مدل", "داده طراحی در راه"]}, unit: "-", tag: c, name_fa: "نقشه فرضی هر دسته مورد باز به دیرترین مرحله‌ای که باید بسته شود (نمایه در فهرست مراحل)", ledger: A-794, note: "a teaching mapping; a real regulator sets its own hold points"}
+  fictional_regulator:
+    {value: {name_fa: "نهاد نظارتی فرضی آموزشی", rows: [
+      {id: j1, fa: "قانون مادر و صلاحیت نهاد نظارتی", needed_by: 0, state: filled},
+      {id: j2, fa: "فرایند صدور مجوز و مراحل", needed_by: 0, state: filled},
+      {id: j3, fa: "الزامات ایمنی رآکتور پژوهشی", needed_by: 1, state: filled},
+      {id: j4, fa: "قالب و محتوای گزارش تحلیل ایمنی", needed_by: 1, state: filled},
+      {id: j5, fa: "حدود دز و حفاظت پرتویی", needed_by: 1, state: filled},
+      {id: j6, fa: "آمادگی و پاسخ اضطراری", needed_by: 2, state: filled},
+      {id: j7, fa: "مدیریت پسماند", needed_by: 2, state: filled},
+      {id: j8, fa: "حمل‌ونقل مواد پرتوزا", needed_by: 3, state: filled},
+      {id: j9, fa: "نظام مدیریت و تضمین کیفیت", needed_by: 1, state: filled},
+      {id: j10, fa: "برچیدن و تأمین مالی آن", needed_by: 1, state: blank},
+      {id: j11, fa: "گزارش‌دهی رویداد", needed_by: 3, state: filled},
+      {id: j12, fa: "کنترل تغییر", needed_by: 3, state: blank},
+      {id: j13, fa: "بازنگری ایمنی دوره‌ای", needed_by: 4, state: filled},
+      {id: j14, fa: "پادمان و مواد هسته‌ای (فقط وجود رابط)", needed_by: 1, state: named_only},
+      {id: j15, fa: "حفاظت فیزیکی و امنیت (فقط وجود رابط)", needed_by: 1, state: named_only}]}, unit: "-", tag: c, name_fa: "الگوی ثبت حوزه قضایی برای نهاد نظارتی فرضی؛ هیچ حوزه واقعی نیست", ledger: A-795, note: "fiction; a real jurisdiction register is a deliverable of the owner, and no real regulator is described"}
+  claim_chain:
+    {value: {claim_fa: "دز سالانه فناور در گردش کار آموزشی از قید برنامه‌ریزی کمتر است", tag_confidence: {a: 0.99, b: 0.95, m: 0.85, c: 0.70, gap: 0.0}, gap_if_closed: 0.95, leaves: [
+      {id: e1, fa: "ثابت کرمای هوای F-18", kind: handover, chapter: 32, key: "gammaK.F-18"},
+      {id: e2, fa: "زمان‌ها و فاصله‌های گردش کار", kind: register, path: "ch35.workflow"},
+      {id: e3, fa: "دز سالانه محاسبه‌شده بدون حفاظ", kind: handover, chapter: 35, key: "dose.workflow.technologist_annual.unshielded"},
+      {id: e4, fa: "حد توصیه‌شده ICRP برای مقایسه (ورودی نظارتی)", kind: handover, chapter: 35, key: "icrp103.limit.occupational_effective_avg5"},
+      {id: e5, fa: "اندازه‌گیری دزیمتری در گردش کار واقعی", kind: gap, why: "no facility, no measurement"},
+      {id: e6, fa: "پذیرش روش و قید از سوی نهاد نظارتی", kind: gap, why: "jurisdictional"}]}, unit: "-", tag: c, name_fa: "ادعا و برگ‌های زنجیره شواهد نمونه برای مثال ۴۰-۴", ledger: A-796, note: "an evidence-chain STRUCTURE for teaching; the claim is not asserted, and nothing in it is a safety case"}
+
+# ---- DS-VI (design studio of Part VI, CDR section 6): ledger A-787, A-797 ... A-799.
+# All tag c: authored teaching rules that connect the owner chapters' numbers; no
+# value here is a limit, a criterion or a claim of adequacy.
+ds6:
+  title_fa: "مقدارهای فرضی آموزشی کارگاه طراحی DS-VI (پرونده ایمنی پردیس)"
+  tier_rule:
+    {value: {reference_temperature_source: "clad solidus printed by Chapter 37 l_dry (Chapter 24, secondary); a reference line, not a criterion", tiers: {T1: "a computed bound with protection credited reaches the reference temperature: carry release category RC2", T2: "protected result below it, the unprotected result reaches it: carry RC2 in the failed-protection sequence only", T3: "every computed bound below it: no release category assigned by this rule", T4: "no bound computed in the book: carry RC2 until analysed"}}, unit: "text", tag: c, name_fa: "قاعده رده‌بندی خانواده رویداد به چهار طبقه بر پایه کران‌های محاسبه‌شده کتاب در برابر دمای مرجع", ledger: A-787, note: "authored rule of the studio; RC1 and RC2 are the teaching release categories of Chapter 39 (A-766); the rule assigns what is CARRIED into the consequence chain, never what an event WILL release"}
+  method_map:
+    {value: {methods: {reactivity: [TR, PSA], flow: [TR, PSA], power: [TR, PSA], inventory: [HB, ST], sink: [HB], experiment: [TR], loading: [MR], handling: [], hazard: []}, psa_initiator: {reactivity: ria, flow: lof, power: loop}}, unit: "-", tag: c, name_fa: "نقشه آموزشی خانواده رویداد به روش تحلیل: گذرا (TR)، کران دستی (HB)، نسبت حاشیه (MR)، درخت رویداد (PSA)، زنجیره عبارت چشمه (ST)", ledger: A-797, note: "psa_initiator pairs a Chapter 37 family with a Chapter 38 initiator only to put their frequencies side by side; Chapter 38 chose three initiators, Chapter 37 built 26 events top-down, neither derives from the other. methods records which method the BOOK used for each family of the Chapter 37 catalogue (A-728); an empty list means the book holds no analysis of that family; it is a record of coverage, not a statement of what the family needs"}
+  credit_map:
+    {value: [
+      {c: rod_drive_and_rods, credited: [reactivity, experiment, flow, power], postulated_failure: []},
+      {c: scram_logic_channel_A, credited: [reactivity, experiment, flow, power], postulated_failure: [H3]},
+      {c: primary_pump, credited: [flow, power], postulated_failure: [B1, B2]},
+      {c: pool_water_makeup, credited: [], postulated_failure: []},
+      {c: confinement_isolation_damper, credited: [], postulated_failure: []},
+      {c: pool_liner, credited: [], postulated_failure: [C2]},
+      {c: crane_over_pool, credited: [], postulated_failure: [F2, F3]},
+      {c: cooling_tower_fan, credited: [], postulated_failure: [D1]},
+      {c: radiation_monitor_stack, credited: [], postulated_failure: []},
+      {c: office_lighting, credited: [], postulated_failure: []}], unit: "-", tag: c, name_fa: "کدام جزء عمومی فصل ۳۶ را تحلیل‌های کتاب اعتبار می‌دهند (به‌تفکیک خانواده) و شکستش کدام رویداد فهرست را می‌سازد (به‌تفکیک شناسه)", ledger: A-798, note: "authored reading of Chapters 37 and 39: credited = the analysis of that family relies on its action (shutdown worth, trip, pump inertia); postulated_failure = event ids of the Chapter 37 catalogue whose definition IS the failure of the component; the confinement damper is credited by no family because Chapter 39 evaluates both confinement states (vented and isolated) as alternatives; makeup, monitors and lighting appear in no analysis"}
+  chain_leaves:
+    {value: [
+      {id: k1, fa: "بسامد رویداد آغازگر", owner: 37, from_id: A-728, tag: c},
+      {id: k2, fa: "احتمال شکست خاموشی و آشکارسازی", owner: 38, from_id: A-740, tag: c},
+      {id: k3, fa: "دمای مرجع (جامدشدن پوشش، منبع دست‌دوم)", owner: 24, from_id: "Chapter 24 secondary source", tag: b},
+      {id: k4, fa: "فهرست هسته: شبکه ENDF/B-VIII.0 و سابقه کاری", owner: 39, from_id: A-765, tag: m},
+      {id: k5, fa: "کسر رهایش از سوخت (RC2)", owner: 39, from_id: A-766, tag: c},
+      {id: k6, fa: "ضریب‌های استخر، تالار و فیلتر", owner: 39, from_id: A-767, tag: c},
+      {id: k7, fa: "برازش σ پراکنش و جو آموزشی", owner: 39, from_id: A-900, tag: c},
+      {id: k8, fa: "زیست‌سینتیک تیروئید و تنفس", owner: 39, from_id: A-772, tag: c},
+      {id: k9, fa: "معیار پذیرش دز", owner: 0, from_id: gap, tag: gap},
+      {id: k10, fa: "اندازه‌گیری و اعتبارسنجی در محل", owner: 0, from_id: gap, tag: gap}], unit: "-", tag: c, name_fa: "برگ‌های زنجیره شواهد یک ادعای انتها به انتها: دز تیروئید در ۳۰۰ متر پس از RC2", ledger: A-799, note: "the tag of each leaf is authored per leaf (D-932a); the two gap leaves are absent from the book; the chain is an illustration of provenance, not of the facility"}

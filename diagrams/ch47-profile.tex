@@ -1,0 +1,15 @@
+% Chapter 47: stresses against depth, data ch47-profile.csv (figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{axis}[bookplot, width=105mm, height=80mm, y dir=reverse, xmin=0, xmax=285, ymin=0, ymax=14, axis x line=top, axis y line=left, xlabel={تنش ($\mathrm{kPa}$)}, ylabel={عمق (متر)}, legend style={at={(0.5,-0.05)}}]
+ \addplot[s2] table[x=tot, y=z, col sep=comma] {data/ch47-profile.csv}; \addlegendentry{تنش کل}
+ \addplot[s1] table[x=u, y=z, col sep=comma] {data/ch47-profile.csv}; \addlegendentry{فشار آب منفذی}
+ \addplot[s3] table[x=eff, y=z, col sep=comma] {data/ch47-profile.csv}; \addlegendentry{تنش مؤثر}
+ \draw[cInkB, densely dotted] (axis cs:0,9) -- (axis cs:171.8,9);
+ \node[note, anchor=south east] at (axis cs:284,8.9) {عمق $9$ متر: $68.7$، $103.2$، $171.8$};
+ \draw[cRule] (axis cs:0,2) -- (axis cs:285,2) (axis cs:0,8) -- (axis cs:285,8);
+ \node[note, anchor=east] at (axis cs:284,1) {خاک دستی}; \node[note, anchor=east] at (axis cs:284,5) {ماسه}; \node[note, anchor=east] at (axis cs:284,12.8) {رس};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

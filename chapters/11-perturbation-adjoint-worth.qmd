@@ -1,0 +1,50 @@
+# نظریه اختلال، شار الحاقی و ارزش واکنش‌پذیری {#sec-ch11}
+
+<!--
+  Chapter 11 (v5, readability rewrite). Plan and status: outline/plans/ch11-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch11/.
+-->
+
+{{< include /chapters/11/_11-a-goals.qmd >}}
+
+## نظریه {#sec-ch11-theory}
+
+{{< include /chapters/11/_11-b-worth.qmd >}}
+
+{{< include /chapters/11/_11-c-importance.qmd >}}
+
+{{< include /chapters/11/_11-d-adjoint.qmd >}}
+
+{{< include /chapters/11/_11-e-perturbation.qmd >}}
+
+{{< include /chapters/11/_11-f-samples.qmd >}}
+
+{{< include /chapters/11/_11-g-positions.qmd >}}
+
+{{< include /chapters/11/_11-h-rods.qmd >}}
+
+{{< include /chapters/11/_11-i-limits.qmd >}}
+
+{{< include /chapters/11/_11-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch11-examples}
+
+{{< include /chapters/11/_11-m-examples.qmd >}}
+
+{{< include /chapters/11/_11-n-examples-extra.qmd >}}
+
+{{< include /chapters/11/_11-u-homayoun.qmd >}}
+
+{{< include /chapters/11/_11-w-pitfalls.qmd >}}
+
+{{< include /chapters/11/_11-w2-summary.qmd >}}
+
+{{< include /chapters/11/_11-x-exercises.qmd >}}
+
+{{< include /chapters/11/_11-v1-data.qmd >}}
+
+{{< include /chapters/11/_11-v-tools.qmd >}}
+
+{{< include /chapters/11/_11-y-references.qmd >}}
+
+{{< include /chapters/11/_11-z-scope.qmd >}}

@@ -1,0 +1,28 @@
+% Chapter 9: the road of 1000 neutrons, second gate (the traps). Below: the way
+% down from 1 keV to 1 eV on a log axis, with the ten strongest U-238
+% resonances at their true energies (ENDF/B-VIII.0) and two sample histories.
+\input{_preamble}
+\input{_ch09-road}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \road{2}
+  \draw[c2, line width=0.8pt, densely dotted] (b2.south) -- (67mm,-13mm);
+  \begin{scope}[shift={(-4mm,-42mm)}, x=47mm, y=1mm]
+    \fill[c1!7] (0,0) rectangle (3,20);
+    \foreach \e/\h in {0.824/18, 1.3196/16, 1.5645/17, 1.8197/13, 1.9071/8, 2.0110/14, 2.0678/13, 2.2781/14, 2.3191/11, 2.3745/9}
+      { \fill[c5!75] ({\e-0.009},0) rectangle ({\e+0.009},\h); }
+    \draw[cInkB, line width=0.6pt] (0,0) -- (3,0);
+    \foreach \x/\l in {0/1, 1/10, 2/100, 3/1000}
+      { \draw[cInkB] (\x,0) -- (\x,-1.5); \node[anchor=north, text=cInkB, font=\footnotesize] at (\x,-2) {$\l$}; }
+    \node[note, anchor=north] at (1.5,-7) {انرژی نوترون (\text{eV})};
+    % a survivor: long jumps over the traps
+    \foreach \a/\b in {2.95/2.52, 2.52/2.16, 2.16/1.70, 1.70/1.06, 1.06/0.55, 0.55/0.10}
+      { \draw[c1, line width=1pt, -{Stealth[length=1.6mm]}] (\a,20) .. controls ({(\a+\b)/2+0.1},27) and ({(\a+\b)/2-0.1},27) .. (\b,20); }
+    % a victim: lands on the trap at 6.7 eV
+    \draw[c5, line width=1pt, -{Stealth[length=1.6mm]}] (1.17,9) .. controls (1.1,15) and (0.9,15) .. (0.834,7);
+    \fill[c5] (1.17,9) circle (0.9mm);
+    \node[note, anchor=east, align=right] at (0.79,10) {جذب در\\ یک تشدید};
+    \node[note, anchor=west, text=cInk] at (0.02,27.5) {بیشتر نوترون‌ها با یک برخورد از بالای تشدید به پایین آن می‌رسند};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

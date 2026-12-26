@@ -1,0 +1,14 @@
+% Chapter 49: temperatures of the design tower
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0.5, xmax=2.1, ymin=20, ymax=44, xlabel={جرم آب به جرم هوا، $L/G$}, ylabel={دما (درجه)}]
+    \addplot[s1] coordinates {(0.6,27.22) (0.8,28.69) (1,30) (1.2,31.19) (1.5,32.80) (2,35.13)};
+    \addplot[s2] coordinates {(0.6,34.43) (0.8,35.90) (1,37.21) (1.2,38.40) (1.5,40.01) (2,42.34)};
+    \draw[sLimit] (axis cs:0.5,22) -- (axis cs:2.1,22); \node[note, text=cInk, anchor=north east] at (axis cs:2.1,21.9) {دمای تر هوا، $22$ درجه};
+    \draw[dimline] (axis cs:1,22.1) -- (axis cs:1,29.9); \node[note, text=cInk, anchor=west] at (axis cs:1.02,25.5) {نزدیکی: $8.0$ کلوین}; \draw[dimline] (axis cs:1,30.1) -- (axis cs:1,37.1); \node[note, text=cInk, anchor=east] at (axis cs:0.98,34.2) {دامنه: $7.2$ کلوین};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.62,32.3) {آب سرد}; \node[note, text=cInk, anchor=east] at (axis cs:1.6,41.6) {آب گرم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

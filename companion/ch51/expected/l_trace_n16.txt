@@ -1,0 +1,5 @@
+half-life N-16 (data) ............ 7.130 s
+lambda = ln2 / T ................. 0.097216 1/s
+  t =   10 s: lambda t   0.9722  survival 0.378267  factor       2.64
+  t =   30 s: lambda t   2.9165  survival 0.054125  factor      18.48
+  t =   60 s: lambda t   5.8329  survival 0.002929  factor     341.36

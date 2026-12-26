@@ -1,0 +1,15 @@
+% Chapter 37: hot clad maximum of the 1.50 dollar ramp without shutdown: our
+% model with ideal boiling, the published value, our model without boiling.
+% Values: expected/l_hot_ria.txt; TECDOC-643 vol. 3 Table 34.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=16mm, height=60mm, width=110mm, ymin=0, ymax=430,
+      xtick={1,2,3}, xmin=0.4, xmax=3.6,
+      xticklabels={{جوشش هسته‌ای همیشگی},{منتشرشده، آرگون},{بدون جوشش}},
+      xticklabel style={text=cInk}, ylabel={بیشینه دمای غلاف کانال داغ ($^\circ\mathrm{C}$)},
+      nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}]
+    \addplot[draw=c1, fill=c1!55] coordinates {(1,173) (2,263) (3,372)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

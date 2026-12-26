@@ -1,0 +1,15 @@
+% Chapter 17: contributions S_i u_i of the thirteen inputs to u(R_t). Data: data/ch17-sr.csv (lessons_puzzle.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, y dir=reverse, bar width=5pt, ymajorgrids=false, xmajorgrids=true,
+      height=74mm, width=110mm, xmin=-1.25, xmax=1.25, ymin=0.4, ymax=13.6, ytick={1,...,13},
+      yticklabels={{سوخت $D_1$}, {سوخت $D_2$}, {سوخت $\Sigma_{a1}$}, {سوخت $\Sigma_{a2}$}, {سوخت $\nu\Sigma_{f1}$}, {سوخت $\nu\Sigma_{f2}$}, {سوخت $\Sigma_{12}$}, {آب $D_1$}, {آب $D_2$}, {آب $\Sigma_{a1}$}, {آب $\Sigma_{a2}$}, {آب $\Sigma_{12}$}, {$\bar\nu$ در آهنگ شکافت}},
+      yticklabel style={font=\footnotesize, text=cInk}, xlabel={سهم $S_iu_i$ در عدم قطعیت $R_t$ (درصد)}]
+    \addplot[draw=c1, fill=c1!45, bar shift=0pt] table[x=Su, y=i, col sep=comma] {data/ch17-sr.csv};
+    \draw[cInk, line width=0.6pt] (axis cs:0,0.4) -- (axis cs:0,13.6);
+    \draw[c2, line width=0.9pt, dash pattern=on 3pt off 2pt] (axis cs:-1.1,7) to[bend right=0] (axis cs:-1.1,12) -- (axis cs:0,12);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:-1.08,10.3) {$r=0.9$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

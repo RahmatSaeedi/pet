@@ -1,0 +1,22 @@
+% Chapter 13: power after a 0.10 $ step from 10 MW with feedback, one-node
+% and two-node models, logarithmic time axis. Dashed lines: the prompt jump
+% and the two hand-computed final powers. Data: diagrams/data/ch13-step.csv
+% (we2_step.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, xmin=1e-3, xmax=600, ymin=9.5, ymax=18,
+      xlabel={زمان پس از پله ($\mathrm{s}$)}, ylabel={توان ($\mathrm{MW}$)},
+      ytick={10,12,14,16,18}, legend pos=south east]
+    \addplot[s1] table[x=t, y=p1, col sep=comma] {data/ch13-step.csv};
+    \addplot[s2] table[x=t, y=p2, col sep=comma] {data/ch13-step.csv};
+    \legend{{مدل یک‌گره}, {مدل دوگره}}
+    \draw[sLimit] (axis cs:1e-3,17.312) -- (axis cs:600,17.312);
+    \draw[sLimit] (axis cs:1e-3,15.439) -- (axis cs:600,15.439);
+    \draw[sLimit] (axis cs:1e-3,11.111) -- (axis cs:600,11.111);
+    \node[note, anchor=south west] at (axis cs:1.2e-3,17.31) {پایان یک‌گره با دست};
+    \node[note, anchor=south west] at (axis cs:1.2e-3,15.44) {پایان دوگره با دست};
+    \node[note, anchor=south west] at (axis cs:1.2e-3,11.11) {جهش آنی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 57: a straight duct and a duct with an offset through the wall
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \sx in {7,0}{ \fill[c1!6] (\sx,-1.6) rectangle (\sx+1.4,1.9); \fill[cInkB!45] (\sx+1.4,-1.6) rectangle (\sx+4.4,1.9);}
+  \fill[white] (8.4,-0.2) rectangle (11.4,0.25); \draw[c5, line width=1.2pt, -{Stealth}] (7.4,0.02) -- (12.3,0.02);
+  \fill[white] (1.4,-0.85) rectangle (3.1,-0.4); \fill[white] (2.65,-0.85) rectangle (3.1,1.1); \fill[white] (2.65,0.65) rectangle (4.4,1.1);
+  \draw[c5, line width=1.2pt] (0.4,-0.62) -- (3.1,-0.62); \draw[c5, line width=1.2pt, densely dashed] (3.1,-0.62) -- (4.4,-0.62);
+  \draw[c3, line width=1.8pt, rounded corners=3pt] (0.4,-0.72) -- (2.9,-0.72) -- (2.9,0.88) -- (5.2,0.88);
+  \node[font=\small\bfseries, text=cInk] at (9.7,2.3) {گذرگاه مستقیم}; \node[font=\small\bfseries, text=cInk] at (2.7,2.3) {گذرگاه خم‌دار};
+  \node[text=cInk, anchor=west] at (5.3,0.88) {سیم}; \node[text=cInk, anchor=west] at (12.4,0.02) {پرتو};
+\end{tikzpicture}}
+\end{document}

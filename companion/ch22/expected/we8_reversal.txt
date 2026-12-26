@@ -1,0 +1,34 @@
+Flywheel coastdown (hyperbolic, tau 14.78 s) from 10 MW, scram
+trip (85 % flow) ................. 2.61 s
+steady fuel node at t = 0 ........ 55.60 C
+first fuel maximum (near the trip) .. 57.57 C at 2.8 s
+core flow passes zero ............ 355.3 s
+second fuel maximum .............. 60.68 C at 357 s
+  second minus first maximum ..... 3.11 K
+outlet maximum ................... 75.38 C
+core flow at 1 h ................. -1.891 kg/s
+t s   pump c  W kg/s   Tf C   Tc C
+----  ------  ------  -----  -----
+60    0.1976  45.421  41.05  38.99
+300   0.0469   3.549  49.62  45.18
+600   0.0240  -2.097  53.20  49.35
+800   0.0181  -2.179  51.72  48.13
+900   0.0162  -2.190  51.24  47.76
+1000  0.0146  -2.192  50.86  47.47
+1500  0.0098  -2.143  49.62  46.60
+3600  0.0041  -1.891  47.49  45.24
+
+Sensitivity of the reversal (flywheel case)
+case                  W = 0 s  Tf max C  W at 1 h
+--------------------  -------  --------  --------
+base                    355.3     60.68    -1.891
+flapper K x 4           355.3     60.73    -1.686
+flapper K x 0.25        355.3     60.67    -1.966
+hot column 1 m above    355.3     59.83    -3.217
+
+Like-for-like at 12 MW (benchmark start): flywheel vs exp tau 25 s
+case      Tf(0)  1st max  W = 0 s  Tc at W=0  2nd max  2nd-1st
+--------  -----  -------  -------  ---------  -------  -------
+flywheel  59.01    61.23    336.8      58.26    63.43     2.20
+exp 25 s  59.01    61.19     85.9      53.98    62.79     1.60
+(temperatures in C; 1st max near the trip, 2nd max after it)

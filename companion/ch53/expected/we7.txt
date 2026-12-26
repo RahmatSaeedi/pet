@@ -1,0 +1,16 @@
+target pfd, confidence ........... 0.001, 0.95
+failure-free demands n ........... 2995
+hand ln(0.05)/ln(1-p) ............ 2994.23
+n x p (rule of three: about 3) ... 2.995
+mean single-version pfd .......... 2.4800e-03
+joint pfd of two versions ........ 1.0024e-04
+joint if independent mean^2 ...... 6.1504e-06
+joint / independent .............. 16.30
+variance of theta (E[th^2]-E[th]^2) .. 9.4090e-05
+sampled joint pfd ................ 9.9630e-05
+standard error of the sampled value .. 9.98e-07
+difference in standard errors .... -0.61
+demands sampled .................. 100000000
+n demands that would be needed for the JOINT pfd target:
+zero-failure n for p = joint pfd .. 29885
+bound in real use if tested on a uniform profile .. 0.0082

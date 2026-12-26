@@ -1,0 +1,18 @@
+WE 34-3: concrete around the cyclotron room, and a self-shielded unit
+neutrons per second .............. 3.210e+12
+dose rate at 2.3 m, no wall (mSv/h) .. 6953
+goal as a rate over the beam hours (mSv/h) .. 1.0e-03
+first estimate, distance fixed (cm) .. 220.6
+with 1/r2, goal 1.0 mSv/a (cm) ... 202.9
+with 1/r2, goal 0.1 mSv/a (cm) ... 233.2
+self-shielded unit: a year at 2 m (mSv) .. 1.250
+extra concrete, goal 1.0 (cm) .... 3.1
+extra concrete, goal 0.1 (cm) .... 35.4
+wall built for zone a with lambda 14; dose / goal if the true lambda is
+  11.4       0.04
+  12.0       0.09
+  14.0       1.00
+  16.8      11.19
+zone b, true lambda 20 % longer: dose / goal
+room around the bare machine ..... 16.1
+wall beside the self-shielded unit .. 1.52

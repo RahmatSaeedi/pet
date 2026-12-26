@@ -1,0 +1,21 @@
+% Chapter 57: floor of the cell from above, within reach of one arm and of two
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % 1 m = 5 cm; floor 1.0 x 0.8; pivot 0.05 m behind the inner face; reach 0.9 m
+  \foreach \sx/\t in {7.4/1, 0/2}{
+   \begin{scope}[shift={(\sx,0)}]
+    \fill[cInkB!60] (-0.3,-0.5) rectangle (5.3,0);
+    \fill[c5!30] (0,0) rectangle (5,4);
+    \begin{scope} \clip (0,0) rectangle (5,4);
+      \ifnum\t=1 \fill[c1!25] (1.25,-0.25) circle (4.5); \draw[c1, line width=1pt] (1.25,-0.25) circle (4.5);
+      \else \fill[c1!25] (1.25,-0.25) circle (4.5); \fill[c1!25] (3.75,-0.25) circle (4.5); \draw[c1, line width=1pt] (1.25,-0.25) circle (4.5); \draw[c1, line width=1pt] (3.75,-0.25) circle (4.5); \fi
+    \end{scope}
+    \draw[cInkB, line width=0.8pt] (0,0) rectangle (5,4);
+   \end{scope}}
+  \fill[cInk] (8.65,-0.25) circle (2.5pt); \fill[cInk] (1.25,-0.25) circle (2.5pt); \fill[cInk] (3.75,-0.25) circle (2.5pt);
+  \node[font=\small\bfseries, text=cInk] at (9.9,4.5) {یک دست‌افزار}; \node[font=\small\bfseries, text=cInk] at (2.5,4.5) {دو دست‌افزار};
+  \draw[flow, cInk] (8.65,-0.25) -- (10.9,3.647) node[midway, right] {$0.9\ \mathrm m$};
+  \node[text=cInk, anchor=west] at (12.6,3.7) {بیرون از بُرد};
+\end{tikzpicture}}
+\end{document}

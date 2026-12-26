@@ -1,0 +1,14 @@
+% Chapter 62: lesson f-bids: total of four bids against the weight of the price.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=70mm, xmin=0, xmax=1, ymin=78, ymax=101, xtick={0,0.2,0.4,0.6,0.8,1}, xticklabels={$0$,$0.2$,$0.4$,$0.6$,$0.8$,$1$}, xlabel={وزن قیمت}, ylabel={امتیاز کل}]
+    \addplot[s3] table[col sep=comma, x=w, y=P] {data/ch62-bids.csv}; \addplot[s1] table[col sep=comma, x=w, y=Q] {data/ch62-bids.csv};
+    \addplot[s5, restrict x to domain=0.28:1] table[col sep=comma, x=w, y=R] {data/ch62-bids.csv}; \addplot[s2] table[col sep=comma, x=w, y=S] {data/ch62-bids.csv};
+    \draw[sLimit] (axis cs:0.4,78) -- (axis cs:0.4,99); \node[note, text=cInk, anchor=south] at (axis cs:0.4,98.8) {وزن گروه};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(0.3813,86.40) (0.6548,89.59)};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.08,87.1) {پیشنهاد ت}; \node[note, text=cInk, anchor=north west] at (axis cs:0.09,82.6) {پیشنهاد ب};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.93,98.0) {پیشنهاد پ}; \node[note, text=cInk, anchor=south] at (axis cs:0.90,87.9) {پیشنهاد الف};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

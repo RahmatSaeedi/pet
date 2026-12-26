@@ -1,0 +1,65 @@
+ei ............................... 13
+eo ............................... 8.2
+rt ............................... 0.19194
+path_mm .......................... 0.25896
+t_layer .......................... 4.4968e-05
+foot ............................. 0.00045229
+P ................................ 96
+P_tot ............................ 260
+q_mean ........................... 2.1225e+05
+q_peak ........................... 4.245e+05
+q_tot_peak ....................... 1.1497e+06
+h ................................ 26567
+tm ............................... 419.58
+water Dh ......................... 0.0019048
+water Re ......................... 11895
+water Pr ......................... 5.423
+water Nu_DB ...................... 82.358
+water Nu_Gn ...................... 84.477
+water h_DB ....................... 26567
+water h_Gn ....................... 27250
+water rho ........................ 995.68
+water mu ......................... 0.00079722
+water k .......................... 0.61443
+water cp ......................... 4179.6
+whole beam (reference)
+   layer 0.08  contact 42.45  backing 5.73  water 43.28  T_s 116.5
+   water wall 68.3 C, onset flux 2.948e+06, ratio 2.564
+   melting ratio 4.310; onset at 51.3 uA, melting bound 86.2 uA
+layer heat only
+   layer 0.08  contact 42.45  backing 2.12  water 15.98  T_s 85.6
+   water wall 41.0 C, onset flux 2.948e+06, ratio 6.944
+   melting ratio 6.508; onset at 138.9 uA, melting bound 130.2 uA
+no contact resistance
+   layer 0.08  contact 0.00  backing 5.73  water 43.28  T_s 74.1
+   water wall 68.3 C, onset flux 2.948e+06, ratio 2.564
+   melting ratio 8.038; onset at 51.3 uA, melting bound 160.8 uA
+niobium backing
+   layer 0.08  contact 42.45  backing 42.82  water 43.28  T_s 153.6
+   water wall 68.3 C, onset flux 2.948e+06, ratio 2.564
+   melting ratio 3.068; onset at 51.3 uA, melting bound 61.4 uA
+not tilted
+   layer 2.73  contact 244.46  backing 33.02  water 249.22  T_s 554.4
+   water wall 274.2 C, onset flux 2.948e+06, ratio 0.445
+   melting ratio 0.745; onset at 8.9 uA, melting bound 14.9 uA
+two-dimensional 2d ............... 22.553
+two-dimensional 1d ............... 49.01
+two-dimensional ts ............... 90.086
+two-dimensional qw_max ........... 4.941e+05
+T_sat at 2.0 bar 120.21
+Ni: t 25.0 um, T_s 101.5 C, melting 1455 C
+Y: t 79.2 um, T_s 118.3 C, melting 1525 C
+v  1 m/s: Re 2379 Nu 6.9 h 2217 onset 2.21e+05
+v  2 m/s: Re 4758 Nu 35.0 h 11286 onset 1.19e+06
+v  3 m/s: Re 7137 Nu 52.6 h 16955 onset 1.83e+06
+v  5 m/s: Re 11895 Nu 82.4 h 26567 onset 2.95e+06
+v  8 m/s: Re 19031 Nu 120.0 h 38693 onset 4.42e+06
+v 10 m/s: Re 23789 Nu 143.4 h 46255 onset 5.37e+06
+rho c ............................ 3.448e+06
+tau s ............................ 0.2596
+Bi ............................... 0.1325
+diffusion s ...................... 0.03439
+mass g ........................... 23.3
+heating K/s ...................... 29
+time to zinc melting s ........... 13.6
+film rise plate mean K ........... 7.528

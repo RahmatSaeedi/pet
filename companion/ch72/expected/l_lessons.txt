@@ -1,0 +1,122 @@
+normal distribution: 0.253: 0.5999  0.524: 0.6999  0.674: 0.7498  0.75: 0.7734
+  0.842: 0.8001  1: 0.8413  1.282: 0.9001  1.5: 0.9332  1.645: 0.9500  2:
+  0.9772  2.5: 0.9938
+c-owner: items taken by nobody / exactly one / both, of 12
+  0.50 0.50: 0.2500 (3.00)  0.5000 (6.00)  0.2500 (3.00)
+  0.70 0.70: 0.0900 (1.08)  0.4200 (5.04)  0.4900 (5.88)
+  0.80 0.80: 0.0400 (0.48)  0.3200 (3.84)  0.6400 (7.68)
+  0.90 0.90: 0.0100 (0.12)  0.1800 (2.16)  0.8100 (9.72)
+  0.95 0.95: 0.0025 (0.03)  0.0950 (1.14)  0.9025 (10.83)
+  0.90 0.10: 0.0900 (1.08)  0.8200 (9.84)  0.0900 (1.08)
+  0.90 0.30: 0.0700 (0.84)  0.6600 (7.92)  0.2700 (3.24)
+  1.00 0.00: 0.0000 (0.00)  1.0000 (12.00)  0.0000 (0.00)
+c-vendor: chance of redoing, expected days
+  user 1: margin 0.10  z 1.00  p 0.1587  days 1.269
+  user 2: margin 0.15  z 1.50  p 0.0668  days 1.336
+  user 3: margin 0.25  z 2.50  p 0.0062  days 0.279
+  sum 2.885 days; chance that something is redone 0.1587 (nested events);
+  break-even 5.8
+  median case: no redoing with chance 0.841; worst (all three) 73 days with
+  chance 0.0062
+  duct moved to 115 but no bound from the maker: 2.150 days
+  bound kept only with chance q: 0.5 + (1-q) x rest; rest beyond 115: 1.616
+  without the promise
+d-assume: call by 3:15 = 7:45 - 270 min
+  الف: call 3:00, lead 270, arrives 7:30; rule yes; need yes; latest call 3:15
+  ب: call 4:00, lead 210, arrives 7:30; rule no; need yes; latest call 4:15
+  ج: call 3:10, lead 300, arrives 8:10; rule yes; need no; latest call 2:45
+  د: call 3:40, lead 270, arrives 8:10; rule no; need no; latest call 3:15
+d-site: all 9.165; shares of the squares 0.190 0.048 0.762
+  equipment halved: 8.485
+  building halved: 9.000
+  ground halved: 6.000
+  equipment zero: 8.246
+  equipment and building zero: 8.000
+  fully together: 14; ground halved 10; equipment halved 12
+  ground halved takes off 3.17 = 34.5 % (independent); 4 = 28.6 % (fully
+  together)
+c-scope: sd = 20/0.8416 = 23.76
+   0 requests: left  20  z +0.842  confidence 0.8000
+   1 requests: left  18  z +0.757  confidence 0.7756
+   2 requests: left  16  z +0.673  confidence 0.7496
+   3 requests: left  14  z +0.589  confidence 0.7221
+   4 requests: left  12  z +0.505  confidence 0.6932
+   5 requests: left  10  z +0.421  confidence 0.6631
+   6 requests: left   8  z +0.337  confidence 0.6318
+   8 requests: left   4  z +0.168  confidence 0.5668
+   9 requests: left   2  z +0.084  confidence 0.5335
+  10 requests: left   0  z +0.000  confidence 0.5000
+  12 requests: left  -4  z -0.168  confidence 0.4332
+  each request with its own contingency: 2 x 1.2 = 2.4 keeps the confidence
+  only if its sd grows alike; without new spread 2.0 is enough
+  days: [4, 5, 3] sum 12, float 10, late 2
+  Chapter 69: reserve at 0.8 4.10, at 0.5 1.70 million units; one half reached
+  with 59 % spent; at the end of its curve 0.30 with 0.35 left
+f-capacity: made 180, slots 180, scanned 162
+  25 doses on good days: made 225, slots 180, scanned 162
+  20 slots: made 180, slots 200, scanned 180
+  no bad day, 18 doses: made 180, slots 180, scanned 180
+  half a bad day: 20x9+10: made 190, slots 180, scanned 172
+  25 doses and 20 slots: made 225, slots 200, scanned 180
+e-commission: demand [4, 7, 10, 10, 3, 3] sum 37; people 6 x 6 = 36; left over
+  [0, 1, 5, 9, 6, 3, 0]; weeks 7
+  bound 6.17 6.50 6.33 5.67 5.00 5.50; last week uses 3 person-weeks
+  6 people: weeks 7, left over [0, 1, 5, 9, 6, 3, 0]
+  7 people: weeks 6, left over [0, 0, 3, 6, 2, 0]
+  8 people: weeks 6, left over [0, 0, 2, 4, 0, 0]
+  10 people: weeks 6, left over [0, 0, 0, 0, 0, 0]
+  each plan alone with 6: {'tests': [0, 0, 0, 0, 0, 0], 'training': [0, 0, 0,
+  0, 0, 0], 'open_items': [0, 0, 0, 0, 0, 0]}
+f-supply: 1000 MBq, four patients
+  leaving the campus   190 min  at first injection   301.3 MBq = 1.21 shares;
+  full 1; left 42.4
+  arriving              30 min  at first injection   827.4 MBq = 3.31 shares;
+  full 2; left 188.5
+  first injection        0 min  at first injection  1000.0 MBq = 4.00 shares;
+  full 3; left 46.8
+  each injection         0 min  at first injection  1358.6 MBq = 5.43 shares;
+  full 4; left 0.0
+  4th sentence: 1358.6 at the first injection, 1642.0 on arrival, 4509.7 at
+  departure; every 40 min S4 = 6.078
+  half-life 3 days, leaving the campus: full 3, left for the next 213.2 MBq =
+  14.7 % short
+  half-life 3 days, arriving: full 3, left for the next 238.1 MBq = 4.8 %
+  short
+  half-life 3 days, first injection: full 3, left for the next 242.8 MBq = 2.9
+  % short
+e-turnover:
+  1 copies: condition kept 0.8000; of 30 lost 6.0
+  2 copies: condition kept 0.6400; of 30 lost 10.8
+  3 copies: condition kept 0.5120; of 30 lost 14.6
+  4 copies: condition kept 0.4096; of 30 lost 17.7
+  5 copies: condition kept 0.3277; of 30 lost 20.2
+  6 copies: condition kept 0.2621; of 30 lost 22.1
+  sample of 5: seen at least once 1 - (1-0.590)^5 = 0.9885; from 30 with 18
+  lost, without replacement 0.9944
+  all numbers lose the condition together: mean kept 12.3, a gap is seen with
+  0.59 whatever the sample
+  Chapter 64 chain 0.996^8 = 0.9684; ten times in the life of the campus
+  0.7257
+g-detect: prior 0.1; same reading: posterior 0.1000
+  1 readers who each ask with chance 0.6: 0.04255   (faulty sheets signed by
+  all, of 1000: 40.00)
+  2 readers who each ask with chance 0.6: 0.01747   (faulty sheets signed by
+  all, of 1000: 16.00)
+  3 readers who each ask with chance 0.6: 0.00706   (faulty sheets signed by
+  all, of 1000: 6.40)
+  4 readers who each ask with chance 0.6: 0.00284   (faulty sheets signed by
+  all, of 1000: 2.56)
+  one reader with a second question: 0.0426; four with the same reading: 0.1
+d-band: median 1.0198; sigma 0.8: 0.1894 (z 1.2816) 0.9: 0.1476 (z 1.6449)
+  ratio 0.7791
+  read as 0.8: chance above +30 % 0.100; level 0.95 at 1.393; level 0.8 at
+  1.196
+  read as 0.9: chance above +30 % 0.050; level 0.95 at 1.300; level 0.8 at
+  1.155
+g-wit:
+  n    1: rho 0: 1.000  rho 0.2: 1.000  rho 0.5: 1.000  rho 1: 1.000
+  n    2: rho 0: 2.000  rho 0.2: 1.667  rho 0.5: 1.333  rho 1: 1.000
+  n    4: rho 0: 4.000  rho 0.2: 2.500  rho 0.5: 1.600  rho 1: 1.000
+  n    8: rho 0: 8.000  rho 0.2: 3.333  rho 0.5: 1.778  rho 1: 1.000
+  n   20: rho 0: 20.000  rho 0.2: 4.167  rho 0.5: 1.905  rho 1: 1.000
+  n 1000: rho 0: 1000.000  rho 0.2: 4.980  rho 0.5: 1.998  rho 1: 1.000

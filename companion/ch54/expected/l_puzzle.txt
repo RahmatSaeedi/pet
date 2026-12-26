@@ -1,0 +1,65 @@
+smoke in the corridor: first second, and m3 in 600 s (none = not within 600 s)
+case                          tight s  tight m3  fan s  fan m3
+----------------------------  -------  --------  -----  ------
+base                               71     20.47   none    0.00
+no heat in the gas               none      0.00   none    0.00
+expansion only                     71     17.81   none    0.00
+buoyancy only                     112      4.33   none    0.00
+corridor at 0                      71     23.59   none    0.00
+corridor at 0, buoyancy only       74      8.41   none    0.00
+gap to 2 cm                      none      0.00   none    0.00
+gap to 1 m                        196     10.48   none    0.00
+gap at the top only                71     29.30   none    0.00
+gap to the ceiling                 22     26.97    500    0.06
+walls 10                           69      8.10   none    0.00
+walls 20                           70      3.31   none    0.00
+walls 40                           72      0.80   none    0.00
+door gap halved                    71     15.19   none    0.00
+no other gap                       70     31.30   none    0.00
+other gap x4                      102      3.95   none    0.00
+fan equals expansion               71     20.47    120    3.78
+share 0.1                          77      5.49   none    0.00
+share 0.4                          70     28.18    478    0.08
+share 1                            66     79.93     72   31.93
+fan halved                         71     20.47    122    3.71
+fire 50 kW                         82      8.87   none    0.00
+fire 200 kW                        68     46.52    100    6.75
+height 4 m                         94     18.20   none    0.00
+medium growth                      90     19.36   none    0.00
+smallest fire that reaches the corridor .. 126 kW
+the same without buoyancy (sum) .. 232 kW
+
+room with the fan, longer fire (constant share)
+100 kW: more than 0.1 L/s after .. 37.1 min
+   more than 1 L/s after ......... not in 75 min
+110 kW: more than 0.1 L/s after .. 18.4 min
+   more than 1 L/s after ......... 25.1 min
+120 kW: more than 0.1 L/s after .. 12.3 min
+   more than 1 L/s after ......... 15.4 min
+
+fire out at 300 s, cold walls, h = 20 W/m2K
+room T: lowest pressure, against outside .. -7.5 Pa
+   against the corridor, at second .. -10.4 Pa, 300 s
+   air drawn from the corridor then .. 0.147 m3/s
+room F: lowest pressure, against outside .. -29.6 Pa
+   against the corridor, at second .. -32.5 Pa, 300 s
+   air drawn from the corridor then .. 0.264 m3/s
+door open 20 s, room T: smoke .... 24.4 m3
+door open 20 s, room F: smoke .... 2.6 m3
+door open 60 s, room T: smoke .... 34.8 m3
+door open 60 s, room F: smoke .... 10.2 m3
+net fan: first, m3 ............... none in 600 s, 0.00
+   room and corridor at the start .. -5.42, 2.90 Pa
+net fan curve: first, m3 ......... none in 600 s, 0.00
+   room and corridor at the start .. -5.42, 2.90 Pa
+net tight, supply on: first, m3 .. 78 s, 7.19
+   room and corridor at the start .. 11.02, 12.77 Pa
+net tight, supply off: first, m3 .. 72 s, 20.91
+   room and corridor at the start .. 0.00, 0.00 Pa
+
+all inputs moved at random
+width  runs  tight first  more smoke  fan none  t5 %  t95 %
+-----  ----  -----------  ----------  --------  ----  -----
+10 %    200          200         200       199    60     84
+25 %    200          200         200       159    44    106
+50 %    200          200         200       137    24    160

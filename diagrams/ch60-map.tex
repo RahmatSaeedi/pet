@@ -1,0 +1,31 @@
+% Chapter 60: map: lessons in groups, supplementary lessons dashed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=30mm, text width=28.5mm, minimum height=9mm, align=center, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=30mm, text width=28mm] (h0) at (11.4,0) {اتاق و صف};
+  \node[lesson, draw=c1] (l00) at (11.4,-1.45) {زمان‌های یک بیمار}; \draw[cInkB, line width=0.5pt] (h0) -- (l00);
+  \node[lesson, draw=c1] (l01) at (11.4,-2.57) {قانون لیتل}; \draw[cInkB, line width=0.5pt] (l00) -- (l01);
+  \node[lesson, draw=c1] (l02) at (11.4,-3.69) {محاسبه دستی یک روز}; \draw[cInkB, line width=0.5pt] (l01) -- (l02);
+  \node[lesson, draw=c1] (l03) at (11.4,-4.81) {چهل هزار روز}; \draw[cInkB, line width=0.5pt] (l02) -- (l03);
+  \node[lesson, draw=c1] (l04) at (11.4,-5.93) {پراکندگی از کجا؟}; \draw[cInkB, line width=0.5pt] (l03) -- (l04);
+  \node[lesson, draw=c1] (l05) at (11.4,-7.05) {بی‌برنامه}; \draw[cInkB, line width=0.5pt] (l04) -- (l05);
+  \node[blkC, minimum width=30mm, text width=28mm] (h1) at (7.6,0) {رفت‌وآمد و دارو};
+  \node[lesson, draw=c3] (l10) at (7.6,-1.45) {راه‌ها}; \draw[cInkB, line width=0.5pt] (h1) -- (l10);
+  \node[lesson, draw=c3] (l11) at (7.6,-2.57) {فعالیت در ساختمان}; \draw[cInkB, line width=0.5pt] (l10) -- (l11);
+  \node[extra, draw=c3] (l12) at (7.6,-3.69) {مساحت بخش}; \draw[cInkB, line width=0.5pt] (l11) -- (l12);
+  \node[extra, draw=c3] (l13) at (7.6,-4.81) {بار هر اتاق}; \draw[cInkB, line width=0.5pt] (l12) -- (l13);
+  \draw[flow, draw=cInkB] (h0) -- (h1);
+  \node[blkB, minimum width=30mm, text width=28mm] (h2) at (3.8,0) {کار و دز کارکنان};
+  \node[lesson, draw=c2] (l20) at (3.8,-1.45) {تقسیم دز}; \draw[cInkB, line width=0.5pt] (h2) -- (l20);
+  \node[lesson, draw=c2] (l21) at (3.8,-2.57) {چند نفر؟}; \draw[cInkB, line width=0.5pt] (l20) -- (l21);
+  \draw[flow, draw=cInkB] (h1) -- (h2);
+  \node[blkD, minimum width=30mm, text width=28mm] (h3) at (0.0,0) {خرابی و اسکنر سوم};
+  \node[lesson, draw=c4] (l30) at (0.0,-1.45) {خرابی یک اسکنر}; \draw[cInkB, line width=0.5pt] (h3) -- (l30);
+  \node[lesson, draw=c4] (l31) at (0.0,-2.57) {اسکنر سوم}; \draw[cInkB, line width=0.5pt] (l30) -- (l31);
+  \node[extra, draw=c4] (l32) at (0.0,-3.69) {گرمای اتاق اسکن}; \draw[cInkB, line width=0.5pt] (l31) -- (l32);
+  \node[extra, draw=c4] (l33) at (0.0,-4.81) {پنجره نگهداری}; \draw[cInkB, line width=0.5pt] (l32) -- (l33);
+  \draw[flow, draw=cInkB] (h2) -- (h3);
+  \node[note] at (3.8,-6.9) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

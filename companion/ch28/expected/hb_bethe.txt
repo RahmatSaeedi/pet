@@ -1,0 +1,50 @@
+Classical impulse picture, 18 MeV proton (hand-check numbers)
+beta^2 ........................... 0.03729
+beta ............................. 0.19311
+gamma ............................ 1.01918
+C = 2 (e^2)^2/(m c^2 beta^2) ..... 217.6 MeV fm2
+energy transfer at b = 1 angstrom .. 0.02176 eV
+energy transfer at b = 0.1 angstrom .. 2.176 eV
+T_max ............................ 39.54 keV
+b_min kinematic: sqrt(C/Tmax) .... 74.2 fm
+b_min quantum: hbar/(m v) ........ 1999.7 fm
+b_max = gamma v hbar / I ......... 4.979e+05 fm
+b_max in angstrom ................ 4.979
+W_min = C/b_max^2 ................ 8.78e-04 eV
+
+prefactor K Z/A / beta^2 ......... 4.571 MeVcm2/g
+ln(bmax/bmin), kinematic ......... 8.812
+ln(bmax/bmin), quantum ........... 5.517
+ln term of Bethe ................. 6.229
+S with kinematic b_min ........... 40.28 MeVcm2/g
+S with quantum b_min ............. 25.22 MeVcm2/g
+S Bethe (ln - beta^2) ............ 28.30 MeVcm2/g
+S PSTAR .......................... 28.40 MeVcm2/g
+kinematic vs PSTAR, base PSTAR ... +41.8 %
+quantum vs PSTAR, base PSTAR ..... -11.2 %
+ln(beta/(2 alpha)) ............... 2.583
+alpha/beta (Bohr kappa) .......... 0.0378
+minimum number of collisions ..... 455
+beta^2 term ...................... 0.0373
+
+Water against copper at 18 MeV
+Z/A water ........................ 0.5551
+Z/A copper ....................... 0.4564
+Z/A ratio water/copper ........... 1.2163
+ln term copper (I 322 eV) ........ 4.811
+ln term ratio water/copper ....... 1.2970
+S ratio from formula ............. 1.5776
+S ratio PSTAR 28.40/17.53 ........ 1.6201
+linear S water 18 MeV ............ 28.4 MeV/cm
+linear S copper 18 MeV ........... 157.1 MeV/cm
+
+Ratio trick for nickel at 12 MeV (neighbours Fe and Cu)
+iron PSTAR/Bethe at 12 MeV ....... 0.9741
+copper PSTAR/Bethe at 12 MeV ..... 0.9700
+nickel ratio, 2/3 of the way ..... 0.9714
+nickel: Bethe x ratio ............ 25.02 MeVcm2/g
+
+Water against oxygen per electron (lesson g-yield)
+2 m c2 beta2 gamma2 at 10 MeV .... 21901 eV
+ln ratio, I 75 eV against 95 eV .. 1.0435
+10/8 x that ratio ................ 1.304

@@ -1,0 +1,22 @@
+k_inf (EIR two-group, LEU fresh) .. 1.63644
+migration area M2 ................ 49.68 cm2
+material buckling (k_inf-1)/M2 ... 1.28114e-02 1/cm2
+critical bare cube side .......... 48.1 cm
+
+Bare box 38.5 x 40.5 x 60.0 cm (25 elements)
+(pi/a)^2 ......................... 6.65853e-03 1/cm2
+(pi/b)^2 ......................... 6.01713e-03 1/cm2
+(pi/H)^2 ......................... 2.74156e-03 1/cm2
+geometric buckling B2 ............ 1.54172e-02 1/cm2
+k = k_inf/(1 + M2 B2) ............ 0.9267
+k two-group bare ................. 0.9168
+fast extrapolation distance 0.7104*3*D1 .. 3.09 cm
+B2 with that distance on every face .. 1.17306e-02 1/cm2
+k = k_inf/(1 + M2 B2), extrapolated .. 1.0339
+k two-group bare, extrapolated ... 1.0273
+
+ANL buckling of the reflected core .. 7.8367e-03 1/cm2
+k = k_inf/(1 + M2 B2), ANL B2 .... 1.1779
+height with axial savings ........ 76.0 cm
+radial part of the ANL buckling .. 6.1280e-03 1/cm2
+side of the equivalent bare square .. 56.8 cm

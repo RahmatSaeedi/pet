@@ -1,0 +1,48 @@
+% Chapter 68: map; supplementary lessons in dashed boxes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=24mm, text width=22mm, minimum height=9mm, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=24mm, text width=22mm, font=\footnotesize] (A) at (11.6,0) {چه می‌ماند؟};
+  \node[lesson, draw=c1] (A0) at (11.6,-1.6) {فعالیت و جرم\\روز پایان};
+  \draw[flow, draw=cInkB] (A) -- (A0);
+  \node[lesson, draw=c1] (A1) at (11.6,-2.8) {کبالت};
+  \draw[cInkB, line width=0.5pt] (A0) -- (A1);
+  \node[lesson, draw=c1] (A2) at (11.6,-4.0) {نیمه‌عمر نوکلئیدها};
+  \draw[cInkB, line width=0.5pt] (A1) -- (A2);
+  \node[lesson, draw=c1] (A3) at (11.6,-5.2) {عمق برداشتن بتن};
+  \draw[cInkB, line width=0.5pt] (A2) -- (A3);
+  \node[extra, draw=c1] (A4) at (11.6,-6.4) {آلومینیم، گرافیت\\و بریلیم};
+  \draw[cInkB, line width=0.5pt] (A3) -- (A4);
+  \node[blkB, minimum width=24mm, text width=22mm, font=\footnotesize] (B) at (8.7,0) {انتظار و\\پسماند};
+  \node[lesson, draw=c2] (B0) at (8.7,-1.6) {اثر انتظار};
+  \draw[flow, draw=cInkB] (B) -- (B0);
+  \node[lesson, draw=c2] (B1) at (8.7,-2.8) {حجم ظرف};
+  \draw[cInkB, line width=0.5pt] (B0) -- (B1);
+  \node[extra, draw=c2] (B2) at (8.7,-4.0) {رده دست‌کاری\\و رده دفع};
+  \draw[cInkB, line width=0.5pt] (B1) -- (B2);
+  \node[extra, draw=c2] (B3) at (8.7,-5.2) {سوخت و گرما};
+  \draw[cInkB, line width=0.5pt] (B2) -- (B3);
+  \node[lesson, draw=c2] (B4) at (8.7,-6.4) {آب روی قطعه};
+  \draw[cInkB, line width=0.5pt] (B3) -- (B4);
+  \node[blkC, minimum width=24mm, text width=22mm, font=\footnotesize] (C) at (5.8,0) {پول};
+  \node[lesson, draw=c3] (C0) at (5.8,-1.6) {بهره و واپاشی};
+  \draw[flow, draw=cInkB] (C) -- (C0);
+  \node[lesson, draw=c3] (C1) at (5.8,-2.8) {صندوق};
+  \draw[cInkB, line width=0.5pt] (C0) -- (C1);
+  \node[extra, draw=c3] (C2) at (5.8,-4.0) {بازبینی صندوق};
+  \draw[cInkB, line width=0.5pt] (C1) -- (C2);
+  \node[blkD, minimum width=24mm, text width=22mm, font=\footnotesize] (D) at (2.9,0) {تصمیم\\امروز};
+  \node[lesson, draw=c4] (D0) at (2.9,-1.6) {ماده و فاصله};
+  \draw[flow, draw=cInkB] (D) -- (D0);
+  \node[lesson, draw=c4] (D1) at (2.9,-2.8) {سابقه};
+  \draw[cInkB, line width=0.5pt] (D0) -- (D1);
+  \node[extra, draw=c4] (D2) at (2.9,-4.0) {استقلال نسخه‌ها};
+  \draw[cInkB, line width=0.5pt] (D1) -- (D2);
+  \node[blkWarn, minimum width=24mm, text width=22mm, font=\footnotesize] (E) at (0.0,0) {روز آخر};
+  \node[lesson, draw=c5] (E0) at (0.0,-1.6) {اندازه‌گیری\\پایانی};
+  \draw[flow, draw=cInkB] (E) -- (E0);
+  \foreach \u/\v in {A/B,B/C,C/D,D/E} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (2.9,-6.4) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

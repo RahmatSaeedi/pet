@@ -1,0 +1,10 @@
+% Chapter 40: the way of one number through the report.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \n/\x/\y/\s/\t in {a/11/0/blkWarn/فصل ۶\\جریان خنک‌کننده,b/11/2.2/blkA/فصل ۵\\توزیع توان,c/11/-2.2/blkA/فصل ۸\\زمان افتادن میله‌ها,d/6.4/0/blkB/فصل ۱۶\\دمای سوخت,e/1.8/1.3/blkD/فصل ۱۷\\مرز کار,f/1.8/-1.3/blkC/فصل ۱۵\\آزمون پمپ}
+    \node[\s, minimum width=32mm] (\n) at (\x,\y) {\t};
+  \draw[flow] (a)--(d); \draw[flow] (b)--(d); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flowinfo] (f) -- (d);
+  \node[note] at (5.6,-2.4) {خط‌چین: وارسی روی خود تأسیسات};
+\end{tikzpicture}}
+\end{document}

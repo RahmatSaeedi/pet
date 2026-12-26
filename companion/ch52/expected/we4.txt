@@ -1,0 +1,15 @@
+transformer 630 kVA, u_k 4 %: u_r .. 0.01032
+fault level at the transformer terminals .. 21.40 kA
+cable impedance at 20 C (pu on 1 MVA) .. 0.1237
+max fault current at the panel (c 1.10) .. 9.14 kA
+min fault current at the panel (c 0.95) .. 6.92 kA
+ratio max / min .................. 1.320
+withstand constant k ............. 143.0
+area needed for I_max for 0.4 s .. 40.4 mm2
+area of the cable ................ 95 mm2
+energy-let-through I2 t allowed by the cable .. 184.7 MA2 s
+I2 t of the fault ................ 33.4 MA2 s
+transformer R, X ................. 2.62, 9.81 mohm
+sum R, X hot; abs ................ 25.8, 18.5; 31.7 mohm
+fault between two lines, minimum .. 5.99 kA
+line to protective conductor of the same size, minimum .. 3.95 kA

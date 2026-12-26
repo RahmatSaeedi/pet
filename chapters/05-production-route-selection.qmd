@@ -1,0 +1,58 @@
+# انتخاب مسیر تولید: رآکتور، سیکلوترون، ژنراتور یا تأمین خارجی {#sec-ch05}
+
+<!--
+  Chapter 5 (v5 rewrite). Plan and status: outline/plans/ch05-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch05/.
+  Order of the groups: distance (c), matter (b), reliability (d), money (f),
+  decision (e), routes (g). Carries design studio DS-I (_05-zz-ds1.qmd).
+-->
+
+{{< include /chapters/05/_05-a-goals.qmd >}}
+
+## نظریه {#sec-ch05-theory}
+
+{{< include /chapters/05/_05-c-radius.qmd >}}
+
+{{< include /chapters/05/_05-b-material.qmd >}}
+
+{{< include /chapters/05/_05-b2-receptor.qmd >}}
+
+{{< include /chapters/05/_05-d-reliability.qmd >}}
+
+{{< include /chapters/05/_05-d2-shared.qmd >}}
+
+{{< include /chapters/05/_05-f-cost.qmd >}}
+
+{{< include /chapters/05/_05-f2-future.qmd >}}
+
+{{< include /chapters/05/_05-e-mcda.qmd >}}
+
+{{< include /chapters/05/_05-e2-robust.qmd >}}
+
+{{< include /chapters/05/_05-g-routes.qmd >}}
+
+{{< include /chapters/05/_05-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch05-examples}
+
+{{< include /chapters/05/_05-m-examples.qmd >}}
+
+{{< include /chapters/05/_05-n-examples-extra.qmd >}}
+
+{{< include /chapters/05/_05-u-homayoun.qmd >}}
+
+{{< include /chapters/05/_05-w-pitfalls.qmd >}}
+
+{{< include /chapters/05/_05-w2-summary.qmd >}}
+
+{{< include /chapters/05/_05-x-exercises.qmd >}}
+
+{{< include /chapters/05/_05-v1-data.qmd >}}
+
+{{< include /chapters/05/_05-v-tools.qmd >}}
+
+{{< include /chapters/05/_05-y-references.qmd >}}
+
+{{< include /chapters/05/_05-z-scope.qmd >}}
+
+{{< include /chapters/05/_05-zz-ds1.qmd >}}

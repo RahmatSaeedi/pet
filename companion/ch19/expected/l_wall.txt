@@ -1,0 +1,11 @@
+mean plate flux (plate share) .... 22.926 W/cm2
+its midplane peak q0 = F_z x mean .. 30.059 W/cm2
+R_tot = 1/h + c/k_c + a/(2k_m) ... 63.446 1e-6 m2K/W
+wall: s of the maximum ........... +6.78 cm
+wall: maximum .................... 61.202 C
+wall: at the midplane ............ 60.484 C
+meat centre: s of the maximum .... +6.31 cm
+meat centre: maximum ............. 62.552 C
+meat centre: at the midplane ..... 61.885 C
+outlet water ..................... 47.626 C
+tan argument dT h /(2 q0 sin) .... 0.2880

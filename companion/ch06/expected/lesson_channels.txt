@@ -1,0 +1,21 @@
+Partial cross sections at 0.0253 eV (b): elastic (free atom),
+capture, fission, other absorption = sigma_a(Sears) - capture - fission
+
+nuclide  elastic  capture    fission  other abs  total  P(abs)
+-------  -------  -------  ---------  ---------  -----  ------
+H-1         20.5   0.3326          0          0  20.83  0.0160
+B-10        2.23    0.305          0       3835   3837  0.9994
+O-16        3.76  0.00019          0          0   3.76  0.0001
+Al-27       1.41    0.231          0          0  1.641  0.1408
+Au-197       7.9    98.65          0          0  106.6  0.9259
+U-235      14.11     99.4      586.7          0  700.2  0.9798
+U-238       9.08    2.684  1.852e-05          0  11.76  0.2282
+P(abs) = sigma_a / sigma_t, the chance that a collision absorbs;
+U-235: sigma_a = capture + fission of ENDF/B-VIII.0 (Sears: 680.9 b)
+
+Inelastic threshold to a level at 1 MeV (illustrative): E1 (A+1)/A
+nuclide        A  threshold MeV
+-------  -------  -------------
+O-16      15.858         1.0631
+Al-27     26.750         1.0374
+U-238    236.006         1.0042

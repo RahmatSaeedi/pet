@@ -1,0 +1,84 @@
+Lesson g-cost: relative cost of immediate and deferred dismantling
+labour rate per hour (relative) .. 1.0
+fixed fraction on top of work .... 0.25
+surveillance per year (of immediate work) .. 0.0040
+immediate work, relative units ... 55005
+  labour share of work ........... 0.829
+  disposal share of work ......... 0.171
+
+T a  labour  disposal   work  work/imm   surv  total/imm
+---  ------  --------  -----  --------  -----  ---------
+0     36477      7527  55005    1.0000  0.000     1.0000
+5     35397      7331  53411    0.9710  0.020     0.9910
+10    34399      7151  51938    0.9442  0.040     0.9842
+30    30895      6516  46764    0.8502  0.120     0.9702
+50    27700      5937  42047    0.7644  0.200     0.9644
+100    5737      1869   9507    0.1728  0.400     0.5728
+
+T a     r=0  r=0.05  r=0.07  r=0.08
+---  ------  ------  ------  ------
+0    1.0000  1.0000  1.0000  1.0000
+5    0.9910  0.7781  0.7087  0.6768
+10   0.9842  0.6106  0.5081  0.4642
+30   0.9702  0.2582  0.1613  0.1295
+50   0.9644  0.1397  0.0812  0.0652
+100  0.5728  0.0807  0.0573  0.0501
+
+cheapest deferral on the grid at r=0 .. 100 a
+cheapest deferral on the grid at r=0.05 .. 100 a
+cheapest deferral on the grid at r=0.07 .. 100 a
+cheapest deferral on the grid at r=0.08 .. 100 a
+
+concrete length   L cm  work imm  vs base  work30/work0
+---------------  -----  --------  -------  ------------
+base             11.00     55005    1.000         0.850
+ch24_lo           5.21     29399    0.534         0.867
+ch24_hi           6.51     35162    0.639         0.861
+ch59             15.00     72700    1.322         0.845
+
+work steps above 2 percent of immediate work (0.5 a scan to 150 a)
+at a  work before  work after    stream
+----  -----------  ----------  --------
+61.0        39618       38400   reflbox
+79.0        34373       13502  concrete
+88.0        12258       10576      grid
+minimum of total/imm on the scan .. 0.5443
+  reached at ..................... 88.0 a
+slope dW/dT between 20 and 30 a .. -0.00452 1/a
+slope between 30 and 50 a ........ -0.00429 1/a
+surveillance slope s ............. 0.00400 1/a
+
+MAIN FORM (no classes): hours and disposal grow with a power of S
+cost at the end, relative units .. 140291
+  hours share, disposal share .... 0.855, 0.145
+  share of the concrete .......... 0.955
+  share of the concrete, classes .. 0.885
+T a  smooth  + care  r=0.05  classes
+---  ------  ------  ------  -------
+0    1.0000  1.0000  1.0000   1.0000
+5    0.8498  0.8698  0.6832   0.9710
+10   0.7321  0.7721  0.4804   0.9442
+20   0.5599  0.6399  0.2609   0.8953
+30   0.4393  0.5593  0.1631   0.8502
+40   0.3500  0.5100  0.1184   0.8069
+50   0.2819  0.4819  0.0976   0.7644
+60   0.2292  0.4692  0.0880   0.7224
+70   0.1836  0.4636  0.0834   0.6604
+80   0.1487  0.4687  0.0814   0.2443
+100  0.0905  0.4905  0.0801   0.1728
+smooth, r = 0: smallest sum ...... 0.4636
+  reached at ..................... 70.0 a
+T a     stream         S   S gamma      t     m3  hours   disp     %
+---  ---------  --------  --------  -----  -----  -----  -----  ----
+0         grid  1.60e+09  1.58e+09   1.20   0.50   1800    199   1.8
+0        tubes  1.10e+09  1.09e+09   0.50   0.21    750     83   0.7
+0      reflbox  2.99e+07  2.99e+07   0.60   0.74    900    296   1.1
+0     graphite  5.47e+04  0.00e+00   1.36   1.78     54    711   0.7
+0    beryllium  5.52e+08  0.00e+00   0.37   0.67     15    267   0.3
+0     concrete  4.77e+03  4.77e+03  82.39  59.71  92393  14764  95.5
+30        grid  2.51e+07  2.01e+07   1.20   0.50   1800    199   1.8
+30       tubes  2.06e+07  1.58e+07   0.50   0.21    750     83   0.7
+30     reflbox  5.78e+05  5.78e+05   0.60   0.74    900    296   1.1
+30    graphite  5.45e+04  0.00e+00   1.36   1.78     54    711   0.7
+30   beryllium  1.02e+08  0.00e+00   0.37   0.67     15    267   0.3
+30    concrete  9.14e+02  9.14e+02  68.44  49.59  40044   4184  39.4

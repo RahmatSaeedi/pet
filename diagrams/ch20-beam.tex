@@ -1,0 +1,16 @@
+% Chapter 20: deflection of a wide plate under uniform pressure: clamped edges and simply supported edges, over the clamped maximum. Data: ch20-beam.csv (clamped, lessons_g.py); simple edges from the formula of the caption.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=1, ymin=0, ymax=5.6,
+      xlabel={نسبت فاصله از یک لبه به عرض صفحه $x/w$}, ylabel={نسبت خیز به خیز بیشینه صفحه گیردار},
+      xtick={0,0.25,0.5,0.75,1}]
+    \addplot[s1] table[x=x, y=w, col sep=comma] {data/ch20-beam.csv};
+    \addplot[s2, domain=0:1, samples=60] {16*x*(1-x)*(1+x-x^2)};
+    \draw[sLimit] (axis cs:0,0.5333) -- (axis cs:1,0.5333);
+    \node[note, text=cInk, anchor=south] at (axis cs:0.5,1.05) {دو لبه گیردار};
+    \node[note, text=cInk, anchor=north] at (axis cs:0.5,4.55) {دو لبه ساده: پنج برابر};
+    \node[note] at (axis cs:0.5,0.27) {میانگین گیردار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

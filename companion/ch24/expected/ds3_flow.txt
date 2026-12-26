@@ -1,0 +1,142 @@
+DS-III tasks 1-3: heat source, flow, temperatures, margins
+
+(a) Heat source (Ch 19 hand-over)
+deposit share in the plates ...... 0.955
+mean plate flux, plate share ..... 22.926 W/cm2
+mean plate flux, all power ....... 24.006 W/cm2
+heated area ...................... 41.6556 m2
+check: flux x area ............... 9.5500 MW
+spec product 1.4 x 1.5 x 1.2 ..... 2.52
+spec hot-spot flux ............... 57.77 W/cm2
+
+(b) Flow basis and the energy balance (10 MW, 38 C inlet)
+water at 38 C: rho ............... 992.974 kg/m3
+water at 38 C: cp ................ 4179.2 J/(kg K)
+loop flow 1000 m3/h .............. 275.83 kg/s
+flow through the elements (Ch 20) .. 269.52 kg/s
+551 x Ch 19 channel flow ......... 248.58 kg/s
+Ch 19 channel flow / element flow .. 0.9223
+Ch 19 flow below element flow, base elements .. -7.77 %
+Ch 20 bypass fraction ............ 2.29 %
+element water not in 551 inner channels .. 20.9 kg/s
+  of it in the 4 control elements .. 17.6 kg/s
+  of it in the 21 standard elements .. 3.4 kg/s
+  share of the control elements .. 84 %
+rise of the stream that takes all 10 MW      K
+---------------------------------------  -----
+loop flow 1000 m3/h (Ch 22 nominal)      8.675
+flow through the elements (Ch 20)        8.878
+551 mean channels of Ch 19               9.626
+Ch 19 rise above element rise, base element rise .. +8.43 %
+Ch 19 rise above loop rise, base loop rise .. +10.97 %
+Ch 19 label: flow in the channels (Ch 20) .. 248.58 kg/s
+  what Ch 20's element flow is ... 269.52 kg/s
+Ch 20 hot/nominal channel flow Q_h/Q_n (WE 20-4) .. 0.9274
+Ch 20 coolant-rise factor 1/(Q_h/Q_n) .. 1.0782
+  that factor x element rise ..... 9.573 K
+hot channel (1.4 x 1.2 of the mean) on flow basis  rise K  outlet C
+-------------------------------------------------  ------  --------
+inner channel 0.4511 kg/s (Ch 21, as built)         16.17     54.17
+element mean (a flow-basis mix)                     14.91     52.91
+Ch 20 narrowed hot channel (Q_h/Q_n)                17.43     55.43
+core pressure drop (Ch 20) ....... 25.63 kPa
+friction, inner channel (Ch 20) .. 17.73 kPa
+friction, 551-channel bundle (Ch 22) .. 21.30 kPa
+bundle friction above Ch 20, base Ch 20 (velocity basis) .. +20.1 %
+form loss, Ch 20 (core minus friction) .. 7.90 kPa
+form loss, Ch 22 (core minus friction) .. 4.33 kPa
+Ch 22 form below Ch 20, base Ch 20 .. -45.2 %
+
+(c) One channel velocity read through three bases
+velocity                                          m/s
+----------------------------------------------  -----
+inner channel, network solution (Ch 20, owner)  3.064
+control element fuel channel (Ch 20)            2.886
+shared outer channel (Ch 20)                    3.481
+1000 m3/h / (551 channels) (Ch 20 estimate)     3.400
+bundle velocity printed by Ch 22                3.405
+elements' share of the nominal loop flow .. 0.9771
+equal share x that share (element mean) .. 3.322 m/s
+inner channel / element mean ..... 0.9224
+check: equal share x share x ratio .. 3.064 m/s
+equal share above inner, base inner .. +10.95 %
+inner below equal share, base equal share .. -9.87 %
+Ch 22 above Ch 20 estimate, base Ch 20 estimate .. +0.16 %
+h mean, Ch 20 velocity (Ch 19, 21) .. 17011 W/(m2 K)
+h mean, equal share velocity (Ch 21) .. 18485 W/(m2 K)
+h equal share above h Ch 20, base h Ch 20 .. +8.67 %
+exponent d ln h / d ln v ......... 0.800
+
+(d) Plate temperatures, spec factors (Ch 19 hand-over, Ch 21)
+plate                F_RL    F_z     q0  T_out  T_wall  T_meat
+------------------  -----  -----  -----  -----  ------  ------
+mean plate          1.000  1.311  30.06  47.63   61.20   62.55
+spec hot plate      1.400  1.500  48.15  51.48   73.84   76.03
+ANL limiting plate  1.581  1.311  47.52  53.22   74.68   76.82
+units: q0 W/cm2, temperatures C (maxima along the plate)
+Ch 21 hot channel rise / Ch 19 mean rise .. 1.6795
+Ch 21 hot channel outlet ......... 54.17 C
+Ch 21 wall maximum, spec factors .. 79.50 C
+Ch 21 wall maximum, mixed method .. 89.04 C
+Ch 19 spec hot plate wall maximum .. 73.84 C
+Ch 21 local point z from the inlet .. 33.8 cm
+Ch 19 local point s from the midplane .. 4.70 cm
+wall decomposition            Ch 19 spec  Ch 21 spec     diff
+----------------------------  ----------  ----------  -------
+bulk water, C                      46.31       47.59    +1.28
+local flux, kW/m2                 468.35      567.70   +99.35
+film coefficient h, W/(m2 K)    17011.18    17792.00  +780.82
+film drop q/h, K                   27.53       31.91    +4.38
+wall difference = bulk + film .... 5.661 K
+Ch 21 peak flux / Ch 19 spec hot plate q0 .. 1.2000
+Ch 21 wall above Ch 19 wall (spec), K .. 5.66 K
+
+(e) Margins as ratios (Ch 21 printed outputs)
+ONB power ratio, spec factors .... 2.248
+ONB power ratio, mixed method .... 1.764
+OFI power ratio (Whittle-Forgan) .. 3.663
+CHF ratio, Mirshak ............... 7.083
+CHF ratio, Sudo-Kaminaga ......... 3.252
+ANL published ONB ratio, DNB ratio .. 1.58
+  (second value, DNB ratio) ...... 5.26
+ANL factors, factors placed as          v m/s    ONB  CHFR M
+--------------------------------------  -----  -----  ------
+flux, bulk, film; Ch 20 velocity        3.064  1.484   4.446
+flux, bulk, film; equal-share velocity  3.400  1.629   4.646
+ONB ratio, equal-share v above Ch 20 v, base Ch 20 v .. +9.77 %
+this model ONB below ANL 1.58, base ANL .. -6.08 %
+spec ONB / mixed ONB ............. 1.274
+
+(f) The two hot channels at their hottest wall point (Ch 21)
+quantity                        benchmark  our core
+------------------------------  ---------  --------
+z from the inlet, cm                 33.8      34.8
+peak flux, kW/m2                    577.8     757.5
+local flux, kW/m2                   567.7     742.9
+bulk water, C                       47.59     51.23
+h, W/(m2 K)                         17792     18311
+film drop, K                        31.91     40.57
+wall, C                             79.50     91.81
+water rise, K                       16.17     21.94
+outlet, C                           54.17     59.94
+T_sat at the outlet, C             112.33    112.33
+gap to ONB, K                       41.86     30.61
+ONB power ratio                     2.248     1.702
+  hand 1 + gap/(Tw - Tin)           2.009     1.569
+OFI power ratio                     3.663     2.699
+  hand R (Tsat,out - Tin)/rise      3.663     2.699
+CHF flux ratio, Mirshak              7.08      5.22
+CHF flux ratio, S-K                  3.25      2.48
+power ratio, outlet saturation       4.60      3.39
+mixed method: wall, C               89.04    103.95
+mixed method: ONB                   1.764     1.339
+Whittle-Forgan R (heated diameter, eta 32.5) .. 0.7968
+wall difference = water + film ... 12.30 K
+  water part ..................... 3.64 K
+  film part ...................... 8.66 K
+benchmark radial-local factor with our axial shape: wall .. 75.57 C
+  axial shape 1.5 -> 1.311 ....... -3.93 K
+  radial-local factor 1.4 -> 2.10 and 1.9 .. +16.24 K
+S-K flux ratio at the lower data bound (-33 %), our core .. 1.66
+  benchmark factors .............. 2.18
+our core without 1.2: wall ....... 83.42 C

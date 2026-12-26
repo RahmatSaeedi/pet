@@ -1,0 +1,18 @@
+state       runs   k        error from generations   error from the spread of the runs
+none         4  1.08974   0.00014   0.00013
+eq           4  1.05335   0.00017   0.00008
+peak         4  1.01747   0.00016   0.00013
+peak-even    4  1.02272   0.00016   0.00020
+equilibrium xenon                 3170 +- 19 pcm
+peak xenon by position, all       6518 +- 19 pcm
+added, by position                3348 +- 21 pcm
+added, the same atoms evenly      2844 +- 25 pcm
+by position minus evenly           504 +- 25 pcm
+added by position / added evenly                           1.177 +- 0.010
+worth per added atom / per equilibrium atom, by position   1.164 +- 0.013
+worth per added atom / per equilibrium atom, evenly        0.989 +- 0.013
+none       share of xenon in the neutrons 0.00000 ; thermal absorptions in the meat per fission neutron 0.516 ; power of the elements 5/25/45 %: 0.971 0.944 1.105
+eq         share of xenon in the neutrons 0.02049 ; thermal absorptions in the meat per fission neutron 0.519 ; power of the elements 5/25/45 %: 0.971 0.943 1.105
+peak       share of xenon in the neutrons 0.04064 ; thermal absorptions in the meat per fission neutron 0.520 ; power of the elements 5/25/45 %: 0.981 0.945 1.093
+peak-even  share of xenon in the neutrons 0.03916 ; thermal absorptions in the meat per fission neutron 0.521 ; power of the elements 5/25/45 %: 0.981 0.944 1.093
+fission share of the 125 blocks, Monte Carlo over diffusion: smallest 0.784, largest 1.190, standard deviation 0.115

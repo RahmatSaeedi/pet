@@ -1,0 +1,26 @@
+0: TOP
+1: BOTH | CCF | ELEC
+2: CCF | ELEC | TRA.TRB
+3: CCF | ELEC | PA.TRB | TRB.VA
+4: CCF | ELEC | PA.PB | PA.VB | PB.VA | VA.VB
+
+sets after expansion ............. 6
+absorption: {PA,PB} and {PA,PB,VA} leave .. 1 set
+minimal cut sets ................. 6
+
+cut set  order  probability
+-------  -----  -----------
+CCF          1    3.000e-04
+ELEC         1    1.000e-04
+PA . PB      2    7.290e-06
+PA . VB      2    2.700e-06
+PB . VA      2    2.700e-06
+VA . VB      2    1.000e-06
+
+shutdown tree: basic events ...... 11
+shutdown tree: minimal cut sets .. 13
+heat-removal tree: basic events + house event .. 16 + 1
+heat removal, loss of power state: cut sets .. 12
+heat removal, power available state: cut sets .. 10
+order histogram, shutdown ........ [1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+order histogram, heat removal (LOOP) .. [2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4]

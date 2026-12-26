@@ -1,0 +1,67 @@
+% Chapter 51: map: lessons in seven groups, supplementary lessons dashed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lesson/.style={blk, minimum width=28mm, text width=26.5mm, minimum height=9mm, align=center, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=28mm, text width=26mm] (h0) at (12.8,0) {درز و فشار};
+  \node[lesson, draw=c1] (l00) at (12.8,-1.5) {ده پاسکال};
+  \draw[cInkB, line width=0.5pt] (h0) -- (l00);
+  \node[lesson, draw=c1] (l01) at (12.8,-2.6) {هوای یک درز};
+  \draw[cInkB, line width=0.5pt] (l00) -- (l01);
+  \node[extra, draw=c1] (l02) at (12.8,-3.8) {نشت ساختمان};
+  \draw[cInkB, line width=0.5pt] (l01) -- (l02);
+  \node[blkB, minimum width=28mm, text width=26mm] (h1) at (9.6,0) {اتاق‌ها};
+  \node[lesson, draw=c2] (l10) at (9.6,-1.5) {سه اتاق};
+  \draw[cInkB, line width=0.5pt] (h1) -- (l10);
+  \node[lesson, draw=c2] (l11) at (9.6,-2.6) {زمستان و باد};
+  \draw[cInkB, line width=0.5pt] (l10) -- (l11);
+  \node[lesson, draw=c2] (l12) at (9.6,-3.8) {در باز};
+  \draw[cInkB, line width=0.5pt] (l11) -- (l12);
+  \node[blkC, minimum width=28mm, text width=26mm] (h2) at (6.4,0) {بادزن};
+  \node[lesson, draw=c3] (l20) at (6.4,-1.5) {منحنی بادزن};
+  \draw[cInkB, line width=0.5pt] (h2) -- (l20);
+  \node[lesson, draw=c3] (l21) at (6.4,-2.6) {دو بادزن، یک کانال};
+  \draw[cInkB, line width=0.5pt] (l20) -- (l21);
+  \node[lesson, draw=c3] (l22) at (6.4,-3.8) {بادزن می‌ایستد};
+  \draw[cInkB, line width=0.5pt] (l21) -- (l22);
+  \node[extra, draw=c3] (l23) at (6.4,-4.9) {دو دریچه};
+  \draw[cInkB, line width=0.5pt] (l22) -- (l23);
+  \node[blkD, minimum width=28mm, text width=26mm] (h3) at (3.2,0) {آنچه هوا می‌برد};
+  \node[lesson, draw=c4] (l30) at (3.2,-1.5) {غلظت و زمان};
+  \draw[cInkB, line width=0.5pt] (h3) -- (l30);
+  \node[lesson, draw=c4] (l31) at (3.2,-2.6) {فلوئور در سلول};
+  \draw[cInkB, line width=0.5pt] (l30) -- (l31);
+  \node[extra, draw=c4] (l32) at (3.2,-3.8) {آرگون ۴۱};
+  \draw[cInkB, line width=0.5pt] (l31) -- (l32);
+  \node[extra, draw=c4] (l33) at (3.2,-4.9) {نیتروژن ۱۶};
+  \draw[cInkB, line width=0.5pt] (l32) -- (l33);
+  \node[extra, draw=c4] (l34) at (3.2,-6.1) {در میان ابر};
+  \draw[cInkB, line width=0.5pt] (l33) -- (l34);
+  \node[blkWarn, minimum width=28mm, text width=26mm] (h4) at (0,0) {فیلتر};
+  \node[lesson, draw=c5] (l40) at (0,-1.5) {ذره میان‌اندازه};
+  \draw[cInkB, line width=0.5pt] (h4) -- (l40);
+  \node[lesson, draw=c5] (l41) at (0,-2.6) {درز و دو فیلتر};
+  \draw[cInkB, line width=0.5pt] (l40) -- (l41);
+  \node[lesson, draw=c5] (l42) at (0,-3.8) {زغال و ید};
+  \draw[cInkB, line width=0.5pt] (l41) -- (l42);
+  \node[extra, draw=c5] (l43) at (0,-4.9) {حساب یک رشته};
+  \draw[cInkB, line width=0.5pt] (l42) -- (l43);
+  \draw[flow, draw=cInkB] (h0) -- (h1);
+  \draw[flow, draw=cInkB] (h1) -- (h2);
+  \draw[flow, draw=cInkB] (h2) -- (h3);
+  \draw[flow, draw=cInkB] (h3) -- (h4);
+  \node[blk, minimum width=28mm] (h5) at (12.8,-8.2) {هوای پاک};
+  \node[blk, minimum width=28mm, text width=26mm] (h6) at (12.8,-9.7) {از کجا می‌دانیم؟};
+  \node[lesson, draw=cInkB] (m00) at (9.6,-8.2) {رده و تعویض هوا};
+  \draw[cInkB, line width=0.5pt] (h5) -- (m00);
+  \node[lesson, draw=cInkB] (m01) at (6.4,-8.2) {دو فشار مخالف};
+  \draw[cInkB, line width=0.5pt] (m00) -- (m01);
+  \node[extra, draw=cInkB] (m02) at (3.2,-8.2) {جریان یک‌سویه};
+  \draw[cInkB, line width=0.5pt] (m01) -- (m02);
+  \node[lesson, draw=cInkB] (m10) at (9.6,-9.7) {آزمون در محل};
+  \draw[cInkB, line width=0.5pt] (h6) -- (m10);
+  \node[extra, draw=cInkB] (m11) at (6.4,-9.7) {هیچ یعنی چقدر؟};
+  \draw[cInkB, line width=0.5pt] (m10) -- (m11);
+  \node[note] at (1.0,-9.7) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

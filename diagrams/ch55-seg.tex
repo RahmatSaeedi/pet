@@ -1,0 +1,12 @@
+% Chapter 55: rinse kept apart or poured in
+% Numbers and data: companion/ch55/lessons.py, puzzle.py, gen_tables.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, text width=50mm] (r) at (10.2,0) {$2$ لیتر آب شست‌وشو\\$0.2$ مگابکرل ژرمانیم ۶۸};
+  \node[blkA, text width=44mm] (a) at (3.0,1.5) {در بطری خودش\\$100\,000$ بکرل بر لیتر};
+  \node[blkWarn, text width=44mm] (b) at (3.0,-1.5) {در مخزن $500$ لیتری\\$398$ بکرل بر لیتر};
+  \draw[flow] (r) -- (a.east); \draw[flow] (r) -- (b.east);
+  \node[note, text=cInk] at (3.0,-2.7) {در هر دو: $0.2$ مگابکرل};
+\end{tikzpicture}}
+\end{document}

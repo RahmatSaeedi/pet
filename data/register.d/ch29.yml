@@ -1,0 +1,45 @@
+# =====================================================================
+#  Chapter 29 overlay of the Homayoun register (adds keys only).
+#  Tag c = teaching value with a ledger id A-560..A-579; tag b = sourced.
+#  Research note with access dates: research/ch29-notes.md; material
+#  properties and the boiling-target coefficient re-read 2026-12-23.
+# =====================================================================
+
+target29:
+  title_fa: "داده‌های مواد و پارامترهای آموزشی هدف‌های سیکلوترون (فصل ۲۹)"
+  melting_K:
+    {value: {Zn: 692.73, Ni: 1728.0, Y: 1798.0, Cu: 1357.6, Au: 1337.58, Ag: 1235.08, Nb: 2741.0, Al: 933.52, Fe: 1810.0}, unit: K, tag: b, name_fa: "نقطه ذوب فلزهای هدف و پشت‌بند", source: "Ho, Powell and Liley, J. Phys. Chem. Ref. Data 1 (1972) 279, the 'M.P.' printed on the figure of each element (temperature scale of 1968); pages 305, 332, 340, 354, 370, 371, 395, 415, 416 read 2026-12-23, https://srd.nist.gov/jpcrdreprint/1.3253100.pdf", note: "replaces the unverified compilation of the first draft (U-286)"}
+  k_300K:
+    {value: {Cu: 401.0, Ag: 429.0, Au: 317.0, Ni: 90.7, Nb: 53.7, Ti: 21.9, Zn: 116.0, Y: 17.2, Al: 237.0, Fe: 80.2}, unit: "W/(m K)", tag: b, name_fa: "رسانندگی گرمایی عنصرها در 300 K", source: "Ho, Powell and Liley, J. Phys. Chem. Ref. Data 1 (1972) 279, recommended values at 300 K (yttrium: provisional), table of each element read 2026-12-23, https://srd.nist.gov/jpcrdreprint/1.3253100.pdf", note: "zinc: 3 % at moderate temperature, by the authors; replaces the unverified compilation of the first draft (U-286)"}
+  specific_heat:
+    {value: {Cu: 384.8, Zn: 388.0}, unit: "J/(kg K)", tag: b, name_fa: "گرمای ویژه مس و روی در 300 K [مقدار روی نیازمند تأیید]", source: "Cu: White and Collocott, J. Phys. Chem. Ref. Data 13 (1984) 1251, 24.45 J/(mol K) at 300 K over 63.546 g/mol, table read 2026-12-23, https://srd.nist.gov/jpcrdreprint/1.555728.pdf. Zn: textbook value, page not read, used in no result of the chapter", ledger: U-286}
+  havar:
+    {value: {density: 8.3, k: 13.0, co_wt: 0.425, cr_wt: 0.195, ni_wt: 0.127, melting_K: 1753.0}, unit: "g/cm3, W/(m K), weight fraction, K", tag: b, name_fa: "ورقه هاوار: چگالی، رسانندگی و سه عنصر اصلی", source: "Hamilton Precision Metals (hpmetals.com, Havar page) typical values and American Elements Havar foil page (Co 42.5, Cr 19.5, Ni 12.7 wt %; melting 1480 C); accessed 2026-12-03", note: "vendor typical values, not guaranteed; Fe, W, Mo, Mn shares not read (U-282)"}
+  nitrogen_density_1atm:
+    {value: 1.16528e-3, unit: "g/cm3", tag: b, name_fa: "چگالی گاز نیتروژن در 20 C و 1 atm", source: "NIST STAR composition page, nitrogen (matno 007); accessed 2026-12-03"}
+  e_beam_MeV:
+    {value: 18.0, unit: MeV, tag: c, name_fa: "انرژی پروتون خروجی از سیکلوترون (A-001)", ledger: A-560}
+  window_pair:
+    {value: {foil_um: 25.0, n_foils: 2}, unit: "um", tag: c, name_fa: "دو ورقه پنجره هاوار (خلأ و هدف) به ضخامت 25 میکرومتر؛ مهار گرما با هلیم", ledger: A-561, note: "Chapter 28 uses one 25 um foil with copper PSTAR; Havar density 8.3 g/cm3 with the copper table as stand-in (D-291)"}
+  helium_h:
+    {value: 1000.0, unit: "W/(m2 K)", tag: c, name_fa: "ضریب انتقال گرمای جابه‌جایی هلیم روی ورقه پنجره", ledger: A-561, note: "forced helium between the two foils; order of magnitude (U-284)"}
+  liquid_chamber:
+    {value: {diameter_mm: 12.0, length_mm: 20.0}, unit: "mm, mm", tag: c, name_fa: "محفظه هدف مایع: قطر و طول", ledger: A-562}
+  boiling_target_h:
+    {value: {h_W_cm2K: 0.54, volume_cm3: 2.3, surface_cm2: 6.56, energy_MeV: 18.0, t_water_C: 30.0, others_h: [0.49, 0.48]}, unit: "W/(cm2 K), cm3, cm2, MeV, C", tag: b, name_fa: "ضریب کلی انتقال گرمای هدف آب جوشان، برازش‌شده بر فشار اندازه‌گیری‌شده", source: "Steyn and Vermeulen, SAIP conference 2012, paper 329, file Steyn_329_final.pdf, Table 1 (own target of 2.3 cm3; published data of other groups for 0.5 and 5 cm3 give 0.49 and 0.48), read 2026-12-23, https://events.saip.org.za/event/14/contributions/918/", note: "overall value from the boiling water to the cooling water; replaces the assumed 20000 W/(m2 K) of the first draft"}
+  gas_chamber:
+    {value: {length_cm: 20.0, fill_bar: 17.0, t_cold_K: 293.15, t_hot_K: 500.0, diameter_mm: 20.0}, unit: "cm, bar, K, K, mm", tag: c, name_fa: "محفظه هدف گاز N2: طول، فشار پر شدن، دمای سرد و دمای گاز داغ زیر باریکه", ledger: A-563, note: "hot-gas temperature is an illustration of density reduction (U-285)"}
+  solid_geometry:
+    {value: {grazing_deg: 10.0, backing_mm: 2.0, contact_R_m2K_W: 1.0e-4, channel_gap_mm: 1.0, channel_width_mm: 20.0, channel_v_m_s: 5.0, t_water_in_C: 25.0, loop_bar: 2.0}, unit: "deg, mm, m2 K/W, mm, mm, m/s, C, bar", tag: c, name_fa: "هدف جامد: زاویه تابش، پشت‌بند مس، مقاومت تماس، کانال آب پشت و ورودی آب", ledger: A-564, note: "contact resistance and channel are illustrative (U-284)"}
+  beam_profile:
+    {value: {spot_radius_sigma: 2.0}, unit: "sigma", tag: c, name_fa: "لکه باریکه = دایره‌ای به شعاع دو سیگما از توزیع گاوسی گرد؛ شار مرکز دو برابر توان بر مساحت لکه، مانند فصل ۲۸", ledger: A-565}
+  irradiation_h:
+    {value: {cu64: 2.0, zr89: 2.0, ga68: 1.0, c11: 0.333, f18: 1.0}, unit: h, tag: c, name_fa: "زمان تابش آموزشی هر فرآورده", ledger: A-566, note: "Ni 2 h and Zn 1 h agree with Chapter 3 (A-042, A-045)"}
+  window_rule:
+    {value: {m_max: 0.10, tail_yield: 0.80, wait_h: {cu64: 4.0, zr89: 24.0, ga68: 3.0}}, unit: "-, -, h", tag: c, name_fa: "قاعده آموزشی انتخاب پنجره: سقف نسبت نهایی کانال (p,2n) به (p,n) برای انرژی ورود، کسر بازده نگه‌داشته‌شده برای انرژی خروج، و زمان انتظار پس از پایان بمباران", ledger: A-567, note: "teaching criterion, not a limit; see D-290"}
+  prices:
+    {value: {o18_water_EUR_g: 250.0, ni64_EUR_mg: 4.0, zn68_EUR_mg: 0.35, y89_EUR_g: 2.0}, unit: "EUR/g, EUR/mg, EUR/mg, EUR/g", tag: c, name_fa: "قیمت‌های فرضی آموزشی مواد غنی‌شده (آب 98 درصد، 64Ni، 68Zn و ایتریم طبیعی)", ledger: A-568, note: "no public list price found (research note); every price is U-280"}
+  recovery:
+    {value: {o18_recovery: 0.95, o18_contamination_per_cycle: 0.001, plating_area_margin: 1.5, ni_recovery: 0.90, zn_recovery: 0.90, y_recovery: 0.50, process_EUR_per_batch: {o18: 15.0, ni: 150.0, zn: 120.0, y: 20.0}}, unit: "-, -, -, -, -, EUR", tag: c, name_fa: "کسر بازیابی هر چرخه، رقیق‌شدن آب غنی در هر چرخه و هزینه فرایند به ازای هر دسته", ledger: A-569, note: "recovery enters as a given fraction; no method (brief section 3.2)"}
+  annual_operation:
+    {value: {runs_per_day: 2, days: 250, run_h: 1.0, i_f18_uA: 50.0, collimator_fraction: 0.01}, unit: "-, d, h, uA", tag: c, name_fa: "کارکرد سالانه روی هدف 18O برای محاسبه بار انباشته پنجره (A-005، A-011)", ledger: A-570}

@@ -1,0 +1,13 @@
+% Chapter 34: dose rate along the walk and the rectangle of equal area.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=-6, xmax=6, ymin=0, ymax=1.15, ytick={0,0.5,1}, xlabel={جای بیمار روی خط راه، $x/d$}, ylabel={آهنگ دز، نسبت به نزدیک‌ترین نقطه}]
+    \addplot[draw=none, fill=c1!16, domain=-6:6, samples=121] {1/(1+x*x)} \closedcycle;
+    \addplot[s1, domain=-6:6, samples=161] {1/(1+x*x)};
+    \draw[c2, line width=1.1pt, dash pattern=on 6pt off 2.5pt] (axis cs:-1.5708,0) rectangle (axis cs:1.5708,1);
+    \draw[dimline] (axis cs:-1.5708,1.07) -- (axis cs:1.5708,1.07) node[note, midway, above] {پهنا: $\pi d$};
+    \node[note, anchor=west] at (axis cs:2.2,0.55) {مساحت مستطیل برابر\\سطح زیر منحنی است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

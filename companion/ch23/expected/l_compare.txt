@@ -1,0 +1,15 @@
+Published gamma heating scaled to HRR power density (106.9 W/cm3)
+source / position  MW  W/cm3  q W/g  scaled W/g
+-----------------  --  -----  -----  ----------
+OSIRIS core max    70  359.1  13.00        3.87
+MNR reflector lo    3   21.1   0.15        0.76
+MNR reflector hi    3   21.1   0.32        1.62
+RSG-GAS CIP (Al)   15   83.4   2.25        2.88
+HRR power density ................ 106.9 W/cm3
+
+Photon Monte Carlo of the chapter (midplane)
+uniform core without a trap, centre, water .. 3.264 W/g
+uniform core without a trap, centre, Al .. 2.877 W/g
+trap centre, Al .................. 2.816 W/g
+model trap Al / scaled RSG-GAS ... 0.977
+model core water / scaled OSIRIS max .. 0.844

@@ -1,0 +1,6 @@
+estimate class by design maturity; implied spread and overrun chance
+gate (deliverables done/200)  class   range M$     sigma  P(>+20 %)
+           2/200 ( 1 %)      5    20.0.. 80.0   0.421     0.333
+          24/200 (12 %)      4    28.0.. 60.0   0.232     0.216
+          70/200 (35 %)      3    32.0.. 52.0   0.148     0.108
+         110/200 (55 %)      2    34.0.. 48.0   0.105     0.041

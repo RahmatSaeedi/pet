@@ -1,0 +1,22 @@
+% Chapter 23: the four teaching targets to scale (cross-sections), with the
+% heating per gram and the linear power (l_source.py, l_source.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  % scale: 1 mm = 2.2 mm on paper
+  \foreach \x/\r/\n/\q/\ql/\cc in {
+      10.5/1.32/{$\mathrm{TeO_2}$}/{$3.70$}/{$17.3$}/c4,
+      6.6/1.32/{$\mathrm{MoO_3}$}/{$3.64$}/{$13.5$}/c3,
+      3.4/0.33/{مس}/{$3.41$}/{$2.16$}/c2,
+      1.0/0.088/{$\mathrm{Lu_2O_3}$}/{$21.9$}/{$0.62$}/c5} {
+    \fill[\cc!40] (\x,0) circle (\r);
+    \draw[cInk, line width=0.5pt] (\x,0) circle (\r);
+    \node[text=cInk, font=\small] at (\x,1.9) {\n};
+    \node[text=cInk] at (\x,-2.0) {\q};
+    \node[text=cInk] at (\x,-2.7) {\ql};
+  }
+  \node[note, anchor=east] at (14.6,-2.0) {وات بر گرم};
+  \node[note, anchor=east] at (14.6,-2.7) {وات بر سانتی‌متر};
+  \draw[cRule] (-0.2,-1.65) -- (14.6,-1.65);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+k_inf of the LEU cell (equivalence p) .. 1.72637
+relative step of each input ...... 0.01
+input                   S = (dk/k)/(dx/x)
+----------------------  -----------------
+nu-bar U-235                      +1.0000
+sigma_f U-235 (th)                +0.2410
+sigma_gamma U-235 (th)            -0.1314
+I_eff U-238                       -0.0694
+xi Sigma_p of the cell            +0.0687
+Sigma_a water (th)                -0.0620
+Sigma_a Al (th)                   -0.0179
+sigma_a U-238 (th)                -0.0148

@@ -1,0 +1,32 @@
+Lesson j4: hot lab in method form
+slab-MC curve: n = 200000 per depth; se of B at 2.0 cm Pb = 0.37 %
+A. Hot-cell wall for a standing F-18 loading
+activity in the cell (MBq) ....... 100000
+operator distance (m) / hours per year .. 0.6 / 500
+unshielded annual dose at 1 m (mSv/a) .. 6.726e+03
+goal    B           Pb mm: narrow  slab MC  TG-108
+  1.0  5.353e-05           55.4       63.7       64.8
+  0.1  5.353e-06           68.3       77.9       79.7
+
+B. Vial pot: dose rate at 0.3 m from a 5 GBq vial (uGy/h)
+unshielded, no body (uGy/h) ...... 7.473e+03
+Pb mm   B (slab MC)   uGy/h
+    0      1.000e+00    7.473e+03
+   10      2.520e-01    1.883e+03
+   20      5.479e-02    4.094e+02
+   30      1.167e-02    8.723e+01
+   40      2.361e-03    1.765e+01
+   50      4.873e-04    3.642e+00
+(curve of the slab: a small pot is a point source: see lesson)
+
+Distance versus shield: 5 GBq vial, uGy/h
+r m    no shield   30 mm Pb   50 mm Pb
+0.15      29891.3     348.92     14.566
+0.30       7472.8      87.23      3.642
+0.60       1868.2      21.81      0.910
+1.00        672.6       7.85      0.328
+
+C. Why a pot is not a slab: 50 mm Pb, point source at 0.3 m
+narrow-beam exp(-mu x), x = 5 cm .. 1.388e-04
+slab MC B at 5 cm ................ 4.873e-04
+ratio slab / narrow .............. 3.51

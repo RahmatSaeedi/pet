@@ -1,0 +1,17 @@
+% Chapter 59: what a store holds after twice the run (data/ch59-double.csv)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, height=74mm, xmin=1e-5, xmax=1e3, ymin=0.95, ymax=2.12, ytick={1,1.25,1.5,1.75,2}, xtick={1e-5,1e-3,1e-1,1e1,1e3},
+      xlabel={$x$: طول بمباران ضرب در ضریب خروج}, ylabel={نسبت موجودی، چهار ساعت به دو ساعت}]
+    \addplot[s1] table[x=x, y=y, col sep=comma] {data/ch59-double.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c5] coordinates {(3e-5,2)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(0.758,1.469)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c4] coordinates {(700,1)};
+    \node[note, text=cInk, anchor=north] at (axis cs:8e-5,1.96) {کبالت و اروپیم بتن};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.55,1.45) {فلوئور ۱۸ در هدف};
+    \node[note, text=cInk, anchor=south east] at (axis cs:1.2e3,1.13) {نیتروژن ۱۶ در آب};
+    \draw[cRule, line width=0.5pt] (axis cs:700,1.02) -- (axis cs:500,1.13);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

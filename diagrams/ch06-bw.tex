@@ -1,0 +1,20 @@
+% Chapter 6: single-level Breit-Wigner shape of the U-238 6.67 eV level at
+% 0 K (capture, elastic with interference, total) and capture at 293.6 K.
+% Data: data/ch06-bw.csv (companion/ch06/we5_breit_wigner.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, log basis y=10, xmin=5.2, xmax=8.15, ymin=0.05, ymax=1e5,
+      clip=true, xlabel={انرژی نوترون (eV)}, ylabel={سطح مقطع (b)},
+      xtick={5.5,6,6.5,7,7.5,8}, ytick={0.1,1,10,100,1000,10000,100000},
+      yticklabels={0.1,1,10,$10^2$,$10^3$,$10^4$,$10^5$}]
+    \addplot[s1] table[x=E, y=tot, col sep=comma] {data/ch06-bw.csv};
+    \addplot[s2] table[x=E, y=cap, col sep=comma] {data/ch06-bw.csv};
+    \addplot[s3] table[x=E, y=el, col sep=comma] {data/ch06-bw.csv};
+    \addplot[s4] table[x=E, y=cap294, col sep=comma] {data/ch06-bw.csv};
+    \legend{{کل}, {گیراندازی $0\ \mathrm{K}$}, {کشسان}, {گیراندازی $293.6\ \mathrm{K}$}}
+    \node[note, anchor=east] at (axis cs:6.47,0.12) {کمینه پراکندگی};
+    \node[note, anchor=south west] at (axis cs:7.2,40) {پراکندگی پتانسیل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

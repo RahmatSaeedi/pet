@@ -1,0 +1,28 @@
+required response spectrum (RRS): top floor, 5 percent, broadened +-15 percent
+test table motion: other seed, 30 s, zeta 0.05, unit-g peak scale
+RRS peak ......................... 8.472 g
+RRS at highest frequency (ZPA-like) .. 1.346 g
+test motion peak scale 1.0 g, TRS at 33 Hz .. 1.064 g
+
+scale needed so that TRS >= RRS everywhere .. 3.4181
+frequency where it binds ......... 3.028 Hz
+scale   share of points with TRS < RRS   min TRS/RRS   max TRS/RRS
+  0.500                1.000            0.146         0.730
+  1.000                0.622            0.293         1.460
+  1.500                0.244            0.439         2.190
+  2.000                0.156            0.585         2.919
+  3.418                0.000            1.000         4.989
+  3.760                0.000            1.100         5.488
+over-test: TRS/RRS at the scale that envelopes, max .. 4.989
+at frequency ..................... 1.852 Hz
+points ........................... 45
+
+resonance search: sine sweep, equipment 8 Hz, zeta 0.03, transmissibility
+step Hz   f_peak est   zeta est    error in zeta
+  0.500       8.0000    0.03233        +0.0776
+  0.250       8.0000    0.02989        -0.0035
+  0.100       8.0000    0.03036        +0.0120
+  0.050       8.0000    0.03009        +0.0032
+  0.025       8.0000    0.03006        +0.0021
+true zeta ........................ 0.0300
+true f_n ......................... 8.0000 Hz

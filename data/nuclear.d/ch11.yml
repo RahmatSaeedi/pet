@@ -1,0 +1,28 @@
+# =====================================================================
+#  Chapter 11 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Thermal cross sections, Westcott factors and resonance
+#  integrals are Chapter 6's (key neutron_xs); this file adds the two
+#  standard atomic weights the target examples need, in Chapter 6's format.
+#  Source: CIAAW standard atomic weights,
+#  https://www.ciaaw.org/atomic-weights.htm (accessed 2026-11-19).
+# =====================================================================
+atomic_weight:
+  Cu: {value: 63.546, unc: 0.003, source: "CIAAW standard"}
+  Te: {value: 127.60, unc: 0.03, source: "CIAAW standard"}
+# Capture data of the natural tellurium isotopes from JENDL-4.0 at 300 K:
+# sigma_g at 0.0253 eV, Westcott g and the resonance integral (0.5 eV to
+# 10 MeV, 1/E spectrum). Read isotope by isotope on 2026-12-11 from the JAEA
+# tables, https://wwwndc.jaea.go.jp/cgi-bin/Tab80WWW.cgi?lib=J40&iso=Te123
+# (and Te120 ... Te130). Library: Shibata et al., J. Nucl. Sci. Technol.
+# 48(1), 1-30 (2011), key jendl4 in refs/ch11.bib. Used by
+# companion/ch11/targets.py: te_resonance() only for the SIZE of the resonance
+# capture that the Te target worth of WE 11-3 leaves out.
+tellurium_jendl40:
+  Te-120: {sigma_g: 2.341, g_g: 1.001, I_g: 22.52, unit: b, source: "JENDL-4.0 (Shibata2011), JAEA table", retrieved: 2026-12-11}
+  Te-122: {sigma_g: 4.009, g_g: 1.001, I_g: 88.78, unit: b, source: "JENDL-4.0 (Shibata2011), JAEA table", retrieved: 2026-12-11}
+  Te-123: {sigma_g: 418.4, g_g: 1.012, I_g: 5649, unit: b, source: "JENDL-4.0 (Shibata2011), JAEA table", retrieved: 2026-12-11}
+  Te-124: {sigma_g: 6.786, g_g: 0.999, I_g: 5.611, unit: b, source: "JENDL-4.0 (Shibata2011), JAEA table", retrieved: 2026-12-11}
+  Te-125: {sigma_g: 1.293, g_g: 1.000, I_g: 21.86, unit: b, source: "JENDL-4.0 (Shibata2011), JAEA table", retrieved: 2026-12-11}
+  Te-126: {sigma_g: 0.4401, g_g: 1.000, I_g: 7.954, unit: b, source: "JENDL-4.0 (Shibata2011), JAEA table", retrieved: 2026-12-11}
+  Te-128: {sigma_g: 0.1861, g_g: 1.000, I_g: 1.294, unit: b, source: "JENDL-4.0 (Shibata2011), JAEA table", retrieved: 2026-12-11}
+  Te-130: {sigma_g: 0.1862, g_g: 1.000, I_g: 0.2520, unit: b, source: "JENDL-4.0 (Shibata2011), JAEA table", retrieved: 2026-12-11}

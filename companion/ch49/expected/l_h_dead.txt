@@ -1,0 +1,19 @@
+Chapter 49, lesson h3: a stagnant leg (classroom numbers)
+diameter, length ................. 50 mm, 1.0 m
+overall coefficient U (assumed) .. 8.0 W/(m2 K)
+rho cp D / (4 U) = tau ........... 6502 s
+tau .............................. 1.81 h
+
+t h   T leg C
+----  -------
+0.5     34.10
+1.0     31.90
+2.0     28.97
+6.0     25.43
+12.0    25.02
+24.0    25.00
+
+molecular diffusivity (assumed) .. 1.0e-09 m2/s
+diffusion time over the leg L^2/D .. 1.000e+09 s
+  = years ........................ 31.7 a
+diffusion time over one diameter .. 694.4 h

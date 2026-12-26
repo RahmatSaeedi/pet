@@ -1,0 +1,27 @@
+fuel for 100 kW at 20 MJ/kg ...... 5.0 g/s
+alpha from 250 kW/m2 and 7.7 mm/s .. 0.0466 kW/s2
+fast fire to 1 MW: energy ........ 48.6 MJ
+   over the room's load .......... 0.53 %
+   part of it in the last quarter of the time .. 58 %
+filter room over laboratory: energy .. 1.49
+weeks of dry waste that double the load .. 4.6
+dry waste per week ............... 34 MJ/m2
+fast fire up to the door limit: energy .. 442 MJ
+   over the room's load .......... 4.8 %
+time at which the fast fire has used all air .. 353 s
+longest step for a 1 cm sheet .... 65 s
+furnace curve: rise per doubling of time .. 104 K
+100 seals with 0.005: all sound .. 0.61
+10 detectors at 0.5 per year: days between alarms .. 73
+missed by both, tenth part shared .. 0.0023
+layer at 2 m, growing fire: gas, fuel burned .. 81, 0.29 kg
+layer at 2 m without, with the plume's second term .. 75, 71 s
+gas in 1 portions: room volumes .. 0.493
+gas in 2 portions: room volumes .. 0.444
+gas in 10 portions: room volumes .. 0.409
+same gas in ten minutes: pressure .. 4.3 Pa
+same gas in one minute: pressure .. 428 Pa
+retention per 100 L/min in 120 min with margin .. 14.4 m3
+F-18: half-life times log2(100) .. 12.2 h
+2000 MBq of F-18 after 18 h ...... 2.2 MBq
+both dampers fail, tenth part shared .. 0.00108

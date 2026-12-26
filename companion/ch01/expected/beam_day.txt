@@ -1,0 +1,28 @@
+Activity in one target during the beam: A_sat (1 - 2^(-t/T))
+after 1 h of beam (IAEA) ......... 166.5 GBq
+ceiling A_sat .................... 528 GBq
+beam h  share of the ceiling  GBq
+------  --------------------  ---
+1                       0.32  166
+2                       0.53  280
+4                       0.78  412
+8                       0.95  502
+2 h instead of 1 h gives ......... 1.68 times as much
+
+The rehearsal day: two runs, the second one on two targets
+batch         GBq  beam min  beam from    EOB    EOS  released  last use
+-----------  ----  --------  ---------  -----  -----  --------  --------
+campus 1-8    9.0       2.7      06:37  06:40  07:15     07:55     10:38
+campus 9-15   7.2       2.2      09:38  09:40  10:15     10:55     13:15
+hospitals    45.5      14.3      09:46  10:00  10:35     11:15     16:10
+departure to the hospitals ....... 11:30
+  hospital A: arrival 12:10, injections 12:40 to 16:10
+  hospital B: arrival 13:00, injections 13:30 to 16:00
+  hospital C: arrival 14:10, injections 14:40 to 16:10
+
+If the hospital target had to stop together with the campus target
+earlier by ....................... 20 min
+factor ........................... 1.135
+hospital batch ................... 45.5 GBq
+hospital batch, earlier stop ..... 51.7 GBq
+largest target load of the day / one target in 1 h .. 27 %

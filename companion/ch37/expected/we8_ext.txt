@@ -1,0 +1,18 @@
+WE 37-8: 0.5 $ in 0.5 s, from 1 W and from 10 MW
+start   trip s  peak MW   E MJ  net $ at peak
+-----  -------  -------  -----  -------------
+1 W    97.2648    12.01  167.7          0.280
+10 MW   0.1794    12.34  2.268          0.183
+(both runs are followed until the shutdown has acted)
+
+1 W start: power at 3 s .......... 4.06 W
+1 W start: power at 10 s ......... 16.25 W
+steady period between 10 and 80 s .. 5.64 s
+hand: 10 s + T ln(12 MW / P(10 s)) .. 86.2 s
+the same without feedback: trip at .. 82.5 s
+inhour check: reactivity of that period .. 0.4910 $
+doublings from 1 W to 12 MW ...... 23.5
+
+From 10 MW the trip level (12 MW) is 1.2 x the start: reached when
+the power has risen by 20 %, in a time set by the first seconds of
+the ramp; from 1 W the same ramp needs minutes, not tenths.

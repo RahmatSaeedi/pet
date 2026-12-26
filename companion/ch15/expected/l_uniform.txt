@@ -1,0 +1,4 @@
+benchmark shape, every element 24.2 % burned: largest R x L
+12 cells per pitch ............... 2.275 at r3c3
+16 cells per pitch ............... 2.350 at r3c4
+linear to zero cell size ......... 2.57

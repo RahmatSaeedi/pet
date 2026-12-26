@@ -1,0 +1,17 @@
+Share of the detector signal (direct, no multiplication) and of
+the fission source, by fuel element (map row, column):
+element  burnup  signal share  source share
+-------  ------  ------------  ------------
+r3 c6        25         0.269         0.035
+r2 c5         5         0.212         0.041
+r4 c5         5         0.212         0.041
+r3 c5        45         0.066         0.038
+r2 c4         C         0.051         0.038
+r4 c4         C         0.051         0.038
+r1 c4         5         0.028         0.041
+r5 c4         5         0.028         0.041
+
+elements in the core (two halves = 1) .... 25
+signal share of the 3 nearest .... 0.694
+signal share of the 6 nearest .... 0.862
+elements for 90 % of the signal .. 8

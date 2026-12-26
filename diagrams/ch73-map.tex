@@ -1,0 +1,44 @@
+% Chapter 73: map; supplementary lessons in dashed boxes (written by companion/ch73/figdata.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{lesson/.style={blk, minimum width=25mm, text width=23mm, minimum height=9mm, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=25mm, text width=23mm, minimum height=11mm, font=\footnotesize] (h0) at (12,0) {چه جمله‌ای\\می‌توان نوشت؟};
+  \node[lesson, draw=c1] (l00) at (12,-1.6) {نردبان شواهد};
+  \draw[flow, draw=cInkB] (h0) -- (l00);
+  \node[lesson, draw=c1] (l01) at (12,-2.8) {پایه یک سهم};
+  \draw[cInkB, line width=0.5pt] (l00) -- (l01);
+  \node[blkB, minimum width=25mm, text width=23mm, minimum height=11mm, font=\footnotesize] (h1) at (9,0) {پردیس چه\\کرد؟};
+  \node[lesson, draw=c2] (l10) at (9,-1.6) {نیاز و ظرفیت};
+  \draw[flow, draw=cInkB] (h1) -- (l10);
+  \node[lesson, draw=c2] (l11) at (9,-2.8) {روزهای بی‌محصول};
+  \draw[cInkB, line width=0.5pt] (l10) -- (l11);
+  \node[lesson, draw=c2] (l12) at (9,-4) {علت لغو نوبت‌ها};
+  \draw[cInkB, line width=0.5pt] (l11) -- (l12);
+  \node[extra, draw=c2] (l13) at (9,-5.2) {برد تحویل};
+  \draw[cInkB, line width=0.5pt] (l12) -- (l13);
+  \node[blkC, minimum width=25mm, text width=23mm, minimum height=11mm, font=\footnotesize] (h2) at (6,0) {مردم چه\\دریافت کردند؟};
+  \node[lesson, draw=c3] (l20) at (6,-1.6) {میانگین انتظار};
+  \draw[flow, draw=cInkB] (h2) -- (l20);
+  \node[lesson, draw=c3] (l21) at (6,-2.8) {زنجیره ارجاع};
+  \draw[cInkB, line width=0.5pt] (l20) -- (l21);
+  \node[lesson, draw=c3] (l22) at (6,-4) {میانگین منطقه};
+  \draw[cInkB, line width=0.5pt] (l21) -- (l22);
+  \node[extra, draw=c3] (l23) at (6,-5.2) {ضریب جینی};
+  \draw[cInkB, line width=0.5pt] (l22) -- (l23);
+  \node[blkD, minimum width=25mm, text width=23mm, minimum height=11mm, font=\footnotesize] (h3) at (3,0) {چه چیزی\\تغییر کرد؟};
+  \node[lesson, draw=c4] (l30) at (3,-1.6) {تعداد رکوردها};
+  \draw[flow, draw=cInkB] (h3) -- (l30);
+  \node[lesson, draw=c4] (l31) at (3,-2.8) {منطقه مقایسه};
+  \draw[cInkB, line width=0.5pt] (l30) -- (l31);
+  \node[extra, draw=c4] (l32) at (3,-4) {پله در سری زمانی};
+  \draw[cInkB, line width=0.5pt] (l31) -- (l32);
+  \node[blkWarn, minimum width=25mm, text width=23mm, minimum height=11mm, font=\footnotesize] (h4) at (0,0) {پیش از\\گشایش};
+  \node[lesson, draw=c5] (l40) at (0,-1.6) {برنامه ثبت};
+  \draw[flow, draw=cInkB] (h4) -- (l40);
+  \node[extra, draw=c5] (l41) at (0,-2.8) {خانه‌های کم‌شمار جدول};
+  \draw[cInkB, line width=0.5pt] (l40) -- (l41);
+  \foreach \u/\v in {h0/h1,h1/h2,h2/h3,h3/h4} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (11.0,-6.3) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

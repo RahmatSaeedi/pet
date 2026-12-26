@@ -1,0 +1,26 @@
+% Chapter 27: four readings of one published table (NEA/NDC/R(2023)1, Table 1), ten units (dark) and nine without MURR (light), against the demand and the demand plus 35 %.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, y dir=reverse, bar width=5mm, ymajorgrids=false, xmajorgrids=true,
+      xmin=0, xmax=36000, ymin=0.4, ymax=4.6, height=78mm, ytick={1,2,3,4},
+      yticklabels={{ظرفیت اسمی، جمع همه}, میانگین سال ({جمع سالانه تقسیم بر ۵۲}), بدون بزرگ‌ترین رآکتور, بدون دو رآکتور بزرگ‌تر},
+      yticklabel style={font=\footnotesize, text=cInk, align=right, text width=42mm},
+      xtick={0,10000,20000,30000}, xlabel={کوری شش‌روزه در هفته}]
+    \addplot[draw=c4, fill=c4!55] coordinates {(30590,1) (22087,2) (21990,3) (15790,4)};
+    \addplot[draw=c4, fill=c4!12] coordinates {(27590,1) (19087,2) (18990,3) (12790,4)};
+    \node[note, anchor=west] at (axis cs:30700,1.19) {$30\,590$};
+    \node[note, anchor=west] at (axis cs:22200,2.19) {$22\,087$};
+    \node[note, anchor=west] at (axis cs:22100,3.19) {$21\,990$};
+    \node[note, anchor=west] at (axis cs:15900,4.19) {$15\,790$};
+    \node[note, anchor=west] at (axis cs:27700,0.81) {$27\,590$};
+    \node[note, anchor=west] at (axis cs:19200,1.81) {$19\,087$};
+    \node[note, anchor=west] at (axis cs:19100,2.81) {$18\,990$};
+    \node[note, anchor=west] at (axis cs:13700,3.81) {$12\,790$};
+    \draw[sLimit, draw=c5] (axis cs:10000,0.4) -- (axis cs:10000,4.6);
+    \draw[sLimit] (axis cs:13500,0.4) -- (axis cs:13500,4.6);
+    \node[note, anchor=south east] at (axis cs:11200,0.38) {تقاضا};
+    \node[note, anchor=south west] at (axis cs:12800,0.38) {تقاضا به‌علاوه ۳۵ درصد ذخیره};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

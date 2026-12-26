@@ -1,0 +1,33 @@
+Inputs: R_Cd and its relative uncertainty (Au: correlated budget of
+lesson g-correlation; Co: synthetic record), evaluated sigma0 and I0
+monitor     R_Cd  u_R %      f  u_f %    index  u_idx %
+-------  -------  -----  -----  -----  -------  -------
+Au-197   1.34483   0.77  5.418   3.48  0.15179     3.22
+Co-59    3.68000   2.00  5.334   3.86  0.15322     3.57
+
+Weighted means (weights 1/sd^2) and consistency of the two monitors
+f: weighted mean ................. 5.3798
+f: standard uncertainty .......... 0.1392
+f: (Au - Co) / combined sd ....... 0.30
+index: weighted mean ............. 0.1526
+index: standard uncertainty ...... 0.0036
+index: (Au - Co) / combined sd ... -0.20
+
+If the true Cd transmission is F_Cd = 0.99 for both monitors
+Au-197: f change ................. -3.90 %
+Au-197: index change ............. 3.74 %
+Co-59: f change .................. -1.37 %
+Co-59: index change .............. 1.28 %
+
+Lu-176 capture rate per nucleus at the same position (38 C)
+Lu-176: s0 ....................... 0.0996
+Lu-176: g at 293.6 K (table) ..... 1.758
+Lu-176: g at 38 C (Ch 6 output) .. 1.8280
+Westcott phi_W sigma0 (g + index s0) .. 1.2471e-07 1/s
+Westcott with the 293.6 K g ...... 1.1997e-07 1/s
+effect of g(38 C) vs g(293.6 K) .. 3.95 %
+Hogdahl without g ................ 6.9023e-08 1/s
+Hogdahl with g on phi_th only .... 1.2101e-07 1/s
+Westcott / Hogdahl without g ..... 1.807
+Hogdahl without g, low by ........ 44.7 %
+Westcott / Hogdahl with g ........ 1.0306

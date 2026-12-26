@@ -1,0 +1,11 @@
+busiest room, patients per day; 4000 days, seed 60
+rooms  average  first-free  rotate  mSv/a first  mSv/a rot
+-----  -------  ----------  ------  -----------  ---------
+5        3.420       4.154   3.940        18.60      17.64
+6        2.850       4.153   3.000        18.60      13.44
+7        2.443       4.153   2.990        18.60      13.39
+8        2.138       4.153   2.770        18.60      12.41
+9        1.900       4.153   2.000        18.60       8.96
+
+Chapter 34 dose per visit at 1 m .. 17.914 uSv
+Chapter 34 annual at 1 m, average .. 13.436 mSv/a

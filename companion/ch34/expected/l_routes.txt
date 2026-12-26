@@ -1,0 +1,12 @@
+j6: several answers for one lead wall
+target B ......................... 0.04652
+mu total / without coherent (1/cm) .. 1.7765 / 1.6482
+route                                   mm    B of our curve there / target
+narrow, mu total                        17.27       1.80
+narrow, mu without coherent             18.61       1.46
+MC, coherent = absorption               19.41       1.29
+MC, coherent left out                   21.07       1.00
+this chapter's curve (Ch 33 program)    21.06       1.00
+GATE fit, Oumano 2025                   20.38       1.11
+TG-108 parameters                       20.90       1.02
+analog runs: n = 400000, seed 34, se of B near target 0.8 %, 0.8 %

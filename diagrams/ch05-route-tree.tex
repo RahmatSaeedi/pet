@@ -1,0 +1,20 @@
+% Chapter 5: six questions for one product, top to bottom; a question that
+% settles the answer sends the product out to the left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{qq/.style={draw=c1, fill=c1!8, rounded corners=2pt, text width=47mm, align=center, minimum height=9.5mm},
+           an/.style={draw=cRule, fill=cFill, rounded corners=2pt, text width=58mm, align=center, minimum height=9.5mm}}
+  \foreach \k/\q/\a/\st in {
+    0/{۱. انرژی دستگاه ما برای ساختنش کافی است؟}/{نه: می‌خریم ($^{82}\mathrm{Sr}$)}/flow,
+    1/{۲. پیش از واپاشی از راه دور می‌رسد؟}/{نه: فقط در پردیس ($^{11}\mathrm{C}$، $^{13}\mathrm{N}$)}/flow,
+    2/{۳. ژنراتوری برایش هست؟}/{آری: ژنراتور ($^{68}\mathrm{Ga}$، $^{99\mathrm{m}}\mathrm{Tc}$)}/flow,
+    3/{۴. چه فعالیت ویژه‌ای لازم است؟}/{مسیرهای باحامل کنار می‌روند ($^{177}\mathrm{Lu}$، $^{64}\mathrm{Cu}$)}/flow,
+    4/{۵. با این تعداد دوز، کدام ارزان‌تر است؟}/{حجم سربه‌سر را با نیاز خودمان مقایسه کنیم}/flowinfo,
+    5/{۶. روزی که محموله نرسد چه می‌کنیم؟}/{پشتیبان ناهم‌نوع و مهلت تلفن}/flowinfo} {
+    \node[qq] (q\k) at (9.4,-1.45*\k) {\q};
+    \node[an] (a\k) at (2.2,-1.45*\k) {\a};
+    \draw[\st] (q\k) -- (a\k);}
+  \foreach \u/\v in {q0/q1, q1/q2, q2/q3, q3/q4, q4/q5} \draw[flow] (\u) -- (\v);
+\end{tikzpicture}}
+\end{document}

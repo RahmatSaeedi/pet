@@ -1,0 +1,85 @@
+# Chapter 15 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Benchmark values (tag b) were read from the IAEA-TECDOC-643 Vol. 3 PDF
+# (https://www-pub.iaea.org/MTCD/Publications/PDF/te_643v3_prn.pdf, accessed
+# 2026-11-21) on 130 dpi page images of App. G-0 (p. 12) and App. G-1
+# (pp. 24-39; research/ch15-notes.md). Values that Chapters 10-13 already
+# registered (hrr_anl.*, hrr_safety11.rods_bol_*, hrr_safety11.mc_fresh_*,
+# hrr_safety11.fresh_substitution_*, hrr.hcf_*, hrr_safety13.*) are used
+# from there and are not repeated.
+# Teaching values (tag c) carry ledger ids A-280 ... A-299.
+
+hrr_control15:
+  title_fa: "داده‌های منتشرشده کنترل و توزیع توان محک ایمنی (فصل ۱۵)"
+  blade_geometry_mm:
+    {value: {length: 600.0, width: 66.0, thickness: 3.18, absorber: 3.1, nickel_each_face: 0.04}, unit: mm, tag: b, name_fa: "ابعاد پره جاذب میله چنگالی (Ag-In-Cd و B4C): طول، پهنا، ضخامت کل، ضخامت جاذب، لایه نیکل هر رو", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 12; App. G-1 sec. 5.1 (p. 28)", note: "two blades per control element, between plates 1-3 and 21-23; the G-0 text prints the length as 600 m (typo for 600 mm, G-1 p. 28)"}
+  agincd_weight_fractions:
+    {value: {Ag: 0.805, In: 0.146, Cd: 0.049}, unit: "mass fraction", tag: b, name_fa: "ترکیب وزنی آلیاژ Ag-In-Cd", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 12"}
+  agincd_density:
+    {value: 9.32, unit: "g/cm3", tag: b, name_fa: "چگالی آلیاژ Ag-In-Cd", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 12", note: "partial densities Ag 7.50, In 1.36, Cd 0.46 g/cm3 (sum 9.32)"}
+  b4c_density:
+    {value: 2.52, unit: "g/cm3", tag: b, name_fa: "چگالی کاربید بور (بور طبیعی)", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 12"}
+  hf_density:
+    {value: 13.3, unit: "g/cm3", tag: b, name_fa: "چگالی هافنیم طبیعی", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 12"}
+  five_group_bounds_eV:
+    {value: [1.0e+7, 8.209e+5, 5.531e+3, 1.855, 0.6249, 2.53e-4], unit: eV, tag: b, name_fa: "مرزهای پنج گروه انرژی محاسبه ارزش میله و ضریب قله ANL", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 1 (p. 16)"}
+  agincd_sigma_a_5g:
+    {value: {Cd: [0.0309, 0.2451, 3.2594, 27.098, 2053.8], In-113: [0.2327, 0.5286, 20.148, 48.177, 6.1700], In-115: [0.1166, 0.3790, 10.297, 440.90, 127.52], Ag-107: [0.0806, 0.5760, 4.8383, 6.2099, 18.916], Ag-109: [0.0432, 0.3600, 11.961, 22.602, 49.097]}, unit: b, tag: b, name_fa: "سطح مقطع جذب پنج‌گروهی مواد Ag-In-Cd (از برش‌های مونت‌کارلو، قلب HEU تازه)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 16 (p. 32)", note: "Cd is the natural element; groups as five_group_bounds_eV"}
+  b10_sigma_a_5g:
+    {value: [0.3293, 2.1033, 59.850, 583.19, 1807.4], unit: b, tag: b, name_fa: "سطح مقطع جذب پنج‌گروهی B-10 در پره B4C (قلب HEU)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 17 (p. 32)"}
+  a_values_leu:
+    {value: {AgInCd: [657.23, 102.71, 6.1855, 1.0406, 0.7899], B4C: [323.84, 51.081, 2.2945, 0.7200, 0.7104], Hf: [702.82, 104.86, 4.4897, 0.8683, 1.2452]}, unit: "", tag: b, name_fa: "پارامتر a = λΣtr (فاصله برون‌یابی پره ضرب در سطح مقطع ترابرد محیط) در پنج گروه، قلب LEU تازه", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 19 (p. 33) and Eq. (1) (p. 28)"}
+  a_values_heu_agincd:
+    {value: [663.38, 101.38, 6.0516, 1.0549, 0.7834], unit: "", tag: b, name_fa: "همان پارامتر a برای پره Ag-In-Cd در قلب HEU تازه (برای وارسی با سطح مقطع‌های جدول ۱۶)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 19 (p. 33)"}
+  absorption_shares_leu:
+    {value: {AgInCd: {Ag-107: 11.406, Ag-109: 25.830, In-113: 0.437, In-115: 21.408, Cd: 40.755, Ni: 0.165}, B4C: {B-10: 99.800, B-11: 0.001, C: 0.003, Ni: 0.096}, Hf: {Hf-174: 0.503, Hf-176: 1.954, Hf-177: 69.407, Hf-178: 15.111, Hf-179: 9.926, Hf-180: 3.099}}, unit: "% of absorptions in the blade", tag: b, name_fa: "سهم هر هسته از جذب در پره، قلب LEU تازه (مونت‌کارلو)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Tables 13-15 (pp. 31-32)"}
+  agincd_thermal_share_leu:
+    {value: {Ag-107: 3.179, Ag-109: 7.714, In-113: 0.015, In-115: 6.918, Cd: 39.843, Ni: 0.113}, unit: "% of absorptions in the blade, group 5 (< 0.625 eV) only", tag: b, name_fa: "سهم گروه حرارتی (گروه ۵) از جذب پره Ag-In-Cd، قلب LEU تازه", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 13 (p. 31)"}
+  mc_fresh_leu_b4c_hf:
+    {value: {B4C: {keff: 0.99873, sigma: 0.00329, drho_pct: 14.95, drho_sigma_pct: 0.40}, Hf: {keff: 1.03900, sigma: 0.00305, drho_pct: 11.07, drho_sigma_pct: 0.36}}, unit: "-, %", tag: b, name_fa: "ضریب تکثیر و ارزش چهار پره B4C و Hf در قلب LEU تازه (مونت‌کارلوی VIM)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 10 (p. 29)"}
+  diff_fresh_leu_b4c_hf:
+    {value: {B4C: {keff: 0.99110, drho_pct: 15.39}, Hf: {keff: 1.03407, drho_pct: 11.20}}, unit: "-, %", tag: b, name_fa: "ضریب تکثیر و ارزش چهار پره B4C و Hf در قلب LEU تازه (پخش)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 11 (p. 29)", note: "Ag-In-Cd row is hrr_safety11.diff_fresh_keff; ratio diffusion/MC 1.026 (Ag-In-Cd), 1.029 (B4C), 1.012 (Hf)"}
+  rod_positions_leu:
+    {value: {withdrawn_pct: [0, 10, 20, 33, 50, 67, 85, 100], tip_height_cm: [0.0, 6.0, 12.0, 19.8, 30.0, 40.2, 51.0, 60.0], keff: [0.89729, 0.90179, 0.91236, 0.93664, 0.97055, 0.99827, 1.01769, 1.02341], rho_pct: [-11.45, -10.89, -9.61, -6.76, -3.03, -0.17, 1.74, 2.29], rel_out_pct: [13.74, 13.18, 11.90, 9.05, 5.32, 2.46, 0.55, 0.0]}, unit: "%, cm, -, % dk/k, % dk/k", tag: b, name_fa: "واکنش‌پذیری قلب LEU آغاز چرخه بر حسب موقعیت چهار میله Ag-In-Cd (مدل سه‌بعدی پخش ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Tables 20 and 21 (pp. 34-35)", note: "rod tip height above the bottom of the fuel meat; rods enter from the top; dollars with beta_eff 0.007275"}
+  rods_2d_3d_dollar_leu:
+    {value: {out_2d: 3.16, out_3d: 3.15, in_2d: -16.73, in_3d: -15.74}, unit: "$", tag: b, name_fa: "مقایسه واکنش‌پذیری قلب LEU با میله‌های بیرون و درون در مدل دوبعدی مشخص‌شده و مدل سه‌بعدی", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 p. 35"}
+  critical_withdrawn_pct_leu:
+    {value: 68, unit: "% withdrawn", tag: b, name_fa: "موقعیت تقریبی بحرانی چهار میله در قلب LEU آغاز چرخه (برون‌کشیده)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 p. 36", note: "'about 68 %' as printed"}
+  cea_xenon_leu:
+    {value: {BOL: [1.0758, 1.0394], EOL: [1.05468, 1.01913]}, unit: "keff without xenon, keff with equilibrium xenon (local flux), 20 % fuel", tag: b, name_fa: "ضریب تکثیر قلب LEU محک، بی زنون و با زنون تعادلی، محاسبه CEA", source: "IAEA-TECDOC-233 App. F-5 Table 2 (p. 558)", note: "page image read 2026-12-11; the report prints the relative change of k (3.47 and 3.43 %); the worths 3255 and 3307 pcm are 1/k_with - 1/k_without"}
+  rod_worth_interatom_leu:
+    {value: {AgInCd: {fresh: 11.7, BOL: 14.2}, boron: {fresh: 15.3, BOL: 18.3}}, unit: "% delta rho", tag: b, name_fa: "ارزش چهار میله چنگالی در قلب LEU محک، محاسبه INTERATOM: قلب تازه و قلب آغاز چرخه", source: "IAEA-TECDOC-643 Vol. 3 App. G-2 Table 2.6-1 (p. 75)", note: "page image read 2026-12-11; delta rho = (k1 - k2)/(k1 k2); four-group x-y diffusion with absorption rates adjusted to transport calculations"}
+  axial_factor_curves_leu:
+    {value: {CFE-1: {rods100: 1.27, rods50: 1.63}, SFE-1: {rods100: 1.28, rods50: 1.50}}, unit: "largest over mean of the axial power curve", tag: b, name_fa: "ضریب قله محوری مجموعه کنترل CFE-1 و مجموعه استاندارد SFE-1 با بانک بیرون و بانک تا نیمه راه", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Figs 8 and 9 (p. 38)", note: "read from the printed curves on an enlarged page image, 18 points each, trapezoidal mean over 60 cm, 2026-12-11; good to about 2 %"}
+  axial_peak_cosine:
+    {value: 1.31, unit: "", tag: b, name_fa: "ضریب قله محوری قراردادی: بیشینه به میانگین کسینوس بریده با طول برون‌یابی ۸ سانتی‌متر برای سوخت ۶۰ سانتی‌متری", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 4 (p. 25)"}
+  axial_peak_rods50_factor:
+    {value: 1.15, unit: "", tag: b, name_fa: "افزایش تقریبی قله محوری توان وقتی چهار میله ۵۰ درصد بیرون‌اند (نسبت به میله‌های کاملاً بیرون)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 4 (p. 25) and Table 22 (p. 39)", note: "peak about 20 cm above the bottom of the fuel (p. 36)"}
+  peak_power_density_leu:
+    {value: {CFE-1: {rods50: 249, rods100: 218}, SFE-1: {rods50: 289, rods100: 252}}, unit: "W/cm3 (midplane mesh point of peak power; volume basis not stated by TECDOC-643 — Ch 19 shows by hand it is the homogenized cell, not the meat)", tag: b, name_fa: "چگالی توان بیشینه در CFE-1 و SFE-1 قلب LEU با میله‌های ۵۰ و ۱۰۰ درصد بیرون", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 22 (p. 39)"}
+  peaking_leu_separate:
+    {value: {None: [1.015, 1.558, 1.581, 1.02354], CFE-1: [1.314, 1.332, 1.750, 1.02848], SFE-1: [1.101, 1.552, 1.709, 1.02568], SFE-3: [1.440, 1.427, 2.055, 1.03698]}, unit: "radial, local, radial x local, keff", tag: b, name_fa: "ضریب‌های قله شعاعی و موضعی قلب LEU آغاز چرخه (مجموعه با ناحیه‌های جدای سوخت و غیرسوخت) و جانشانی مجموعه تازه", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 9 (p. 26)", note: "None: limiting element SFE-1 with 5 % burnup; SFE-3 for information only (a hypothetical loading error). Aluminium-block trap (safety benchmark). The reactivity changes are hrr_safety11.fresh_substitution_mk"}
+  peaking_leu_homogenized:
+    {value: {None: [1.025, 1.522, 1.560, 1.03020], CFE-1: [1.301, 1.309, 1.703, 1.03512], SFE-1: [1.112, 1.522, 1.692, 1.03237], SFE-3: [1.450, 1.458, 2.114, 1.04385]}, unit: "radial, local, radial x local, keff", tag: b, name_fa: "همان ضریب‌ها با مجموعه‌های همگن‌شده روی سطح مقطع ۷٫۷ در ۸٫۱ سانتی‌متر", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 9a (p. 27)", note: "homogenized element models give keff about 0.6 % dk/k higher"}
+  peaking_definitions:
+    {value: "radial = mean midplane power in an element / mean midplane power in all fuel elements; local = maximum midplane power in the element / mean midplane power in the element (edge of the mesh interval)", unit: "", tag: b, name_fa: "تعریف ضریب قله شعاعی و موضعی در محاسبه ANL", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 4 (pp. 24-25)"}
+
+ch15:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۱۵ (کنترل واکنش‌پذیری و طراحی قلب)"
+  sheet_slab:
+    {value: {a_cm: 60.0, kinf: 1.30, L2_cm2: 50.0, sep_cm: [2, 4, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50]}, unit: "cm, -, cm2, cm", tag: c, name_fa: "تیغه برهنه تک‌گروهی آموزشی با دو ورقه جاذب سیاه: پهنا، ضریب تکثیر بی‌نهایت، مساحت مهاجرت و فاصله دو ورقه", ledger: A-280, note: "M2 50 cm2 close to the HRR fuel (Ch 10: 49.68); width close to the HRR core width"}
+  b10_fraction:
+    {value: 0.199, unit: "atom fraction", tag: c, name_fa: "کسر اتمی B-10 در بور طبیعی برای حساب دستی پره B4C", ledger: A-281, note: "inside the CIAAW interval [0.189, 0.204] (https://www.ciaaw.org/boron.htm, accessed 2026-11-21)"}
+  absorber_burn:
+    {value: {phi_th: 1.0e+14, years: [1, 5, 10, 20], full_power_days_per_year: 250}, unit: "n/(cm2 s), a, d/a", tag: c, name_fa: "شار حرارتی آموزشی سطح پره و روزهای توان کامل در سال برای برآورد سوختن جاذب", ledger: A-282, note: "teaching values; not an operating pattern"}
+  trap_loads:
+    {value: [0.0, 0.005, 0.01, 0.02, 0.03, 0.05], unit: "1/cm (added thermal absorption smeared over the trap position)", tag: c, name_fa: "جذب افزوده هدف‌ها در تله شار (سطح مقطع جذب حرارتی، میانگین روی حجم تله شار)", ledger: A-283, note: "same range as Ch 10's A-185"}
+  trap_loads_limit:
+    {value: [0.1, 0.3, 1.0, 3.0, 10.0, 30.0], unit: "1/cm (added thermal absorption smeared over the trap position)", tag: c, name_fa: "جذب افزوده هدف‌ها در تله شار برای دیدن حد اشباع", ledger: A-283, note: "continues trap_loads to an almost black trap; a test of the formula, not a target"}
+  rod_worth_monte_carlo:
+    {value: {k_file: research/ch15-montecarlo/results-k.txt, map_water: research/ch19-montecarlo/results/map-water-rods-out.txt, map_aluminium: research/ch19-montecarlo/results/map-aluminium-rods-out.txt, xenon_per_b_cm: 1.884e-8}, unit: "file names, atoms per barn and cm", tag: c, name_fa: "محاسبه مونت‌کارلوی این کتاب برای قلب محک با دو گونه تله شار و با میله‌های گوناگون در قلب", ledger: A-287, note: "computed for this book (review of Chapter 15, 2026-12-11): continuous energy, ENDF/B-VIII.0 data, plates and absorber blades explicit, benchmark burnup map, equilibrium xenon uniform in the fuel; not a published value. The two maps (rods out) come from the runs of the review of Chapter 19 (research/ch19-montecarlo, 2026-12-11): the same program with real plates, meat 6.3 cm wide and 0.7 cm without fuel on each side, two runs of 20 million histories per trap; they replace the maps of research/ch15-montecarlo, which spread the fuel over 7.7 cm while the core mean was taken with 6.3 cm. k_file stays with the runs of the review of Chapter 15. companion/ch15/montecarlo.py reads the files, so no number of these runs is typed. Good for ratios and differences of states of one core, not for the value of k"}
+  loading_patterns:
+    {value: {benchmark: "BOL map of ch11.core_map", reversed: "every 5 % element becomes 45 % and every 45 % element 5 % (fresh fuel next to the trap; mean burnup 25.8 % instead of 24.2 %)", scatter: "the same 8 x 5 %, 6 x 25 % and 7 x 45 % elements spread without order (rows W 25 5 45 25 W / 45 C 5 25 C 5 / 5 45 25h T 25h 45 5 / 5 C 25 5 C 45 / W 25 45 5 45 W; h = half an element)"}, unit: "", tag: c, name_fa: "سه الگوی بارگذاری آموزشی با همان مجموعه‌های سوختگی محک", ledger: A-284, note: "rearrangements of the benchmark burnup states; not a fuel-management scheme"}
+  core_options:
+    {value: {compact: ["W G G G W", "W 5 25 5 W", "5 C 45 C 5", "25 45 T 45 25", "5 C 45 C 5", "W 5 25 5 W", "W G G G W"], larger: ["W G G G G G W", "W 5 25 25 25 5 W", "5 C 45 45 45 C 5", "25 45 45 T 45 45 25", "5 C 45 45 45 C 5", "W 5 25 25 25 5 W", "W G G G G G W"]}, unit: "core-map rows as ch11.core_map", tag: c, name_fa: "دو قلب آموزشی برای سنجش: فشرده و بزرگ‌تر از محک، با همان مجموعه‌ها", ledger: A-285, note: "teaching layouts for the trade study only; not designs"}
+  design_targets:
+    {value: {trap_flux_per_MW_min_rel: 1.10, peaking_rl_max: 2.2, cycle_days_min: 30.0}, unit: "relative to the benchmark model, -, full-power days", tag: c, name_fa: "هدف‌های آموزشی حلقه طراحی (برای نشان دادن روش؛ حد یا معیار پذیرش نیستند)", ledger: A-286, note: "teaching numbers chosen to make the iteration visible; NOT limits, setpoints or acceptance criteria. peaking_rl_max 2.0 -> 2.2 on 2026-12-11, when the shared two-dimensional model went from 6 to 12 cells per pitch and every model value of R x L rose with it"}

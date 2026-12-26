@@ -1,0 +1,12 @@
+% Chapter 58: upper bound of the rate after n clean results
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, xmode=log, ymode=log, width=112mm, height=68mm, xmin=1, xmax=3500, ymin=0.05, ymax=130, xtick={1,3,10,100,1000}, xticklabels={$1$,$3$,$10$,$100$,$1000$}, ytick={0.1,1,10,100}, yticklabels={$0.1$,$1$,$10$,$100$}, xlabel={شمار نتیجه بی‌رشد، پشت سر هم}, ylabel={کران نرخ آلودگی (درصد)}]
+    \addplot[s1] table[x=n, y=bound, col sep=comma] {data/ch58-zero.csv};
+    \fill[c1] (axis cs:3,63.2) circle (2pt) (axis cs:100,2.95) circle (2pt) (axis cs:3000,0.0998) circle (2pt);
+    \node[text=cInk, anchor=south west] at (axis cs:3.2,64) {سه اجرا: $63$}; \node[text=cInk, anchor=south west] at (axis cs:105,3.0) {صد دسته: $3$}; \node[text=cInk, anchor=east] at (axis cs:2500,0.095) {$3000$ ویال: $0.1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

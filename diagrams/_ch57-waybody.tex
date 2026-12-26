@@ -1,0 +1,20 @@
+% "The way of one vial": five stations of Part X, right to left.
+% Shared body; Chapters 57 to 61 reuse it. Before \input, define one switch per station, "on" (lit) or "off":
+%   \WA cyclotron   \WB hot cell   \WC quality laboratory   \WD package   \WE imaging department
+\def\wayon{on}
+\tikzset{
+  way/.style    = {draw=cInkB, line width=0.6pt, rounded corners=2pt, minimum width=23mm,
+                   minimum height=14mm, text width=21mm, align=center, inner sep=1mm,
+                   font=\footnotesize, text=cInk},
+  wayoff/.style = {way, draw=cRule, fill=white, text=cMuted}}
+\newcommand{\WayBox}[5]{% x, switch, colour, name, text
+  \ifx#2\wayon \node[way, fill=#3!16, draw=#3, line width=0.9pt] (#4) at (#1,0) {#5};%
+  \else \node[wayoff] (#4) at (#1,0) {#5};\fi}
+\babelsublr{\begin{tikzpicture}
+  \WayBox{12}{\WA}{c5}{wa}{سیکلوترون}
+  \WayBox{9}{\WB}{c1}{wb}{سلول داغ}
+  \WayBox{6}{\WC}{c3}{wc}{آزمایشگاه کیفیت}
+  \WayBox{3}{\WD}{c2}{wd}{بسته}
+  \WayBox{0}{\WE}{c4}{we}{بخش تصویربرداری}
+  \foreach \u/\v in {wa/wb, wb/wc, wc/wd, wd/we} \draw[flow, draw=cInkB] (\u) -- (\v);
+\end{tikzpicture}}

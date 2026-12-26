@@ -1,0 +1,16 @@
+% Chapter 45: record spectrum, band of 100 records, UHS
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, legend style={legend columns=2}, xmode=log, xlabel={دوره تناوب ($\mathrm{s}$)}, ylabel={شبه‌شتاب ($g$)}, xmin=0.02, xmax=3, ymin=0, ymax=1.5, xtick={0.02,0.05,0.1,0.2,0.5,1,2}, xticklabels={$0.02$,$0.05$,$0.1$,$0.2$,$0.5$,$1$,$2$}]
+\addplot[draw=none, forget plot, name path=lo] table[x=T,y=lo,col sep=comma]{data/ch45-band.csv};
+\addplot[draw=none, forget plot, name path=hi] table[x=T,y=hi,col sep=comma]{data/ch45-band.csv};
+\addplot[fill=c1!14, draw=none] fill between[of=lo and hi];
+\addlegendentry{دوسوم میانی صد رکورد}
+\addplot[s1] table[x=T,y=rec,col sep=comma]{data/ch45-band.csv};
+\addlegendentry{رکورد فصل}
+\addplot[s2, mark=*, mark options={solid}, mark size=1.6pt] table[x=T,y=sa,col sep=comma]{data/ch45-uhs.csv};
+\addlegendentry{طیف خطر یکنواخت}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

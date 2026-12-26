@@ -1,0 +1,12 @@
+equal-area radius R (benchmark) .. 22.72 cm
+active height H .................. 60 cm
+benchmark extrapolation length ... 8 cm
+
+case                   B2 1/cm2  radial   axial   total
+-------------------  ----------  ------  ------  ------
+d = 0 (closed form)  1.3945e-02  2.3161  1.5708  3.6382
+axial 8 cm only      1.2912e-02  2.3161  1.3111  3.0368
+8 cm on all faces    7.8368e-03  1.5305  1.3111  2.0066
+side 8 cm only       8.8696e-03  1.5305  1.5708  2.4040
+closed form J0/(2 J1) x pi/2 ..... 3.6382
+ANL buckling (TECDOC-233 F-1) .... 7.8367e-03 1/cm2

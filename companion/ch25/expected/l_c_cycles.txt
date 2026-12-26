@@ -1,0 +1,14 @@
+A stop of 1 d inside a 14 d Lu-177 irradiation (loss of EOB activity,
+percentage of the uninterrupted EOB activity of the same model)
+ts d  plain fix  plain ext  burn fix  burn ext  Ch14 fix  Ch14 ext
+----  ---------  ---------  --------  --------  --------  --------
+1          3.69       0.33     -0.07      0.44      3.69      0.33
+7          6.90       3.22      3.73      3.82      6.90      3.22
+13        12.90       8.63      9.40      8.85     12.90      8.63
+plain = constant target, no burn-out (the Ch 14 model);
+burn = target depletion and Lu-177 burn-out; fix = target out at
+the planned time; ext = irradiation resumed and end delayed
+
+EOB activity per atom, 14 d, burn-out .. 0.22692
+EOB activity per atom, 14 d, plain .. 0.37663
+ratio burn-out / plain ........... 0.6025

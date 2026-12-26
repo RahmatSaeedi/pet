@@ -1,0 +1,15 @@
+% Chapter 36: self-limited peak power of the 1.50 dollar ramp against the feedback scale. Numbers: l_f_selflimit.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=100mm, height=60mm, xmin=0.3, xmax=1.7, ymin=0, ymax=800,
+      xtick={0.5,1,1.5}, xlabel={ضریب پسخوراند نسبت به همایون}, ylabel={قله توان ($\mathrm{MW}$)}]
+    \addplot[c5, line width=1pt, dash pattern=on 3pt off 2pt, domain=0.4:1.65, samples=60] {306/x};
+    \addplot[only marks, mark=*, mark size=2.4pt, c1] coordinates {(0.5,612) (1,306) (1.5,204)};
+    \node[note, anchor=south west] at (axis cs:0.54,612) {$612$};
+    \node[note, anchor=south west] at (axis cs:1.03,312) {$306$};
+    \node[note, anchor=south west] at (axis cs:1.5,215) {$204$};
+    \node[note, anchor=west] at (axis cs:0.8,560) {خط‌چین: $306/\gamma$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

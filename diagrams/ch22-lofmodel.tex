@@ -1,0 +1,20 @@
+% Chapter 22: structure of the LOF teaching model: four sub-systems and
+% their couplings.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, node distance=10mm]
+  \tikzset{c/.style={minimum width=40mm, minimum height=11mm, text width=38mm, align=center}}
+  \node[blkA, c] (n) at (6,3) {نوترون‌ها\\ سینتیک نقطه‌ای فصل ۱۲};
+  \node[blkC, c] (h) at (0,3) {گرما\\ آنی + گروه‌های واپاشی + اکتینیدها};
+  \node[blkB, c] (t) at (0,0) {دما\\ دو گره، فصل ۱۳};
+  \node[blkD, c] (w) at (6,0) {جریان\\ پمپ، اصطکاک، شناوری};
+  \draw[flow] (n) -- node[note, above] {توان شکافت} (h);
+  \draw[flow] (h) -- node[note, left] {توان گرمایی} (t);
+  \draw[flow] ([yshift=2mm]w.west) -- node[note, above] {دبی، $hA(W)$} ([yshift=2mm]t.east);
+  \draw[flow] ([yshift=-2mm]t.east) -- node[note, below] {دمای آب: شناوری} ([yshift=-2mm]w.west);
+  \draw[flow] (t) -- node[note, pos=0.35, above, sloped] {پسخوراند دما} (n);
+  \node[blkWarn, c, above=8mm of n] (s) {فرمان خاموشی در ۸۵ درصد دبی اسمی};
+  \draw[flowinfo] (w.east) -- ++(0.6,0) |- (s.east);
+  \draw[flow] (s) -- (n);
+\end{tikzpicture}}
+\end{document}

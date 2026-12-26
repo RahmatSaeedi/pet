@@ -1,0 +1,22 @@
+% Chapter 10: reflector savings against reflector thickness, two-group
+% (exact) and one-group (thermal constants), water and graphite.
+% Data: diagrams/data/ch10-savings.csv (companion/ch10/we2_savings.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=40, ymin=0, ymax=12.5,
+      xtick={0,5,10,15,20,25,30,35,40}, ytick={0,2,4,6,8,10,12},
+      xlabel={ضخامت بازتابنده $T$ (cm)}, ylabel={صرفه‌جویی بازتابنده $\delta$ (cm)}]
+    \addplot[s1] table[x=t, y=w2, col sep=comma] {data/ch10-savings.csv};
+    \addplot[sInk] table[x=t, y=g2, col sep=comma] {data/ch10-savings.csv};
+    \addplot[color=c1, line width=1.1pt, dotted] table[x=t, y=w1, col sep=comma] {data/ch10-savings.csv};
+    \addplot[color=cInk, line width=1.1pt, dotted] table[x=t, y=g1, col sep=comma] {data/ch10-savings.csv};
+    \draw[sLimit] (axis cs:14.89,0) -- (axis cs:14.89,8.9);
+    \node[note, anchor=west] at (axis cs:15.1,0.7) {برابری آب و گرافیت در $14.9\ \mathrm{cm}$};
+    \node[note, anchor=north] at (axis cs:31,8.85) {آب، نظریه دوگروهی};
+    \node[note, anchor=south] at (axis cs:34.5,11.5) {گرافیت، نظریه دوگروهی};
+    \node[note, anchor=north] at (axis cs:31,4.95) {آب، نظریه تک‌گروهی};
+    \node[note, anchor=south] at (axis cs:33,6.2) {گرافیت، نظریه تک‌گروهی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

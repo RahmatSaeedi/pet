@@ -1,0 +1,18 @@
+% Chapter 24: collision cascade with the energy halved at every collision; 200 eV in
+% aluminium gives four atoms of 50 eV = 2 E_d.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{ball/.style={circle, draw=c1, fill=c1!18, minimum size=10.5mm, inner sep=0pt, font=\small},
+           lst/.style={ball, draw=c2, fill=c2!20}}
+  \node[ball] (a) at (9,0) {$200$};
+  \node[ball] (b1) at (6,1.1) {$100$}; \node[ball] (b2) at (6,-1.1) {$100$};
+  \foreach \i/\y in {1/1.8,2/0.6,3/-0.6,4/-1.8} \node[lst] (c\i) at (3,\y) {$50$};
+  \draw[flow] (a) -- (b1); \draw[flow] (a) -- (b2);
+  \draw[flow] (b1) -- (c1); \draw[flow] (b1) -- (c2); \draw[flow] (b2) -- (c3); \draw[flow] (b2) -- (c4);
+  \draw[draw=c5, line width=0.9pt, dash pattern=on 5pt off 3pt] (1.7,-2.4) -- (1.7,2.4);
+  \node[note, text width=27mm, anchor=east] at (1.5,0) {آبشار این‌جا می‌ایستد: اتم ۵۰ الکترون‌ولتی پس از ضربه، اتم دیگری را جابه‌جا نمی‌کند};
+  \node[note] at (9,-2.9) {یک اتم}; \node[note] at (6,-2.9) {دو اتم}; \node[note] at (3,-2.9) {چهار اتم};
+  \node[note] at (9,2.75) {انرژی به الکترون‌ولت};
+\end{tikzpicture}}
+\end{document}

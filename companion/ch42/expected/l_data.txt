@@ -1,0 +1,14 @@
+1000 catalogues of 100 a; truth b = 0.9, nu(>=4.5) = 1.2/a
+defects: events below M 5.5 missed with prob 0.6 before year 50; magnitude
+  error sd 0.2
+case             mean N  mean b    sd b  nu(6.5)  rel sd  kept
+---------------  ------  ------  ------  -------  ------  ----
+clean             120.3  0.9135  0.0818  0.01917   0.369  1000
+defects, Mc 4.5    76.7  0.7076  0.0700  0.03097   0.326  1000
+defects, Mc 5.0    36.2  0.8314  0.1334  0.02244   0.434  1000
+defects, Mc 5.5    15.7  0.9541  0.2510  0.01987   0.502   935
+defects, Mc 6.0    10.9  1.1420  0.3103  0.03081   0.308    56
+true nu(>=6.5) = 0.01689 per year (truncated law)
+a bias is judged against the sd: bias/sd of b in each case
+    clean: +0.17, defects, Mc 4.5: -2.75, defects, Mc 5.0: -0.51, defects,
+    Mc 5.5: +0.22, defects, Mc 6.0: +0.78

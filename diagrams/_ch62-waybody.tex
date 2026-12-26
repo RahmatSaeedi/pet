@@ -1,0 +1,21 @@
+% "The life of the campus": six stations of Part XI, right to left.
+% Shared body; Chapters 62 to 69 reuse it. Before \input, define one switch per station, "on" (lit) or "off":
+%   \WA order   \WB review   \WC construction   \WD test   \WE operation   \WF end
+\def\wayon{on}
+\tikzset{
+  way/.style    = {draw=cInkB, line width=0.6pt, rounded corners=2pt, minimum width=20mm,
+                   minimum height=12mm, text width=18mm, align=center, inner sep=1mm,
+                   font=\footnotesize, text=cInk},
+  wayoff/.style = {way, draw=cRule, fill=white, text=cMuted}}
+\newcommand{\WayBox}[5]{% x, switch, colour, name, text
+  \ifx#2\wayon \node[way, fill=#3!16, draw=#3, line width=0.9pt] (#4) at (#1,0) {#5};%
+  \else \node[wayoff] (#4) at (#1,0) {#5};\fi}
+\babelsublr{\begin{tikzpicture}
+  \WayBox{13.5}{\WA}{c1}{wa}{سفارش}
+  \WayBox{10.8}{\WB}{c4}{wb}{بازبینی}
+  \WayBox{8.1}{\WC}{c2}{wc}{ساخت}
+  \WayBox{5.4}{\WD}{c3}{wd}{آزمون}
+  \WayBox{2.7}{\WE}{c1}{we}{بهره‌برداری}
+  \WayBox{0}{\WF}{c5}{wf}{پایان}
+  \foreach \u/\v in {wa/wb, wb/wc, wc/wd, wd/we, we/wf} \draw[flow, draw=cInkB] (\u) -- (\v);
+\end{tikzpicture}}

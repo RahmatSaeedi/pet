@@ -1,0 +1,14 @@
+two-cell fixed-source toy: A x = b, R = c . x
+A row 1 .......................... 0.300  -0.200
+A row 2 .......................... -0.200  0.250
+x (flux in cells 1, 2) ........... 7.14286  5.71429
+R = c2 x2 ........................ 0.057143
+adjoint y (A^T y = c) ............ 0.05714  0.08571
+check y . b = R .................. 0.057143
+relative sensitivities of R, adjoint vs re-solved (+-1 %):
+parameter   adjoint  re-solved
+---------  --------  ---------
+Sigma_a1   -0.71429   -0.71432
+Sigma_a2   -0.42857   -0.42858
+zeta       +0.14286   +0.14287
+S          +1.00000   +1.00000

@@ -1,0 +1,81 @@
+Chapter 62's single item, re-read: 12 units, 0.12 per a, lead 0.75 a
+mu = n lambda L .................. 1.0800
+S for 0.95 (this chapter's call) .. 4
+Chapter 62 key spares.count_for_target .. 4
+
+Seven items, stocked to the target of their class (A 0.99, B 0.95, C 0.80)
+item              cls   n     mu  S  P(K<S)      EBO  price
+----------------  ---  --  -----  -  ------  -------  -----
+ion_source          A   2  0.750  4  0.9927  0.00121     20
+primary_pump        A   3  0.240  3  0.9981  0.00012    120
+crane_gearbox       A   4  0.288  3  0.9968  0.00024    180
+monitor_detector    B  20  0.900  4  0.9865  0.00274     12
+hx_plate_set        B   2  0.090  2  0.9962  0.00012    160
+valve_actuator      B  30  0.600  3  0.9769  0.00379     12
+io_module           C  60  1.200  3  0.8795  0.04331      6
+total price of the class-target stock .. 510 relative units
+sum of EBO at that stock ......... 0.05153
+
+Greedy by EBO reduction per price, budget 400
+item              cls  S gr  S cl  P(K<S) gr  target   EBO gr   EBO cl
+----------------  ---  ----  ----  ---------  ------  -------  -------
+ion_source          A     5     4     0.9989    0.99  0.00015  0.00121
+primary_pump        A     3     3     0.9981    0.99  0.00012  0.00012
+crane_gearbox       A     2     3     0.9657    0.99  0.00345  0.00024
+monitor_detector    B     6     4     0.9997    0.95  0.00005  0.00274
+hx_plate_set        B     1     2     0.9139    0.95  0.00393  0.00012
+valve_actuator      B     5     3     0.9996    0.95  0.00004  0.00379
+io_module           C     8     3     1.0000    0.80  0.00001  0.04331
+items whose class target the greedy stock misses .. 2
+price spent, greedy .............. 399
+sum of EBO, greedy ............... 0.00775
+sum of EBO, class stock .......... 0.05153
+
+Pooling: Chapter 62's 12 units as 3 sites of 4, target 0.95
+mu per site ...................... 0.3600
+S per site ....................... 3
+S total, separate pools .......... 9
+S, one pool ...................... 4
+sites  sep 0.95  pool 0.95  sep 0.99  pool 0.99
+-----  --------  ---------  --------  ---------
+1             4          4         5          5
+2             6          4         8          5
+3             9          4         9          5
+4             8          4        12          5
+6            12          4        18          5
+
+Turnaround: fixed against lognormal (log-sd 0.8), same mean 0.75 a
+S  Poisson  fixed L       se  lognormal       se  (logn-P)/se
+-  -------  -------  -------  ---------  -------  -----------
+1  0.66040  0.66117  0.00053    0.65930  0.00064        -1.73
+2  0.29364  0.29296  0.00067    0.29424  0.00076         0.78
+3  0.09559  0.09509  0.00048    0.09473  0.00052        -1.66
+4  0.02429  0.02354  0.00024    0.02426  0.00027        -0.12
+runs ............................. 400
+failures per run ................. 2000
+
+Stockout wait inside the cyclotron chain MTTR (A-1307)
+part-demand rate  phi / MTBF ..... 0.01250 per d
+mean orders open  mu = d L ....... 0.3750
+S  exact E[wait] d  simulated      se  diff/se  phi E[wait] d  P(empty)
+-  ---------------  ---------  ------  -------  -------------  --------
+0          30.0000    30.0000  0.0000        -        15.0000    1.0000
+1           4.9831     4.9738  0.0211    -0.44         2.4916    0.3127
+2           0.5850     0.5696  0.0064    -2.39         0.2925    0.0550
+3           0.0528     0.0550  0.0020     1.11         0.0264    0.0067
+part demands simulated per row ... 200000
+batches for the se of the mean ... 20
+
+S = 2 repeated: five independent seeds of one million demands
+mean of the five ................. 0.5839 d
+se from the spread of the five ... 0.0017 d
+exact ............................ 0.5850 d
+difference / se .................. -0.64
+
+S  MTTR d        A  days lost /250
+-  ------  -------  --------------
+0  15.900  0.71556           71.11
+1   3.392  0.92184           19.54
+2   1.192  0.97105            7.24
+3   0.926  0.97736            5.66
+active + admin parts of MTTR (A-1302) .. 0.900 d

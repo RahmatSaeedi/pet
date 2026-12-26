@@ -1,0 +1,22 @@
+Capture data of reactor targets (Atlas 2006 via PM2012)
+I_1/v = 2 sigma0 sqrt(E0/E_cd), E0 = 0.0253 eV, E_cd = 0.5 eV
+
+target  sigma0 b      g  I0 b  I_1/v b  I0/I_1/v
+------  --------  -----  ----  -------  --------
+Cu-63        4.5      1  4.97    2.024      2.45
+Co-59      37.18      1    74    16.73      4.42
+Au-197     98.65  1.005  1550    44.38      34.9
+Lu-176      2020  1.758  1087    908.8       1.2
+Yb-176      2.85      -   6.9    1.282      5.38
+Mo-98       0.13  1.001   6.7  0.05849       115
+Te-130     0.195  1.001   0.4  0.08773      4.56
+
+Lu-176: first resonance at 0.1413 eV; capture rebuilt
+from the resolved resonances (single-level, 0 K)
+E eV    Lu-176 sigma b  Cu-63 1/v b
+------  --------------  -----------
+0.0253            2087        4.500
+0.0632            2674        2.847
+0.1413       1.292e+04        1.904
+0.5000           63.63        1.012
+1.0000           33.21        0.716

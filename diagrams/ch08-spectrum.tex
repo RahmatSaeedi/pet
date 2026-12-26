@@ -1,0 +1,22 @@
+% Chapter 8: neutron spectrum per unit lethargy of the HRR-like mixture
+% above 0.625 eV (ultra-fine solution, averaged on 400 bins) and the
+% four-group averages. Data: diagrams/data/ch08-spectrum.csv and
+% ch08-spectrum-4g.csv (companion/ch08/we4_fourgroup.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, log basis x=10, xmin=0.625, xmax=2e7,
+      ymin=0, ymax=9, clip=true, unbounded coords=jump,
+      xtick={1,100,10000,1000000},
+      xticklabels={$1$,$10^{2}$,$10^{4}$,$10^{6}$},
+      ytick={0,1,...,9},
+      xlabel={انرژی نوترون ($\mathrm{eV}$)},
+      ylabel={شار در واحد لتارژی، $E\phi(E)$ (نسبی)}]
+    \addplot[s1] table[x=E, y=phi, col sep=comma] {data/ch08-spectrum.csv};
+    \addplot[s2] table[x=E, y=phi, col sep=comma] {data/ch08-spectrum-4g.csv};
+    \legend{شبکه‌بندی فوق‌ریز, میانگین چهارگروهی}
+    \node[note, anchor=south] at (axis cs:30,1.25) {تشدیدهای $^{238}\mathrm{U}$};
+    \node[note, anchor=south] at (axis cs:3e5,7.6) {طیف شکافت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

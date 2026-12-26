@@ -1,0 +1,15 @@
+one fact kept in k places; each copy stale with probability p
+p (per copy) ..................... 0.020
+
+k   pairs  P(some copy stale)  P(copies disagree)
+1       0           0.0200              0.0000
+2       1           0.0396              0.0396
+3       3           0.0588              0.0588
+5      10           0.0961              0.0961
+8      28           0.1492              0.1492
+
+the book's own hand-over files
+book files read 2026-12-03 (counts are of that day)
+leaf keys published .............. 654
+values equal across two chapters .. 0
+keys read by another chapter ..... 200

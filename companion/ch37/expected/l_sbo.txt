@@ -1,0 +1,22 @@
+Loss of electrical power: flywheel coastdown at 10 MW (A-422)
+flywheel time constant (hyperbolic) .. 14.78 s
+flow trip (85 %) at .............. 2.61 s
+flow reaches 15 % at ............. 84.0 s
+first fuel maximum ............... 57.57 C at 2.8 s
+core flow passes zero at ......... 354.8 s
+second fuel maximum .............. 60.68 C at 357 s
+core flow at 1 h (negative = upward) .. -1.891 kg/s
+decay power at 1 h ............... 114.2 kW
+coolant rise across the core at 1 h .. 14.4 K
+pool heat-up rate at 1 h ......... 0.495 K/h
+
+Timeline (s after the loss of the pump supply)
+event                     time s
+------------------------  ------
+flow falls to 85 %: trip     2.6
+flow at 15 %                84.0
+core flow reverses         354.8
+second fuel maximum        357.5
+one hour                  3600.0
+(no electrical supply is assumed after the event; the passive
+ response only; U-216: valve logic is not modelled)

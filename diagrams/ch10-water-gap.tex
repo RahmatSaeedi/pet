@@ -1,0 +1,17 @@
+% Chapter 10: water gap in a fuel lattice (WE 10-9): thermal flux at the
+% gap centre and power density in the first fuel cell, both relative to the
+% fuel 20 cm from the gap face, against the gap width.
+% Data: diagrams/data/ch10-water-gap.csv (companion/ch10/we9_water_gap.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=12, ymin=0.8, ymax=4.6,
+      xtick={0,2,4,6,8,10,12}, ytick={1,2,3,4},
+      xlabel={پهنای شکاف پر از آب $w$ (cm)}, ylabel={نسبت به سوخت در فاصله $20\ \mathrm{cm}$}]
+    \addplot[s2, mark=square*, mark size=1.3pt, mark options={solid}] table[x=w, y=flux, col sep=comma] {data/ch10-water-gap.csv};
+    \addplot[s5, mark=triangle*, mark size=1.5pt, mark options={solid}] table[x=w, y=power, col sep=comma] {data/ch10-water-gap.csv};
+    \node[note, anchor=south, text=cInk] at (axis cs:6.6,4.25) {شار حرارتی در وسط شکاف};
+    \node[note, anchor=north, text=cInk] at (axis cs:4.2,1.8) {چگالی توان سوخت کنار شکاف};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

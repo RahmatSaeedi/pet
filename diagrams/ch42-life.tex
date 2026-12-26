@@ -1,0 +1,14 @@
+% Chapter 42: lesson c-poisson: probability over 60 years against the return period. Data: ch42-life.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, xmode=log, ymode=log, xmin=10, xmax=1e5, ymin=5e-4, ymax=1.5, xlabel={دوره بازگشت $T$ (سال)}, ylabel={احتمال در شصت سال}]
+    \addplot[s2, domain=60:1e5, samples=20] {60/x};
+    \addplot[s1] table[x=T, y=p60, col sep=comma] {data/ch42-life.csv};
+    \fill[c5] (axis cs:100,0.4512) circle (1.8pt); \fill[c5] (axis cs:475,0.1187) circle (1.8pt); \fill[c5] (axis cs:2475,0.02395) circle (1.8pt); \fill[c5] (axis cs:10000,0.00598) circle (1.8pt);
+    \node[note, text=cInk, anchor=west] at (axis cs:130,0.52) {$T=100$: $0.45$}; \node[note, text=cInk, anchor=west] at (axis cs:620,0.14) {$T=475$: $0.12$};
+    \node[note, text=cInk, anchor=west] at (axis cs:3200,0.029) {$T=2475$: $0.024$}; \node[note, text=cInk, anchor=west] at (axis cs:13000,0.0075) {$0.006$};
+    \node[note, text=cInk, anchor=east] at (axis cs:38,0.45) {احتمال}; \node[note, text=cInk, anchor=west] at (axis cs:62,1.1) {تعداد مورد انتظار $60/T$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

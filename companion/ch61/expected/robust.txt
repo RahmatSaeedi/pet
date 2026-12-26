@@ -1,0 +1,37 @@
+Part 1: the same margin, once as activity, once as minutes
+largest difference in lost appointments .. 0.0e+00
+cases where minutes never make patients wait more .. 100.0 %
+Part 2: one van with the margin against two vans, by the share of days with a
+    common cause; and the joined plan (first vial for half of the patients
+    leaves the same margin earlier) on the same draws
+   joined plan against the margin: fewer; equal; more .. 69.0; 22.8; 8.2 % of
+    4000; less activity in 100 %
+common share 0.0: two vans lose fewer .. 51 % of 3995; equal in 5
+   joined plan against the margin: fewer; equal; more .. 70.0; 22.6; 7.4 % of
+    4000; less activity in 100 %
+common share 0.1: two vans lose fewer .. 48 % of 3994; equal in 6
+   joined plan against the margin: fewer; equal; more .. 68.7; 23.7; 7.6 % of
+    4000; less activity in 100 %
+common share 0.25: two vans lose fewer .. 42 % of 3998; equal in 2
+   joined plan against the margin: fewer; equal; more .. 69.2; 22.7; 8.1 % of
+    4000; less activity in 100 %
+common share 0.5: two vans lose fewer .. 34 % of 3997; equal in 3
+   joined plan against the margin: fewer; equal; more .. 0.0; 98.3; 1.7 % of
+    4000; less activity in 100 %
+common share 1.0: two vans lose fewer .. 0 % of 3145; equal in 855
+The same, by the size of the margin (common share 0.25)
+margin 5 to 15 min: two vans lose fewer .. 75 % of 3995
+margin 15 to 30 min: two vans lose fewer .. 43 % of 3998
+margin 30 to 45 min: two vans lose fewer .. 18 % of 4000
+Part 3a: order of stops, one van, activity at leaving as the cost
+nearest first is best ............ 42 % ; mean extra 7.8 %, 95th 34 %
+largest first is best ............ 11 % ; mean extra 25.4 %, 95th 73 %
+weight first is best ............. 26 % ; mean extra 14.4 %, 95th 51 %
+Part 3b: twice the activity buys one half-life, whatever the road and the
+    number of patients
+factor of a margin of one half-life .. 2.000
+Part 4: the range of the margin decides the first row of part 2 (common share
+    0)
+margin 5 to 25 min: two vans lose fewer .. 69 % of 3993
+margin 5 to 45 min: two vans lose fewer .. 50 % of 3999
+margin 5 to 90 min: two vans lose fewer .. 27 % of 3999

@@ -1,0 +1,13 @@
+Pool-boiling CHF of water at 1.7 bar (Kutateladze-Zuber form)
+h_fg rho_v^1/2 [sigma g drho]^1/4 .. 10.414 MW/m2
+q_CHF with K = 0.131 (~pi/24) .... 1.364 MW/m2
+q_CHF with K = 0.149 (large flat plate) .. 1.552 MW/m2
+Laplace length sqrt(sigma/(g drho)) .. 2.456 mm
+Taylor wavelength 2 pi sqrt(3) x Laplace .. 26.72 mm
+wall temperature jump at the hot-spot flux if h fell to h_x:
+h_x W/m2K  film drop K
+---------  -----------
+17580               33
+5000               116
+1000               578
+300               1926

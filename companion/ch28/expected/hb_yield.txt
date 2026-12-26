@@ -1,0 +1,74 @@
+Yield: step size, windows, saturation (extra numbers)
+step MeV    Y/proton  diff % vs step 0.01
+--------  ----------  -------------------
+3.00      1.3109e-03                -1.62
+1.00      1.4119e-03                +5.96
+0.50      1.3635e-03                +2.33
+0.10      1.3325e-03                +0.00
+0.01      1.3325e-03                +0.00
+
+Integrand and slab at two energies (O-18 in water)
+N_A theta / A (water) ............ 3.2760e+22 1/g
+sigma at 8 MeV ................... 232.0 mb
+S at 8 MeV ....................... 54.60 MeVcm2/g
+integrand n sigma/S at 8 ......... 1.392e-04 1/MeV
+dE per 0.5 mg/cm2 slab at 8 ...... 0.02730 MeV
+reactions per slab at 8 .......... 3.800e-06
+sigma at 18 MeV .................. 40.3 mb
+S at 18 MeV ...................... 28.40 MeVcm2/g
+integrand n sigma/S at 18 ........ 4.649e-05 1/MeV
+dE per 0.5 mg/cm2 slab at 18 ..... 0.01420 MeV
+reactions per slab at 18 ......... 6.601e-07
+protons per reaction ............. 750
+slab 8 MeV / slab 18 MeV, reactions per mg .. 5.76
+share of yield 18->12 MeV ........ 26.9 %
+share of yield 12->8 MeV ......... 33.1 %
+share of yield 8->3 MeV .......... 39.9 %
+dlnY/dlnE_in, finite step 17 -> 18 (mean over the step; at 18: 0.63) .. 0.641
+
+Windows: wider and lower ranges (relative to the chosen window)
+target  window    Y chosen   wide      Y wide  ratio  lower-2 ratio
+------  ------  ----------  -----  ----------  -----  -------------
+Ni64     12->9  6.8138e-04  18->9  1.4083e-03   2.07           1.47
+Zn68     14->9  1.4644e-03  18->9  2.1376e-03   1.46           1.22
+Y89      14->9  1.0305e-03  18->9  1.8287e-03   1.77           1.15
+
+Time to approach saturation
+product  T_half h  t(90 %) h
+-------  --------  ---------
+F-18        1.829        6.1
+Cu-64      12.701       42.2
+Ga-68       1.128        3.7
+Zr-89      78.410      260.5
+
+t/T   1-2^(-t/T)
+----  ----------
+0.25      0.1591
+0.50      0.2929
+1.00      0.5000
+2.00      0.7500
+3.00      0.8750
+4.00      0.9375
+5.00      0.9688
+Cu-64 2 h: lambda t .............. 0.10915
+Cu-64 2 h: exact factor .......... 0.10341
+linear estimate over exact ....... +5.6 %
+F-18 4 h factor .................. 0.780
+F-18 2 h factor .................. 0.531
+
+Computed against the register (two O-18 targets)
+computed two targets (after the foil) .. 258.6 GBq
+register ......................... 333.0 GBq
+computed/register ................ 0.777
+(register - computed)/register ... 22.3 %
+with +8 % sigma: computed/register .. 0.839
+
+Rehearsal day of Chapter 1 (A_sat without and with the foil)
+no foil: minutes for 45.5 GBq at 50 uA .. 18.35 min
+no foil: minutes for 9.0 GBq at 50 uA .. 3.47 min
+no foil: minutes for 7.2 GBq at 50 uA .. 2.77 min
+foil: minutes for 45.5 GBq at 50 uA .. 18.63 min
+foil: minutes for 9.0 GBq at 50 uA .. 3.51 min
+foil: minutes for 7.2 GBq at 50 uA .. 2.81 min
+ln-form check, 45.5 GBq: -(T/ln2) ln(1-A/Asat) .. 18.35 min
+T/ln2 for F-18 ................... 158.4 min

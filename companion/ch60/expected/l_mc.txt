@@ -1,0 +1,11 @@
+20000 simulated years per row, grid 0.25 d, seed 600
+case                 both up    one up    none %     se %   lost/a      se
+------------------  --------  --------  --------  -------  -------  ------
+windows staggered    0.94964   0.04976    0.0607  0.000879    81.52    0.14
+windows together     0.95494   0.03919    0.5872  0.000740    88.47    0.14
+
+scanner availability, simulation .. 0.97454
+  se ............................. 0.00006
+scanner availability, renewal formula .. 0.97439
+scanner availability, simple formula .. 0.97397
+both down, independent formula ... 0.0656 %

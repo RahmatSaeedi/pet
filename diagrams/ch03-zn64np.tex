@@ -1,0 +1,17 @@
+% Chapter 3 (WE 3-9): (n,p) excitation functions of Zn-64 and Ni-58,
+% TENDL-2019: positive Q-values, yet an effective threshold of a few MeV.
+% Data: diagrams/data/ch03-zn64np.csv (companion/ch03/we9_zn64np.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=20, ymin=0, ymax=700,
+      xlabel={انرژی نوترون (MeV)}, ylabel={سطح مقطع (mb)},
+      xtick={0,2,...,20}, ytick={0,100,...,700}]
+    \addplot[s1] table[x=E, y=zn64, col sep=comma] {data/ch03-zn64np.csv};
+    \addplot[s2] table[x=E, y=ni58, col sep=comma] {data/ch03-zn64np.csv};
+    \legend{{$^{64}\mathrm{Zn}(n,p)^{64}\mathrm{Cu}$}, {$^{58}\mathrm{Ni}(n,p)^{58}\mathrm{Co}$}}
+    \node[note, anchor=south] at (axis cs:11.5,265) {$^{64}\mathrm{Zn}$};
+    \node[note, anchor=south] at (axis cs:8,650) {$^{58}\mathrm{Ni}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,38 @@
+% Chapter 4: the three regimes of a parent/daughter pair (activities per unit
+% parent activity at t = 0, pure parent at t = 0).
+% Data: diagrams/data/ch04-regimes-{tr,se,no}.csv (companion/ch04/lessons.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=tr, height=52mm, xmin=0, xmax=120, ymin=0, ymax=1.15,
+      title={تعادل گذرا: $^{99}\mathrm{Mo}\rightarrow{}^{99m}\mathrm{Tc}$},
+      xlabel={زمان (h)}, ylabel={فعالیت نسبی},
+      xtick={0,24,48,72,96,120}, ytick={0,0.25,0.5,0.75,1}]
+    \addplot[s1] table[x=t, y=a1, col sep=comma] {data/ch04-regimes-tr.csv};
+    \addplot[s2] table[x=t, y=a2, col sep=comma] {data/ch04-regimes-tr.csv};
+    \node[note, anchor=south west] at (axis cs:80,0.45) {مادر};
+    \node[note, anchor=north east] at (axis cs:60,0.53) {دختر};
+  \end{axis}
+  \begin{axis}[bookplot, at={(tr.south west)}, yshift=-28mm, anchor=north west,
+      name=se, height=52mm, xmin=0, xmax=8, ymin=0, ymax=1.15,
+      title={تعادل دیرپا: $^{68}\mathrm{Ge}\rightarrow{}^{68}\mathrm{Ga}$},
+      xlabel={زمان (h)}, ylabel={فعالیت نسبی},
+      xtick={0,1,...,8}, ytick={0,0.25,0.5,0.75,1}]
+    \addplot[s1] table[x=t, y=a1, col sep=comma] {data/ch04-regimes-se.csv};
+    \addplot[s2] table[x=t, y=a2, col sep=comma] {data/ch04-regimes-se.csv};
+    \node[note, anchor=south] at (axis cs:6,1.0) {مادر};
+    \node[note, anchor=north west] at (axis cs:1.3,0.6) {دختر};
+  \end{axis}
+  \begin{axis}[bookplot, at={(se.south west)}, yshift=-28mm, anchor=north west,
+      height=52mm, xmin=0, xmax=48, ymode=log, ymin=1e-3, ymax=1.5,
+      log basis y=10, clip=true, title={عدم تعادل: $^{177}\mathrm{Yb}\rightarrow{}^{177}\mathrm{Lu}$},
+      xlabel={زمان (h)}, ylabel={فعالیت نسبی},
+      xtick={0,12,24,36,48}, ytick={0.001,0.01,0.1,1},
+      yticklabels={0.001,0.01,0.1,1}]
+    \addplot[s1] table[x=t, y=a1, col sep=comma] {data/ch04-regimes-no.csv};
+    \addplot[s2] table[x=t, y=a2, col sep=comma] {data/ch04-regimes-no.csv};
+    \node[note, anchor=south west] at (axis cs:4,0.25) {مادر};
+    \node[note, anchor=south] at (axis cs:36,0.012) {دختر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

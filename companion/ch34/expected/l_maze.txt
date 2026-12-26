@@ -1,0 +1,25 @@
+Lesson j2: maze and door
+A. PET uptake room, door behind a one-bend maze (Chapter 33 kernel)
+legs (m) / corridor width (m) .... 3, 4 / 1.2
+reflected kerma rate at the door (uGy/h) .. 9.976e-04
+straight line, no wall, 5 m (uGy/h) .. 1.345e+00
+reflected / straight ............. 7.416e-04
+re-run on Ch 33's case: 30 cm duct, 1 GBq (uGy/h) .. 1.0428e-04
+(one reflection only; whole transport in Ch 33's duct gave 2.1 times this sum)
+
+B. Cyclotron maze, RATIOS only (teaching albedo, tag c, U-940)
+integral of cos over the half sphere (pi) .. 3.14159
+alpha A / pi (m2) ................ 0.1146
+  into the mouth    3 m   factor  0.01273   so far  1.27e-02
+  leg 1             3 m   factor  0.01273   so far  1.62e-04
+  leg 2             4 m   factor  0.00716   so far  1.16e-06
+door / first wall, alpha 0.3 ..... 1.16e-06
+  times lower .................... 8.61e+05
+one more leg of 4 m: times lower .. 140
+mouth factor forgotten: dose too high by .. 79
+alpha   door / first wall
+ 0.15    1.45e-07    0.125
+ 0.30    1.16e-06    1.000
+ 0.60    9.29e-06    8.000
+second leg 8 m instead of 4: ratio .. 0.250
+without pi the ratio would be too high by pi^3 .. 31.0

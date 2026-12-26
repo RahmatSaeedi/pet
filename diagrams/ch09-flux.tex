@@ -1,0 +1,25 @@
+% Chapter 9: thermal flux across the half cell of the HRR benchmark.
+% Data: diagrams/data/ch09-flux.csv (companion/ch09/thermal_cell.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, hide axis, xmin=0, xmax=2.152, ymin=0.93, ymax=1.045]
+    \fill[c2!22] (axis cs:0,0.93) rectangle (axis cs:0.255,1.045);
+    \fill[c4!10] (axis cs:0.255,0.93) rectangle (axis cs:0.635,1.045);
+    \fill[c1!7] (axis cs:0.635,0.93) rectangle (axis cs:1.750,1.045);
+    \fill[cRule!25] (axis cs:1.750,0.93) rectangle (axis cs:2.152,1.045);
+  \end{axis}
+  \begin{axis}[bookplot, xmin=0, xmax=2.152, ymin=0.93, ymax=1.045,
+      xlabel={فاصله از میانه مغز (mm)}, ylabel={شار نسبت به میانگین سلول},
+      xtick={0,0.5,1,1.5,2}, ytick={0.94,0.96,0.98,1.0,1.02,1.04}]
+    \addplot[s1] table[x=x_mm, y=cp, col sep=comma] {data/ch09-flux.csv};
+    \addplot[s2] table[x=x_mm, y=fd, col sep=comma] {data/ch09-flux.csv};
+    \node[note, anchor=north, text=cInk] at (axis cs:0.127,1.044) {مغز};
+    \node[note, anchor=north, text=cInk] at (axis cs:0.445,1.044) {غلاف};
+    \node[note, anchor=north, text=cInk] at (axis cs:1.19,1.044) {آب};
+    \node[note, anchor=north, text=cInk] at (axis cs:1.95,1.044) {ناحیه اضافی};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.72,0.966) {روش احتمال برخورد: $6$ درصد کمتر از آب};
+    \node[note, anchor=south, text=cInk] at (axis cs:1.5,1.0055) {نظریه پخش: تقریباً یکنواخت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

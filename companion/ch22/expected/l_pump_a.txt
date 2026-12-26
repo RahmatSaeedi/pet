@@ -1,0 +1,12 @@
+Pump coastdown from the torque balance (teaching pump)
+speed ............................ 1480 rpm
+  angular speed w0 ............... 154.99 rad/s
+flow Q0 (benchmark) .............. 0.2778 m3/s
+hydraulic power rho g Q H ........ 67.62 kW
+shaft power / efficiency ......... 84.53 kW
+torque at w0, T0 = P/w0 .......... 545.4 N m
+case              I kg m2   tau s  t(50%) s  t(15%) s
+----------------  -------  ------  --------  --------
+rotor only            2.0   0.568      0.57      3.22
+rotor + flywheel     52.0  14.777     14.78     83.73
+rotational energy, rotor+flywheel .. 624.5 kJ

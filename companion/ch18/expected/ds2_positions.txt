@@ -1,0 +1,100 @@
+DS-II task 2: flux and spectrum at the irradiation positions
+
+(a) Trap and core, ANL benchmark (Ch 10 hand-over, 10 MW, BOL)
+phi2 trap volume average ......... 1.9017e+14
+phi2 trap centre, midplane ....... 3.3896e+14
+phi2 trap centre, axial average .. 2.5852e+14
+phi2 fuel-region average ......... 4.4719e+13
+phi_th trap average (n_th v0) .... 1.5887e+14
+phi_th core average (n_th v0) .... 3.1424e+13
+phi_th / phi2 in the trap (f = 23) .. 0.8354
+trap phi_th, whole group Maxwellian .. 1.6866e+14
+  relative to the f = 23 value ... +0.062
+activation ratio trap/core phi_th .. 5.056
+phi2 ratio trap avg / core ....... 4.253
+EOL/BOL trap average phi2 ........ 1.0253
+EOL/BOL trap centre phi2 ......... 1.0193
+axial average / midplane ......... 0.7627
+
+trap centre / fuel average phi2, three models and the reference
+source                       ratio  vs ANL
+---------------------------  -----  ------
+ANL x-y diffusion, BOL       5.781  +0.000
+Ch 10 1-D, fresh fuel        6.756  +0.169
+Ch 10 1-D, BOL interpolated  6.370  +0.102
+Ch 11 2-D, BOL map           5.287  -0.085
+
+(b) Spectral index phi1/phi2, Ch 10 equivalent cylinder (fresh)
+position            phi1/phi2b  phi2/phi2b  phi1/phi2
+------------------  ----------  ----------  ---------
+trap centre              4.397       6.756      0.651
+trap average             4.929       4.891      1.008
+fuel, inner edge         5.504       2.656      2.072
+fuel average             4.382       1.000      4.382
+fuel, outer edge         2.484       1.358      1.830
+reflector th. peak       1.378       2.270      0.607
+ANL BOL core average (TECDOC-233 Table 11):
+fast > 0.625 eV, thermal group ... 1.6571e+14, 4.4719e+13
+ANL BOL fuel-average phi1/phi2 ... 3.706
+Ch 10 fresh-model fuel average / ANL .. 1.183
+
+(c) Teaching positions (Ch 6), Hogdahl rate per atom
+moderator temperature ............ 311.15 K
+Westcott g of Lu-176 at it ....... 1.8280
+position                phi_th     f   R Lu-176  epi Lu    R Mo-98  epi Mo
+------------------  ----------  ----  ---------  ------  ---------  ------
+flux trap           1.5887e+14    23  5.941e-07   0.013  6.693e-11   0.691
+in-core             3.1424e+13  5.41  1.223e-07   0.052  4.300e-11   0.905
+graphite reflector  6.0000e+13    60  2.226e-07   0.005  1.450e-11   0.462
+pneumatic           1.0000e+13   150  3.700e-08   0.002  1.747e-12   0.256
+R per target atom, 1/s; epi = epithermal share of R; all at the
+benchmark inlet temperature; trap and in-core phi_th unrounded (Ch 10
+hand-over), trap f of A-100, core f of Ch 6 lesson_benchmark;
+reflector and pneumatic teaching values
+trap rate / Ch 6 rounded-flux rate .. 0.9929
+Lu-176 rate trap / in-core ....... 4.856
+Mo-98 rate trap / in-core ........ 1.556
+Ch 8 WE 8-8 shares at the same positions (tabulated g of the data):
+position            Mo-98  Lu-176
+------------------  -----  ------
+flux trap           0.691   0.013
+in-core             0.905   0.054
+graphite reflector  0.462   0.005
+pneumatic           0.256   0.002
+
+(d) Ch 11 2-D model, relative to P1 (trap centre), BOL midplane
+pos  phi2 rel  phi2+ rel  Lu pcm  merit rel
+---  --------  ---------  ------  ---------
+P1      1.000      1.000  -3.573       1.00
+P2      0.445      0.386  -0.612       2.59
+P3      0.206      0.827  -0.617       1.22
+P4      0.352      0.228  -0.286       4.38
+P5      0.098      0.015  -0.005      66.16
+
+(e) In-core gold pair, synthetic record (Ch 18 WE 18-1, 18-10)
+phi_th measured .................. 3.1083e+13
+phi_epi measured ................. 5.7370e+12
+f measured ....................... 5.418
+phi_th the record was built with .. 3.1000e+13
+u_rel phi_th, u_rel f ............ 3.76, 4.01 %
+f the record was built with ...... 5.400
+measured f / built-in f .......... 1.0033
+measured f / Ch 6 unrounded core f .. 1.0015
+
+(f) Lu-177 in the trap, one week (Ch 17 l_chain, final answer)
+A_EOB per mg Lu-176 .............. 0.8027 TBq
+standard uncertainty; of the flux .. 5.48, 4.98 %
+95 % interval .................... 0.7165, 0.8889 TBq
+largest parts of the variance: method, Lu data .. 0.179, 0.454
+
+(g) The book's Monte Carlo of this core (research/ch17-montecarlo)
+f, mean over the trap, 1/E tail kept .. 23
+trap centre / fuel ............... 6.19 +- 0.01
+Lu-176 rate with f = 35 / with 23 .. 0.9957
+Mo-98 rate with f = 35 / with 23 .. 0.7629
+phi_th / phi2, trap centre (f = 35) .. 0.8524
+phi_th / phi2, fuel average ...... 0.7027
+foil (phi_th) ratio / phi2 ratio .. 1.2130
+published centre/fuel phi2, min, max .. 5.70, 6.19
+the same range for a foil traverse .. 6.91, 7.51
+(end)

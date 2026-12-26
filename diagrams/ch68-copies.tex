@@ -1,0 +1,10 @@
+% Chapter 68: lesson i-loss: chance that at least one independent copy survives (data/ch68-copies.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=100, ymin=0, ymax=106, xlabel={سال‌های نگهداری سابقه}, ylabel={احتمال ماندن دست‌کم یک نسخه (درصد)}]
+    \addplot[s3] table[x=t, y=k3, col sep=comma] {data/ch68-copies.csv}; \addplot[s1] table[x=t, y=k2, col sep=comma] {data/ch68-copies.csv}; \addplot[s2] table[x=t, y=k1, col sep=comma] {data/ch68-copies.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:100.5,74.5) {سه نسخه}; \node[note, text=cInk, anchor=west] at (axis cs:100.5,59) {دو نسخه}; \node[note, text=cInk, anchor=west] at (axis cs:100.5,36.6) {یک نسخه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

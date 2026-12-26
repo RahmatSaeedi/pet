@@ -1,0 +1,7 @@
+Sensitivity of the margins (benchmark factors, central differences)
+change                 dTw K  dgap K     dONB     dOFI    dCHFR
+--------------------  ------  ------  -------  -------  -------
+T_in (+1 K)           +0.755  -0.757  -0.0171  -0.0505  -0.0425
+flow (+1 %)           -0.327  +0.326  +0.0201  +0.0366  +0.0259
+power (+1 %)          +0.390  -0.352  -0.0225  -0.0366  -0.0777
+pressure (+0.05 bar)  +0.000  +0.830  +0.0244  +0.0481  +0.0932

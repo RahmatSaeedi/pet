@@ -1,0 +1,51 @@
+% Chapter 20: teaching hydraulic network of the HRR core. Two plenums (pool
+% above, plenum below the grid plate); parallel paths between them, read
+% right to left: 21 standard and 4 control assemblies (series fittings and
+% parallel channels inside), trap orifice, 8 holes, nozzle leaks. Flow is
+% downward. The bypass paths are teaching assumptions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{pl/.style={blk, minimum width=150mm, minimum height=8mm, align=center},
+           fit/.style={blk, minimum width=27mm, minimum height=6mm, align=center},
+           ch/.style={draw=c1, fill=c1!12, minimum width=1.4mm, minimum height=16mm, inner sep=0pt},
+           cs/.style={draw=c3, fill=c3!14, minimum width=3.2mm, minimum height=16mm, inner sep=0pt},
+           by/.style={blkWarn, minimum width=21mm, minimum height=14mm, text width=19mm, align=center}}
+  \node[pl] (top) at (0,4.2) {استخر بالای قلب (فشار پیزومتری $p^*_\mathrm{top}$)};
+  \node[pl] (bot) at (0,-4.2) {محفظه پایینی، زیر صفحه شبکه (فشار پیزومتری $p^*_\mathrm{bot}$)};
+  % standard assembly (right)
+  \node[fit] (s1) at (5.0,2.6) {ورود به جعبه بالایی};
+  \foreach \i in {0,...,6} \node[ch] at (4.0+0.3*\i,0.6) {};
+  \node[note] at (5.0,-0.55) {کانال‌های موازی};
+  \node[fit] (s2) at (5.0,-1.4) {جعبه پایینی و نازل};
+  \node[fit] (s3) at (5.0,-2.6) {خروج نازل};
+  % control assembly (middle)
+  \node[fit] (c1) at (0.8,2.6) {ورود به جعبه بالایی};
+  \foreach \i in {0,...,4} \node[ch] at (-0.2+0.3*\i,0.6) {};
+  \node[cs] at (1.45,0.6) {};
+  \node[cs] at (1.85,0.6) {};
+  \node[note] at (0.8,-0.55) {کانال‌های سوخت و دو شکاف جاذب};
+  \node[fit] (c2) at (0.8,-1.4) {جعبه پایینی و نازل};
+  \node[fit] (c3) at (0.8,-2.6) {خروج نازل};
+  % bypass paths (left)
+  \node[by] (b1) at (-2.6,0) {روزنه تله شار};
+  \node[by] (b2) at (-4.8,0) {هشت روزنه جایگاه‌ها};
+  \node[by] (b3) at (-7.0,0) {درز دور نازل‌ها};
+  % flow arrows
+  \foreach \x in {5.0,0.8,-2.6,-4.8,-7.0} {
+    \draw[flow] (\x,3.8) -- (\x,{\x>0 ? 2.95 : 0.75});
+  }
+  \draw[flow] (5.0,2.25) -- (5.0,1.45);
+  \draw[flow] (5.0,-0.85) -- (s2.north);
+  \draw[flow] (s2.south) -- (s3.north);
+  \draw[flow] (s3.south) -- (5.0,-3.8);
+  \draw[flow] (0.8,2.25) -- (0.8,1.45);
+  \draw[flow] (0.8,-0.85) -- (c2.north);
+  \draw[flow] (c2.south) -- (c3.north);
+  \draw[flow] (c3.south) -- (0.8,-3.8);
+  \foreach \x in {-2.6,-4.8,-7.0} \draw[flow] (\x,-0.75) -- (\x,-3.8);
+  \node[note, text=c1, fill=white, inner sep=1pt] at (5.0,3.35) {۲۱ مجموعه استاندارد};
+  \node[note, text=c3, fill=white, inner sep=1pt] at (0.8,3.35) {۴ مجموعه کنترل};
+  \node[note, text=c5, fill=white, inner sep=1pt] at (-4.8,1.35) {راه‌های کنارگذر (فرض آموزشی)};
+\end{tikzpicture}}
+\end{document}

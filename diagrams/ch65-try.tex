@@ -1,0 +1,14 @@
+% Chapter 65: expected loss of an untested interface against the price of its test
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=0.62, ymin=0, ymax=1.5, xtick={0,0.1,0.2,0.3,0.4,0.5,0.6}, ytick={0,0.5,1,1.5}, xlabel={احتمال کار نکردن واسط، $p$}, ylabel={روز}]
+    \addplot[s5, domain=0:0.5, samples=2] {3*x}; \node[text=cInk, anchor=east] at (axis cs:0.40,1.27) {$3p$: پس از باریکه};
+    \addplot[s1, domain=0:0.62, samples=2] {x}; \node[text=cInk, anchor=north west, align=center] at (axis cs:0.385,0.36) {$p$: پیش از باریکه};
+    \draw[sLimit] (axis cs:0,0.5) -- (axis cs:0.62,0.5); \node[text=cInk, anchor=south west] at (axis cs:0.005,0.51) {آزمون: $0.5$};
+    \draw[densely dotted, cInkB] (axis cs:0.3,0) -- (axis cs:0.3,0.9);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(0.3,0.9) (0.3,0.3)};
+    \node[text=cInk, anchor=west] at (axis cs:0.31,0.88) {$0.9$}; \node[text=cInk, anchor=north west] at (axis cs:0.305,0.29) {$0.3$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,202 @@
+{
+ "wall.Pb_mm.F-18_weekly_batch": {
+  "value": 36.622557069234674,
+  "unit": "mm",
+  "note": "line-resolved narrow beam, lines above 0.1 MeV, mu = Chapter 33 total_with_coh; batch 31.4 GBq (Chapter 32, m); target 10 uGy/h at 0.8 m (A-1120, c); dropped kerma share 0.0000; no buildup, a lower bound",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "wall.Pb_mm.Cu-64_weekly_batch": {
+  "value": 16.96079421180372,
+  "unit": "mm",
+  "note": "line-resolved narrow beam, lines above 0.1 MeV, mu = Chapter 33 total_with_coh; batch 4.345 GBq (Chapter 32, m); target 10 uGy/h at 0.8 m (A-1120, c); dropped kerma share 0.0000; no buildup, a lower bound",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "wall.Pb_mm.Lu-177_weekly_batch": {
+  "value": 3.468258463176903,
+  "unit": "mm",
+  "note": "line-resolved narrow beam, lines above 0.1 MeV, mu = Chapter 33 total_with_coh; batch 61.83 GBq (Chapter 32, m); target 10 uGy/h at 0.8 m (A-1120, c); dropped kerma share 0.1203; no buildup, a lower bound",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "wall.Pb_mm.I-131_weekly_batch": {
+  "value": 28.199458709398453,
+  "unit": "mm",
+  "note": "line-resolved narrow beam, lines above 0.1 MeV, mu = Chapter 33 total_with_coh; batch 27.16 GBq (Chapter 32, m); target 10 uGy/h at 0.8 m (A-1120, c); dropped kerma share 0.0074; no buildup, a lower bound",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "wall.mean_energy_shortfall_I-131": {
+  "value": 25.34024534395418,
+  "unit": "%",
+  "note": "one line at the kerma-weighted mean energy 0.407 MeV against the line-resolved wall; base: the line-resolved wall (Chapter 57)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "window.glass_mm.I-131_weekly_batch": {
+  "value": 56.10744761063973,
+  "unit": "mm",
+  "note": "same transmission as the lead wall, every kept line, glass mu from Chapter 33 (total_with_coh)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "window.glass_over_lead_thickness.I-131": {
+  "value": 1.9896639928035202,
+  "unit": "1",
+  "note": "ratio of thicknesses, all kept lines",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "window.stack_mass_kg.I-131_weekly_batch": {
+  "value": 83.75719779316299,
+  "unit": "kg",
+  "note": "aperture 0.6 x 0.4 m (A-1125, c), glass density from Chapter 33; frame excluded",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "window.half_angle_plain_deg.I-131_weekly_batch": {
+  "value": 28.345267978141777,
+  "unit": "deg",
+  "note": "eye 0.5 m behind the outer face (A-1125, c); straight-sided opening",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "brown.dose_Gy_per_year.I-131_weekly_batch": {
+  "value": 2.600609483978858,
+  "unit": "Gy",
+  "note": "air kerma at 0.4 m, 6 h/week, 50 weeks (A-1126, c); the browning coefficient is invented and not published",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "penetration.clear_angle_deg": {
+  "value": 30.96375653207352,
+  "unit": "deg",
+  "note": "atan(2a/w), a = 30 mm, w = 100 mm (A-1124, c)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "leak.decay_time_half_test_s": {
+  "value": 546.6830549305255,
+  "unit": "s",
+  "note": "closed form, n = 0.65 (Chapter 51, c), 0.4 %/h at 100 Pa (A-1129, c); falls from the test pressure to half of it",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "leak.inflow_L_h_at_operating_depression": {
+  "value": 0.6482941227302306,
+  "unit": "L/h",
+  "note": "same C and n, at 10.08 Pa (Chapter 51, A-1002)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "exhaust.heat_over_containment_flow": {
+  "value": 4.836926478717524,
+  "unit": "1",
+  "note": "350 W, rise 5 K (A-1130, c) against 60 air changes per hour (Chapter 51) of this chapter's 0.72 m3 cell (A-1129, c; Chapter 51's A-1009 volume is not used)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "filter.I-131_accumulated_MBq": {
+  "value": 44.89897939082713,
+  "unit": "MBq",
+  "note": "airborne share 0.001 of each weekly batch (Chapter 51 A-1009, c; invented there too), bed DF 2981 (Chapter 51), 5 years",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "filter.kerma_uGy_h_at_housing": {
+  "value": 2.2932982090420446,
+  "unit": "uGy/h",
+  "note": "point source at 1 m, gammaK (Chapter 32)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "transfer.hatch_over_port_activity": {
+  "value": 67.9095059258024,
+  "unit": "1",
+  "note": "plain opening of a box WITHOUT suction against a double-door port, inputs A-1132 (c)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "access.wait_days.F-18_residual": {
+  "value": 0.5506477076317027,
+  "unit": "d",
+  "note": "residual 2 GBq at 0.6 m, comparator 5 uGy/h (A-1135, c)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "access.wait_days.I-131_residual": {
+  "value": 46.75963648459868,
+  "unit": "d",
+  "note": "residual 2 GBq at 0.6 m, comparator 5 uGy/h (A-1135, c)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "reliability.cell_availability": {
+  "value": 0.9807698338796076,
+  "unit": "1",
+  "note": "series of four parts, MTBF and MTTR invented (A-1136, c), both in programme hours; no wait before entry in it (with the I-131 wait of this chapter 0.932)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "capacity.cells_shared": {
+  "value": 2.0,
+  "unit": "1",
+  "note": "load 40.5 cell-h/week over 40 h x availability x ceiling 0.8 (A-1137, c), rounded up",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "queue.mean_wait_h_two_cells": {
+  "value": 1.8387554704245541,
+  "unit": "h",
+  "note": "Erlang C, Poisson arrivals, exponential service, availability-inflated load (Chapter 57 model)",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "wall.Pb_mm_with_scatter.I-131": {
+  "value": 34.556001951392474,
+  "unit": "mm",
+  "note": "same batch, target and distance as wall.Pb_mm.I-131_weekly_batch, scattered photons counted: buildup per line from expected/wall_mc.json (Chapter 33 point_through, source 40 cm before the wall), mu without coherent scattering; F-18 is the DAILY batch at the end of irradiation",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "wall.Pb_mm_with_scatter.F-18": {
+  "value": 42.720843133669774,
+  "unit": "mm",
+  "note": "same batch, target and distance as wall.Pb_mm.F-18_weekly_batch, scattered photons counted: buildup per line from expected/wall_mc.json (Chapter 33 point_through, source 40 cm before the wall), mu without coherent scattering; F-18 is the DAILY batch at the end of irradiation",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "wall.Pb_mm_with_scatter.Lu-177": {
+  "value": 3.820788647262731,
+  "unit": "mm",
+  "note": "same batch, target and distance as wall.Pb_mm.Lu-177_weekly_batch, scattered photons counted: buildup per line from expected/wall_mc.json (Chapter 33 point_through, source 40 cm before the wall), mu without coherent scattering; F-18 is the DAILY batch at the end of irradiation",
+  "tag": "m",
+  "source": "Chapter 57 teaching models (register group cell57, A-1120 ... A-1139, tag c; Chapter 32 batch activities and gammaK, tag m)",
+  "retrieved": "2026-12-04"
+ }
+}

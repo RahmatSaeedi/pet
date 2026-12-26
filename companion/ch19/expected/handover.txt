@@ -1,0 +1,25 @@
+Chapter 19 hand-over (teaching results; h from Ch 21, flow from Ch 20)
+share of E_R deposited in the plate .. 0.9550
+mean q''' in the meat ............ 899.1 W/cm3
+mean plate heat flux q'' ......... 22.926 W/cm2
+  same, all power over the area .. 24.006 W/cm2
+spec hot-spot heat flux .......... 57.77 W/cm2
+water trap: F_RL for the film drop (Ch 15) .. 2.10
+water trap: F_RL for the water rise .. 1.9
+R meat a/(2 k_m) ................. 2.550 1e-6 m2K/W
+R clad c/k_c ..................... 2.111 1e-6 m2K/W
+R oxide per micrometre ........... 0.4445 1e-6 m2K/W
+oxide band at end of life, low (Ch 24) .. 0.729 um
+oxide band at end of life, high (Ch 24) .. 82.86 um
+chopped cosine F_z (delta 8 cm) .. 1.3111
+h of the mean channel (Ch 21) .... 17011 W/(m2 K)
+channels; flow per channel ....... 551; 0.4511 kg/s
+cp of the water (Ch 13) .......... 4179.0 J/(kg K)
+plate time constant (FV) ......... 0.0869 s
+Biot number of the half plate .... 0.1227
+heat capacity of all plates ...... 60.17 kJ/K
+plate                F_RL    F_z     q0  T_w max    s_w  T_m max    s_m
+------------------  -----  -----  -----  -------  -----  -------  -----
+mean plate          1.000  1.311  30.06    61.20  +6.78    62.55  +6.31
+spec hot plate      1.400  1.500  48.15    73.84  +4.70    76.03  +4.37
+ANL limiting plate  1.581  1.311  47.52    74.68  +6.78    76.82  +6.31

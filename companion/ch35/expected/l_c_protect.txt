@@ -1,0 +1,37 @@
+ICRP 103 tissue weighting factors (Table 3)
+w_T = 0.12: 6 entries, subtotal 0.72
+w_T = 0.08: 1 entries, subtotal 0.08
+w_T = 0.04: 4 entries, subtotal 0.16
+w_T = 0.01: 4 entries, subtotal 0.04
+sum of all w_T ................... 1.0000
+
+FDG bladder wall dose, 250 MBq (mGy) .. 32.5
+bladder term, ICRP 60 w_T = 0.05 (mSv) .. 1.625
+bladder term, ICRP 103 w_T = 0.04 (mSv) .. 1.300
+ratio 103 / 60 for this term ..... 0.800
+
+1 mGy of photons -> equivalent (mSv) .. 1.0
+1 mGy of alpha -> equivalent (mSv) .. 20.0
+
+uniform 10 mSv to every tissue: E (mSv) .. 10.00
+thyroid only, 10 mSv: E (mSv) .... 0.40
+lung only, 10 mSv: E (mSv) ....... 1.20
+skin only, 10 mSv: E (mSv) ....... 0.10
+
+mu_en/rho air at 511 keV (cm2/g) .. 0.02964
+mu_en/rho water at 511 keV (cm2/g) .. 0.03297
+soft-tissue dose per unit air kerma .. 1.1123
+
+effective dose per air kerma, from the front (Sv/Gy) .. 1.030
+effective dose per air kerma, from the back (Sv/Gy) .. 0.836
+effective dose per air kerma, turning body (Sv/Gy) .. 0.808
+effective dose per air kerma, from the left (Sv/Gy) .. 0.661
+effective dose per air kerma, from the right (Sv/Gy) .. 0.610
+effective dose per air kerma, from all sides (Sv/Gy) .. 0.685
+Hp(10) per air kerma, front (Sv/Gy) .. 1.2524
+
+one person facing 250 MBq at 1 m, four numbers per hour
+air kerma (uGy) .................. 33.6
+absorbed dose of a small piece of tissue (uGy) .. 37.4
+effective dose (uSv) ............. 34.6
+badge, Hp(10) (uSv) .............. 42.1

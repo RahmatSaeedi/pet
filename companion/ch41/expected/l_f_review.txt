@@ -1,0 +1,23 @@
+a review of a document with an expected defect count
+expected defects in the document .. 15.0
+
+e (share found)  expected findings  P(no finding)
+        0.00              0.00       1.000e+00
+        0.05              0.75       4.724e-01
+        0.20              3.00       4.979e-02
+        0.40              6.00       2.479e-03
+        0.60              9.00       1.234e-04
+
+P(zero | cursory, e=0.05) ........ 0.4724
+P(zero | careful, e=0.60) ........ 1.234e-04
+likelihood ratio cursory : careful .. 3.828e+03
+P(cursory | zero), prior 0.5 ..... 0.999739
+P(cursory | zero), prior 0.1 ..... 0.997654
+P(cursory | zero), prior 0.01 .... 0.974788
+
+the book's own review findings, chapters with a uniform list
+book files read 2026-12-03 (counts are of that day)
+MUST items counted ............... 362
+MB of chapter text behind them ... 16.34
+items per MB ..................... 22.1
+items per chapter, min / median / max .. 5 / 15 / 27

@@ -1,0 +1,13 @@
+% Chapter 46: equivalent model: one mass fixed to the wall, one on springs.
+\input{_preamble}
+\begin{document}
+\usetikzlibrary{decorations.pathmorphing}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=0.9pt] (0,4.2) -- (0,0) -- (8,0) -- (8,4.2);
+  \node[blkA, minimum width=60mm, minimum height=13mm] (a) at (4,1.2) {$M_i=0.62\,M$: همراه دیوار};
+  \draw[cInk, line width=1.2pt] (0,1.2) -- (a.west) (a.east) -- (8,1.2);
+  \node[blkB, minimum width=34mm, minimum height=10mm] (b) at (4,3.2) {$m_1=0.36\,M$: موج اول};
+  \draw[cInk, decorate, decoration={zigzag, segment length=3mm, amplitude=1.3mm}] (0,3.2) -- (b.west) (b.east) -- (8,3.2);
+  \draw[flowinfo, <->] (2.5,-0.5) -- (5.5,-0.5); \node[note, anchor=north, text=cInk] at (4,-0.6) {زمین و استخر};
+\end{tikzpicture}}
+\end{document}

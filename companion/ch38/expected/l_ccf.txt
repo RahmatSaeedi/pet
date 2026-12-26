@@ -1,0 +1,25 @@
+two suppliers, u = 0.05 per day (Chapter 5 A-083); days lost per 250 d
+beta  tree exact  Chapter 5 formula  rare-event
+----  ----------  -----------------  ----------
+0.00      0.6250             0.6250      0.6250
+0.02      0.8496             0.8502      0.8503
+0.05      1.1877             1.1891      1.1891
+0.10      1.7537             1.7563      1.7563
+0.20      2.8960             2.9000      2.9000
+0.50      6.4023             6.4063      6.4063
+1.00     12.5000            12.5000     12.5000
+
+three trains, Qt = 0.003; beta = 0.1, gamma = 0.5
+Q1 (one train alone) ............. 2.700e-03
+Q2 (one given pair) .............. 7.500e-05
+Q3 (all three) ................... 1.500e-04
+2-of-3 system, independent only .. 2.700e-05
+2-of-3 system, with MGL .......... 3.969e-04
+1-of-3 system, with MGL (rare event) .. 1.506e-04
+1-of-3 system, independent only .. 2.700e-08
+
+rods, 2 failures of 4 are enough, gamma = delta = 0.5
+common term, beta model .......... 1.000e-04
+common term, multiple Greek letters .. 1.583e-04
+q1 would become .................. 1.884e-04
+  relative change ................ 0.448

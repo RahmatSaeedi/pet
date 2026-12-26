@@ -1,0 +1,19 @@
+Three synthetic 10-min counts of Ga-68 (seed 3033)
+t mid / min      N     ln N  w = N
+-----------  -----  -------  -----
+0            10013  9.21164  10013
+30            7430  8.91328   7430
+60            5336  8.58223   5336
+sum w ............................ 22779
+weighted mean t .................. 23.8404 min
+weighted mean ln N ............... 8.96688
+S_tt = sum w (t - tbar)^2 ........ 1.2950e+07 min^2
+S_ty = sum w (t - tbar)(y - ybar) .. -135097.502 min
+slope b = S_ty / S_tt ............ -0.010432 1/min
+u(b) = 1/sqrt(S_tt) .............. 0.000278 1/min
+T1/2 = ln2 / -b .................. 66.44 min
+u(T1/2) = T u(b)/|b| ............. 1.77 min
+relative u ....................... 2.66 %
+evaluated T1/2 (ENSDF) ........... 67.71 min
+z = (fit - ref) / u .............. -0.72
+chi2 (1 degree of freedom) ....... 1.294

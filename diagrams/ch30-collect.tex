@@ -1,0 +1,15 @@
+% Chapter 30: collection efficiency of the teaching chamber against activity
+% (recombination, eta = 1/(1 + A/Z_rec), Z_rec = 1000 GBq teaching value).
+% Data: diagrams/data/ch30-collect.csv (figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, xmin=0.1, xmax=1000, ymin=0.45, ymax=1.03,
+      xlabel={فعالیت در محفظه (GBq)}, ylabel={کارایی جمع‌آوری $\eta_\mathrm{col}$}]
+    \addplot[s1] table[x=A, y=eta, col sep=comma] {data/ch30-collect.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c5] coordinates {(37,0.9643) (370,0.7299)};
+    \node[note, anchor=south west] at (axis cs:37,0.9643) {$37$: $3.6\ \%$ کم};
+    \node[note, anchor=north east] at (axis cs:370,0.7299) {$370$: $27\ \%$ کم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

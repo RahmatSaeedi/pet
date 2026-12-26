@@ -1,0 +1,16 @@
+% Chapter 22: decay heat after the last cycle for 1, 5 and 50 Ch 14
+% cycles. Data: diagrams/data/ch22-cycles.csv (companion/ch22/lessons_c.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, clip=true, xmode=log, ymode=log, xmin=1, xmax=1e8, ymin=1e-5, ymax=0.1,
+      xlabel={زمان پس از خاموشی ($\mathrm{s}$)}, ylabel={$P_d/P_0$}, legend columns=3]
+    \addplot[s1] table[x=t, y=n1, col sep=comma] {data/ch22-cycles.csv};
+    \addplot[s2] table[x=t, y=n5, col sep=comma] {data/ch22-cycles.csv};
+    \addplot[s3] table[x=t, y=n50, col sep=comma] {data/ch22-cycles.csv};
+    \legend{{یک چرخه}, {پنج چرخه}, {پنجاه چرخه}}
+    \draw[cMuted, densely dotted] (axis cs:2.592e6,1e-5) -- (axis cs:2.592e6,0.1);
+    \node[note, anchor=south west] at (axis cs:2.8e6,0.002) {یک ماه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

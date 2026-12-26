@@ -1,0 +1,8 @@
+function                             quantity     value  unit  owner ch
+------------  -------------------------------  --------  ----  --------
+reactivity              benchmark scram worth   0.07275  dk/k    12, 13
+reactivity    fission power, 10 s after scram  0.026348  P/P0        12
+heat removal          decay power at shutdown    0.0611  P/P0        22
+heat removal               decay power at 1 h  0.011415  P/P0        22
+confinement        barrier count in the chain         4     -        36
+shielding         bare element air kerma, 1 m     717.7  Gy/h    32, 35

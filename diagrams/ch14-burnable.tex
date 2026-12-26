@@ -1,0 +1,21 @@
+% Chapter 14: worth of three teaching burnable absorbers with the same
+% initial worth (-1500 pcm, A-272) in the ANL BOL core-average thermal flux:
+% B-10 spread thinly (exponential), Gd-157 spread thinly (exponential, fast)
+% and a black Gd-157 layer (constant, then burnt through). Data:
+% diagrams/data/ch14-burnable.csv (l_burnable.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=60, ymin=-1600, ymax=50,
+      xlabel={زمان در توان کامل ($\mathrm{d}$)},
+      ylabel={ارزش جاذب ($\mathrm{pcm}$)},
+      ytick={-1500,-1000,-500,0}]
+    \addplot[s1] table[x=day, y=b10, col sep=comma] {data/ch14-burnable.csv};
+    \addplot[s2] table[x=day, y=gdlayer, col sep=comma] {data/ch14-burnable.csv};
+    \addplot[s4] table[x=day, y=gddilute, col sep=comma] {data/ch14-burnable.csv};
+    \legend{{بور ۱۰ پراکنده}, {لایه سیاه گادولینیم ۱۵۷}, {گادولینیم ۱۵۷ پراکنده}}
+    \draw[sLimit] (axis cs:40.14,-1600) -- (axis cs:40.14,50);
+    \node[note, anchor=south east] at (axis cs:39.5,-1550) {پایان چرخه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

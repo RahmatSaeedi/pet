@@ -1,0 +1,27 @@
+% Chapter 44 DS-VII: what the campus concept fixes (three bands, one neighbour relation), prefers, and
+% what it leaves open. North is up. Teaching sketch, not a site plan.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize,
+  u/.style={draw, rounded corners=1.5pt, line width=0.7pt, minimum width=30mm, minimum height=11mm, text width=28mm, align=center, text=cInk},
+  open/.style={u, dashed, draw=cMuted, fill=white, text=cInkB}]
+  \fill[c1!5] (-1.9,0.85) rectangle (9.3,-0.85);
+  \fill[c4!5] (-1.9,-1.05) rectangle (9.3,-2.75);
+  \fill[c2!5] (-1.9,-2.95) rectangle (9.3,-4.65);
+  \node[u, draw=c1, fill=c1!12] (T) at (3.7,0) {تصویربرداری};
+  \node[u, draw=c1, fill=c1!12] (A) at (7.4,0) {اداری};
+  \node[open] (o1) at (0,0) {یکی از سه واحد};
+  \node[u, dashed, draw=c4, line width=1.1pt, fill=c4!7] (P) at (3.7,-1.9) {فرآوری (ترجیح)};
+  \node[open] (R) at (0,-1.9) {یکی از سه واحد};
+  \node[open] (o2) at (7.4,-1.9) {یکی از سه واحد};
+  \node[open] (s1) at (0,-3.8) {پسماند};
+  \node[open] (s2) at (3.7,-3.8) {انبار و ارسال};
+  \node[open] (s3) at (7.4,-3.8) {نگهداری};
+  \draw[line width=2.2pt, draw=cInk] (T) -- (A);
+  \draw[flow, draw=c1] (3.7,1.75) -- node[note, right] {در عمومی: کارمند و بیمار} (3.7,0.62);
+  \draw[flow, draw=c2] (3.7,-5.55) -- node[note, right] {در خدمات: بار، پسماند، نگهداری} (3.7,-4.42);
+  \node[note, anchor=west, text width=19mm] at (9.45,0) {ردیف شمال: مردم};
+  \node[note, anchor=west, text width=19mm] at (9.45,-1.9) {ردیف وسط: تولید};
+  \node[note, anchor=west, text width=19mm] at (9.45,-3.8) {ردیف جنوب: خدمات};
+\end{tikzpicture}}
+\end{document}

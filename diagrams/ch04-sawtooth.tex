@@ -1,0 +1,17 @@
+% Chapter 4: Ga-68 on the column over a Ga-68 day (best schedule, start of
+% generator life); vertical marks = injection times.
+% Data: diagrams/data/ch04-sawtooth*.csv (companion/ch04/we2_ga_day.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=6, xmax=18, ymin=0, ymax=2100,
+      xlabel={ساعت روز}, ylabel={$^{68}\mathrm{Ga}$ روی ستون (MBq)},
+      xtick={6,8,10,12,14,16,18}, ytick={0,500,1000,1500,2000}, clip=true]
+    \addplot[sLimit, ycomb, mark=none] table[x=t, y expr=2100, col sep=comma]
+      {data/ch04-sawtooth-inj.csv};
+    \addplot[s3] table[x=t, y=A2, col sep=comma] {data/ch04-sawtooth.csv};
+    \node[note, anchor=north west, fill=white] at (axis cs:13.6,1150) {رشد دوباره پس از آخرین شویش};
+    \node[note, anchor=north, fill=white] at (axis cs:10.2,2000) {تزریق‌ها};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

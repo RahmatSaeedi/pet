@@ -1,0 +1,17 @@
+T (h)       1oo1 mean    2oo3 mean    lam^2 T^2   test frac
+--------  -----------  -----------  -----------  ----------
+1095       8.7549e-04   3.0628e-06   3.0695e-06   9.132e-04
+2190       1.7500e-03   1.2224e-05   1.2278e-05   4.566e-04
+4380       3.4958e-03   4.8684e-05   4.9112e-05   2.283e-04
+8760       6.9754e-03   1.9304e-04   1.9645e-04   1.142e-04
+17520      1.3886e-02   7.5884e-04   7.8579e-04   5.708e-05
+2oo3 ratio T=8760 / T=4380 ....... 3.965
+T^2 law would give ............... 4.000
+1oo1 optimum sqrt(2 t/lam) ....... 1118.0 h
+check at 20 x lam: exact ......... 1.6542e-02
+check at 20 x lam: sampled ....... 1.6320e-02
+standard error of the sampled value .. 1.43e-04
+difference in standard errors .... -1.55
+histories ........................ 400000
+T 8760: 2oo3 hidden part with beta 0.1 .. 8.599e-04
+T 4380: 2oo3 hidden part with beta 0.1 .. 3.902e-04

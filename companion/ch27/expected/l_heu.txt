@@ -1,0 +1,15 @@
+Lesson 11: enrichment accounting (weight % U-235)
+sigma_c(U-238), 2200 m/s ......... 2.684 b
+sigma_f(U-235), 2200 m/s ......... 586.7 b
+I_c(U-238), infinite dilution .... 277 b
+
+case    e %  N238/N235  U g per g 235  thermal cap/f  epi add    total
+----  -----  ---------  -------------  -------------  -------  -------
+HEU   93.00     0.0743          1.075        0.00034  0.00153  0.00187
+LEU   19.75     4.0120          5.063        0.01835  0.08236  0.10071
+cap/f = U-238 captures per U-235 fission; thermal term alone is
+a lower bound; epi add = unshielded resonance term, f = 23 (upper)
+
+uranium mass LEU / HEU (same U-235) .. 4.709
+U-238 per U-235 atom LEU / HEU ... 54.0
+captures per fission LEU / HEU (thermal) .. 54.0

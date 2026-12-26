@@ -1,0 +1,30 @@
+sigma of one reading (mSv) ....... 0.020
+
+true annual dose 0.1 mSv
+badges/a  per badge  P(rec)   rec/a  rec/true  sum sigma
+--------  ---------  ------  ------  --------  ---------
+12           0.0083  0.0884  0.0633     0.633     0.0980
+4            0.0250  0.2233  0.0561     0.561     0.0566
+2            0.0500  0.5489  0.0773     0.773     0.0400
+1            0.1000  0.9707  0.0990     0.990     0.0283
+
+true annual dose 0.3 mSv
+badges/a  per badge  P(rec)   rec/a  rec/true  sum sigma
+--------  ---------  ------  ------  --------  ---------
+12           0.0250  0.2233  0.1683     0.561     0.0980
+4            0.0750  0.8429  0.2801     0.934     0.0566
+2            0.1500  0.9999  0.3000     1.000     0.0400
+1            0.3000  1.0000  0.3000     1.000     0.0283
+
+true annual dose 1.0 mSv
+badges/a  per badge  P(rec)   rec/a  rec/true  sum sigma
+--------  ---------  ------  ------  --------  ---------
+12           0.0833  0.9034  0.9615     0.961     0.0980
+4            0.2500  1.0000  1.0000     1.000     0.0566
+2            0.5000  1.0000  1.0000     1.000     0.0400
+1            1.0000  1.0000  1.0000     1.000     0.0283
+
+investigation level (mSv/a) ...... 0.90
+sum noise as share of it, 12 badges .. 0.109
+sum noise as share of it, 4 badges .. 0.063
+sum noise as share of it, 1 badges .. 0.031

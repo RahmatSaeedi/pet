@@ -1,0 +1,28 @@
+finish          DF3     rule score  table score
+stainless        165.03   5          5
+epoxy             37.22   4          4
+vinyl_welded      60.28   4          4
+sealed_concrete    4.67   3          3
+tile_grout         2.82   2          2
+bare_concrete      1.26   1          1
+rule reproduces the table column .. True
+
+criteria: decon chem wear clean cost seams
+weights:  0.25 0.20 0.10 0.15 0.20 0.10
+finish          contributions (w*score)                total
+stainless        1.25  1.00  0.50  0.60  0.20  0.30    3.850
+epoxy            1.00  0.80  0.30  0.60  0.80  0.40    3.900
+vinyl_welded     1.00  0.60  0.20  0.75  1.00  0.40    3.950
+sealed_concrete  0.75  0.60  0.40  0.45  0.80  0.40    3.400
+tile_grout       0.50  0.60  0.50  0.30  0.60  0.20    2.700
+bare_concrete    0.25  0.40  0.50  0.15  1.00  0.30    2.600
+order: vinyl_welded > epoxy > stainless
+gap between first and second ..... 0.050
+gap between first and third ...... 0.100
+one score +-1: does the first place change?
+  first-place score on decon -1: leader changes to epoxy
+  first-place score on chem -1: leader changes to epoxy
+  first-place score on wear -1: leader changes to epoxy
+  first-place score on clean -1: leader changes to epoxy
+  first-place score on cost -1: leader changes to epoxy
+  first-place score on seams -1: leader changes to epoxy

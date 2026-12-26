@@ -1,0 +1,18 @@
+% Chapter 31: fluence against target resistivity at the graphite row. Data: data/ch31-ntd.csv (figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=10, xmax=1000, xlabel={مقاومت ویژه هدف ($\Omega\,\mathrm{cm}$)},
+      ylabel={شار انتگرالی حرارتی ($\mathrm{cm^{-2}}$)}, xtick={10,30,100,300,1000}, xticklabels={10,30,100,300,1000}, name=ax]
+    \addplot[s1] table[x=rho, y=fl, col sep=comma] {data/ch31-ntd.csv};
+    \draw[sLimit] (axis cs:100,2.5e16) -- (axis cs:100,2.763e17) -- (axis cs:10,2.763e17);
+    \fill[c1] (axis cs:100,2.763e17) circle (2pt);
+    \node[note, anchor=south west] at (axis cs:105,2.86e17) {$2.76\times10^{17}$};
+  \end{axis}
+  \node[blkA, minimum width=20mm] (a) at (9.0,6.9) {سیلیکون ۳۰};
+  \node[blkB, minimum width=20mm] (b) at (4.8,6.9) {سیلیکون ۳۱};
+  \node[blkC, minimum width=20mm] (c) at (0.4,6.9) {فسفر ۳۱\\ یک الکترون آزاد};
+  \draw[flow] (a) -- node[note, above] {$(n,\gamma)$} (b);
+  \draw[flow] (b) -- node[note, above] {$\beta^-$} node[note, below] {$2.62$ ساعت} (c);
+\end{tikzpicture}}
+\end{document}

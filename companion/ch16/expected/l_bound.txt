@@ -1,0 +1,19 @@
+Continuous-energy Monte Carlo of the cell: hydrogen bound and free
+hydrogen  seed  histories/1e6        k  std. err.
+--------  ----  -------------  -------  ---------
+bound      160             36  1.65725    0.00029
+free       160             36  1.65947    0.00032
+bound      161             36  1.65715    0.00030
+free       161             36  1.65919    0.00031
+
+mean of the two seeds; below 0.625 eV, per source neutron
+quantity                          bound     free  free/bound %  library
+------------------------------  -------  -------  ------------  -------
+Sigma_a thermal, meat, 1/cm     0.97018  1.02598         +5.75  1.02941
+Sigma_a thermal, water, 1/cm    0.01464  0.01538         +5.04  0.01509
+thermal flux x width, meat, cm  0.73987  0.70179         -5.15        -
+k-infinity                      1.65720  1.65933         +0.13        -
+k bound, free .................... 1.65720 +- 0.00021, 1.65933 +- 0.00022
+std. err. of the k change, % ..... 0.018
+library / bound: meat, water ..... 1.061, 1.030
+library / free: meat, water ...... 1.003, 0.981

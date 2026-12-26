@@ -1,0 +1,13 @@
+% Chapter 62: lesson d-prob: one item and all six against the date.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=64mm, xmin=180, xmax=360, ymin=0, ymax=1.05, xlabel={روز پس از سفارش}, ylabel={احتمال رسیدن تا آن روز}]
+    \addplot[s1] table[col sep=comma, x=T, y=worst] {data/ch62-date.csv}; \addplot[s5] table[col sep=comma, x=T, y=all] {data/ch62-date.csv};
+    \draw[sLimit] (axis cs:180,0.9) -- (axis cs:360,0.9);
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(279.1,0.9) (296.5,0.9)};
+    \node[note, text=cInk, anchor=south east] at (axis cs:232,0.72) {هواساز تنها}; \node[note, text=cInk, anchor=north west] at (axis cs:250,0.60) {هر شش محموله};
+    \node[note, text=cInk, anchor=north west] at (axis cs:297,0.88) {$17$ روز فاصله در احتمال $0.9$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

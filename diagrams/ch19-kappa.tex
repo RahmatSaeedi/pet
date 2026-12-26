@@ -1,0 +1,24 @@
+% Chapter 19: thermal conductivities on a logarithmic axis. Values in W/(m K):
+% HEU meat, LEU meat, clad, oxide, water (data/register, TECDOC-643, ORNL-3230,
+% IAPWS); copper 398, AISI 304 steel 13.8, wood 0.15 (cedar, fir, mahogany 0.11 to
+% 0.15), air 0.026 near room temperature (Lienhard 2024, App. A).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=112mm, height=72mm, xmode=log, log origin=infty, xmin=0.01, xmax=2000,
+      ymin=0.4, ymax=8.6, ytick=\empty, ymajorgrids=false, xmajorgrids=true,
+      xtick={0.01,0.1,1,10,100,1000}, xticklabels={$0.01$,$0.1$,$1$,$10$,$100$,$1000$},
+      xlabel={رسانندگی گرمایی $\kappa$ ($\mathrm{W/(m\,K)}$)}]
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cInkB] coordinates {(0.026,8) (0.15,7) (13.8,4) (398,1)};
+    \addplot[only marks, mark=*, mark size=3pt, color=c2] coordinates {(0.629,6) (2.25,5) (50,3) (180,2)};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.033,8) {هوا};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.2,7) {چوب};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.8,6) {آب: $0.63$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.9,5) {لایه اکسید: $2.25$};
+    \node[note, text=cInk, anchor=east] at (axis cs:11,4) {فولاد زنگ‌نزن};
+    \node[note, text=cInk, anchor=east] at (axis cs:39,3) {مغز سوخت: $50$};
+    \node[note, text=cInk, anchor=east] at (axis cs:140,2) {غلاف آلومینیمی: $180$};
+    \node[note, text=cInk, anchor=east] at (axis cs:310,1) {مس};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

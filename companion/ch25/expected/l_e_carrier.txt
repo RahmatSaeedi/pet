@@ -1,0 +1,16 @@
+Indirect route: stable Lu-175 formed with Lu-177 (Yb-174 cross
+section and Yb-175 half-life recalled, not re-read)
+enriched target: EOB against 72 h later
+175/177 at EOB ................... 0.0249
+175/177 at 72 h .................. 0.0522
+Lu-177, 72 h / EOB ............... 0.749
+Lu-175, 72 h / EOB ............... 1.567
+SA/SA_free at EOB (real masses) .. 0.9759
+SA/SA_free at 72 h (real masses) .. 0.9510
+
+Yb target         th176   th174    N Lu177    N Lu175  175/177  177 frac
+---------------  ------  ------  ---------  ---------  -------  --------
+natural Yb       0.1289  0.3190  6.847e+16  4.288e+18    62.62   0.01572
+enriched Yb-176  0.9700  0.0020  5.153e+17  2.688e+16  0.05217    0.9504
+Lu-177 frac = Lu-177 atoms among the lutetium atoms, 3 d after EOB,
+1 g of Yb element, 7 d in the trap, burn-out on

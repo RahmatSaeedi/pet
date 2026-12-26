@@ -1,0 +1,21 @@
+% Chapter 20: the work of the two pressures on a piece of water that moves from the wide box into the narrow channel.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!12] (-2,2) rectangle (2,5);
+  \fill[c1!12] (-0.8,-2.2) rectangle (0.8,2);
+  \fill[c1!50] (-2,3.6) rectangle (2,4.2);
+  \fill[c1!50] (-0.8,-1.6) rectangle (0.8,-0.1);
+  \draw[line width=1pt, draw=cInkB] (-2,5) -- (-2,2) -- (-0.8,2) -- (-0.8,-2.2);
+  \draw[line width=1pt, draw=cInkB] (2,5) -- (2,2) -- (0.8,2) -- (0.8,-2.2);
+  \draw[flow, draw=c3, line width=1.6pt] (0,5.1) -- (0,4.25);
+  \node[text=cInk, anchor=west] at (0.15,4.75) {نیروی $p_1A_1$};
+  \draw[flow, draw=c5, line width=1.6pt] (0,-2.5) -- (0,-1.65);
+  \node[text=cInk, anchor=west] at (0.15,-2.45) {نیروی $p_2A_2$};
+  \draw[dimline] (2.25,3.6) -- (2.25,4.2) node[midway, right, text=cInk] {$v_1\,\Delta t$};
+  \draw[dimline] (1.05,-1.6) -- (1.05,-0.1) node[midway, right, text=cInk] {$v_2\,\Delta t$};
+  \node[text=cInk, align=center] at (-4.0,3.9) {این حجم وارد می‌شود:\\ $A_1v_1\,\Delta t$};
+  \node[text=cInk, align=center] at (-3.3,-0.85) {همان حجم خارج می‌شود:\\ $A_2v_2\,\Delta t$};
+  \node[text=cInkB, font=\footnotesize] at (0,2.75) {آب میان این دو تغییری نمی‌کند};
+\end{tikzpicture}}
+\end{document}

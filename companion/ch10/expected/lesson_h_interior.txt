@@ -1,0 +1,13 @@
+Trap interior from its surface fluxes, r_t = 4.456 cm
+(water with transverse leakage; FV fluxes, phi1 max = 1)
+kappa1, kappa2 ................... 0.21675, 0.33078 cm^-1
+s_r .............................. 5.0068
+I0(kappa1 r_t), I0(kappa2 r_t) ... 1.2471, 1.6214
+phi1 on the trap surface ......... 0.9363
+phi2 on the trap surface ......... 0.4638
+F = phi1e / I0(kappa1 r_t) ....... 0.7508
+G = (phi2e - s_r phi1e) / I0(kappa2 r_t) .. -2.6053
+phi1(0): formula / finite volume .. 0.7508 / 0.7508
+phi2(0): formula / finite volume .. 1.1537 / 1.1537
+phi2(0) / phi2(surface) .......... 2.4875
+phi2(0) / fuel average phi2 ...... 6.7563

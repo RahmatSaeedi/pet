@@ -1,0 +1,69 @@
+% Chapter 2 map. Top (right to left): the journey of one photon pair and what can
+% go wrong at each stop. Bottom: from many lines to a decision.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, >=Stealth]
+  \tikzset{q/.style={font=\footnotesize, text=cInkB, align=center},
+           h/.style={font=\footnotesize\bfseries, text=cInk, align=center},
+           card/.style={draw=cRule, fill=white, line width=0.6pt, rounded corners=3pt, minimum width=19.5mm, minimum height=17mm}}
+  \foreach \k in {0,...,5} \node[card] (t\k) at ({13.2-2.6*\k},0) {};
+  \foreach \k [evaluate=\k as \m using int(\k+1)] in {0,...,4} \draw[flow] (t\k.west) -- (t\m.east);
+  % 0 nucleus
+  \begin{scope}[shift={(t0.center)}]
+    \foreach \a/\r/\c in {0/0/c2, 60/0.17/c1, 130/0.18/c2, 200/0.17/c1, 270/0.18/c2, 330/0.17/c1, 20/0.33/c2, 100/0.33/c1, 170/0.33/c2, 235/0.33/c1, 300/0.33/c2}
+      \fill[\c] (\a:\r) circle (0.095);
+  \end{scope}
+  % 1 positron
+  \begin{scope}[shift={(t1.center)}]
+    \draw[s1] (0.6,0.35) -- (0.25,0.2) -- (0.3,-0.1) -- (-0.05,-0.05) -- (-0.1,0.25) -- (-0.4,0.1) -- (-0.3,-0.25) -- (-0.55,-0.35);
+    \fill[c2] (0.6,0.35) circle (0.07);
+    \fill[c5] (-0.55,-0.35) circle (0.07);
+  \end{scope}
+  % 2 annihilation
+  \begin{scope}[shift={(t2.center)}]
+    \draw[s1, ->] (0,0) -- (0.78,0.42); \draw[s1, ->] (0,0) -- (-0.78,-0.42);
+    \fill[c5] (0,0) circle (0.08);
+  \end{scope}
+  % 3 body
+  \begin{scope}[shift={(t3.center)}]
+    \draw[cInkB, fill=cFill, line width=0.6pt] (0,0) ellipse (0.55 and 0.4);
+    \draw[s1, ->] (0.1,0.05) -- (0.85,0.45); \draw[s1] (0.1,0.05) -- (-0.3,-0.16); \draw[s1, ->] (-0.3,-0.16) -- (-0.45,-0.7);
+    \fill[c5] (0.1,0.05) circle (0.06); \fill[c2] (-0.3,-0.16) circle (0.06);
+  \end{scope}
+  % 4 crystal
+  \begin{scope}[shift={(t4.center)}]
+    \draw[cInkB, fill=c1!12, line width=0.6pt] (-0.25,-0.55) rectangle (0.25,0.55);
+    \draw[s1, ->] (0.85,0.05) -- (0.05,0.05);
+    \foreach \a in {0,45,...,315} \draw[c2, line width=0.7pt] (0,0.05) ++(\a:0.09) -- ++(\a:0.12);
+  \end{scope}
+  % 5 line
+  \begin{scope}[shift={(t5.center)}]
+    \draw[cInkB, line width=2pt, dash pattern=on 2.4pt off 0.8pt] (0,0) circle (0.62);
+    \draw[s5] (28:0.6) -- (195:0.6);
+  \end{scope}
+  \foreach \k/\a/\b in {0/هسته/{بیشترشان بیرون از\\بازه اسکن وامی‌پاشند}, 1/پوزیترون/{کمی دورتر از هسته\\نابود می‌شود},
+      2/{دو فوتون}/{حدود نیم درجه\\انحراف از $180$}, 3/بدن/{بیشتر فوتون‌ها\\پراکنده می‌شوند}, 4/بلور/{بعضی فوتون‌ها\\ثبت نمی‌شوند},
+      5/{خط پاسخ}/{شاید هم‌زمانی\\تصادفی باشد}} {
+    \node[h] at ({13.2-2.6*\k},1.15) {\a};
+    \node[q] at ({13.2-2.6*\k},-1.35) {\b};
+  }
+  % ---- bottom row
+  \tikzset{cd/.style={card, minimum width=24mm}}
+  \foreach \k in {0,...,3} \node[cd] (b\k) at ({12.9-4.1*\k},-4.1) {};
+  \draw[flow] (t5.south) ++(0,-0.95) -- ++(0,-0.45) -| ([xshift=14mm]b0.east) |- (b0.east);
+  \foreach \k [evaluate=\k as \m using int(\k+1)] in {0,...,2} \draw[flow] (b\k.west) -- (b\m.east);
+  \begin{scope}
+    \clip (b0.center) ++(-0.75,-0.75) rectangle ++(1.5,1.5);
+    \foreach \a/\y in {10/0.1, 35/-0.1, 62/0.15, 88/0.05, 115/-0.15, 140/0.1, 165/-0.05, 22/0.3, 75/-0.3, 128/0.28, 152/-0.25}
+      \draw[c5!80, line width=0.5pt] (b0.center) ++(0,\y) ++(\a:-1.2) -- ++(\a:2.4);
+  \end{scope}
+  \node at (b1.center) {\includegraphics[width=21mm]{data/ch02-img-full.png}};
+  \node[font=\normalsize, text=cInk] at (b2.center) {$5.3\pm0.3$};
+  \node[font=\small, text=cInk, align=center] at (b3.center) {نصف؟\\یا نه؟};
+  \foreach \k/\a/\b in {0/{میلیون‌ها خط پاسخ}/{بازسازی تصویر}, 1/تصویر/{نویز و تفکیک‌پذیری فضایی}, 2/{\textsf{SUV}}/{با چه عدم قطعیتی؟},
+      3/تصمیم/{فعالیت، نوکلئید، اسکنر}} {
+    \node[h] at ({12.9-4.1*\k},-2.95) {\a};
+    \node[q] at ({12.9-4.1*\k},-5.3) {\b};
+  }
+\end{tikzpicture}}
+\end{document}

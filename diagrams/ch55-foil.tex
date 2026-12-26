@@ -1,0 +1,11 @@
+% Chapter 55: window foil
+% Numbers and data: companion/ch55/lessons.py, puzzle.py, gen_tables.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, clip=true, ymode=log, xmin=0, xmax=25, ymin=0.1, ymax=1e11, xlabel={سال پس از پایان تابش}, ylabel={بکرل بر گرم}]
+    \addplot[s2] table[x=a, y=Co58, col sep=comma] {data/ch55-foil.csv};\addplot[s3] table[x=a, y=Co57, col sep=comma] {data/ch55-foil.csv};\addplot[sLimit, domain=0:25, samples=2] {1};
+    \node[note, text=cInk, anchor=south west] at (axis cs:11.5,200000.0) {کبالت ۵۷}; \node[note, text=cInk, anchor=east] at (axis cs:3.0,20000.0) {کبالت ۵۸}; \node[note, text=cInk, anchor=south west] at (axis cs:9,1.4) {سطح ساختگی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

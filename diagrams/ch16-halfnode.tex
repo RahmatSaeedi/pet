@@ -1,0 +1,18 @@
+% Chapter 16, lesson f-anm: a face between two nodes; each node gives the
+% face current from its average flux and the face flux.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \fill[c4!10] (0,0) rectangle (5,3.4); \fill[c1!10] (5,0) rectangle (10,3.4);
+  \draw[cInkB, line width=0.6pt] (0,0) rectangle (10,3.4); \draw[cInk, line width=1pt] (5,0) -- (5,3.4);
+  \draw[s1] (0,2.6) .. controls (2,2.6) and (3.8,2.1) .. (5,1.5);
+  \draw[s1] (5,1.5) .. controls (6.2,0.9) and (8,0.7) .. (10,0.6);
+  \draw[sLimit] (0,2.35) -- (5,2.35); \draw[sLimit] (5,0.85) -- (10,0.85);
+  \node[text=cInk, anchor=north] at (1.2,2.3) {$\bar\phi_1$}; \node[text=cInk, anchor=south] at (8.6,0.9) {$\bar\phi_2$};
+  \filldraw[cInk] (5,1.5) circle (1.6pt); \node[text=cInk, anchor=south west] at (5.05,1.5) {$\phi_s$};
+  \draw[-{Stealth[length=3mm]}, line width=1.4pt, draw=c5] (4.2,0.45) -- (5.9,0.45); \node[text=cInk, anchor=north] at (5.6,0.35) {$J$};
+  \node[text=cInk] at (2.5,3.1) {گره ۱}; \node[text=cInk] at (7.5,3.1) {گره ۲};
+  \node[note, text=cInk, anchor=north] at (2.4,-0.15) {$J=D_1\,(g_{a1}\bar\phi_1-g_{b1}\phi_s)$};
+  \node[note, text=cInk, anchor=north] at (7.6,-0.15) {$J=-D_2\,(g_{a2}\bar\phi_2-g_{b2}\phi_s)$};
+\end{tikzpicture}}
+\end{document}

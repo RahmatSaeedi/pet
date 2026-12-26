@@ -1,0 +1,18 @@
+% Chapter 25: activity of five trace-element products per unit Lu-177 activity
+% (kBq per GBq), at the end of irradiation and at delivery. Al-28 at delivery
+% is far below the axis. Data: diagrams/data/ch25-trace.csv (figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=5mm, ymode=log, log origin=infty, ymin=1e-8, ymax=3, unbounded coords=discard,
+      xmin=0.4, xmax=5.6, xtick={1,2,3,4,5},
+      xticklabels={{کبالت ۶۰\\(۵٫۳ سال)}, {فلز روی ۶۵\\(۲۴۴ روز)}, {منگنز ۵۶\\(۲٫۶ ساعت)}, {طلا ۱۹۸\\(۲٫۷ روز)}, {آلومینیم ۲۸\\(۲٫۲ دقیقه)}},
+      xticklabel style={align=center},
+      ylabel={$\mathrm{kBq}$ ناخالصی در هر $\mathrm{GBq}$ لوتسیم ۱۷۷},
+      legend style={at={(0.5,-0.34)}}]
+    \addplot[fill=c2!45, draw=c2] table[x=i, y=eob, col sep=comma] {data/ch25-trace.csv};
+    \addplot[fill=c1!45, draw=c1] table[x=i, y=del, col sep=comma] {data/ch25-trace.csv};
+    \legend{{پایان تابش}, {تحویل، $60$ ساعت بعد}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

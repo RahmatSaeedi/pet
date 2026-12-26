@@ -1,0 +1,19 @@
+% Chapter 21: laminar flow between two plates heated with equal uniform flux.
+% Velocity u/u_m = 6 s (1 - s) and dimensionless temperature (T_w - T) k/(q'' g)
+% = s + s^4 - 2 s^3 across the gap. Data: diagrams/data/ch21-laminar.csv
+% (companion/ch21/lessons_c.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=1, ymin=0, ymax=1.6,
+      xlabel={فاصله بی‌بعد از دیواره $s=y/g$},
+      ylabel={مقدار بی‌بعد},
+      legend style={at={(0.5,-0.22)}, anchor=north}, legend columns=2]
+    \addplot[s1] table[x=s, y=u_over_um, col sep=comma] {data/ch21-laminar.csv};
+    \addplot[s2] table[x=s, y=theta, col sep=comma] {data/ch21-laminar.csv};
+    \legend{سرعت $u/u_m$, دما $(T_w-T)k/(q''g)$}
+    \node[text=cInk] at (axis cs:0.5,1.42) {$u/u_m$};
+    \node[text=cInk] at (axis cs:0.5,0.48) {$(T_w-T)k/(q''g)$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

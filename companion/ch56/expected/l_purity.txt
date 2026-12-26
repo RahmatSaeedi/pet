@@ -1,0 +1,16 @@
+Impurity from a small leak, against the flow that dilutes it
+Q mL/min  O2 ppm  O2 mL/min
+--------  ------  ---------
+30        13.968   0.000419
+100        4.191   0.000419
+300        1.397   0.000419
+2000       0.210   0.000419
+
+leak air flow q .................. 0.0020 mL/min
+O2 ingress rate q y_O2 ........... 0.000419 mL/min
+same ingress, ppm in carrier 30 .. 13.968
+same ingress, ppm in cell 2 L/min .. 0.2095
+ratio of the two ppm ............. 66.66
+flow ratio 2000/30 ............... 66.67
+leaks of 10x: carrier ppm ........ 139.597
+a full cylinder of H2 / room volume .. 0.1234

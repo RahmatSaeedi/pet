@@ -1,0 +1,15 @@
+% Chapter 32: from decays to air kerma at 1 m, F-18, 1 MBq (l_b2_source.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \fill[c2] (0,0) circle (3pt);
+  \node[note, anchor=north east] at (0.7,-0.5) {$1\ \mathrm{MBq}$\\$1.93\times10^{6}$ فوتون در ثانیه};
+  \draw[c1!60, line width=0.8pt] (-38:5) arc (-38:38:5);
+  \foreach \a in {-32,-21,-10,0,10,21,32} \draw[flow, draw=c2!80] (\a:0.4) -- (\a:4.8);
+  \draw[c1, fill=c1!20, line width=0.8pt] (4.85,-0.45) rectangle (5.15,0.45);
+  \node[note, anchor=west] at (5.45,0) {از هر سانتی‌متر مربع\\$15.4$ فوتون در ثانیه};
+  \node[note, anchor=west] at (3.95,3.6) {کره با شعاع یک متر\\$1.257\times10^{5}\ \mathrm{cm^2}$};
+  \node[blk, anchor=west, font=\footnotesize, text width=34mm] (g) at (9.4,0) {یک گرم هوا\\$0.233\ \mathrm{MeV}$ در ثانیه\\$0.1345\ \mathrm{\mu Gy/h}$};
+  \draw[flow] (8.75,0) -- (g.west);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+ev,x,event
+0,0.1,start
+1,0.0635,cross
+2,0.0255,cross
+3,0,reflect
+4,0.0255,cross
+5,0.0635,cross
+6,0.174346,scatter
+7,0.175,cross
+8,0.2152,reflect
+9,0.175,cross
+10,0.0635,cross
+11,0.0255,cross
+12,0.0142445,absorb

@@ -1,0 +1,10 @@
+% Chapter 40: the answer: two documents that cite each other.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkD, minimum width=46mm] (a) at (8.2,0) {ثبت الزامات، سطر ۵\\منبع: سند مبنای طراحی}; \node[blkA, minimum width=46mm] (b) at (0.4,0) {سند مبنای طراحی\\منبع: ثبت الزامات، سطر ۵};
+  \draw[flow, draw=c5] (a.north) to[bend right=28] (b.north); \draw[flow, draw=c5] (b.south) to[bend right=28] (a.south);
+  \node[blkWarn, dash pattern=on 3pt off 2pt, minimum width=46mm] (c) at (4.3,-3.1) {برگ خالی:\\چه کسی درباره $0.1$ تصمیم گرفته است؟};
+  \node[note, text=cInk] at (4.3,0) {ارجاع دوری};
+\end{tikzpicture}}
+\end{document}

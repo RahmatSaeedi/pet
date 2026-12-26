@@ -1,0 +1,51 @@
+HS-1 teaching scanner (Appendix D, group hs1)
+trues per kBq/mL, no dead time ... 35 kcps
+scatter fraction ................. 0.38
+window 2 tau / dead time tau_d ... 4.7 / 14 ns
+
+a kBq/mL     P    T    S    R  NECR1  NECR2   R/T
+--------  ----  ---  ---  ---  -----  -----  ----
+1           56   34   21    1     21     21  0.02
+2          110   67   41    2     41     40  0.03
+5          264  156   96   12     93     89  0.08
+10         493  280  171   42    159    146  0.15
+20         856  447  274  135    234    202  0.30
+30        1107  536  329  242    260    213  0.45
+40        1266  571  350  344    258    203  0.60
+60        1378  548  336  494    218    160  0.90
+rates in kcps; NECR1 with k = 1, NECR2 with k = 2
+
+peak (k = 1): closed form / grid .. 33.92 / 33.92 kBq/mL
+  peak NECR (k = 1) .............. 262 kcps
+  R/T at the peak (k = 1) ........ 0.51
+peak (k = 2): closed form / grid .. 28.98 / 28.98 kBq/mL
+  peak NECR (k = 2) .............. 213 kcps
+  R/T at the peak (k = 2) ........ 0.44
+
+FDG patient: 250 MBq, 60 min uptake, 75 L (operating point)
+mean concentration at scan start .. 2.28 kBq/mL
+NECR (k = 1) at operating point .. 46.1 kcps
+NECR / peak NECR (k = 1) ......... 0.176
+peak concentration / operating ... 14.9
+R/T at operating point ........... 0.034
+NECR / T at operating point ...... 0.607
+low-rate limit of NECR / T = 1 - SF .. 0.620
+
+Second-hand scanner (WE 2-2)
+trues per kBq/mL; window; dead time .. 30 kcps; 6.0 ns; 30 ns
+kappa = 2 tau_d S ................ 0.0480 mL/kBq
+c_R; c_0 = c_T (1 + q) ........... 672.0; 48387
+a kBq/mL    T    S    R  NECR1
+--------  ---  ---  ---  -----
+2          55   33    2     33
+5         118   72   13     68
+10        186  114   42    101
+20        230  141  103    111
+30        213  131  143     93
+40        176  108  158     70
+peak: closed form / grid ......... 16.88 / 16.88 kBq/mL
+peak NECR ........................ 113 kcps
+  over the teaching scanner's peak .. 0.43
+NECR for our FDG patient ......... 36.9 kcps
+  over the teaching scanner's value .. 0.80
+minutes for the counts of our 20 min .. 25.0 min

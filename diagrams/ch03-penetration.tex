@@ -1,0 +1,23 @@
+% Chapter 3: WKB penetration of the Coulomb barrier (s wave, r0 = 1.2 fm).
+% Data: diagrams/data/ch03-penetration.csv (story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, width=118mm, height=66mm, xmin=1, xmax=11, ymin=1e-7, ymax=3,
+      xlabel={انرژی پروتون در آزمایشگاه (MeV)}, ylabel={احتمال نفوذ}, xtick={1,2,...,11},
+      ytick={1e-6,1e-4,1e-2,1}]
+    \addplot[s1, restrict x to domain=1:11] table[x=E, y=o18, col sep=comma] {data/ch03-penetration.csv};
+    \addplot[s2, solid, restrict x to domain=1:11] table[x=E, y=ni64, col sep=comma] {data/ch03-penetration.csv};
+    \addplot[s3, solid, restrict x to domain=1.6:11] table[x=E, y=y89, col sep=comma] {data/ch03-penetration.csv};
+    \fill[c2] (axis cs:3,0.028) circle (2pt);
+    \draw[cInkB, dashed, line width=0.6pt] (axis cs:3,1e-7) -- (axis cs:3,0.028) -- (axis cs:1,0.028);
+    \node[anchor=west, font=\footnotesize, text=cInk] at (axis cs:3.1,0.012) {$3\,\%$};
+    \node[anchor=north west, font=\footnotesize, text=c1] at (axis cs:1.4,0.16) {$^{18}\mathrm{O}$};
+    \node[anchor=west, font=\footnotesize, text=c2] at (axis cs:1.05,1.5e-3) {$^{64}\mathrm{Ni}$};
+    \node[anchor=west, font=\footnotesize, text=c3] at (axis cs:3.2,4e-4) {$^{89}\mathrm{Y}$};
+    \foreach \x/\c in {2.800/c1, 6.826/c2, 8.661/c3}
+      \edef\tmp{\noexpand\draw[\c, line width=1.1pt] (axis cs:\x,0.45) -- (axis cs:\x,2.4);}\tmp
+    \node[anchor=north, font=\footnotesize, text=cInkB] at (axis cs:8.6,0.28) {خط‌های کوتاه: بلندی سد هر هسته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

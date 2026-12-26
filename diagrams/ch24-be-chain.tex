@@ -1,0 +1,23 @@
+% Chapter 24: transmutation chain of beryllium in a reflector, right to left. Solid arrows:
+% reactions with a neutron; dashed arrows: decay.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{nn/.style={blk, minimum width=19mm, minimum height=13mm, align=center}}
+  \node[nn, blkA, minimum width=19mm, minimum height=13mm] (be) at (12.4,0) {$^{9}\mathrm{Be}$\\بریلیم};
+  \node[nn] (he6) at (9.2,0) {$^{6}\mathrm{He}$\\هلیم ۶};
+  \node[nn, draw=c5, fill=c5!9] (li6) at (6.0,0) {$^{6}\mathrm{Li}$\\لیتیم ۶};
+  \node[nn, draw=c3, fill=c3!10] (t) at (2.8,0) {$^{3}\mathrm{H}$\\تریتیم};
+  \node[nn, draw=c5, fill=c5!9] (he3) at (-1.2,0) {$^{3}\mathrm{He}$\\هلیم ۳};
+  \draw[flow] (be) -- node[note, above] {سریع} (he6);
+  \draw[flow, densely dashed] (he6) -- node[note, above] {$0.8\ \mathrm{s}$} (li6);
+  \draw[flow] (li6) -- node[note, above] {حرارتی} node[note, below] {$940\ \mathrm{b}$} (t);
+  \draw[flow, densely dashed] (t.north west) to[bend right=28] node[note, above] {$12.32$ سال} (he3.north east);
+  \draw[flow] (he3.south east) to[bend right=28] node[note, below] {حرارتی، $5333\ \mathrm{b}$} (t.south west);
+  \node[nn, draw=c2, fill=c2!12, minimum width=52mm, minimum height=9mm] (a) at (9.2,-2.6) {$^{4}\mathrm{He}$، گازی که می‌ماند};
+  \draw[flow, draw=c2] (be.south) -- node[note, right] {$(n,2n)$} (12.4,-2.6) -- (a.east);
+  \draw[flow, draw=c2] (10.8,-0.08) -- (10.8,-2.1);
+  \draw[flow, draw=c2] (4.4,-0.6) |- (a.west);
+  \node[note, anchor=north] at (-1.2,-0.95) {سم نوترونی}; \node[note, anchor=north] at (6.0,-0.75) {سم نوترونی};
+\end{tikzpicture}}
+\end{document}

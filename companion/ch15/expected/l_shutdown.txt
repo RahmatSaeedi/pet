@@ -1,0 +1,13 @@
+ANL BOL LEU core, four Ag-In-Cd rods (TECDOC-643 Table 12)
+k rods out, rho .................. 1.02353, +0.02299
+k rods in, rho ................... 0.89149, -0.12172
+rods in, in dollars .............. -16.73 $
+rods in, Xe removed (cold clean) .. -0.08975
+k of that state .................. 0.91764
+source multiplication 1/(1-k), Xe in .. 9.22
+source multiplication, cold clean .. 12.14
+
+fresh LEU core (every element fresh; a computational state)
+Monte Carlo k rods out / in ...... 1.17404 / 1.03720 +- 0.00328
+diffusion k rods out / in ........ 1.16954 / 1.03054
+rho with rods in (MC) ............ +0.03587

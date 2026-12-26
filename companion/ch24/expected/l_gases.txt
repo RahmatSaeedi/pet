@@ -1,0 +1,10 @@
+Lesson d-transmutation: H and He from Al-27(n,p) and (n,alpha)
+H: threshold (mt103) ............. 1.897 MeV
+H: rate per Al atom, core ........ 3.177e-13 1/s
+H: average sigma above 0.1 MeV ... 3.345 mb
+H: appm per CDR year ............. 8.27
+He: threshold (mt107) ............ 3.247 MeV
+He: rate per Al atom, core ....... 5.952e-14 1/s
+He: average sigma above 0.1 MeV .. 0.627 mb
+He: appm per CDR year ............ 1.55
+Farrell: sigma(n,p), sigma(n,a) > 0.1 MeV .. 3.0 / 0.5 mb

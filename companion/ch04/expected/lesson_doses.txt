@@ -1,0 +1,16 @@
+One elution at equilibrium, Ga-68 chain (A-061, A-062):
+chain time elution -> release .... 40 min
+chain factor eta y e^{-l2 t} ..... 0.3884
+first dose cost w0 (5 min after release) .. 166.2 MBq
+growth per interval g = e^{l2 dt} .. 1.5851
+Ge-68 MBq  A_rel MBq  doses  used MBq  left MBq
+---------  ---------  -----  --------  --------
+1850           718.7      2     429.6     289.1
+3700          1437.5      3     847.2     590.3
+918            356.6      1     166.2     190.5
+
+Doubling the generator: continuous dose count n_c = ln(1+x)/ln g
+dt min       g  n_c 1.85  n_c 3.70  n 1.85  n 3.70  ln2/ln g
+------  ------  --------  --------  ------  ------  --------
+45.0    1.5851      2.74      3.91       2       3      1.50
+22.5    1.2590      3.26      5.10       3       5      3.01

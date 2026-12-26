@@ -1,0 +1,19 @@
+% Chapter 21: CHF of the HRR hot channel vs coolant velocity at 10 MW, Mirshak
+% (only within its velocity range, 1.52 m/s and above) and Sudo-Kaminaga,
+% with the peak heat flux of the channel.
+% Data: diagrams/data/ch21-chf.csv (companion/ch21/lessons_fghi.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0.4, xmax=3.7, ymin=0, ymax=4.6,
+      xlabel={سرعت آب کانال داغ (m/s)},
+      ylabel={شار گرما (MW/m$^2$)},
+      legend style={at={(0.5,-0.22)}, anchor=north}, legend columns=3]
+    \addplot[s1] table[x=v, y=mirshak, col sep=comma,
+      restrict x to domain=1.52:4] {data/ch21-chf.csv};
+    \addplot[s2] table[x=v, y=sudo, col sep=comma] {data/ch21-chf.csv};
+    \addplot[s5] table[x=v, y=qmax, col sep=comma] {data/ch21-chf.csv};
+    \legend{میرشاک, سودو–کامیناگا, بیشینه شار گرمای کانال}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

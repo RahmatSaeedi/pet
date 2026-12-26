@@ -1,0 +1,305 @@
+## اشتقاق‌های کلیدی {#sec-ch11-derivations}
+
+درس‌ها رابطه‌ها را با معنای فیزیکی آن‌ها ساختند. این‌جا گام‌هایی می‌آید که در درس کوتاه شد. هر اشتقاق مستقل است.
+
+### لایه جاذب نازک: لایه ضعیف، لایه دور از وسط و لایه سیاه {#sec-ch11-k-thin}
+
+**پرسش.** @eq-ch11-thin-worth و ضریب $\cos^2(\pi x_0/a)$ از کجا می‌آیند؟
+
+**فرض‌ها.** یک گروه، تیغه همگن به پهنای $a$، شار صفر در دو مرز برون‌یابی‌شده، لایه با قدرت $s$.
+
+**لایه در وسط.** در @eq-ch11-thin-root بگذارید $X=Ba/2$ و $\gamma=4D/(as)$، پس $\tan X=-\gamma X$.
+
+1. بدون لایه $X=\pi/2$ است. با لایه ضعیف $X=\pi/2+\epsilon$ می‌گیریم، با $\epsilon$ کوچک.
+2. طرف چپ $\tan(\pi/2+\epsilon)\approx-1/\epsilon$ و طرف راست تقریباً $-\gamma\pi/2$ است. برابری آن‌ها $\epsilon$ را می‌دهد:
+
+$$
+\epsilon\approx\frac{2}{\pi\gamma}=\frac{as}{2\pi D}
+$$
+
+3. $B=2X/a$، پس
+
+$$
+B^2=\frac4{a^2}\Big(\frac\pi2+\epsilon\Big)^2\approx\frac{\pi^2}{a^2}+\frac{4\pi\epsilon}{a^2}=B_0^2+\frac{2s}{aD}
+$$
+
+4. $1/k=(\Sigma_a+DB^2)/\nu\Sigma_f$ است و $\Delta\rho=-\Delta(1/k)$:
+
+$$
+\Delta\rho\approx-\frac{D}{\nu\Sigma_f}\cdot\frac{2s}{aD}=-\frac{2s}{a\,\nu\Sigma_f}
+$$
+
+**لایه در جای دیگر.** لایه را در فاصله $b$ از وجه چپ بگذارید. در چپ آن $\phi=\sin By$ و در راست آن $\phi=A\sin B(a-y)$ است. پیوستگی شار در $y=b$ ضریب $A=\sin Bb/\sin B(a-b)$ را می‌دهد. شرط پرش پس از تقسیم بر $\sin Bb$:
+
+$$
+DB\big[\cot B(a-b)+\cot Bb\big]=-s\quad\Longrightarrow\quad DB\,\frac{\sin Ba}{\sin Bb\,\sin B(a-b)}=-s
+$$
+
+در حد ضعیف $B=\pi/a+\beta$ است. آن‌گاه $\sin Ba\approx-\beta a$ و مخرج $\sin^2(\pi b/a)$ می‌شود. پس
+
+$$
+\beta\approx\frac{s}{\pi D}\sin^2\frac{\pi b}{a},\qquad B^2-B_0^2\approx\frac{2\pi\beta}{a}=\frac{2s}{aD}\sin^2\frac{\pi b}{a}
+$$
+
+با $b=a/2+x_0$، سینوس به $\cos(\pi x_0/a)$ تبدیل می‌شود. ارزش همان مقدار وسط است، ضرب در $\cos^2(\pi x_0/a)$.
+
+**لایه سیاه در وسط.** وقتی $s\to\infty$، $\gamma\to0$ و $X\to\pi$. پس $B=2\pi/a$ است، یعنی شکل کسینوس در تیغه‌ای به پهنای $a/2$.
+
+### اهمیت، بردار ویژه چپ است {#sec-ch11-k-twobox}
+
+**پرسش.** چرا تعداد نوترون‌های نسل‌های دور با بردار ویژه چپ متناسب است، در هر رآکتوری با $n$ سلول؟
+
+**فرض‌ها.** ماتریس $\mathbf M$ در همه نسل‌ها ثابت است، $n$ بردار ویژه مستقل دارد و بزرگ‌ترین مقدار ویژه آن، $k$، یکتاست.
+
+1. بردارهای ویژه راست $\mathbf M\mathbf v_m=k_m\mathbf v_m$ و چپ $\mathbf M^{\mathsf T}\mathbf u_n=k_n\mathbf u_n$ را در نظر بگیرید. عدد $\mathbf u_n\cdot\mathbf M\mathbf v_m$ را به دو روش حساب کنید: $k_m\,\mathbf u_n\cdot\mathbf v_m$ و $k_n\,\mathbf u_n\cdot\mathbf v_m$. اگر $k_m\ne k_n$ باشد، باید $\mathbf u_n\cdot\mathbf v_m=0$ شود. این دوتعامدی در شکل ماتریسی است.
+2. یک نوترون در سلول $j$ را بر حسب بردارهای راست بنویسید: $\mathbf e_j=\sum_mc_m\mathbf v_m$. دو طرف را در $\mathbf u_1$ ضرب کنید. همه جمله‌ها جز اولی حذف می‌شوند: $c_1=\mathbf u_1\cdot\mathbf e_j/(\mathbf u_1\cdot\mathbf v_1)=u_j/(\mathbf u\cdot\mathbf v)$.
+3. پس از $i$ نسل هر جمله در $k_m^i$ ضرب شده است. بر $k^i$ تقسیم کنید:
+
+$$
+\frac{\mathbf M^i\mathbf e_j}{k^i}=c_1\mathbf v+\sum_{m\ge2}c_m\Big(\frac{k_m}{k}\Big)^i\mathbf v_m\;\longrightarrow\;\frac{u_j}{\mathbf u\cdot\mathbf v}\,\mathbf v
+$$
+
+سرعت رسیدن به حد را $k_2/k$ تعیین می‌کند. در رآکتور دوسلولی این نسبت $0.2127/0.9873=0.22$ است، پس هر نسل اختلاف را تقریباً به یک‌پنجم می‌رساند. در @fig-ch11-descendants پس از سه نسل اختلاف دیده نمی‌شود.
+
+### معادله اهمیت: قدم نوترون در سه بعد {#sec-ch11-k-balance}
+
+**پرسش.** نوترون با احتمال برابر به هر سو می‌رود، ولی اهمیتش به طور میانگین تغییر می‌کند. چرا این تغییر، به ازای واحد طول مسیر، $D\nabla^2\phi^\dagger$ است؟
+
+**فرض‌ها.** پراکندگی همسانگرد است؛ پروازها مستقل‌اند؛ $\phi^\dagger$ در طول یک پرواز آرام عوض می‌شود.
+
+1. یک پرواز به طول $\ell$ در جهت $\boldsymbol\Omega$ اهمیت را به اندازه زیر عوض می‌کند:
+
+$$
+\phi^\dagger(\mathbf r+\ell\boldsymbol\Omega)-\phi^\dagger(\mathbf r)\approx\ell\sum_i\Omega_i\frac{\partial\phi^\dagger}{\partial x_i}+\frac{\ell^2}{2}\sum_{i,j}\Omega_i\Omega_j\frac{\partial^2\phi^\dagger}{\partial x_i\partial x_j}
+$$
+
+2. روی همه جهت‌ها میانگین بگیرید. $\langle\Omega_i\rangle=0$ است. $\langle\Omega_i\Omega_j\rangle$ برای $i\ne j$ صفر است و برای $i=j$ برابر $1/3$، چون جمع سه مربع یک است. پس $\tfrac16\ell^2\nabla^2\phi^\dagger$ می‌ماند.
+3. طول پرواز توزیع نمایی $\Sigma_te^{-\Sigma_t\ell}$ دارد و $\langle\ell^2\rangle=2/\Sigma_t^2$ است. میانگین هر پرواز $\nabla^2\phi^\dagger/(3\Sigma_t^2)$ می‌شود.
+4. نوترون در هر واحد طول مسیر، به طور میانگین $\Sigma_t$ پرواز را تمام می‌کند. پس تغییر میانگین به ازای واحد طول مسیر $\nabla^2\phi^\dagger/(3\Sigma_t)=D\,\nabla^2\phi^\dagger$ است.
+
+اگر پراکندگی به جلو مایل باشد، $\Sigma_{tr}$ جای $\Sigma_t$ را می‌گیرد، درست مثل قانون فیک (@sec-ch07-d-fick).
+
+### هم‌پاسخی با تابع گرین {#sec-ch11-k-reciprocity}
+
+**پرسش.** عوض کردن جای چشمه و آشکارساز در محیط پیوسته چه می‌کند؟
+
+**فرض‌ها.** عملگر خطی $\mathcal A=\mathcal M-\mathcal F$ در محیط زیربحرانی وارون دارد.
+
+1. $G(\mathbf r,\mathbf r_0)$ شار چشمه نقطه‌ای در $\mathbf r_0$ است: $\mathcal AG(\cdot,\mathbf r_0)=\delta(\mathbf r-\mathbf r_0)$. تابع $G^\dagger(\mathbf r,\mathbf r_1)$ جواب معادله الحاقی با چشمه در $\mathbf r_1$ است.
+2. معادله اول را در $G^\dagger(\cdot,\mathbf r_1)$ ضرب داخلی کنید: $\langle G^\dagger(\cdot,\mathbf r_1),\mathcal AG(\cdot,\mathbf r_0)\rangle=G^\dagger(\mathbf r_0,\mathbf r_1)$.
+3. عملگر را به طرف دیگر ببرید: $\langle\mathcal A^\dagger G^\dagger(\cdot,\mathbf r_1),G(\cdot,\mathbf r_0)\rangle=G(\mathbf r_1,\mathbf r_0)$.
+
+پس $G^\dagger(\mathbf r_0,\mathbf r_1)=G(\mathbf r_1,\mathbf r_0)$. اهمیت نوترونی در $\mathbf r_0$ برای آشکارسازی در $\mathbf r_1$ همان شاری است که چشمه $\mathbf r_0$ در $\mathbf r_1$ می‌سازد. در یک گروه $\mathcal A$ خودالحاقی است و $G(\mathbf r_0,\mathbf r_1)=G(\mathbf r_1,\mathbf r_0)$: با عوض کردن جای چشمه و آشکارساز، پاسخ عوض نمی‌شود.
+
+### اتحادهای گرین و عملگر پخش {#sec-ch11-k-operator}
+
+**پرسش.** جمله‌های مرزی در مرز مواد و در مرز بیرونی چرا حذف می‌شوند؟
+
+**فرض‌ها.** $D$ درون هر ماده هموار است. در مرز مواد، هر دو تابع $u$ و $v$ و جریان‌های $D\,\partial u/\partial n$ و $D\,\partial v/\partial n$ پیوسته‌اند.
+
+1. قاعده مشتق حاصل‌ضرب: $\nabla\cdot(u\,D\nabla v)=D\,\nabla u\cdot\nabla v+u\,\nabla\cdot(D\nabla v)$.
+2. روی حجم یک ماده انتگرال بگیرید. قضیه دیورژانس طرف چپ را به انتگرال سطحی $\oint uD\,(\partial v/\partial n)\,dS$ تبدیل می‌کند. این @eq-ch11-green1 است.
+3. همین را با جای عوض‌شده $u$ و $v$ بنویسید و کم کنید. جمله $D\nabla u\cdot\nabla v$ در هر دو هست و حذف می‌شود. این @eq-ch11-green2 است.
+4. روی همه مواد جمع کنید. هر مرز درونی دو بار می‌آید، یک بار برای هر ماده، با بردارهای عمود مخالف. چون $u$، $v$ و جریان‌ها پیوسته‌اند، دو جمله هم را حذف می‌کنند.
+5. فقط مرز بیرونی می‌ماند. سه شرط مرزی معمول آن را صفر می‌کنند:
+
+| شرط مرزی، یکسان برای $u$ و $v$ | جمله $D\,(u\,\partial_nv-v\,\partial_nu)$ |
+|:--|:--|
+| شار صفر در مرز برون‌یابی‌شده | $u=v=0$، پس صفر |
+| صفحه تقارن | $\partial_nu=\partial_nv=0$، پس صفر |
+| شرط مارشاک، $D\,\partial_nv=-v/2$ | $-\tfrac12uv+\tfrac12vu=0$ |
+
+: جمله مرزی با سه شرط مرزی {#tbl-ch11-boundary}
+
+اگر شرط مرزی دو تابع یکی نباشد، جمله می‌ماند و عملگر با آن شرط‌ها خودالحاقی نیست.
+
+### الحاقی دوگروهی با همه جمله‌ها {#sec-ch11-k-twogroup}
+
+**پرسش.** در الحاقی، $-\Sigma_{12}$ درون $\mathcal M$ از زیر قطر به بالای قطر می‌رود و $\nu\Sigma_{f2}$ درون $\mathcal F$ از بالای قطر به زیر قطر. چرا همین کافی است؟
+
+**فرض‌ها.** پراکندگی رو به بالا نیست، همه نوترون‌های شکافت در گروه سریع تولید می‌شوند، و شرط‌های مرزی بخش پیش برقرارند.
+
+ضرب داخلی $\langle\mathbf u,\mathcal M\mathbf v\rangle$ را باز کنید:
+
+$$
+\int\Big[u_1\big(-\nabla\cdot D_1\nabla+\Sigma_{a1}+\Sigma_{12}\big)v_1-u_2\,\Sigma_{12}\,v_1+u_2\big(-\nabla\cdot D_2\nabla+\Sigma_{a2}\big)v_2\Big]dV
+$$
+
+هر دو عملگر پخش خودالحاقی‌اند، پس از $v_g$ به $u_g$ می‌روند. حالا ضریب $v_1$ و ضریب $v_2$ را جدا کنید:
+
+$$
+\int v_1\Big[\big(-\nabla\cdot D_1\nabla+\Sigma_{a1}+\Sigma_{12}\big)u_1-\Sigma_{12}\,u_2\Big]dV+\int v_2\big(-\nabla\cdot D_2\nabla+\Sigma_{a2}\big)u_2\,dV
+$$
+
+کروشه اول سطر اول $\mathcal M^\dagger\mathbf u$ است و پرانتز دوم سطر دوم آن. $-\Sigma_{12}$ از معادله حرارتی به معادله سریع رفته است. تولید هم به همین شکل:
+
+$$
+\langle\mathbf u,\mathcal F\mathbf v\rangle=\int u_1\big(\nu\Sigma_{f1}v_1+\nu\Sigma_{f2}v_2\big)dV=\int\big[v_1\,(\nu\Sigma_{f1}u_1)+v_2\,(\nu\Sigma_{f2}u_1)\big]dV
+$$
+
+در هر دو جمله تولید $u_1$ ظاهر می‌شود: هر نوترون شکافت با اهمیت گروه سریع شمرده می‌شود.
+
+برابری $k$ و دوتعامدی (@eq-ch11-same-k و @eq-ch11-biorth) در درس کامل آمده‌اند.
+
+### رابطه دقیق، با جای عوض‌شده شار و اهمیت {#sec-ch11-k-exact}
+
+**پرسش.** آیا می‌شود رابطه دقیق را با شار **پیش از** تغییر نوشت؟
+
+**فرض‌ها.** همان فرض‌های @sec-ch11-e-exact. اهمیت قلب پس از تغییر را $\tilde{\boldsymbol\phi}^\dagger$ بنامید.
+
+1. معادله شار قلب پیش از تغییر را در $\tilde{\boldsymbol\phi}^\dagger$ ضرب داخلی کنید.
+2. معادله الحاقی قلب پس از تغییر را در $\boldsymbol\phi$ ضرب داخلی کنید و عملگرها را به طرف دیگر ببرید. دو نتیجه:
+
+$$
+\begin{aligned}
+\langle\tilde{\boldsymbol\phi}^\dagger,(\mathcal M-\lambda\mathcal F)\boldsymbol\phi\rangle&=0\\
+\langle\tilde{\boldsymbol\phi}^\dagger,(\mathcal M+\Delta\mathcal M-\tilde\lambda\mathcal F-\tilde\lambda\Delta\mathcal F)\boldsymbol\phi\rangle&=0
+\end{aligned}
+$$
+
+3. دو سطر را از هم کم کنید و برای $\Delta\rho=\lambda-\tilde\lambda$ حل کنید:
+
+$$
+\Delta\rho=-\frac{\langle\tilde{\boldsymbol\phi}^\dagger,(\Delta\mathcal M-\tilde\lambda\Delta\mathcal F)\boldsymbol\phi\rangle}{\langle\tilde{\boldsymbol\phi}^\dagger,\mathcal F\boldsymbol\phi\rangle}
+$$
+
+این هم دقیق است. پس همیشه یکی از دو تابع باید از قلب پس از تغییر بیاید. اگر هر دو را از قلب پیش از تغییر بگیرید، رابطه مرتبه اول به دست می‌آید.
+
+### خطای رابطه مرتبه اول {#sec-ch11-k-first}
+
+**پرسش.** چرا همه خطاها، از جمله خطای مخرج و جمله تولید، با مربع تغییر متناسب‌اند؟
+
+**فرض‌ها.** $\Delta\mathcal M$، $\Delta\mathcal F$، $\delta\boldsymbol\phi=\tilde{\boldsymbol\phi}-\boldsymbol\phi$ و $\tilde\lambda-\lambda$ همه $O(\varepsilon)$ اند. $P=\langle\boldsymbol\phi^\dagger,\mathcal F\boldsymbol\phi\rangle$ صفر نیست.
+
+صورت رابطه دقیق را باز کنید:
+
+$$
+\begin{aligned}
+\langle\boldsymbol\phi^\dagger,(\Delta\mathcal M-\tilde\lambda\Delta\mathcal F)\tilde{\boldsymbol\phi}\rangle
+={}&\underbrace{\langle\boldsymbol\phi^\dagger,(\Delta\mathcal M-\lambda\Delta\mathcal F)\boldsymbol\phi\rangle}_{N_1=O(\varepsilon)}
++\underbrace{\langle\boldsymbol\phi^\dagger,(\Delta\mathcal M-\lambda\Delta\mathcal F)\delta\boldsymbol\phi\rangle}_{O(\varepsilon^2)}\\
+&-\underbrace{(\tilde\lambda-\lambda)\langle\boldsymbol\phi^\dagger,\Delta\mathcal F\tilde{\boldsymbol\phi}\rangle}_{O(\varepsilon^2)}
+\end{aligned}
+$$
+
+مخرج دقیق $P+\langle\boldsymbol\phi^\dagger,\mathcal F\delta\boldsymbol\phi\rangle=P\,(1+O(\varepsilon))$ است. پس
+
+$$
+\Delta\rho=-\frac{N_1+O(\varepsilon^2)}{P\,(1+O(\varepsilon))}=-\frac{N_1}{P}+O(\varepsilon^2)
+$$
+
+خطای مخرج نسبی است و در $N_1$ ضرب می‌شود، که خودش $O(\varepsilon)$ است. به همین دلیل مرتبه دوم می‌شود.
+
+**با وزن دیگر.** معادله قلب پس از تغییر را در $w$ ضرب کنید. از معادله پیش از تغییر فقط $(\mathcal M-\lambda\mathcal F)\boldsymbol\phi=0$ را داریم، پس
+
+$$
+\Delta\rho\,\langle w,\mathcal F\tilde{\boldsymbol\phi}\rangle=-\langle w,(\Delta\mathcal M-\tilde\lambda\Delta\mathcal F)\tilde{\boldsymbol\phi}\rangle-\langle w,(\mathcal M-\lambda\mathcal F)\,\delta\boldsymbol\phi\rangle
+$$
+
+جمله آخر $O(\varepsilon)$ است، هم‌مرتبه خود ارزش. این جمله با $\langle(\mathcal M-\lambda\mathcal F)^\dagger w,\delta\boldsymbol\phi\rangle$ برابر است و برای **هر** $\delta\boldsymbol\phi$ فقط وقتی صفر می‌شود که $(\mathcal M-\lambda\mathcal F)^\dagger w=0$ باشد. این معادله الحاقی است. پس تنها وزنی که خطا را مرتبه دوم می‌کند اهمیت است.
+
+### چهار جمله دوگروهی {#sec-ch11-k-terms}
+
+**پرسش.** @eq-ch11-term-abs تا @eq-ch11-term-leak چطور از @eq-ch11-first-order باز می‌شوند؟
+
+**فرض‌ها.** رابطه مرتبه اول معتبر است و شرط‌های مرزی شار و اهمیت یکی‌اند.
+
+تغییر عملگرها از @eq-ch11-2g-forward خوانده می‌شود:
+
+$$
+\begin{aligned}
+\Delta\mathcal M&=\begin{pmatrix}-\nabla\cdot\Delta D_1\nabla+\Delta\Sigma_{a1}+\Delta\Sigma_{12}&0\\-\Delta\Sigma_{12}&-\nabla\cdot\Delta D_2\nabla+\Delta\Sigma_{a2}\end{pmatrix}\\[4pt]
+\Delta\mathcal F&=\begin{pmatrix}\Delta(\nu\Sigma_{f1})&\Delta(\nu\Sigma_{f2})\\0&0\end{pmatrix}
+\end{aligned}
+$$
+
+- **جذب.** درایه‌های قطری $\int\phi_g^\dagger\,\Delta\Sigma_{ag}\,\phi_g\,dV$ می‌دهند.
+- **انتقال.** دو درایه دارد: $+\int\phi_1^\dagger\Delta\Sigma_{12}\phi_1\,dV$ از سطر اول و $-\int\phi_2^\dagger\Delta\Sigma_{12}\phi_1\,dV$ از سطر دوم. جمعشان $-\int\Delta\Sigma_{12}\,\phi_1(\phi_2^\dagger-\phi_1^\dagger)\,dV$ است و منفی جلوی رابطه آن را مثبت می‌کند.
+- **شکافت.** $-\lambda\Delta\mathcal F$ فقط سطر اول دارد، پس در $\phi_1^\dagger$ ضرب می‌شود.
+- **نشت.** $-\int\phi_g^\dagger\,\nabla\cdot(\Delta D_g\nabla\phi_g)\,dV$ با اتحاد اول گرین به $+\int\Delta D_g\,\nabla\phi_g^\dagger\cdot\nabla\phi_g\,dV$ تبدیل می‌شود. جمله سطحی صفر است، چون $\Delta D_g$ بیرون ناحیه تغییر صفر است یا $\phi_g^\dagger$ در مرز صفر است.
+
+### هدف نقطه‌ای، سطح مقطع گروهی و ضریب محوری {#sec-ch11-k-sample}
+
+**پرسش.** سه عامل ارزش، و عددهای $\sigma_1$ و $\sigma_2$، از کجا می‌آیند؟
+
+**فرض‌ها.** هدف کوچک و ضعیف است و فقط جذب اضافه می‌کند. طیف حرارتی ماکسولی و طیف سریع $1/E$ است.
+
+**هدف نقطه‌ای.** $\Delta\Sigma_{ag}(\mathbf r)=s_g\,\delta(\mathbf r-\mathbf r_0)$ را در @eq-ch11-term-abs بگذارید. تابع دلتا حاصل‌ضرب شار و اهمیت را در $\mathbf r_0$ به دست می‌دهد: @eq-ch11-sample.
+
+**گروه حرارتی.** سطح مقطع مؤثر، آهنگ جذب هر اتم تقسیم بر شار گروه است. برای جاذب $1/v$ آهنگ جذب $n\,\sigma_0v_0$ است و شار $n\bar v$، پس $\sigma=\sigma_0v_0/\bar v$. سرعت میانگین ماکسولی $\bar v=\tfrac2{\sqrt\pi}v_T$ است و $v_T=v_0\sqrt{T/T_0}$. نتیجه $\sigma_0\tfrac{\sqrt\pi}2\sqrt{T_0/T}$ می‌شود. اگر جاذب $1/v$ نباشد، آهنگ جذب $g\,n\,\sigma_0v_0$ است و همان $g$ ضرب می‌شود: @eq-ch11-group-xs.
+
+**گروه سریع.** با $\phi(E)=C/E$:
+
+$$
+\sigma_1=\frac{\int_{E_\mathrm c}^{E_\mathrm{top}}\sigma(E)\,\dfrac{C}{E}\,dE}{\int_{E_\mathrm c}^{E_\mathrm{top}}\dfrac CE\,dE}=\frac{I}{\ln(E_\mathrm{top}/E_\mathrm c)}
+$$
+
+**ضریب محوری.** شار و اهمیت سه‌بعدی $\phi_g(x,y)\,c(z)$ و $\phi_g^\dagger(x,y)\,c(z)$ اند. صورت کسر در $c(z_0)^2$ ضرب می‌شود. مخرج فقط روی سوخت انتگرال دارد و $\int_{-H/2}^{H/2}c^2dz$ از آن بیرون می‌آید: @eq-ch11-axial. با $\cos^2\theta=\tfrac12(1+\cos2\theta)$:
+
+$$
+\int_{-H/2}^{H/2}\cos^2\frac{\pi z}{\tilde H}\,dz=\frac H2+\frac12\cdot\frac{\tilde H}{2\pi}\Big[\sin\frac{2\pi z}{\tilde H}\Big]_{-H/2}^{H/2}=\frac H2+\frac{\tilde H}{2\pi}\sin\frac{\pi H}{\tilde H}
+$$
+
+### منحنی ارزش میله {#sec-ch11-k-scurve}
+
+**پرسش.** اگر عمق را از بالای سوخت بشماریم، نه از مرز هم‌ارز، منحنی چه می‌شود؟
+
+**فرض‌ها.** رابطه مرتبه اول معتبر است، میله یکنواخت است و شکل محوری $\sin(\pi z/\tilde H)$ است.
+
+جاذب روی تکه $dz'$ ارزشی متناسب با $\sin^2(\pi z'/\tilde H)\,dz'$ دارد. @eq-ch11-scurve از جمع این تکه‌ها به دست آمد. حالا بالای سوخت در $z=\delta$ و پایین آن در $z=\delta+H$ است. میله‌ای که $y$ سانتی‌متر در سوخت پایین آمده، این کسر از ارزش بخش فعال را دارد:
+
+$$
+f(y)=\frac{F(\delta+y)-F(\delta)}{F(\delta+H)-F(\delta)}
+$$
+
+با $\delta=8$، $H=60$ و $\tilde H=76$: $F(8)=0.0075$، $F(18)=0.0782$ و $F(68)=0.9925$. ده سانتی‌متر اول سوخت $0.0707/0.985=0.072$ ارزش را دارد.
+
+### تغییر شار بر حسب مُدها {#sec-ch11-k-modes}
+
+**پرسش.** @eq-ch11-modes چطور به دست می‌آید؟
+
+**فرض‌ها.** تیغه برهنه تک‌گروهی با $0\le x\le a$؛ لایه $\Delta\mathcal M=s\,\delta(x-x_0)$؛ رابطه مرتبه اول معتبر است.
+
+1. مُدها $X_n=\sin(n\pi x/a)$ اند، با $\mathcal MX_n=\lambda_n\nu\Sigma_fX_n$ و $\lambda_n\nu\Sigma_f=\Sigma_a+Dn^2\pi^2/a^2$. تعامد: $\int_0^aX_mX_n\,dx=0$ برای $m\ne n$ و $a/2$ برای $m=n$.
+2. در @eq-ch11-flux-pert بگذارید $\delta\phi=\sum_{n\ge2}c_nX_n$. مُد اول فقط بهنجارش را عوض می‌کند و آن را صفر می‌گیریم. طرف چپ $\sum_{n\ge2}c_n(\lambda_n-\lambda_1)\nu\Sigma_fX_n$ می‌شود.
+3. دو طرف را در $X_m$، با $m\ge2$، ضرب و انتگرال بگیرید. در چپ فقط $n=m$ می‌ماند. در راست جمله $\Delta\lambda$ حذف می‌شود، چون $X_m$ بر $X_1$ عمود است:
+
+$$
+c_m(\lambda_m-\lambda_1)\,\nu\Sigma_f\,\frac a2=-s\,X_m(x_0)\,X_1(x_0)
+$$
+
+4. $(\lambda_m-\lambda_1)\nu\Sigma_f=D\pi^2(m^2-1)/a^2$ است. تقسیم کنید: @eq-ch11-modes.
+
+**با عدد.** $a=50$، $s=0.025$ و $x_0=a/4$: $X_1=0.7071$، $X_2=1$ و
+
+$$
+c_2=-\frac{2\times50\times0.025\times0.7071}{1.269\times9.870\times3}=-0.0470
+$$
+
+### آمار تفاضل دو $k$ و همبستگی نسل‌ها {#sec-ch11-k-mc}
+
+**پرسش.** @eq-ch11-histories و رابطه اندازه مؤثر نمونه از کجا می‌آیند؟
+
+**فرض‌ها.** دو اجرای مستقل و هم‌اندازه با $k\approx1$. برای بخش دوم، همبستگی دو نسل با فاصله $j$ برابر $r^j$ است.
+
+**تعداد تاریخچه.** با استقلال و برابری، @eq-ch11-var-diff به $\sigma_{\Delta\rho}=\sqrt2\,\sigma_k$ می‌رسد. شرط $|w|\ge z\,\sigma_{\Delta\rho}$ یعنی $\sigma_k\le|w|/(z\sqrt2)$. با $\sigma_k=\sigma_\mathrm{ref}\sqrt{N_\mathrm{ref}/N}$، دو طرف را به توان دو برسانید و برای $N$ حل کنید.
+
+**همبستگی نسل‌ها.** واریانس میانگین $N$ مقدار، جمع همه کوواریانس‌ها تقسیم بر $N^2$ است. برای $N$ بزرگ هر مقدار با خودش سهم $\sigma^2$ و با همسایه‌های دو طرف سهم $2\sigma^2(r+r^2+\cdots)$ دارد:
+
+$$
+\sigma_{\bar k}^2=\frac{\sigma^2}{N}\Big(1+2\sum_{j=1}^{\infty}r^j\Big)=\frac{\sigma^2}N\cdot\frac{1+r}{1-r}
+$$
+
+واریانس میانگین $N_\mathrm{eff}$ مقدار مستقل $\sigma^2/N_\mathrm{eff}$ است. از مقایسه دو رابطه، $N_\mathrm{eff}=N(1-r)/(1+r)$ به دست می‌آید. با $r=0.52$ واریانس $3.17$ برابر و انحراف معیار $1.78$ برابر حالت مستقل است.
+
+### ضریب حساسیت و دو قاعده جمع {#sec-ch11-k-sensitivity}
+
+**پرسش.** $S_p=k\,\Delta\rho_p/\varepsilon$ چرا درست است و جمع ضریب‌ها چقدر است؟
+
+**فرض‌ها.** $\varepsilon$ کوچک است و ثابت $p$ در همه جای خود به یک نسبت عوض می‌شود.
+
+$\Delta\rho=\Delta k/[k(k+\Delta k)]\approx\Delta k/k^2$ است، پس $\Delta k/k\approx k\,\Delta\rho$. رابطه مرتبه اول با $\Delta\mathcal M=\varepsilon\,p\,\partial\mathcal M/\partial p$ و $\Delta\mathcal F=\varepsilon\,p\,\partial\mathcal F/\partial p$ بقیه را می‌دهد.
+
+**همه $\nu\Sigma_f$ها.** $\mathcal F\to(1+\varepsilon)\mathcal F$. معادله با همان $\boldsymbol\phi$ و با $\lambda/(1+\varepsilon)$ برقرار است، پس $k$ دقیقاً $(1+\varepsilon)$ برابر می‌شود و جمع حساسیت‌ها $+1$ است.
+
+**همه ثابت‌های $\mathcal M$.** $\mathcal M\to(1+\varepsilon)\mathcal M$ و $\lambda\to(1+\varepsilon)\lambda$، پس $k$ بر $(1+\varepsilon)$ تقسیم می‌شود و جمع حساسیت‌ها $-1$ است. جمع ده ضریب @fig-ch11-sens که در $\mathcal M$ هستند $-0.90$ است. $0.10$ باقی‌مانده در ثابت‌هایی است که در شکل نیامده‌اند، مثل $D_1$ آب.

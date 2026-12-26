@@ -1,0 +1,154 @@
+{
+ "phases.rework.items_per_decision": {
+  "value": 4.12,
+  "unit": "items",
+  "note": "sum of closed_p (1-known_p) fan_p over 4 phases; closed shares [0.05, 0.25, 0.4, 0.3], known [0.1, 0.3, 0.6, 0.9], fan-out [30, 12, 4, 1] (A-800, all tag c)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "phases.wrong_share": {
+  "value": 0.41000000000000003,
+  "unit": "",
+  "note": "share of decisions closed before the facts are known (A-800, tag c)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "inputs.drain_time.rel_sigma_as_published": {
+  "value": 0.7803370213535348,
+  "unit": "",
+  "note": "first-order relative sigma of the Chapter 37 pool drain time with every input at the tag-c relative uncertainty (A-801 tag c); the inputs come from Chapter 37 and 22 (tag c)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "inputs.drain_time.rel_sigma_after_firming": {
+  "value": 0.6026660245866773,
+  "unit": "",
+  "note": "same, with area, depth and core-top height at tag-a and the discharge coefficient at tag-b relative uncertainty (A-801, tag c values); the opening diameter stays tag c",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "basis.ria.peak_power_log_slope_25_to_100ms": {
+  "value": 0.5214137479941642,
+  "unit": "",
+  "note": "d ln(peak power)/d ln(shutdown delay) between the Chapter 37 delay cases 0.025 s and 0.100 s (Chapter 37 keys, tag m)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "class.ssc.count.SC-1": {
+  "value": 6.0,
+  "unit": "SSCs",
+  "note": "count of the 13 generic SSCs of A-803 in this class under the teaching thresholds [1e-06, 1e-08, 1e-10] Gy/a (tag c); consequences and frequencies read from Chapters 37-39 (tag m)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "class.ssc.count.SC-2": {
+  "value": 5.0,
+  "unit": "SSCs",
+  "note": "count of the 13 generic SSCs of A-803 in this class under the teaching thresholds [1e-06, 1e-08, 1e-10] Gy/a (tag c); consequences and frequencies read from Chapters 37-39 (tag m)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "class.ssc.count.SC-3": {
+  "value": 1.0,
+  "unit": "SSCs",
+  "note": "count of the 13 generic SSCs of A-803 in this class under the teaching thresholds [1e-06, 1e-08, 1e-10] Gy/a (tag c); consequences and frequencies read from Chapters 37-39 (tag m)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "class.ssc.count.NC": {
+  "value": 1.0,
+  "unit": "SSCs",
+  "note": "count of the 13 generic SSCs of A-803 in this class under the teaching thresholds [1e-06, 1e-08, 1e-10] Gy/a (tag c); consequences and frequencies read from Chapters 37-39 (tag m)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "class.ssc.s4.index_Gy_per_a": {
+  "value": 1.3110669065681435e-05,
+  "unit": "Gy/a",
+  "note": "E = F D share for the decay-heat flap valves: F summed over Chapter 37 events challenging HR, D = Chapter 39 dose.RC1.vented thyroid (tag m), share 1.0 (A-803, tag c)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "seismic.pf_over_hazard.beta_0p4": {
+  "value": 1.6487212707001282,
+  "unit": "",
+  "note": "exp(p^2 beta^2/2) with p = 2.5, beta = 0.4 (A-804, tag c)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "seismic.capacity_over_design.beta_0p4": {
+  "value": 3.0680250156309077,
+  "unit": "",
+  "note": "median capacity for failure frequency 1e-05/a over the level of exceedance 1e-04/a, invented hazard curve (A-804, tag c)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "vmodel.escape.total": {
+  "value": 0.19651999999999997,
+  "unit": "",
+  "note": "injected shares [0.2, 0.25, 0.3, 0.25], matched detection [0.6, 0.65, 0.7, 0.75], mismatched 0.15 (A-806, tag c)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "margin.stack.arith_over_rss": {
+  "value": 1.7932093858342053,
+  "unit": "",
+  "note": "6 log-normal factors, sigma 0.1 each, 95 % value (A-808, tag c)",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "trace.items.chapters_1_to_40": {
+  "value": 1010.0,
+  "unit": "items",
+  "note": "book files read 2026-12-03; coverage items of chapters 1-40 against section labels on disk (a snapshot)",
+  "tag": "m",
+  "source": "outline/coverage.yml read by companion/ch41/snapshot.py",
+  "retrieved": "2026-12-03"
+ },
+ "trace.lessons.orphan_share": {
+  "value": 0.1786096256684492,
+  "unit": "",
+  "note": "book files read 2026-12-03; coverage items of chapters 1-40 against section labels on disk; lesson-level sections cited by no item: 167 of 935 (a snapshot; orphan defined in A-815)",
+  "tag": "m",
+  "source": "outline/coverage.yml and chapters/*/_*.qmd read by companion/ch41/snapshot.py",
+  "retrieved": "2026-12-03"
+ },
+ "trace.handover.read_share": {
+  "value": 0.3058103975535168,
+  "unit": "",
+  "note": "leaf keys read by name by another chapter over leaf keys published, 654 keys, 19 producers (a snapshot)",
+  "tag": "m",
+  "source": "companion/ch*/expected/*.json and companion/ch*/*.py read by companion/ch41/snapshot.py",
+  "retrieved": "2026-12-03"
+ },
+ "we1.eob_activity_per_day_GBq": {
+  "value": 22.718541074475063,
+  "unit": "GBq",
+  "note": "18 patients per day, 2 batches per day, administered 250 MBq (tag c, A-008), retained fraction 0.3520; fdg inputs tag c, F-18 half-life tag a",
+  "tag": "m",
+  "source": "Chapter 41 programs (companion/ch41)",
+  "retrieved": "2026-12-03"
+ },
+ "estimate.class2.range_width_pct": {
+  "value": 35.0,
+  "unit": "%",
+  "note": "width of the indicative accuracy range of estimate class 2, COMPUTED by this book as +20 - (-15) = 35 %; the end points are the outer ends of the class-2 range printed in DOE G 413.3-21A (2018), Table 4-2 (tag b), which follows AACE RP 18R-97 (itself not read); the WIDTH is printed by no source",
+  "tag": "m",
+  "source": "computed from the class-2 end points of DOE G 413.3-21A, Table 4-2 (read 2026-12-24)",
+  "retrieved": "2026-12-03"
+ }
+}

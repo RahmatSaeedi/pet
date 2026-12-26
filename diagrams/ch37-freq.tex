@@ -1,0 +1,16 @@
+% Chapter 37: the 26 teaching events on a frequency axis, with the two teaching
+% cut-offs. Data: data/ch37-freq.csv (figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=56mm, width=125mm, xmode=log, xmin=3e-8, xmax=5, ymin=0, ymax=9,
+      ytick=\empty, ymajorgrids=false, axis y line=none, xlabel={بسامد فرضی (در سال)}]
+    \addplot[only marks, mark=*, mark size=2.2pt, c1] table[x=f, y=n, col sep=comma] {data/ch37-freq.csv};
+    \draw[sLimit] (axis cs:7e-3,0) -- (axis cs:7e-3,8.6);
+    \draw[sLimit] (axis cs:7e-7,0) -- (axis cs:7e-7,8.6);
+    \node[note, text=cInk] at (axis cs:2e-1,8.0) {رویداد عملیاتی\\پیش‌بینی‌شده: ۱۳};
+    \node[note, text=cInk] at (axis cs:7e-5,8.0) {حادثه مبنای\\طراحی: ۱۲};
+    \node[note, text=cInk] at (axis cs:1.5e-7,8.0) {کمیاب‌تر:\\۱};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

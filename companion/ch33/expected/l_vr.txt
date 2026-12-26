@@ -1,0 +1,20 @@
+One-speed slab T=15 mfp, c=0.7: S_N (Chapter 7) transmission 3.0708e-06
+decay constant of the infinite medium: 0.8286 per mfp, exp(15 k) = 2.501e+05
+method         runs          T  rel se    hits  Mflights   FOM   vs S_N
+-------------  ----  ---------  ------  ------  --------  ----  -------
+analog            1  1.500e-05   0.711       3      0.55  3.61  +388.5%
+implicit          1  3.750e-06   0.509       3      1.03  3.76   +22.1%
+window 0.3000    16  2.854e-06   0.066      30      0.73  20.1    -7.1%
+window 0.6000    16  2.916e-06   0.027    1999      1.31  66.7    -5.0%
+window 0.8286    16  2.994e-06   0.021   51875      3.93  35.7    -2.5%
+window 0.9000    16  3.081e-06   0.031  142996      6.71  9.72    +0.3%
+analog, expected: hits 0.61, flights per history 2.74, FOM 1.12
+best window / analog = 59
+FOM of one run; hits and flights per run; rel se of the mean of all runs
+
+Concrete 1 MeV buildup: shell track-length against point detector
+mfp  B shell  rel se  B point  rel se
+---  -------  ------  -------  ------
+1      1.993  0.0004    1.999  0.0102
+3      4.857  0.0015    4.808  0.0133
+5      8.647  0.0038    8.444  0.0476

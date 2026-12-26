@@ -1,0 +1,13 @@
+eps_eff (fit x lead) ............. 0.00254
+expected background B ............ 38.03 counts
+gross N_g, sidebands B1+B2 ....... 61, 76
+B_hat = 0.5 (B1+B2) .............. 38.0 counts
+sigma0 (from B_hat) .............. 7.550 counts
+L_C, L_D (from B_hat) ............ 12.42, 27.54 counts
+A_D .............................. 12.33 Bq
+net S = N_g - B_hat .............. 23.0 counts
+u(S) (from the data) ............. 8.94 counts
+S above L_C? ..................... yes
+S above L_D? ..................... no
+A(Mo-99) = S/(eps I t) ........... 10.30 Bq
+relative u(S)/S .................. 0.389

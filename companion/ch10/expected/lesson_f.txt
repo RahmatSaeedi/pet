@@ -1,0 +1,18 @@
+Two-group reflected cylinder: fresh LEU R = 22.72 cm, water
+24.3 cm, phi = 0 outside, transverse leakage H_ext 76 cm
+k from the 4x4 determinant ....... 1.201531
+k finite volume, h = 0.20 cm ..... 1.201475
+k finite volume, h = 0.10 cm ..... 1.201517
+k finite volume, h = 0.05 cm ..... 1.201528
+
+Bessel values at the interface (at the critical k)
+argument    value           f0           f1
+--------  -------  -----------  -----------
+mu R       1.6877  4.05107e-01  5.77017e-01
+nu R      14.9120  3.11971e+05  3.01322e+05
+kappa1 R   4.9246  4.00910e-03  4.39872e-03
+kappa2 R   7.5154  2.45121e-04  2.60946e-04
+f0, f1: J0, J1 for mu R; I0, I1 for nu R; K0, K1 for kappa R
+I1/I0 at nu R .................... 0.96587
+K1/K0 at kappa1 R ................ 1.09718
+K1/K0 at kappa2 R ................ 1.06456

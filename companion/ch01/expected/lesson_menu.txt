@@ -1,0 +1,12 @@
+Positron rate at the start of imaging per MBq injected
+R = 1e6 * b * exp(-lambda t_u)  (positrons per second)
+
+nuclide        use      t_u  exp(-lam t_u)       b      R 1/s
+-------  ---------  -------  -------------  ------  ---------
+F-18           FDG   60 min         0.6846  0.9673  6.622e+05
+F-18       tau/FES   80 min         0.6034  0.9673  5.837e+05
+Ga-68    PSMA/SSTR   60 min         0.5411  0.8891  4.811e+05
+Cu-64         SSTR      1 h         0.9469  0.1749  1.656e+05
+Zr-89     antibody     72 h         0.5292  0.2274  1.203e+05
+Rb-82    perfusion  1.5 min         0.4374  0.9540  4.173e+05
+C-11             -   20 min         0.5062  0.9977  5.051e+05

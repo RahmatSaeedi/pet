@@ -1,0 +1,13 @@
+door clear, stretcher ............ 0.90 m
+door clear, bed .................. 1.20 m
+corridor: bed meets wheelchair ... 2.20 m
+corridor: two wheelchairs ........ 1.90 m
+turning circle area .............. 1.767 m2
+active WC side (square) .......... 2.00 m
+circle fits square WC? ........... True
+scan-room floor pressure, equipment .. 11.44 kPa
+with patient + table rating ...... 12.26 kPa
+comparator: 30 cm concrete slab .. 6.77 kPa
+lead door: vertical load per hinge .. 1078.7 N
+lead door: horizontal pull, upper hinge .. 809.0 N
+lead door mass (assumed) ......... 220 kg

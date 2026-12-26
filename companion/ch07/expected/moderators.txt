@@ -1,0 +1,31 @@
+Thermal one-group parameters at 20 C (C 1.7 = HRR graphite,
+Table 5.2 scaled by density; Al derived from Table II.3;
+L = sqrt(D/Sa) from the D and Sa columns)
+medium     D cm   Sa 1/cm   L cm  l_tr cm  d_ex cm   Sa/Str
+--------  -----  --------  -----  -------  -------  -------
+H2O       0.160  1.97e-02   2.85     0.48     0.34  9.5e-03
+D2O       0.870  9.30e-05  96.72     2.61     1.85  2.4e-04
+Be        0.500  1.04e-03  21.93     1.50     1.07  1.6e-03
+graphite  0.840  2.40e-04  59.16     2.52     1.79  6.0e-04
+C 1.7     0.791  2.55e-04  55.68     2.37     1.69  6.0e-04
+Al        3.288  1.23e-02  16.36     9.86     7.01  1.2e-01
+
+medium    rms r = sqrt6 L  tau cm2  M2 = L2+tau
+--------  ---------------  -------  -----------
+H2O                   7.0       27           35
+D2O                 236.9      131         9486
+Be                   53.7      102          583
+graphite            144.9      368         3868
+C 1.7               136.4        -            -
+Al                   40.1        -            -
+HRR graphite density ............. 1.70 g/cm3
+
+Thermal group of the benchmark's own data (TECDOC-233 F-1, F-3)
+medium          source    D cm    Sa 1/cm   L cm
+------  --------------  ------  ---------  -----
+H2O        Lamarsh 5.2  0.1600  1.970e-02   2.85
+H2O        EIR 2-group  0.1653  1.780e-02   3.05
+H2O        ANL 3-group  0.1470  1.901e-02   2.78
+C 1.7   Lamarsh scaled  0.7906  2.550e-04  55.68
+C          EIR 2-group  0.8860  1.962e-04  67.19
+C          ANL 3-group  0.8420  2.510e-04  57.92

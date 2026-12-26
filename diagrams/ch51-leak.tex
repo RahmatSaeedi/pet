@@ -1,0 +1,15 @@
+% Chapter 51: leak test in plain and in logarithmic axes. Data: data/ch51-leak.csv, ch51-leakpts.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=72mm, height=62mm, at={(82mm,0)}, xmin=0, xmax=60, ymin=0, ymax=2000, xlabel={$\Delta p\ (\mathrm{Pa})$}, ylabel={دبی نشت ($\mathrm{m^3/h}$)}]
+    \addplot[s1] table[x=p, y=q, col sep=comma] {data/ch51-leak.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c5] table[x=p, y=q, col sep=comma] {data/ch51-leakpts.csv};
+  \end{axis}
+  \begin{axis}[bookplot, width=72mm, height=62mm, xmin=2, xmax=4.2, ymin=6, ymax=7.8, xlabel={$\ln\Delta p$}, ylabel={$\ln Q$}]
+    \addplot[s1, restrict x to domain=2.05:4.1] table[x=lp, y=lq, col sep=comma] {data/ch51-leak.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c5] table[x=lp, y=lq, col sep=comma] {data/ch51-leakpts.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.0,6.5) {شیب: $0.65$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,24 @@
+Flux at the ex-core detector place (teaching values)
+source level ..................... 5 nv
+full power ....................... 1e+10 nv
+decades log10(hi/lo) ............. 9.301
+
+BF3 pulse counter
+beam-averaged efficiency ......... 0.1344
+sensitivity s = eps d L .......... 10.240 cps per nv
+count rate at source level ....... 51.2 cps
+n tau at the loss limit .......... 0.1111
+highest rate n ................... 5.5556e+04 cps
+flux range low ................... 0.09766 nv
+flux range high .................. 5426 nv
+decades covered .................. 4.745
+
+Boron-lined ion chamber: lowest flux where the unwanted current
+(gamma residue + cable leakage) is at most 10 % of the neutron
+current
+chamber                  unwanted A  I_n min A  phi_min nv  decades
+-----------------------  ----------  ---------  ----------  -------
+uncompensated              1.80e-09   1.80e-08   4.502e+05    4.347
+compensated, error 0.02    3.70e-11   3.70e-10        9250    6.034
+leakage only               1.00e-12   1.00e-11         250    7.602
+current at full power ............ 4.000e-04 A

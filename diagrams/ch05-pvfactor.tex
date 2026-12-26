@@ -1,0 +1,20 @@
+% Chapter 5: what one unit paid in year t is worth today at 2, 4 and 8 per
+% cent. Data: diagrams/data/ch05-pvfactor.csv (companion/ch05/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=112mm, height=66mm, xmin=0, xmax=40, ymin=0, ymax=1.05,
+      xtick={0,10,...,40}, ytick={0,0.25,0.5,0.75,1}, yticklabels={$0$,$25\%$,$50\%$,$75\%$,$100\%$},
+      xlabel={سالی که باید پرداخت شود}, ylabel={ارزش حال، درصد مبلغ پرداخت}, clip=false]
+    \addplot[s3, mark=none] table[x=year, y=r2, col sep=comma] {data/ch05-pvfactor.csv};
+    \addplot[s1, mark=none] table[x=year, y=r4, col sep=comma] {data/ch05-pvfactor.csv};
+    \addplot[s5, mark=none] table[x=year, y=r8, col sep=comma] {data/ch05-pvfactor.csv};
+    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:22,0.66) {نرخ تنزیل ۲ درصد};
+    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:22,0.43) {۴ درصد};
+    \node[font=\footnotesize, text=cInk, anchor=north east] at (axis cs:12,0.36) {۸ درصد};
+    \fill[c3] (axis cs:40,0.453) circle (1mm); \node[font=\footnotesize, anchor=west] at (axis cs:40.6,0.453) {$0.45$};
+    \fill[c1] (axis cs:40,0.208) circle (1mm); \node[font=\footnotesize, anchor=west] at (axis cs:40.6,0.208) {$0.21$};
+    \fill[c5] (axis cs:40,0.046) circle (1mm); \node[font=\footnotesize, anchor=west] at (axis cs:40.6,0.055) {$0.05$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

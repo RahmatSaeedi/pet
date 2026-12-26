@@ -1,0 +1,49 @@
+Efficiency fit: 12 lines, degree 4, chi2 = 8.68, dof = 7
+
+ln(eps) from the fit at selected energies (relative u)
+E/keV    eps fit    u %  eps true
+-------  -------  -----  --------
+112.95   0.02433  0.692   0.02442
+208.37   0.01501  0.669   0.01506
+356.01   0.00940  0.515   0.00948
+661.66   0.00544  0.516   0.00546
+1332.49  0.00293  0.680   0.00291
+
+Ratio of two efficiencies: independent vs correlated
+lines     u_a %  u_b %    rho  quad %  ratio %
+--------  -----  -----  -----  ------  -------
+113/208   0.692  0.669  0.965   0.963    0.181
+208/356   0.669  0.515  0.900   0.845    0.305
+208/379   0.669  0.501  0.868   0.836    0.342
+208/662   0.669  0.516  0.347   0.845    0.689
+208/1332  0.669  0.680  0.010   0.955    0.950
+
+Synthetic 208.37 keV record of the Lu-177 source
+live time ........................ 1800 s
+FWHM at 208.37 keV ............... 1.158 keV
+expected background in ROI ....... 33.3 counts
+gross counts G ................... 1409711
+side window B1 ................... 33
+side window B2 ................... 33
+net N = G - (B1+B2)/2 ............ 1409678
+u(N) ............................. 1187.3
+u(N)/N ........................... 0.0842 %
+
+A = N/(eps I t) .................. 5.0106e+05 Bq
+true source activity ............. 5.0000e+05 Bq
+A_hat/A_true - 1 ................. 0.212 %
+
+input  type       class   c*u %  var share %
+-----  ----  ----------  ------  -----------
+count     A      random  0.0842         0.37
+eps       B  systematic  0.6695        23.68
+I         B  systematic  0.3842         7.80
+geo       B  systematic  1.0000        52.83
+sum       B  systematic  0.5000        13.21
+dead      B  systematic  0.2000         2.11
+time      B  systematic  0.0024         0.00
+u_c .............................. 1.3758 %
+U (k=2) .......................... 2.7517 %
+random subtotal .................. 0.0842 %
+systematic subtotal .............. 1.3733 %
+u_c if eps were known exactly .... 1.2020 %

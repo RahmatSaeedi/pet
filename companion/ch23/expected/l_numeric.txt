@@ -1,0 +1,19 @@
+Finite volumes, constant kappa 1.2 W/(m K), Robin boundary at R
+h referred to R (gap+wall+film) .. 2416.6 W/(m2 K)
+exact centre temperature ......... 173.5150 C
+cells  T centre C   error K
+-----  ----------  --------
+4        179.6961  6.18e+00
+8        175.2666  1.75e+00
+16       174.0045  4.90e-01
+32       173.6503  1.35e-01
+64       173.5520  3.71e-02
+observed order (last two) ........ 1.868
+
+Whole stack, kappa(T), gap as interface (Picard iteration)
+cells: target, wall .............. 60, 10
+Picard tolerance (max change) .... 1e-8 K
+Picard iterations ................ 8
+T centre, finite volumes ......... 174.26 C
+T centre, chain (Kirchhoff), uniform source .. 174.18 C
+T centre, chain, source of the Monte Carlo .. 163.84 C

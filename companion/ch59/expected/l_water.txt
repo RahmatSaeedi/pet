@@ -1,0 +1,48 @@
+ENDF/B-VIII.0 16O(n,p) table: first energy .. 10.2445 MeV
+  table maximum cross section .... 0.1152 b
+  energy of the maximum .......... 11.65 MeV
+share of neutrons above the 16O(n,p) threshold .. 0.10920
+spectrum-averaged sigma(16O(n,p)) per emitted neutron .. 3.5609e-03 b
+  same, per neutron ABOVE threshold .. 3.2610e-02 b
+crude bound: table maximum ....... 0.1152 b
+  looseness of that bound (max / averaged) .. 32.3
+sigma if each slice were monoenergetic at its mean .. 3.4684e-03 b
+
+the published spectra of the whole water target, folded with the same table
+    (neutrons per 1000 protons)
+main reaction: all; above 5, 8 MeV; above the threshold .. 1.314, 0.761,
+    0.321, 0.143
+MCNP6: all; above 5, 8 MeV; above the threshold .. 4.793, 0.780, 0.128, 0.021
+MCNP6: share above the threshold; mean sigma .. 0.00444; 1.0912e-04 b
+MCNP6: N-16 against the main-reaction spectrum .. 0.1118
+FLUKA: all; above 5, 8 MeV; above the threshold .. 5.140, 0.757, 0.180, 0.050
+FLUKA: share above the threshold; mean sigma .. 0.00981; 2.6987e-04 b
+FLUKA: N-16 against the main-reaction spectrum .. 0.2965
+16O atoms per cm3 of water ....... 3.3347e+22 1/cm3
+all neutrons of one target (upper simulation, Chapter 34) .. 1.6050e+12 1/s
+uncollided fluence rate at the water .. 5.1089e+07 n/(cm2 s)
+16N atoms made per cm3 of water per second .. 4.5977e+02 1/(cm3 s)
+N-16 half-life (book data) ....... 7.13 s
+residence time in the field ...... 5.00 s
+lambda tau ....................... 0.4861
+N-16 activity flow leaving the field .. 1.7699e+05 Bq/s
+hold time before the first shielded part .. 20.0 s
+  survival over the hold ......... 0.14309
+N-16 activity flow after the hold .. 2.5325e+04 Bq/s
+full loop turnover time .......... 300.0 s
+  survival over one loop turn .... 2.1575e-13
+N-16 atoms made per second in the field .. 2.2988e+06 1/s
+  = saturation activity if never flushed .. 2.2988e+06 Bq
+air-kerma constant of N-16 (Chapter 32 key) .. 0.3373 uGy m2/(MBq h)
+water in a pipe section holding tsec of flow .. 5.0 s
+  activity in that section at exit concentration .. 8.8497e+05 Bq
+  bare point-source kerma rate at 1 m (yardstick) .. 2.9854e-01 uGy/h
+activity flow with the water at 0.25 m .. 7.080e+05 Bq/s
+activity flow with the water at 0.5 m .. 1.770e+05 Bq/s
+activity flow with the water at 1.0 m .. 4.425e+04 Bq/s
+activity flow with the water at 2.0 m .. 1.106e+04 Bq/s
+
+N-16 flow: upper simulation / lower simulation / main reaction .. 1.770e+05 /
+    6.670e+04 / 5.966e+05 Bq/s
+half the water flow: concentration; activity flow .. x 1.615; x 0.808
+10 cm3 of water 2 cm behind the target: flow .. 2.794e+05 Bq/s

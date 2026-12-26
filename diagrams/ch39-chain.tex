@@ -1,0 +1,20 @@
+% Chapter 39: the chain of factors for iodine 131.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{st/.style={blk, minimum width=25mm, text width=24mm, minimum height=13mm, inner sep=1mm, font=\footnotesize}}
+  \node[st, blkA] (a) at (12.6,0) {قلب\\$9.0\times10^{15}\ \mathrm{Bq}$};
+  \node[st, blkB] (b) at (8.4,0) {از سوخت به آب\\$7.2\times10^{12}\ \mathrm{Bq}$};
+  \node[st, blkB] (c) at (4.2,0) {به هوای تالار\\$7.2\times10^{10}\ \mathrm{Bq}$};
+  \node[st, blkB] (d) at (0,0) {از دودکش بیرون\\$3.6\times10^{9}\ \mathrm{Bq}$};
+  \node[st, blkC] (e) at (0,-3) {غلظت جمع‌شده، $300\ \mathrm m$\\$4.05\times10^{4}\ \mathrm{Bq\,s/m^3}$};
+  \node[st, blkD] (f) at (4.2,-3) {به بدن\\$13.5\ \mathrm{Bq}$};
+  \node[st, blkWarn] (g) at (8.4,-3) {دز مؤثر\\$0.27\ \mathrm{\mu Sv}$};
+  \draw[flow] (a) -- (b) node[midway, above, note] {سوخت\\$8\times10^{-4}$};
+  \draw[flow] (b) -- (c) node[midway, above, note] {آب\\$0.01$};
+  \draw[flow] (c) -- (d) node[midway, above, note] {فیلتر\\$0.05$};
+  \draw[flow] (d) -- (e) node[midway, right, note] {باد\\$1.13\times10^{-5}\ \mathrm{s/m^3}$};
+  \draw[flow] (e) -- (f) node[midway, above, note] {تنفس\\$3.3\times10^{-4}$\\$\mathrm{m^3/s}$};
+  \draw[flow] (f) -- (g) node[midway, above, note] {ضریب دز\\$2.0\times10^{-8}$\\$\mathrm{Sv/Bq}$};
+\end{tikzpicture}}
+\end{document}

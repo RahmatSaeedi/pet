@@ -1,0 +1,13 @@
+Slowing down from 2e+06 eV to 0.025 eV (20 C; graphite 1.7 g/cm3)
+
+medium        xi  Sig_s 1/cm  Sig_a 1/cm  xi Sig_s  ratio  n(th)  n(1 eV)
+--------  ------  ----------  ----------  --------  -----  -----  -------
+H2O       0.9262       1.494   2.220e-02     1.383   62.3   19.6     15.7
+D2O       0.5103      0.3503   4.082e-05    0.1788   4380   35.7     28.4
+Be        0.2080      0.7594   9.385e-04     0.158  168.3   87.5     69.8
+graphite  0.1591       0.404   2.983e-04   0.06426  215.4  114.4     91.2
+xi Sig_s = moderating power (1/cm); ratio = xi Sig_s / Sig_a
+
+H2O: share of xi Sig_s from H .... 0.9890
+D2O: share of xi Sig_s from D .... 0.9154
+n(th) ratio graphite / H2O ....... 5.82

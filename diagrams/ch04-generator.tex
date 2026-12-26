@@ -1,0 +1,53 @@
+% Chapter 4: conceptual schematic of a radionuclide generator (L1: idea
+% only; no dimensions, materials or procedure). Parent atoms (c3) stay bound
+% on the sorbent of the column; daughter atoms (c2) formed by decay are
+% carried out by the eluent into the vial.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{sn/.style={font=\footnotesize, text=cInk, align=center},
+           lead/.style={draw=cInkB, line width=0.5pt},
+           pa/.style={fill=c3}, da/.style={fill=c2}}
+  % ---- shield
+  \draw[draw=cMuted, line width=5pt, rounded corners=6pt, fill=white] (-1.9,-0.55) rectangle (1.9,-6.05);
+  % ---- column with sorbent
+  \draw[draw=cInkB, line width=0.8pt, fill=cGridline!70] (-0.6,-1.2) rectangle (0.6,-5.2);
+  % parent atoms (fixed pseudo-random pattern, upper part of the bed)
+  \pgfmathsetseed{7}
+  \foreach \i in {1,...,70}{
+    \pgfmathsetmacro{\px}{0.5*rand}
+    \pgfmathsetmacro{\py}{-2.45+1.15*rand}
+    \fill[pa] (\px,\py) circle (1.35pt);
+  }
+  % daughter atoms among them
+  \foreach \px/\py in {-0.32/-1.75, 0.18/-2.05, -0.05/-2.75, 0.38/-3.15, -0.4/-3.35, 0.1/-1.45, -0.22/-2.4}{
+    \fill[da] (\px,\py) circle (1.6pt);
+  }
+  % ---- eluent in
+  \draw[flow] (0,0.55) -- (0,-1.2);
+  \node[sn, anchor=south] at (0,0.55) {شوینده};
+  % ---- eluate out to the vial
+  \draw[flow] (0,-5.2) -- (0,-6.95);
+  \draw[draw=cInk, line width=0.8pt, fill=c2!18, rounded corners=2pt] (-0.42,-6.95) rectangle (0.42,-7.95);
+  \fill[da] (-0.15,-7.35) circle (1.6pt);
+  \fill[da] (0.18,-7.6) circle (1.6pt);
+  \fill[da] (-0.05,-7.75) circle (1.6pt);
+  \fill[pa] (0.2,-7.2) circle (1.0pt);
+  \draw[lead] (-0.45,-7.45) -- (-1.2,-7.45);
+  \node[sn, anchor=east] at (-1.2,-7.45) {شویه: دختر\\ (و کمی نشت مادر)};
+  % ---- side notes
+  \draw[lead] (-0.45,-2.9) -- (-2.6,-2.9);
+  \node[sn, anchor=east] at (-2.6,-2.9) {مادر روی ستون\\ می‌ماند};
+  \draw[lead] (0.38,-3.15) -- (2.6,-3.4);
+  \node[sn, anchor=west] at (2.6,-3.4) {دختر با شوینده\\ بیرون می‌آید};
+  \draw[lead] (1.95,-1.0) -- (2.6,-1.0);
+  \node[sn, anchor=west] at (2.6,-1.0) {حفاظ};
+  \draw[lead] (0.6,-4.6) -- (2.6,-4.9);
+  \node[sn, anchor=west] at (2.6,-4.9) {ستون و ماده\\ جاذب};
+  % ---- legend
+  \fill[pa] (3.0,-6.7) circle (1.6pt);
+  \node[sn, anchor=east] at (2.85,-6.7) {اتم مادر};
+  \fill[da] (3.0,-7.2) circle (1.6pt);
+  \node[sn, anchor=east] at (2.85,-7.2) {اتم دختر};
+\end{tikzpicture}}
+\end{document}

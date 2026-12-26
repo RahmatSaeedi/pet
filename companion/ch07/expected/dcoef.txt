@@ -1,0 +1,35 @@
+Mean cosine of the lab scattering angle, mu_bar = 2/(3A)
+nucleus  A = M/m_n   mu_bar  1-mu_bar
+-------  ---------  -------  --------
+H           0.9993  0.66711   0.33289
+Be          8.9348  0.07461   0.92539
+C          11.9078  0.05599   0.94401
+O          15.8616  0.04203   0.95797
+Al         26.7498  0.02492   0.97508
+U         235.9841  0.00283   0.99717
+
+Derived from Table II.3 vs measured (Table 5.2), 20 C
+medium    D der  D 5.2    Sa der    Sa 5.2  L der  L 5.2
+--------  -----  -----  --------  --------  -----  -----
+Be        0.474   0.50  1.01e-03  1.04e-03   21.7   21.9
+graphite  0.926   0.84  2.42e-04  2.40e-04   61.9   59.2
+
+Aluminium (no Table 5.2 row): derived only
+Sigma_tr ......................... 0.1014 1/cm
+D ................................ 3.29 cm
+Sigma_a (thermal average) ........ 0.0123 1/cm
+L ................................ 16.4 cm
+
+Light water with free-atom mu_bar for H (fails)
+bound sigma_s per H atom ......... 49.62 b
+D from free-atom model ........... 0.267 cm
+D measured (Table 5.2) ........... 0.16 cm
+Sigma_tr from measured D ......... 2.083 1/cm
+Sigma_s per molecule x N ......... 3.443 1/cm
+effective mu_bar of water ........ 0.401
+free-atom mu_bar (molecule) ...... 0.644
+
+Half water, half aluminium by volume (homogenized)
+Sigma_tr = 0.5 (St_w + St_Al) .... 1.092 1/cm
+D = 1/(3 Sigma_tr) ............... 0.305 cm
+wrong: average of the two D ...... 1.72 cm

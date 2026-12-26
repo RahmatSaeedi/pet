@@ -1,0 +1,33 @@
+Film coefficient moved alone: 1.35 $ in 0.5 s, benchmark shutdown
+film x  peak MW  hot clad C  Tsat C  flux MW/m2  Mir/flux  S-K/flux
+------  -------  ----------  ------  ----------  --------  --------
+0.8        63.8       116.2   113.4       1.073      3.81      1.75
+1.0        63.4       110.6   113.4       1.228      3.33      1.53
+1.2        63.0       105.9   113.4       1.357      3.02      1.38
+(the factor acts on the hot channel and on the core model; the
+ boiling law of the hot channel is not scaled)
+no boiling: x  hot clad C  flux MW/m2
+-------------  ----------  ----------
+0.8                 116.2       1.073
+1.0                 110.6       1.228
+1.2                 105.9       1.357
+
+Start power moved alone, runs followed until the shutdown has acted
+ramp $  start   trip s  peak MW  hot clad C  flux MW/m2  run ends s
+------  -----  -------  -------  ----------  ----------  ----------
+0.5       1 W    97.26    12.01        83.3        0.68        98.8
+0.5     10 MW   0.1794    12.34        80.9        0.65         2.0
+1.5       1 W   0.5723    148.5       157.8        5.13         2.1
+1.5     10 MW  0.06309    13.14        80.2        0.64         2.0
+0.5 $ from 1 W stopped at 2 s: power then .. 3.24 W
+  hot clad then (power of a few watts) .. 38.0 C
+(stopped at 2 s the order of the two starts looks reversed; the
+ power is still rising, so the value belongs to the stop, not to
+ the event)
+
+1.50 $ in 0.5 s with shutdown: the trip delay, for comparison
+delay ms  peak MW  hot clad C  centre C  flux MW/m2  flux/Mir  flux/S-K
+--------  -------  ----------  --------  ----------  --------  --------
+12.5         74.3       117.6     123.9        1.36      0.33      0.72
+25.0        148.5       157.8     181.8        5.13      1.25      2.73
+50.0        300.4       172.0     241.7       14.96      3.66      7.96

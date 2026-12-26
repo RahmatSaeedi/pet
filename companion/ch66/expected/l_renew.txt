@@ -1,0 +1,50 @@
+best age ......................... 3925 h
+cost at the best age, per 1000 h .. 0.4304
+cost of running to failure, per 1000 h .. 0.9016
+
+How flat: age relative to the best one, cost relative to the lowest
+  0.25 T*  =    981 h   cost x 2.420   saving -0.155
+  0.50 T*  =   1963 h   cost x 1.330   saving +0.365
+  0.60 T*  =   2355 h   cost x 1.179   saving +0.437
+  0.75 T*  =   2944 h   cost x 1.057   saving +0.495
+  1.00 T*  =   3925 h   cost x 1.000   saving +0.523
+  1.25 T*  =   4907 h   cost x 1.035   saving +0.506
+  1.50 T*  =   5888 h   cost x 1.119   saving +0.466
+  2.00 T*  =   7851 h   cost x 1.348   saving +0.356
+  3.00 T*  =  11776 h   cost x 1.798   saving +0.142
+
+Wrong shape: age chosen with k 2.5, same mean life, true shape below
+  true k 0.7  saving with the age of k 2.5: -0.813   with its own best age:
+    +0.000
+  true k 1.0  saving with the age of k 2.5: -0.225   with its own best age:
+    +0.000
+  true k 1.5  saving with the age of k 2.5: +0.202   with its own best age:
+    +0.204
+  true k 2.0  saving with the age of k 2.5: +0.407   with its own best age:
+    +0.407
+  true k 2.5  saving with the age of k 2.5: +0.523   with its own best age:
+    +0.523
+  true k 3.5  saving with the age of k 2.5: +0.637   with its own best age:
+    +0.642
+  true k 5.0  saving with the age of k 2.5: +0.695   with its own best age:
+    +0.720
+
+From which cost ratio does renewal at the best age save at least 5 %, 20 %?
+  k 1.5  5 %: 3.52   20 %: 7.84
+  k 2.5  5 %: 1.80   20 %: 2.89
+  k 4.0  5 %: 1.44   20 %: 2.07
+
+Form of the distribution at equal mean and cv, cost ratio 8
+  weibull    best age   3925 h  saving 0.523   saving at 3925 h 0.523
+  gamma      best age   3695 h  saving 0.589   saving at 3925 h 0.587
+  lognormal  best age   3787 h  saving 0.643   saving at 3925 h 0.642
+  invgauss   best age   3750 h  saving 0.646   saving at 3925 h 0.644
+
+Mean, cv, ratio, age and form varied, 1000 cases; the age of the plan is
+    3925 h x (1 +- w)
++-10 %: saves 1.000; over 25 % 1.000; over 50 % 0.921
+      at least 0.8 of the best saving 1.000; saving 5-95 %: 0.49 to 0.67
++-25 %: saves 1.000; over 25 % 1.000; over 50 % 0.768
+      at least 0.8 of the best saving 0.971; saving 5-95 %: 0.42 to 0.71
++-50 %: saves 0.987; over 25 % 0.872; over 50 % 0.484
+      at least 0.8 of the best saving 0.681; saving 5-95 %: 0.16 to 0.74

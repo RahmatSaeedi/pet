@@ -1,0 +1,14 @@
+% Chapter 41: lesson f-last: mean cost of deciding now and of waiting, the drain.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, xmin=0, xmax=6, ymin=0, ymax=13, xlabel={زمان رسیدن جواب (ماه)}, ylabel={هزینه میانگین (روز کار)}]
+    \addplot[s2, domain=0:6] {6}; \addplot[s1, domain=0:6] {0.2+2*x};
+    \draw[sLimit] (axis cs:2.9,0) -- (axis cs:2.9,6);
+    \addplot[only marks, mark=*, mark size=2.2pt, c5] coordinates {(2.9,6) (5,10.2)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.1,6.1) {امروز بریزیم}; \node[note, text=cInk, anchor=south east] at (axis cs:4.9,10.3) {صبر کنیم};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.95,0.9) {آخرین زمان رسیدن جواب که صبر به‌صرفه است: $2.9$ ماه};
+    \node[note, text=cInk, anchor=north west] at (axis cs:5.05,9.9) {رسیدن جواب سازنده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

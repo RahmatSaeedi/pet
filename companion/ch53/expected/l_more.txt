@@ -1,0 +1,113 @@
+votes: square of the mean, and mean over the interval when tested together
+    (hidden part)
+koon         indep    together        beta   beta tog.   spur 1/a
+------  ----------  ----------  ----------  ----------  ---------
+1oo1     3.523e-03   3.496e-03   3.523e-03   3.523e-03     0.0877
+1oo2     1.241e-05   1.628e-05   3.624e-04   3.655e-04     0.1665
+2oo2     7.034e-03   6.975e-03   6.684e-03   6.633e-03     0.0088
+2oo3     3.715e-05   4.868e-05   3.824e-04   3.918e-04     0.0088
+1oo3     4.373e-08   8.532e-08   3.524e-04   3.524e-04     0.2454
+2oo4     1.745e-07   3.399e-07   3.524e-04   3.526e-04     0.0088
+1oo4     1.541e-10   4.768e-10   3.523e-04   3.523e-04     0.3243
+terms of 2oo3 with beta: pairs, common .. 3.016e-05, 3.523e-04
+break-even 1oo2 / 2oo3, square of the mean .. 26229
+break-even 1oo2 / 2oo3, tested together .. 20013
+hours a year not ready ........... 30.9
+
+partial common cause (multiple Greek letters, gamma = 0.5)
+2oo3 ............................. 4.706e-04
+1oo3 ............................. 1.770e-04
+
+part of beta left by diversity ... 0.425
+beta between the groups .......... 0.0425
+environment and maintenance in what is left .. 0.718
+one group ........................ 3.624e-04
+two groups ....................... 1.553e-05
+2oo4 same type over two groups ... 22.7
+spurious 1/a: two groups, separate; with beta' common .. 0.333, 0.329
+
+layer q .......................... 0.00219
+own layer in each channel, 2oo3 .. 6.504e-04
+one layer for all, 2oo3 .......... 2.572e-03
+
+channel: coverage 0.9; repair of a month (730 h); 2oo3 with the control sensor
+     failed
+q at coverage 0.9 ................ 9.048e-04
+q with repair 730 h .............. 5.256e-03
+sensor failed in one of three: 2q and ratio .. 0.0070, 189
+tolerances of 10 % combined ...... 0.041 s
+interval of the least sum, value there, value at T .. 1118, 1.79e-03, 3.73e-03
+spurious 2oo3: years between, independent and with beta .. 23772, 114
+tests a third of T apart, over tested together .. 0.6667
+  2oo3 then ...................... 3.27e-05
+
+faulty first formula of the spurious rate (without the factor of the joining
+    channel)
+1oo2 simulated 1.9275e-03 se 5.63e-06; right 1.9223e-03 (+0.92 se); faulty
+    1.9608e-03 (-5.91 se)
+2oo2 simulated 3.8667e-05 se 8.94e-07; right 3.8447e-05 (+0.25 se); faulty
+    3.9216e-05 (-0.61 se)
+2oo3 simulated 1.1395e-04 se 1.36e-06; right 1.1308e-04 (+0.64 se); faulty
+    1.1534e-04 (-1.02 se)
+
+loop: two more steps of delay by a pure delay, a mean of five, a first-order
+    filter
+pure delay     critical gain 0.445; largest root at g = 0.5: 1.024
+mean of five   critical gain 0.550; largest root at g = 0.5: 0.985
+first order    critical gain 1.000; largest root at g = 0.5: 0.913
+d = 1: amplitude per step at g = 0.5 .. 0.707
+pi/(2d+1) against the formula, d = 4 .. 0.349, 0.347
+
+trip level: the two questions of the bench test
+moved as expected? between ....... 96.24 and 99.10
+errors not seen on the bench ..... 0.877
+  with bias and advance .......... 1.527
+quantity stays below the limit if found at most .. 98.473
+  bias seen on the bench ......... 98.773
+bench sum with the comparison unit; band .. 1.517; 96.15 to 99.19
+1 standard deviations: E_c = 1.14, beyond on one side 15.87 %
+2 standard deviations: E_c = 1.98, beyond on one side 2.28 %
+3 standard deviations: E_c = 2.82, beyond on one side 0.13 %
+drift: share of the squares; fall of the sum when halved .. 35.5 %, 14.3 %
+rate twice the design rate: beyond the limit by .. 0.35
+rate factor of a channel without error .. 6.66
+
+window: independent readings a second, averaging of four
+one a second                   z 5.81  W 98.03  U 99.65  width 1.62 = 1.93
+    sigma  least sum 0.335
+ten a second                   z 6.18  W 98.16  U 99.65  width 1.49 = 1.77
+    sigma  least sum 0.376
+mean of four, delay counted    z 5.81  W 97.02  U 98.90  width 1.88 = 2.24
+    sigma  least sum 0.262
+mean of four, delay forgotten  z 5.81  W 97.02  U 99.65  width 2.63 = 3.14
+    sigma  least sum 0.117
+fluctuation 0.6 taken out: sigma, least sum .. 0.784, 0.302
+least sum of 5 % needs a width of .. 3.92 sigma
+18 % of channels: 2oo3, 1oo2 ..... 0.086, 0.328
+
+software: the region of the lesson, and a narrower one, in a uniform test of
+    2995
+width 0.0020: uniform 0.0020, survives with chance 0.0025, real use 0.0164,
+    ratio 8.2
+width 0.0009: uniform 0.0009, survives with chance 0.0674, real use 0.0074,
+    ratio 8.2
+failure-free hours for 1e-5 /h at 95 % .. 299573
+  years .......................... 34.2
+
+records
+clock 1.25 % with calibrator 2 % .. 2.36 %
+sum of six doses, 2 % each: standard deviation .. 0.88 %
+  chance that a right balance is beyond 1 % .. 26 %
+lot with 1 % faults rejected by n = 59 .. 45 %
+N 100, 5 faulty: n = 45 gives 0.0462, n - 1 gives 0.0507
+N 60, 3 faulty: n = 38 gives 0.0450, n - 1 gives 0.0518
+N 2000, 100 faulty: n = 58 gives 0.0488, n - 1 gives 0.0515
+
+seven errors added at random: chance beyond the two-sigma sum, one side
+normal   2.271 % (se 0.003)
+uniform  2.118 % (se 0.003)
+normal tail ...................... 2.275 %
+
+example 7: half the common cause, or half the interval
+beta 0.10: 3.925e-04
+beta 0.05: 2.210e-04

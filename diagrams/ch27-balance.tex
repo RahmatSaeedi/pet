@@ -1,0 +1,18 @@
+% Chapter 27: the material balance of U-235: opening book, receipts, shipments, fission and capture, closing book and the physical count.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{b/.style={minimum width=30mm, minimum height=11mm, align=center}}
+  \node[blkA, b] (o) at (13,0) {موجودی آغاز دوره\\ $20\,000\ \mathrm g$};
+  \node[blkD, b, minimum width=36mm] (l) at (6.5,0) {موجودی دفتری\\ در پایان دوره\\ $20\,511\ \mathrm g$};
+  \node[blkC, b] (p) at (0,0) {موجودی فیزیکی\\ (شمارش در محل)};
+  \node[blkA, b] (r) at (8.6,2.5) {دریافت\\ $+2000\ \mathrm g$};
+  \node[blkB, b] (s) at (4.4,2.5) {ارسال\\ $-1000\ \mathrm g$};
+  \node[blkB, b] (f) at (8.6,-2.5) {شکافته\\ $-418\ \mathrm g$};
+  \node[blkB, b] (c) at (4.4,-2.5) {گیراندازی\\ $-71\ \mathrm g$};
+  \draw[flow] (o) -- (l);
+  \draw[flow] (r) -- (l); \draw[flow] (l) -- (s);
+  \draw[flow] (l) -- (f); \draw[flow] (l) -- (c);
+  \draw[flowinfo, <->] (l) -- node[above, note] {مقایسه} (p);
+\end{tikzpicture}}
+\end{document}

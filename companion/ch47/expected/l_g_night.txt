@@ -1,0 +1,91 @@
+empty tank 10.7 x 6.7 m outside, 4.8 m high, base 5.30 m below ground
+concrete weight .................. 2499 kN
+weight of the box over its outer volume .. 7.26 kN/m3
+cover soil, moist ................ 621 kN
+weight with cover ................ 3119 kN
+weight per m2 of base ............ 43.51 kPa
+
+one change at a time (start: table 2 m, empty, cover 0.5 m, no friction)
+  change                               weight kN  uplift kN   W/U
+  start                                    3119       2321    1.344
+  cover soil removed                       2499       2321    1.077
+  tank full of water                       5474       2321    2.358
+  cover soil saturated                     3192       2321    1.375
+  table up by the rain of the night        3119       2609    1.195
+  table at 0.60 m                          3119       3305    0.944
+  table at the ground                      3192       3727    0.856
+table depth at which W = U ....... 0.865 m
+same without cover ............... 1.747 m
+water inside that brings W = U up to the ground .. 0.910 m
+
+friction on the walls, table at 0.60 m
+  K     delta   friction kN   (W + F)/U   table depth for balance
+  0.0      0          0       0.944       0.865
+  0.2     10        190       1.001       0.595
+  0.3     10        285       1.030       0.465
+  0.3     20        589       1.122       0.046
+  0.5     20        981       1.241      -0.432
+
+intensity over the night ......... 10.56 mm/h
+rain of the night ................ 84.5 mm
+air share of the made ground ..... 0.2059
+drainable pore space of the gravel (assumed) .. 0.206
+rise of a table under open ground if ALL of it goes down .. 0.410 m
+rain needed for the rise from 2 m to the balance depth .. 234 mm
+plan area of the ring of backfill .. 38.8 m2
+water that fills the ring from 2 m to the balance depth .. 9.07 m3
+
+night model: runoff of a paved yard goes into the ring
+  yard m2  runoff m3  top level m   at h   W=U at h   rise m  at 40 m, hour 8
+share of the rain that soaks into the green ground .. 0.70
+       0        0.0      1.674      8.0       nan     0.000    1.713
+    1000       76.0      1.000      8.0       nan     0.000    1.712
+    1500      114.1      0.788      8.0      5.80     0.078    1.711
+    1800      136.9      0.680      8.0      4.28     0.187    1.711
+    3000      228.1      0.199      8.0      1.67     0.668    1.709
+smallest yard that lifts the tank at all .. 1204 m2
+paved area of the campus ......... 13470 m2
+runoff that the smallest yard gives .. 92 m3
+
+the two waters, one at a time (yard 1800 m2)
+  case                     ring level m  at 40 m    W/U if held    rise m
+  neither                      2.000      2.000       1.344       0.000
+  rain in the ground only      1.674      1.713       1.223       0.000
+  yard runoff only             0.837      1.998       0.994       0.028
+  both                         0.680      1.711       0.960       0.187
+rain only, but no soil on the roof: rise .. 0.036 m
+
+water of the backfill until the rain stops
+from the yard .................... 136.9 m3
+rain on the roof and on the ring itself .. 6.5 m3
+fills the ring up to the balance depth .. 9.1 m3
+follows the rise of water and tank .. 14.9 m3
+lost into the sand by hour 8 ..... 119.5 m3
+
+yard 1800 m2, other things changed one at a time
+  as above                             top  0.680 m  rise  0.187 m
+  no rain soaks into the green ground  top  0.837 m  rise  0.028 m
+  ring 0.5 m                           top  0.627 m  rise  0.239 m
+  ring 2 m                             top  0.769 m  rise  0.098 m
+  sand 2 x more permeable              top  0.925 m  rise  0.000 m
+  sand 0.5 x                           top  0.395 m  rise  0.471 m
+  half the cell size                   top  0.680 m  rise  0.186 m
+  outer edge 160 m                     top  0.680 m  rise  0.187 m
+  pore space of the gravel 0.35        top  0.704 m  rise  0.162 m
+  air of the made ground 0.12 (Sr 0.7) top  0.496 m  rise  0.371 m
+  air of the made ground 0.29 (Sr 0.3) top  0.780 m  rise  0.085 m
+  water table at 1.5 m before the rain top  0.363 m  rise  0.503 m
+  water table at 2.5 m before the rain top  0.936 m  rise  0.000 m
+  rain over 24 h, same curve           top  0.855 m  rise  0.010 m
+highest level if the tank could not move .. 0.492 m
+force that must hold it at that level .. 261 kN
+  the same over the weight ....... 0.084
+uplift minus weight at the level of 0.68 m .. 130 kN
+  holding force kN    rise m
+           0          0.187
+         130          0.078
+         190          0.036
+         262          0.000
+         285          0.000
+water under the tank at the largest rise .. 13.4 m3
+lost into the sand in 24 h ....... 139.4 m3

@@ -1,0 +1,19 @@
+% Chapter 10, lesson b-constants: slowing-down length L1 and thermal
+% diffusion length L2 of the four media (no transverse leakage).
+% Data: diagrams/data/ch10-lengths.csv (companion/ch10/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=62mm, xbar, bar width=3.4mm, xmin=0, xmax=76, ymin=0.4, ymax=4.6,
+      y dir=reverse, ymajorgrids=false, xmajorgrids=true,
+      ytick={1,2,3,4}, yticklabels={سوخت تازه, آب, بریلیم, گرافیت},
+      yticklabel style={font=\small, text=cInk},
+      xtick={0,10,...,70}, xlabel={طول (cm)},
+      nodes near coords, nodes near coords align={horizontal},
+      nodes near coords style={font=\footnotesize, text=cInkB, /pgf/number format/fixed, /pgf/number format/precision=1, /pgf/number format/fixed zerofill}]
+    \addplot[fill=c1, draw=none] table[y=i, x=L1, col sep=comma] {data/ch10-lengths.csv};
+    \addplot[fill=c2, draw=none] table[y=i, x=L2, col sep=comma] {data/ch10-lengths.csv};
+    \legend{طول کندشدن $L_1$, طول پخش حرارتی $L_2$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

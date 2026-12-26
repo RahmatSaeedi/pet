@@ -1,0 +1,10 @@
+Energy balance: kinetic energy of the fission neutrons
+neutron energy per fission ....... 4.8357 MeV
+share of deposited energy ........ 0.0243
+water partial density ............ 0.5660 g/cm3
+if all stays in the core water, mean .. 4.591 W/g
+  the same at the midplane ....... 6.019 W/g
+part that stays in the water of the cells (Monte Carlo) .. 0.640
+q_n water between the plates, midplane .. 3.850 W/g
+q_n water, trap centre, midplane (Monte Carlo) .. 2.567 W/g
+  standard error ................. 0.011 W/g

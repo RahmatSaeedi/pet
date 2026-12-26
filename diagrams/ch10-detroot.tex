@@ -1,0 +1,20 @@
+% Chapter 10, lesson d-critical: determinant of the reduced 2 x 2 system of
+% the water-reflected slab at k = 1 against the half-thickness a; secant
+% steps 5.5, 6, 6.5 cm and the root 6.110 cm.
+% Data: diagrams/data/ch10-detroot.csv (companion/ch10/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=4, xmax=8, ymin=-36, ymax=32,
+      xtick={4,5,6,7,8}, ytick={-30,-20,-10,0,10,20,30},
+      xlabel={نیم‌ضخامت تیغه سوخت $a$ (cm)}, ylabel={دترمینان ($10^{-3}$)}]
+    \draw[cInkB, line width=0.6pt] (axis cs:4,0) -- (axis cs:8,0);
+    \addplot[sInk, restrict x to domain=4:7.95] table[x=a, y=d, col sep=comma] {data/ch10-detroot.csv};
+    \addplot[only marks, mark=o, mark size=2pt, c2, line width=0.9pt] coordinates {(5.5,-9.779) (6.0,-1.762) (6.5,6.264)};
+    \addplot[only marks, mark=*, mark size=2.2pt, c3] coordinates {(6.110,0)};
+    \node[note, anchor=north west, text=cInk] at (axis cs:6.15,-0.8) {ریشه: $6.110\ \mathrm{cm}$};
+    \node[note, anchor=south east] at (axis cs:5.75,4) {منفی: $k<1$};
+    \node[note, anchor=south east] at (axis cs:6.75,16) {مثبت: $k>1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

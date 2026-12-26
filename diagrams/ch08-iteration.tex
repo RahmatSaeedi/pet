@@ -1,0 +1,18 @@
+% Chapter 8: error of k against iteration number for the bare two-group slab,
+% and the mesh error that iteration cannot remove (60 cells: 4.0e-5).
+% Data: diagrams/data/ch08-iteration.csv (companion/ch08/figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=64mm, ymode=log, xmin=0, xmax=22, ymin=0.005, ymax=5e4,
+      xtick={0,5,...,20}, ytick={0.01,0.1,1,10,100,1000,10000},
+      yticklabels={$0.01$,$0.1$,$1$,$10$,$10^{2}$,$10^{3}$,$10^{4}$},
+      xlabel={شماره تکرار}, ylabel={خطای $k$ (در $10^{-5}$)}]
+    \addplot[s1, mark=*, mark size=1.4pt] table[x=n, y=err, col sep=comma, restrict x to domain=0:21] {data/ch08-iteration.csv};
+    \addplot[s2] coordinates {(0,4.0) (22,4.0)};
+    \node[note, anchor=south west] at (axis cs:4.2,1300) {هر تکرار خطا را نصف می‌کند};
+    \node[note, anchor=south east] at (axis cs:22,4.6) {خطای شبکه‌بندی: با تکرار کم نمی‌شود};
+    \legend{اختلاف با جواب همگرا, اختلاف جواب همگرا با جواب درست}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,37 @@
+Xenon in 125 blocks of one eighth of the core, start of the cycle
+(worths in pcm, positive size; +- is one standard error)
+quantity                      Monte Carlo  +-  diffusion
+----------------------------  -----------  --  ---------
+equilibrium xenon                    3170  19       3188
+added at 8.4 h, in its place         3348  21       3373
+added, the same atoms evenly         2844  25       2861
+difference of the two                 504  25        512
+
+ratio                                  Monte Carlo     +-  diffusion
+-------------------------------------  -----------  -----  ---------
+added in its place / evenly                  1.177  0.010      1.179
+one added atom / one equilibrium atom        1.164  0.013      1.167
+equilibrium xenon, worth / share .. 1.55 +- 0.01
+
+Against the one-point value of the chapter, start of the cycle
+one-point value .................. 2900 pcm
+Monte Carlo over one-point ....... 1.155
+blocks: full distribution over blocks .. 1.012
+Monte Carlo, with that factor .... 3388 pcm
+  over one-point ................. 1.168
+l_xe3d.py over one-point ......... 1.175
+  so the one-point value is low by .. 15 %
+
+Which graphite constant in l_xe3d.py? (full distribution)
+                    added  over one-point  over evenly       k
+------------------  -----  --------------  -----------  ------
+Monte Carlo          3388           1.168        1.191  1.0534
+published constant   3408           1.175        1.195  1.0663
+corrected constant   3503           1.208        1.210  1.0494
+k of the corrected constant: coarse mesh, about 0.005 below the fine one
+published: distance of the worth .. 1.0 standard errors
+corrected: distance of the worth .. 5.4 standard errors
+published: distance of the ratio .. 0.4 standard errors
+corrected: distance of the ratio .. 1.9 standard errors
+The added worth and its ratio speak for the published constant, k for the
+corrected one: the test is about xenon, not about graphite.

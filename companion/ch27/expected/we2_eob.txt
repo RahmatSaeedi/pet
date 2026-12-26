@@ -1,0 +1,18 @@
+WE 27-2: EOB to 6-day curie, A(EOB) = 5000 Ci
+delay h  A(EOP) Ci  A(6 d) Ci  6d / EOB
+-------  ---------  ---------  --------
+6           4694.3     1032.8    0.2066
+12          4407.3      969.7    0.1939
+24          3884.9      854.7    0.1709
+
+EOB activity needed for 100 six-day Ci
+delay h  A(EOB) Ci
+-------  ---------
+6            484.1
+12           515.6
+24           585.0
+
+factor 12 h, T = 65.924 h ........ 0.19393
+factor 12 h, T = 66 h ............ 0.19430
+difference (base: 65.924 h value) .. +0.189 %
+one more hour of delay ........... -1.046 %

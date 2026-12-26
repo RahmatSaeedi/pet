@@ -1,0 +1,31 @@
+% Chapter 10, lesson g-reflector: thermal flux in the reflector of the slab
+% as the sum of two exponentials, water and graphite (T = 24.3 cm).
+% Data: diagrams/data/ch10-peak.csv (companion/ch10/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \pgfplotsset{pk/.style={bookplot, width=78mm, height=66mm, xmin=0, xmax=24.3, ymin=-2.4, ymax=2.8,
+      xtick={0,5,10,15,20}, ytick={-2,-1,0,1,2}, xlabel={فاصله از رویه $y$ (cm)}}}
+  \begin{axis}[pk, name=G, title={گرافیت}]
+    \fill[cInkB!13] (axis cs:0,-2.4) rectangle (axis cs:24.3,2.8);
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0) -- (axis cs:24.3,0);
+    \addplot[draw=c1, line width=0.9pt, dotted] table[x=y, y=gf, col sep=comma] {data/ch10-peak.csv};
+    \addplot[draw=c4, line width=0.9pt, dash pattern=on 2pt off 2pt] table[x=y, y=go, col sep=comma] {data/ch10-peak.csv};
+    \addplot[s2] table[x=y, y=g, col sep=comma] {data/ch10-peak.csv};
+    \node[note, anchor=west] at (axis cs:7.5,1.45) {جمله بدون چشمه، $G>0$};
+    \node[note, anchor=west] at (axis cs:8.5,-1.35) {جمله چشمه، $s_\mathrm{r}<0$};
+  \end{axis}
+  \begin{axis}[pk, at={(G.west)}, anchor=east, xshift=-17mm, title={آب}, ylabel={جمله‌های $\phi_2$، نسبت به $\phi_1(0)$}]
+    \fill[c1!10] (axis cs:0,-2.4) rectangle (axis cs:24.3,2.8);
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0) -- (axis cs:24.3,0);
+    \addplot[draw=c1, line width=0.9pt, dotted] table[x=y, y=wf, col sep=comma] {data/ch10-peak.csv};
+    \addplot[draw=c4, line width=0.9pt, dash pattern=on 2pt off 2pt] table[x=y, y=wo, col sep=comma] {data/ch10-peak.csv};
+    \addplot[s2] table[x=y, y=w, col sep=comma] {data/ch10-peak.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c2] coordinates {(2.67,0.4969)};
+    \node[note, anchor=west] at (axis cs:3.2,1.75) {جمله چشمه، $s_\mathrm{r}>0$};
+    \node[note, anchor=west] at (axis cs:4.6,-1.35) {جمله بدون چشمه، $G\,e^{-\kappa_2y}$، $G<0$};
+    \node[note, anchor=south west, text=cInk] at (axis cs:8.6,0.45) {مجموع؛ بیشینه در $2.67\ \mathrm{cm}$};
+    \draw[cInkB, line width=0.4pt] (axis cs:8.6,0.7) -- (axis cs:3.0,0.52);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

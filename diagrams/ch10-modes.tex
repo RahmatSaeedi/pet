@@ -1,0 +1,26 @@
+% Chapter 10, lesson c-roots: the two spatial modes of the fuel at k = 1,
+% each scaled to phi1 = 1 at its largest point; half-thickness 15 cm.
+% Data: diagrams/data/ch10-modes.csv (companion/ch10/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=R, width=76mm, height=64mm, xmin=0, xmax=15, ymin=-2.9, ymax=1.5,
+      xtick={0,5,10,15}, ytick={-2,-1,0,1}, title={مُد بنیادی (کسینوسی)},
+      xlabel={فاصله از مرکز $x$ (cm)}]
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0) -- (axis cs:15,0);
+    \addplot[s1] table[x=x, y=c1, col sep=comma] {data/ch10-modes.csv};
+    \addplot[s2] table[x=x, y=c2, col sep=comma] {data/ch10-modes.csv};
+    \node[note, anchor=south west] at (axis cs:6.4,0.82) {$\phi_1$};
+    \node[note, anchor=south] at (axis cs:5.6,0.2) {$\phi_2=0.186\,\phi_1$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(R.west)}, anchor=east, xshift=-11mm, width=76mm, height=64mm, xmin=0, xmax=15, ymin=-2.9, ymax=1.5,
+      xtick={0,5,10,15}, ytick={-2,-1,0,1}, title={مُد گذرا},
+      xlabel={فاصله از مرکز $x$ (cm)}, ylabel={شار نسبی}]
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0) -- (axis cs:15,0);
+    \addplot[s1] table[x=x, y=h1, col sep=comma] {data/ch10-modes.csv};
+    \addplot[s2] table[x=x, y=h2, col sep=comma] {data/ch10-modes.csv};
+    \node[note, anchor=south east] at (axis cs:13.6,0.45) {$\phi_1$};
+    \node[note, anchor=east] at (axis cs:13.6,-1.6) {$\phi_2=-2.64\,\phi_1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

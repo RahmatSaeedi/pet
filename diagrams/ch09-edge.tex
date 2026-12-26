@@ -1,0 +1,20 @@
+% Chapter 9: thermal flux across three cells (collision probabilities,
+% data/ch09-flux.csv mirrored) and the flat flux of the homogenized block.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=120mm, height=58mm, xmin=-6.456, xmax=6.456, ymin=0.94, ymax=1.043,
+      xlabel={فاصله از میانه یک مغز (mm)}, ylabel={شار نسبت به میانگین}, xtick={-4.304,-2.152,0,2.152,4.304},
+      xticklabels={$-4.3$,$-2.2$,$0$,$2.2$,$4.3$}, ytick={0.94,0.96,0.98,1.0,1.02}]
+    \pgfplotsinvokeforeach{-4.304,0,4.304}{
+      \addplot[s1] table[x expr=#1+\thisrow{x_mm}, y=cp, col sep=comma] {data/ch09-flux.csv};
+      \addplot[s1] table[x expr=#1-\thisrow{x_mm}, y=cp, col sep=comma] {data/ch09-flux.csv};}
+    \addplot[s2, domain=-6.456:6.456, samples=2] {1};
+    \draw[cInkB, line width=0.5pt] (axis cs:2.152,0.94) -- (axis cs:2.152,1.034);
+    \draw[cInkB, line width=0.5pt] (axis cs:-2.152,0.94) -- (axis cs:-2.152,1.034);
+    \fill[c5] (axis cs:2.152,1.0268) circle (0.8mm); \fill[c5] (axis cs:2.152,1.0) circle (0.8mm);
+    \node[note, anchor=south west, text=cInk] at (axis cs:2.2,1.028) {$1.027$};
+    \node[note, anchor=north, text=cInk, fill=white, inner sep=1pt] at (axis cs:-2.152,0.994) {ماده همگن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

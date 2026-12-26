@@ -1,0 +1,5 @@
+building 40 x 30 x 10 m, diagonal 50 m; light aircraft, span 12 m, skid 18 m
+  (b+R)(H cot + S) = 4216, wings 576, footprint 1200: A = 5992 m2
+airfield at 8 km: f = 2.622e-03 /km2, C = 1.257e-06 per year
+airfield at 14 km: f = 5.512e-04 /km2, C = 2.642e-07 per year
+ratio of the two distances' frequencies: 4.76

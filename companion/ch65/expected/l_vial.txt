@@ -1,0 +1,69 @@
+systems / interfaces / tested only with a stand-in .. 8 / 10 / 7
+before / after the beam .......... 3 / 4
+mean score ....................... 92.000
+chance that the first attempt succeeds, independent .. 0.0824
+the same if all faults come together (one cause) .. 0.70
+p at which the first attempt succeeds half the time .. 0.0943
+
+expected days, plan score ........ 9.55
+expected days, plan now .......... 6.55
+expected days, plan all .......... 5.55
+expected days, plan after ........ 4.95
+expected days, plan before ....... 7.15
+best of all 128 sets ............. 4.95 ['CY>TL', 'TL>HC', 'HC>QC', 'ST>HC']
+break-even p, before / after ..... 0.500 / 0.167
+p at which all = now ............. 0.2333
+p at which after = all is reached .. 0.500
+
+cold rehearsal first (every stop costs 1 d, one good cold run 1 d) .. 5.15
+  the cold rehearsal is faster than plan after below p .. 0.250
+
+one input alone (days: now / all / after)
+  p x 0.5: 3.77 / 5.03 / 3.98
+  p x 0.75: 5.16 / 5.29 / 4.46
+  p x 0.9: 6.00 / 5.44 / 4.75
+  p x 1.1: 7.11 / 5.66 / 5.15
+  p x 1.25: 7.94 / 5.81 / 5.44
+  p x 1.5: 9.32 / 6.07 / 5.92
+  lost after beam x 0.5: 4.75 / 5.55 / 4.95
+  lost after beam x 0.75: 5.65 / 5.55 / 4.95
+  lost after beam x 0.9: 6.19 / 5.55 / 4.95
+  lost after beam x 1.1: 6.91 / 5.55 / 4.95
+  lost after beam x 1.25: 7.45 / 5.55 / 4.95
+  lost after beam x 1.5: 8.35 / 5.55 / 4.95
+  lost before beam x 0.5: 6.10 / 5.55 / 4.50
+  lost before beam x 0.75: 6.32 / 5.55 / 4.73
+  lost before beam x 0.9: 6.46 / 5.55 / 4.86
+  lost before beam x 1.1: 6.64 / 5.55 / 5.04
+  lost before beam x 1.25: 6.77 / 5.55 / 5.17
+  lost before beam x 1.5: 7.00 / 5.55 / 5.40
+  test time x 0.5: 6.55 / 3.80 / 3.95
+  test time x 0.75: 6.55 / 4.67 / 4.45
+  test time x 0.9: 6.55 / 5.20 / 4.75
+  test time x 1.1: 6.55 / 5.90 / 5.15
+  test time x 1.25: 6.55 / 6.43 / 5.45
+  test time x 1.5: 6.55 / 7.30 / 5.95
+
+shares of 20000 cases, seed 65: after<now, after<all, all<now
+  base      0.10  1.0000  1.0000  1.0000
+  base      0.25  1.0000  0.9994  0.9524
+  base      0.50  0.9140  0.9291  0.7544
+  p_common  0.10  1.0000  1.0000  1.0000
+  p_common  0.25  0.9980  0.9972  0.8711
+  p_common  0.50  0.8555  0.8966  0.6742
+  miss      0.10  0.8818  1.0000  0.4405
+  miss      0.25  0.8334  1.0000  0.4189
+  miss      0.50  0.7100  0.9842  0.4135
+  early     0.10  1.0000  0.1887  1.0000
+  early     0.25  1.0000  0.2714  0.9950
+  early     0.50  0.9163  0.3805  0.8409
+  +-0.1: cannot fail (after<now, after<all, all<now) .. [True, True, False]
+  +-0.25: cannot fail (after<now, after<all, all<now) .. [False, False, False]
+  +-0.5: cannot fail (after<now, after<all, all<now) .. [False, False, False]
+
+p at which cold = now ............ 0.125
+p at which after = now ........... 0.167
+p at which all = now ............. 0.233
+p at which cold = after .......... 0.250
+chance that four is faster than at once in one campus .. 0.760
+three faults in ten: p between (one in twenty on each side) .. 0.087 and 0.607

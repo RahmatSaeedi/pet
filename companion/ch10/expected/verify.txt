@@ -1,0 +1,15 @@
+Exact k: (a) bare cylinder, (b) reflected slab, (c) 1-group
+reflected cylinder
+(a) two-group bare cylinder ...... 0.98930846
+(b) two-group reflected slab ..... 1.26592716
+(c) one-group reflected cylinder .. 1.81044076
+
+h cm      err (a)    err (b)    err (c)
+------  ---------  ---------  ---------
+1.0000  +2.07e-04  -1.44e-03  +1.99e-04
+0.5000  +5.42e-05  -3.65e-04  +4.85e-05
+0.2500  +1.33e-05  -9.38e-05  +1.24e-05
+0.1250  +3.31e-06  -2.35e-05  +3.09e-06
+0.0625  +8.28e-07  -5.86e-06  +7.70e-07
+
+observed order (three finest meshes): 2.00, 1.99, 2.00

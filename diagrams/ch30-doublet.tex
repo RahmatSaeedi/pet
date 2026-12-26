@@ -1,0 +1,14 @@
+% Chapter 30: two close lines fitted together (counts per channel and the
+% joint fit). Data: diagrams/data/ch30-doublet.csv, ch30-doublet-curves.csv (companion/ch30/l_d_peak.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=395, xmax=408, ymin=0, xlabel={انرژی (keV)}, ylabel={شمارش در هر کانال}]
+    \addplot[only marks, mark=*, mark size=1.4pt, color=c1, restrict x to domain=395:408] table[x=E, y=counts, col sep=comma] {data/ch30-doublet.csv};
+    \addplot[sInk, mark=none] table[x=E, y=sum, col sep=comma] {data/ch30-doublet-curves.csv};
+    \addplot[s2, mark=none, dashed] table[x=E, y=line1, col sep=comma] {data/ch30-doublet-curves.csv};
+    \addplot[s3, mark=none, dashed] table[x=E, y=line2, col sep=comma] {data/ch30-doublet-curves.csv};
+    \legend{داده, جمع برازش, قله اول و زمینه, قله دوم و زمینه}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

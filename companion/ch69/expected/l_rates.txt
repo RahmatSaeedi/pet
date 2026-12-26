@@ -1,0 +1,67 @@
+The book's three discount rates, side by side (A-1365)
+rate       owner    pv10    pv20    pv40    a(20)    a(40)    crf40
+----  ----------  ------  ------  ------  -------  -------  -------
+0.05  ch24,35,68  0.6139  0.3769  0.1420  12.4622  17.1591  0.05828
+0.07        ch43  0.5083  0.2584  0.0668  10.5940  13.3317  0.07501
+0.08         ch5  0.4632  0.2145  0.0460   9.8181  11.9246  0.08386
+
+pv(1, 40 a) ratio 0.05 over 0.08 .. 3.0859
+a(40) ratio 0.05 over 0.08 ....... 1.4390
+a(20) ratio 0.05 over 0.08 ....... 1.2693
+crf(20) ratio 0.08 over 0.05 ..... 1.2693
+crf(40) ratio 0.08 over 0.05 ..... 1.4390
+
+What the rate choice COSTS, in closed form: the LOG sensitivity d ln X / dr
+A single far flow and a 40 a annuity answer the same 0.03 step differently
+d ln pv40 / dr at the midpoint r = 0.065 .. -37.5587 1/unit r
+d ln a(40) / dr at the same midpoint .. -12.0946 1/unit r
+ratio of the two sensitivities ... 3.1054
+predicted pv40 ratio, exp(-dln x 0.03) .. 3.0856
+   measured pv40 ratio ........... 3.0859
+predicted a(40) ratio, exp(-dln x 0.03) .. 1.4374
+   measured a(40) ratio .......... 1.4390
+the same ratio read off the two measured ratios, ln/ln .. 3.0964
+so the rate choice moves a single 40 a flow about 3.1 x more, in log terms,
+than it moves a 40 a annuity of the same present value.
+T a  d ln pv/dr  d ln a/dr  ratio  pv .05/.08  a .05/.08
+---  ----------  ---------  -----  ----------  ---------
+5        -4.695     -2.699  1.740      1.1513     1.0843
+10       -9.390     -4.680  2.006      1.3254     1.1508
+20      -18.779     -7.943  2.364      1.7567     1.2693
+40      -37.559    -12.095  3.105      3.0859     1.4390
+60      -56.338    -14.067  4.005      5.4208     1.5294
+The ratio column starts near 2 at short T and climbs: a long annuity
+averages early years that barely discount, so the rate bites it less.
+
+Agreement with Chapter 68's published keys (same rate 0.05, same T = 40)
+this chapter pv(1, 40 a) at 0.05 .. 0.1420456823
+same, from Chapter 68's payment key inverted .. 0.1420456823
+this chapter sinking P/L at 0.05 .. 0.0082781612
+Chapter 68 fund.payment_over_liability .. 0.0082781612
+
+Nominal against real: (1+r)/(1+e) - 1 (Chapter 68 inflation rows)
+inflation e  real rate  P/L at real rate
+-----------  ---------  ----------------
+0.01           0.03960           0.01062
+0.02           0.02941           0.01344
+0.03           0.01942           0.01677
+
+A cost rising with inflation e = 0.02, 1 cu now, paid in year 30, at r = 0.05
+PV with nominal flow and nominal rate .. 0.41910822
+PV with constant-money flow and real rate .. 0.41910822
+PV ignoring inflation ............ 0.23137745
+understatement if inflation is ignored .. 1.8114 x
+
+Mid-year convention: a flow spread over the year gets half a year less
+  factor (1+r)^0.5 at r = 0.05 ... 1.02470
+  factor (1+r)^0.5 at r = 0.07 ... 1.03441
+  factor (1+r)^0.5 at r = 0.08 ... 1.03923
+
+The rate at which buying (A) and the cyclotron (B) cost the same per dose
+doses per a  B-A at .05  at .07  at .08  tie rate
+-----------  ----------  ------  ------  --------
+4310              312.2   351.9   372.9       nan
+8000               41.3    62.7    74.0    0.0052
+10154             -25.8    -8.9    -0.0    0.0800
+12000             -64.1   -49.8   -42.3    0.1316
+20000            -148.5  -139.9  -135.4    0.3244

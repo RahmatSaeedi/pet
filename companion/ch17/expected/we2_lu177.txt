@@ -1,0 +1,39 @@
+inputs (relative 1 sd in the last column):
+input                           value    u %
+--------------------------  ---------  -----
+phi_th trap mean (1/cm2/s)  1.589e+14  10.00
+f (thermal/epithermal)             23  25.00
+g(38 C) Lu-176                 1.8280   3.00
+sigma_0 Lu-176 (b)               2020   3.47
+I_0 Lu-176 (b)                   1087   3.68
+capture rate per Lu-176 atom (1/s) .. 5.9415e-07
+epithermal share of the rate ..... 0.0126
+lambda Lu-177 (1/s), t_irr (s) ... 1.2074e-06  604800
+Lu-176 atoms in 1 mg ............. 3.4228e+18
+Lu-177 per initial Lu-176 atom ... 0.2096
+A_EOB per mg Lu-176 (TBq) ........ 0.8662
+Lu-176 left at EOB ............... 0.6981
+
+sensitivities S = (dA/A)/(dx/x) and the sandwich:
+input        S    u %   S u %
+-----  -------  -----  ------
+phi    +0.8093  10.00  +8.093
+f      -0.0102  25.00  -0.256
+g      +0.7990   3.00  +2.397
+s0     +0.7990   3.47  +2.769
+i0     +0.0102   3.68  +0.038
+u(A_EOB) sandwich (%) ............ 8.886
+S(A; rate) closed form ........... 0.8092
+
+sampling, 4000 lognormal samples:
+mean A_EOB (TBq/mg), shift (%) ... 0.8646  -0.183
+sd (%), se of sd (%) ............. 8.896  0.099
+P5, P50, P95 (TBq/mg) ............ 0.7414  0.8623  0.9966
+P95 - P50, P50 - P5 (TBq/mg) ..... 0.1343  0.1209
+skewness of A (lognormal inputs) .. +0.217
+the same inputs as normal (not lognormal) factors:
+P95 - P50, P50 - P5 (TBq/mg) ..... 0.1264  0.1296
+skewness of A (normal inputs) .... -0.024
+mean shift (%) (normal inputs) ... -0.171
+skewness of the lognormal flux factor .. +0.301
+without the flux term: u (%) ..... 3.671

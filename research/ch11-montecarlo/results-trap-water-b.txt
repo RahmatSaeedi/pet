@@ -1,0 +1,4 @@
+bin=../../r09b/bin geo=core n=300000 skip=12 act=16 site=0:0 half=4.04:3.84:29.9;4.041:3.841:29.95;4.05:3.85:30 n2=6000000 vars=w,w,w;w*0.9,w*0.9,w*0.9 seed=24 -> k = 1.18112 +- 0.00088  [84s]  leak/source fast 0.0026 epi 0.0005 th 0.0016 n2n 0.00015
+  entries 650077 per source 1.3543E-001  Ibar 0.6192  <I,Ks>/<I,s> = 1.18096
+  VAR w,w,w                        S=1.04828+-0.00051  drho=0.000+-8.028 pcm
+  VAR w*0.9,w*0.9,w*0.9            S=1.06485+-0.00040  drho=259.903+-6.302 pcm

@@ -1,0 +1,29 @@
+Four rods in the 2D model; one thing changed in the fuel at a time
+core                        k out    k in   worth   rel.
+-------------------------  ------  ------  ------  -----
+as it is                   1.0582  0.9177  0.1447  1.000
+production 10 % lower      0.9524  0.8259  0.1607  1.111
+more absorption in fuel    0.9524  0.8356  0.1468  1.015
+every element fresh        1.2073  1.0574  0.1174  0.812
+every element 45 % burned  0.9955  0.8579  0.1611  1.113
+extra absorption used in row 3 ... 0.01377 1/cm
+
+core                       % of lost  % of made   nuSf2  W x nuSf2
+-------------------------  ---------  ---------  ------  ---------
+as it is                         9.1       10.0  0.1773    0.02565
+production 10 % lower            9.1       11.1  0.1596    0.02565
+more absorption in fuel          8.7       10.4  0.1778    0.02610
+every element fresh              9.0        8.5  0.2170    0.02548
+every element 45 % burned        9.7       11.3  0.1491    0.02402
+absorbed in the rods, as % of all neutrons lost and of all made;
+nuSf2: production per thermal flux, mean over the fuel (1/cm)
+fresh: worth expected from nuSf2 alone .. 0.1182
+
+strength of the absorber changed: what one missing rod costs
+absorber x  W four   W one  lost %  lost / W one
+----------  ------  ------  ------  ------------
+0.5         0.0878  0.0174    31.6          1.59
+0.8         0.1243  0.0227    34.4          1.88
+1.0         0.1447  0.0253    35.9          2.05
+1.2         0.1627  0.0274    37.2          2.21
+2.0         0.2190  0.0333    41.3          2.72

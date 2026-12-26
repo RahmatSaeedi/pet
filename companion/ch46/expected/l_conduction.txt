@@ -1,0 +1,41 @@
+Lesson e: wall of thickness 1.50 m, faces 38 and 20 degC
+diffusivity a = k/(rho cp) (m2/s) .. 8.3992e-07
+a (m2/day) ....................... 0.07257
+heat flux k dT/t (W/m2) .......... 20.400
+slowest-mode time t^2/(pi^2 a) (day) .. 3.141
+
+slowest-mode time against the thickness (a fixed)
+  t 0.75 m: tau_1    0.785 day, 30 days =  38.20 tau_1
+  t 1.50 m: tau_1    3.141 day, 30 days =   9.55 tau_1
+  t 3.00 m: tau_1   12.566 day, 30 days =   2.39 tau_1
+
+transient after a step of the inner face: T(x, time) in degC
+x/t          0.00    0.25    0.50    0.75    1.00
+1 day      38.00   25.85   20.88   20.06   20.00
+3 day      38.00   30.26   24.59   21.51   20.00
+7 day      38.00   32.63   27.77   23.63   20.00
+30 day     38.00   33.50   29.00   24.50   20.00
+90 day     38.00   33.50   29.00   24.50   20.00
+steady     38.00   33.50   29.00   24.50   20.00
+
+surface stress with the CURVATURE PREVENTED, sigma = -E' alpha (T - Tbar)
+(E' = E/(1-nu), effective modulus x creep factor 0.50)
+1 day    inner  -2.512  outer   0.638  free-plate inner  -1.206 MPa
+3 day    inner  -2.066  outer   1.084  free-plate inner  -0.512 MPa
+7 day    inner  -1.713  outer   1.437  free-plate inner  -0.138 MPa
+30 day   inner  -1.575  outer   1.575  free-plate inner  -0.000 MPa
+steady   inner  -1.575  outer   1.575  free-plate inner   0.000 MPa
+
+check of the stress code on a parabola T = Theta (xi - 1/2)^2 (closed form)
+face stress numeric (MPa) ........ -0.29167
+face stress closed form -E'a Theta/6 (MPa) .. -0.29167
+centre stress numeric (MPa) ...... 0.14583
+centre stress closed form E'a Theta/12 (MPa) .. 0.14583
+net force of the stress (N/m) .... 2.183e-11
+
+clamped steady stress against the creep factor and the face dT
+  creep factor 0.5: inner  -1.575  outer   1.575 MPa
+  creep factor 1.0: inner  -3.150  outer   3.150 MPa
+  face dT  9.0 K: outer   0.787 MPa  ratio to f_ct  0.315
+  face dT 18.0 K: outer   1.575 MPa  ratio to f_ct  0.630
+  face dT 36.0 K: outer   3.150 MPa  ratio to f_ct  1.260

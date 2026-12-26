@@ -1,0 +1,10 @@
+Lesson g-beam: wide plate, clamped on the side plates, q = 1 kPa
+E (GPa), nu ...................... 68.9  0.33
+span b (mm), thickness a (mm) .... 66.5  1.27
+D homogeneous E a^3/12(1-nu^2) (N m) .. 13.1984
+D sandwich, clad only (a^3 - am^3) .. 12.3437
+D two free clad sheets 2 ac^3 .... 0.7071
+w_max = q b^4/(384 D) (um) ....... 3.859
+w_mean = q b^4/(720 D) (um) ...... 2.058
+w_mean simply supported (um) ..... 12.348
+ratio w_mean/w_max (clamped) ..... 0.5333

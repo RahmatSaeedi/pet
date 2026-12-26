@@ -1,0 +1,28 @@
+all keys tag m; inputs' own tags are named in each note (JSON)
+key                                                 value            unit
+----------------------------------------------  ---------  --------------
+adjacency.J.construction_order                     1440.7    cost units/d
+adjacency.J.hand_zoning                            965.98    cost units/d
+adjacency.J.global_optimum                         841.42    cost units/d
+adjacency.J.zoned_optimum                          843.15    cost units/d
+adjacency.zoning_price_fraction                 0.0020501
+adjacency.J.median_of_all                            1300    cost units/d
+flow.product.weight_per_module                     2.5179  cost units per
+crossing.Nx.greedy.construction_order                  71  severity-weigh
+crossing.Nx.greedy.hand_zoning                         54  severity-weigh
+crossing.Nx.greedy.global_optimum                      66  severity-weigh
+crossing.Nx.greedy.zoned_optimum                       68  severity-weigh
+pressure.loop.required_drop_at_step                    50              Pa
+pressure.open_door_orifice_flow_at_step            5.4772            m3/s
+boundary.radius.bare_uptake_room.controlled        1.4964               m
+boundary.radius.bare_uptake_room.supervised        3.6655               m
+boundary.wall_thickness.supervised_at_wall_fac     20.158              cm
+gate.overlaps_per_peak_hour.shared                 4.7895             1/h
+delivery.max_transit                               109.77             min
+space.gross_total                                   13860              m2
+space.site_area                                    4.2093              ha
+expansion.expected_pv.retrofit                      6.554  million curren
+expansion.expected_pv.provision                    5.7259  million curren
+expansion.expected_pv.modular                      5.2984  million curren
+expansion.breakeven_probability.provision_need    0.15045
+security.excess_pairs.graded_levels                    17  role-unit pair

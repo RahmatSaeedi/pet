@@ -1,0 +1,35 @@
+Chapter 49, small sums of the first lessons
+T C  p_s Pa  mg per litre
+---  ------  ------------
+0       612           4.9
+10     1228           9.4
+20     2339          17.3
+30     4247          30.4
+40     7384          51.1
+50    12351          82.8
+dew point of air at 30 C, 50 % ... 18.45 degC
+latent heat at 35 C .............. 2423.8 kJ/kg
+1 kg of sweat per hour ........... 673 W
+evaporate 1 %, rest cools by ..... 5.87 K
+air 30 C, 50 %: w ................ 13.31 g/kg
+  cpa T, w h0, w cpv T ........... 30.21, 33.31, 0.74 kJ/kg
+  h, wet-bulb .................... 64.27, 22.01
+cloth C  gain kJ/kg  loss kJ/kg
+-------  ----------  ----------
+30             0.00       33.83
+26             4.03       19.65
+22             8.06        8.24
+20            10.07        3.40
+18            12.08       -0.92
+four equal slices, midpoints
+T      h air   h sat   diff  c dT/diff
+-----  -----  ------  -----  ---------
+30.90  67.94  104.62  36.68     0.2053
+32.70  75.47  114.85  39.38     0.1913
+34.51  83.00  125.96  42.96     0.1754
+36.31  90.53  138.04  47.51     0.1586
+sum of four ...................... 0.7305
+one slice only ................... 0.7339
+Simpson 200 ...................... 0.7303
+m3 of air per kg dry air, design .. 0.882
+dry air needed, 32 to 37.2 C ..... 1906 kg/s

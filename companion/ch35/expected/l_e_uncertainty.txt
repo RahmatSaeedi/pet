@@ -1,0 +1,17 @@
+central A~ (2 h first void) ...... 695.7
+samples .......................... 20000
+median of samples ................ 684.1
+5th percentile ................... 420.0
+95th percentile .................. 1115.1
+the same as dose, all in the wall (mGy/MBq) .. 0.325  0.863
+5th and 95th over the median ..... 0.614  1.630
+95th / 5th ....................... 2.655
+
+elasticity of A~ to f ............ 1.000
+elasticity of A~ to k ............ 0.307
+log-std from the first void (approx.) .. 0.1256
+first-order log-std of A~ ........ 0.3018
+first-order 95th/5th = exp(2*1.645*s) .. 2.699
+share of variance from f ......... 0.756
+share of variance from k ......... 0.071
+share of variance from first void .. 0.173

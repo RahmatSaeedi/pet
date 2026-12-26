@@ -1,0 +1,17 @@
+% Chapter 13: ten cents from 10 MW, with feedback and without it (Ch 12).
+% Data: data/ch13-tencents.csv (l_figures.py), MW.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=300, ymin=8, ymax=32,
+      xlabel={زمان پس از درج ده سنت ($\mathrm{s}$)}, ylabel={توان ($\mathrm{MW}$)},
+      xtick={0,60,120,180,240,300}, ytick={10,15,20,25,30}]
+    \addplot[s1, restrict x to domain=0:300] table[x=t, y=p, col sep=comma] {data/ch13-tencents.csv};
+    \addplot[s2, restrict x to domain=0:80] table[x=t, y=nofb, col sep=comma] {data/ch13-tencents.csv};
+    \draw[sLimit] (axis cs:0,15.439) -- (axis cs:300,15.439);
+    \node[note, text=cInk, anchor=west] at (axis cs:80,26) {بدون پسخوراند (فصل ۱۲)};
+    \node[note, text=cInk, anchor=north] at (axis cs:190,14.6) {با پسخوراند دما};
+    \node[note, anchor=south west] at (axis cs:200,15.5) {$15.4\ \mathrm{MW}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

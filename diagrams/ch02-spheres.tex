@@ -1,0 +1,15 @@
+% Chapter 2: six NEMA spheres (10, 13, 17, 22, 28, 37 mm) of equal concentration,
+% true and blurred with the FWHM of F-18, Ga-68 and Rb-82 (3.22, 4.74, 8.30 mm).
+% Data: diagrams/data/ch02-img-sph-*.png (companion/ch02/imaging.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \k/\n/\l in {0/true/{غلظت واقعی}, 1/F/{$^{18}\mathrm{F}$}, 2/Ga/{$^{68}\mathrm{Ga}$}, 3/Rb/{$^{82}\mathrm{Rb}$}} {
+    \node[inner sep=0] at (0,{-1.9*\k}) {\includegraphics[width=9cm, trim=0 12 0 12, clip]{data/ch02-img-sph-\n.png}};
+    \node[text=cInk, anchor=west] at (4.8,{-1.9*\k}) {\l};
+  }
+  \foreach \k in {0.5,1.5,2.5} \draw[cGridline, line width=0.6pt] (-4.5,{-1.9*\k}) -- (6.2,{-1.9*\k});
+  \foreach \x/\d in {-3.85/10, -2.83/13, -1.65/17, -0.28/22, 1.33/28, 3.26/37} \node[text=cInkB, font=\footnotesize] at (\x,1.25) {$\d$};
+  \node[text=cInkB, font=\footnotesize, anchor=west] at (4.8,1.25) {قطر ($\mathrm{mm}$)};
+\end{tikzpicture}}
+\end{document}

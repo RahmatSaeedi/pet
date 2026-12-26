@@ -1,0 +1,36 @@
+Decay heat after a trip: what has to be removed, and what a small flow carries
+history .......................... one cycle of Chapter 22
+nominal mass flow ................ 275.8 kg/s
+pony flow fraction (assumed) ..... 0.05
+
+t       P/P0     P kW   rise full flow   rise 5 % flow  dT/dt   WW/sum-1
+1 s     0.0564     564      0.489 K      9.777 K  2.445    +0.049
+10 s    0.0437     437      0.379 K      7.588 K  1.897    -0.173
+1 min   0.0319     319      0.277 K      5.532 K  1.383    -0.236
+10 min  0.0196     196      0.170 K      3.400 K  0.850    -0.273
+1 h     0.0114     114      0.099 K      1.980 K  0.495    -0.209
+1 d     0.0034      34      0.030 K      0.590 K  0.148    -0.012
+1 wk    0.0014      14      0.013 K      0.251 K  0.063    -0.051
+
+total power (decay heat + delayed-neutron fission, Chapter 22's scram table):
+t s   total P/P0  rise full flow  rise 5 % flow  big pump W/W0  rise with it
+  4      0.0910        0.790 K       15.791 K         0.7870         1.00 K
+ 10      0.0679        0.589 K       11.780 K         0.5964         0.99 K
+ 20      0.0536        0.465 K        9.304 K         0.4249         1.09 K
+ 60      0.0361        0.313 K        6.265 K         0.1976         1.59 K
+total power falls below 5 % after .. 24.5 s
+
+pool equilibrium rise P/G at 1 min .. 0.2551 K
+pool equilibrium rise P/G at 1 h .. 0.09132 K
+
+time for the decay power to fall below chosen fractions of nominal power:
+     5.00 %   after          3.8 s =     0.001 h
+     2.00 %   after        549.5 s =     0.153 h
+     1.00 %   after       5180.9 s =     1.439 h
+     0.50 %   after      33428.6 s =     9.286 h
+     0.10 %   after    1133851.0 s =   314.959 h
+
+energy the decay heat adds, in units of the pool's M cp K:
+   0 to 1 h       0.58 GJ  =  0.695 K of pool
+   0 to 1 d       4.72 GJ  =  5.690 K of pool
+   0 to 1 wk     15.27 GJ  = 18.394 K of pool

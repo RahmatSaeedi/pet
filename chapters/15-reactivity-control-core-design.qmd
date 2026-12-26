@@ -1,0 +1,50 @@
+# کنترل واکنش‌پذیری و اصول طراحی قلب رآکتور پژوهشی {#sec-ch15}
+
+<!--
+  Chapter 15 (v5, readability rewrite). Plan and status: outline/plans/ch15-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch15/.
+-->
+
+{{< include /chapters/15/_15-a-goals.qmd >}}
+
+## نظریه {#sec-ch15-theory}
+
+{{< include /chapters/15/_15-b-budget.qmd >}}
+
+{{< include /chapters/15/_15-c-control.qmd >}}
+
+{{< include /chapters/15/_15-d-worth.qmd >}}
+
+{{< include /chapters/15/_15-e-shutdown.qmd >}}
+
+{{< include /chapters/15/_15-f-peaking.qmd >}}
+
+{{< include /chapters/15/_15-g-loading.qmd >}}
+
+{{< include /chapters/15/_15-h-cores.qmd >}}
+
+{{< include /chapters/15/_15-i-design.qmd >}}
+
+{{< include /chapters/15/_15-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch15-examples}
+
+{{< include /chapters/15/_15-m-examples.qmd >}}
+
+{{< include /chapters/15/_15-n-examples.qmd >}}
+
+{{< include /chapters/15/_15-u-homayoun.qmd >}}
+
+{{< include /chapters/15/_15-w-pitfalls.qmd >}}
+
+{{< include /chapters/15/_15-w2-summary.qmd >}}
+
+{{< include /chapters/15/_15-x-exercises.qmd >}}
+
+{{< include /chapters/15/_15-v1-data.qmd >}}
+
+{{< include /chapters/15/_15-v-tools.qmd >}}
+
+{{< include /chapters/15/_15-y-references.qmd >}}
+
+{{< include /chapters/15/_15-z-scope.qmd >}}

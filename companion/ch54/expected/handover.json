@@ -1,0 +1,122 @@
+{
+ "room.fire_load_density_MJ_m2": {
+  "value": 153.23333333333332,
+  "unit": "MJ/m2",
+  "note": "9194 MJ of wood, paper, polyethylene and ethanol (masses and heats tag c) over 60 m2",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "room.vent_limited_q_kW": {
+  "value": 4354.354638232765,
+  "unit": "kW",
+  "note": "k = 0.5299 from Cd, gas and air temperature (c) and g (a); open door 0.9 m wide; 3.0 MJ per kg air; fully involved room, not the first minutes",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "fire.t_to_1MW_fast_s": {
+  "value": 145.86499149789455,
+  "unit": "s",
+  "note": "time to 1 MW from Q = alpha t^2 with alpha 0.047 kW/s2 (tag b, rounded)",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "detect.smoke_time_s": {
+  "value": 24.558432484676928,
+  "unit": "s",
+  "note": "alpha 0.047 (b), detector at r = 3.0 m, H = 3.2 m, 10 kW threshold (c), jet speed (b)",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "detect.heat_time_s": {
+  "value": 140.0999999999976,
+  "unit": "s",
+  "note": "RTI 50.0 and 48 K rise (c); alpha 0.047 (b); fire 921.9 kW then; jet formula without a smoke layer: late side",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "detect.heat_fire_kW": {
+  "value": 921.8581174999683,
+  "unit": "kW",
+  "note": "fire power when the first heat element of the sample room opens",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "smoke.layer_2m_time_s": {
+  "value": 72.00000000000018,
+  "unit": "s",
+  "note": "smoke layer of the fast fire at 2.0 m in the closed room 60 m2 by 3.2 m; two-layer model, share 0.3 of the heat in the gas (c)",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "confinement.q_flip_kW": {
+  "value": 201.15116732232028,
+  "unit": "kW",
+  "note": "fire power whose expansion flow equals the exhaust flow 0.1702 m3/s of Chapter 51 when the share 0.3 of the heat stays in the gas (c); ideal limit with share 1: 60.3 kW",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "confinement.t_flip_s": {
+  "value": 65.42027262773875,
+  "unit": "s",
+  "note": "time for the fast fire (alpha 0.047) to reach that power",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "strategy.isolate_release_m3": {
+  "value": 36.699953288303234,
+  "unit": "m3",
+  "note": "VOLUME of hot gas, not soot and not activity; gaps of the closed room in 600 s, fire of 100 kW, constant share 0.3 of the heat in the gas (c); soot share 0.128 of what was made",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "strategy.bypass_release_m3": {
+  "value": 356.7683695673906,
+  "unit": "m3",
+  "note": "VOLUME of hot gas, not soot and not activity; past the filter, extract 0.6 m3/s in 600 s, same fire and share (c); soot share 0.730 of what was made",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "strategy.filter_extract_aset_s": {
+  "value": 149.5,
+  "unit": "s",
+  "note": "smoke layer at 2.0 m with 0.6 m3/s drawn through the filter, same fire (c)",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "egress.rset_s": {
+  "value": 136.39603932228377,
+  "unit": "s",
+  "note": "smoke detection + 30 s + 60 s + walk + door (c)",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "water.demand_L_min": {
+  "value": 1202.0,
+  "unit": "L/min",
+  "note": "13 heads at 6 L/min/m2 on 3 m squares plus 500 L/min hose (c); NOT a standard's demand",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ },
+ "water.retention_design_own_demand_m3": {
+  "value": 272.8601139220983,
+  "unit": "m3",
+  "note": "Chapter 47's sum with THIS chapter's demand (1202 L/min) held for 120 min; Chapter 47's own key firewater.retention_design_m3 uses 3000 L/min and is a different quantity; margin included",
+  "tag": "m",
+  "source": "Chapter 54 programs on the register group fire (tags b and c) and Chapter 51 and 47 values read by name",
+  "retrieved": "2026-12-24"
+ }
+}

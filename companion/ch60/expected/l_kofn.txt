@@ -1,0 +1,12 @@
+strategy                A   both up    one up   none up  lost/day   lost/a
+---------------  --------  --------  --------  --------  --------  -------
+run to failure    0.96817   0.93735   0.06163  0.001013    0.4086    102.1
+time-based PM     0.97439   0.94943   0.04991  0.000656    0.3279     82.0
+contract          0.98234   0.96500   0.03469  0.000312    0.2253     56.3
+
+overtime absorbs (patients/day) .. 2.667
+slots per scanner-day ............ 9
+expected scanner-days down per year (PM) .. 18.70
+single-scanner clinic, lost per year .. 57.6 patients
+two scanners, lost per year ...... 82.0 patients
+expected both down, days per year .. 0.239

@@ -1,0 +1,18 @@
+Acceleration along the line: M dv/dt = F0 - k v^2
+capsule mass ..................... 25.0 g
+air column mass rho A L .......... 41.40 g
+effective mass M ................. 66.40 g
+driving force F0 ................. 16.6806 N
+quadratic coefficient k .......... 0.017229 kg/m
+v_ss from F0 and k ............... 31.115 m/s
+time constant tau ................ 0.1239 s
+k L / M .......................... 15.568
+transit time, closed form ........ 2.0142 s
+steady travel L/v_ss ............. 1.9283 s
+penalty t - L/v_ss ............... 0.0859 s
+tau ln 2 ......................... 0.0859 s
+transit time, RK4 dt 1e-4 s ...... 2.0142 s
+capsule share of kinetic energy .. 37.6 %
+capsule arrival energy 0.5 m v^2 .. 12.1019 J
+distance in the first tau ........ 1.672 m
+distance to 99 % of v_ss (tanh 2.65) .. 7.548 m

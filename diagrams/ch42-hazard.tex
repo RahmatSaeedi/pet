@@ -1,0 +1,16 @@
+% Chapter 42: lesson d-curve: hazard curve of the two sources, and with the published model. Data: ch42-hazard.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=76mm, xmode=log, ymode=log, xmin=0.02, xmax=2, ymin=1e-6, ymax=0.5, xtick={0.02,0.05,0.1,0.2,0.5,1,2}, log ticks with fixed point, ytick={1e-6,1e-5,1e-4,1e-3,1e-2,1e-1}, yticklabels={$10^{-6}$,$10^{-5}$,$10^{-4}$,$10^{-3}$,$10^{-2}$,$10^{-1}$}, xlabel={شتاب بیشینه زمین ($g$)}, ylabel={بسامد فراگذشت (در سال)}]
+    \addplot[s1, restrict y to domain=-13.8:0] table[x=z, y=total, col sep=comma] {data/ch42-hazard.csv};
+    \addplot[s2, restrict y to domain=-13.8:0] table[x=z, y=pub, col sep=comma] {data/ch42-hazard.csv};
+    \draw[sLimit] (axis cs:0.02,2.105e-3) -- (axis cs:0.2422,2.105e-3) -- (axis cs:0.2422,1e-6);
+    \draw[sLimit] (axis cs:0.02,4.04e-4) -- (axis cs:0.4209,4.04e-4) -- (axis cs:0.4209,1e-6);
+    \draw[sLimit] (axis cs:0.02,1e-4) -- (axis cs:0.6267,1e-4) -- (axis cs:0.6267,1e-6);
+    \fill[c5] (axis cs:0.2422,2.105e-3) circle (1.8pt); \fill[c5] (axis cs:0.4209,4.04e-4) circle (1.8pt); \fill[c5] (axis cs:0.6267,1e-4) circle (1.8pt);
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.021,2.2e-3) {$475$ سال}; \node[note, text=cInk, anchor=south west] at (axis cs:0.021,4.2e-4) {$2475$ سال}; \node[note, text=cInk, anchor=south west] at (axis cs:0.021,1.05e-4) {$10\,000$ سال};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.34,1.5e-2) {خط پر: مدل آموزشی\\خط‌چین: مدل منتشرشده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

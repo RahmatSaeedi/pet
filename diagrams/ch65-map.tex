@@ -1,0 +1,40 @@
+% Chapter 65: map; supplementary lessons in dashed boxes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lesson/.style={blk, minimum width=24mm, text width=22mm, minimum height=9mm, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=24mm, text width=22mm, font=\footnotesize] (A) at (11.6,0) {ادعا\\و شاهد};
+  \node[lesson, draw=c1] (A0) at (11.6,-1.6) {شش ادعا};
+  \draw[flow, draw=cInkB] (A) -- (A0);
+  \node[lesson, draw=c1] (A1) at (11.6,-2.8) {واسط دو سیستم};
+  \draw[cInkB, line width=0.5pt] (A0) -- (A1);
+  \node[lesson, draw=c1] (A2) at (11.6,-4.0) {کدام سیستم\\اول؟};
+  \draw[cInkB, line width=0.5pt] (A1) -- (A2);
+  \node[lesson, draw=c1] (A3) at (11.6,-5.2) {آزمون جدا یا\\تلاش کامل؟};
+  \draw[cInkB, line width=0.5pt] (A2) -- (A3);
+  \node[blkB, minimum width=24mm, text width=22mm, font=\footnotesize] (B) at (8.7,0) {آزمون‌ها\\در زمان};
+  \node[lesson, draw=c2] (B0) at (8.7,-1.6) {شاهد کهنه};
+  \draw[flow, draw=cInkB] (B) -- (B0);
+  \node[lesson, draw=c2] (B1) at (8.7,-2.8) {دو گروه، هفت آزمون};
+  \draw[cInkB, line width=0.5pt] (B0) -- (B1);
+  \node[lesson, draw=c2] (B2) at (8.7,-4.0) {تکرار آزمون};
+  \draw[cInkB, line width=0.5pt] (B1) -- (B2);
+  \node[blkC, minimum width=24mm, text width=22mm, font=\footnotesize] (C) at (5.8,0) {آنچه\\باز مانده};
+  \node[lesson, draw=c3] (C0) at (5.8,-1.6) {بندهای باز};
+  \draw[flow, draw=cInkB] (C) -- (C0);
+  \node[blkD, minimum width=24mm, text width=22mm, font=\footnotesize] (D) at (2.9,0) {نمره\\و داوران};
+  \node[lesson, draw=c4] (D0) at (2.9,-1.6) {میانگین و دروازه};
+  \draw[flow, draw=cInkB] (D) -- (D0);
+  \node[lesson, draw=c4] (D1) at (2.9,-2.8) {پنج داور};
+  \draw[cInkB, line width=0.5pt] (D0) -- (D1);
+  \node[blkWarn, minimum width=24mm, text width=22mm, font=\footnotesize] (E) at (0.0,0) {تصمیم\\و آغاز};
+  \node[lesson, draw=c5] (E0) at (0.0,-1.6) {آغاز یا یک\\دور وارسی؟};
+  \draw[flow, draw=cInkB] (E) -- (E0);
+  \node[extra, draw=c5] (E1) at (0.0,-2.8) {علت مشترک\\شاهدها};
+  \draw[cInkB, line width=0.5pt] (E0) -- (E1);
+  \node[extra, draw=c5] (E2) at (0.0,-4.0) {سه دسته خوب};
+  \draw[cInkB, line width=0.5pt] (E1) -- (E2);
+  \foreach \u/\v in {A/B,B/C,C/D,D/E} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (1.45,-5.2) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

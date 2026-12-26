@@ -1,0 +1,23 @@
+% Chapter 4: one released Ga-68 batch (718.7 MBq) and what each patient costs of
+% it, counted at the release time. Numbers: companion/ch04/figures.py (L18).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=0.125mm, y=1mm, font=\small]
+  \tikzset{lab/.style={text=cInk, align=center}, sn/.style={font=\footnotesize, text=cInkB, align=center}}
+  % batch
+  \draw[c1, line width=0.9pt, fill=c1!14] (0,22) rectangle (718.7,33);
+  \node[lab] at (359,27.5) {فعالیت آزادشده: $719$ مگابکرل};
+  % costs
+  \draw[c3, line width=0.9pt, fill=c3!20] (0,5) rectangle (166.2,16);
+  \draw[c3, line width=0.9pt, fill=c3!20] (166.2,5) rectangle (429.6,16);
+  \draw[c5, line width=0.9pt, fill=c5!12, dash pattern=on 4pt off 2pt] (429.6,5) rectangle (847.2,16);
+  \node[lab] at (83,10.5) {$166$};
+  \node[lab] at (298,10.5) {$263$};
+  \node[lab] at (638,10.5) {$418$};
+  \node[sn] at (83,1.2) {نفر اول\\ ۸:۰۰};
+  \node[sn] at (298,1.2) {نفر دوم\\ ۸:۴۵};
+  \node[sn] at (638,1.2) {نفر سوم\\ ۹:۳۰};
+  \draw[sLimit] (718.7,3) -- (718.7,36);
+  \node[sn, anchor=west] at (727,30) {این‌جا\\ تمام می‌شود};
+\end{tikzpicture}}
+\end{document}

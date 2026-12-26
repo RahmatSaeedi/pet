@@ -1,0 +1,23 @@
+Decision record: irradiation length, Lu-177 direct route, trap
+Options: four lengths; criteria: A at delivery, A per reactor
+day (T + 1 d), Lu-176 consumed, 177m/177 ratio at delivery
+
+option           T d  A_del TBq  TBq/(T+1)  used %  177m/177
+-------------  -----  ---------  ---------  ------  --------
+rate optimum    2.99      2.288      0.573    14.2  2.05e-04
+planned 7 d     7.00      3.839      0.480    30.2  2.56e-04
+purity limit    9.84      4.281      0.395    39.6  3.00e-04
+A_EOB maximum  12.48      4.390      0.326    47.3  3.47e-04
+purity limit = longest T with ratio <= 3.0e-04 (teaching)
+
+Does the choice change with the least known input, sigma(Lu-177)?
+x 1000 b  T* d  3 d over 7 d, %
+--------  ----  ---------------
+0.5       3.06              +18
+1.0       2.99              +19
+2.0       2.87              +22
+T* moves by a tenth of a day and 3 d stays ahead: a measurement
+changes the numbers of the record, not the choice.
+
+Reopen the record if: tau changes, the trap flux changes by more than
+10 %, or a target mass change makes self-shielding matter (Ch 26).

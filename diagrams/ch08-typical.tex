@@ -1,0 +1,20 @@
+% Chapter 8: where neutrons are after 18 collisions on hydrogen (start 2 MeV).
+% Data: diagrams/data/ch08-typical.csv (companion/ch08/story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=60mm, xmode=log, xmin=1e-6, xmax=1e5, ymin=0, ymax=0.26,
+      xtick={1e-5,1e-4,1e-3,1e-2,1e-1,1,10,100,1000,10000},
+      xticklabels={$10^{-5}$,,$10^{-3}$,,$0.1$,$1$,$10$,$10^{2}$,$10^{3}$,$10^{4}$},
+      ytick={0,0.05,...,0.25}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={انرژی پس از ۱۸ برخورد ($\mathrm{eV}$)}, ylabel={سهم نوترون‌ها در هر دهه}]
+    \addplot[draw=none, fill=c2!22] table[x=E, y=p, col sep=comma, restrict expr to domain={\thisrow{E}}{7.63:1e9}] {data/ch08-typical.csv} \closedcycle;
+    \addplot[s1] table[x=E, y=p, col sep=comma] {data/ch08-typical.csv};
+    \addplot[sLimit] coordinates {(0.0425,0) (0.0425,0.24)};
+    \addplot[s2] coordinates {(7.63,0) (7.63,0.24)};
+    \node[note, anchor=east] at (axis cs:0.033,0.235) {میانه انرژی\\ $0.042\ \mathrm{eV}$};
+    \node[note, anchor=west] at (axis cs:9.5,0.215) {میانگین انرژی\\ $7.6\ \mathrm{eV}$};
+    \node[note, anchor=west] at (axis cs:150,0.075) {فقط ۸ درصد نوترون‌ها\\ بالای میانگین‌اند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

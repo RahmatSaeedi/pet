@@ -1,0 +1,20 @@
+WE 69-5: build large, build small, or stage it (A-1373)
+annuity factor a(0.08, 20) ....... 9.8181
+large, base scenario: annual margin .. 2.600 Mcu/a
+large, base scenario: PV ......... 11.527 Mcu
+small, base scenario: annual margin .. 1.800 Mcu/a
+small, base scenario: PV ......... 9.673 Mcu
+
+scenario     p    large  small  staged
+--------  ----  -------  -----  ------
+low       0.30  -12.036  1.818   1.818
+base      0.50   11.527  9.673   9.673
+high      0.20   42.945  9.673  31.492
+
+expected value, large ............ 10.7417 Mcu
+expected value, small ............ 7.3163 Mcu
+expected value, staged ........... 11.6803 Mcu
+expected value with perfect information .. 14.8981 Mcu
+value of perfect information ..... 3.2178 Mcu
+value of flexibility ............. 0.9385 Mcu
+check: base-scenario PV of large equals the tree's .. 2.13e-14 Mcu

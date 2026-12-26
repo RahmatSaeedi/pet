@@ -1,0 +1,11 @@
+% The three sheets on the table: same position, same power, three numbers.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{sh/.style={draw=#1, fill=white, line width=0.9pt, minimum width=43mm, minimum height=40mm, align=center, inner sep=2mm}}
+  \node[sh=c2] (a) at (10,0) {\textbf{برگه نگار}\\[1.5mm] \footnotesize یک ورقه طلای برهنه\\ \footnotesize $r/\sigma_0$\\[3mm] {\Large $1.21\times10^{14}$}};
+  \node[sh=c1] (b) at (5,0) {\textbf{برگه بهرام}\\[1.5mm] \footnotesize دو ورقه طلا،\\ \footnotesize یکی در پوشش کادمیم\\[3mm] {\Large $3.11\times10^{13}$}};
+  \node[sh=c3] (c) at (0,0) {\textbf{برگه محاسبه}\\[1.5mm] \footnotesize شار گروه حرارتی،\\ \footnotesize محاسبه \mbox{ANL}\\[3mm] {\Large $4.47\times10^{13}$}};
+  \node[note] at (5,-2.7) {هر سه: جایگاه درون قلب، ده مگاوات، یکای $\mathrm{cm^{-2}\,s^{-1}}$، عنوان ستون «شار حرارتی»};
+\end{tikzpicture}}
+\end{document}

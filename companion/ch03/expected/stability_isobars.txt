@@ -1,0 +1,36 @@
+Isobar chain A = 64 (mass excess relative to the minimum)
+nuclide   Z  AME MeV  SEMF MeV  single-beta side
+-------  --  -------  --------  ----------------
+Mn-64    25   24.110    24.710             beta-
+Fe-64    26   12.129    11.235             beta-
+Co-64    27    7.307     7.005             beta-
+Ni-64    28    0.000     0.000            stable
+Cu-64    29    1.675     2.240              both
+Zn-64    30    1.095     1.705            stable
+Ga-64    31    8.266    10.416          EC/beta+
+Ge-64    32   12.784    16.351          EC/beta+
+
+Isobar chain A = 89 (mass excess relative to the minimum)
+nuclide   Z  AME MeV  SEMF MeV  single-beta side
+-------  --  -------  --------  ----------------
+Br-89    35   19.437    18.063             beta-
+Kr-89    36   11.175     9.962             beta-
+Rb-89    37    5.999     4.252             beta-
+Sr-89    38    1.502     0.931             beta-
+Y-89     39    0.000     0.000            stable
+Zr-89    40    2.833     1.459          EC/beta+
+Nb-89    41    7.085     5.308          EC/beta+
+Mo-89    42   12.696    11.547          EC/beta+
+Tc-89    43   20.316    20.176          EC/beta+
+
+Most stable Z of a chain: SEMF Z_min formula vs AME2020 minimum
+A    Zmin SEMF  Z AME  lowest mass  Zmin/A
+---  ---------  -----  -----------  ------
+11        5.30      5         B-11   0.481
+18        8.54      8         O-18   0.474
+64       28.44     28        Ni-64   0.444
+68       30.08     30        Zn-68   0.442
+89       38.49     39         Y-89   0.433
+99       42.40     44        Ru-99   0.428
+131      54.50     54       Xe-131   0.416
+177      70.99     72       Hf-177   0.401

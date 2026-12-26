@@ -1,0 +1,17 @@
+% Chapter 7, lesson c-continuity: the neutron account of one box (slab of
+% thickness dx): born, absorbed, in through the left face, out through the
+% right face. Schematic, no data.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=1pt, draw=cInkB, fill=c1!7] (0,0) rectangle (4,3);
+  \fill[c3] (1.1,2.2) circle (2.6pt); \node[note, anchor=west] at (1.3,2.2) {تولید: $S$};
+  \fill[c5] (1.1,0.8) circle (2.6pt); \node[note, anchor=west] at (1.3,0.8) {جذب: $\Sigma_a\phi$};
+  \draw[flow, draw=c1, line width=1.4pt] (-2.2,1.5) -- (-0.1,1.5);
+  \node[note, anchor=south] at (-1.2,1.6) {ورود: $J(x)$};
+  \draw[flow, draw=c2, line width=2pt] (4.1,1.5) -- (6.6,1.5);
+  \node[note, anchor=south] at (5.5,1.6) {خروج: $J(x+dx)$};
+  \draw[dimline] (0,-0.35) -- (4,-0.35); \node[note, anchor=north] at (2,-0.4) {$dx$};
+  \node[note, text width=100mm] at (2,-1.35) {پراکندگی در این ترازنامه نیست: نوترون پراکنده‌شده هنوز در حجم کنترل است.};
+\end{tikzpicture}}
+\end{document}

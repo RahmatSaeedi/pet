@@ -1,0 +1,28 @@
+Hot channel in the benchmark insertions against ANL (Table 29)
+ramp    clad C    ANL  centre C    ANL  outlet C   ANL
+------  ------  -----  --------  -----  --------  ----
+1.35 $   110.6  108.0     116.3  114.8      56.0  58.2
+1.5 $    157.8  156.7     181.8  183.4      77.6  82.0
+
+1.50 $ in 0.5 s: one thing changed at a time
+case                     peak MW  clad C  ANL  flux MW/m2  flux/Mir  flux/S-K
+-----------------------  -------  ------  ---  ----------  --------  --------
+shutdown, boiling          148.5   157.8  157        5.13      1.25      2.73
+shutdown, no boiling       148.5   187.0  157        2.70      0.66      1.44
+no shutdown, boiling         306   173.0  263       15.96      3.90      8.49
+no shutdown, no boiling      306   372.5  263        7.06      1.73      3.76
+steady critical heat flux of Ch 21 (Mirshak) .. 4.09 MW/m2
+steady critical heat flux of Ch 21 (Sudo-Kaminaga) .. 1.88 MW/m2
+time above the Mirshak value ..... 15 ms
+time above the Sudo-Kaminaga value .. 35 ms
+clad when the flux first passes Sudo-Kaminaga .. 144.5 C
+power when the rods start to move .. 85.6 MW
+mean plate maximum at ............ 0.635 s
+  its rise ....................... 64.0 K
+  energy released until then ..... 5.34 MJ
+  rise if none had left the plates .. 84.8 K
+hot-point power factor ........... 2.51
+hot clad at 10 MW steady (this channel) .. 76.2 C
+flux implied by ANL centre minus clad .. 5.73 MW/m2
+(CHF = steady correlation at nominal flow; the flux stands above
+ it for milliseconds only; the model has no critical heat flux)

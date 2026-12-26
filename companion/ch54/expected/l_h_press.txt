@@ -1,0 +1,29 @@
+expansion flow against Chapter 51's fan
+100 kW: share 0.3 and ideal limit .. 0.0846  0.2820 m3/s
+200 kW: share 0.3 and ideal limit .. 0.1692  0.5640 m3/s
+500 kW: share 0.3 and ideal limit .. 0.4230  1.4099 m3/s
+1000 kW: share 0.3 and ideal limit .. 0.8459  2.8198 m3/s
+energy needed per m3 of gas ...... 354.6 kJ/m3
+room pressure, Chapter 51 ........ -5.425 Pa
+corridor pressure ................ 2.897 Pa
+fan plus flow to the cell ........ 0.1702 m3/s
+fire whose expansion equals that flow .. 201.2 kW
+   ideal limit, share 1 .......... 60.3 kW
+fast fire reaches it at .......... 65.4 s
+100 kW in the tight room: pressure on its gaps .. 1.9 Pa
+1000 kW in the tight room: pressure on its gaps .. 186.4 Pa
+100 kW, two neighbours: room pressure against outside .. 4.19 Pa
+   to the corridor, to the outside .. 0.0529, 0.0317 m3/s
+no flow in the door gap: out through the outer wall .. 0.0264 m3/s
+   fire for that ................. 232 kW
+fan equals expansion with share 0.4 .. 151 kW
+heat to double 1 m3 of cold air .. 352 kJ
+
+NIST SP 1013-1, closed test room (21.66 x 7.04 x 3.82 m): peak pressure
+test    kW     Pa  leak cm2  share, Cd=1  share, Cd=0.6
+----  ----  -----  --------  -----------  -------------
+1      350   59.7       616         0.62           0.37
+2     1000  293.1       892         0.70           0.42
+7      350   48.3       704         0.64           0.38
+8     1000  193.7       976         0.62           0.37
+13    2000  243.2      1066         0.38           0.23

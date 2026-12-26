@@ -1,0 +1,10 @@
+Transverse leakage of the 1-D models (height of the HRR)
+extrapolated height H_ext ........ 76.0 cm
+B_z^2 = (pi/H_ext)^2 ............. 1.7087e-03 cm^-2
+
+material    D1 Bz^2    D2 Bz^2        S_R1         Sa2  ratio 1  ratio 2
+--------  ---------  ---------  ----------  ----------  -------  -------
+LEU bu0   2.474e-03  5.244e-04  3.0675e-02  1.2410e-01   0.0807   0.0042
+water     1.968e-03  2.824e-04  5.2146e-02  1.7799e-02   0.0377   0.0159
+ratio g: D_g B_z^2 divided by the removal (g = 1) or the
+absorption (g = 2) of the same group

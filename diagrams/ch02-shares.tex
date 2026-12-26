@@ -1,0 +1,26 @@
+% Chapter 2: what 100 recorded coincidences consist of, and what they are worth,
+% at four concentrations (teaching scanner HS-1, k_R = 1). Left to right, like
+% every other activity axis of the chapter.
+% Numbers: companion/ch02/expected/figures.txt (T, S, R, NECR over P).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \def\u{0.045}
+  \foreach \x/\t/\s/\r/\n/\a in {0/60.7/37.2/2.1/37/2.3, 3/56.7/34.8/8.5/32/10, 6/47.1/28.9/24.0/22/34, 9/39.8/24.4/35.8/16/60} {
+    \fill[c1!45] (\x,0) rectangle ++(1.25,{\t*\u});
+    \fill[c2!45] (\x,{\t*\u}) rectangle ++(1.25,{\s*\u});
+    \fill[c5!55] (\x,{(\t+\s)*\u}) rectangle ++(1.25,{\r*\u});
+    \draw[white, line width=1pt] (\x,{\t*\u}) -- ++(1.25,0) (\x,{(\t+\s)*\u}) -- ++(1.25,0);
+    \fill[cInk] ({\x+1.4},0) rectangle ++(0.28,{\n*\u});
+    \node[text=cInk, anchor=south] at ({\x+1.54},{\n*\u}) {$\n$};
+    \node[text=cInk, anchor=north] at ({\x+0.8},-0.08) {$\a$};
+  }
+  \node[text=cInk] at (0.62,1.35) {درست}; \node[text=cInk] at (0.62,3.55) {پراکنده};
+  \node[text=cInk] at (9.62,3.7) {تصادفی};
+  \node[text=cInk, anchor=west, align=right] at (11.0,0.5) {شمارش هم‌ارز\\نویز};
+  \draw[cRule, line width=0.6pt] (-0.2,0) -- (11.0,0);
+  \node[text=cInkB, font=\footnotesize, anchor=south] at (0.62,4.6) {بیمار ما};
+  \node[text=cInkB, font=\footnotesize, anchor=south] at (6.62,4.6) {قله};
+  \node[text=cInk] at (5.4,-0.85) {غلظت فعالیت ($\mathrm{kBq/mL}$)};
+\end{tikzpicture}}
+\end{document}

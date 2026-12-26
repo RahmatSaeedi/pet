@@ -1,0 +1,30 @@
+% Chapter 2: one Compton scattering of a 511 keV photon. Left: geometry, turn of
+% 30 deg. Right: energy left against the angle.
+% Data: diagrams/data/ch02-compton.csv (companion/ch02/photons.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{scope}[shift={(-3.6,2.0)}]
+    \draw[cRule, line width=0.6pt, dashed] (0,0) -- (2.6,0);
+    \draw[s1, ->] (-2.7,0) -- (-0.12,0);
+    \draw[s1, ->, line width=1pt] (0.1,0.06) -- (30:2.6);
+    \draw[s2, ->] (0.05,-0.1) -- (-48:1.7);
+    \fill[c2] (0,0) circle (0.11);
+    \draw[cInkB, line width=0.5pt] (1.25,0) arc (0:30:1.25);
+    \node[text=cInk, font=\small] at (15:1.55) {$\theta$};
+    \node[text=cInk, font=\small, anchor=south] at (-1.6,0.08) {$E_\gamma=511$};
+    \node[text=cInk, font=\small, anchor=south east] at (30:2.2) {$E'_\gamma$};
+    \node[text=cInk, font=\small, anchor=north east, align=right] at (0.2,-0.2) {الکترون ساکن};
+    \node[text=cInk, font=\small, anchor=north] at (-48:1.8) {الکترون پس‌زده};
+  \end{scope}
+  \begin{axis}[bookplot, width=82mm, height=62mm, at={(0.9cm,0)}, xmin=0, xmax=180, ymin=0, ymax=560,
+      xlabel={زاویه پراکندگی $\theta$ (درجه)}, ylabel={انرژی فوتون پراکنده ($\mathrm{keV}$)},
+      xtick={0,30,60,90,120,150,180}, ytick={0,100,200,300,400,500}]
+    \addplot[s1] table[x=theta, y=E, col sep=comma] {data/ch02-compton.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c2] coordinates {(30,450.6) (90,255.5) (180,170.3)};
+    \node[text=cInk, font=\small, anchor=south west] at (axis cs:31,448) {$30^\circ:\ 451$};
+    \node[text=cInk, font=\small, anchor=south west] at (axis cs:91,253) {نصف در $90^\circ$};
+    \node[text=cInk, font=\small, anchor=north east] at (axis cs:180,158) {یک‌سوم در $180^\circ$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

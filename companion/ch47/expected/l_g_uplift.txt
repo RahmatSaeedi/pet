@@ -1,0 +1,31 @@
+buried tank, empty: outer plan 10.70 x 6.70 m, base at 5.30 m, cover 0.50 m
+concrete volume (slabs + walls) .. 104.112 m3
+concrete weight .................. 2498.7 kN
+soil cover weight (moist, 17.312 kN/m3) .. 620.5 kN
+resisting weight W (table below the cover) .. 3119.2 kN
+with the table at grade the cover is saturated: W .. 3191.6 kN
+grade (assumed) .................. 7.50 m
+flood level read from Chapter 42 .. 6.4306 m
+depth of the flood table below grade .. 1.0694 m
+
+  water table depth   head at base   uplift kN    W/U
+  design 2.0 m             3.300       2320.8    1.344
+  100-year flood table     4.231       2975.3    1.048
+  table at grade           5.300       3727.4    0.856
+  table 4.0 m              1.300        914.3    3.412
+
+extra weight to reach FS = 1.0 with the table at grade .. 535.8 kN
+extra weight for FS = 1.10 at the flood table .. 153.6 kN
+same as water depth in the tank .. 0.2609 m
+water depth in the tank that gives FS = 1 at grade table .. 0.9102 m
+uplift per m2 of base at the flood table .. 41.502 kPa
+weight per m2 of plan ............ 43.510 kPa
+
+flood level against the uncertainty Chapter 42 prints (grade 7.50 m)
+se 0.392 m, generator truth 7.058 m: read from the key's note
+  level m   in se      table depth   W/U
+   6.4306    0.00      1.0694   1.0484   (read ML)
+   6.6266    0.50      0.8734   1.0020   (read + 0.5 se)
+   6.8226    1.00      0.6774   0.9595   (read + 1 se)
+   6.6353    0.52      0.8647   1.0000   (FS = 1)
+   7.0580    1.60      0.4420   0.9154   (generator truth)

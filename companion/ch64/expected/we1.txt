@@ -1,0 +1,8 @@
+WE 64-1: planned, built, rejected welds; hours (cumulative)
+  plan 240 h, earned 216 h, booked 230 h: SPI 0.900, CPI 0.939; counting
+  rejected ones 0.900, 0.939
+  plan 360 h, earned 288 h, booked 345 h: SPI 0.800, CPI 0.835; counting
+  rejected ones 0.867, 0.904
+  plan 480 h, earned 366 h, booked 470 h: SPI 0.762, CPI 0.779; counting
+  rejected ones 0.875, 0.894
+repairs of the rejected, hours each, all .. 10.59, 6.5, 69

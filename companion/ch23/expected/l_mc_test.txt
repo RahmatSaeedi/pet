@@ -1,0 +1,15 @@
+Water at the centre, uniform smeared core, midplane
+no hole
+  Monte Carlo .................... 3.264 +- 0.036 W/g
+  straight-line kernel, three groups .. 3.879 W/g
+  kernel / Monte Carlo ........... 1.188
+with the hole
+  Monte Carlo .................... 2.553 +- 0.028 W/g
+  straight-line kernel, three groups .. 2.769 W/g
+  kernel / Monte Carlo ........... 1.085
+hole / no hole: Monte Carlo, kernel .. 0.782, 0.714
+endless medium, water, midplane
+  three groups ................... 5.061 W/g
+  calculated spectrum, smeared ... 4.121 W/g
+  plates drawn one by one ........ 3.958 W/g
+finite / endless, no hole: Monte Carlo, kernel .. 0.792, 0.767

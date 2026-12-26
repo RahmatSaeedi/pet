@@ -1,0 +1,103 @@
+Volume bases (Chapter 5 DS-I, reading Chapter 1)
+basis        doses a year
+-----------  ------------
+catchment          4309.5
+reach              7809.5
+network_y10       10413.5
+
+break-even volume of A against B, and the cheaper option at each volume
+rate from  rate  break-even  catchment  reach  network
+---------  ----  ----------  ---------  -----  -------
+ch68       0.05      9202.6          A      A        B
+ch43       0.07      9825.1          A      A        B
+ch5        0.08     10153.7          A      A        B
+Chapter 69 key, break-even at its rate ch5 .. 10153.7
+this chapter, same rate and same formula .. 10153.7
+Chapter 69 key, break-even at its rate ch68 .. 9202.6
+this chapter, same rate and same formula .. 9202.6
+
+cost per FDG dose, rate ch5 (0.08) and ch68 (0.05)
+volume         doses  A 0.08  B 0.08  A 0.05  B 0.05
+-----------  -------  ------  ------  ------  ------
+catchment     4309.5   513.4   886.4   503.9   816.2
+reach         7809.5   426.7   509.3   421.5   470.6
+network_y10  10413.5   400.1   393.2   396.1   364.1
+Chapter 69 B per dose at its demand 4310, rate ch5 .. 886.28
+this chapter B per dose, volume 4309.5, rate ch5 .. 886.38
+this chapter B per dose, volume 4310, rate ch5 .. 886.28
+
+WE 10: fixed part H and variable part v recovered from the printed costs
+1 / 4309.5 ....................... 2.320455e-04
+1 / 7809.5 ....................... 1.280492e-04
+difference of the reciprocals .... 1.039963e-04
+H_A recovered .................... 833683.4
+v_A recovered .................... 319.948
+H_B recovered .................... 3626090.2
+v_B recovered .................... 44.982
+V* recovered ..................... 10155.5
+program break-even, rate ch5 ..... 10153.7
+recovered minus program, doses ... 1.77
+same as a share of the program value .. 0.00017
+cost of A at V*, recovered H and v .. 402.0395
+cost of B at V*, recovered H and v .. 402.0395
+cost of A at V* with H_A rounded to 3 figures .. 402.071
+cost of B at V* with H_B rounded to 4 figures .. 402.031
+change in H from rounding all four costs by 0.05 .. 961.6
+that change over H_A ............. 0.00115
+that change over H_B ............. 0.00027
+
+break-even volume over the four capex corners (A and B in the same class)
+class        band  rate from  lowest  highest
+-----  ----------  ---------  ------  -------
+5      -50% +100%       ch68  6459.4  13638.0
+5      -50% +100%       ch43  6623.9  15029.8
+5      -50% +100%        ch5  6711.4  15763.8
+3       -20% +30%       ch68  8175.4  10568.2
+3       -20% +30%       ch43  8624.5  11426.5
+3       -20% +30%        ch5  8861.8  11879.2
+
+class 5 lowest corner, rate ch68 (B -50, A +100, rate 0.05) .. 6459.4
+class 5 lowest corner, rate ch5 (B -50, A +100, rate 0.08) .. 6711.4
+B capex -50 percent alone, rate ch5 .. 7561.1
+A capex +100 percent alone, rate ch5 .. 9304.0
+no band, rate ch5 (the Chapter 5 value) .. 10153.7
+
+cheaper option at every corner (band: depends on the corner)
+volume         doses  class  result
+-----------  -------  -----  ------
+catchment     4309.5      5       A
+catchment     4309.5      3       A
+reach         7809.5      5    band
+reach         7809.5      3       A
+network_y10  10413.5      5    band
+network_y10  10413.5      3    band
+class 5 low and high from the Chapter 41 table .. -0.50
+class 5 high ..................... 1.00
+class 3 low ...................... -0.20
+class 3 high ..................... 0.30
+
+C per FDG dose when a share s of the reactor annual cost is charged to PET
+share s  C per dose  over B  over A
+-------  ----------  ------  ------
+0.0           886.4   1.000   1.726
+0.01          974.1   1.099   1.897
+0.02         1061.8   1.198   2.068
+0.05         1325.0   1.495   2.581
+0.1          1763.6   1.990   3.435
+slope: cu per FDG dose per unit share .. 8772.2
+share at which C per dose equals A per dose .. -0.0425
+share at which C per dose is double B .. 0.1010
+share at which C per dose is 1.10 times B .. 0.0101
+Chapter 69 C row, whole reactor, rate ch5 .. 8816.15
+this chapter, increment plus variable, 4309.5 .. 8817.16
+this chapter, B plus the whole increment .. 9658.55
+Chapter 69 full cost at rate ch5, Mcu/a .. 38.0044
+this chapter, increment capital plus fixed .. 37.8036
+difference (Chapter 69 other elements), Mcu/a .. 0.2007
+
+reactor increment annual cost at the three rates; per FDG dose at two volumes
+rate from  rate   Mcu/a  per dose catchment  per dose network
+---------  ----  ------  ------------------  ----------------
+ch68       0.05  31.152              7228.8            2991.5
+ch43       0.07  35.502              8238.2            3409.3
+ch5        0.08  37.804              8772.2            3630.3

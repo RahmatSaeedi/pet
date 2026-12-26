@@ -1,0 +1,29 @@
+% Chapter 11, lesson d-operator: two pairs (u, v) on [0, 1] and the two sides
+% of <u, v''> and <u'', v>. Above: u = x(1-x), v = sin(pi x), both zero at the
+% ends. Below: u = 1. The integrals are exact: -4/pi, -4/pi; -2 pi, 0.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=72mm, height=42mm, xmin=0, xmax=1, ymin=0, ymax=1.18,
+      xtick={0,0.5,1}, ytick={0,0.5,1}]
+    \addplot[s2, domain=0:1, samples=60] {sin(180*x)};
+    \addplot[s1, domain=0:1, samples=60] {x*(1-x)};
+    \node[note, text=cInk] at (axis cs:0.5,0.78) {$v=\sin\pi x$};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.5,0.25) {$u=x(1-x)$};
+  \end{axis}
+  \node[blkC, minimum width=52mm, align=center, text width=50mm] at (9.4,1.3)
+    {$\displaystyle\int_0^1u\,v''\,dx=-\frac4\pi$\\[2mm] $\displaystyle\int_0^1u''\,v\,dx=-\frac4\pi$\\[1mm] \textbf{برابر}};
+  \begin{scope}[yshift=-50mm]
+  \begin{axis}[bookplot, width=72mm, height=42mm, xmin=0, xmax=1, ymin=0, ymax=1.18,
+      xtick={0,0.5,1}, ytick={0,0.5,1}, xlabel={$x$}]
+    \addplot[s2, domain=0:1, samples=60] {sin(180*x)};
+    \addplot[s1, domain=0:1, samples=3] {1.04};
+    \node[note, text=cInk] at (axis cs:0.5,0.72) {$v=\sin\pi x$};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.2,1.06) {$u=1$};
+    \fill[c5] (axis cs:0,1.04) circle (2pt); \fill[c5] (axis cs:1,1.04) circle (2pt);
+  \end{axis}
+  \node[blkWarn, minimum width=52mm, align=center, text width=50mm] at (9.4,1.3)
+    {$\displaystyle\int_0^1u\,v''\,dx=-2\pi$\\[2mm] $\displaystyle\int_0^1u''\,v\,dx=0$\\[1mm] \textbf{نابرابر}\\ $u$ در دو سر صفر نیست};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

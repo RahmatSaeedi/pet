@@ -1,0 +1,63 @@
+Need, demand and capacity (scans a year)
+need of Chapter 1, FDG only ...... 4309.5
+need of Chapter 1, all tracers ... 5014.5
+every slot of two scanners ....... 4500
+slots lost to scanners (Ch 60) ... 82.0
+no-show .......................... 0.05
+patients that can be scanned ..... 4197.1
+over the need, all tracers ....... 0.837
+same, days without product off too .. 4071.2
+over the need, all tracers  ...... 0.812
+year  demand  scanned  added to the list
+----  ------  -------  -----------------
+1       1858     1858                  0
+2       2462     2462                  0
+3       3094     3094                  0
+4       3684     3684                  0
+5       4191     4191                  0
+6       4603     4197                406
+7       4924     4197                727
+8       5178     4197                981
+9       5375     4197               1178
+10      5530     4197               1333
+days of waiting added in year 6 .. 35.3 d
+
+Reach of fluorine-18
+factor 2: window, road, distance ....... 109.8 min, -10.2 min, 0.0 km
+factor 3: window, road, distance ....... 174.0 min, 54.0 min, 54.0 km
+factor 5: window, road, distance ....... 254.9 min, 134.9 min, 134.9 km
+hospital a ............................. 30 km, 40 min, 45 km/h, factor 2.75
+hospital b ............................. 100 km, 90 min, 67 km/h, factor 3.77
+hospital c ............................. 200 km, 160 min, 75 km/h, factor 5.86
+
+One availability, two kinds of year
+u ................................ 0.03
+a ................................ 0.97
+mtbf ............................. 38.8
+mttr ............................. 1.2
+days ............................. 7.5
+n_daily .......................... 7.275
+n_ren ............................ 6.25
+mean_daily ....................... 1.0309
+long_daily ....................... 1.2023
+long_ren ......................... 2.8824
+se_d ............................. 0.0029753
+se_r ............................. 0.010789
+p3d .............................. 0.00645
+p3r .............................. 0.39895
+q ................................ 0.082085
+p3d_hand ......................... 0.0065475
+p3r_hand ......................... 0.40132
+nd ............................... 7.5081
+nr ............................... 7.4392
+Y ................................ 20000
+sd_nr ............................ 4.101
+differ4 .......................... 0.4633
+three production mornings lost ... 0.1281 per repair; a year 0.551, simulated
+  0.549
+
+Lost slots and their causes
+year_1 .. total 200; product 150, scanner 80, both 30; saved by a second
+  source 120, by a scanner without failures 50, by both 200
+year_2 .. total 200; product 80, scanner 150, both 30; saved by a second
+  source 50, by a scanner without failures 120, by both 200

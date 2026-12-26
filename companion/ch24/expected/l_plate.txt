@@ -1,0 +1,23 @@
+The plate puzzle: thickness of one plate at discharge (both faces)
+oxide formed per metal eaten (Griess) .. 1.4
+water channel .................... 2230 um
+place                     metal   oxide   meat  net um  % channel
+-----------------------  ------  ------  -----  ------  ---------
+hot spot, upper oxide    -118.4  +165.7  +58.7  +106.0      +4.76
+mean plate, upper oxide   -47.2   +66.1  +32.0   +50.9      +2.28
+hot spot, lower oxide      -1.0    +1.5   +0.0    +0.4      +0.02
+lower oxide: pores of the meat are assumed to take up all its swelling
+hand-over: decrease of the plate gap, % of the water channel
+  hot-spot bound: wall T of the hot channel (1.4 x 1.5 x 1.2) for
+  all hours, swelling at 1.4 x 1.311 x the discharge fission density
+  mean plate: mean wall T, element-average fission density
+  oxide: Griess pH 5.7-7.0, both faces, net of the metal consumed
+gap decrease, hot-spot bound: meat swelling .. 2.63 %
+gap decrease, hot-spot bound: oxide net of metal .. 2.12 %
+gap decrease, hot-spot bound: total .. 4.76 %
+gap decrease, mean plate: meat swelling .. 1.44 %
+gap decrease, mean plate: oxide net of metal .. 0.85 %
+gap decrease, mean plate: total .. 2.28 %
+metal lost per face at the hot spot .. 59.2 um
+cladding left of 380 um .......... 321 um
+if all the oxide flaked off: net .. -59.7 um

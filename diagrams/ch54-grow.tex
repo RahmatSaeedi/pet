@@ -1,0 +1,16 @@
+% Chapter 54: heat release rate of four growth classes. Data: data/ch54-grow.csv
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=400, ymin=0, ymax=1100, restrict y to domain=0:1150, restrict x to domain=0:400, xlabel={زمان از نخستین شعله (ثانیه)}, ylabel={توان آتش ($\mathrm{kW}$)}]
+    \addplot[s5] table[x=t, y=u, col sep=comma] {data/ch54-grow.csv};
+    \addplot[s2] table[x=t, y=f, col sep=comma] {data/ch54-grow.csv};
+    \addplot[s1] table[x=t, y=m, col sep=comma] {data/ch54-grow.csv};
+    \addplot[s3] table[x=t, y=s, col sep=comma] {data/ch54-grow.csv};
+    \addplot[sLimit] coordinates {(0,100) (400,100)};
+    \node[note, text=cInk, anchor=east] at (axis cs:62,900) {بسیار سریع}; \node[note, text=cInk, anchor=west] at (axis cs:142,860) {سریع};
+    \node[note, text=cInk, anchor=west] at (axis cs:268,780) {متوسط}; \node[note, text=cInk, anchor=south] at (axis cs:340,400) {آهسته};
+    \node[note, text=cInk, anchor=south east] at (axis cs:398,105) {آتش کوچک: $100$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

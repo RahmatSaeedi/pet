@@ -1,0 +1,18 @@
+% Chapter 20: mass conservation: the same volume of water in a wide and in a narrow part; it is twice as long where the area is half.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!14] (0,-1) rectangle (5,1);
+  \fill[c1!14] (5,-0.5) rectangle (11,0.5);
+  \draw[line width=1pt, draw=cInkB] (0,1) -- (5,1) -- (5,0.5) -- (11,0.5);
+  \draw[line width=1pt, draw=cInkB] (0,-1) -- (5,-1) -- (5,-0.5) -- (11,-0.5);
+  \fill[c1!55] (1.6,-1) rectangle (3.1,1);
+  \fill[c1!55] (6.4,-0.5) rectangle (9.4,0.5);
+  \draw[dimline] (1.6,-1.25) -- (3.1,-1.25) node[midway, below, text=cInk] {$1\ \mathrm{cm}$};
+  \draw[dimline] (6.4,-0.8) -- (9.4,-0.8) node[midway, below, text=cInk] {$2\ \mathrm{cm}$};
+  \node[text=cInk] at (2.35,1.35) {سطح مقطع $A_1$، سرعت $v_1$};
+  \node[text=cInk] at (7.9,1.0) {سطح مقطع $A_1/2$، سرعت $2v_1$};
+  \draw[flow] (0.2,0) -- (1.2,0);
+  \draw[flow] (9.7,0) -- (10.9,0);
+\end{tikzpicture}}
+\end{document}

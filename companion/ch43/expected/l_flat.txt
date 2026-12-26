@@ -1,0 +1,25 @@
+K kitchen, D dining, B bedroom, T bathroom; m a day
+order  walk
+-----  ----
+KDBT    108
+BTDK    112
+DKBT    112
+BTKD    116
+BDKT    140
+BKDT    160
+BDTK    164
+DBKT    164
+KBDT    180
+BKTD    188
+DBTK    188
+DTBK    208
+orders / mirror pairs ............ 24 / 12
+chains of best swaps end at ...... 108
+longest chain, swaps ............. 3
+from KTBD: KTBD 188  ->  KDBT 108
+   swap KD: DTBK 208
+   swap KB: BTKD 116
+   swap KT: TKBD 164
+   swap DB: KTDB 164
+   swap DT: KDBT 108
+   swap BT: KBTD 208

@@ -1,0 +1,49 @@
+Xenon-135 chain constants (ENDF/B-VIII.0 yields, teaching sigma rule)
+lambda_I, lambda_X ............... 2.9262e-05, 2.1066e-05 1/s
+gamma_I, gamma_X, gamma .......... 0.06282, 0.00257, 0.06538
+sigma_X thermal group ............ 1.7936e+06 b
+sigma_I thermal group ............ 46.69 b
+nu-bar U-235 ..................... 2.4298
+phi_X = lambda_X/sigma_X ......... 1.1745e+13 n/(cm2 s)
+saturation limit gamma/nu ........ -2691.0 pcm
+epithermal burnout (ANL group 2) .. 4.415e-08 1/s
+
+Core-average fuel region at 10 MW
+fuelled volume (25 positions) .... 93555.0 cm3
+BOL: phi = 4.4719e+13 n/(cm2 s)
+  fission density ................ 3.3136e+12 1/(cm3 s)
+  I_eq, X_eq ..................... 7.1130e+15, 2.1392e+15 1/cm3
+  I_eq / X_eq .................... 3.3251
+  sigma_X phi (burnout rate) ..... 8.0206e-05 1/s
+  r_X = phi/phi_X ................ 3.8074
+  share of xenon lost by burnout .. 0.7920
+  rho_X (one group) .............. -2131.2 pcm
+  rho_X in dollars (ANL beta) .... -2.929 $
+EOL: phi = 4.7048e+13 n/(cm2 s)
+  fission density ................ 3.3136e+12 1/(cm3 s)
+  I_eq, X_eq ..................... 7.1130e+15, 2.0545e+15 1/cm3
+  I_eq / X_eq .................... 3.4622
+  sigma_X phi (burnout rate) ..... 8.4383e-05 1/s
+  r_X = phi/phi_X ................ 4.0057
+  share of xenon lost by burnout .. 0.8002
+  rho_X (one group) .............. -2153.4 pcm
+  rho_X in dollars (ANL beta) .... -2.960 $
+
+Worth against flux (one group, U-235 yields)
+phi        phi/phi_X  rho_X pcm  of limit
+---------  ---------  ---------  --------
+1.000e+12     0.0851     -211.1    0.0785
+3.000e+12     0.2554     -547.5    0.2035
+1.000e+13     0.8514    -1237.5    0.4599
+1.175e+13     1.0000    -1345.5    0.5000
+3.000e+13     2.5542    -1933.8    0.7186
+4.472e+13     3.8074    -2131.2    0.7920
+1.000e+14     8.5141    -2408.1    0.8949
+3.000e+14    25.5422    -2589.6    0.9623
+1.000e+15    85.1406    -2659.7    0.9884
+low-flux line at 1e12: -(g/nu) phi/phi_X .. -229.1 pcm
+
+Clean start at full power (BOL flux): xenon reaches
+  50 % of equilibrium ............ 9.21 h
+  90 % of equilibrium ............ 24.71 h
+  99 % of equilibrium ............ 46.57 h

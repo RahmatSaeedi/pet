@@ -1,0 +1,27 @@
+% Chapter 35, design studio DS-V: one wall, one technologist on both sides.
+% Distances: companion/ch35/ds5_dose.py (Chapters 34 and 35). Not to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (0,0) rectangle (12.2,4.6);
+  \fill[white] (0.15,0.15) rectangle (5.9,4.45);
+  \fill[white] (6.2,0.15) rectangle (12.05,4.45);
+  \draw[cInkB, line width=0.7pt] (0,0) rectangle (12.2,4.6);
+  \fill[c4!75] (5.9,0.15) rectangle (6.2,4.45);
+  \node[note, text=cInk] at (3.0,4.05) {\textbf{اتاق جذب}};
+  \node[note, text=cInk] at (9.1,4.05) {\textbf{دفتر}};
+  \fill[c2] (2.7,2.0) circle (4.5pt);
+  \node[note, anchor=north] at (2.7,1.75) {بیمار};
+  \fill[c1] (1.45,2.0) circle (3.6pt);
+  \node[note, anchor=north, text width=20mm] at (1.25,1.75) {کارشناس، چند دقیقه برای هر بیمار};
+  \draw[dimline] (1.45,2.55) -- (2.7,2.55) node[note, midway, above, inner sep=2pt] {$0.5\ \mathrm{m}$};
+  \fill[c1] (10.1,2.0) circle (3.6pt);
+  \node[note, anchor=north, text width=26mm] at (10.4,1.75) {همان کارشناس، نیمی از روز};
+  \draw[c1, line width=0.9pt, fill=white] (6.4,2.0) circle (3.6pt);
+  \node[note, anchor=north, text width=27mm] at (7.65,1.75) {همسایه فرضی تمام‌وقت، چسبیده به دیوار};
+  \draw[dimline] (2.7,3.0) -- (6.4,3.0) node[note, pos=0.45, above, inner sep=1.5pt] {$2.5\ \mathrm{m}$};
+  \draw[dimline] (2.7,3.5) -- (10.1,3.5) node[note, pos=0.72, above, inner sep=1.5pt] {$3.2\ \mathrm{m}$};
+  \draw[cRule, line width=0.4pt] (2.7,2.2) -- (2.7,3.6) (6.4,2.15) -- (6.4,3.1) (10.1,2.15) -- (10.1,3.6);
+  \draw[cInkB, line width=0.4pt] (6.05,0.1) -- (6.05,-0.35) node[note, below] {دیوار سربی: چند ورق؟};
+\end{tikzpicture}}
+\end{document}

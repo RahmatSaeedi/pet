@@ -1,0 +1,31 @@
+Availability of the on-site cyclotron chain (Chapter 5 inputs by name)
+MTBF (Chapter 5) ................. 40 d
+central MTTR (Chapter 5) ......... 1.2 d
+inherent A = MTBF/(MTBF+MTTR) .... 0.97087
+Chapter 38 avail_ss, same inputs .. 0.97087
+
+The 1.2 d split (shares are this chapter's teaching split)
+part                         days  share
+--------------------------  -----  -----
+active repair               0.720   0.60
+wait for part               0.300   0.25
+wait for people, paperwork  0.180   0.15
+
+preventive downtime share  PM/interval .. 0.00556
+operational A_o (corrective and PM) .. 0.96548
+days lost per 250 working days: inherent .. 7.28
+days lost per 250 working days: operational .. 8.63
+
+What each share is worth: availability if that share were removed
+removed                A     gain
+---------------  -------  -------
+active repair    0.98814  0.01727
+wait for part    0.97800  0.00712
+wait for people  0.97513  0.00426
+
+Maintainability: active repair lognormal, log-sd 0.8, mean as above
+median of active repair .......... 0.5228 d
+P(active repair done within 2 d) .. 0.95324
+P(done within 0.5 d) ............. 0.47775
+mean / median .................... 1.3771
+90 % repair time (z = 1.2816) .... 1.4576 d

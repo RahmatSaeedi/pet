@@ -1,0 +1,14 @@
+Cholesky factor of the (nu Sigma_f2, Sigma_a2) covariance:
+L11, L21, L22 (%) ................ 0.5124  0.0834  0.2372
+max |L L^T - C| .................. 0.0e+00
+z = (1, -0.5) -> x = L z (%) ..... +0.5124  -0.0352
+12 x 12: max |L L^T - C| ......... 5.4e-20
+4000 samples: max |r_sample - r| .. 0.0416
+4000 samples: max |sd/sd_C - 1| .. 0.0145
+
+lognormal factors with mean 1 (Eq. lognormal):
+u %        mu        s  P(normal<0)     mean   median
+---  --------  -------  -----------  -------  -------
+5    -0.00125  0.04997     2.75e-89  1.00000  0.99875
+30   -0.04309  0.29356     4.29e-04  1.00000  0.95783
+60   -0.15374  0.55451     4.78e-02  1.00000  0.85749

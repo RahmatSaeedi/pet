@@ -1,0 +1,26 @@
+% Chapter 2: NECR (k_R = 1) and true rate of the teaching scanner HS-1 against the
+% phantom concentration; patient, doubled patient and peak marked.
+% Data: diagrams/data/ch02-necr.csv, ch02-necr-marks.csv (companion/ch02/we2_necr.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=130mm, height=74mm, xmin=0, xmax=70, ymin=0, ymax=640,
+      xlabel={غلظت فعالیت در فانتوم ($\mathrm{kBq/mL}$)}, ylabel={آهنگ (هزار در ثانیه)},
+      xtick={0,10,20,30,40,50,60,70}, ytick={0,200,400,600}]
+    \addplot[s3] table[x=a, y=T, col sep=comma] {data/ch02-necr.csv};
+    \addplot[s5] table[x=a, y=R, col sep=comma] {data/ch02-necr.csv};
+    \addplot[s1, line width=1.6pt] table[x=a, y=N1, col sep=comma] {data/ch02-necr.csv};
+    \draw[cInkB, line width=0.5pt, densely dotted] (axis cs:33.9,0) -- (axis cs:33.9,261);
+    \addplot[only marks, mark=*, mark size=2.6pt, c2] coordinates {(2.28,46.1) (4.56,85.8)};
+    \addplot[only marks, mark=*, mark size=2.2pt, c1] coordinates {(33.9,261.6)};
+    \node[text=cInk, font=\small, anchor=west, fill=white, inner sep=1.5pt] at (axis cs:5.6,30) {بیمار ما};
+    \draw[cInkB, line width=0.4pt] (axis cs:5.4,32) -- (axis cs:2.9,44);
+    \node[text=cInk, font=\small, anchor=west, fill=white, inner sep=1.5pt] at (axis cs:7.8,94) {دو برابر فعالیت};
+    \draw[cInkB, line width=0.4pt] (axis cs:7.6,90) -- (axis cs:5.2,86);
+    \node[text=cInk, font=\small, anchor=north] at (axis cs:38,247) {قله: $262$};
+    \node[text=cInk, font=\small, anchor=south] at (axis cs:19,510) {هم‌زمانی‌های درست};
+    \node[text=cInk, font=\small, anchor=west] at (axis cs:60,420) {تصادفی‌ها};
+    \node[text=cInk, font=\small, anchor=north] at (axis cs:62,205) {$\mathrm{NECR}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

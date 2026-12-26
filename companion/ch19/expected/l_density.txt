@@ -1,0 +1,38 @@
+fuel plates (21 x 23 + 4 x 17) ... 551
+meat volume of one plate ......... 19.278 cm3
+meat volume of the core .......... 10622 cm3
+fission rate, E_R ................ 3.2160e+17 1/s
+fission rate, benchmark 3.1e10/J .. 3.1000e+17 1/s
+fission density rate in the meat .. 3.0276e+13 1/(cm3 s)
+q''' meat basis, all power ....... 941.4 W/cm3
+q''' meat basis, plate share ..... 899.1 W/cm3
+q''' plate basis, all power ...... 378.1 W/cm3
+elements in the core ............. 25
+q''' cell basis (7.7 x 8.1 x 60) .. 106.9 W/cm3
+meat / cell volume ratio ......... 0.1135
+cell basis x RxL (BOL) x 1.31 .... 221 W/cm3
+same x 1.15 (rods 50 %) .......... 255 W/cm3
+ANL Table 22 SFE-1 rods out, 50 % .. 252, 289 W/cm3
+meat basis x RxL x 1.31 .......... 1950 W/cm3
+q'' = q''' a, all power .......... 24.01 W/cm2
+q'' = q''' a, plate share ........ 22.93 W/cm2
+Ch 15 mean heat flux (all power) .. 24.01 W/cm2
+power of one plate ............... 18149 W
+q' of one plate, all power ....... 302.5 W/cm
+q' of one plate, plate share ..... 288.9 W/cm
+mean BOL burnup of the map ....... 0.242
+thermal share of fissions (Ch 8) .. 0.9015
+N235 sigma_f phi E_R, fresh meat .. 1292 W/cm3
+x (1 - burnup) / thermal share ... 1086 W/cm3
+ratio to the meat-basis mean ..... 1.154
+where the ratio comes from (research/ch19-montecarlo, A-378)
+  flux_source .................... 1.076
+  cell_to_meat ................... 1.071
+  sigma_f_in_meat ................ 1.068
+  burnup_position ................ 1.024
+  plutonium ...................... 0.908
+  conventions .................... 1.009
+product of the six ............... 1.155
+the step of the reader: cell basis 150 W/cm3, all power
+  heat density of the meat ....... 1262 W/cm3
+heat equation: 899 over 107 ...... 8.41

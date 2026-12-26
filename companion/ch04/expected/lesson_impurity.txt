@@ -1,0 +1,25 @@
+Impurity/product activity ratio of two free decays:
+Sr-85/Sr-82: growth rate l82 - l85 .. 0.01665 1/d
+  doubling time ln2/(l82 - l85) .. 41.6 d
+Lu-177m/Lu-177: growth in 14 d ... 4.055
+
+Storage of pure Lu-177 to 1e-03 of the start (bisection, days):
+step   lower    upper
+----  ------  -------
+1      0.000  100.000
+2     50.000  100.000
+3     50.000   75.000
+4     62.500   75.000
+5     62.500   68.750
+6     65.625   68.750
+7     65.625   67.188
+8     65.625   66.406
+after 12 steps ................... 66.235 d
+closed form ln(1/f)/lambda ....... 66.216 d
+crossover ln(1/rho0)/(lp - lm) ... 85.2 d
+
+Lu-177 with Lu-177m (EOB ratio 2.0e-04), days to f:
+f      free decays  with IT feeding  small-f formula
+-----  -----------  ---------------  ---------------
+1e-03         67.8             68.2        not valid
+1e-05        693.2            742.4            742.4

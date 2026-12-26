@@ -1,0 +1,8 @@
+one 5 cm bed, no bypass: penetration .. 3.3546e-04
+one 5 cm bed with bypass: P_eff .. 1.3351e-03
+two such beds in series: P ....... 1.7826e-06
+two such beds in series: DF ...... 5.6099e+05
+ideal two beds, no bypass: DF .... 8.8861e+06
+one 10 cm bed, no bypass: penetration .. 1.1254e-07
+one 10 cm bed with one frame bypass: P_eff .. 1.0001e-03
+one 10 cm bed with one frame bypass: DF .. 999.89

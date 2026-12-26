@@ -1,0 +1,23 @@
+WE 23-2: centre temperature against the gap conductance (TeO2)
+gas  gap um  h_gap W/m2K  dT gap K  T_c C
+---  ------  -----------  --------  -----
+He       20         6647      6.89  154.8
+He       50         3015     15.20  163.8
+He      100         1595     28.73  178.7
+He      200          837     54.73  207.2
+Ar       20          969     47.31  208.2
+Ar       50          421    108.78  278.8
+Ar      100          232    197.18  383.6
+Ar      200          134    342.46  570.1
+N2       20         1390     32.97  191.3
+N2       50          592     77.34  241.8
+N2      100          320    142.98  317.8
+N2      200          180    254.93  453.3
+
+dT_gap = q'/(2 pi R h) at base ... 15.20 K
+dT_c/d(ln h_gap) = -dT_gap ....... -15.20 K
+h_gap x 0.5: T_c ................. 180.09 C
+h_gap x 0.5: slope estimate -dT_gap ln f .. +10.54 K
+h_gap x 2.0: T_c ................. 155.58 C
+h_gap x 2.0: slope estimate -dT_gap ln f .. -10.54 K
+h_gap at which gap dT = interior dT .. 440 W/(m2 K)

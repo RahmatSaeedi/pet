@@ -1,0 +1,21 @@
+% Chapter 16 map: seven groups of lessons on the road of one number; the one
+% supplementary lesson on a dashed line.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{st/.style={draw=#1, fill=#1!9, rounded corners=2pt, line width=0.8pt, minimum width=34mm, minimum height=19mm, align=center, inner sep=1.2mm},
+           dp/.style={draw=cInkB, densely dashed, fill=white, rounded corners=2pt, line width=0.6pt, minimum width=34mm, align=center, inner sep=1.2mm, font=\footnotesize, text=cInk}}
+  \node[st=c1] (a) at (12.0,0) {\textbf{پرونده ارزیابی‌شده}\\[0.5mm] \footnotesize خواندن یک پرونده؛\\ \footnotesize فرق کتابخانه‌ها};
+  \node[st=c1] (b) at (8.0,0) {\textbf{پردازش داده}\\[0.5mm] \footnotesize تشدید، دوپلر،\\ \footnotesize جدول احتمال، گروه‌ها};
+  \node[st=c1] (c) at (4.0,0) {\textbf{محاسبه شبکه}\\[0.5mm] \footnotesize روش مشخصه‌ها،\\ \footnotesize همگن‌سازی};
+  \node[st=c1] (d) at (0,0) {\textbf{محاسبه قلب}\\[0.5mm] \footnotesize روش گره‌ای، ضریب\\ \footnotesize ناپیوستگی};
+  \node[st=c3] (e) at (8.0,-3.0) {\textbf{مونت‌کارلو}\\[0.5mm] \footnotesize عدد تصادفی، ردیابی،\\ \footnotesize شمارش، آمار};
+  \node[st=c2] (f) at (4.0,-3.0) {\textbf{$k$ و سوختگی}\\[0.5mm] \footnotesize نسل غیرفعال، گام\\ \footnotesize زمانی سوختگی};
+  \node[st=c4] (g) at (0,-3.0) {\textbf{اعتماد به عدد}\\[0.5mm] \footnotesize راستی‌آزمایی، صحه‌گذاری،\\ \footnotesize پاسخ معما};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow] (b) -- (e); \draw[flow] (e) -- (f); \draw[flow] (f) -- (g); \draw[flow] (d) -- (g);
+  \node[dp] (d2) at (0,1.65) {مُدهای دوگروهی};
+  \draw[cInkB, densely dashed] (d) -- (d2);
+  \node[note, anchor=west] at (2.1,1.65) {خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

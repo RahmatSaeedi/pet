@@ -1,0 +1,11 @@
+Label: 370 MBq at 11:00; injected at 11:20; residual 14 MBq read at 11:26
+
+syringe activity at injection .... 326.1 MBq
+residual, corrected to injection .. 14.5 MBq
+administered activity A_inj ...... 311.6 MBq
+residual fraction f_res .......... 4.5 %
+A_inj / label value .............. 0.842
+lost to the delay label -> injection .. 11.9 %
+label value above A_inj by ....... 18.8 %
+
+label needed for 300 MBq at 11:20 .. 356.3 MBq

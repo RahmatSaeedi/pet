@@ -1,0 +1,24 @@
+k_inf (U-235/graphite, Ex. 6.8) .. 1.1474
+L^2 .............................. 1555 cm2
+B_m^2 = (k_inf - 1)/L^2 .......... 9.4748e-05 1/cm2
+B_m = sqrt(B_m^2) ................ 9.7339e-03 1/cm
+
+Critical extrapolated sizes (B_g^2 = B_m^2)
+slab thickness pi/B .............. 322.7 cm
+sphere radius pi/B ............... 322.7 cm
+infinite cylinder radius j/B ..... 247.1 cm
+cube side sqrt3 pi/B ............. 559.0 cm
+least-volume cylinder R .......... 302.6 cm
+least-volume cylinder H .......... 559.0 cm
+H/R .............................. 1.8475
+
+shape    V m3   V B^3  V/V sphere
+------  -----  ------  ----------
+sphere  140.8  129.88      1.0000
+fcyl    160.8  148.29      1.1418
+cube    174.7  161.11      1.2405
+cube surface / sphere surface, same V .... 1.2407
+
+HRR-size cylinder with 8 cm savings on every side
+H/R, extrapolated sizes .......... 2.47
+V over the least volume, same B^2 .. 1.054

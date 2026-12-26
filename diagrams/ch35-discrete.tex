@@ -1,0 +1,20 @@
+% Chapter 35: yearly total cost of the options against alpha. Data: ch35-alpha.csv (figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, clip=true, xmode=log, xmin=10000, xmax=1e7, ymin=0, ymax=30, xlabel={$\alpha$ (واحد پول به ازای هر نفر-سیورت)}, ylabel={هزینه کل سالانه (هزار واحد پول)}, restrict y to domain=0:40]
+    \addplot[s5] table[x=alpha, y=none, col sep=comma] {data/ch35-alpha.csv};
+    \addplot[s1] table[x=alpha, y=w1, col sep=comma] {data/ch35-alpha.csv};
+    \addplot[s2] table[x=alpha, y=w2, col sep=comma] {data/ch35-alpha.csv};
+    \addplot[s3] table[x=alpha, y=w3, col sep=comma] {data/ch35-alpha.csv};
+    \draw[sLimit] (axis cs:67762,0) -- (axis cs:67762,30);
+    \draw[sLimit] (axis cs:271048,0) -- (axis cs:271048,30);
+    \draw[sLimit] (axis cs:2559894,0) -- (axis cs:2559894,30);
+    \node[note] at (axis cs:135000,27) {$\mathrm{A}$ کمترین};
+    \node[note] at (axis cs:830000,27) {$\mathrm{B}$ کمترین};
+    \node[note] at (axis cs:26000,27) {بی‌دیوار};
+    \node[note] at (axis cs:5100000,27) {$\mathrm{C}$};
+    \legend{بی‌دیوار, دیوار $\mathrm{A}$, دیوار $\mathrm{B}$, دیوار $\mathrm{C}$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,52 @@
+power of a strip of real meat over the core mean; value +- standard error from the two seeds
+
+== water trap, rods out  (2 runs)
+above the trap: edge strip (3.5 mm), central 8 plates               2.142 +- 0.000
+above the trap: mean over the width, same plates                    1.191 +- 0.001
+above the trap: middle of the width, same plates                    1.030 +- 0.001
+beside the trap: plate cut by the boundary (half its meat), x 2     2.504 +- 0.004
+beside the trap: first whole plate, middle 2.8 cm                   2.074 +- 0.000
+beside the trap: first whole plate, mean over the width             2.005 +- 0.003
+beside the trap: second whole plate, mean over the width            1.730 +- 0.002
+beside the trap: channel between these two (mean of both)           1.868 +- 0.002
+noise of one strip in one run: 0.6 %
+element                     F_R     three largest strips, chosen in one run and read in the other
+45 % above the trap        1.122 +- 0.000    2.14 +- 0.00
+45 % half beside the trap  1.395 +- 0.001    2.08 +- 0.00
+control element            1.074 +- 0.001    1.45 +- 0.01
+5 % at the corner (SFE-1)  0.980 +- 0.000    1.61 +- 0.01
+5 % at the edge            0.934 +- 0.000    1.49 +- 0.00
+
+== water trap, four blades half in  (2 runs)
+above the trap: edge strip (3.5 mm), central 8 plates               2.269 +- 0.004
+above the trap: mean over the width, same plates                    1.264 +- 0.002
+above the trap: middle of the width, same plates                    1.093 +- 0.003
+beside the trap: plate cut by the boundary (half its meat), x 2     2.621 +- 0.001
+beside the trap: first whole plate, middle 2.8 cm                   2.172 +- 0.005
+beside the trap: first whole plate, mean over the width             2.098 +- 0.000
+beside the trap: second whole plate, mean over the width            1.801 +- 0.002
+beside the trap: channel between these two (mean of both)           1.950 +- 0.001
+noise of one strip in one run: 0.6 %
+element                     F_R     three largest strips, chosen in one run and read in the other
+45 % above the trap        1.129 +- 0.000    2.28 +- 0.00
+45 % half beside the trap  1.433 +- 0.001    2.18 +- 0.00
+control element            0.958 +- 0.000    1.21 +- 0.00
+5 % at the corner (SFE-1)  1.011 +- 0.001    1.65 +- 0.01
+5 % at the edge            0.909 +- 0.001    1.50 +- 0.00
+
+== aluminium block, rods out  (2 runs)
+above the trap: edge strip (3.5 mm), central 8 plates               1.606 +- 0.005
+above the trap: mean over the width, same plates                    1.113 +- 0.000
+above the trap: middle of the width, same plates                    1.027 +- 0.001
+beside the trap: plate cut by the boundary (half its meat), x 2     1.763 +- 0.002
+beside the trap: first whole plate, middle 2.8 cm                   1.596 +- 0.001
+beside the trap: first whole plate, mean over the width             1.554 +- 0.002
+beside the trap: second whole plate, mean over the width            1.417 +- 0.001
+beside the trap: channel between these two (mean of both)           1.485 +- 0.002
+noise of one strip in one run: 0.6 %
+element                     F_R     three largest strips, chosen in one run and read in the other
+45 % above the trap        1.094 +- 0.000    1.61 +- 0.01
+45 % half beside the trap  1.250 +- 0.001    1.61 +- 0.00
+control element            1.095 +- 0.001    1.48 +- 0.00
+5 % at the corner (SFE-1)  0.992 +- 0.000    1.63 +- 0.00
+5 % at the edge            0.942 +- 0.000    1.50 +- 0.00

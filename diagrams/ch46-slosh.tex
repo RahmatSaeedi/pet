@@ -1,0 +1,17 @@
+% Chapter 46: first sloshing mode of a rectangular pool.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=0.9pt] (0,4.4) -- (0,0) -- (8,0) -- (8,4.4);
+  \fill[c1!12] (0,0) -- plot[domain=0:8, samples=50] (\x,{3.2+0.6*cos(\x*22.5)}) -- (8,0) -- cycle;
+  \draw[s1] plot[domain=0:8, samples=50] (\x,{3.2+0.6*cos(\x*22.5)});
+  \draw[s4] plot[domain=0:8, samples=50] (\x,{3.2-0.6*cos(\x*22.5)});
+  \draw[cInkB, densely dashed] (0,3.2) -- (8,3.2);
+  \draw[flow, draw=c1] (5.6,1.4) .. controls (4.6,1.0) and (3.4,1.0) .. (2.4,1.4);
+  \draw[dimline] (0,-0.35) -- (8,-0.35); \node[note, anchor=north, text=cInk] at (4,-0.4) {$2L$};
+  \draw[dimline] (8.35,0) -- (8.35,3.2); \node[note, anchor=west, text=cInk] at (8.4,1.6) {$h$};
+  \draw[dimline] (-0.35,3.2) -- (-0.35,3.8); \node[note, anchor=east, text=cInk] at (-0.4,3.5) {$\eta$};
+  \node[note, text=cInk] at (4,0.6) {آب نیم‌دوره به چپ می‌رود و نیم‌دوره به راست};
+  \node[note, anchor=south] at (4,3.95) {خط نقطه‌چین: نیم‌دوره بعد};
+\end{tikzpicture}}
+\end{document}

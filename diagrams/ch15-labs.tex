@@ -1,0 +1,20 @@
+% Chapter 15: seven laboratories, one core. Horizontal: reactivity at the start
+% of the cycle; vertical: loss in one burnup step. Same scale on both axes.
+% Data: diagrams/data/ch15-labs.csv (companion/ch15/laboratories.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, scale only axis, width=100mm, height=56.1mm, xmin=1500, xmax=5780, ymin=0, ymax=2400, xtick={2000,3000,4000,5000}, ytick={0,1000,2000},
+      xticklabels={$2000$,$3000$,$4000$,$5000$}, yticklabels={$0$,$1000$,$2000$}, scaled ticks=false,
+      xlabel={$\rho$ آغاز چرخه ($\mathrm{pcm}$)}, ylabel={کاهش در یک گام ($\mathrm{pcm}$)}]
+    \fill[c2!14] (axis cs:1500,1749) rectangle (axis cs:5780,1946);
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c1] table[x=rho, y=step, col sep=comma] {data/ch15-labs.csv};
+    \node[anchor=south] at (axis cs:2086,1990) {$\mathrm{ANL}$};
+    \node[anchor=south] at (axis cs:3791,1990) {$\mathrm{CEA}$};
+    \node[anchor=north] at (axis cs:5464,1440) {$\mathrm{JAERI}$};
+    \draw[<->, cInkB] (axis cs:1749,700) -- node[below] {$3715\ \mathrm{pcm}$} (axis cs:5464,700);
+    \draw[dashed, cInkB] (axis cs:1749,700) -- (axis cs:1749,1749);
+    \draw[dashed, cInkB] (axis cs:5464,700) -- (axis cs:5464,1100);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

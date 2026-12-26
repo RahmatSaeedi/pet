@@ -1,0 +1,26 @@
++1.93e-04  XCOM: sum over elements against NIST's own compound table
++2.23e-02  buildup water 1 MeV, 1 to 10 mfp, against NUREG/CR-5740
++1.63e-02  buildup iron 1 MeV, 1 to 10 mfp, against NUREG/CR-5740
++1.04e-02  buildup lead 1 MeV, 1 to 10 mfp, against NUREG/CR-5740
+-1.84e-02  buildup concrete 1 MeV, 1 to 10 mfp, against NUREG/CR-5740
+-5.68e-02  buildup at 0.5 and 2 MeV, 1 to 10 mfp, against NUREG/CR-5740
++5.84e-02  lead slab, plane beam, 1 MeV, 1 to 10 mfp, against NUREG/CR-
++3.12e-03  wide beam behind 4 mfp of concrete: analog program against w
+-1.01e-02  buildup, concrete 1 MeV, 3 mfp: shell estimator against poin
+-2.51e-02  one-speed slab, 15 mfp: Monte Carlo with a weight window aga
++3.23e-03  skyshine 100 m: single-scatter integral against first-collis
++1.95e-03  bent duct, exactly one collision: transport tally against a
+-6.96e-03  removal cross section of the wet concrete: element sum again
++9.64e-04  Klein-Nishina sampler: mean E'/E at 1 MeV against quadrature
+
+absolute differences (percent), in row order:
+  0.019  2.228  1.635  1.040  1.844  5.677  5.844  0.312
+  1.010  2.514  0.323  0.195  0.696  0.096
+  below 1%: 6 of 14
+  below 5%: 12 of 14
+  below 10%: 14 of 14
+  below 11%: 14 of 14
+rows labelled independent: 7; same model: 7
+S_N row: 2.514% against MC se 2.111%;
+  both on the S_N base: 1.22 se
+Klein-Nishina row: 1.38 se with 400000 draws

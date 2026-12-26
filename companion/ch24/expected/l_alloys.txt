@@ -1,0 +1,16 @@
+Lesson d-alloys: 6061-T6 and 1100 aluminium at 293 K
+k, 6061-T6 (NIST fit) ............ 154.3 W/(m K)
+k, 1100 (NIST fit) ............... 211.8 W/(m K)
+ratio 6061 / 1100 ................ 0.729
+Sigma_a pure Al .................. 0.01392 1/cm
+Sigma_a 6061 (mid composition) ... 0.01418 1/cm
+6061 / Al ........................ 1.0191
+  Mg 1.000 wt % adds ............. 4.21e-05 1/cm
+  Si 0.600 wt % adds ............. 5.94e-05 1/cm
+  Cu 0.275 wt % adds ............. 2.66e-04 1/cm
+  Cr 0.195 wt % adds ............. 1.86e-04 1/cm
+  sum added by the four elements .. 5.53e-04 1/cm
+  aluminium they displace removes .. -2.88e-04 1/cm
+  net change 6061 - Al ........... 2.65e-04 1/cm
+pure Al melting (ITS-90) ......... 660.323 C
+fuel-plate clad solidus (NUREG-1313) .. 582 C

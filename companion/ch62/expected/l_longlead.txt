@@ -1,0 +1,31 @@
+Order before the design freeze? (A-1221, A-1220)
+need on site (day) ............... 340
+design freeze (day) .............. 90 (order here, or at day 0)
+cost of a project day ............ 0.12 cu
+carrying rate .................... 0.08 per year
+
+item    lead  float  saved   gain     q R  carry    cost  decision
+------  ----  -----  -----  -----  ------  -----  ------  --------
+item_A   330     10     80  9.600   0.600  1.973   2.573     early
+item_B   310     30     60  7.200   7.500  0.789   8.289      wait
+item_C   270     70     20  2.400   0.150  1.184   1.334     early
+item_D   330     10     80  9.600  12.000  0.493  12.493      wait
+item_E   210    130      0  0.000   1.800  1.578   3.378      wait
+
+Break-even probability of a design change: q* = (gain - carry) / R
+item    q assumed       q*   q*/q
+------  ---------  -------  -----
+item_A      0.100   1.2712  12.71
+item_B      0.250   0.2137   0.85
+item_C      0.050   0.4055   8.11
+item_D      0.300   0.2277   0.76
+item_E      0.150  -0.1315  -0.88
+
+The same decision against the cost of a project day (item B)
+cu per day  gain cu  cost cu  decision
+----------  -------  -------  --------
+0.02          1.200    8.289      wait
+0.05          3.000    8.289      wait
+0.08          4.800    8.289      wait
+0.12          7.200    8.289      wait
+0.20         12.000    8.289     early

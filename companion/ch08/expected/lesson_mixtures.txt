@@ -1,0 +1,28 @@
+Moderators at 1 eV (ENDF/B-VIII.0 elastic, Lamarsh densities)
+moderator  N mol 1/cm3  Sigma_s  xi-bar  xiSigma_s  l_s cm
+---------  -----------  -------  ------  ---------  ------
+H2O         3.3428e+22   1.4931  0.9253     1.3816   0.670
+D2O         3.3076e+22   0.3501  0.5092     0.1783   2.857
+Be          1.2362e+23   0.7608  0.2080     0.1582   1.314
+graphite    8.0221e+22   0.3809  0.1589     0.0605   2.625
+
+microscopic elastic cross sections at 1 eV (b)
+H-1 20.436  H-2 3.395  Be-9 6.154  C-12 4.748  O-16 3.794
+the same, average over 2 to 2.5 MeV (b)
+H-1 2.728  H-2 2.444  Be-9 1.874  C-12 1.763  O-16 1.008
+
+water, thermal diffusion time t_d = 1/(v Sigma_a(v)), 1/v absorber
+Sigma_a at 2200 m/s (Ch 6 data) .. 0.02224 1/cm
+t_d = 1/(v0 Sigma_a(v0)) ......... 204.4 us
+Lamarsh Maxwellian-averaged Sigma_a .. 0.0197 1/cm
+Maxwellian mean speed (2/sqrt pi) v0 .. 2482 m/s
+t_d = 1/(v_bar Sigma_a_bar) ...... 204.5 us
+wrong pairing 1/(v0 Sigma_a_bar) .. 230.7 us
+
+heavy water with a weight fraction w of light water
+(Sigma_a Maxwellian-averaged, x sqrt(pi)/2, as in the MR table)
+w       Sigma_a 1/cm  x pure    MR
+------  ------------  ------  ----
+0.0000     3.535e-05    1.00  5043
+0.0025     8.947e-05    2.53  1992
+0.0100     2.518e-04    7.12   708

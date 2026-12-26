@@ -1,0 +1,22 @@
+moderator temperature ............ 311.15 K
+Lu-176 g(T) from resonance parameters .. 1.8280
+
+position   target  sig0 b  I0 b      g      R 1/s  thermal  A_sat GBq/mg
+---------  ------  ------  ----  -----  ---------  -------  ------------
+in-core    Lu-176    2020  1087  1.828  1.207e-07    0.948         413.2
+in-core     Mo-98    0.13   6.7  1.000  4.249e-11    0.095        0.2614
+in-core     Co-59   37.18    74  1.000  1.577e-09    0.731         16.12
+in-core    Te-130   0.195   0.4  1.000  8.341e-12    0.725       0.03867
+flux trap  Lu-176    2020  1087  1.828  5.984e-07    0.987          2048
+flux trap   Mo-98    0.13   6.7  1.000  6.741e-11    0.309        0.4146
+flux trap   Co-59   37.18    74  1.000  6.464e-09    0.920         66.05
+flux trap  Te-130   0.195   0.4  1.000  3.398e-11    0.918        0.1575
+R per target atom; thermal = share of R from the thermal term;
+A_sat = R x atoms of the target nuclide in 1 mg (no burn-up)
+
+in-core: effect of halving f (twice the epithermal flux)
+target      R 1/s   change
+------  ---------  -------
+Te-130  8.341e-12  +27.5 %
+Lu-176  1.207e-07   +5.2 %
+Mo-98   4.249e-11  +90.5 %

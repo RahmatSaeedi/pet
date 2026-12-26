@@ -1,0 +1,22 @@
+FDG patients per working day 17.2; CCF beta = 0.10
+
+configuration                 avail.  days lost/a  patients/a
+---------------------------  -------  -----------  ----------
+1 regional supplier          0.95000        12.50         215
+2 identical, independent     0.99750         0.63          11
+2 identical suppliers, CCF   0.99297         1.76          30
+on-site cyclotron            0.97000         7.50         129
+cyclotron + regional backup  0.99850         0.38           6
+
+CCF days / independent days (same pair) .. 2.8
+cyclotron + backup, shared beta 0.02: days .. 0.51
+same: patients per year .......... 8.8
+
+The comparison of the book: like pair beta 0.1, unlike pair 0.02
+way                          hole  days lost/a  patients/a
+------------------------  -------  -----------  ----------
+one supplier              0.05000        12.50       215.5
+cyclotron alone           0.03000         7.50       129.3
+two like suppliers        0.00703         1.76        30.3
+two unlike suppliers      0.00340         0.85        14.7
+cyclotron and a supplier  0.00204         0.51         8.8

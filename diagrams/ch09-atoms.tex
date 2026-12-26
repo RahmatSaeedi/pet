@@ -1,0 +1,17 @@
+% Chapter 9: the meat of the LEU plate by mass and by atoms
+% (companion/ch09/expected/story.txt: 4.40 and 1.71 g/cm3; 4.6/18.0/77.4 %).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1.15mm, y=1mm]
+  \foreach \y/\a/\b/\lab in {0/14.4/57.6/{از هر ۱۰۰ گرم}, -17/4.6/18.0/{از هر ۱۰۰ اتم}} {
+    \fill[c2!75] (100,\y) rectangle (100-\a,\y+11);
+    \fill[c2!30] (100-\a,\y) rectangle (100-\a-\b,\y+11);
+    \fill[cRule!60] (100-\a-\b,\y) rectangle (0,\y+11);
+    \draw[cInkB] (0,\y) rectangle (100,\y+11);
+    \node[anchor=west, text=cInk] at (102,\y+5.5) {\lab};
+  }
+  \node[text=cInk] at (92.8,5.5) {۱۴}; \node[text=cInk] at (56.8,5.5) {۵۸ اورانیم ۲۳۸}; \node[text=cInk] at (14,5.5) {۲۸ آلومینیم};
+  \node[text=cInk] at (97.7,-11.5) {۵}; \node[text=cInk] at (86.4,-11.5) {۱۸}; \node[text=cInk] at (38.7,-11.5) {۷۷ آلومینیم};
+  \node[note, anchor=south] at (92.8,12) {اورانیم ۲۳۵};
+\end{tikzpicture}}
+\end{document}

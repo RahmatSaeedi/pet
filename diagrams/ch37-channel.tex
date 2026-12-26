@@ -1,0 +1,14 @@
+% Chapter 37: the forces on the water of a core cooled downward.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \fill[c1!14] (0,0) rectangle (3.0,4.2);
+  \foreach \x in {0.6,1.4,2.2} \fill[c5!45] (\x,0.6) rectangle (\x+0.2,3.6);
+  \draw[cInkB, line width=0.8pt] (0,0) -- (0,4.2) (3.0,0) -- (3.0,4.2);
+  \draw[flow, draw=c1, line width=1.4pt] (1.1,4.9) -- (1.1,3.75);
+  \node[note, anchor=west] at (1.25,4.75) {آب، رو به پایین};
+  \draw[flow] (4.2,3.9) -- (4.2,2.6); \node[note, anchor=west] at (4.4,3.25) {فشار پمپ: رو به پایین، با مربع سرعت پمپ};
+  \draw[flow] (4.2,1.9) -- (4.2,2.4); \node[note, anchor=west] at (4.4,2.1) {اصطکاک: خلاف جهت حرکت};
+  \draw[flow, draw=c5] (4.2,0.5) -- (4.2,1.5); \node[note, anchor=west] at (4.4,1.0) {شناوری آب گرم: همیشه رو به بالا};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 36: probability that a standby valve has already failed, tested every year. Data: ch36-standby.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=36, ymin=0, ymax=2.3, xtick={0,12,24,36},
+      xlabel={زمان (ماه)}, ylabel={احتمال خرابی پنهان (درصد)}]
+    \addplot[s1] table[x=month, y=q, col sep=comma] {data/ch36-standby.csv};
+    \addplot[s2, domain=0:36] {0.871};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.5,0.9) {میانگین $0.87$};
+    \node[note, text=cInk, anchor=south] at (axis cs:12,1.85) {آزمون};
+    \node[note, text=cInk, anchor=south] at (axis cs:24,1.85) {آزمون};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

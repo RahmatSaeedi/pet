@@ -1,0 +1,19 @@
+tracer                c_E mSv/MBq  A MBq  E mSv  coefficient
+--------------------  -----------  -----  -----  -----------
+[18F]FDG                   0.0190    250   4.75     ICRP 128
+[18F]DCFPyL                0.0116    333   3.86     US label
+[68Ga]PSMA-11              0.0169    185   3.13     US label
+[68Ga]DOTATATE             0.0210    150   3.15     US label
+[64Cu]DOTATATE             0.0320    148   4.74     US label
+[82Rb]Cl rest+stress       0.0011   2220   2.44     ICRP 128
+A = planning activity (teaching), not an administration rule;
+CT dose not included
+
+[18F]FDG at 250 MBq on three dosimetric bases:
+basis                        c_E  E mSv
+------------------------  ------  -----
+ICRP 128 (ICRP 60 w_T)    0.0190   4.75
+revised model, ICRP 103   0.0170   4.25
+voxel phantoms, ICRP 103  0.0159   3.98
+spread of E across the bases ..... 16.3 %
+FDG E at half activity (LAFOV) ... 2.38 mSv

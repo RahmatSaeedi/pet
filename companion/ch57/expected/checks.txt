@@ -1,0 +1,11 @@
+Chapter 57 checks: what each pair of routes differs by
+wall_residual: +4.441e-16 relative  [re-run]
+kerma_1m: -1.501e-04 relative  [consistency]
+mu_pb_511: -2.138e-03 relative  [not independent]
+decay: +2.613e-07 s  [same model, exact vs numerical]
+disc: +1.077e-01 relative  [same model, exact vs expanded]
+glass_one_energy: +9.004e-02 relative  [same model, exact vs truncated]
+erlang: +1.691e-02 relative  [same model, exact vs numerical]
+mc_pair: -1.173e-02 relative  [same model, exact vs numerical]
+mm1: -2.220e-16 relative  [consistency]
+erlang simulation: n = 400000, rel. s.e. 1.14e-02 (batch means)

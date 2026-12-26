@@ -1,0 +1,17 @@
+% Chapter 28: hill-valley sectors and the flower-shaped orbit (concept sketch).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \k in {0,2,4,6}{
+    \fill[c1!14] (0,0) -- ({3*cos(45*\k-22.5)},{3*sin(45*\k-22.5)}) arc (45*\k-22.5:45*\k+22.5:3) -- cycle;
+  }
+  \foreach \k in {1,3,5,7}{
+    \fill[c2!10] (0,0) -- ({3*cos(45*\k-22.5)},{3*sin(45*\k-22.5)}) arc (45*\k-22.5:45*\k+22.5:3) -- cycle;
+  }
+  \draw[sLimit] (0,0) circle (2);
+  \draw[sInk, domain=0:360, samples=240, smooth, variable=\t] plot ({(2+0.22*cos(4*\t))*cos(\t)},{(2+0.22*cos(4*\t))*sin(\t)});
+  \node[note] at (3.45,0) {تپه};
+  \node[note] at (2.45,2.45) {دره};
+  \node[note] at (0,0) {$\bar B$};
+\end{tikzpicture}}
+\end{document}

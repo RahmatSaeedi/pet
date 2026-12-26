@@ -1,0 +1,19 @@
+dead time tau_d (HS-1) ........... 14 ns
+singles per kBq/mL ............... 0.80 Mcps
+
+a kBq/mL  n Mcps  m par  m non      L    L^2
+--------  ------  -----  -----  -----  -----
+1            0.8    0.8    0.8  0.989  0.978
+5            4.0    3.8    3.8  0.946  0.894
+10           8.0    7.2    7.2  0.894  0.799
+20          16.0   12.8   13.1  0.799  0.639
+30          24.0   17.2   18.0  0.715  0.511
+40          32.0   20.4   22.1  0.639  0.408
+60          48.0   24.5   28.7  0.511  0.261
+
+paralyzable maximum at n = 1/tau .. 71.4 Mcps
+observed maximum n/e ............. 26.3 Mcps
+concentration of that maximum .... 89.3 kBq/mL
+n_obs = 20 Mcps: true rate, low .. 30.8 Mcps
+n_obs = 20 Mcps: true rate, high .. 137.9 Mcps
+repeated correction from 20 Mcps: 20.0, 26.5, 29.0, 30.0, 30.4

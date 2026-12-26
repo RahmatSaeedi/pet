@@ -1,0 +1,16 @@
+% Chapter 37: level of the teaching pool draining through a 10 cm opening at
+% three heights. Data: data/ch37-drain.csv (companion/ch37/l_loca.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=70mm, xmin=0, xmax=3.5, ymin=-0.3, ymax=10.5,
+      xlabel={زمان از آغاز نشت ($\mathrm{h}$)}, ylabel={تراز آب بالای کف ($\mathrm{m}$)}]
+    \fill[c5!16] (axis cs:0,0.9) rectangle (axis cs:3.5,1.5);
+    \addplot[s1] table[x=t_h, y=z0, col sep=comma] {data/ch37-drain.csv};
+    \addplot[s2] table[x=t_h, y=z1, col sep=comma] {data/ch37-drain.csv};
+    \addplot[s3] table[x=t_h, y=z3, col sep=comma] {data/ch37-drain.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.7,1.85) {نوار سرخ: قلب};
+    \legend{{روزنه در کف}, {در $1$ متری}, {در $3$ متری}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

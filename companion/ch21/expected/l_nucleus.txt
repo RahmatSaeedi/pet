@@ -1,0 +1,19 @@
+Superheat a vapour nucleus needs at 1.7 bar (Young-Laplace +
+Clausius-Clapeyron, dT = 2 sigma T_sat / (r rho_v h_fg))
+T_sat ............................ 115.15 C
+surface tension sigma ............ 0.055941 N/m
+vapour density rho_v ............. 0.96976 kg/m3
+latent heat h_fg ................. 2215.58 kJ/kg
+r um   dp bar   dp/p  linear K  exact K  lin/ex-1
+-----  ------  -----  --------  -------  --------
+0.50   2.2376  1.316     40.44    27.90    +0.450
+1.00   1.1188  0.658     20.22    16.26    +0.243
+2.00   0.5594  0.329     10.11     8.96    +0.128
+4.88   0.2293  0.135      4.14     3.93    +0.055
+7.00   0.1598  0.094      2.89     2.78    +0.039
+10.00  0.1119  0.066      2.02     1.97    +0.028
+50.00  0.0224  0.013      0.40     0.40    +0.006
+exact = T_sat(p + 2 sigma/r) - T_sat(p), IAPWS-IF97 Region 4
+IF97 T_sat at 1.5 / 1.7 / 2.0 bar .. 111.35 / 115.15 / 120.21 C
+dT_sat/dp, Clausius-Clapeyron .... 18.05 K/bar
+dT_sat/dp, NIST 1.6 -> 1.8 bar ... 18.05 K/bar

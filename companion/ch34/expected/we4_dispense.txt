@@ -1,0 +1,24 @@
+WE 34-4: finger photon dose at the dispensing station
+one syringe, point source, no shield (uGy) .. 700.6
+same, 2.5 cm line source (uGy) ... 626.1
+line / point ..................... 0.8938
+syringes per year ................ 3750
+
+distance and time sensitivity, unshielded, per year (mGy)
+r (cm)   t (s)   per syringe (uGy)   per year (mGy)
+   1.0       30             2802.3         10508.7
+   2.0       30              700.6          2627.2
+   4.0       30              175.1           656.8
+   2.0       10              233.5           875.7
+   2.0       60             1401.2          5254.3
+
+tungsten wall (narrow beam, no buildup), r = 2 cm, t = 30 s
+W   0.0 mm: transmission 1.0000,    700.6 uGy per syringe,   2627.2 mGy/a
+W   1.0 mm: transmission 0.7721,    540.9 uGy per syringe,   2028.3 mGy/a
+W   3.0 mm: transmission 0.4602,    322.4 uGy per syringe,   1209.0 mGy/a
+W   6.0 mm: transmission 0.2118,    148.4 uGy per syringe,    556.4 mGy/a
+W  12.0 mm: transmission 0.0449,     31.4 uGy per syringe,    117.8 mGy/a
+
+a remote dispenser changes the distance, not the source:
+r =   30 cm:    3.114 uGy per syringe, factor 4.44e-03 of the 2 cm case
+r =   50 cm:    1.121 uGy per syringe, factor 1.60e-03 of the 2 cm case

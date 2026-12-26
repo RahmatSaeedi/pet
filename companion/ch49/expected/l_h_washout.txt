@@ -1,0 +1,12 @@
+Chapter 49, lesson h: can dilution wash a population out? (classroom)
+cycles of concentration used ..... 4.0
+blowdown B ....................... 1.2187 kg/s
+drift D .......................... 0.09207 kg/s
+water in the circuit ............. 99568 kg
+dilution rate (B+D)/V ............ 1.316e-05 1/s
+dilution time 1/dil .............. 21.1 h
+classroom doubling time (A-967) .. 2.0 h
+growth rate mu = ln2/t_d ......... 9.627e-05 1/s
+mu / dilution rate ............... 7.3
+blowdown that WOULD wash out ..... 9.5 kg/s
+that blowdown / evaporation ...... 2.4

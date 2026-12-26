@@ -1,0 +1,18 @@
+% Chapter 37: the answer of the puzzle: power and energy of the two sheets.
+% Values: expected/l_race.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=l, ybar, bar width=12mm, width=66mm, height=58mm, ymin=0, ymax=175,
+      xtick={1,2}, xmin=0.4, xmax=2.6, xticklabels={{برگه یک},{برگه دو}}, xticklabel style={text=cInk},
+      title={بیشینه توان ($\mathrm{MW}$)}, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}]
+    \addplot[draw=c1, fill=c1!55] coordinates {(1,148.5) (2,0.1)};
+  \end{axis}
+  \begin{axis}[bookplot, at={(l.outer south east)}, anchor=outer south west, xshift=8mm, ybar, bar width=12mm,
+      width=66mm, height=58mm, ymin=0, ymax=38, xtick={1,2}, xmin=0.4, xmax=2.6,
+      xticklabels={{برگه یک},{برگه دو}}, xticklabel style={text=cInk},
+      title={انرژی آزادشده ($\mathrm{MJ}$)}, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}]
+    \addplot[draw=c2, fill=c2!45] coordinates {(1,6.0) (2,31.7)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

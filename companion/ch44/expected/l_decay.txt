@@ -1,0 +1,35 @@
+time to reach a decay factor DF = 2^(t/T) by waiting only:
+nuclide    T1/2 h     DF=10     DF=100    DF=1000   (hours)
+C-11         0.339      1.13      2.25      3.38
+Ga-68        1.128      3.75      7.50     11.25
+F-18         1.829      6.08     12.15     18.23
+Cu-64       12.701     42.19     84.38    126.57
+Zr-89       78.410    260.47    520.94    781.42
+Mo-99       65.924    218.99    437.99    656.98
+I-131      192.605    639.82   1279.64   1919.46
+
+F-18 lambda ...................... 0.37887 1/h
+F-18 DF after 12 h ............... 94.30
+F-18 DF after 24 h ............... 8892.28
+
+wait t, then wipe n cycles (stainless 90 %, bare concrete 60 %):
+  stainless     wait    0 h -> cycles for total DF 10^4: 21
+  stainless     wait    6 h -> cycles for total DF 10^4: 11
+  stainless     wait   12 h -> cycles for total DF 10^4: 3
+  stainless     wait   18 h -> cycles for total DF 10^4: 2
+  bare_concrete wait    0 h -> cycles for total DF 10^4: 179
+  bare_concrete wait    6 h -> cycles for total DF 10^4: 134
+  bare_concrete wait   12 h -> cycles for total DF 10^4: 90
+  bare_concrete wait   18 h -> cycles for total DF 10^4: 46
+
+Ga-66 per Ga-68 (activity ratio) read from Chapter 29 at 3 h after EOB:
+  ratio at 3 h ................... 0.00362
+  at    3 h: ratio    0.0036  Ga-68 reduced by      1.00  Ga-66 share 0.0036
+  at    6 h: ratio    0.0184  Ga-68 reduced by      6.31  Ga-66 share 0.0180
+  at   12 h: ratio    0.4723  Ga-68 reduced by    251.63  Ga-66 share 0.3208
+  at   24 h: ratio  312.3420  Ga-68 reduced by 399759.48  Ga-66 share 0.9968
+Zr-88 per Zr-89 (ratio at 24 h after EOB, Chapter 29):
+  at    24 h: ratio  0.00036  (Zr-89 down by      1.00)
+  at   240 h: ratio  0.00228  (Zr-89 down by      6.75)
+  at   720 h: ratio  0.13470  (Zr-89 down by    469.97)
+time at which Zr-88 activity equals Zr-89 .. 956.0 h

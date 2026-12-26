@@ -1,0 +1,21 @@
+% Chapter 17: absolute error of the finite-difference sensitivity of k_inf
+% to Sigma_a2 against the relative step (forward and central).
+% Data: diagrams/data/ch17-fd.csv (companion/ch17/lessons_bc.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=3e-13, xmax=0.3, ymin=1e-12, ymax=1,
+      xtick={1e-12,1e-10,1e-8,1e-6,1e-4,1e-2},
+      xticklabels={$10^{-12}$,$10^{-10}$,$10^{-8}$,$10^{-6}$,$10^{-4}$,$10^{-2}$},
+      ytick={1e-12,1e-9,1e-6,1e-3,1}, yticklabels={$10^{-12}$,$10^{-9}$,$10^{-6}$,$10^{-3}$,$1$},
+      xlabel={گام نسبی $\varepsilon$},
+      ylabel={خطای مطلق حساسیت}]
+    \addplot[s1, mark=*, mark size=1.4pt] table[x=eps, y=fw, col sep=comma] {data/ch17-fd.csv};
+    \addplot[s2, mark=square*, mark size=1.3pt] table[x=eps, y=ce, col sep=comma] {data/ch17-fd.csv};
+    \legend{پیشرو, مرکزی}
+    \node[note, anchor=south] at (axis cs:1e-3,4e-2) {پیشرو};
+    \node[note, anchor=north] at (axis cs:3e-4,1e-8) {مرکزی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

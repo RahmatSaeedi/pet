@@ -1,0 +1,27 @@
+% Chapter 16, lesson d-urr: U-238 total cross section at 293.6 K, 100-1000 eV
+% (single-level, ENDF/B-VIII.0 levels), and the four bands of the probability
+% table. Data: diagrams/data/ch16-ladder.csv (l_figs.py ladder).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=p, width=100mm, height=72mm, ymode=log, xmin=100, xmax=1000, ymin=0.64, ymax=6070, xtick={200,400,600,800},
+      xlabel={انرژی نوترون $E$ ($\mathrm{eV}$)}, ylabel={سطح مقطع کل $\sigma_t$ ($\mathrm b$)}, ymajorgrids=false, axis on top]
+    \fill[c1!12] (axis cs:100,0.64) rectangle (axis cs:1000,6.33);
+    \fill[c1!4] (axis cs:100,6.33) rectangle (axis cs:1000,62.4);
+    \fill[c2!10] (axis cs:100,62.4) rectangle (axis cs:1000,615);
+    \fill[c2!22] (axis cs:100,615) rectangle (axis cs:1000,6070);
+    \addplot[color=cInk, line width=0.45pt] table[x=E, y=st, col sep=comma] {data/ch16-ladder.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(p.south east)}, anchor=south west, xshift=6mm, width=52mm, height=72mm, ymode=log, xmin=0, xmax=1, ymin=0.64, ymax=6070,
+      yticklabels={}, ymajorgrids=false, xlabel={احتمال نوار $p$}, xtick={0,0.5,1}]
+    \fill[c1!50] (axis cs:0,0.64) rectangle (axis cs:0.0448,6.33);
+    \fill[c1!35] (axis cs:0,6.33) rectangle (axis cs:0.9038,62.4);
+    \fill[c2!45] (axis cs:0,62.4) rectangle (axis cs:0.0397,615);
+    \fill[c2!80] (axis cs:0,615) rectangle (axis cs:0.0117,6070);
+    \node[note, anchor=west, text=cInk] at (axis cs:0.10,2.0) {$0.045$};
+    \node[note, text=cInk] at (axis cs:0.45,19.9) {$0.904$};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.10,196) {$0.040$};
+    \node[note, anchor=west, text=cInk] at (axis cs:0.10,1930) {$0.012$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

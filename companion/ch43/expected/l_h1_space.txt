@@ -1,0 +1,23 @@
+allowances (circ + services + structure) .. 0.610
+eta = 1/(1+allowances) ........... 0.6211
+registered eta for F ............. 0.6200
+
+unit  net m2   eta  gross m2  floors  footprint m2
+----  ------  ----  --------  ------  ------------
+R       1400  0.58      2414       1          2414
+C        900  0.60      1500       1          1500
+P       1100  0.55      2000       2          1000
+F       1000  0.62      1613       1          1613
+T       1300  0.65      2000       1          2000
+W        600  0.70       857       1           857
+L        500  0.75       667       1           667
+M        800  0.70      1143       1          1143
+A       1200  0.72      1667       2           833
+
+net total ........................ 8800 m2
+gross total ...................... 13860 m2
+campus net-to-gross .............. 0.6349
+footprint total .................. 12027 m2
+site area (x3.5) ................. 42093 m2
+site area ........................ 4.21 ha
+gross share of the three largest .. 0.463

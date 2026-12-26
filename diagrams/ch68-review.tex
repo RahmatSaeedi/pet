@@ -1,0 +1,10 @@
+% Chapter 68: lesson g-gov: new payment over the first plan against the year of the first review (l_fund.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=58mm, ybar, bar width=10mm, xmin=-0.6, xmax=2.6, ymin=0, ymax=4, xtick={0,1,2}, xticklabels={سال $10$,سال $20$,سال $30$}, xlabel={نخستین بازبینی}, ylabel={پرداخت تازه تقسیم بر پرداخت برنامه اول}, nodes near coords, nodes near coords style={anchor=south, font=\footnotesize, text=cInk}, point meta=explicit symbolic]
+    \addplot[draw=c1, fill=c1!30] coordinates {(0,1.072) [$1.07$] (1,1.497) [$1.50$] (2,3.443) [$3.44$]};
+    \draw[sLimit] (axis cs:-0.6,1) -- (axis cs:2.6,1);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

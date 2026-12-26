@@ -1,0 +1,45 @@
+U-235 per control element (17/23) .. 288.3 g
+
+Half cells of the control element (cm; water flux = fuel-cell
+water flux; Al plate at the printed density)
+half cell         count   plate   water   extra
+----------------  -----  ------  ------  ------
+fuel (meat+clad)     17  0.0635  0.1115  0.0402
+Al plate              4  0.0635  0.1115  0.0402
+water only            2  0.0000  0.1750  0.0402
+extra region: water / Al fraction .. 0.2561
+  Al fraction .................... 0.7439
+
+Thermal absorption per half cell (unit area, meat flux = 1)
+quantity               value
+------------------  --------
+uranium, fuel cell  0.007358
+all, fuel cell      0.008143
+Al-plate cell       0.000750
+water-only cell     0.000925
+
+Slowing-down power xi Sigma_p per half cell (unit area)
+half cell        xi Sigma_p t
+---------------  ------------
+fuel cell            0.168821
+Al-plate cell        0.168706
+water-only cell      0.256191
+
+factor   standard  control
+-------  --------  -------
+eta       2.03612  2.03612
+f         0.90362  0.87303
+p         0.93295  0.95209
+epsilon   1.00574  1.00574
+k_inf     1.72637  1.70214
+k_inf control / standard ......... 0.9860
+standard constants overestimate by .. 1.42 %
+k_inf control, Al plates at 2.70 .. 1.69899
+
+Two zones in diffusion: 17 fuel cells beside the 6 other positions
+water absorption  flux ratio       f       p   k_inf  std/control - 1, %
+----------------  ----------  ------  ------  ------  ------------------
+lattice spectrum       1.603  0.8562  0.9521  1.6693                +3.4
+thick water            1.580  0.8454  0.9521  1.6483                +4.7
+width of the six positions ....... 2.58 cm
+mesh estimate of f ............... 4.7e-05

@@ -1,0 +1,19 @@
+Chain Te-131m -(IT)-> Te-131 -> I-131 (only the IT branch):
+N_k(t) / N_1(0) = sum_i c[k][i] exp(-lambda_i t)
+member        c[k][1]       c[k][2]      c[k][3]
+-------  ------------  ------------  -----------
+Te-131m   1.00000e+00   0.00000e+00  0.00000e+00
+Te-131    3.28680e-03  -3.28680e-03  0.00000e+00
+I-131    -3.17014e-01   3.29393e-03  3.13720e-01
+
+member   recursion, 24 h  product formula, 24 h
+-------  ---------------  ---------------------
+Te-131m     6.063386e-01           6.063386e-01
+Te-131      1.992915e-03           1.992915e-03
+I-131       9.554303e-02           9.554303e-02
+
+I-131 atoms at 24 h per initial Te-131m atom (superposition):
+IT path (via Te-131) ............. 0.09554
+direct beta path, two-member ..... 0.27846
+sum .............................. 0.37400
+whole network, matrix exponential .. 0.37400

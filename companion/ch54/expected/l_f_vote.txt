@@ -1,0 +1,10 @@
+false alarms of one detector ..... 0.5000 1/a
+both of two false within the window .. 9.5064e-07 1/a
+years between such coincidences .. 1.052e+06 a
+miss, one detector (1oo1) ........ 0.0200
+miss, 1oo2 (both miss) ........... 0.00040
+miss, 2oo2 (either misses) ....... 0.03960
+false alarm rate 1oo2 = 2 lambda .. 1.0000 1/a
+false alarm 1oo2 / 1oo1 .......... 2.0
+window x10: 2oo2 rate ............ 9.5064e-06 1/a
+lambda x2: 2oo2 rate ............. 3.8026e-06 1/a

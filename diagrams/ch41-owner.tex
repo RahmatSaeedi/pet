@@ -1,0 +1,15 @@
+% Chapter 41: lesson f-bim: four copies against one owner.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{scope}[xshift=75mm]
+    \node[blkWarn] (a) at (0,0) {محاسبه\\$216$}; \node[blkWarn] (b) at (4,0) {معماری\\$216$}; \node[blkWarn] (c) at (0,-2.6) {سازه\\$216$}; \node[blkWarn, line width=1.2pt] (d) at (4,-2.6) {سفارش در\\$203$};
+    \foreach \u/\v in {a/b,a/c,a/d,b/c,b/d,c/d} \draw[cInkB, line width=0.6pt] (\u) -- (\v);
+    \node[note, text=cInk] at (2,-4.1) {چهار نسخه، شش جفت};
+  \end{scope}
+  \node[blkA, line width=1.1pt] (o) at (0,0) {محاسبه\\$216$، ویرایش ۳}; 
+  \node[blk] (e) at (4,0) {معماری}; \node[blk] (f) at (0,-2.6) {سازه}; \node[blk] (g) at (4,-2.6) {سفارش در};
+  \foreach \v in {e,f,g} \draw[flowinfo] (\v) -- (o);
+  \node[note, text=cInk] at (2,-4.1) {یک مالک، سه ارجاع};
+\end{tikzpicture}}
+\end{document}

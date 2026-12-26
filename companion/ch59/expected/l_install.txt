@@ -1,0 +1,41 @@
+cyclotron body dimensions ........ 2x2.2x1.6 m
+door clear opening ............... 1.2x2.2 m
+whole body through the door? ..... 0
+whole body through the roof hatch? .. 0
+body mass (teaching) ............. 22.0 t
+heaviest single lift (half yoke) .. 11.0 t
+crane rating (teaching) .......... 15.0 t
+rating / heaviest lift ........... 1.364
+snatch factor of Chapter 56 (1 + v/sqrt(g delta)) .. 1.1505
+rating / (heaviest lift x snatch factor) .. 1.185
+roof plug mass, overlap margin 0 m each side .. 6.76 t
+roof plug mass, overlap margin 0.2 m each side .. 11.18 t
+roof plug mass, overlap margin 0.4 m each side .. 16.70 t
+plug with 0.2 m margin / crane rating .. 0.745
+plug cut into 1 equal pieces: piece mass .. 11.18 t
+plug cut into 2 equal pieces: piece mass .. 5.59 t
+plug cut into 4 equal pieces: piece mass .. 2.79 t
+vault floor area ................. 30.0 m2
+floor left after the body ........ 25.60 m2
+distance from body edge to wall if centred (short side) .. 1.40 m
+longest zero-width rod round a corner of two corridors of width w .. 3.3941 m
+  ratio to the corridor width (2 sqrt 2) .. 2.8284
+  same, numerical minimum over the tilt angle .. 3.3941 m
+
+piece        dims m      t  t/crane  door  hatch   L m  Lmax m  turn
+--------  ---------  -----  -------  ----  -----  ----  ------  ----
+whole     1.6x2x2.2  22.00    1.467     0      0  2.00   0.000     0
+half/1.6  0.8x2x2.2  11.00    0.733     1      0  2.00   1.794     0
+half/2.0  1x1.6x2.2  11.00    0.733     1      0  1.60   1.394     0
+half/2.2  1.1x1.6x2  11.00    0.733     1      0  1.60   1.194     0
+quarter   0.8x1x2.2   5.50    0.367     1      1  1.00   1.794     1
+corner limit, width 0.8 m, closed form 2 sqrt2 w - 2b .. 1.7941 m
+  numerical minimum .............. 1.7941 m
+corner limit, part width 0 m ..... 3.394 m
+corner limit, part width 0.2 m ... 2.994 m
+corner limit, part width 0.4 m ... 2.594 m
+corner limit, part width 0.6 m ... 2.194 m
+corner limit, part width 0.8 m ... 1.794 m
+corner limit, part width 1 m ..... 1.394 m
+corridors 1.2 and 2.0: ladder closed form .. 4.4776 m
+  numerical minimum .............. 4.4776 m

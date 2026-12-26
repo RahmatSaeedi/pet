@@ -1,0 +1,11 @@
+% Chapter 50: one corrosion current, three consequences
+% Numbers and data: companion/ch50/l_d.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={text width=33mm, minimum width=36mm, minimum height=13mm}}
+  \node[blkA, b] (i) at (10.5,0) {جریان خوردگی\\$0.042$ آمپر}; \node[blk, b] (e) at (5.4,1.8) {اگر همه یون بماند:\\$0.037$ هم‌ارز در روز}; \node[blk, b] (g) at (5.4,0) {اگر همه اکسید شود:\\$0.22$ گرم ذره در روز}; \node[blk, b] (p) at (5.4,-1.8) {عمق: $1.1$ میکرومتر\\در سال};
+  \node[blkC, b] (r) at (0.3,1.8) {رزین می‌گیرد}; \node[blkD, b] (f) at (0.3,0) {به فیلتر می‌رود\\یا ته‌نشین می‌شود}; \node[blkWarn, b] (m) at (0.3,-1.8) {از فلز کم می‌شود};
+  \foreach \u in {e,g,p} \draw[flow] (i.west) -- (\u.east); \draw[flow] (e) -- (r); \draw[flow] (g) -- (f); \draw[flow] (p) -- (m);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,602 @@
+{
+ "budget.excess_cold_clean": {
+  "value": 0.05279700950776962,
+  "unit": "delta rho",
+  "note": "excess reactivity at 20 C without xenon, start of cycle, 10 MW core, all control absorbers out; = rho of ANL's k plus the worth of equilibrium xenon",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 (tag b): ANL keff of the LEU core, trap full of water; xenon of Chapter 14 (m), temperature and power of Chapter 13 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "budget.reduction.heating": {
+  "value": 0.0034509999999999996,
+  "unit": "delta rho, positive",
+  "note": "reactivity taken from the excess by: uniform heating from 20 to 38 C at zero power; start of cycle, 10 MW core, all control absorbers out",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 (tag b): ANL keff of the LEU core, trap full of water; xenon of Chapter 14 (m), temperature and power of Chapter 13 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "budget.reduction.power": {
+  "value": 0.0013380000000000002,
+  "unit": "delta rho, positive",
+  "note": "reactivity taken from the excess by: power defect from zero to 10 MW; start of cycle, 10 MW core, all control absorbers out",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 (tag b): ANL keff of the LEU core, trap full of water; xenon of Chapter 14 (m), temperature and power of Chapter 13 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "budget.reduction.xenon": {
+  "value": 0.031970000000000005,
+  "unit": "delta rho, positive",
+  "note": "reactivity taken from the excess by: equilibrium xenon, worth in the core (not the share); start of cycle, 10 MW core, all control absorbers out",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 (tag b): ANL keff of the LEU core, trap full of water; xenon of Chapter 14 (m), temperature and power of Chapter 13 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "budget.reduction.experiments": {
+  "value": 7.362999999999997e-05,
+  "unit": "delta rho, positive",
+  "note": "reactivity taken from the excess by: tellurium and lutetium targets and one capsule in the trap; start of cycle, 10 MW core, all control absorbers out",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 (tag b): ANL keff of the LEU core, trap full of water; xenon of Chapter 14 (m), temperature and power of Chapter 13 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "budget.reduction.burnup": {
+  "value": 0.015964379507769612,
+  "unit": "delta rho, positive",
+  "note": "reactivity taken from the excess by: what is left for the burnup of the fuel over one hot cycle; start of cycle, 10 MW core, all control absorbers out",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 (tag b): ANL keff of the LEU core, trap full of water; xenon of Chapter 14 (m), temperature and power of Chapter 13 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "budget.control_absorbers_at_start": {
+  "value": 0.04793437950776962,
+  "unit": "delta rho, positive",
+  "note": "what the control absorbers balance at the first moment at full power, before any xenon",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 (tag b): ANL keff of the LEU core, trap full of water; xenon of Chapter 14 (m), temperature and power of Chapter 13 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "cycle.hot_days.anl_reference": {
+  "value": 33.01346230537035,
+  "unit": "full-power days",
+  "note": "hot cycle length ON THE BASIS OF ANL's k; the same balance with the k of seven laboratories gives the range in laboratory.*.hot_days",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 (tag b): ANL keff of the LEU core, trap full of water; xenon of Chapter 14 (m), temperature and power of Chapter 13 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "cycle.reactivity_loss_per_day": {
+  "value": 0.0004835718035297577,
+  "unit": "delta rho per full-power day, positive",
+  "note": "ANL's loss over the 5 % burnup step divided by the 40.14 full-power days of that step (Chapter 14)",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 (tag b): ANL keff of the LEU core, trap full of water",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.INTERATOM.k_start": {
+  "value": 1.0278,
+  "unit": "-",
+  "note": "LEU benchmark core, start of cycle, equilibrium xenon, rods out, trap full of water; four decimals as printed",
+  "tag": "b",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.INTERATOM.hot_days": {
+  "value": 49.38690887705236,
+  "unit": "full-power days",
+  "note": "hot cycle length with the k and the burnup step of INTERATOM and this chapter's reductions by heating, power and targets",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16 (tag b) and the budget above (m)",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.ANL.k_start": {
+  "value": 1.0213,
+  "unit": "-",
+  "note": "LEU benchmark core, start of cycle, equilibrium xenon, rods out, trap full of water; four decimals as printed",
+  "tag": "b",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.ANL.hot_days": {
+  "value": 32.99015403677643,
+  "unit": "full-power days",
+  "note": "hot cycle length with the k and the burnup step of ANL and this chapter's reductions by heating, power and targets",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16 (tag b) and the budget above (m)",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.EIR.k_start": {
+  "value": 1.0178,
+  "unit": "-",
+  "note": "LEU benchmark core, start of cycle, equilibrium xenon, rods out, trap full of water; four decimals as printed",
+  "tag": "b",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.EIR.hot_days": {
+  "value": 28.976997380439563,
+  "unit": "full-power days",
+  "note": "hot cycle length with the k and the burnup step of EIR and this chapter's reductions by heating, power and targets",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16 (tag b) and the budget above (m)",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.OSGAE.k_start": {
+  "value": 1.032,
+  "unit": "-",
+  "note": "LEU benchmark core, start of cycle, equilibrium xenon, rods out, trap full of water; four decimals as printed",
+  "tag": "b",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.OSGAE.hot_days": {
+  "value": 54.79785915880547,
+  "unit": "full-power days",
+  "note": "hot cycle length with the k and the burnup step of OSGAE and this chapter's reductions by heating, power and targets",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16 (tag b) and the budget above (m)",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.CEA.k_start": {
+  "value": 1.0394,
+  "unit": "-",
+  "note": "LEU benchmark core, start of cycle, equilibrium xenon, rods out, trap full of water; four decimals as printed",
+  "tag": "b",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.CEA.hot_days": {
+  "value": 69.20490606563146,
+  "unit": "full-power days",
+  "note": "hot cycle length with the k and the burnup step of CEA and this chapter's reductions by heating, power and targets",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16 (tag b) and the budget above (m)",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.CNEA.k_start": {
+  "value": 1.0332,
+  "unit": "-",
+  "note": "LEU benchmark core, start of cycle, equilibrium xenon, rods out, trap full of water; four decimals as printed",
+  "tag": "b",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.CNEA.hot_days": {
+  "value": 56.71253393369951,
+  "unit": "full-power days",
+  "note": "hot cycle length with the k and the burnup step of CNEA and this chapter's reductions by heating, power and targets",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16 (tag b) and the budget above (m)",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.JAERI.k_start": {
+  "value": 1.0578,
+  "unit": "-",
+  "note": "LEU benchmark core, start of cycle, equilibrium xenon, rods out, trap full of water; four decimals as printed",
+  "tag": "b",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.JAERI.hot_days": {
+  "value": 132.56204616915875,
+  "unit": "full-power days",
+  "note": "hot cycle length with the k and the burnup step of JAERI and this chapter's reductions by heating, power and targets",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16 (tag b) and the budget above (m)",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.spread_rho_start": {
+  "value": 0.03715300808772681,
+  "unit": "delta rho",
+  "note": "highest minus lowest of the seven",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.sd_rho_start": {
+  "value": 0.012292358464423808,
+  "unit": "delta rho",
+  "note": "sample standard deviation of the seven",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "laboratory.sd_burnup_step": {
+  "value": 0.0015776607724790582,
+  "unit": "delta rho",
+  "note": "sample standard deviation of the loss over the burnup step, seven laboratories",
+  "tag": "m",
+  "source": "IAEA-TECDOC-233 Table 2-16, p. 66 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.four.model": {
+  "value": 0.14466821570100252,
+  "unit": "delta rho, positive",
+  "note": "the absorption of the blades is fitted so that FOUR rods reproduce ANL's worth; start of cycle, equilibrium xenon, trap full of water",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.three.model": {
+  "value": 0.09272077850548543,
+  "unit": "delta rho, positive",
+  "note": "any three of the four equal rods; the absorption of the blades is fitted so that FOUR rods reproduce ANL's worth; start of cycle, equilibrium xenon, trap full of water",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.one_alone.model": {
+  "value": 0.02530129823568028,
+  "unit": "delta rho, positive",
+  "note": "one rod with the other three out; the absorption of the blades is fitted so that FOUR rods reproduce ANL's worth; start of cycle, equilibrium xenon, trap full of water",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.lost_with_one_missing.model": {
+  "value": 0.05194743719551709,
+  "unit": "delta rho, positive",
+  "note": "worth of the fourth rod with the other three in; NOT the worth of one rod alone",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.pair.across_trap.model": {
+  "value": 0.057140537704768124,
+  "unit": "delta rho, positive",
+  "note": "two rods in, two out; the absorption of the blades is fitted so that FOUR rods reproduce ANL's worth; start of cycle, equilibrium xenon, trap full of water",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.pair.same_side.model": {
+  "value": 0.04787468508726367,
+  "unit": "delta rho, positive",
+  "note": "two rods in, two out; the absorption of the blades is fitted so that FOUR rods reproduce ANL's worth; start of cycle, equilibrium xenon, trap full of water",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.pair.opposite_corners.model": {
+  "value": 0.06174393313046311,
+  "unit": "delta rho, positive",
+  "note": "two rods in, two out; the absorption of the blades is fitted so that FOUR rods reproduce ANL's worth; start of cycle, equilibrium xenon, trap full of water",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.four.monte_carlo_water_trap": {
+  "value": 0.12576935621801333,
+  "unit": "delta rho, positive",
+  "note": "statistical error 0.0005 (one standard deviation), 20000000 histories per state; start of cycle, equilibrium xenon; 11 to 13 % below ANL's bank, cause not known",
+  "tag": "m",
+  "source": "research/ch15-montecarlo (continuous energy, explicit blades; nuclear data ENDF/B)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.four.monte_carlo_aluminium_trap": {
+  "value": 0.12876339082601795,
+  "unit": "delta rho, positive",
+  "note": "statistical error 0.00045 (one standard deviation), 20000000 histories per state; start of cycle, equilibrium xenon; 11 to 13 % below ANL's bank, cause not known",
+  "tag": "m",
+  "source": "research/ch15-montecarlo (continuous energy, explicit blades; nuclear data ENDF/B)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.three.monte_carlo": {
+  "value": 0.08288972966262254,
+  "unit": "delta rho, positive",
+  "note": "statistical error 0.00047 (one standard deviation), 20000000 histories per state; start of cycle, equilibrium xenon; 11 to 13 % below ANL's bank, cause not known",
+  "tag": "m",
+  "source": "research/ch15-montecarlo (continuous energy, explicit blades; nuclear data ENDF/B)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.one_alone.monte_carlo": {
+  "value": 0.023609460272164484,
+  "unit": "delta rho, positive",
+  "note": "statistical error 0.00044 (one standard deviation), 20000000 histories per state; start of cycle, equilibrium xenon; 11 to 13 % below ANL's bank, cause not known",
+  "tag": "m",
+  "source": "research/ch15-montecarlo (continuous energy, explicit blades; nuclear data ENDF/B)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.share_lost_with_one_missing.monte_carlo": {
+  "value": 0.34093858667020316,
+  "unit": "-",
+  "note": "statistical error 0.0035 (one standard deviation), 20000000 histories per state; start of cycle, equilibrium xenon; 11 to 13 % below ANL's bank, cause not known",
+  "tag": "m",
+  "source": "research/ch15-montecarlo (continuous energy, explicit blades; nuclear data ENDF/B)",
+  "retrieved": "2026-12-11"
+ },
+ "rods.share_lost_with_one_missing.model": {
+  "value": 0.3590798223632,
+  "unit": "-",
+  "note": "the absorption of the blades is fitted so that FOUR rods reproduce ANL's worth; start of cycle, equilibrium xenon, trap full of water",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "shutdown.all_rods_in": {
+  "value": -0.08974757394923111,
+  "unit": "rho",
+  "note": "cold, no xenon, start of cycle, four rods in; teaching result for a paper core; not a margin, limit or criterion",
+  "tag": "m",
+  "source": "IAEA-TECDOC-643 Vol. 3 App. G-1 (tag b): LEU core, aluminium block in the trap; xenon of Chapter 14 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "shutdown.one_rod_out": {
+  "value": -0.037786338933475196,
+  "unit": "rho",
+  "note": "the same state with three rods: ANL's bank times the model's ratio three over four; the sign of this number depends on the absolute value of k, which seven laboratories spread over 3715 pcm; teaching result for a paper core; not a margin, limit or criterion",
+  "tag": "m",
+  "source": "IAEA-TECDOC-643 Vol. 3 App. G-1 (tag b): LEU core, aluminium block in the trap; ratio from two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.above_trap.radial": {
+  "value": 1.0399984524582775,
+  "unit": "-",
+  "note": "power per plate over the core mean; 45 % burned element above the trap; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.above_trap.local": {
+  "value": 1.8039731997107031,
+  "unit": "-",
+  "note": "largest over mean power density in the element, NOT converged with the mesh; 45 % burned element above the trap; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.above_trap.radial_local": {
+  "value": 1.8761293359753384,
+  "unit": "-",
+  "note": "product; NOT converged with the mesh; 45 % burned element above the trap; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.half_beside_trap.radial": {
+  "value": 1.2863141128899396,
+  "unit": "-",
+  "note": "power per plate over the core mean; 45 % burned half element beside the trap; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.half_beside_trap.local": {
+  "value": 1.445076851316795,
+  "unit": "-",
+  "note": "largest over mean power density in the element, NOT converged with the mesh; 45 % burned half element beside the trap; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.half_beside_trap.radial_local": {
+  "value": 1.8588227480593504,
+  "unit": "-",
+  "note": "product; NOT converged with the mesh; 45 % burned half element beside the trap; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.control_element.radial": {
+  "value": 1.2402103465388574,
+  "unit": "-",
+  "note": "power per plate over the core mean; control element, 25 % burned, 17 plates; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.control_element.local": {
+  "value": 1.1209214765060154,
+  "unit": "-",
+  "note": "largest over mean power density in the element, NOT converged with the mesh; control element, 25 % burned, 17 plates; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.control_element.radial_local": {
+  "value": 1.3901784128203731,
+  "unit": "-",
+  "note": "product; NOT converged with the mesh; control element, 25 % burned, 17 plates; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.corner.radial": {
+  "value": 0.9930512309312685,
+  "unit": "-",
+  "note": "power per plate over the core mean; 5 % burned element at the corner of the core; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.corner.local": {
+  "value": 1.3819147924825073,
+  "unit": "-",
+  "note": "largest over mean power density in the element, NOT converged with the mesh; 5 % burned element at the corner of the core; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.corner.radial_local": {
+  "value": 1.3723121857168823,
+  "unit": "-",
+  "note": "product; NOT converged with the mesh; 5 % burned element at the corner of the core; trap full of water, rods out, horizontal plane, 12 mesh cells per lattice pitch",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.largest_radial_local.zero_cell_size": {
+  "value": 2.0999481199404477,
+  "unit": "-",
+  "note": "the largest product of the benchmark map, straight line through 12 and 16 cells per pitch to cell size zero",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "peaking.axial.no_rods": {
+  "value": 1.311143748055758,
+  "unit": "-",
+  "note": "largest over mean along the fuel height of 60 cm, cosine with 8 cm reflector saving",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.benchmark.trap_flux_relative": {
+  "value": 1.0,
+  "unit": "-",
+  "note": "mean thermal flux in the trap per MW over that of the benchmark core; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.benchmark.hot_days.anl_reference": {
+  "value": 33.01346230537036,
+  "unit": "full-power days",
+  "note": "negative: the hot core does not become critical in this calculation; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.benchmark.largest_radial_local": {
+  "value": 1.8761293359753384,
+  "unit": "-",
+  "note": "12 mesh cells per pitch, not converged; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.benchmark.hot_plane_heat_flux": {
+  "value": 45.039066439454444,
+  "unit": "W/cm2",
+  "note": "largest radial times local factor x mean heat flux of THIS core (551 plates), without axial and engineering factors; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.compact.trap_flux_relative": {
+  "value": 1.1992591193771553,
+  "unit": "-",
+  "note": "mean thermal flux in the trap per MW over that of the benchmark core; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.compact.hot_days.anl_reference": {
+  "value": -8.172442739499482,
+  "unit": "full-power days",
+  "note": "negative: the hot core does not become critical in this calculation; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.compact.largest_radial_local": {
+  "value": 1.7888100231197075,
+  "unit": "-",
+  "note": "12 mesh cells per pitch, not converged; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.compact.hot_plane_heat_flux": {
+  "value": 54.2695143172573,
+  "unit": "W/cm2",
+  "note": "largest radial times local factor x mean heat flux of THIS core (436 plates), without axial and engineering factors; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.larger.trap_flux_relative": {
+  "value": 0.8633481671395993,
+  "unit": "-",
+  "note": "mean thermal flux in the trap per MW over that of the benchmark core; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.larger.hot_days.anl_reference": {
+  "value": 77.37237100116656,
+  "unit": "full-power days",
+  "note": "negative: the hot core does not become critical in this calculation; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.larger.largest_radial_local": {
+  "value": 1.956692753408545,
+  "unit": "-",
+  "note": "12 mesh cells per pitch, not converged; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.larger.hot_plane_heat_flux": {
+  "value": 38.8621310478841,
+  "unit": "W/cm2",
+  "note": "largest radial times local factor x mean heat flux of THIS core (666 plates), without axial and engineering factors; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.graphite.trap_flux_relative": {
+  "value": 1.2122680316234615,
+  "unit": "-",
+  "note": "mean thermal flux in the trap per MW over that of the benchmark core; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.graphite.hot_days.anl_reference": {
+  "value": 35.50824163194128,
+  "unit": "full-power days",
+  "note": "negative: the hot core does not become critical in this calculation; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.graphite.largest_radial_local": {
+  "value": 2.09880265025314,
+  "unit": "-",
+  "note": "12 mesh cells per pitch, not converged; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.graphite.hot_plane_heat_flux": {
+  "value": 63.674173894869796,
+  "unit": "W/cm2",
+  "note": "largest radial times local factor x mean heat flux of THIS core (436 plates), without axial and engineering factors; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.fresher.trap_flux_relative": {
+  "value": 1.1827856487363326,
+  "unit": "-",
+  "note": "mean thermal flux in the trap per MW over that of the benchmark core; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.fresher.hot_days.anl_reference": {
+  "value": 17.80458315110688,
+  "unit": "full-power days",
+  "note": "negative: the hot core does not become critical in this calculation; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.fresher.largest_radial_local": {
+  "value": 2.047447029494277,
+  "unit": "-",
+  "note": "12 mesh cells per pitch, not converged; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ },
+ "core.fresher.hot_plane_heat_flux": {
+  "value": 62.11612996621151,
+  "unit": "W/cm2",
+  "note": "largest radial times local factor x mean heat flux of THIS core (436 plates), without axial and engineering factors; two-dimensional model, bias taken off on the benchmark core (ANL)",
+  "tag": "m",
+  "source": "two-group two-dimensional core model of Chapters 11 and 15 (companion/ch15/cores.py); group constants of TECDOC-233 (tag b)",
+  "retrieved": "2026-12-11"
+ }
+}

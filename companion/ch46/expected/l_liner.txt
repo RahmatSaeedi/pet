@@ -1,0 +1,29 @@
+Lesson c: liner, warm-up from 20 to 38 degC (dT = 18 K)
+liner free thermal strain a_l dT .. 3.0600e-04
+concrete free thermal strain a_c dT .. 1.8000e-04
+mismatch strain (a_l - a_c) dT ... 1.2600e-04
+sigma if liner fully held (MPa) .. 34.251
+sigma if no expansion allowed (MPa) .. 83.180
+
+buckling of a strip between anchors, strain held in both directions:
+eps = pi^2/(3 (1+nu)) (t/b)^2
+anchor spacing b (mm)   eps_cr
+         150     1.8135e-03
+         300     4.5338e-04
+         600     1.1335e-04
+
+sensitivity to dT: sigma, and anchor spacing b_cr where eps_mech = eps_cr
+  dT   9.0 K: sigma  17.125 MPa  eps_mech 6.3000e-05  b_cr   804.8 mm
+      critical stress at that spacing  17.125 MPa (must equal sigma)
+  dT  18.0 K: sigma  34.251 MPa  eps_mech 1.2600e-04  b_cr   569.1 mm
+      critical stress at that spacing  34.251 MPa (must equal sigma)
+  dT  36.0 K: sigma  68.501 MPa  eps_mech 2.5200e-04  b_cr   402.4 mm
+      critical stress at that spacing  68.501 MPa (must equal sigma)
+same with a 3 mm sheet, dT 18 K: b_cr (mm) .. 426.8
+
+pool surface area (m2) ........... 40.0
+level resolution 1 mm -> water volume (L), then time to see a leak q
+volume per mm of level (L) ....... 40.0
+  leak    1.0 L/day: time to one resolution step   960.00 h
+  leak   10.0 L/day: time to one resolution step    96.00 h
+  leak  100.0 L/day: time to one resolution step     9.60 h

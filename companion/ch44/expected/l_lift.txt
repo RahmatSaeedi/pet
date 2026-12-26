@@ -1,0 +1,36 @@
+plug weight ...................... 65.91 kN
+
+two-leg sling, leg tension T = W/(2 sin(beta)), beta from the horizontal:
+  beta deg  T/W     T kN (plug)   length for half-spacing 0.60 m
+      75   0.518       34.12      2.318 m
+      60   0.577       38.05      1.200 m
+      45   0.707       46.61      0.849 m
+      30   1.000       65.91      0.693 m
+      15   1.932      127.33      0.621 m
+with dynamic factor 1.15 at 60 deg .. 43.76 kN
+
+hook height budget: obstacle + clearance + component + sling apex + block
+sling apex height above the lugs .. 1.0392 m
+  plug lying (1.20 high)   need  6.939 m  max 7.50  margin +0.561
+  plug upright             need  7.768 m  max 7.50  margin -0.268
+  yoke (1.40 high)         need  7.139 m  max 7.50  margin +0.361
+
+pendulum period, rope 6.0 m ...... 4.914 s
+equilibrium swing angle for a = 0.10 m/s2 .. 0.5840 deg
+lateral displacement of the load .. 0.0612 m
+  a=0.05 m/s2: angle  0.292 deg, displacement   3.06 cm
+  a=0.10 m/s2: angle  0.584 deg, displacement   6.12 cm
+  a=0.30 m/s2: angle  1.752 deg, displacement  18.35 cm
+  a=0.50 m/s2: angle  2.918 deg, displacement  30.58 cm
+a ramp-up time that keeps the 0.10 m/s2 for 0.5 m/s .. 5.0 s
+distance covered while ramping ... 1.25 m
+
+ramp duration Tr, constant a = 0.10 m/s2 then stop; residual swing amplitude
+  Tr s   closed form deg   RK4 deg   displacement cm (closed)
+  1.000       0.6970     0.6968         7.30
+  2.457       1.1681     1.1681        12.23
+  4.000       0.6443     0.6440         6.75
+  4.914       0.0000     0.0001         0.00
+  7.000       1.1354     1.1355        11.89
+  9.828       0.0000     0.0001         0.00
+period 2 pi sqrt(L/g) ............ 4.9138 s

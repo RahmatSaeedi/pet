@@ -1,0 +1,25 @@
+Ga-68 need (NET + prostate) ...... 630 patients/a
+shelf life: calendar weeks ....... 78
+shelf life: working weeks ........ 75
+2 d/wk: patients per Ga-day ...... 6 on 0.70, 7 on 0.30 of days
+3 d/wk: patients per Ga-day ...... 4 on 0.80, 5 on 0.20 of days
+5 d/wk: patients per Ga-day ...... 2 on 0.48, 3 on 0.52 of days
+model: eluted at calibration ..... 1.203 GBq
+model: eluted at end of shelf life .. 0.296 GBq
+Ge-68 left at end of shelf life .. 0.246
+label minimum eluted, start / end .. 1.11 / 0.27 GBq
+label ratio end / start .......... 0.243
+
+GBq   d/wk  need  served      %  full wk  batches  EUR/dose  EUR/pt
+----  ----  ----  ------  -----  -------  -------  --------  ------
+1.85     2   945     551   58.3        0      427       524     681
+1.85     3   945     709   75.0       15      579       514     611
+1.85     5   945     818   86.6       52      679       506     559
+3.70     2   945     807   85.4       30      417       395     468
+3.70     3   945     899   95.1       53      532       419     442
+3.70     5   945     945  100.0       78      550       408     408
+
+need, served: patient doses over the shelf life; full wk: weeks
+in which every Ga-68 patient was served; EUR/dose: (generator +
+batches) / doses served; EUR/pt: the same plus an external dose
+for every patient not served, divided by all patients.

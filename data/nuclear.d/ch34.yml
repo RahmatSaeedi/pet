@@ -1,0 +1,89 @@
+# =====================================================================
+#  Chapter 34 overlay of data/nuclear-data.yml (adds keys only).
+#  shield_attenuation: NIST X-ray mass attenuation / energy-absorption
+#  coefficients (Hubbell and Seltzer, NISTIR 5632 / XrayMassCoef) for lead,
+#  tungsten, ordinary concrete, liquid water and dry air, read from the NIST
+#  web tables on 2026-12-03 (physics.nist.gov/PhysRefData/XrayMassCoef:
+#  ElemTab z82, z74; ComTab concrete, air). Densities from NIST Tables 1 and
+#  2 (lead 11.35, tungsten 19.30, ordinary concrete 2.300, water 1.000 g/cm3).
+#  Energies in MeV, coefficients in cm2/g. Lead rows start above the K edge
+#  (88.0045 keV); lead below 0.1 MeV is treated as fully absorbing by the
+#  chapter's Monte Carlo (mean free path < 0.3 mm). Tungsten and water hold
+#  only the three rows 0.5, 0.6, 1.0 MeV (water from Ch 2's table).
+# =====================================================================
+shield_attenuation:
+  source: "NIST XrayMassCoef (Hubbell and Seltzer), read 2026-12-03"
+  density_g_cm3: {Pb: 11.35, W: 19.30, concrete: 2.300, water: 1.000}
+  z_over_a: {Pb: 0.39575, concrete: 0.5, air: 0.49919}
+  energies_MeV:
+    Pb: [0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1.0]
+    concrete: [0.05, 0.06, 0.08, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1.0]
+    air: [0.05, 0.06, 0.08, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1.0]
+    W: [0.5, 0.6, 1.0]
+  mu_rho:
+    Pb: [5.549, 2.014, 0.9985, 0.4031, 0.2323, 0.1614, 0.1248, 0.0887, 0.07102]
+    concrete: [0.3412, 0.2660, 0.2014, 0.1738, 0.1436, 0.1282, 0.1097, 0.09783, 0.08915, 0.08236, 0.07227, 0.06495]
+    air: [0.2080, 0.1875, 0.1662, 0.1541, 0.1356, 0.1233, 0.1067, 0.09549, 0.08712, 0.08055, 0.07074, 0.06358]
+    W: [0.1378, 0.1093, 0.06618]
+  mu_en_rho:
+    Pb: [1.976, 1.056, 0.5870, 0.2455, 0.1370, 0.09128, 0.06819, 0.04644, 0.03654]
+    concrete: [0.1563, 0.09554, 0.05050, 0.03649, 0.02897, 0.02868, 0.02969, 0.03024, 0.03033, 0.03015, 0.02940, 0.02843]
+    air: [0.04098, 0.03041, 0.02407, 0.02325, 0.02496, 0.02672, 0.02872, 0.02949, 0.02966, 0.02953, 0.02882, 0.02789]
+    W: [0.0744, 0.05673, 0.03276]
+
+# ---- added 2026-12-24 (v5 rewrite): documents opened by the chapter writer
+archer_published:
+  source: 'Oumano et al., J Appl Clin Med Phys 26(5) e70084 (2025), doi 10.1002/acm2.70084, Table 2 (open access); rows "tg108" are the parameters of AAPM TG-108 as printed there; TG-108 itself was not opened'
+  retrieved: '2026-12-24'
+  tag: b
+  unit: 'alpha 1/cm, beta 1/cm, gamma -; printed per mm, x10 here; F-18; concrete 2.3 g/cm3'
+  tg108: {Pb: [1.543, -0.4406, 2.133], concrete: [0.1539, -0.1161, 2.076]}
+  gate: {Pb: [1.66, -0.2184, 0.2436], concrete: [0.1558, -0.08775, 0.8600]}
+  gate_geometry: 'GATE 9.2, point source 1 m from a 2 m x 2 m barrier, dose at 1 cm depth in a tissue block behind it'
+  Pb_layers_mm: {HVL: 4.75, QVL: 9.40, TVL: 15.4, CVL: 30.1, MVL: 44.5}
+  concrete_layers_mm: {HVL: 78.6, QVL: 137.0, TVL: 204.0, CVL: 357.0, MVL: 505.0}
+hstar10_neutron:
+  source: 'ICRP Publication 74 (1996), ambient dose equivalent per neutron fluence, read as the data file openmc/data/dose/icrp74/neutrons_H10.txt of the open code OpenMC; the publication itself was not opened'
+  retrieved: '2026-12-24'
+  tag: b
+  unit: 'MeV; pSv cm2'
+  E_MeV: [0.05, 0.07, 0.1, 0.15, 0.2, 0.3, 0.5, 0.7, 0.9, 1.0, 1.2, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 12.0, 14.0, 15.0, 16.0]
+  h: [41.1, 60.0, 88.0, 132.0, 170.0, 233.0, 322.0, 375.0, 400.0, 416.0, 425.0, 420.0, 412.0, 408.0, 405.0, 400.0, 405.0, 409.0, 420.0, 440.0, 480.0, 520.0, 540.0, 555.0]
+hstar10_photon:
+  source: 'ICRP Publication 74 (1996), ambient dose equivalent per photon fluence, read as the data file openmc/data/dose/icrp74/photons_H10.txt of the open code OpenMC; the publication itself was not opened'
+  retrieved: '2026-12-24'
+  tag: b
+  unit: 'MeV; pSv cm2'
+  E_MeV: [0.010, 0.015, 0.020, 0.030, 0.040, 0.050, 0.060, 0.080, 0.100, 0.150, 0.200, 0.300, 0.400, 0.500, 0.600, 0.800, 1.0]
+  h: [0.061, 0.83, 1.05, 0.81, 0.64, 0.55, 0.51, 0.53, 0.61, 0.89, 1.20, 1.80, 2.38, 2.93, 3.44, 4.38, 5.20]
+photon_dose_511keV:
+  source: 'effective dose per fluence, ICRP Publication 116, read as openmc/data/dose/icrp116/photons.txt of OpenMC; the publication itself was not opened'
+  retrieved: '2026-12-24'
+  tag: b
+  unit: 'pSv cm2, 0.511 MeV'
+  AP: 2.52
+  ROT: 1.97
+concrete_neutron_layers:
+  retrieved: '2026-12-24'
+  tag: b
+  konheiser2016:
+    source: 'Konheiser et al., J. Radiol. Prot. 36 (2016) 819, repository copy HZDR Publ-21269: MCNP6, 28 MeV protons on O-18 water, concrete 2.35 g/cm3 with 0.82 % H'
+    note: 'the two tenth-value thicknesses are fits to neutron and gamma FLUENCE RATES inside the wall (its Figure 7), not to dose; the three rates behind the wall are doses'
+    tvl_neutron_cm: 26.3
+    tvl_gamma_cm: 32.8
+    fit_range_cm: [60, 240]
+    density_g_cm3: 2.35
+    proton_MeV: 28
+    Q_n_per_s: 2.43e+13
+    current_uA: 300
+    source_to_wall_cm: 100
+    wall_cm: 270
+    point_behind_cm: 20
+    neutron_uSv_h: 0.004
+    capture_gamma_uSv_h: 0.045
+    target_gamma_uSv_h: 0.030
+  butler1973:
+    source: 'Butler, Wallace and Fulmer, ORNL CONF-730518-5 (1973), OSTI 4394992: fast-neutron dose measured in front of and behind 80 cm of concrete block, about 2.5 g/cm3; 20 and 31 MeV protons on C, Al, Cu, Ta'
+    hvl_20MeV_cm: {Al: 9.7, Cu: 9.4, Ta: 9.7}
+    hvl_31MeV_cm: {C: 9.7, Al: 10.0, Cu: 9.7, Ta: 9.3}
+    density_g_cm3: 2.5

@@ -1,0 +1,13 @@
+% Chapter 20: friction loss in one channel against the water temperature, mass flow fixed. Data: diagrams/data/ch20-temp.csv (lessons_figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=56mm, xmin=18, xmax=62, ymin=18, ymax=25,
+      xlabel={دمای آب ($^\circ\mathrm{C}$)}, ylabel={افت اصطکاکی ($\mathrm{kPa}$)}, xtick={20,30,38,50,60}]
+    \addplot[s1] table[x=T, y=dp, col sep=comma] {data/ch20-temp.csv};
+    \fill[cInk] (axis cs:20,23.82) circle (1.7pt) (axis cs:38,21.73) circle (1.7pt);
+    \node[note, text=cInk, anchor=west] at (axis cs:21,24.1) {آب سرد: $23.8$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:38.5,21.8) {دمای ورودی قلب: $21.7$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 56: ring pressure over the weekend.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=61, ymin=3.5, ymax=7.2, xtick={0,30,61}, xticklabels={{جمعه ۱۸},{شنبه ۲۴},{دوشنبه ۷}}, xlabel={}, ylabel={فشار نسبی (بار)}]
+    \draw[sLimit] (axis cs:0,4.5) -- (axis cs:61,4.5);
+    \addplot[s1] table[x=h, y=a, col sep=comma] {data/ch56-answer.csv};
+    \addplot[s2] table[x=h, y=b, col sep=comma] {data/ch56-answer.csv};
+    \addplot[s3] table[x=h, y=c, col sep=comma] {data/ch56-answer.csv};
+    \fill[c5] (axis cs:46.6,4.5) circle (2.4pt);
+    \node[note, text=cInk, anchor=south west] at (axis cs:47.3,4.52) {$47$ ساعت};
+    \node[note, text=cInk, anchor=west] at (axis cs:61.5,3.9) {هر دو};
+    \node[note, text=cInk, anchor=west] at (axis cs:61.5,4.96) {تخلیه‌کننده به‌تنهایی};
+    \node[note, text=cInk, anchor=west] at (axis cs:61.5,5.58) {سوراخ به‌تنهایی};
+    \node[note, text=cInk, anchor=north west] at (axis cs:1,4.45) {دریچه‌ها بسته می‌شوند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

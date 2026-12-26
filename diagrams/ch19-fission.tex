@@ -1,0 +1,43 @@
+% Chapter 19: where the recoverable energy of one fission becomes heat.
+% Shares of 194.1 MeV (ENDF/B-VIII.0): fragments 87.15, betas 3.35, gammas
+% 7.01, neutrons 2.49 per cent. Left panel: section through plate and water.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  % plate section (schematic widths)
+  \fill[c1!10] (0,0) rectangle (12,4.2);
+  \foreach \x in {1.6,6.0,10.4}{
+    \fill[cInkB!16] (\x-0.62,0) rectangle (\x+0.62,4.2);
+    \fill[c2!30] (\x-0.26,0) rectangle (\x+0.26,4.2);}
+  \draw[cInkB] (0,0) -- (12,0) (0,4.2) -- (12,4.2);
+  \fill[c5] (6.0,2.1) circle (2pt);
+  % fragments: stop in the meat
+  \draw[c2, line width=2.2pt] (5.93,2.1) -- (5.84,2.16) (6.07,2.1) -- (6.16,2.04);
+  % beta: meat, clad, sometimes water
+  \draw[s3, -{Stealth[length=2mm]}] (6.0,2.1) .. controls (6.3,2.7) and (6.5,2.75) .. (6.95,2.85);
+  % gamma: far
+  \draw[s4, -{Stealth[length=2mm]}] (6.0,2.1) -- (11.8,3.75);
+  \draw[s4, -{Stealth[length=2mm]}] (6.0,2.1) -- (0.2,3.3);
+  % neutron: slows down in water by collisions
+  \draw[s1, -{Stealth[length=2mm]}] (6.0,2.1) -- (4.2,1.35) -- (3.4,1.9) -- (3.0,0.9) -- (3.7,0.45);
+  \node[note, text=cInk, anchor=south] at (6.0,4.25) {مغز سوخت};
+  \node[note, text=cInk, anchor=south] at (8.3,4.25) {آب};
+  \node[note, text=cInk, anchor=south] at (3.7,4.25) {آب};
+  \node[note, text=cInk, anchor=south west] at (6.75,2.85) {بتا};
+  \node[note, text=cInk, anchor=south] at (9.3,3.2) {گاما};
+  \node[note, text=cInk, anchor=east] at (2.95,1.15) {نوترون};
+  \draw[cInkB, line width=0.4pt] (6.18,2.0) -- (7.0,1.5) node[right, note, text=cInk] {پاره‌های شکافت};
+  % bar of shares, 12 cm = 100 per cent
+  \begin{scope}[yshift=-1.7cm]
+    \fill[c2!45] (0,0) rectangle (10.458,0.8);
+    \fill[c3!55] (10.458,0) rectangle (10.860,0.8);
+    \fill[c4!50] (10.860,0) rectangle (11.701,0.8);
+    \fill[c1!55] (11.701,0) rectangle (12,0.8);
+    \draw[cInkB] (0,0) rectangle (12,0.8);
+    \node[text=cInk] at (5.2,0.4) {انرژی جنبشی پاره‌های شکافت: $87.1$ درصد};
+    \draw[cInkB, line width=0.4pt] (10.66,0) -- (9.1,-0.45) node[below, note, text=cInk] {بتا\\$3.3$};
+    \draw[cInkB, line width=0.4pt] (11.28,0) -- (10.7,-0.45) node[below, note, text=cInk] {گاما\\$7.0$};
+    \draw[cInkB, line width=0.4pt] (11.85,0) -- (12.1,-0.45) node[below, note, text=cInk] {نوترون\\$2.5$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

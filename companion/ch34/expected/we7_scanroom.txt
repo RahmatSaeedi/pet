@@ -1,0 +1,11 @@
+WE 34-7: scan room, one patient per 45 min slot
+scan dose per visit at 1 m (uSv) .. 4.332
+visits per scan room per year .... 2250
+D1 (mSv/a) ....................... 9.746
+d(m)   goal   B       Pb mm: MC   TG-108
+ 2.0   0.10  0.0410       21.88    21.72
+ 3.0   0.10  0.0923       16.63    16.46
+ 4.0   0.10  0.1642       12.85    12.71
+
+a scan room D1 / one uptake room D1 .. 0.725
+without the 10 min setup gap: scan D1 (mSv/a) .. 10.382

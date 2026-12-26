@@ -1,0 +1,31 @@
+% Chapter 16: the calculation chain, right to left, with what each station
+% hands over and which error enters there. Lower road: Monte Carlo.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{st/.style={minimum width=27mm, text width=25mm, minimum height=12mm, align=center},
+           gv/.style={note, text=cInk, font=\footnotesize, text width=28mm},
+           er/.style={note, text=c5!80!black, font=\footnotesize, text width=28mm}}
+  \node[blk, st] (data) at (12.6,0) {پرونده\\ ارزیابی‌شده};
+  \node[blkA, st] (proc) at (9.45,0) {پردازش داده};
+  \node[blkA, st] (lat) at (6.3,0) {محاسبه شبکه};
+  \node[blkA, st] (core) at (3.15,0) {محاسبه قلب};
+  \node[blk, st] (num) at (0,0) {عدد چاپ‌شده};
+  \foreach \u/\v in {data/proc, proc/lat, lat/core, core/num} \draw[flow] (\u) -- (\v);
+  \node[gv] at (12.6,-1.35) {سطح مقطع هسته\\ در هر انرژی};
+  \node[gv] at (9.45,-1.35) {جدول نقطه‌ای یا\\ ثابت گروهی ماده};
+  \node[gv] at (6.3,-1.35) {ثابت‌های همگن\\ مجموعه سوخت};
+  \node[gv] at (3.15,-1.35) {$k$ و شار\\ هر گره};
+  \node[gv] at (0,-1.35) {شار در\\ تله شار};
+  \node[er] at (12.6,-2.35) {خطای داده};
+  \node[er] at (9.45,-2.35) {رواداری، دما،\\ طیف وزن};
+  \node[er] at (6.3,-2.35) {چشمه تخت،\\ محیط بی‌پایان};
+  \node[er] at (3.15,-2.35) {پخش، گره\\ همگن};
+  \draw[flow, draw=c2] (core.north) -- ++(0,0.55) -| (lat.north);
+  \node[note, text=cInk, anchor=south] at (4.72,1.2) {محاسبه سوختگی: ترکیب جدید سوخت};
+  \node[blkC, st, minimum width=90mm, text width=86mm, minimum height=10mm] (mc) at (4.72,-3.75) {محاسبه مونت‌کارلو: دنبال کردن تک‌تک نوترون‌ها در هندسه کامل};
+  \draw[flow, draw=c3] (proc.east) ++(-0.28,-0.62) |- (mc.east);
+  \draw[flow, draw=c3] (mc.west) -| ([xshift=-12mm]num.south);
+  \node[er, text width=60mm] at (4.72,-4.7) {خطای آماری};
+\end{tikzpicture}}
+\end{document}

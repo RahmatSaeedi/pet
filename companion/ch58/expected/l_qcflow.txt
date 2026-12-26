@@ -1,0 +1,36 @@
+Order of the release tests
+sum of all minutes ............... 78
+sum of operator minutes .......... 23
+critical path .................... 22 min
+one operator, two operators ...... 26, 22 min
+  sample       op         0    3
+  endo_prep    op         3    7
+  id_read1     dc         3    5
+  id_wait      free       5   15
+  rcp_prep     op         7   11
+  endo_read    reader     7   22
+  rcp_run      chrom     11   25
+  gc_prep      op        11   14
+  gc_run       gc        14   26
+  filter_test  op        14   18
+  id_read2     dc        15   17
+  ph           op        18   21
+  appearance   op        21   23
+one task shorter by 3 min (floor 1 min): one operator, two operators
+  rcp_run        25   22
+  gc_run         25   22
+  endo_read      26   22
+  endo_prep      23   21
+  sample         24   22
+  filter_test    26   22
+  id_wait        26   22
+tasks that need no sample: filter_test
+volume asked by the tests ........ 0.30 mL
+best of all orders ............... 26 min
+worst of all orders .............. 38 min
+worst against best, activity ..... 7.30 %
+analyst also does both readings: hand work, best .. 27, 28 min
+ratio over 12 and over 10 min, F-18 .. 0.927, 0.939
+ratio over 12 min, C-11, Ga-68 ... 0.665, 0.884
+half-life error, 10 min, 0.5 % per reading .. 11.2 %
+half-life error, 12 min, 0.5 % per reading .. 9.3 %

@@ -1,0 +1,16 @@
+% Chapter 25: elasticity of the Lu-177 activity at the end of irradiation,
+% 7 d and 14 d. Data: diagrams/data/ch25-tornado.csv (figures.py, l_g_sens.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, bar width=3.2mm, xmin=-0.2, xmax=1, ymin=0.4, ymax=5.6,
+      ytick={1,2,3,4,5}, y dir=reverse, xmajorgrids=true, ymajorgrids=false,
+      yticklabels={{شار $\phi_\mathrm{th}$ (همه آهنگ‌ها)}, {$\sigma_0$ لوتسیم ۱۷۶}, {ضریب وستکات $g$}, {$f$}, {$\sigma_\mathrm{b}$ لوتسیم ۱۷۷}},
+      xlabel={کشسانی $E=\partial\ln A/\partial\ln x$}, legend style={at={(0.5,-0.25)}}]
+    \addplot[fill=c1!45, draw=c1] table[x=E7, y=i, col sep=comma] {data/ch25-tornado.csv};
+    \addplot[fill=c2!45, draw=c2] table[x=E14, y=i, col sep=comma] {data/ch25-tornado.csv};
+    \draw[cInk] (axis cs:0,0.4) -- (axis cs:0,5.6);
+    \legend{{تابش ۷ روزه}, {تابش ۱۴ روزه}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

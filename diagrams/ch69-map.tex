@@ -1,0 +1,49 @@
+% Chapter 69: map; supplementary lessons in dashed boxes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lesson/.style={blk, minimum width=24mm, text width=22mm, minimum height=9mm, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=24mm, text width=22mm, minimum height=11mm] (A) at (11.6,0) {پول};
+  \node[lesson, draw=c1] (A0) at (11.6,-1.6) {برآورد پایه};
+  \draw[flow, draw=cInkB] (A) -- (A0);
+  \node[lesson, draw=c1] (A1) at (11.6,-2.8) {یک عدد و بازه آن};
+  \draw[cInkB, line width=0.5pt] (A0) -- (A1);
+  \node[lesson, draw=c1] (A2) at (11.6,-4.0) {جمع قلم‌ها};
+  \draw[cInkB, line width=0.5pt] (A1) -- (A2);
+  \node[lesson, draw=c1] (A3) at (11.6,-5.2) {علت مشترک در پول};
+  \draw[cInkB, line width=0.5pt] (A2) -- (A3);
+  \node[lesson, draw=c1] (A4) at (11.6,-6.4) {احتیاط هزینه};
+  \draw[cInkB, line width=0.5pt] (A3) -- (A4);
+  \node[extra, draw=c1] (A5) at (11.6,-7.6) {نمای مقیاس};
+  \draw[cInkB, line width=0.5pt] (A4) -- (A5);
+  \node[blkB, minimum width=24mm, text width=22mm, minimum height=11mm] (B) at (8.7,0) {زمان};
+  \node[lesson, draw=c2] (B0) at (8.7,-1.6) {آخرین کار};
+  \draw[flow, draw=cInkB] (B) -- (B0);
+  \node[lesson, draw=c2] (B1) at (8.7,-2.8) {علت مشترک و تاریخ};
+  \draw[cInkB, line width=0.5pt] (B0) -- (B1);
+  \node[extra, draw=c2] (B2) at (8.7,-4.0) {بازه مدت هر کار};
+  \draw[cInkB, line width=0.5pt] (B1) -- (B2);
+  \node[extra, draw=c2] (B3) at (8.7,-5.2) {شاخص بحرانیت};
+  \draw[cInkB, line width=0.5pt] (B2) -- (B3);
+  \node[extra, draw=c2] (B4) at (8.7,-6.4) {روز اعلام};
+  \draw[cInkB, line width=0.5pt] (B3) -- (B4);
+  \node[blkC, minimum width=24mm, text width=22mm, minimum height=11mm] (C) at (5.8,0) {هزینه در\\طول سال‌ها};
+  \node[lesson, draw=c3] (C0) at (5.8,-1.6) {پول هر سال};
+  \draw[flow, draw=cInkB] (C) -- (C0);
+  \node[lesson, draw=c3] (C1) at (5.8,-2.8) {دوزی که می‌رسد};
+  \draw[cInkB, line width=0.5pt] (C0) -- (C1);
+  \node[lesson, draw=c3] (C2) at (5.8,-4.0) {هزینه ثابت};
+  \draw[cInkB, line width=0.5pt] (C1) -- (C2);
+  \node[extra, draw=c3] (C3) at (5.8,-5.2) {کدام ورودی؟};
+  \draw[cInkB, line width=0.5pt] (C2) -- (C3);
+  \node[blkD, minimum width=24mm, text width=22mm, minimum height=11mm] (D) at (2.9,0) {تقسیم و\\تصمیم};
+  \node[lesson, draw=c4] (D0) at (2.9,-1.6) {کلید تسهیم};
+  \draw[flow, draw=cInkB] (D) -- (D0);
+  \node[lesson, draw=c4] (D1) at (2.9,-2.8) {ساختن مرحله‌ای};
+  \draw[cInkB, line width=0.5pt] (D0) -- (D1);
+  \node[extra, draw=c4] (D2) at (2.9,-4.0) {حق صبر کردن};
+  \draw[cInkB, line width=0.5pt] (D1) -- (D2);
+  \foreach \u/\v in {A/B,B/C,C/D} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (4.3,-7.4) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

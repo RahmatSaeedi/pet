@@ -1,0 +1,16 @@
+Need (scans per year) under three scenarios
+
+scenario           scans/a  x central
+-----------------  -------  ---------
+central               5014       1.00
+theranostics boom     5960       1.19
+dementia therapy      5314       1.06
+
+Long-axial-FOV scanners at half the administered activity:
+campus A_EOB, two batches, today .. 16.2 GBq
+campus A_EOB, half activity ...... 8.1 GBq
+
+Or the same activity and a shorter acquisition (slot = 45 - gain):
+acquisition, long / usual scanner .. 1.6 / 16 min
+slot ............................. 30.6 min
+patients a day, one scanner / two .. 13 / 26

@@ -1,0 +1,29 @@
+C/E with ENDF/B-VIII.1, all low-enriched thermal experiments of
+Table LIX (arXiv:2511.03564v2, pp. 210-214)
+experiments: all, rods, solutions .. 252, 232, 20
+series: rods, solutions .......... 22, 4
+set                   n  mean C/E  bias 1e-5  sd 1e-5
+------------------  ---  --------  ---------  -------
+all                 252   0.99982        -18      270
+rods                232   0.99975        -25      278
+solutions            20   1.00060        +60      126
+series, rods         22   0.99998         -2      284
+series, solutions     4   1.00041        +41      106
+the sixteen chosen   16   0.99957        -43      122
+lowest and highest series mean ... 0.99695, 1.00753
+
+rods against solutions (difference, its standard error: 1e-5)
+             diff  std. err.      t  dof  t needed  prob.  prob. (*)
+-----------  ----  ---------  -----  ---  --------  -----  ---------
+the sixteen  +126         65  +1.94   14      2.14   0.07       0.11
+by series     +42        146  +0.29   24      2.06   0.77       0.61
+(*) without assuming that the two kinds scatter equally
+
+the prediction of the sixteen for one new experiment (95 %)
+interval ......................... -43 +- 268 x 1e-5
+experiments of the table inside .. 208 of 252
+share ............................ 0.825
+share of the others, without the sixteen .. 0.814
+half width from the 252 (1.97 x sd) .. 534 x 1e-5
+VIII.1 minus VIII.0, the sixteen .. +38.4 x 1e-5
+VIII.1 minus VIII.0, all ......... +51.5 x 1e-5

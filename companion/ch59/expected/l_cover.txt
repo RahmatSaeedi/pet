@@ -1,0 +1,40 @@
+
+mu concrete 0.511 MeV, no coherent (Chapter 33 key) .. 0.20217 1/cm
+buildup at 0.5 MeV (Chapter 33) at 1 mfp via G-P .. 2.2956
+  Chapter 33 published at 1 mfp .. 2.2932
+buildup at 10 mfp via G-P ........ 41.269
+  Chapter 33 published at 10 mfp .. 41.288
+cover cm    mfp  slant mGy/h        perp      narrow     T slant
+--------  -----  -----------  ----------  ----------  ----------
+0         0.000   2.9498e+01  2.9498e+01  2.9498e+01  1.0000e+00
+10        2.022   1.1426e+01  1.6506e+01  3.9062e+00  3.8736e-01
+20        4.043   2.5811e+00  5.0314e+00  5.1727e-01  8.7502e-02
+30        6.065   5.0867e-01  1.2037e+00  6.8500e-02  1.7245e-02
+cover for reduction 0.01, slant integral .. 33.25 cm
+cover for reduction 0.01, narrow beam only .. 22.78 cm
+cover for reduction 0.001, slant integral .. 46.72 cm
+cover for reduction 0.001, narrow beam only .. 34.17 cm
+
+slab Monte Carlo histories (Chapter 33 function, 0.5 MeV) .. 400000
+B slab at 2 mfp (se 0.24 %) ...... 2.858
+  B point (G-P, same producer) at 2 mfp .. 4.179
+  point / slab ................... 1.462
+B slab at 4 mfp (se 0.43 %) ...... 5.218
+  B point (G-P, same producer) at 4 mfp .. 9.584
+  point / slab ................... 1.837
+B slab at 6 mfp (se 1.58 %) ...... 8.139
+  B point (G-P, same producer) at 6 mfp .. 17.281
+  point / slab ................... 2.123
+
+second slab run (8 and 10 mfp), histories .. 2000000
+B slab at 8 mfp (se 1.27 %) ...... 12.030
+  B point (G-P, same producer) at 8 mfp .. 27.584
+  point / slab ................... 2.293
+B slab at 10 mfp (se 2.50 %) ..... 16.801
+  B point (G-P, same producer) at 10 mfp .. 41.269
+  point / slab ................... 2.456
+
+cover for reduction 0.01, ratio flat beyond 6 mfp .. 28.77 cm
+cover for reduction 0.01, ratio measured to 10 mfp .. 28.69 cm
+cover for reduction 0.001, ratio flat beyond 6 mfp .. 42.35 cm
+cover for reduction 0.001, ratio measured to 10 mfp .. 41.72 cm

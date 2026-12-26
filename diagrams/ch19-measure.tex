@@ -1,0 +1,32 @@
+% Chapter 19: two kinds of reading. Left: water in, water out, flow -> power of
+% the channel. Right: a thermometer tip 0.3 mm under the wall -> h, after a
+% correction of 0.50 K at 30.06 W/cm2.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  % right: channel balance
+  \begin{scope}[xshift=7.0cm]
+    \fill[c1!12] (0.45,0) rectangle (2.0,4.0);
+    \foreach \x in {0,2.0}{ \fill[cInkB!25] (\x,0) rectangle (\x+0.45,4.0); \fill[c2!45] (\x+0.13,0) rectangle (\x+0.32,4.0);}
+    \draw[flow, draw=c1, line width=1.4pt] (1.22,4.5) -- (1.22,3.2);
+    \draw[flow, draw=c1, line width=1.4pt] (1.22,0.8) -- (1.22,-0.5);
+    \fill[c5] (0.8,3.8) circle (2.2pt) (0.8,0.2) circle (2.2pt);
+    \draw[cInkB, line width=0.4pt] (0.8,3.8) -- (2.9,3.8) node[right, text=cInk] {$T_\mathrm{in}$};
+    \draw[cInkB, line width=0.4pt] (0.8,0.2) -- (2.9,0.2) node[right, text=cInk] {$T_\mathrm{out}$};
+    \node[text=cInk, anchor=west] at (2.75,2.0) {$P=Wc_p\,\Delta T$};
+  \end{scope}
+  % left: tip in the clad
+  \begin{scope}
+    \fill[c2!28] (0,0) rectangle (1.0,4.0); \fill[cInkB!16] (1.0,0) rectangle (3.4,4.0); \fill[c1!12] (3.4,0) rectangle (4.9,4.0);
+    \draw[cInkB] (1.0,0) -- (1.0,4.0) (3.4,0) -- (3.4,4.0);
+    \draw[c5, line width=1.2pt] (1.0,3.4) -- (3.4,2.9) .. controls (3.65,2.7) and (3.7,1.2) .. (4.1,0.95) -- (4.9,0.95);
+    \fill[c5] (1.505,3.295) circle (2.2pt);
+    \draw[cInkB, line width=0.4pt] (1.505,3.3) -- (1.505,1.9);
+    \draw[dimline] (1.505,2.0) -- node[below, text=cInk] {$d=0.3\ \mathrm{mm}$} (3.4,2.0);
+    \node[text=cInk, anchor=south] at (2.6,3.2) {دماسنج};
+    \node[text=cInk, anchor=south west] at (3.4,2.8) {$T_w$};
+    \node[text=cInk, anchor=south] at (4.5,0.95) {$T_b$};
+    \node[text=cInk, anchor=north] at (0.5,-0.05) {مغز}; \node[text=cInk, anchor=north] at (2.2,-0.05) {غلاف}; \node[text=cInk, anchor=north] at (4.15,-0.05) {آب};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

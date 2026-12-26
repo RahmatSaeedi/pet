@@ -1,0 +1,19 @@
+Relative error at t = 1/l1, l2 = l1(1 + d) (two members) and
+l = l1(1, 1 + d, 1 + 2d) (third member of three):
+d        naive  expm1 form  general 3   expm 3
+-----  -------  ----------  ---------  -------
+1e-01  4.8e-16     1.9e-18    4.5e-14  1.8e-16
+1e-03  1.8e-14     1.4e-17    2.7e-10  1.7e-16
+1e-05  4.1e-12     2.1e-17    1.8e-06  3.3e-16
+1e-07  1.2e-10     3.1e-17    1.9e-03  2.0e-16
+1e-09  9.0e-08     1.4e-16    1.7e+02  1.1e-16
+1e-11  4.1e-06     2.8e-16    1.4e+06  2.7e-16
+1e-13  2.8e-04     2.0e-16    2.3e+10  1.9e-16
+
+Sr-82 -> Rb-82 over 60 d (time in min):
+stiffness ratio l2/l1 ............ 29029
+largest stable explicit Euler step .. 3.6 min
+explicit Euler steps needed ...... 23813
+RK45: calls, relative error ...... 100796, 4.3e-07
+Radau: calls, relative error ..... 691, 1.4e-11
+LSODA: calls, relative error ..... 243, 5.7e-08

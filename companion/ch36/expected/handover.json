@@ -1,0 +1,170 @@
+{
+ "graded.power_ratio.reference_over_hrr": {
+  "value": 300.0,
+  "unit": "-",
+  "note": "reference power 3000 MW (c, A-713) over the benchmark 10 MW (b); the same-fuel same-cycle-length assumption is part of the meaning",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "graded.i131_inventory.hrr": {
+  "value": 8681441820249130.0,
+  "unit": "Bq",
+  "note": "saturation form F y (1 - exp(-lam T)): fission rate from Chapter 32 (m), I-131 cumulative yield from Chapter 27 (a, read from the evaluated file), half-life from the nuclear data (a), cycle length from Chapter 22 (m); no precursor delay, no burn-out",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "graded.source_ratio.hrr_i131_over_cyclotron_yardstick": {
+  "value": 161714.31723199523,
+  "unit": "-",
+  "note": "unshielded air-kerma yardstick of the core I-131 over the Chapter 32 hot-cell yardstick (m); a source ranking, not a risk ranking",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "hazard.stored_energy.seconds_of_full_power": {
+  "value": 0.1940852609405319,
+  "unit": "s",
+  "note": "fuel and coolant sensible energy above the inlet from the Chapter 13 lumped model (m) divided by the benchmark power (b)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "hazard.decay_energy_first_minute.over_stored": {
+  "value": 11.831198361356922,
+  "unit": "-",
+  "note": "Chapter 22 decay energy of the first 60 s (m) over the stored energy of the same Chapter 13 lumped model (m)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "hazard.bare_element.air_kerma_rate_1m_1d": {
+  "value": 717.7,
+  "unit": "Gy/h",
+  "note": "point-source air kerma of one spent element at one day of cooling, no shield, no self-absorption in the element (that makes it HIGH): the sum over photon lines published by Chapter 32 (m); line data cover 0.917 of the photon power and U-239, Np-239 are left out (that makes it LOW); before 2026-12-24 this key used the mean photon energy and was 14 % higher",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "did.barrier_chain.escape_fraction": {
+  "value": 0.0003000000000000001,
+  "unit": "-",
+  "note": "product of four escape fractions (c, A-702), independent barriers assumed",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "did.levels.failure_with_shared_cause_largest_beta": {
+  "value": 0.020000800000000003,
+  "unit": "-",
+  "note": "four level failure probabilities (c, A-707); a shared cause is present with probability 0.2 (the largest of the list, c, A-707); that number is the probability of a cause, not a beta factor",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "single_failure.three_rods_left.largest_rod_fails": {
+  "value": 12.745124193175958,
+  "unit": "$",
+  "note": "exact three-rod worth after the most valuable rod fails: Chapter 11 model tuned to the ANL four-rod worth (b); dollar uses beta_eff 0.007275 (b)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "single_failure.subtraction_excess.largest_rod_fails": {
+  "value": 0.287380448967143,
+  "unit": "-",
+  "note": "subtraction result over the exact three-rod result, base: the exact three-rod worth (m, same Chapter 11 model)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "redundancy.one_oo_two.largest_beta": {
+  "value": 0.002064,
+  "unit": "-",
+  "note": "train unavailability 1e-02 and the largest beta 0.2 (both c, A-705); Chapter 5's beta-factor form",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "redundancy.two_oo_three.largest_beta": {
+  "value": 0.002190976,
+  "unit": "-",
+  "note": "same inputs as the 1oo2 key (u1 1e-02, beta 0.2, c, A-705), 2-of-3 logic",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "grace.time_to_boiling_adiabatic": {
+  "value": 121.34487932735088,
+  "unit": "d",
+  "note": "time to reach boiling, not a grace period: no safety function ends at 100 C; adiabatic: Chapter 22 decay energy after ONE cycle (m) against the energy to heat the register pool from 38 to 100 C (c); no leak; NOT a bound: heat losses would lengthen it, a longer core history and spent fuel in the pool shorten it (next keys)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "grace.time_to_boiling_adiabatic.equilibrium_core": {
+  "value": 38.0031414242984,
+  "unit": "d",
+  "note": "same balance; tenths of the core have seen 1 to 10 cycles (Chapter 22 history, m)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "grace.time_to_boiling_adiabatic.equilibrium_core_and_rack": {
+  "value": 23.637878481276477,
+  "unit": "d",
+  "note": "same balance, equilibrium core plus Chapter 22's full rack of spent elements at constant heat (m); no leak, no loss, rods in",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "grace.pool_heat_capacity.seconds_of_full_power": {
+  "value": 5145.748555081599,
+  "unit": "s",
+  "note": "energy to heat the register pool from 38 to 100 C (c) over the benchmark power (b)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "grace.boiloff_depth_from_leftover_energy": {
+  "value": 0.35876730243035526,
+  "unit": "m",
+  "note": "decay energy remaining after heating to 100 C divided by rho A h_fg at 100 C (Chapter 22 saturation table, a); pool area from the register (c)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "selflimit.peak_power.model": {
+  "value": 305.95111429772174,
+  "unit": "MW",
+  "note": "1.50 dollar ramp over 0.5 s from 1 W, no scram: Chapter 13 simulate with the Chapter 12 matrix (m), ANL feedback coefficients (b)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "selflimit.peak_over_anl": {
+  "value": 1.081099343808204,
+  "unit": "-",
+  "note": "model peak over the ANL published peak 283 MW (b), base: ANL",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "margin.onb_model_over_anl": {
+  "value": 0.9392405063291138,
+  "unit": "-",
+  "note": "Chapter 21 model with ANL factors (m) over the published ANL margin (b), base: ANL",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ },
+ "surveillance.unavailability_exact.longest_interval": {
+  "value": 0.008709064890924378,
+  "unit": "-",
+  "note": "exact mean over the interval: undetected failure rate 2e-06 per h and interval 8760 h, both from the register (c, A-705)",
+  "tag": "m",
+  "source": "Chapter 36 model",
+  "retrieved": "2026-12-24"
+ }
+}

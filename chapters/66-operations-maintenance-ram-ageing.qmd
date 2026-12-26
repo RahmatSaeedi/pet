@@ -1,0 +1,64 @@
+# بهره‌برداری، نگهداری، قابلیت اطمینان–دسترس‌پذیری–نگهداشت‌پذیری و پیری {#sec-ch66}
+
+<!--
+  Chapter 66 (v5, readability rewrite). Plan and log: outline/plans/ch66-rewrite.md. Companion: companion/ch66/.
+  Ids of this chapter (ledger only, never in reader text): A-1300...A-1319, U-650...U-659.
+-->
+
+{{< include /chapters/66/_66-a-goals.qmd >}}
+
+## نظریه {#sec-ch66-theory}
+
+{{< include /chapters/66/_66-b-map.qmd >}}
+
+{{< include /chapters/66/_66-c-ram.qmd >}}
+
+{{< include /chapters/66/_66-c-chain.qmd >}}
+
+{{< include /chapters/66/_66-d-hazard.qmd >}}
+
+{{< include /chapters/66/_66-d-policy.qmd >}}
+
+{{< include /chapters/66/_66-i-data.qmd >}}
+
+{{< include /chapters/66/_66-d-rcm.qmd >}}
+
+{{< include /chapters/66/_66-d-fmea.qmd >}}
+
+{{< include /chapters/66/_66-e-cm.qmd >}}
+
+{{< include /chapters/66/_66-f-logistic.qmd >}}
+
+{{< include /chapters/66/_66-f-spares.qmd >}}
+
+{{< include /chapters/66/_66-f-obsol.qmd >}}
+
+{{< include /chapters/66/_66-g-mech.qmd >}}
+
+{{< include /chapters/66/_66-g-prog.qmd >}}
+
+{{< include /chapters/66/_66-h-comp.qmd >}}
+
+{{< include /chapters/66/_66-j-sched.qmd >}}
+
+{{< include /chapters/66/_66-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch66-examples}
+
+{{< include /chapters/66/_66-m-examples.qmd >}}
+
+{{< include /chapters/66/_66-u-homayoun.qmd >}}
+
+{{< include /chapters/66/_66-w-pitfalls.qmd >}}
+
+{{< include /chapters/66/_66-w2-summary.qmd >}}
+
+{{< include /chapters/66/_66-x-exercises.qmd >}}
+
+{{< include /chapters/66/_66-v1-data.qmd >}}
+
+{{< include /chapters/66/_66-v-tools.qmd >}}
+
+{{< include /chapters/66/_66-y-references.qmd >}}
+
+{{< include /chapters/66/_66-z-scope.qmd >}}

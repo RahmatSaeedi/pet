@@ -1,0 +1,21 @@
+% Chapter 28: F-18 activity in the target against beam time, 50 uA of
+% 18 MeV protons, IAEA recommended sigma. Saturation dashed.
+% Data: diagrams/data/ch28-growth.csv (companion/ch28/p_figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=6, ymin=0, ymax=450,
+      xlabel={زمان باریکه $t$ (h)}, ylabel={فعالیت فلوئور ۱۸ (GBq)},
+      xtick={0,1,2,3,4,5,6}, ytick={0,100,200,300,400}]
+    \addplot[s1] table[x=t_h, y=F18_GBq, col sep=comma] {data/ch28-growth.csv};
+    \draw[sLimit] (axis cs:0,415.8) -- (axis cs:6,415.8);
+    \node[note, anchor=south east] at (axis cs:5.9,417) {اشباع، $416\ \mathrm{GBq}$};
+    \draw[cInkB, densely dotted] (axis cs:1,0) -- (axis cs:1,131.1) -- (axis cs:0,131.1);
+    \draw[cInkB, densely dotted] (axis cs:2,0) -- (axis cs:2,220.9) -- (axis cs:0,220.9);
+    \fill[c1] (axis cs:1,131.1) circle (1.6pt);
+    \fill[c1] (axis cs:2,220.9) circle (1.6pt);
+    \node[note, anchor=west] at (axis cs:1.08,122) {$131$};
+    \node[note, anchor=west] at (axis cs:2.08,211) {$221$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

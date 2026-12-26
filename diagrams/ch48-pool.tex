@@ -1,0 +1,12 @@
+% Chapter 48: pool temperature after a step of the secondary water
+% Numbers and data: companion/ch48/l_a.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=60, ymin=36, ymax=50, xlabel={زمان (دقیقه)}, ylabel={دمای استخر (درجه)}]
+    \addplot[s1, domain=0:60, samples=80] {38+10*(1-exp(-x/11.07))}; \addplot[sLimit] coordinates {(0,48) (60,48)};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(11.07,44.32) (30,47.34)};
+    \node[note, text=cInk, anchor=west] at (axis cs:12.5,43.9) {یک ثابت زمانی، $11$ دقیقه: $63$ درصد راه}; \node[note, anchor=south west] at (axis cs:1,48) {دمای پایانی: $48$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

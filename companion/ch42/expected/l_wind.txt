@@ -1,0 +1,42 @@
+40 annual maxima of the 10-min mean wind at 10 m [m/s]: mean 23.13, sd 3.32
+ML Gumbel: loc = 21.512, scale = 2.969 m/s (generating 22.0, 2.6)
+T [a]  V_T [m/s]    se  lo 95%  hi 95%  truth
+-----  ---------  ----  ------  ------  -----
+2          22.60  0.55   21.52   23.68  22.95
+10         28.19  1.09   26.07   30.32  27.85
+50         33.10  1.65   29.86   36.33  32.15
+100        35.17  1.90   31.45   38.89  33.96
+475        39.81  2.46   34.99   44.62  38.02
+10000      48.85  3.56   41.88   55.83  45.95
+
+turbulence intensity I = 0.15, integral time T_i = L/V = 4.0 s, mean over
+  600 s
+tau [s]  var ratio  N cross  peak g  G(tau)
+-------  ---------  -------  ------  ------
+0.5         0.9596     70.6   3.116  1.4578
+1.0         0.9216     66.7   3.097  1.4460
+3.0         0.7906     54.5   3.032  1.4044
+10.0        0.5063     33.3   2.866  1.3059
+30.0        0.2311     15.8   2.595  1.1871
+60.0        0.1244      8.8   2.363  1.1251
+G(3 s) = 1.4044; G(60 s) = 1.1251; ratio 3 s to 60 s = 1.2483
+peak of a process with 54.5 up-crossings: 3.03 sd; largest of 54.5
+  independent normal numbers: 2.28 sd
+simulation of the process (4000 times ten minutes): G(1 s) = 1.433, G(3 s) =
+  1.378, G(10 s) = 1.275, G(60 s) = 1.109
+    up-crossings of the mean by the 3-s average: 36.8 in ten minutes; model
+    over simulation at 3 s 1.019
+
+sensitivity of the 3-s gust factor to the two assumptions
+case       G(3 s)
+---------  ------
+I = 0.1    1.2696
+I = 0.15   1.4044
+I = 0.2    1.5392
+L = 50 m   1.3821
+L = 100 m  1.4044
+L = 200 m  1.4020
+
+3-s gust speed for the 50-a and 1e4-a 10-min means: 46.5 and 68.6 m/s
+dynamic pressure q = 0.5 rho V^2 (rho = 1.2 kg/m3): 2825 Pa at the 1e4-a
+  gust, 1296 Pa at the 50-a gust; ratio 2.18

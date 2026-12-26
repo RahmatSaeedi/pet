@@ -1,0 +1,25 @@
+% Chapter 42: lesson g-met: wind rose of the synthetic record (values of l_met).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \r in {5,10} {\draw[cGridline, line width=0.5pt] (0,0) circle (\r*2.3mm);}
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (81.00:11.36mm) arc (81.00:99.00:11.36mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (58.50:8.74mm) arc (58.50:76.50:8.74mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (36.00:7.59mm) arc (36.00:54.00:7.59mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (13.50:6.95mm) arc (13.50:31.50:6.95mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-9.00:6.88mm) arc (-9.00:9.00:6.88mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-31.50:7.20mm) arc (-31.50:-13.50:7.20mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-54.00:7.68mm) arc (-54.00:-36.00:7.68mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-76.50:8.62mm) arc (-76.50:-58.50:8.62mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-99.00:10.97mm) arc (-99.00:-81.00:10.97mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-121.50:15.11mm) arc (-121.50:-103.50:15.11mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-144.00:20.86mm) arc (-144.00:-126.00:20.86mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-166.50:26.59mm) arc (-166.50:-148.50:26.59mm) -- cycle;
+  \draw[draw=c5, fill=c5!28, line width=0.6pt] (0,0) -- (-189.00:29.00mm) arc (-189.00:-171.00:29.00mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-211.50:26.45mm) arc (-211.50:-193.50:26.45mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-234.00:20.91mm) arc (-234.00:-216.00:20.91mm) -- cycle;
+  \draw[draw=c1, fill=c1!28, line width=0.6pt] (0,0) -- (-256.50:15.13mm) arc (-256.50:-238.50:15.13mm) -- cycle;
+  \node[note, text=cInk] at (0,2.85) {شمال}; \node[note, text=cInk] at (0,-2.85) {جنوب}; \node[note, text=cInk, anchor=west] at (2.55,0) {شرق}; \node[note, text=cInk, anchor=east] at (-3.1,0) {باد غربی: $12.6$ درصد ساعت‌ها};
+  \node[note, anchor=south west] at (1.7,1.75) {دایره‌ها: $5$ و $10$ درصد};
+\end{tikzpicture}}
+\end{document}

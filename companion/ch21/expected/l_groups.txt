@@ -1,0 +1,10 @@
+Dimensionless groups of the mean channel and a scaled test
+Re = rho v D_h / mu .............. 23227
+Pr = cp mu / k ................... 4.144
+Nu (Dittus-Boelter) .............. 126.33
+h = Nu k / D_h ................... 18485 W/(m2 K)
+
+test channel 3 x larger, same water and temperature, same Re:
+velocity needed .................. 1.133 m/s
+same Nu -> h in the test ......... 6162 W/(m2 K)
+h ratio reactor / test ........... 3.000

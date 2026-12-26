@@ -1,0 +1,19 @@
+% Chapter 2: lines of response from two hidden hot points: 1, 8 and 200 lines.
+% Data: diagrams/data/ch02-lor-true.csv (companion/ch02/journey.py), ring radius 10.
+\input{_preamble}
+\newcommand{\ringpanel}[4]{%  x position, first n lines, opacity, caption
+  \begin{axis}[at={(#1cm,0)}, anchor=center, scale only axis, width=46mm, height=46mm, hide axis,
+      xmin=-11, xmax=11, ymin=-11, ymax=11]
+    \addplot[c1, opacity=#3, line width=0.5pt, quiver={u=\thisrow{x2}-\thisrow{x1}, v=\thisrow{y2}-\thisrow{y1}},
+      restrict expr to domain={\coordindex}{0:#2}] table[x=x1, y=y1, col sep=comma] {data/ch02-lor-true.csv};
+  \end{axis}
+  \draw[cInkB, line width=3pt, dash pattern=on 4pt off 1.2pt] (#1,0) circle (2.09);
+  \node[text=cInk, font=\small] at (#1,-2.65) {#4};
+}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \ringpanel{10}{0}{1}{یک خط}
+  \ringpanel{5}{7}{0.9}{هشت خط}
+  \ringpanel{0}{199}{0.45}{دویست خط}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+WE 14-1: equilibrium xenon worth, HRR LEU core at BOL
+sigma_X (thermal group) .......... 1.7936e+06 b
+lambda_X ......................... 2.1066e-05 1/s
+phi_X ............................ 1.1745e+13 n/(cm2 s)
+phi (ANL BOL core average) ....... 4.4719e+13 n/(cm2 s)
+r_X = phi/phi_X, s_X = r_X/(1+r_X) .. 3.8074, 0.7920
+gamma/nu ......................... 0.02691
+rho_X ............................ -2131.2 pcm
+rho_X / beta_eff (ANL LEU) ....... -2.929 $
+
+Uncertainty (1 sigma, relative)
+cum Xe-135 yield (ENDF/B-VIII.0) .. 0.0070
+nu-bar (teaching) ................ 0.0050
+sigma_X (Atlas via PM2012) ....... 0.0415
+phi (teaching) ................... 0.1000
+sensitivity to sigma, phi: 1 - s_X .. 0.2080
+linear propagation ............... 0.0241
+  in pcm ......................... 51.4 pcm
+Monte Carlo mean, std ............ -2127.4, 52.5 pcm
+Monte Carlo 5 %, 95 % ............ -2208.4, -2036.1 pcm
+samples, seed .................... 20000, 14

@@ -1,0 +1,10 @@
+scanner average S ................ 12.63 kVA
+peak S (pulse + cyclotron control) .. 63.16 kVA
+chosen UPS size .................. 80 kVA
+battery DC power ................. 15.96 kW
+current at end of discharge ...... 42.2 A
+design capacity for 0.5 h ........ 47.8 Ah
+energy: cyclotron control for 2 h .. 6.38 kWh
+energy: cyclotron beam-on for 10 min .. 7.98 kWh
+ratio ............................ 1.25
+UPS efficiency at the average load .. 87.39 %

@@ -1,0 +1,11 @@
+% Chapter 41: lesson c-phases: decisions and rework per phase. Data: ch41-phases.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, ybar, bar width=9mm, xmin=-0.6, xmax=3.6, ymin=0, ymax=240, x dir=reverse, axis y line*=right, xtick={0,1,2,3}, xticklabels={پیش‌مفهومی,مفهومی,مقدماتی,تفصیلی}, ylabel={تعداد}, legend style={at={(0.02,0.98)}, anchor=north west}, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}]
+    \addplot[draw=c1, fill=c1!25] table[x=i, y=closed, col sep=comma] {data/ch41-phases.csv};
+    \addplot[draw=c5, fill=c5!25] table[x=i, y=rework, col sep=comma] {data/ch41-phases.csv};
+    \legend{تصمیم‌ها,کار دوباره}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,24 @@
+The puzzle: dust in still water, one meter reading
+grains reach the floor of the still pool in .. 8.6 h
+time under water ................. 450 d
+the dust adds to the meter (2 % dissolves) .. 0.0649 uS/cm
+the same mass as table salt would add .. 2.161 uS/cm
+characteristic pit depth, 2.5 uS/cm, 450 d .. 449 um
+  same in water of 1 uS/cm ....... 284 um
+  conductivity that gives 100 um .. 0.124 uS/cm
+uniform loss in 450 d at 0.1 uA/cm2 .. 1.34 um
+
+one input at a time: settling h | pit depth um | meter shift uS/cm
+  x0.50      34.5      317   0.0324
+  x0.75      15.3      389   0.0486
+  x0.90      10.6      426   0.0584
+  x1.00       8.6      449   0.0649
+  x1.10       7.1      471   0.0714
+  x1.25       5.5      502   0.0811
+  x1.50       3.8      550   0.0973
+all of depth, size, density at once +-50 %: settling .. 1.3 to 104 h
+  longest settling over the time under water .. 0.0096
+all of conductivity, time, voltage at once +-50 %: depth .. 159 to 824 um
+stirred pool, 10 um grain: share to the floor .. 0.756
+  grain x0.5 ..................... 0.436
+  grain x1.5 ..................... 0.874

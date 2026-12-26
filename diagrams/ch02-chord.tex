@@ -1,0 +1,27 @@
+% Chapter 2: three annihilations on one chord, and the surviving pairs against
+% the width of the body. Data: diagrams/data/ch02-size.csv (companion/ch02/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{scope}[shift={(-4.0,2.2)}]
+    \draw[cInkB, fill=cFill, line width=0.7pt, rounded corners=12pt] (-2.4,-1.7) rectangle (2.4,1.7);
+    \foreach \y/\x/\a/\b in {0.95/2.1/1/29, 0/0.8/10/20, -0.95/0/15/15} {
+      \draw[s1, ->, line width=0.9pt] (\x,\y) -- (2.95,\y);
+      \draw[s1, ->, line width=0.9pt] (\x,\y) -- (-2.95,\y);
+      \fill[c5] (\x,\y) circle (2.2pt);
+      \node[text=cInk, font=\footnotesize, anchor=south] at ({(\x-2.4)/2},\y) {$\b$};
+      \node[text=cInk, font=\footnotesize, anchor=south] at ({(\x+2.4)/2},\y) {$\a$};
+    }
+    \node[text=cInkB, font=\footnotesize] at (0,-2.25) {راه هر فوتون در بدن ($\mathrm{cm}$)؛ جمع همیشه $30$};
+  \end{scope}
+  \begin{axis}[bookplot, width=74mm, height=62mm, at={(0.6cm,0)}, xmin=10, xmax=45, ymin=0, ymax=40,
+      xlabel={پهنای بدن روی خط پاسخ ($\mathrm{cm}$)}, ylabel={جفت بی‌برخورد (درصد)},
+      xtick={10,20,30,40}, ytick={0,10,20,30,40}]
+    \addplot[s1] table[x=d, y=p, col sep=comma] {data/ch02-size.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c1] coordinates {(20,14.7) (30,5.65) (40,2.17)};
+    \node[text=cInk, font=\small, anchor=south west] at (axis cs:20.3,14.7) {$15$};
+    \node[text=cInk, font=\small, anchor=south west] at (axis cs:30.3,5.65) {$5.6$};
+    \node[text=cInk, font=\small, anchor=south west] at (axis cs:40.3,2.17) {$2.2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

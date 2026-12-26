@@ -1,0 +1,18 @@
+% Chapter 4: over the label life of a Sr-82/Rb-82 generator, the Rb-82 per
+% elution falls while the Sr-85/Sr-82 ratio grows (both relative to
+% calibration). Data: diagrams/data/ch04-sr85.csv (companion/ch04/we8_sr85.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=60, ymode=log, log basis y=10,
+      ymin=0.15, ymax=3.2, xlabel={روز پس از کالیبراسیون},
+      ylabel={نسبت به مقدار کالیبراسیون},
+      xtick={0,10,20,30,40,50,60}, ytick={0.2,0.5,1,2,3}, yticklabels={0.2,0.5,1,2,3}]
+    \addplot[s1] table[x=d, y=rb, col sep=comma] {data/ch04-sr85.csv};
+    \addplot[s5] table[x=d, y=g, col sep=comma] {data/ch04-sr85.csv};
+    \legend{$^{82}\mathrm{Rb}$ در هر شویش, نسبت $^{85}\mathrm{Sr}/{}^{82}\mathrm{Sr}$}
+    \node[note, anchor=north east] at (axis cs:58,0.3) {$^{82}\mathrm{Rb}$};
+    \node[note, anchor=south east] at (axis cs:58,2.5) {$^{85}\mathrm{Sr}/{}^{82}\mathrm{Sr}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

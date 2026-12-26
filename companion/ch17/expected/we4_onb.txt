@@ -1,0 +1,29 @@
+teaching ONB margin at the hot spot, nominal inputs:
+average heat flux (W/m2) ......... 2.2926e+05
+hot-spot factor F_q .............. 2.520
+hot-spot heat flux (W/m2) ........ 5.7774e+05
+core coolant rise (K) ............ 8.674
+bulk temperature at the hot spot (C) .. 45.286
+velocity (m/s), D_h (mm) ......... 3.400  4.315
+Re, Pr ........................... 24496  3.902
+h Dittus-Boelter (W/m2 K) ........ 18941
+wall temperature T_w (C) ......... 75.788
+ONB superheat (K) ................ 7.910
+T_ONB = T_sat + superheat (C) .... 123.060
+margin T_ONB - T_w (K) ........... 47.272
+
+tornado: change of the margin (K) for -1 sd and +1 sd of each input
+input               -1 sd   +1 sd
+-----------------  ------  ------
+h correlation      -5.383  +3.979
+coolant flow       -1.571  +1.437
+hot-spot factor    +1.337  -1.342
+pressure           -0.791  +0.795
+ONB correlation    -0.791  +0.791
+inlet temperature  +0.751  -0.775
+channel gap        +0.680  -0.679
+power              +0.649  -0.648
+quadrature sum of the larger changes (K) .. 5.999
+sum of the larger changes (K) .... 11.98
+quadrature sum of half-ranges (K) .. 5.356
+dT_sat/dp used (K/bar) ........... 18.09

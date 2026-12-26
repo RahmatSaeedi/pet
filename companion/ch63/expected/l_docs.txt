@@ -1,0 +1,23 @@
+e-docs: how long somebody works with an old copy (A-1246)
+editions per week, mean delay (weeks) .. 0.05, 2.0
+changes a year ................... 2.6
+share of time old, one holder .... 0.09516
+  delay at most one week ......... 0.03858
+  half the delay for everybody ... 0.04877
+holders  last one (weeks)  somebody old  as if independent  delay at most 1
+-------  ----------------  ------------  -----------------  ---------------
+1                    2.00        0.0952             0.0952           0.0386
+3                    3.67        0.1675             0.2592           0.0479
+4                    4.17        0.1881             0.3297           0.0485
+10                   5.86        0.2539             0.6321           0.0488
+40                   8.56        0.3481             0.9817           0.0488
+sampled, 1 holder(s), cap None ... 0.095216 +- 0.000067
+    seed 6320, 20 time lines of 5 000 000 weeks, 5001074 editions
+sampled, 1 holder(s), cap 1.0 .... 0.038567 +- 0.000019
+    seed 6321, 20 time lines of 5 000 000 weeks, 4998308 editions
+sampled, 4 holder(s), cap None ... 0.188124 +- 0.000120
+    seed 6322, 20 time lines of 5 000 000 weeks, 5000756 editions
+share of time without the LATEST edition (an earlier one may be on its way)
+  exponential delay .............. 0.0909
+  always two weeks ............... 0.0952
+  nine of ten at once, one of ten after 20 weeks .. 0.0632

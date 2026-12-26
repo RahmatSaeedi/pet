@@ -1,0 +1,34 @@
+g-branch: chance that a document must change, 0.3 per arrow, exact
+document  independent arrows  small or large change
+--------  ------------------  ---------------------
+STRM                  0.3000                 0.3000
+FND                   0.0900                 0.1350
+DOOR                  0.3000                 0.3000
+DUCT                  0.3798                 0.3786
+FAN                   0.1140                 0.1756
+ELEC                  0.1208                 0.1973
+BIMG                  0.4393                 0.4206
+TEST                  0.1318                 0.1951
+AB                    0.1595                 0.2398
+mean number touched .............. 2.035, 2.342
+nobody touched ................... 0.2401, 0.3565
+six or more touched .............. 0.0380, 0.1807
+paths wall -> as-built file, their sum .. 10, 0.2009
+lengths: 2 3 3 3 4 4 4 5 5 6
+p     mean touched of 9  as-built file  sum over paths
+----  -----------------  -------------  --------------
+0.15              0.798         0.0323          0.0343
+0.30              2.035         0.1595          0.2009
+0.45              3.656         0.3873          0.6441
+0.60              5.429         0.6548          1.5990
+other graphs (10 to 30 documents, 1 to 2.5 arrows from each), 300 of each:
+p     median touched/reachable  largest  below one half
+----  ------------------------  -------  --------------
+0.15                     0.033    0.133           1.000
+0.30                     0.099    0.392           1.000
+0.45                     0.207    0.626           0.993
+0.60                     0.402    0.856           0.713
+change of the shield calculation: as-built file .. 0.04784
+doubling of the source adds, cm .. 10.40
+  of 216 cm, per cent ............ 4.8
+sampled mean number touched ...... 2.0283 +- 0.0039

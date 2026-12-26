@@ -1,0 +1,12 @@
+Lead shell round a point source of 511 keV photons: transmission with
+    scattered photons
+mu of lead without coherent scattering (Chapter 33) .. 1.6482 1/cm
+mu of lead with coherent scattering (Chapter 34) .. 1.7765 1/cm
+Pb mm   narrow   no coh   at 1 m       se  surface       se  1 m/narrow
+-----  -------  -------  -------  -------  -------  -------  ----------
+10     0.16923  0.19239  0.23958  0.00018  0.25169  0.00020       1.416
+20     0.02864  0.03702  0.05241  0.00008  0.05548  0.00009       1.830
+25     0.01178  0.01624  0.02420  0.00005  0.02564  0.00005       2.054
+30     0.00485  0.00712  0.01103  0.00003  0.01170  0.00004       2.277
+40     0.00082  0.00137  0.00230  0.00001  0.00244  0.00001       2.801
+histories per thickness (three times as many at 40 mm) .. 6000000

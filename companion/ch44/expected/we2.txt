@@ -1,0 +1,14 @@
+check                       plug         yoke
+mass t                          6.719        9.000
+L + 0.2 m                       2.229        2.600
+w + 0.2 m                       1.400        1.300
+L_max at corner m               2.291        2.491
+min corridor m                  1.778        1.838
+hook height needed m            6.939        7.139
+hook margin m                  +0.561       +0.361
+leg tension kN                  38.05        50.97
+plug: corner passes, door passes, hook passes
+yoke: corner FAILS, door passes, hook passes
+
+corridor widening needed for the yoke .. 0.038 m
+longest yoke the corridor allows (w fixed) .. 2.291 m

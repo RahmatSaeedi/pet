@@ -1,0 +1,16 @@
+% Chapter 73: the mean of two roads against the far fraction (written by companion/ch73/figdata.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=70mm, xmin=0, xmax=1, ymin=0.65, ymax=1.0, xtick={0,0.2,0.4,0.6,0.8,1}, ytick={0.7,0.8,0.9,1.0}, xlabel={سهم محموله‌های راه دور}, ylabel={سهم محموله‌های به‌موقع}]
+    \addplot[sInk, dash pattern=on 6pt off 2.5pt, forget plot] coordinates {(0,0.95) (1,0.70)};
+    \addplot[s1] coordinates {(0,0.97) (1,0.76)};
+    \draw[sLimit] (axis cs:0,0.900) -- (axis cs:0.62,0.900); \draw[sLimit] (axis cs:0.3333,0.65) -- (axis cs:0.3333,0.900);
+    \fill[cInk] (axis cs:0.2,0.900) circle (1.2mm); \fill[c1] (axis cs:0.6,0.844) circle (1.2mm);
+    \draw[flow, draw=c2] (axis cs:0.215,0.897) -- (axis cs:0.585,0.848);
+    \node[anchor=north, text=cInk] at (axis cs:0.13,0.89) {سال اول، $0.90$}; \node[anchor=south west, text=cInk] at (axis cs:0.6,0.849) {سال دوم، $0.844$};
+    \node[anchor=west, text=cInk] at (axis cs:0.345,0.67) {مرز، $0.33$};
+    \node[anchor=west, text=cInk] at (axis cs:1.01,0.76) {سال دوم}; \node[anchor=west, text=cInk] at (axis cs:1.01,0.70) {سال اول};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

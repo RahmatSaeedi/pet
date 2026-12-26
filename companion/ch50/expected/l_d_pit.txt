@@ -1,0 +1,23 @@
+Lesson d2: a pit whose current must come through the water
+aluminium lost per coulomb M/(3 F rho) .. 3.454e-05 cm3/C
+voltage across the water ......... 0.30 V
+kappa uS/cm   days   depth um
+     1.0     450      283.8
+     2.5      30      115.9
+     2.5     100      211.6
+     2.5     450      448.8
+    20.0     450     1269.4
+   200.0      45     1269.4
+   200.0     450     4014.2
+current at 450 d, 2.5 uS/cm ...... 0.2115 uA
+mean current density on the pit wall .. 16.7 uA/cm2
+largest oxygen current through a still layer of 0.5 mm .. 36.3 uA/cm2
+cathode area for that current .... 0.583 mm2
+  as the side of a square ........ 0.76 mm
+
+who carries the anion current into the pit (0.5 ueq/L chloride in CO2 water)
+chloride share of the anion current .. 0.2535
+chloride share of the anion equivalents .. 0.1654
+chloride share of the total current, 2.5 uS/cm .. 0.0153
+extra chloride at the pit mouth, 2.5 uS/cm .. 5.8 umol/L
+  over the bulk value ............ 12

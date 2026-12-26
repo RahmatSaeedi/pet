@@ -1,0 +1,16 @@
+% Chapter 71: lesson e-diff: what each row adds to the lead
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=112mm, height=58mm, xmin=-0.95, xmax=0.95, ymin=0.4, ymax=7.6, y dir=reverse, ytick={1,...,7},
+    yticklabels={قابلیت اطمینان,هزینه هر دوز,تنوع محصول,بار چرخه عمر,نیروی انسانی,بار مقرراتی,ارزش راهبردی}, xlabel={وزن ضرب در اختلاف امتیاز}, xbar, bar width=3.4mm]
+    \addplot[draw=c2, fill=c2!35, bar shift=0pt] coordinates {(0.48,4) (0.40,5) (0.40,6)};
+    \addplot[draw=c3, fill=c3!35, bar shift=0pt] coordinates {(-0.72,3) (-0.32,7)};
+    \draw[cInkB, line width=0.8pt] (axis cs:0,0.4) -- (axis cs:0,7.6);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.03,1) {صفر};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.03,2) {صفر};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.05,3) {به سود گزینه رآکتوردار};
+    \node[note, text=cInk, anchor=east] at (axis cs:-0.05,5) {به سود سیکلوترون};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,31 @@
+one trip channel (register A-1040, A-1041, tag c)
+lambda_S spurious (safe) ......... 1.000e-05 1/h
+lambda_DD dangerous detected ..... 2.400e-06 1/h
+lambda_DU dangerous undetected ... 1.600e-06 1/h
+lambda total ..................... 1.400e-05 1/h
+diagnostic coverage DC ........... 0.6000
+safe failure fraction SFF ........ 0.8857
+
+star chain: states OK, S (tripped, under repair), DD, DU
+balance: pi_i = pi_OK lambda_i / mu_i, then normalise
+mu_DU = 2 / T_proof .............. 4.5662e-04 1/h
+pi_OK ............................ 0.996410
+pi_S  (spurious, under repair) ... 7.9713e-05
+pi_DD (detected, under repair) ... 1.9131e-05
+pi_DU (hidden) ................... 3.4914e-03
+lambda_DU T/2 .................... 3.5040e-03
+channel cannot trip: pi_DD + pi_DU .. 3.5106e-03
+lambda_DU T/2 + lambda_DD MTTR ... 3.5232e-03
+
+exact periodic test, instantaneous perfect proof test
+x = lambda_DU T .................. 0.00701
+mean hidden unavailability, exact .. 3.49583e-03
+lambda_DU T / 2 .................. 3.50400e-03
+relative gap of the approximation .. 2.337e-03
+
+de-energise-to-trip: a fraction f of the dangerous undetected faults
+(open circuit, lost supply) becomes a spurious trip instead
+f=0.0  lambda_DU=1.600e-06  lambda_S=1.000e-05  q=3.523e-03  spurious/a=0.0877
+f=0.3  lambda_DU=1.120e-06  lambda_S=1.048e-05  q=2.472e-03  spurious/a=0.0919
+f=0.6  lambda_DU=6.400e-07  lambda_S=1.096e-05  q=1.421e-03  spurious/a=0.0961
+f=0.9  lambda_DU=1.600e-07  lambda_S=1.144e-05  q=3.696e-04  spurious/a=0.1003

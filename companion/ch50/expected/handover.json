@@ -1,0 +1,250 @@
+{
+ "water.neutral_pH_38C": {
+  "value": 6.795790391624921,
+  "unit": "1",
+  "note": "pKw/2 with pKw from IAPWS R11-24 (tag b, A-980) at the density of the book's water table (tag a)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "water.pH_air_equilibrium": {
+  "value": 5.598044541161394,
+  "unit": "1",
+  "note": "pure water at 25 C with CO2 at 0.00042 atm (tag c, A-982), K_H = 0.0340 mol/(L atm) and Ka1 = 4.448e-07 (PHREEQC database, tag b)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "water.conductivity_air_equilibrium": {
+  "value": 0.9946128359890669,
+  "unit": "uS/cm",
+  "note": "25 C: sum over H+, HCO3- and OH- with lam_H = 349.6, lam_HCO3 = 44.3, lam_OH = 197.9 S cm2/eq from PHREEQC diffusion coefficients (tag b, A-981), on the water.pH_air_equilibrium solution",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "al.solubility_minimum_pH": {
+  "value": 6.326014038687683,
+  "unit": "1",
+  "note": "25 C, gibbsite, five dissolved species, constants of the PHREEQC database (tag b, A-983); the pH is the same for the fresh amorphous hydroxide, whose solubility is several hundred times larger",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "al.window_width_at_threshold": {
+  "value": 3.789205903279491,
+  "unit": "1",
+  "note": "pH interval over which gibbsite (25 C) stays below the drawing level 1e-06 mol/L (tag c, A-983); a solubility, not a corrosion rate and not a protective range; the amorphous hydroxide has no such interval",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "corrosion.penetration_per_uA_cm2": {
+  "value": 10.89896454496375,
+  "unit": "um/a",
+  "note": "Faraday's law for aluminium (z = 3): molar mass 26.9815 g/mol (tag a), density 2.699 g/cm3 (tag b), F = NA e from the book constants (tag a)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "corrosion.ionic_load_uniform": {
+  "value": 0.03730146086246929,
+  "unit": "eq/d",
+  "note": "UPPER estimate, all aluminium taken as Al3+ in the water: uniform j = 0.1 uA/cm2 (tag c, A-985) over 41.66 m2 of plate (meat strip of the benchmark, tag b; a lower bound)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "corrosion.particle_release": {
+  "value": 0.22376228158634745,
+  "unit": "g/d",
+  "note": "boehmite formed from the aluminium of corrosion.ionic_load_uniform times (1 - retained fraction 0.7, Chapter 24 tag b)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "pit.chloride_share_of_total_current": {
+  "value": 0.015269364689744996,
+  "unit": "1",
+  "note": "Cl- share of the TOTAL current in water of 2.5 uS/cm with 0.5 ueq/L chloride (tag c, A-984) and the conductivity per equivalent of A-981 (tag b)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "exchange.mixed_bed_sodium_leakage": {
+  "value": 3.5087719298245614e-09,
+  "unit": "eq/L",
+  "note": "Na+ left in solution from K = y/(1-y) c_H/c_Na with resin Na fraction y = 0.05 (tag c) and selectivity K = 1.5 (tag c) and the H+ held at 1e-7 eq/L by the anion half of a mixed bed (tag c); ONE equilibrium contact, not the outlet of a real column",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "resin.front_capacity_used": {
+  "value": 0.8958333333333334,
+  "unit": "1",
+  "note": "1 - t_mt/(2 EBCT): t_mt = 3.0 s (tag c, A-987); EBCT from Chapter 55's bed and bypass flow (A-1085, tag c)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "loop.efold_time_register_volume": {
+  "value": 44.444444444444436,
+  "unit": "h",
+  "note": "V/(eta Q) with V = 200 m3 (the register's pool, tag c), eta and Q from Chapter 55's A-1085 (tag c)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "loop.efold_time_geometry_volume": {
+  "value": 53.333333333333336,
+  "unit": "h",
+  "note": "V/(eta Q) with V = 24 x 10 = 240 m3 (the register's own area and depth, tag c); geometry without structures, kept for readers of the key; the water volume is 200 m3",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "loop.steady_concentration_per_source": {
+  "value": 800.0,
+  "unit": "Bq/m3 per (Bq/s)",
+  "note": "S/(eta Q) for a long-lived species with eta and Q from Chapter 55's A-1085 (tag c); independent of the pool volume",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "load.co2_lake_surface": {
+  "value": 0.15938754121210796,
+  "unit": "eq/d",
+  "note": "CO2 uptake with the windless-lake transfer velocity 8.61e-06 m/s (Cole and Caraco 1998, tag b, Schmidt corrected to 38 C) and the pool kept below saturation by the resin loop (A-1085, tag c); one equivalent per molecule",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "load.co2_ceiling_quiet_surface": {
+  "value": 0.021565766930765028,
+  "unit": "eq/d",
+  "note": "ceiling of CO2 ingress, kL = 1e-06 m/s (tag c, A-988), saturation from A-982 (tag c), surface 24 m2 (tag c, A-421)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "load.co2_ceiling_stirred_surface": {
+  "value": 0.4313153386153007,
+  "unit": "eq/d",
+  "note": "as load.co2_ceiling_quiet_surface with kL = 2e-05 m/s (tag c, A-988)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "load.co2_quiet_surface": {
+  "value": 0.0211595044454131,
+  "unit": "eq/d",
+  "note": "kL = 1e-06 m/s (tag c, A-988); the pool in balance between the air and the resin loop (A-1085, tag c), saturation from A-982 (tag c)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "load.co2_stirred_surface": {
+  "value": 0.3116440307914022,
+  "unit": "eq/d",
+  "note": "kL = 2e-05 m/s (tag c, A-988); the pool in balance between the air and the resin loop (A-1085, tag c), saturation from A-982 (tag c)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "load.corrosion_gibbsite_saturated": {
+  "value": 0.005132876140374481,
+  "unit": "eq/d",
+  "note": "water saturated with gibbsite at pH 6, 25 C (A-983, tag b), through the bed at eta Q (A-1085, tag c), three equivalents per atom",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "load.total_low": {
+  "value": 0.028315003602037443,
+  "unit": "eq/d",
+  "note": "load.co2_quiet_surface + evaporation.makeup_ion_load + load.corrosion_gibbsite_saturated",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "load.total_middle": {
+  "value": 0.1987116250908271,
+  "unit": "eq/d",
+  "note": "load.co2_lake_surface + evaporation.makeup_ion_load + corrosion.ionic_load_uniform",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "load.total_high": {
+  "value": 0.3509681146701213,
+  "unit": "eq/d",
+  "note": "load.co2_stirred_surface + evaporation.makeup_ion_load + corrosion.ionic_load_uniform",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "resin.mixed_bed_sites_each_kind": {
+  "value": 14.557377049180328,
+  "unit": "eq",
+  "note": "Chapter 55's bed volume (A-1085, tag c) with equal numbers of cation sites (1.85 eq/L) and anion sites (1.2 eq/L), IAEA NP-T-5.2 Tables 4 and 5 (tag b)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "resin.anion_front_time_middle_load": {
+  "value": 80.79406689722106,
+  "unit": "d",
+  "note": "resin.front_capacity_used x resin.mixed_bed_sites_each_kind over the load on the anion sites (load.co2_lake_surface + evaporation.makeup_ion_load); the cation sites last longer",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "filter.beta_ratio": {
+  "value": 20.085536923187668,
+  "unit": "1",
+  "note": "exp(lambda_f L) with lambda_f = 3.0 /cm and L = 1.0 cm (tag c, A-990)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "activation.core_fraction_register_volume": {
+  "value": 0.00027196804311816164,
+  "unit": "1",
+  "note": "Q t_c/V: loop flow 1000 m3/h (tag b), t_c = H/v with H = 0.6 m (tag b) and v = 3.064 m/s (Chapter 20 hand-over, tag m), V = 200 m3 (tag c)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "tritium.saturation_register_volume": {
+  "value": 1495756683.633579,
+  "unit": "Bq",
+  "note": "D(n,gamma)T in the loop water at the core thermal flux 4.472e+13 n/(cm2 s) (tag b) diluted by the core fraction; times the Maxwell factor 0.8609; deuterium abundance 0.00015574 (tag b, A-992); sink = evaporation at 38 C from Chapter 48's code (tag m) plus decay; the resin removes none",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "tritium.evaporation_over_decay": {
+  "value": 6.565388357354282,
+  "unit": "1",
+  "note": "E/(V lambda_T): evaporation 38 C from Chapter 48's code (tag m) over V = 200 m3 (tag c) against lambda_T from the book's decay data (tag a); register volume",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "waste.resin_hydrogen_per_year": {
+  "value": 5.33407835103767e-06,
+  "unit": "mol/a",
+  "note": "G(H2) = 0.45 /100 eV (tag b, A-992; resins 0.3 to 0.8), absorbed gamma fraction 0.1 (tag c), activity from Chapter 55's A-1085 at changeout (tag c)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ },
+ "evaporation.makeup_ion_load": {
+  "value": 0.0020226230162498603,
+  "unit": "eq/d",
+  "note": "Chapter 48's evaporation 0.2023 m3/d at 38 C (tag m) times 1.0 uS/cm make-up converted with lam = 100.0 S cm2/eq (tag c, A-989)",
+  "tag": "m",
+  "source": "Chapter 50 teaching models (register ch50, A-980 ... A-993)",
+  "retrieved": "2026-12-24"
+ }
+}

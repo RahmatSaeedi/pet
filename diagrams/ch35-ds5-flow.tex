@@ -1,0 +1,31 @@
+% Chapter 35, design studio DS-V: seven tasks (right) with the chapter each
+% leans on; they fill four sheets (left); the first measurement sends the
+% reader back to sheet 2.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{tk/.style={draw=c1, fill=c1!8, rounded corners=2pt, text width=62mm, align=center, minimum height=9.5mm},
+           sh/.style={draw=c2, fill=c2!9, rounded corners=2pt, text width=44mm, align=center}}
+  \foreach \k/\t/\s in {
+    0/{۱. چشمه چقدر قوی است؟}/{فصل ۳۲},
+    1/{۲. دیوار با فوتون‌ها چه می‌کند؟}/{فصل ۳۳},
+    2/{۳. چند ورق سرب؟}/{فصل ۳۴},
+    3/{۴. یک سال، در دو سوی دیوار}/{فصل‌های ۳۴ و ۳۵},
+    4/{۵. گام بعدی چه ارزشی دارد؟}/{فصل ۳۵},
+    5/{۶. دزیمتر چه می‌بیند؟}/{فصل ۳۵},
+    6/{۷. کدام عددها با هم نمی‌خوانند؟}/{همه بخش پنجم}} {
+    \node[tk] (t\k) at (9.4,-1.22*\k) {\t\\ {\scriptsize \s}};}
+  \foreach \u/\v in {t0/t1, t1/t2, t2/t3, t3/t4} \draw[flow] (\u) -- (\v);
+  % the rate at the patient goes straight to task 4; the doses of 4 go to 6
+  \draw[flow] (t0.east) -- ++(0.95,0) |- ([yshift=1.5mm]t3.east);
+  \draw[flow] ([yshift=-1.5mm]t3.east) -- ++(0.5,0) |- (t5.east);
+  \node[sh, minimum height=33mm] (s1) at (1.6,-1.22) {\textbf{برگه ۱}\\ چشمه و دیوار};
+  \node[sh, minimum height=21mm] (s2) at (1.6,-4.27) {\textbf{برگه ۲}\\ یک سال در دو سوی دیوار};
+  \node[sh, minimum height=21mm] (s3) at (1.6,-6.71) {\textbf{برگه ۳}\\ دزیمتر و ناهم‌خوانی‌ها};
+  \node[sh, minimum height=8.5mm] (s4) at (1.6,-8.6) {\textbf{برگه ۴:} تصمیم};
+  \foreach \t/\y in {t0/0, t1/-1.22, t2/-2.44, t3/-3.66, t4/-4.88, t5/-6.1, t6/-7.32}
+    \draw[flow] (\t.west) -- (3.95,\y);
+  \draw[flow] (s3) -- (s4);
+  \draw[flowinfo] (s4.west) -- (-1.5,-8.6) -- node[left, text width=21mm, align=center] {بازنویسی پس از اولین اندازه‌گیری} (-1.5,-4.27) -- (s2.west);
+\end{tikzpicture}}
+\end{document}

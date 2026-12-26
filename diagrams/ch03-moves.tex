@@ -1,0 +1,44 @@
+% Chapter 3: moves on the chart of nuclides (N horizontal, Z vertical).
+% Right panel: decays of a nuclide X(Z, N). Left panel: products of the
+% reactions of this chapter on a stable target X. Schematic.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{cell/.style={draw=cRule, line width=0.4pt, minimum size=10mm},
+           mv/.style={-{Stealth[length=2.2mm]}, line width=0.9pt},
+           lab/.style={font=\footnotesize, text=cInk, fill=white, inner sep=1pt}}
+  % ================= right panel: decays ===============================
+  \begin{scope}[xshift=9.5cm]
+    \foreach \i in {-2,...,2} \foreach \j in {-2,...,2}
+      \node[cell] at (\i,\j) {};
+    \node[cell, fill=c1!15, draw=c1, line width=0.8pt] at (0,0) {};
+    \node[font=\footnotesize, inner sep=0pt] at (0,-0.34) {$X$};
+    \draw[mv, c2] (0,0) -- (-1,1) node[lab, above left=-1mm] {$\beta^-$};
+    \draw[mv, c3] (0,0) -- (1,-1) node[lab, below right=-1mm] {$\beta^+,\ \mathrm{EC}$};
+    \draw[mv, c4] (0,0) -- (-2,-2) node[lab, below left=-1mm] {$\alpha$};
+    \draw[sLimit] (-2.6,-1.9) -- (2.6,1.9);
+    \node[note, anchor=south] at (0,2.6) {واپاشی‌های $X$};
+    \node[note, anchor=west] at (2.6,1.9) {امتداد دره پایداری};
+  \end{scope}
+  % ================= left panel: reactions on a stable target ===========
+  \foreach \i in {-2,...,2} \foreach \j in {-2,...,2}
+    \node[cell] at (\i,\j) {};
+  \node[cell, fill=c1!15, draw=c1, line width=0.8pt] at (0,0) {};
+  \node[font=\footnotesize, inner sep=0pt] at (0.09,-0.36) {$X$};
+  \draw[mv, c1] (0,0) -- (1,0) node[lab, right=-1mm] {$(n,\gamma)$};
+  \draw[mv, c1] (0,0) -- (1,-1) node[lab, below right=-1mm] {$(n,p)$};
+  \draw[mv, c1] (0,0) -- (-1,-2) node[lab, below=0mm] {$(n,\alpha)$};
+  \draw[mv, c2] (0,0) -- (-1,1) node[lab, above=0mm] {$(p,n),\,(d,2n)$};
+  \draw[mv, c2] (0,0) -- (-2,1) node[lab, left=-1mm] {$(p,2n)$};
+  \draw[mv, c2] (0,0) -- (0,1) node[lab, right=0mm] {$(d,n)$};
+  \draw[mv, c2] (0,0) -- (-2,-1) node[lab, left=-1mm] {$(p,\alpha)$};
+  \draw[sLimit] (-2.6,-1.9) -- (2.6,1.9);
+  \node[note, anchor=south] at (0,2.6) {محصول واکنش‌ها روی هدف پایدار $X$};
+  % axes
+  \foreach \s in {0,9.5} {
+    \draw[-{Stealth[length=2mm]}, cInkB] (\s-2.7,-2.9) -- (\s+2.7,-2.9) node[right] {$N$};
+    \draw[-{Stealth[length=2mm]}, cInkB] (\s-2.9,-2.7) -- (\s-2.9,2.7) node[above] {$Z$};
+  }
+  \node[note] at (0,-3.5) {پیکان آبی: پرتابه نوترون است؛ نارنجی: پرتابه پروتون یا دوترون است};
+\end{tikzpicture}}
+\end{document}

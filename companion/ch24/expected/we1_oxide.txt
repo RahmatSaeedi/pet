@@ -1,0 +1,20 @@
+WE 24-1: oxide over one hot cycle and over the fuel life (Griess)
+hot-spot T_s (final, Ch 21 wall maximum) .. 79.50 C
+hot-spot q'' ..................... 57.78 W/cm2
+one hot cycle at power ........... 792.2 h
+cycles  x pH 6 um   dT K  x pH 5 um  dT K
+------  ---------  -----  ---------  ----
+1           11.87   3.05       4.38  1.13
+2           20.35   5.23       7.51  1.93
+4           34.90   8.96      12.88  3.31
+8           59.84  15.37      22.09  5.67
+12          82.03  21.07      30.28  7.78
+cycles to discharge .............. 12.16
+sensitivity: T_s -5 K, ratio ..... 0.829
+sensitivity: T_s +5 K, ratio ..... 1.200
+mean plate, one cycle ............ 4.73 um
+mean plate dT .................... 0.482 K
+Pawel, hot spot, one cycle ....... 0.115 um
+mixed method T_s (D-913c) ........ 89.04 C
+mixed method, Griess at discharge .. 116.83 um
+  its oxide drop ................. 30.00 K

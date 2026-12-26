@@ -1,0 +1,21 @@
+% Chapter 24, design studio DS-III: largest answer over smallest answer for
+% eight quantities of the report, on a logarithmic axis.
+% Data: diagrams/data/ch24-ds3-spread.csv (companion/ch24/ds3_ledger.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, scale only axis, width=88mm, height=66mm, xmode=log, log ticks with fixed point,
+      xmin=1, xmax=260, ymin=-7.6, ymax=0.6,
+      xtick={1,2,5,10,20,50,100}, xticklabels={$1$,$2$,$5$,$10$,$20$,$50$,$100$},
+      ytick={0,-1,-2,-3,-4,-5,-6,-7},
+      yticklabels={{ضخامت اکسید در پایان عمر، ضریب‌های محک},{نسبت شار گرمای بحرانی},{افت فشار موضعی قلب},{هلیم ۳ پس از ۹۶ روز},{گرمای واپاشی، یک ساعت},{سرعت آب کانال درونی},{گرم شدن آب},{چگالی شکافت}},
+      y tick label style={font=\footnotesize, text width=36mm, align=right}, ymajorgrids=false, xmajorgrids=true,
+      xlabel={بزرگ‌ترین جواب بر کوچک‌ترین جواب، محور لگاریتمی}]
+    \addplot[xcomb, color=c1, line width=1.2pt, mark=*, mark size=2.2pt, mark options={fill=c1}]
+      table[x=x, y=row, col sep=comma] {data/ch24-ds3-spread.csv};
+    \addplot[only marks, mark=none, nodes near coords, point meta=explicit symbolic,
+      every node near coord/.append style={anchor=west, font=\footnotesize, text=cInk, xshift=1.5mm}]
+      table[x=x, y=row, meta=label, col sep=comma] {data/ch24-ds3-spread.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

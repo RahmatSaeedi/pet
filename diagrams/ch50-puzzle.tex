@@ -1,0 +1,17 @@
+% Chapter 50: the hanger of the puzzle, four coupons in one still pool
+% Numbers and data: companion/ch50/l_p.py, l_q.py (hanger).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10] (0,0) rectangle (14,5.2); \draw[cInk, line width=1pt] (0,5.8) -- (0,0) -- (14,0) -- (14,5.8); \draw[c1, line width=0.8pt] (0,5.2) -- (14,5.2);
+  \node[note, text=cInk, font=\small\bfseries] at (7,6.1) {استخر انبار: آب ایستاده و زلال};
+  \draw[cInk, line width=1.1pt] (7,5.75) -- (7,0.7);
+  \foreach \y in {1.0,1.9,2.8,3.7} \draw[cInk, fill=cMuted!35, line width=0.6pt] (5,\y) rectangle (9,\y+0.18);
+  \foreach \x in {5.5,5.68,5.8,5.97,6.12,6.25} \fill[white, draw=c5, line width=0.6pt] (\x-0.06,3.88) arc (180:360:0.06) -- cycle;
+  \draw[c5, line width=0.7pt] (4.3,4.35) -- (5.45,3.98); \node[note, text=cInk, anchor=east, text width=34mm] at (4.3,4.35) {کوپن بالایی: حفره‌های ریز روی رویه بالایی};
+  \draw[cInkB, line width=0.5pt] (9.6,1.09) -- (9.15,1.09); \draw[cInkB, line width=0.5pt] (9.6,1.99) -- (9.15,1.99); \draw[cInkB, line width=0.5pt] (9.6,2.89) -- (9.15,2.89); \draw[cInkB, line width=0.5pt] (9.6,1.09) -- (9.6,2.89);
+  \node[note, text=cInk, anchor=west, text width=32mm] at (9.75,1.99) {سه کوپن دیگر: فقط کمی کدر};
+  \draw[cInkB, line width=0.5pt] (9.6,3.79) -- (9.1,3.72); \node[note, text=cInk, anchor=west, text width=32mm] at (9.75,3.85) {رویه زیرین کوپن بالایی: سالم};
+  \node[blkA, minimum height=8mm] at (7,-0.8) {رسانندگی آب: $2.5\ \mathrm{\mu S/cm}$};
+\end{tikzpicture}}
+\end{document}

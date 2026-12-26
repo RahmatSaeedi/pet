@@ -1,0 +1,17 @@
+Lesson 14: U-235 fissioned to meet the world's weekly demand
+fission rate in the targets ...... 4.357e+16 1/s
+fission power in the targets ..... 1.405 MW
+U-235 fissioned per weekly batch .. 7.35 g
+U-235 fissioned per year (52 batches) .. 0.382 kg
+
+Worked balance with all five terms (teaching inputs, kg of U-235)
+fission power x time (teaching) .. 400.00 MWd
+capture-to-fission ratio of U-235 .. 0.1694
+begin ............................ 20.00000 kg
++ receipts ....................... 2.00000 kg
+- shipments ...................... 1.00000 kg
+- fissioned ...................... 0.41815 kg
+- captured (to U-236) ............ 0.07084 kg
+= book closing inventory ......... 20.51100 kg
+grams fissioned per MWd .......... 1.0454 g
+book too high if fission and capture were left out .. 489 g

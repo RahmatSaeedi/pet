@@ -1,0 +1,18 @@
+% Chapter 17: reactivity of one core at the start and the end of the cycle
+% from seven laboratories (TECDOC-233 Table 2-16); the level scatters, the
+% step does not. Data: data/ch17-step.csv (lessons_puzzle.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=120mm, height=64mm, y dir=reverse, xmin=-400, xmax=6000, ymin=0.4, ymax=7.6,
+      xtick={0,1000,2000,3000,4000,5000}, scaled x ticks=false, xticklabel style={/pgf/number format/1000 sep={}},
+      ytick={1,...,7}, yticklabels={INTERATOM, ANL, EIR, OSGAE, CEA, CNEA, JAERI},
+      yticklabel style={font=\footnotesize, text=cInk}, xlabel={واکنش‌پذیری (pcm)}]
+    \addplot[only marks, mark=none, forget plot, error bars/.cd, x dir=plus, x explicit, error mark=none, error bar style={line width=2.4pt, cRule}]
+      table[x=bol, y=y, x error=dx, col sep=comma] {data/ch17-step.csv};
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c1] table[x=bol, y=y, col sep=comma] {data/ch17-step.csv};
+    \addplot[only marks, mark=square*, mark size=2.4pt, color=c2] table[x=eol, y=y, col sep=comma] {data/ch17-step.csv};
+    \legend{آغاز چرخه, پایان چرخه}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

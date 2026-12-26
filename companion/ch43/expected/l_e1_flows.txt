@@ -1,0 +1,20 @@
+flow         pairs  trips/d  weight
+-----------  -----  -------  ------
+people          14      365   1.000
+patients         1       18   3.000
+material         7       38   0.800
+product          5       38   2.518
+waste            7       17   0.600
+maintenance      9       35   0.700
+
+F-18 half-life ................... 109.77 min
+lambda ........................... 0.37887 1/h
+transit time per module .......... 1.00 min
+fraction lost per module ......... 0.00629
+dose value (A-842) ............... 400
+product weight ................... 2.5179
+
+activity left after 1 modules .... 0.99371
+activity left after 2 modules .... 0.98745
+activity left after 3 modules .... 0.98123
+activity left after 4 modules .... 0.97506

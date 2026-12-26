@@ -1,0 +1,15 @@
+% Chapter 52: Two return paths for the current of a frame fault.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \x/\n in {8.6/A,0/B} {
+    \node[blkD, minimum width=16mm, minimum height=9mm] (s\n) at (\x+5.4,1.6) {منبع}; \node[blkWarn, minimum width=20mm, minimum height=12mm] (m\n) at (\x+1,1.6) {بدنه بادزن};
+    \draw[flow, draw=c2, line width=1.1pt] (s\n.west) -- (m\n.east);
+    \draw[cInkB, line width=0.8pt] (\x-0.3,-0.9) -- (\x+6.6,-0.9);}
+  \draw[flow, draw=c5, line width=1.1pt] (mA.south) -- (9.6,-0.9); \draw[flow, draw=c5, line width=1.1pt] (9.8,-1.15) -- (13.8,-1.15); \draw[flow, draw=c5, line width=1.1pt] (14,-0.9) -- (sA.south);
+  \node[note] at (11.9,-1.6) {بازگشت فقط از خاک: $6$ آمپر}; \node[note] at (11.9,-2.15) {بدنه با ولتاژ $200$ ولت می‌ماند};
+  \draw[flow, draw=c3, line width=1.4pt] (mB.south) -- (1,0) -- (5.4,0) -- (sB.south);
+  \node[note] at (3.2,0.35) {سیم حفاظتی}; \node[note] at (3.2,-1.6) {بازگشت از سیم: $1900$ آمپر}; \node[note] at (3.2,-2.15) {کلید خودکار زود باز می‌شود};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,37 @@
+WE 66-2: spares for 12 units at 3 sites (Chapter 62's item)
+units ............................ 12
+sites ............................ 3
+lambda per unit .................. 0.12 per a
+replenishment lead time .......... 0.75 a
+mu, whole fleet .................. 1.0800
+mu, one site ..................... 0.3600
+
+One site (mu = 0.36): P(K=k), P(K<=k), P(K>=k)
+k   P(K=k)  P(K<=k)  P(K>=k)
+-  -------  -------  -------
+0  0.69768  0.69768  1.00000
+1  0.25116  0.94884  0.30232
+2  0.04521  0.99405  0.05116
+3  0.00543  0.99947  0.00595
+4  0.00049  0.99996  0.00053
+5  0.00004  1.00000  0.00004
+Whole fleet (mu = 1.08)
+k   P(K=k)  P(K<=k)  P(K>=k)
+-  -------  -------  -------
+0  0.33960  0.33960  1.00000
+1  0.36676  0.70636  0.66040
+2  0.19805  0.90441  0.29364
+3  0.07130  0.97571  0.09559
+4  0.01925  0.99496  0.02429
+5  0.00416  0.99912  0.00504
+6  0.00075  0.99987  0.00088
+7  0.00012  0.99998  0.00013
+target  S per site  S sites total  S pooled  extra from splitting
+------  ----------  -------------  --------  --------------------
+0.90             2              6         3                     3
+0.95             3              9         4                     5
+0.99             3              9         5                     4
+mean units short, one site, stock 3 .. 0.00057
+mean units short, 3 sites together .. 0.00170
+mean units short, one pool of 4 .. 0.00607
+Chapter 62 published count (spares.count_for_target) .. 4

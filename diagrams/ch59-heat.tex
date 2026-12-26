@@ -1,0 +1,12 @@
+% Chapter 59: where the electricity ends as heat (l_svc.py); the loads are invented
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=30mm, minimum height=20mm] (e) at (11.2,0) {سیکلوترون\\$40\ \mathrm{kW}$ برق};
+  \node[blkA, minimum width=34mm] (wt) at (5.4,1.4) {آب خنک‌کن\\$98\ \mathrm{L/min}$}; \node[blkC, minimum width=34mm] (ar) at (5.4,-1.4) {هوای اتاق\\$60\,000\ \mathrm{L/min}$};
+  \draw[flow, draw=c1, line width=5pt, -{Stealth[length=4mm,width=5.5mm]}] (9.6,0.5) -- (7.25,1.35); \node[note, text=cInk, anchor=south] at (8.6,1.35) {$34\ \mathrm{kW}$};
+  \draw[flow, draw=c3, line width=1.2pt] (9.6,-0.5) -- (7.25,-1.35); \node[note, text=cInk, anchor=north] at (8.6,-1.2) {$6\ \mathrm{kW}$};
+  \node[blk, minimum width=34mm] (ch) at (0.3,1.4) {مبدل گرما}; \node[blk, minimum width=34mm] (co) at (0.3,-1.4) {کویل سرد در همان اتاق};
+  \draw[flow] (wt) -- (ch); \draw[flow] (ar) -- (co); \draw[flow] (co.south) -- (0.3,-2.7) -- (5.4,-2.7) -- (ar.south); \node[note, anchor=north] at (2.85,-2.75) {هوا برمی‌گردد، بیرون نمی‌رود};
+\end{tikzpicture}}
+\end{document}

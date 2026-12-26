@@ -1,0 +1,79 @@
+## پیامدها برای پردیس همایون {#sec-ch14-u-homayoun}
+
+<!-- Ledger ids of this chapter (for the coordinator; never in reader text):
+     assumptions A-260 ... A-275 (data/register.d/ch14.yml, group ch14;
+     A-264 carries two keys: unplanned_outage and isotope_schedule);
+     A-276 the weekend of the opening page; A-277 the book's own Monte Carlo of
+     the equilibrium xenon worth and of the xenon added at the peak (three
+     register rows, research/ch14-montecarlo); A-278, A-279 unused.
+     unknowns U-130 xenon/samarium equilibrium flux (power density) behind the
+     ANL EPRI-CELL k_inf(B) table not published (first-step comparison good to
+     ~5 %); U-131 ANL EOL balance: production with the book's nu values is
+     1.00445 vs keff 1.00142 (0.3 %), origin not separated (cf. U-084);
+     U-132 infinite-dilution resonance integrals for U-236 and Pu-240 (no
+     self-shielding) in the A-260 cross-section rule; U-133 the 13 % cycle-swing
+     deficit of the point LRM (k form): WE 14-9 gives 102 of 247 pcm to the
+     teaching importance weights and about 65 to the change of P_NL (Ch 10
+     two-group core); the rest needs a spatial depletion model (Ch 16);
+     U-134 fuel-element and back-end prices: no open source found
+     ([data requiring verification]); U-135 outage cost teaching values (Lu
+     doses per batch, generators per week, cost per day); U-136 burnable
+     absorber constants: thermal-group sigma by the A-260 rule, B-10
+     epithermal absorption and flux depression neglected (the benchmark core
+     has no burnable absorber); U-137 discharge-burnup limits from fuel
+     performance not addressed (Ch 24). U-138 worth of the xenon added after
+     a shutdown: confirmed by Monte Carlo for the peak at the start of the
+     cycle (l_xemc.py); 14 h, the end-of-cycle map and all dead times still
+     rest on two-group diffusion (l_xe3d.py). U-139 unused.
+     Decisions: none (WE 14-11 is a teaching record). D-140 ... D-149 unused. -->
+
+پردیس رآکتور ندارد. تمرین روی کاغذ برای این بود که اگر روزی کسی فروش زمان تابش در یک رآکتور، یا خود یک رآکتور را پیشنهاد کرد، بدانیم چه بپرسیم. نگار و بهرام از درس‌های این فصل پنج پرسش برای چنین روزی درآورده‌اند.
+
+### پنج نتیجه و پنج پرسش {#sec-ch14-u-findings}
+
+| نتیجه | عدد در قلب رآکتور همایون | پرسشی که باید پرسید |
+|:-----|:----|:-----|
+| خاموشی کوتاه، کوتاه نمی‌ماند | پس از هشت ساعت تعمیر، زمان مرده زنون در مدل تک‌نقطه‌ای توقف را به $17$ تا $25$ ساعت می‌رساند (@exm-ch14-we4) | در کدام روزهای چرخه یک خاموشی ناخواسته تحویل ما را عقب می‌اندازد؟ |
+| یک هفته توقف، سه هفته فاصله در تحویل لوتسیم است | هفت روز توقف به اضافه چهارده روز تابش | تقویم توقف سال آینده چیست و چه کسی آن فاصله را پر می‌کند؟ |
+| هدف‌ها نوترون جذب می‌کنند و از واکنش‌پذیری اضافی، که طول چرخه را تعیین می‌کند، کم می‌کنند | هر $48$ [pcm]{.ltr} ارزش هدف (قدر مطلق)، یک روز از طول چرخه کم می‌کند | ارزش هدف‌های ما در محاسبه طول چرخه هست؟ |
+| سوختگی تخلیه هزینه سوخت و تعداد مجموعه‌های مصرف‌شده را تعیین می‌کند | از $50$ به $60$ درصد: تعداد مجموعه هفده درصد کمتر | سوختگی تخلیه چند درصد است و چه چیزی آن را محدود می‌کند؟ |
+| ارزش زنون در قلب یک و نیم برابر سهم آن از نوترون‌هاست | $3200$ در برابر $2131$ [pcm]{.ltr} | عددی که می‌دهید سهم است یا ارزش؟ با کدام مدل؟ |
+
+: پنج نتیجه این فصل و پرسشی که هر کدام می‌سازد {#tbl-ch14-findings}
+
+### عددهایی که فصل‌های بعد به کار می‌برند {#sec-ch14-u-handover}
+
+این عددها آموزشی‌اند و هیچ‌کدام مقدار طراحی یا حد بهره‌برداری نیست.
+
+| کمیت | مقدار | از کجا | برای کدام فصل |
+|:-----|:----|:--|:--|
+| ارزش تک‌گروهی زنون تعادلی (سهم زنون با علامت منفی) | $-2131$ [pcm]{.ltr} | @sec-ch14-d-xenon | @sec-ch15 |
+| ارزش زنون تعادلی در قلب | $-3200$ [pcm]{.ltr} | @sec-ch14-d-worth | @sec-ch13، @sec-ch15، @sec-ch37 |
+| ارزش ساماریم تعادلی، تک‌گروهی و در قلب | $-445$ و $-670$ [pcm]{.ltr} | @sec-ch14-d-samarium | @sec-ch13، @sec-ch15 |
+| قله زنون پس از خاموشی، آغاز چرخه | $1.907$ برابر تعادل، پس از $8.4$ ساعت | @sec-ch14-e-shutdown | @sec-ch15، @sec-ch37 |
+| ارزش زنون افزوده در قله، آغاز چرخه: تک‌گروهی؛ مدل تک‌نقطه‌ای قلب؛ محاسبه سه‌بعدی | $-1933$؛ $-2900$؛ $-3410$ [pcm]{.ltr} | @sec-ch14-e-place | @sec-ch15، @sec-ch37 |
+| افت واکنش‌پذیری در طول چرخه و در هر روز | $1941$ و $48.4$ [pcm]{.ltr} | @sec-ch14-g-hrr | @sec-ch15 |
+| طول چرخه؛ چرخه در سال؛ انرژی سالانه | $40.14$ روز؛ $7.75$؛ $3110$ مگاوات‌روز | @sec-ch14-g-hrr | @sec-ch25، @sec-ch27، @sec-ch57 |
+| مجموعه سوخت در سال؛ پس از ده سال | $19.4$؛ $194$ | @exm-ch14-we5 | @sec-ch55 |
+| انرژی هر مجموعه استاندارد در $50$ درصد | $167.5$ مگاوات‌روز | @sec-ch14-b-units | @sec-ch19، @sec-ch22، @sec-ch24 |
+| سهم شکافت‌ها در پایان چرخه: اورانیم ۲۳۵، اورانیم ۲۳۸، پلوتونیم ۲۳۹، پلوتونیم ۲۴۱ | $0.929$؛ $0.006$؛ $0.060$؛ $0.005$ | @sec-ch14-f-kinf | @sec-ch12 |
+| جرم هسته‌های سنگین بر حسب سوختگی | @tbl-ch14-inventory | @sec-ch14-c-chain | @sec-ch22 |
+| دستگاه معادله سوختگی و گام پیش‌بین–اصلاح‌گر | @eq-ch14-matrix | @sec-ch14-c-numerics | @sec-ch16 |
+
+: عددها و روش‌هایی که از این فصل به فصل‌های بعد می‌روند {#tbl-ch14-handover}
+
+برای زنون دو عدد می‌بینید. عدد تک‌گروهی از ارزش در قلب کوچک‌تر است؛ ارزش در قلب یک و نیم برابر آن است. برای زنون افزوده پس از خاموشی این ضریب کافی نیست؛ عدد سه‌بعدی را بردارید. مونت‌کارلو آن را در آغاز چرخه تأیید کرده است، $3390\pm20$ [pcm]{.ltr}، ولی در پایان چرخه نیازموده است. بودجه واکنش‌پذیری فصل @sec-ch15 مقدار قلب را به کار می‌برد. هر جا عددی از این جدول برمی‌دارید، بنویسید کدام یک است.
+
+### پرسش‌های باز {#sec-ch14-u-open}
+
+| پرسش باز | چرا مهم است؟ | کجا جواب می‌گیرد؟ |
+|:-----|:----|:---|
+| زنون جدول $k_\infty$ محک در کدام شار به تعادل رسیده است؟ گزارش این شار را ننوشته است | مقایسه افت آغازین سلول را به چند درصد محدود می‌کند | جواب منتشرشده‌ای پیدا نکردیم |
+| سه تا چهار درصد افت واکنش‌پذیری در طول چرخه که @exm-ch14-lrm توضیح نداد از کجاست؟ | اندازه خطای مدل با دست | فصل @sec-ch16 |
+| سطح مقطع گروه حرارتی پلوتونیم در طیف واقعی قلب چقدر است؟ | سهم پلوتونیم در شکافت و طول چرخه | فصل @sec-ch16 |
+| محاسبه‌ای بی‌نظریه پخش، ارزش زنون افزوده را در پایان چرخه و چند ساعت پس از قله چقدر می‌دهد؟ در آغاز چرخه و برای قله جواب داریم (@tbl-ch14-xe-mc) | پایان زمان مرده حدود دو ساعت به آن بستگی دارد | روش چنین محاسبه‌ای در فصل @sec-ch16 است |
+| سرد شدن قلب پس از خاموشی چقدر از زمان مرده کم می‌کند؟ | پایان زمان مرده در آغاز چرخه به آن حساس است | فصل‌های @sec-ch13 و @sec-ch15 |
+| رفتار ماده سوخت، سوختگی تخلیه را در چه مقداری محدود می‌کند؟ | هزینه سوخت و تعداد مجموعه‌های مصرف‌شده | فصل @sec-ch24 |
+| قیمت مجموعه سوخت و پس‌انجام چقدر است؟ | @exm-ch14-we6 فقط نسبت‌ها را نشان می‌دهد | منبع باز پیدا نشد |
+
+: هفت پرسش باز پس از فصل ۱۴ {#tbl-ch14-open}

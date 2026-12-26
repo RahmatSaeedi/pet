@@ -1,0 +1,15 @@
+Lesson f-fission: fission density and fission gas at discharge
+discharge burnup (DS-II basis) ... 50 %
+energy per element at B (Ch 14) .. 167.54 MWd
+fissions per MWd (Ch 14) ......... 2.6784e+21
+fissions per element ............. 4.4874e+23
+fission density in the meat ...... 1.0121e+21 1/cm3
+molar mass of the LEU uranium .... 237.443 g/mol
+U atoms per cm3 of meat .......... 1.1154e+22
+fraction of U atoms fissioned (FIMA) .. 0.0907
+stable Kr + Xe yield per fission .. 0.2518
+  of which xenon ................. 0.2139
+gas atoms per cm3 of meat ........ 2.5479e+20
+as gas at 0 C, 1 atm per cm3 meat .. 9.48 cm3
+silicide particle fraction (comparison) .. 0.3889
+fission density in particles ..... 2.6026e+21 1/cm3

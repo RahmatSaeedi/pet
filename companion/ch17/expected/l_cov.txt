@@ -1,0 +1,12 @@
+relative covariance of (nu Sigma_f2, Sigma_a2) of the fuel
+(from the Appendix C uncertainties, lesson d; units: 1e-6)
+             nu Sigma_f2  Sigma_a2
+-----------  -----------  --------
+nu Sigma_f2       26.259     4.272
+Sigma_a2           4.272     6.321
+standard deviations (%) .......... 0.512  0.251
+correlation coefficient r ........ 0.3316
+determinant (1e-12) .............. 147.7399
+absolute cov (1/cm^2), 1,2 ....... 1.1331e-07
+absolute sd nu Sigma_f2 (1/cm) ... 1.0935e-03
+absolute sd Sigma_a2 (1/cm) ...... 3.1252e-04

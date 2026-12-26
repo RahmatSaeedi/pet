@@ -1,0 +1,8 @@
+Five-group collapse by hand: source 1 in group 1, upscatter
+neglected; S12 = down-scatter into groups 4-5 / fast flux
+material     phi1      phi2      phi3     fast     down         S12
+--------  -------  --------  --------  -------  -------  ----------
+water      9.0056    6.4011    6.8574   22.264  0.98920  4.4430e-02
+graphite  46.4896  147.4327  162.0502  355.972  0.99783  2.8031e-03
+check: removal x fast flux = 1 (the source), so
+S12 = (1 - fast absorption) / fast flux

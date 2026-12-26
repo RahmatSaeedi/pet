@@ -1,0 +1,19 @@
+% Chapter 53: two errors under three voting rules, 0.1 per channel.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, ybar, bar width=9mm, ymin=0, ymax=0.32, xmin=0.4, xmax=3.6, xtick={1,2,3}, xticklabels={یک رأی کافی, دو رأی لازم, سه رأی لازم}, ylabel={احتمال اشتباه}, legend cell align=right, ytick={0,0.1,0.2,0.3},
+     tick label style={text=cInk}]
+    \addplot[draw=c5, fill=c5!35] coordinates {(1,0.001) (2,0.028) (3,0.271)};
+    \addplot[draw=c1, fill=c1!30, postaction={pattern=north east lines, pattern color=c1}] coordinates {(1,0.271) (2,0.028) (3,0.001)};
+    \legend{نیاز بی‌پاسخ, فرمان بی‌جا}
+    \node[note, anchor=south] at (axis cs:0.84,0.001) {$0.001$};
+    \node[note, anchor=south] at (axis cs:1.16,0.271) {$0.271$};
+    \node[note, anchor=south] at (axis cs:1.84,0.028) {$0.028$};
+    \node[note, anchor=south] at (axis cs:2.16,0.028) {$0.028$};
+    \node[note, anchor=south] at (axis cs:2.84,0.271) {$0.271$};
+    \node[note, anchor=south] at (axis cs:3.16,0.001) {$0.001$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

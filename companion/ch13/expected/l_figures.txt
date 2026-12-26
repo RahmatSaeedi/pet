@@ -1,0 +1,96 @@
+0.10 $ step from 10 MW: power, MW, and temperature rise, K
+t s  no feedback  feedback  fuel  water
+---  -----------  --------  ----  -----
+1          11.50    11.169  2.01   0.49
+10         13.55    12.137  3.75   0.92
+60         24.31    13.928  6.91   1.70
+120        46.20    14.737  8.34   2.05
+300       312.23    15.348  9.42   2.32
+600      7524.32    15.435  9.57   2.36
+
+72.75 pcm step from 10 MW, three delayed-neutron data sets, MW
+data        P(1 s)  P(60 s)  P(2400 s)
+----------  ------  -------  ---------
+ANL         11.169   13.928     15.439
+beta x 2    10.622   12.727     15.439
+lambda x 3  11.489   15.098     15.439
+
+6.67 eV resonance of U-238, 520 b of background per atom
+peak cross-section at 293.6 K .... 7.20 kb
+peak cross-section at 600 K ...... 5.39 kb
+capture integral at 293.6 K ...... 21.32 b
+capture integral at 600 K ........ 23.73 b
+  ratio .......................... 1.113
+centre and edge, b: sigma, sigma x flux of the figure, and the short
+form sigma sigma_d / (sigma + sigma_d) with sigma_d = 520 b
+place   E eV  T K  sigma  product  short form
+------  ----  ---  -----  -------  ----------
+centre  6.67  294   7162      466         485
+centre  6.67  600   5375      456         474
+edge    6.80  294    331      193         202
+edge    6.80  600    691      283         297
+
+Maxwell flux, most probable energy in lethargy 2 k T
+k T at 311.15 K .................. 26.81 meV
+k T at 323.15 K .................. 27.85 meV
+k T at 373.15 K .................. 32.16 meV
+
+Density coefficient of k: cell term (two-term estimate) and size
+leu: |ln p| ...................... 0.0700
+  water share of thermal absorption .. 0.0628
+  cell term d ln k_inf / d ln rho_w .. +0.0071
+  with leakage, size 1 ........... +0.566
+  with leakage, size 2 ........... +0.181
+  with leakage, size 4 ........... +0.054
+  with leakage, size 6 ........... +0.028
+heu: |ln p| ...................... 0.0044
+  water share of thermal absorption .. 0.0854
+  cell term d ln k_inf / d ln rho_w .. -0.0810
+  with leakage, size 1 ........... +0.478
+  with leakage, size 2 ........... +0.093
+  with leakage, size 4 ........... -0.035
+  with leakage, size 6 ........... -0.060
+leakage terms at size 1: fast, thermal .. 0.54, 0.02
+heu: size at which the sign changes .. 3.00
+ANL, leu core, 38 to 50 C ........ +0.293
+  leakage of the bare model times .. 0.51
+  heu: the sign then changes at size .. 2.11
+
+Fuel node, water at a fixed temperature, 1 MW more
+final rise ....................... 1.390 K
+initial rate ..................... 16.62 K/s
+
+Power oscillation for a reactivity oscillation of 1 cent
+f Hz  amplitude %  phase deg     lag ms
+----  -----------  ---------  ---------
+0.01        2.734     -44.32  1.231e+04
+1           1.009      -5.92      16.45
+100         0.256     -75.18      2.088
+
+Two-lag model, 1 cent step: relative power change, %
+t s  g = 1  g = 3     g = 3.5
+---  -----  -----  ----------
+0.5  1.441  4.288       6.422
+2    1.542  5.185      15.596
+5    1.718  1.337     -21.433
+10   1.999  1.564       4.881
+30   2.935  1.628     140.510
+60   3.834  1.660  -18594.707
+largest at g = 3.5, 0-30 s ....... 671.104 %
+largest at g = 3.5, 30-60 s ...... 50414.672 %
+
+1.50 $ step from 1 W
+power peak ....................... 306.0 MW
+  time ........................... 236.0 ms
+fuel rise at the peak ............ 96.5 K
+water rise at the peak ........... 6.0 K
+Doppler part at the peak ......... -0.342 $
+water part at the peak ........... -0.168 $
+energy to the peak ............... 7.23 MJ
+time of 1 MW ..................... 152 ms
+  energy, fuel rise K ............ 0.012 MJ, 0.17
+time of 10 MW .................... 179 ms
+  energy, fuel rise K ............ 0.122 MJ, 1.71
+time of 100 MW ................... 209 ms
+  energy, fuel rise K ............ 1.322 MJ, 18.37
+

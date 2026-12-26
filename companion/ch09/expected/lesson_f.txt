@@ -1,0 +1,11 @@
+absorber    Sigma_a 1/cm  width cm  Sigma_a w   share
+----------  ------------  --------  ---------  ------
+U in meat        1.02343    0.0255   0.026097  0.9084
+Al in meat       0.00598    0.0255   0.000153  0.0053
+clad             0.00944    0.0380   0.000359  0.0125
+water            0.01509    0.1115   0.001682  0.0586
+extra            0.01089    0.0402   0.000438  0.0152
+sum of Sigma_a w ................. 0.028729 per cm2 / cm2
+f (flat flux) = U share .......... 0.9084
+1/v factor of the cell spectrum .. 0.6783
+sigma_a U-235, U-238, Al ......... 446.9, 1.833, 0.1567 b

@@ -1,0 +1,39 @@
+Compound nucleus formed by protons on the PET targets
+
+entrance   compound  E_lab  S_p MeV  E* MeV
+---------  --------  -----  -------  ------
+p + O-18       F-19     10    7.994  17.463
+p + O-18       F-19     18    7.994  25.039
+p + Ni-64     Cu-65     10    7.454  17.298
+p + Ni-64     Cu-65     18    7.454  25.174
+p + Zn-68     Ga-69     10    6.610  16.463
+p + Zn-68     Ga-69     18    6.610  24.346
+p + Y-89      Zr-90     10    8.350  18.238
+p + Y-89      Zr-90     18    8.350  26.149
+
+Exit channels of p + Ni-64 (Q, exact threshold; o = open)
+channel             Q MeV  T_th MeV  6 MeV  12 MeV  18 MeV
+----------------  -------  --------  -----  ------  ------
+Ni-64(p,g)Cu-65    +7.454     0.000      o       o       o
+Ni-64(p,n)Cu-64    -2.457     2.496      o       o       o
+Ni-64(p,a)Co-61    +0.663     0.000      o       o       o
+Ni-64(p,np)Ni-63   -9.657     9.810      -       o       o
+Ni-64(p,2n)Cu-63  -10.373    10.537      -       o       o
+Ni-64(p,na)Co-60   -8.656     8.793      -       o       o
+Ni-64(p,3n)Cu-62  -21.236    21.575      -       -       -
+
+Energy of each exit channel above the Cu-65 ground state
+(= S_p - Q), and E* reached by the beam (energy ladder)
+channel           level MeV
+----------------  ---------
+Ni-64(p,n)Cu-64       9.911
+Ni-64(p,a)Co-61       6.790
+Ni-64(p,np)Ni-63     17.111
+Ni-64(p,2n)Cu-63     17.826
+Ni-64(p,na)Co-60     16.109
+E* of Cu-65 at 6 MeV ............. 13.360 MeV
+E* of Cu-65 at 12 MeV ............ 19.267 MeV
+E* of Cu-65 at 18 MeV ............ 25.174 MeV
+
+transit time of a 10 MeV p across Ni-64 .. 2.19e-22 s
+transit time of a 18 MeV p across Ni-64 .. 1.64e-22 s

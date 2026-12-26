@@ -1,0 +1,40 @@
+Flux window of each mode (teaching detectors and criteria)
+mode                   phi_low nv  phi_high nv  decades
+---------------------  ----------  -----------  -------
+BF3 pulse                 0.09766         5426    4.745
+fission ch. pulse           782.6    8.696e+08    6.046
+fission ch. Campbell    7.826e+08        1e+10    1.106
+compensated ion ch.          9250        1e+10    6.034
+uncompensated ion ch.   4.502e+05        1e+10    4.347
+
+Overlap of neighbouring modes, decades (negative = gap)
+lower mode                   upper mode  overlap
+-----------------  --------------------  -------
+BF3 pulse             fission ch. pulse    0.841
+fission ch. pulse  fission ch. Campbell    0.046
+BF3 pulse           compensated ion ch.   -0.232
+fission ch. pulse   compensated ion ch.    4.973
+
+The two lower limits of the Campbell mode
+gamma events/s after shutdown .... 6.000e+07
+charge ratio q_n/q_g ............. 600
+fission chamber sensitivity ...... 1.2777e-03 cps per nv
+gamma limit: neutron rate ........ 1667 1/s
+gamma limit: flux ................ 1.304e+06 nv
+gamma limit: n t_p ............... 1.667e-04
+overlap limit: n t_p ............. 0.10
+overlap limit: neutron rate ...... 1e+06 1/s
+overlap limit: flux .............. 7.826e+08 nv
+
+span source level -> full power .. 9.301 decades
+BF3 window ends below full power by .. 6.266 decades
+
+Source level during a subcritical approach (flux at k0 = 0.95 is
+the source level; flux scales as M_s = 1/(1-k))
+k        M_s  phi nv  BF3 cps     1/M
+-----  -----  ------  -------  ------
+0.900   10.0     2.5     25.6  2.0000
+0.950   20.0       5     51.2  1.0000
+0.980   50.0    12.5      128  0.4000
+0.990  100.0      25      256  0.2000
+0.995  200.0      50      512  0.1000

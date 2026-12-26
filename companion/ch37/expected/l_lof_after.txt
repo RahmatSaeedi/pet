@@ -1,0 +1,28 @@
+After the shutdown: flow reversal and second peak of the mean
+case          Tf(0)    1st  W=0 s    2nd  at s  2nd-1st   W 1 h
+------------  -----  -----  -----  -----  ----  -------  ------
+exp 25s 12MW  59.01  61.19   85.8  62.78    90     1.59  -2.094
+fly 12MW      59.01  61.24  336.5  63.43   339     2.19  -2.080
+fly 10MW      55.60  57.57  354.8  60.68   357     3.11  -1.891
+(mean plate temperatures in C; W in kg/s, negative = upward)
+Like-for-like: compare rows 2 and 1 (both 12 MW), never row 3
+with row 1; a 10 MW start has a lower first peak by itself.
+
+case          water W=0 C  spot 1st  spot 2nd  kW 1 h  rise 1 h K
+------------  -----------  --------  --------  ------  ----------
+exp 25s 12MW         53.9     101.5     114.9   137.0        15.7
+fly 12MW             58.0     101.6     119.0   137.0        15.8
+fly 10MW             56.1      91.5     110.6   114.2        14.4
+(water W=0 = mean water when the flow passes zero; the last two
+ columns: decay power and water rise after 1 h)
+(spot = Ch 13 estimate with all factors at one point; near
+ zero flow its validity is not known)
+
+Fission still running after the shutdown (tau 25 s): share of the
+initial power, against the decay heat
+s after rods  fission   decay  core flow
+------------  -------  ------  ---------
+10             0.0267  0.0437     0.5296
+26             0.0132  0.0373     0.2606
+60             0.0051  0.0319     0.0469
+84             0.0028  0.0298    -0.0089

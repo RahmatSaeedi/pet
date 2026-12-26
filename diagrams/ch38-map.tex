@@ -1,0 +1,19 @@
+% Chapter 38: five heads; supplementary lessons in dashed boxes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lesson/.style={blk, minimum width=27mm, text width=25.5mm, minimum height=9mm, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=27mm, text width=25mm] (a) at (12.8,0) {یک جزء\\و خرابی آن}; \node[blkB, minimum width=27mm, text width=25mm] (b) at (9.6,0) {چند جزء\\با هم}; \node[blkC, minimum width=27mm, text width=25mm] (c) at (6.4,0) {درخت خطا};
+  \node[blkD, minimum width=27mm, text width=25mm] (d) at (3.2,0) {رویداد\\و انسان}; \node[blkWarn, minimum width=27mm, text width=25mm] (e) at (0,0) {داده\\و معنای عدد};
+  \foreach \n/\s/\x/\y/\c/\t in {a1/lesson/12.8/-1.6/c1/احتمال به شرط چه؟,a2/lesson/12.8/-2.8/c1/نرخ خرابی,a3/lesson/12.8/-4.0/c1/خرابی پنهان,a4/lesson/12.8/-5.2/c1/فاصله آزمون,a5/extra/12.8/-6.4/c1/وایبول,a6/extra/12.8/-7.6/c1/دسترس‌پذیری,
+     b1/lesson/9.6/-1.6/c2/سری، موازی، رأی,b2/lesson/9.6/-2.8/c2/علت مشترک,b3/extra/9.6/-4.0/c2/گروه تعمیر,b4/extra/9.6/-5.2/c2/ضریب‌های یونانی,
+     c1/lesson/6.4/-1.6/c3/ساختن درخت,c2/lesson/6.4/-2.8/c3/مجموعه‌های برش,c3/lesson/6.4/-4.0/c3/جمع زدن,
+     d1/lesson/3.2/-1.6/c4/بسامد آغازگر,d2/lesson/3.2/-2.8/c4/درخت رویداد,d3/lesson/3.2/-4.0/c4/پیوند دو درخت,d4/extra/3.2/-5.2/c4/خطای انسان,
+     e1/lesson/0/-1.6/c5/پرونده بی‌خرابی,e2/lesson/0/-2.8/c5/به‌روزرسانی بیزی,e3/lesson/0/-4.0/c5/عدم قطعیت,e4/lesson/0/-5.2/c5/اهمیت اجزا,e5/lesson/0/-6.4/c5/آنچه عدد نمی‌گوید,e6/extra/0/-7.6/c5/بتا از داده,e7/extra/0/-8.8/c5/یک نرخ نامعلوم، دو جزء,e8/extra/0/-10.0/c5/سه سطح}
+    \node[\s, draw=\c] (\n) at (\x,\y) {\t};
+  \foreach \h/\n in {a/a1,b/b1,c/c1,d/d1,e/e1} \draw[flow, draw=cInkB] (\h) -- (\n);
+  \foreach \u/\v in {a1/a2,a2/a3,a3/a4,a4/a5,a5/a6,b1/b2,b2/b3,b3/b4,c1/c2,c2/c3,d1/d2,d2/d3,d3/d4,e1/e2,e2/e3,e3/e4,e4/e5,e5/e6,e6/e7,e7/e8} \draw[cInkB, line width=0.5pt] (\u) -- (\v);
+  \foreach \u/\v in {a/b,b/c,c/d,d/e} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (6.4,-6.4) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

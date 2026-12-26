@@ -1,0 +1,21 @@
+Sa over Sa of the fixed base: record of the chapter | mean of 60 records
+Vs     zeta   both         period only  damping only
+ 200 0.1685  0.387 0.498  0.795 0.876  0.606 0.614
+       no waves, zeta soil 0.05: 0.0436 0.725 0.921  above 1: 0.300
+ 400 0.0905  0.623 0.813  0.882 1.044  0.796 0.792
+       no waves, zeta soil 0.05: 0.0430 0.952 1.118  above 1: 0.667
+ 800 0.0544  0.915 0.995  0.938 1.027  0.971 0.968
+       no waves, zeta soil 0.05: 0.0466 0.953 1.055  above 1: 0.633
+
+lowest frequency at which the layer sends waves away, Vs / 4H (Hz)
+   200:   5.0   structure on the soil  2.06
+   400:  10.0   structure on the soil  3.07
+   800:  20.0   structure on the soil  3.68
+
+displacement Sd over fixed base, Vs 400
+  record 1.059   mean 1.381
+  Vs 300: 2.678 Hz, damping 0.1205
+  Vs 400: 3.069 Hz, damping 0.0905
+300 over 400 m/s: force 0.817, mean 0.849; displacement 1.073 mean 1.115
+very stiff structure (0.05 s) moved to 0.10 s, damping 5 percent: Sa ratio
+  record 1.200   mean 1.223

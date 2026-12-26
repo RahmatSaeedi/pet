@@ -1,0 +1,24 @@
+Gamma (uGy m2/(MBq h)) ........... 0.1345
+injected activity (MBq) .......... 250
+
+task        s     m  MBq  uGy/h   uGy  share
+--------  ---  ----  ---  -----  ----  -----
+assay      45  0.40  250  210.2  2.63  0.301
+inject     30  0.30  250  373.6  3.11  0.356
+escort     60  0.50  250   59.9  1.00  0.114
+position  150  0.50  171   41.0  1.71  0.195
+release    30  0.50  146   35.0  0.29  0.033
+per patient total (uGy) .......... 8.74
+patients per year per technologist .. 1750
+annual air kerma (mGy) ........... 15.29
+effective dose per kerma, from the front .. 1.030
+annual effective dose, from the front (mSv) .. 15.75
+the same, turning body (mSv) ..... 12.36
+syringe tasks (uGy), share ....... 5.741  0.657
+patient tasks (uGy), share ....... 2.997  0.343
+body factor at 0.5 m and 1 m ..... 0.4450  0.6211
+annual Hp(10) on the chest (mSv) .. 19.15
+Hp(10) per kerma at 511 keV ...... 1.2524
+Hp(10) over effective dose, front .. 1.216
+
+ranking by dose: inject, assay, position, escort, release

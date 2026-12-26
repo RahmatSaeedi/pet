@@ -1,0 +1,16 @@
+% Chapter 17: histogram of R_t (trap thermal flux per fission) in 4000
+% normal samples, % deviation from the reference, with the Gaussian of the
+% sandwich sd. Data: diagrams/data/ch17-hist-bars.csv (left edges) and
+% ch17-hist.csv (companion/ch17/lessons_f.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-5, xmax=5, ymin=0, ymax=0.4,
+      xlabel={تغییر $R_t$ نسبت به مقدار مرجع (\%)},
+      ylabel={چگالی (بر درصد)}]
+    \addplot[ybar interval=0.98, draw=c1, fill=c1!35] table[x=x, y=dens, col sep=comma] {data/ch17-hist-bars.csv};
+    \addplot[s2, mark=none, smooth] table[x=x, y=gauss, col sep=comma] {data/ch17-hist.csv};
+    \legend{۴۰۰۰ نمونه, توزیع گاوسی با انحراف معیار قاعده ساندویچ}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

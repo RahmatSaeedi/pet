@@ -1,0 +1,18 @@
+axial factor at the midplane ..... 0.02672 1/cm
+Midplane fluxes at 10 MW (n/cm2/s) and importances (P1 = 1):
+pos       phi1       phi2  phi1+  phi2+
+---  ---------  ---------  -----  -----
+P1   1.841e+14  2.859e+14  1.000  1.000
+P2   6.957e+13  1.272e+14  0.412  0.386
+P3   1.035e+14  5.891e+13  0.499  0.827
+P4   4.656e+13  1.007e+14  0.287  0.228
+P5   7.320e+12  2.811e+13  0.058  0.015
+
+Danger coefficients and merit (thermal production per worth):
+pos   d1 1/cm2   d2 1/cm2  d2 pcm/(mol b)  merit
+---  ---------  ---------  --------------  -----
+P1   3.596e-04  4.596e-04          27.679   1.00
+P2   5.597e-05  7.889e-05           4.751   2.59
+P3   1.008e-04  7.830e-05           4.715   1.21
+P4   2.612e-05  3.687e-05           2.220   4.39
+P5   8.276e-07  6.686e-07           0.040  67.59

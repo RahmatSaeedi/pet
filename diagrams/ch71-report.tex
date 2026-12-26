@@ -1,0 +1,13 @@
+% Chapter 71: lesson h-report: the three parts of a result
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkC, minimum width=42mm, minimum height=22mm] (A) at (10.4,0) {برجا می‌ماند\\[1mm]\footnotesize با یک نوع تغییر\\\footnotesize که نامش را نوشته‌ایم};
+  \node[blkB, minimum width=42mm, minimum height=22mm] (B) at (5.2,0) {عوض می‌شود\\[1mm]\footnotesize با کدام تغییر و\\\footnotesize به سود چه گزینه‌ای};
+  \node[blkWarn, minimum width=42mm, minimum height=22mm] (C) at (0,0) {کسی نگفته است\\[1mm]\footnotesize سطری نیست، یا\\\footnotesize عددی ندارد};
+  \node[blk, minimum width=60mm] (R) at (5.2,-2.6) {جمله نتیجه، با شرطش};
+  \draw[flow, draw=cInkB] (A.south) |- (R.east);
+  \draw[flow, draw=cInkB] (B) -- (R);
+  \draw[flow, draw=cInkB] (C.south) |- (R.west);
+\end{tikzpicture}}
+\end{document}

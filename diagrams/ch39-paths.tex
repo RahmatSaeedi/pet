@@ -1,0 +1,16 @@
+% Chapter 39: two paths out of the hall with their numbers for iodine 131.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \node[blkA, minimum width=32mm, minimum height=14mm] (h) at (11.5,0) {هوای تالار\\ید ۱۳۱: $7.2\times10^{10}\ \mathrm{Bq}$};
+  \node[blkC, minimum width=30mm] (f) at (7,1.4) {فیلتر: از هر $20$، یکی};
+  \node[blkC, minimum width=26mm] (s) at (2.9,1.4) {دودکش\\$3.6\times10^{9}\ \mathrm{Bq}$};
+  \node[blkWarn, minimum width=30mm] (l) at (7,-1.4) {نشت از درزها، بدون فیلتر};
+  \node[blkWarn, minimum width=26mm] (g) at (2.9,-1.4) {نزدیک زمین\\$6.9\times10^{10}\ \mathrm{Bq}$};
+  \node[note, text=cInk] (r1) at (-0.6,1.4) {$\chi/Q$ در $300\ \mathrm{m}$\\$1.13\times10^{-5}\ \mathrm{s/m^3}$};
+  \node[note, text=cInk] (r2) at (-0.6,-1.4) {$\chi/Q$ در $300\ \mathrm{m}$\\$1.48\times10^{-4}\ \mathrm{s/m^3}$};
+  \draw[flow] (h) |- (f); \draw[flow] (h) |- (l); \draw[flow] (f) -- (s); \draw[flow] (l) -- (g);
+  \draw[flowinfo] (s) -- (r1); \draw[flowinfo] (g) -- (r2);
+  \node[note] at (11.5,2.1) {تهویه، $1$ بار در ساعت}; \node[note] at (11.5,-2.1) {نشت، $0.1$ بار در ساعت};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 14: fission products in the published end-of-cycle neutron balance,
+% neutrons per 1000. Numbers: companion/ch14/expected/l_kinf.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=4.2mm, y=1mm, font=\small]
+  \foreach \v/\y/\t/\c/\n in {22.75/24/{زنون ۱۳۵}/c2/{$22.8$}, 4.69/12/{ساماریم ۱۴۹}/c4/{$4.7$}, 23.20/0/{همه محصول‌های دیگر با هم}/cInkB/{$23.2$}} {
+    \filldraw[fill=\c!35, draw=\c] (0,\y) rectangle (\v,\y+8);
+    \node[anchor=west] at (\v+0.3,\y+4) {\n};
+    \node[anchor=east, align=right, text width=40mm] at (-0.4,\y+4) {\t};}
+  \draw[cRule, line width=0.6pt] (0,-2) -- (0,34);
+  \node[note, anchor=north] at (11,-3) {نوترون جذب‌شده، از هر $1000$ نوترون قلب};
+\end{tikzpicture}}
+\end{document}

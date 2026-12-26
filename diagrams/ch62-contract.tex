@@ -1,0 +1,11 @@
+% Chapter 62: lesson e-contract: owner's mean payment against the contractor's share.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=64mm, xmin=0, xmax=1, ymin=97, ymax=100.6, xtick={0,0.25,0.5,0.75,1}, xticklabels={$0$,$0.25$,$0.50$,$0.75$,$1$}, xlabel={سهم پیمانکار از اختلاف هزینه}, ylabel={پرداخت میانگین خریدار (واحد)}]
+    \addplot[s1] table[col sep=comma, x=u, y=E] {data/ch62-contract.csv}; \addplot[s2] table[col sep=comma, x=u, y=E0] {data/ch62-contract.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, c1] coordinates {(0.69,98.276)};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.70,98.65) {پیمانکار برای پذیرفتن نوسان پول می‌خواهد}; \node[note, text=cInk, anchor=north east] at (axis cs:0.62,97.6) {پیمانکار نسبت به نوسان بی‌تفاوت است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

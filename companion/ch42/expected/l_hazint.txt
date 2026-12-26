@@ -1,0 +1,52 @@
+z = 0.2 g, sigma = 0.6: nodes (n in m, n in x or r)
+n     lambda [1/a]  rel step  true rel err
+--  --------------  --------  ------------
+4   3.62637738e-03       nan      3.26e-02
+8   3.51475341e-03  3.18e-02      8.34e-04
+16  3.51182668e-03  8.33e-04      6.56e-07
+32  3.51182437e-03  6.56e-07      9.03e-14
+estimate of the error of n = 32 from the last three:
+  ratio q = 0.001, estimate = 5.16e-10 (relative)
+  reference n = 160 gives true error 9.03e-14
+
+z = 0.5 g, sigma = 0.6: nodes (n in m, n in x or r)
+n     lambda [1/a]  rel step  true rel err
+--  --------------  --------  ------------
+4   2.50217892e-04       nan      1.03e-01
+8   2.27184943e-04  1.01e-01      1.37e-03
+16  2.26875289e-04  1.36e-03      2.42e-06
+32  2.26874739e-04  2.42e-06      5.39e-13
+estimate of the error of n = 32 from the last three:
+  ratio q = 0.002, estimate = 4.31e-09 (relative)
+  reference n = 160 gives true error 5.39e-13
+
+z = 1.0 g, sigma = 0.6: nodes (n in m, n in x or r)
+n     lambda [1/a]  rel step  true rel err
+--  --------------  --------  ------------
+4   1.71024564e-05       nan      1.83e-01
+8   1.44812876e-05  1.81e-01      1.96e-03
+16  1.44530504e-05  1.95e-03      8.89e-06
+32  1.44529220e-05  8.89e-06      2.13e-12
+estimate of the error of n = 32 from the last three:
+  ratio q = 0.005, estimate = 4.06e-08 (relative)
+  reference n = 160 gives true error 2.13e-12
+
+a narrow integrand: sigma = 0.05; the step in m is sigma/c1 = 0.053 wide
+n    spac/width  lambda [1/a]  true rel err      q  est. err
+---  ----------  ------------  ------------  -----  --------
+4         13.30  3.091360e-19      1.00e+00    nan       nan
+8          6.65  9.141861e-10      4.13e-02    nan       nan
+16         3.32  8.946317e-10      1.90e-02  0.021  4.78e-04
+32         1.66  8.781019e-10      1.57e-04  0.845  1.03e-01
+64         0.83  8.779641e-10      3.53e-10  0.008  1.32e-06
+128        0.42  8.779641e-10      1.89e-12  0.000  7.86e-16
+reference n = 400 gives 8.779641e-10
+while spacing > width the steps are not geometric (q near or above 1) and
+the estimate is not a bound: spacing must be below the narrowest feature.
+
+Monte Carlo of the same integral: N = 4000000 draws per source, sigma = 0.6
+z [g]    quadrature   Monte Carlo  se of MC  diff/se
+-----  ------------  ------------  --------  -------
+0.2    3.511824e-03  3.506663e-03  1.64e-05    -0.32
+0.5    2.268747e-04  2.248125e-04  3.97e-06    -0.52
+1.0    1.445292e-05  1.443750e-05  9.99e-07    -0.02

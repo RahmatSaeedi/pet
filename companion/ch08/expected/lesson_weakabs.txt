@@ -1,0 +1,8 @@
+Carbon (graphite), constant Sigma_s, Sigma_a = r Sigma_s / sqrt(E/1 eV)
+escape probability from 10000 eV to 1 eV
+r at 1 eV  numeric  Fermi (St)  Fermi (Ss)
+---------  -------  ----------  ----------
+0.001      0.98763     0.98763     0.98762
+0.010      0.88334     0.88347     0.88292
+0.050      0.54237     0.54476     0.53654
+0.200      0.09705     0.10349     0.08287

@@ -1,0 +1,18 @@
+% Chapter 56: three filters and a narrow path round them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[line width=2.4pt, draw=c1] (11,0) -- (0,0);
+  \foreach \x/\t in {8.6/{$0.05$},5.9/{$0.01$},3.2/{$0.001$}}{
+    \draw[draw=cInkB, fill=cFill, line width=0.6pt] (\x-0.35,-0.8) rectangle (\x+0.35,0.8);
+    \draw[draw=cInkB, line width=0.4pt, densely dotted] (\x,-0.8) -- (\x,0.8);
+    \node[note, text=cInk, anchor=north] at (\x,-0.88) {\t};}
+  \draw[draw=c5, line width=0.8pt, rounded corners=4pt, dash pattern=on 4pt off 2pt] (10.2,0) -- (10.2,1.6) -- (1.6,1.6) -- (1.6,0);
+  \node[note, text=cInk, anchor=south] at (5.9,1.65) {راه کناری};
+  \node[note, text=cInk, anchor=south west] at (10.3,0.1) {هوا با روغن};
+  \node[note, text=cInk, anchor=south east] at (1.5,0.1) {به مصرف};
+  \node[note, anchor=north] at (5.9,-1.45) {کسر عبور هر فیلتر};
+  \draw[flow, draw=c1] (11.6,0) -- (10.9,0);
+  \draw[flow, draw=c1] (0.2,0) -- (-0.6,0);
+\end{tikzpicture}}
+\end{document}

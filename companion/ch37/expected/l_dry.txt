@@ -1,0 +1,43 @@
+Uncovered core: heat-up by decay heat, bound and lossy bracket
+fuel+clad heat capacity Cf ....... 0.060 MJ/K
+heated area ...................... 41.66 m2
+hot-spot power factor 1.4x1.2x1.5 .. 2.52
+uncovery time (z = 0) ............ 1.198 h
+decay power at uncovery .......... 107.0 kW
+core-average rate at uncovery .... 106.678 K/min
+
+h after  adiabatic C  lossy C  rise ratio
+-------  -----------  -------  ----------
+0.25          1582.3    265.6        6.78
+0.50          3031.2    256.6       13.70
+1.00          5711.6    242.4       27.76
+2.00         10469.5    222.8       56.45
+4.00         18562.8    199.5      114.73
+6.00         25549.4    185.0      173.58
+(rise ratio = adiabatic rise / lossy rise: the looseness of the
+ bound; above the clad solidus the numbers are meaningless)
+clad solidus (Ch 24, secondary) .. 581.9 C
+
+level C  avg ad min  hot-spot ad min  avg lossy min
+-------  ----------  ---------------  -------------
+100             0.6              0.2            0.7
+200             1.5              0.6            2.2
+300             2.5              1.0            nan
+582             5.2              2.0            nan
+(last row = Chapter 24 clad solidus; the others are teaching levels;
+ none is a limit; hot-spot = ambient + 2.52 x core rise; nan = no)
+
+What the bound leaves open
+water at the plate bottom (0.9 m) at .. 1.369 h
+  minutes after the top .......... 10.2 min
+equilibrium core / one-cycle core, decay power then .. 1.058
+  its adiabatic rate ............. 1.88 K/s
+  its time to the clad solidus ... 4.88 min
+  its adiabatic temperature after 5 min .. 595 C
+one-cycle core: time to the clad solidus .. 5.16 min
+lossy case after 5 min ........... 259.6 C
+  to the air by convection ....... 46.2 kW
+  by radiation ................... 50.5 kW
+  decay power then ............... 104.4 kW
+lossy case, maximum .............. 268.8 C
+  with the power held at its first value .. 275.4 C

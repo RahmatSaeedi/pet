@@ -1,0 +1,8 @@
+500 SYNTHETIC deliveries, 21 late or missed; uniform prior
+
+case                avail.  days lost/a  patients/a
+------------------  ------  -----------  ----------
+assumed (register)  0.9500         12.5         215
+posterior mean      0.9562         11.0         189
+posterior 5 %       0.9402         15.0         258
+posterior 95 %      0.9701          7.5         129

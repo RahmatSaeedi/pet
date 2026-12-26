@@ -1,0 +1,11 @@
+kappa(T): Kirchhoff integral against a constant kappa (TeO2)
+surface temperature T_s (chain) .. 59.64 C
+q'/(4 pi) ........................ 137.46 W/m
+kappa at T_s ..................... 1.2606 W/(m K)
+source shape factor f_c (l_mc_rings) .. 0.914
+T_c with kappa(T_s) constant ..... 159.30 C
+T_c with kappa(T), Kirchhoff ..... 163.84 C
+kappa at T_c ..................... 1.1503 W/(m K)
+mean kappa = q'/(4 pi dT) ........ 1.2056 W/(m K)
+linear dense kappa: Theta = q'/(4 pi k0) .. 68.732 K
+T_c - T_s from the inverse transform .. 71.272 K

@@ -1,0 +1,23 @@
+Hand second-order model (prompt jump, one group, one node)
+lambda (one group) ............... 0.07920 1/s
+C = Cf + Cc ...................... 263.30 kJ/K
+K = 2 W cp ....................... 2.3054 MW/K
+alpha (isothermal, af + ac) ...... -22.940 pcm/K
+
+P MW    hand slow  hand fast   zeta  1-node slow  2-node slow  complex
+-----  ----------  ---------  -----  -----------  -----------  -------
+0.001  -1.083e-06     -8.756   1422   -1.083e-06   -1.455e-06        0
+0.01   -1.083e-05     -8.757  449.6   -1.082e-05   -1.455e-05        0
+0.1    -0.0001082     -8.768  142.3   -0.0001078   -0.0001448        0
+1       -0.001069     -8.875  45.57    -0.001041     -0.00138        0
+3       -0.003123     -9.112  27.02    -0.002884    -0.003722        0
+10      -0.009539     -9.944  16.16    -0.007282    -0.008566        0
+30       -0.02309     -12.33  11.57     -0.01108     -0.01158        2
+100      -0.04585     -20.69  10.64     -0.01231     -0.01241        2
+slow/fast: roots in 1/s; complex: number of complex eigenvalues
+
+Complex pair of the two-node model (thermal-neutronic mode)
+P MW  real 1/s  imag 1/s   f Hz  damping ratio
+----  --------  --------  -----  -------------
+30      -14.18     2.654  0.422          0.983
+100     -16.15     11.39  1.813          0.817

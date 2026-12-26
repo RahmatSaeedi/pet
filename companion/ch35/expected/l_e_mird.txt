@@ -1,0 +1,21 @@
+A~ per Bq, physical only (s) ..... 9501.9
+mean life 1/lambda (s) ........... 9501.9
+S, positron only (Gy per Bq s) ... 5.1618e-16
+D, positron only (Gy per Bq) ..... 4.9047e-12
+D, all photons absorbed (Gy per Bq) .. 2.4971e-11
+x 250 MBq: low, high (mGy) ....... 1.23
+                                  6.24
+
+effective half-time: 1/Te = 1/Tp + 1/Tb (F-18, Tp = 109.77 min)
+Tb (h)  Te (min)  A~/A~(phys)
+------  --------  -----------
+0.5        23.56        0.215
+1.0        38.79        0.353
+2.0        57.33        0.522
+6.0        84.12        0.766
+24.0      102.00        0.929
+inf       109.77        1.000
+
+body of 50 kg instead of 75: dose factor .. 1.50
+two source organs, one target (invented): 100 x 2e-14 and 8000 x 5e-16 (Gy/Bq)
+near, far, sum ................... 2.0e-12  4.0e-12  6.0e-12

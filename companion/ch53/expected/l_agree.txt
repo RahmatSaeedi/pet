@@ -1,0 +1,59 @@
+three readings of a true 100: 93.91, 93.54, 93.73
+median ........................... 93.726
+spread / median .................. 0.400 %
+common error ..................... -6.274 %
+plain sum of the shares .......... 6.40 %
+root of the sum of squares of the shares .. 3.957 %
+dose drawn when the display says 250 .. 266.74 MBq
+same with the median reading ..... 266.74 MBq
+hospital reads more by ........... 6.694 %
+clock difference that would explain it .. 10.26 min
+
+all 16 subsets: common error, spread, wrong at 4.0 %?
+present                               error %   spread %   verdict
+----------------------------------  ---------  ---------  --------
+none                                    +0.00       0.40         -
+standard                                -3.00       0.40         -
+drift                                   -2.50       0.40         -
+supply                                  -0.50       0.40         -
+position                                -0.40       0.40         -
+standard+drift                          -5.43       0.40     WRONG
+standard+supply                         -3.49       0.40         -
+standard+position                       -3.39       0.40         -
+drift+supply                            -2.99       0.40         -
+drift+position                          -2.89       0.40         -
+supply+position                         -0.90       0.40         -
+standard+drift+supply                   -5.90       0.40     WRONG
+standard+drift+position                 -5.80       0.40     WRONG
+standard+supply+position                -3.87       0.40         -
+drift+supply+position                   -3.38       0.40         -
+standard+drift+supply+position          -6.27       0.40     WRONG
+
+standard   needed: True   enough alone: False
+drift      needed: True   enough alone: False
+supply     needed: False  enough alone: False
+position   needed: False  enough alone: False
+both big causes together enough .. True
+same verdict for limits from ..... 3.87 %
+  to ............................. 5.43 %
+
+one chamber made different: spread against the agreement limit 2.0 %
+own standard                                93.91 96.43 93.73  2.88 %
+fresh calibration (no drift), same standard 93.91 95.94 93.73  2.35 %
+own supply                                  93.91 94.01 93.73  0.30 %
+own standard and fresh                      93.91 98.90 93.73  5.51 %
+
+who sees what (error seen, %)
+chambers against each other ...... 0.40 %
+today against the day of calibration (drift, supply) .. 2.99 %
+limit of that check .............. 3.5 %
+against a separate standard (all) .. 6.27 %
+
+effect on a command level (invented variable, A-1043)
+command level .................... 97.671 a.u.
+true value when a channel with the shared error shows it .. 104.209 a.u.
+
+two thermometers at home: both 0.8 low, own scatter 0.2
+difference seen .................. 0.2
+mean ............................. 20.20
+boiling point at 1.013 bar reads .. 99.2

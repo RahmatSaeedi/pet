@@ -1,0 +1,20 @@
+Equivalent cylinder, trap radius 4.456 cm, fresh LEU
+
+quantity                    water refl.  graphite faces   mixed     ANL
+--------------------------  -----------  --------------  ------  ------
+k_eff                            1.1806          1.2228  1.1963  1.1683
+trap avg / fuel avg (phi2)       4.8908          4.9468  4.9116  4.2526
+centre / fuel avg (phi2)         6.7563          6.8319  6.7844  5.7810
+mixed = perimeter weight 0.372 on graphite faces; ANL ratios: 20 % BOL
+ANL trap avg / core avg, 20 % EOL .. 4.1443
+
+spectral index phi1/phi2, centre .. 0.651
+spectral index phi1/phi2, fuel ... 4.382
+radial power peaking in fuel ..... 2.502
+
+Absolute phi2 anchored to ANL BOL fuel-region average phi2
+ANL core average phi2 ............ 4.4719e+13 n/cm2/s
+model trap centre, axial avg ..... 3.0213e+14 n/cm2/s
+axial average / midplane ......... 0.7627
+model (fresh) trap centre, midplane .. 3.9614e+14 n/cm2/s
+ANL (BOL) trap centre, midplane .. 3.3896e+14 n/cm2/s

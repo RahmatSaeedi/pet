@@ -1,0 +1,15 @@
+Natural circulation through the HRR core (upward, via the flapper)
+decay power after the Ch 14 cycle; all of it into the channel water,
+the plate share (1 - fd) = 0.955 through the plate surface
+t        P kW  W kg/s  v mm/s  rise K  Tw C  Tw hot C
+------  -----  ------  ------  ------  ----  --------
+1 min   313.3   3.200   39.63   23.43  67.5      92.7
+10 min  191.1   2.483   30.71   18.42  60.1      78.3
+1 h     111.0   1.875   23.17   14.17  54.3      67.3
+10 h     46.3   1.197   14.79    9.25  48.2      55.8
+1 d      32.1   0.992   12.24    7.74  46.4      52.6
+1 week   14.1   0.651    8.03    5.20  43.5      47.4
+(Tw: wall at the outlet of the mean channel, outlet + mean plate flux / h;
+ Tw hot: with the benchmark
+ hot-channel factors as in Ch 13's teaching estimate)
+log-log slope d ln W / d ln P .... 0.514

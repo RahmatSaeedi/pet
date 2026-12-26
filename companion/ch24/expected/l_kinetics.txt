@@ -1,0 +1,13 @@
+Lesson e-kinetics: growth laws x^m = x0^m + m k t
+Griess: m = 1/p .................. 1.2853
+Pawel: m = 1 + n ................. 1.3510
+law            m  t(2x)/t(x)  x ~ t^(1/m)
+---------  -----  ----------  -----------
+linear     1.000       2.000        1.000
+Griess     1.285       2.437        0.778
+Pawel      1.351       2.551        0.740
+parabolic  2.000       4.000        0.500
+cubic      3.000       8.000        0.333
+Griess thickness ratio 80 C / 50 C .. 3.351
+Griess activation energy b k_B ... 0.3964 eV
+Pawel activation energy b k_B .... 0.6542 eV

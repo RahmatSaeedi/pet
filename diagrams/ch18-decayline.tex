@@ -1,0 +1,18 @@
+% Decaying source in straight-line coordinates: record, non-paralyzable line, best paralyzable fit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=90, ymin=70, ymax=125, ytick={80,90,100,110,120},
+      xlabel={آهنگ ثبت‌شده $m$ (هزار شمارش در ثانیه)}, ylabel={$m\,e^{\lambda t}$ (هزار در ثانیه)}]
+    \addplot[s1] table[x=m1, y=y1, col sep=comma] {data/ch18-decayline.csv};
+    \addplot[s2] table[x=m2, y=y2, col sep=comma] {data/ch18-decayline.csv};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] table[x=m, y=y, col sep=comma] {data/ch18-decaypts.csv};
+    \node[font=\footnotesize, anchor=north east] at (axis cs:27,104) {مدل فلج‌نشونده};
+    \node[font=\footnotesize, anchor=south west] at (axis cs:36,106) {بهترین برازش مدل فلج‌شونده};
+    \node[note, anchor=west] at (axis cs:2,121.5) {$n_0$};
+    \node[note, anchor=south east] at (axis cs:81,74.5) {آغاز: $81\,065$};
+    \draw[flowinfo] (axis cs:57,83) -- (axis cs:30,96);
+    \node[note, anchor=north] at (axis cs:57,82.5) {گذشت زمان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

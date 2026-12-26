@@ -1,0 +1,20 @@
+% Chapter 30: the two uncertainty budgets as bars of |p_i| u_i (%): dose
+% calibrator, F-18 (above) and germanium, Lu-177 208 keV line (below).
+% Data: diagrams/data/ch30-budget-dc.csv and ch30-budget-hp.csv (figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, width=95mm, height=56mm, bar width=3.2mm, xmin=0, xmax=1.4,
+      ytick={0,...,6}, yticklabels={تکرارپذیری, زمینه, چشمه مرجع, ضریب تنظیم, حجم نمونه, خطی بودن, ساعت},
+      enlarge y limits=0.09, y dir=reverse, xmajorgrids=true, ymajorgrids=false, xlabel={$\lvert p_i\rvert u_i$ (درصد)},
+      title={دزکالیبراتور، فلوئور ۱۸}, name=dc]
+    \addplot[draw=c1, fill=c1!45] table[x=cu, y=i, col sep=comma] {data/ch30-budget-dc.csv};
+  \end{axis}
+  \begin{axis}[bookplot, xbar, width=95mm, height=56mm, bar width=3.2mm, xmin=0, xmax=1.4,
+      ytick={0,...,6}, yticklabels={شمارش خالص, بازده قله, احتمال گسیل, هندسه, جمع هم‌زمانی, زمان مرده, ساعت},
+      enlarge y limits=0.09, y dir=reverse, xmajorgrids=true, ymajorgrids=false, xlabel={$\lvert p_i\rvert u_i$ (درصد)},
+      title={آشکارساز ژرمانیم، لوتسیم ۱۷۷ در $208\ \mathrm{keV}$}, at={(dc.south west)}, anchor=north west, yshift=-22mm]
+    \addplot[draw=c2, fill=c2!45] table[x=cu, y=i, col sep=comma] {data/ch30-budget-hp.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

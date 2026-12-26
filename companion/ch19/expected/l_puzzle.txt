@@ -1,0 +1,12 @@
+mean heat flux (plate share) ..... 22.926 W/cm2
+layer                 thickness m  k W/mK  drop K
+--------------------  -----------  ------  ------
+meat, centre to face    2.550e-04   50.00   0.585
+clad, one sheet         3.800e-04  180.00   0.484
+oxide, 20 um            2.000e-05    2.25   2.038
+water film q''/h ................. 13.477 K
+sum, clean plate ................. 14.546 K
+sum with 20 um of oxide .......... 16.584 K
+oxide thickness with the drop of the meat .. 5.74 um
+still-water thickness with k/h = film .. 36.9 um
+drop if the 0.38 mm were oxide ... 38.7 K

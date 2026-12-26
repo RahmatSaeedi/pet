@@ -1,0 +1,23 @@
+% Chapter 6: which part of the U-235 prompt fission neutron spectrum can drive
+% a threshold reaction. Linear axes. Data: data/ch06-pfns.csv (we9_pfns.py).
+% Effective threshold of Zn-64(n,p): 2.42 MeV; 31 % of the spectrum lies above.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=8, ymin=0, ymax=0.42, clip=true,
+      height=6.2cm,
+      xlabel={انرژی نوترون (MeV)}, ylabel={$\chi(E)$ ($\mathrm{MeV^{-1}}$)},
+      xtick={0,2,4,6,8}, ytick={0,0.1,0.2,0.3,0.4},
+      yticklabels={0,0.1,0.2,0.3,0.4}]
+    \addplot[draw=none, fill=c2!35, restrict x to domain=2.42:8]
+      table[x=E, y=endf, col sep=comma] {data/ch06-pfns.csv}
+      -- (axis cs:8,0) -- (axis cs:2.42,0) -- cycle;
+    \addplot[s1] table[x=E, y=endf, col sep=comma] {data/ch06-pfns.csv};
+    \draw[sLimit] (axis cs:2.42,0) -- (axis cs:2.42,0.36);
+    \node[note, anchor=west] at (axis cs:2.55,0.35) {آستانه مؤثر $^{64}\mathrm{Zn}(n,p)$: $2.4\ \mathrm{MeV}$};
+    \node[note, anchor=west] at (axis cs:3.9,0.19) {۳۱ درصد نوترون‌ها};
+    \draw[cInkB, line width=0.5pt] (axis cs:4.4,0.17) -- (axis cs:3.5,0.08);
+    \node[note, anchor=south] at (axis cs:1.15,0.10) {واکنش ممکن نیست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

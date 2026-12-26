@@ -1,0 +1,42 @@
+trap thermal flux per fission, R .. 2.33905
+(units: n/cm2/s per fission/cm2/s of slab face; phi of n v-bar type)
+S_R = direct + indirect (GPT) vs re-solved (+-1 %):
+parameter   direct  indirect    total  re-solved
+---------  -------  --------  -------  ---------
+fuel D1    +0.0000   +0.1092  +0.1092    +0.1092
+fuel D2    +0.0000   -0.1269  -0.1269    -0.1269
+fuel Sa1   +0.0000   +0.0240  +0.0240    +0.0240
+fuel Sa2   +0.0000   +0.6898  +0.6898    +0.6898
+fuel nSf1  -0.1062   -0.0202  -0.1263    -0.1263
+fuel nSf2  -0.8938   +0.0202  -0.8737    -0.8737
+fuel S12   +0.0000   -0.6620  -0.6620    -0.6621
+water D1   +0.0000   +0.1719  +0.1719    +0.1719
+water D2   +0.0000   -0.2356  -0.2356    -0.2356
+water Sa1  +0.0000   -0.0036  -0.0036    -0.0036
+water Sa2  +0.0000   -0.4537  -0.4537    -0.4537
+water S12  +0.0000   +0.4869  +0.4869    +0.4869
+check s . phi .................... +4.9e-17
+check Gamma . (F phi) ............ +4.2e-16
+
+uncertainty budget of R (relative, %); last row: the nu-bar
+of the fission-rate weight (S = +1, same nu-bar error as nSf):
+parameter                    S    u %   S u %   share
+---------------------  -------  -----  ------  ------
+fuel D1                +0.1092  2.236  +0.244  +0.105
+fuel D2                -0.1269  2.236  -0.284  +0.157
+fuel Sa1               +0.0240  2.000  +0.048  +0.002
+fuel Sa2               +0.6898  0.251  +0.173  +0.003
+fuel nSf1              -0.1263  1.874  -0.237  +0.041
+fuel nSf2              -0.8737  0.512  -0.448  +0.014
+fuel S12               -0.6620  1.581  -1.047  +0.290
+water D1               +0.1719  2.236  +0.384  +0.174
+water D2               -0.2356  2.236  -0.527  +0.311
+water Sa1              -0.0036  5.000  -0.018  +0.000
+water Sa2              -0.4537  0.210  -0.095  +0.006
+water S12              +0.4869  1.581  +0.770  -0.104
+nu-bar (fission rate)  +1.0000  0.454  +0.454  -0.000
+u(R), full covariance (%) ........ 1.1300
+u(R), correlations ignored (%) ... 1.6606
+u(R), fuel-water correlations ignored (%) .. 1.5297
+u(R) if nu-bar were a fission-rate error (%) .. 1.2176
+correlation of k and R ........... -0.5904

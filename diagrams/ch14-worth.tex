@@ -1,0 +1,18 @@
+% Chapter 14: importance of a thermal neutron against a new fission neutron.
+% 1.6 = nuSf2/(k Sa2), expected/l_coreworth.txt; a new neutron gives about k = 1.
+% Bar length: 34 mm for one neutron of the next generation.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=1mm, font=\small]
+  \node[blkA, minimum width=40mm, minimum height=14mm, text width=38mm, align=center] (a) at (88,22) {۱ نوترون تازه‌متولد\\ از شکافت، سریع};
+  \node[blkB, minimum width=40mm, minimum height=14mm, text width=38mm, align=center] (b) at (88,0) {۱ نوترون حرارتی\\ جذب‌شده در سلول سوخت};
+  \draw[flow] (a.west) -- (58,22);
+  \draw[flow] (b.west) -- (58,0);
+  \filldraw[fill=c1!35, draw=c1] (56,17) rectangle (22,27);
+  \filldraw[fill=c2!40, draw=c2] (56,-5) rectangle (1.6,5);
+  \draw[cInkB, densely dotted, line width=0.6pt] (22,31) -- (22,-9);
+  \node at (39,22) {حدود $1$ نوترون نسل بعد};
+  \node at (29,0) {حدود $1.6$ نوترون نسل بعد};
+  \node[note, anchor=east, align=right] at (20,22) {بعضی پیش از\\ حرارتی شدن\\ از دست می‌روند};
+\end{tikzpicture}}
+\end{document}

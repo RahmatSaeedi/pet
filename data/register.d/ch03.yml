@@ -1,0 +1,67 @@
+# =====================================================================
+#  Chapter 3 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+#  adds keys only). Tag c = teaching value with a ledger id A-040..A-059
+#  (CLAUDE.md "Parallel chapter writing"); tag b = sourced value with its source.
+#  Research note with access dates: research/ch03-notes.md.
+# =====================================================================
+
+nuclear_models:
+  title_fa: "پارامترهای مدل‌های هسته‌ای ساده (فصل ۳)"
+  r0_charge_fm:
+    {value: 1.2, unit: fm, tag: b, name_fa: "ثابت شعاع بار هسته در R = r0 A^(1/3)", source: "Krane, Introductory Nuclear Physics (Wiley 1988), sec. 3.1, pp. 48 and 58 (electron scattering; charge and matter radii: R0 = 1.2 fm); accessed 2026-11-19"}
+  r0_charge_high_fm:
+    {value: 1.25, unit: fm, tag: b, name_fa: "کران بالای ثابت شعاع بار از روش‌های دیگر", source: "Krane (1988) sec. 3.1, pp. 53-57 (muonic X-rays, isotope shifts, mirror nuclei: R0 = 1.2-1.25 fm); accessed 2026-11-19"}
+  r0_touching_fm:
+    {value: 1.6, unit: fm, tag: b, name_fa: "ثابت شعاع در مدل کره‌های در تماس برای سطح مقطع واکنش", source: "IAEA TRS-468 (2009) sec. 1.3.3, eq. (1.3): r0 about 1.6 fm; accessed 2026-11-19"}
+  cu64_branches_trs473_pct:
+    {value: [46.9, 17.6, 35.5], unit: "% (EC, beta+, beta-)", tag: b, name_fa: "نسبت انشعاب 64Cu در ارزیابی قدیمی‌تر TRS-473", source: "Hermanne et al., Nucl. Data Sheets 173 (2021), Table 2 (decay data of TRS-473); accessed 2026-11-19"}
+  semf_av_MeV:
+    {value: 15.5, unit: MeV, tag: b, name_fa: "ضریب جمله حجمی فرمول نیمه‌تجربی جرم", source: "Krane (1988) sec. 3.3, eq. (3.28) and p. 69"}
+  semf_as_MeV:
+    {value: 16.8, unit: MeV, tag: b, name_fa: "ضریب جمله سطحی", source: "Krane (1988) sec. 3.3, p. 69"}
+  semf_ac_MeV:
+    {value: 0.72, unit: MeV, tag: b, name_fa: "ضریب جمله کولنی", source: "Krane (1988) sec. 3.3, p. 69"}
+  semf_asym_MeV:
+    {value: 23.0, unit: MeV, tag: b, name_fa: "ضریب جمله تقارن", source: "Krane (1988) sec. 3.3, p. 69"}
+  semf_ap_MeV:
+    {value: 34.0, unit: MeV, tag: b, name_fa: "ضریب جمله جفت‌شدگی (با A^(-3/4))", source: "Krane (1988) sec. 3.3, p. 69"}
+
+targets_ch03:
+  title_fa: "هدف‌ها و پنجره‌های انرژی آموزشی فصل ۳"
+  ni64_enrichment:
+    {value: 0.95, unit: "atom fraction", tag: c, name_fa: "غنای 64Ni در هدف غنی‌شده (باقی‌مانده به نسبت طبیعی)", ledger: A-040, note: "illustrative; the commercial range is not verified here (U-022)"}
+  ni_window_MeV:
+    {value: [12.0, 9.0], unit: MeV, tag: c, name_fa: "انرژی ورود و خروج پروتون در هدف Ni", ledger: A-041, note: "inside the 64Ni(p,n) peak of TENDL-2019; starts above the 64Ni(p,2n) threshold (10.54 MeV), so some stable Cu-63 carrier is made"}
+  ni_irradiation_h:
+    {value: 2.0, unit: h, tag: c, name_fa: "مدت تابش هدف Ni", ledger: A-042}
+  ni_wait_h:
+    {value: 4.0, unit: h, tag: c, name_fa: "زمان از پایان بمباران تا مقایسه خلوص", ledger: A-042}
+  o18_enrichment:
+    {value: 0.98, unit: "atom fraction", tag: c, name_fa: "غنای 18O در آب هدف", ledger: A-043, note: "illustrative"}
+  zn68_enrichment:
+    {value: 0.98, unit: "atom fraction", tag: c, name_fa: "غنای 68Zn در هدف (باقی‌مانده 67Zn و 66Zn به نسبت طبیعی)", ledger: A-044, note: "illustrative"}
+  zn_window_MeV:
+    {value: [14.0, 9.0], unit: MeV, tag: c, name_fa: "انرژی ورود و خروج پروتون در هدف Zn", ledger: A-045}
+  zn_irradiation_h:
+    {value: 1.0, unit: h, tag: c, name_fa: "مدت تابش هدف Zn", ledger: A-045}
+  y89_window_MeV:
+    {value: [14.0, 9.0], unit: MeV, tag: c, name_fa: "انرژی ورود و خروج پروتون در هدف Y", ledger: A-046}
+
+iaea_thresholds:
+  title_fa: "آستانه یا Q مثبت واکنش‌ها در ارزیابی IAEA (Hermanne و همکاران ۲۰۲۱، جدول ۲)"
+  N-14_p_a_C-11:
+    {value: 3.132, unit: MeV, tag: b, name_fa: "آستانه 14N(p,α)11C", source: "Hermanne et al., Nucl. Data Sheets 173 (2021) 285, Table 2 (arXiv:2006.03125); accessed 2026-11-19"}
+  O-16_p_a_N-13:
+    {value: 5.547, unit: MeV, tag: b, name_fa: "آستانه 16O(p,α)13N", source: "Hermanne et al. (2021) Table 2"}
+  N-14_d_n_O-15:
+    {value: 5.072, unit: MeV, tag: b, name_fa: "Q مثبت 14N(d,n)15O", source: "Hermanne et al. (2021) Table 2", note: "positive Q, printed in the threshold column"}
+  N-15_p_n_O-15:
+    {value: 3.774, unit: MeV, tag: b, name_fa: "آستانه 15N(p,n)15O", source: "Hermanne et al. (2021) Table 2"}
+  O-18_p_n_F-18:
+    {value: 2.574, unit: MeV, tag: b, name_fa: "آستانه 18O(p,n)18F", source: "Hermanne et al. (2021) Table 2"}
+  Ni-64_p_n_Cu-64:
+    {value: 2.495, unit: MeV, tag: b, name_fa: "آستانه 64Ni(p,n)64Cu", source: "Hermanne et al. (2021) Table 2"}
+  Ni-64_d_2n_Cu-64:
+    {value: 4.828, unit: MeV, tag: b, name_fa: "آستانه 64Ni(d,2n)64Cu", source: "Hermanne et al. (2021) Table 2"}
+  Te-124_p_n_I-124:
+    {value: 3.973, unit: MeV, tag: b, name_fa: "آستانه 124Te(p,n)124I", source: "Hermanne et al. (2021) Table 2"}

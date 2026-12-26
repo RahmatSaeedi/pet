@@ -1,0 +1,19 @@
+% Chapter 8: epithermal share of the capture in three targets against the
+% flux ratio f. Data: diagrams/data/ch08-epi.csv (companion/ch08/figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=66mm, xmode=log, xmin=2, xmax=5000, ymin=0, ymax=100,
+      xtick={5,10,23,100,1000}, xticklabels={$5$,$10$,$23$,$100$,$1000$}, ytick={0,20,...,100},
+      xlabel={نسبت شار حرارتی به شار اپی‌ترمال، $f$}, ylabel={سهم اپی‌ترمال از آهنگ تولید (درصد)}]
+    \addplot[s1] table[x=f, y=mo, col sep=comma] {data/ch08-epi.csv};
+    \addplot[s2] table[x=f, y=co, col sep=comma] {data/ch08-epi.csv};
+    \addplot[s4] table[x=f, y=lu, col sep=comma] {data/ch08-epi.csv};
+    \addplot[sLimit] coordinates {(5.4,0) (5.4,100)};
+    \addplot[sLimit] coordinates {(23,0) (23,100)};
+    \node[note, anchor=south] at (axis cs:5.6,100.5) {میان سوخت};
+    \node[note, anchor=south] at (axis cs:23,100.5) {تله شار};
+    \legend{$^{98}\mathrm{Mo}$,$^{59}\mathrm{Co}$,$^{176}\mathrm{Lu}$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

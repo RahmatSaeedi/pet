@@ -1,0 +1,28 @@
+--- the store: how much air must leave a room to change its pressure by 10 Pa
+  laboratory 120 m3: 8.4593 litre, at 0.06 m3/s 140.99 ms, at 0.12 70.49 ms
+  cells 3.6 m3: 0.2538 litre, at 0.06 m3/s 4.23 ms, at 0.12 2.11 ms
+--- fans slow as 1/(1+t/tau), tau 4.0 s
+  t (s)  speed | A: exhaust fans slow, supply runs | B: all three slow
+   0.0  1.000 |   2.897  -5.425 -10.085 cell>out -0.0098 lab>cell  0.0502 |
+      cell -10.085
+   1.0  0.800 |   4.844  -1.253  -4.335 cell>out -0.0065 lab>cell  0.0408 |
+      cell  -6.454
+   2.0  0.667 |   5.527   0.032  -2.109 cell>out -0.0045 lab>cell  0.0340 |
+      cell  -4.482
+   3.0  0.571 |   6.076   1.018  -0.636 cell>out -0.0025 lab>cell  0.0299 |
+      cell  -3.293
+   4.0  0.500 |   6.594   1.914   0.306 cell>out  0.0017 lab>cell  0.0295 |
+      cell  -2.521
+   5.0  0.444 |   7.117   2.789   1.334 cell>out  0.0036 lab>cell  0.0280 |
+      cell  -1.992
+   6.0  0.400 |   7.581   3.546   2.235 cell>out  0.0046 lab>cell  0.0266 |
+      cell  -1.614
+   8.0  0.333 |   8.311   4.697   3.594 cell>out  0.0059 lab>cell  0.0244 |
+      cell  -1.121
+  10.0  0.286 |   8.830   5.491   4.522 cell>out  0.0066 lab>cell  0.0229 |
+      cell  -0.823
+cell pressure crosses zero, fan curves .. 3.613 s
+cell pressure crosses zero, flows simply x speed .. 4.577 s
+speed share at the crossing, fan curves .. 0.5254
+B: cell pressure after 10 s ...... -0.823 Pa
+B: time until the cell is weaker than 1 Pa .. 8.70 s

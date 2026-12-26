@@ -1,0 +1,15 @@
+open findings just after each exercise, from an empty list: 0.0 6.0 9.2 10.9
+  11.8 12.3 12.5 12.7 12.8 12.8 12.8 12.8 12.8
+same, no finding comes back: 0.0 6.0 8.7 9.9 10.5 10.7 10.8 10.9 10.9 10.9
+  10.9 10.9 10.9
+steady, just after an exercise ... 12.83
+steady, just before the next ..... 6.83
+closed each period, came back each period .. 7.06, 1.06
+twin with half coming back: closing share .. 0.935
+
+new each period: 5 inside one, 1 between two; closing shares 0.7, 0.2
+steady open: inside, between ..... 8.40, 5.88; between is 0.412 of the list,
+  0.167 of the new
+condition: between is over-represented if and only if c(1-r) is smaller for it
+returns 0.8 inside, 0.15 between: between is 0.141 of the list
+followed one by one: just before 6.84, just after 12.84

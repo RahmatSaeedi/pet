@@ -1,0 +1,14 @@
+escape of defects through the right leg of the V (teaching model)
+
+injected at   share  caught by test:  build  detail   arch  system  escape
+need/system     0.20                  0.030   0.026   0.022   0.074   0.049
+architecture    0.25                  0.037   0.032   0.117   0.009   0.054
+detail          0.30                  0.045   0.178   0.011   0.010   0.055
+build           0.25                  0.188   0.009   0.008   0.007   0.038
+
+total escape (share of all defects) .. 0.1965
+escape within level need/system .. 0.2456
+escape within level architecture .. 0.2149
+escape within level detail ....... 0.1842
+escape within level build ........ 0.1535
+share of escapes that came from need+arch .. 0.523

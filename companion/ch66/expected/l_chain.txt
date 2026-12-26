@@ -1,0 +1,35 @@
+Four repairable units, calendar days (A-1301; C read from Chapter 5)
+unit  MTBF d  MTTR d  A alone
+----  ------  ------  -------
+R         60     2.5  0.96000
+C         40     1.2  0.97087
+S         30     0.5  0.98361
+T         20     0.2  0.99010
+
+Independent units (as many crews as units): product of the A values
+FDG (C,T) ........................ 0.96126
+reactor product (R,S,T) .......... 0.93491
+
+crews     priority      FDG  reactor product  all four up
+-----  -----------  -------  ---------------  -----------
+1       long first  0.95268          0.93012      0.90485
+1      short first  0.96031          0.93203      0.90474
+2       long first  0.96123          0.93490      0.90768
+2      short first  0.96126          0.93488      0.90765
+4       long first  0.96126          0.93491      0.90768
+4      short first  0.96126          0.93491      0.90768
+
+Total repair demand: sum over units of (MTTR/MTBF) / (1 + MTTR/MTBF)
+mean number of failed units, independent .. 0.09542
+same, 16-state solve with 4 crews .. 0.09542
+independent check: product, FDG .. 0.96126
+16-state solve, 4 crews, FDG ..... 0.96126
+
+Event simulation, one crew, long-repair first: batches of days
+line                     simulated  se of mean  16-state  diff/se
+-----------------------  ---------  ----------  --------  -------
+FDG (C,T)                  0.95265     0.00045   0.95268    -0.06
+reactor product (R,S,T)    0.93048     0.00050   0.93012     0.72
+batches .......................... 20
+days per batch ................... 40000
+total simulated days ............. 800000

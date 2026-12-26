@@ -1,0 +1,9 @@
+# Chapter 35 nuclear-data overlay (adds keys only).
+# photon_energy_absorption: NIST X-ray mass energy-absorption coefficient of
+# dry air (Hubbell and Seltzer), used for the F-18 air-kerma-rate constant.
+# Values were read from the NIST table page and are tag (a) evaluated data.
+photon_energy_absorption:
+  source: "NIST XrayMassCoef, Table 4 (compounds and mixtures), Hubbell and Seltzer; air (dry, near sea level) read from the table pages, accessed 2026-12-03"
+  energies_MeV: [0.5, 0.6]
+  mu_en_rho_cm2_g:
+    air: [2.966e-02, 2.953e-02]

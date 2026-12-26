@@ -1,0 +1,48 @@
+How many interfaces do N packages create? (A-1232)
+N   pairs  active  effort pd  E[defects]  P(>=1 defect)
+--  -----  ------  ---------  ----------  -------------
+4       6     2.1       25.2       0.063         0.0620
+6      15     5.2       63.0       0.158         0.1478
+8      28     9.8      117.6       0.294         0.2581
+12     66    23.1      277.2       0.693         0.5052
+16    120    42.0      504.0       1.260         0.7218
+24    276    96.6     1159.2       2.898         0.9473
+32    496   173.6     2083.2       5.208         0.9949
+  active = density 0.35 x pairs; 12 person-days each; p = 0.03
+
+Growth: the ratio of pairs when N doubles, and the ratio of N(N-1)/2 to N
+N   2N  pairs(2N)/pairs(N)  pairs/N
+--  --  ------------------  -------
+4    8               4.667     1.50
+8   16               4.286     3.50
+16  32               4.133     7.50
+
+Grouping 24 packages into G groups with one lead each (A-1232)
+G   size g  inside  between  total  effort pd
+--  ------  ------  -------  -----  ---------
+1       24     276        0    276     1159.2
+2       12     132        1    133      557.4
+3        8      84        3     87      361.8
+4        6      60        6     66      270.0
+6        4      36       15     51      196.2
+8        3      24       28     52      184.8
+12       2      12       66     78      248.4
+24       1       0      276    276      828.0
+continuous optimum G* = (N^2/2)^(1/3) .. 6.6039
+exact stationary point, G^3 - G^2/2 = N^2/2 .. 6.7748
+count at the exact stationary point (continuous G) .. 50.07
+count at the cube-root approximation (continuous G) .. 50.11
+best divisor of 24 by the count .. 6
+count at the best divisor ........ 51
+count with no grouping (G = 1) ... 276
+reduction ........................ 0.8152
+star around one integrator: interfaces .. 23
+
+The optimum for other N
+N         G*    N/G*  count at G*  pairs N(N-1)/2
+----  ------  ------  -----------  --------------
+8      3.175   2.520          9.5              28
+24     6.604   3.634         50.1             276
+64    12.699   5.040        203.6            2016
+216   28.573   7.560       1102.4           23220
+1000  79.370  12.599       8909.7          499500

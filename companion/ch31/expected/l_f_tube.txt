@@ -1,0 +1,38 @@
+D cm    L/D  aperture cm2    phi_img
+----  -----  ------------  ---------
+6.0   100.0         28.27  3.750e+08
+3.0   200.0          7.07  9.375e+07
+1.5   400.0          1.77  2.344e+07
+tube length L = 600 cm; image-plane flux = phi_0/(16 (L/D)^2)
+
+Bi atoms per cm3 ................. 2.8088e+22
+Sigma_a Bi (1/cm) ................ 9.4936e-04
+Sigma_s Bi (1/cm), all scattering (polycrystal bound) .. 0.2572
+thermal-neutron transmission, absorption only (best) .. 0.9906
+thermal-neutron transmission, all scattering (worst) .. 0.0757
+E MeV   mu/rho  mu /cm  gamma trans  gamma/n (best)
+-----  -------  ------  -----------  --------------
+1.0    0.07214  0.7031    8.836e-04       8.920e-04
+1.5    0.05285  0.5151    5.792e-03       5.847e-03
+2.0    0.04659  0.4541    1.066e-02       1.076e-02
+filter thickness 10 cm; narrow beam, no build-up (optimistic)
+gamma per thermal neutron at the inlet (teaching) .. 0.50
+after the filter at 1 MeV, best case .. 4.460e-04
+worst case: gamma per thermal neutron after filter at 1 MeV .. 5.838e-03
+improvement of gamma/n at 1 MeV, best case (T_n / T_g) .. 1121.0
+improvement of gamma/n at 1 MeV, worst case .. 85.7
+exposure-time factor 1/T_n, best / worst .. 1.0095
+  worst .......................... 13.21
+thickness for gamma/n = 0.001 at 1 MeV, best case (cm) .. 8.85
+  neutron transmission at that thickness, best .. 0.9916
+thickness for gamma/n = 0.001 at 1 MeV, worst case (cm) .. 13.96
+  neutron transmission at that thickness, worst .. 0.0272
+
+neutron production of the core, power x fissions/J x nu (n/s) .. 7.532e+17
+one-way thermal current out of an aperture D = 6 cm (n/s) .. 4.241e+14
+  as a fraction of core neutron production .. 5.63e-04
+one-way thermal current out of an aperture D = 3 cm (n/s) .. 1.060e+14
+  as a fraction of core neutron production .. 1.41e-04
+one-way thermal current out of an aperture D = 1.5 cm (n/s) .. 2.651e+13
+  as a fraction of core neutron production .. 3.52e-05
+thermal neutron wavelength (nm), E = 0.0253 eV .. 0.1798

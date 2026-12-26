@@ -1,0 +1,16 @@
+# Chapter 15 overlay of data/nuclear-data.yml (merged by homayoun.data; adds keys only).
+# Retrieved 2026-11-21. Research note: research/ch15-notes.md.
+#  * atomic_weight: CIAAW standard atomic weights (https://www.ciaaw.org/silver.htm,
+#    https://www.ciaaw.org/hafnium.htm, https://www.ciaaw.org/nickel.htm), same format
+#    as Chapter 6's overlay.
+#  * abundance: atom %, CIAAW isotopic composition of silver (de Laeter et al. 2003,
+#    printed on https://www.ciaaw.org/silver.htm).
+
+atomic_weight:
+  Ag: {value: 107.8682, unc: 0.0002, source: "CIAAW standard (since 1985)"}
+  Hf: {value: 178.486, unc: 0.006, source: "CIAAW standard (since 2019)"}
+  Ni: {value: 58.6934, unc: 0.0004, source: "CIAAW standard"}
+
+abundance:
+  Ag-107: {value: 51.839, source: "CIAAW (de Laeter et al. 2003)"}
+  Ag-109: {value: 48.161, source: "CIAAW (de Laeter et al. 2003)"}

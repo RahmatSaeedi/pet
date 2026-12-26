@@ -1,0 +1,28 @@
+% Chapter 24: three high-density fuels, right to left: U-Mo particles in aluminium with an
+% interaction layer; ZrN-coated particles; monolithic foil with a zirconium layer. Schematic.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{lab/.style={note, text width=34mm, anchor=north}}
+  \begin{scope}[xshift=9.6cm]
+    \fill[c1!8, draw=cInkB] (0,0) rectangle (4,2.8);
+    \foreach \x/\y in {1.1/0.95,2.9/1.9} { \fill[c5!55] (\x,\y) circle (0.78); \fill[c2!65, draw=c2] (\x,\y) circle (0.55); }
+    \node at (2.0,3.15) {پراکنش اورانیم–مولیبدن};
+    \node[lab] at (2,-0.15) {سرخ: لایه برهم‌کنش دور ذره};
+  \end{scope}
+  \begin{scope}[xshift=4.8cm]
+    \fill[c1!8, draw=cInkB] (0,0) rectangle (4,2.8);
+    \foreach \x/\y in {1.1/0.95,2.9/1.9} { \fill[c3!80, draw=c3] (\x,\y) circle (0.64); \fill[c2!65, draw=c2] (\x,\y) circle (0.55); }
+    \node at (2.0,3.15) {ذره پوشش‌دار};
+    \node[lab] at (2,-0.15) {سبز: پوشش نازک $\mathrm{ZrN}$};
+  \end{scope}
+  \begin{scope}
+    \fill[cFill, draw=cInkB] (0,0) rectangle (4,2.8);
+    \fill[c3!80] (0,0.82) rectangle (4,1.98); \fill[c2!65] (0,0.95) rectangle (4,1.85);
+    \draw[draw=cInkB] (0,0) rectangle (4,2.8);
+    \node at (2,1.4) {ورق یک‌تکه}; \node[note] at (2,2.4) {غلاف}; \node[note] at (2,0.4) {غلاف};
+    \node at (2.0,3.15) {سوخت یک‌تکه};
+    \node[lab] at (2,-0.15) {سبز: لایه زیرکونیم. زمینه‌ای نیست};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

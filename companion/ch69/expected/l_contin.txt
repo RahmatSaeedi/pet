@@ -1,0 +1,44 @@
+Contingency: from a percentage rule to a confidence level (A-1363, A-1364)
+base estimate 17.388 Mcu; histories n = 200000; batches 20
+part             mean     P50     P80  se P80     P90  se P90
+-------------  ------  ------  ------  ------  ------  ------
+estimate only  17.737  17.569  19.670  0.0082  20.876  0.0112
+risks only     18.952  18.687  19.797  0.0043  20.554  0.0089
+both           19.301  19.091  21.474  0.0093  22.882  0.0117
+
+expected value of the register ... 1.5665 Mcu
+sample mean of the register ...... 1.5640 Mcu
+   standard error ................ 0.0030 Mcu
+share of histories with no risk occurring .. 0.0925
+the largest single expected value .. 0.2929 Mcu
+
+flat rule: 10 % of the base ...... 1.7388 Mcu
+probability that base + flat suffices .. 0.5057
+   standard error of that share .. 0.0011
+P50 contingency .................. 1.7026 Mcu
+P80 contingency .................. 4.0859 Mcu
+P80 contingency as % of base ..... 23.50
+P80 contingency over the flat rule .. 2.350
+mean contingency (mean total - base) .. 1.9126 Mcu
+
+Contingency by confidence level
+P     contingency      se  % of base
+----  -----------  ------  ---------
+0.5         1.703  0.0071       9.79
+0.6         2.378  0.0087      13.67
+0.7         3.147  0.0070      18.10
+0.8         4.086  0.0093      23.50
+0.9         5.494  0.0117      31.59
+0.95        6.718  0.0147      38.64
+
+The register risk by risk: expected value and chance of occurring
+risk                        p  median  log-sd  p x mean
+-----------------------  ----  ------  ------  --------
+site_ground              0.25    0.90    0.40    0.2437
+equipment_delivery_slip  0.30    0.50    0.50    0.1700
+licensing_change         0.20    1.20    0.40    0.2600
+vendor_replacement       0.05    3.00    0.50    0.1700
+scope_growth             0.35    0.80    0.30    0.2929
+commissioning_rework     0.40    0.40    0.40    0.1733
+price_spike              0.15    1.00    0.40    0.1625
+utility_connection       0.30    0.30    0.30    0.0941

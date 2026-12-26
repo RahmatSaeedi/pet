@@ -1,0 +1,32 @@
+Eigenvalues of the linearised two-node model at 10 MW (1/s)
+#   real part  imag part  time scale s
+-  ----------  ---------  ------------
+1  -0.0085656          0         116.7
+2   -0.017637          0          56.7
+3   -0.080766          0         12.38
+4    -0.21253          0         4.705
+5     -1.2633          0        0.7916
+6     -3.7854          0        0.2642
+7     -8.4094          0        0.1189
+8     -18.909          0       0.05288
+9     -166.22          0      0.006016
+stiffness ratio max/min |Re| ..... 1.94e+04
+explicit Euler limit 2/|lam_max| .. 12.0325 ms
+  after the step, 2 Lambda/(beta-rho) .. 13.3601 ms
+
+0.10 $ step from 10 MW: n = P/P0 at t = 2 s
+reference (Radau, adaptive) ...... 1.133257
+explicit Euler h = 0.5 x limit ... 1.133234
+explicit Euler h = 0.9 x limit ... 1.133334
+explicit Euler h = 1.5 x limit ... blows up
+implicit Euler h = 0.1 s ......... 1.133015
+  most Newton iterations per step .. 4
+implicit Euler h = 0.01 s ........ 1.133233
+  most Newton iterations per step .. 3
+
+Zero-power check: 0.5 $ step, n(10 s)
+this chapter's coupled solver .... 17.227168
+Ch 12 reference solver ........... 17.227168
+exact (inhour residues, Ch 12) ... 17.227168
+coupled / reference - 1 .......... -1.42e-14
+reference / exact - 1 ............ 1.64e-14

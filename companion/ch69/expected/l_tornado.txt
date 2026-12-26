@@ -1,0 +1,50 @@
+Sensitivity of the cost per dose of option B (A-1367)
+base cost per dose (A = one crew) .. 899.30 cu
+
+input         cost at low  cost at high  swing
+------------  -----------  ------------  -----
+demand             1460.2         583.8  876.3
+fixed_opex          797.2        1001.4  204.2
+capex               800.0         998.5  198.5
+life_a              947.9         872.7   75.2
+rate                829.1         899.3   70.2
+availability        913.8         891.8   22.0
+variable            888.6         910.0   21.4
+
+input range     low  high
+------------  -----  ----
+capex          -0.3   0.3
+fixed_opex     -0.2   0.2
+variable      -0.25  0.25
+rate           0.05  0.08
+life_a           15    25
+demand         -0.4   0.6
+availability    0.9  0.98
+
+sum of the one-at-a-time upward swings .. 836.1 cu
+all inputs at their worst together .. 1026.4 cu
+interaction (joint minus sum) .... 190.4 cu
+sum of the one-at-a-time downward swings .. -631.8 cu
+all inputs at their best together .. -503.8 cu
+
+Joint draw: triangular, mode at base; n = 100000; seed 6904
+mean cost per dose ............... 857.63 cu
+   standard error of the mean .... 0.542 cu
+sd ............................... 171.53 cu
+P10 .............................. 654.24 cu
+   standard error of P10 ......... 0.605 cu
+P50 .............................. 834.99 cu
+P90 .............................. 1095.18 cu
+   standard error of P90 ......... 1.252 cu
+mean over the base case .......... 0.9537
+
+input   Spearman rho   rho^2
+------  ------------  ------
+demand       -0.9329  0.8702
+fixed         0.2322  0.0539
+capex         0.2106  0.0444
+rate          0.0890  0.0079
+life         -0.0851  0.0072
+A            -0.0295  0.0009
+var           0.0278  0.0008
+sum of rho^2 ..................... 0.9853

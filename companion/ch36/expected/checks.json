@@ -1,0 +1,146 @@
+[
+ {
+  "name": "1oo2 with a common cause: this chapter against Chapter 5",
+  "a": 0.002064,
+  "b": 0.0020639999999999548,
+  "rel": -2.1852136809785362e-14,
+  "cls": "re-run",
+  "note": "the same beta-factor form coded twice; largest relative difference over the four betas 1.5e-13; a re-run, not a validation"
+ },
+ {
+  "name": "2oo3 at beta 0.1: closed form against enumeration of 8 states",
+  "a": 0.001241542,
+  "b": 0.001241542,
+  "rel": 0.0,
+  "cls": "consistency",
+  "note": "the closed form expands the binomial by hand; the enumeration sums the 8 train states with no algebra; the model and its common-cause term are shared"
+ },
+ {
+  "name": "standby unavailability at 8760 h: exact against lam T / 2",
+  "a": 0.008709064890924378,
+  "b": 0.00876,
+  "rel": 0.005848516426683299,
+  "cls": "same model, exact vs expanded",
+  "note": "the second route is the first term of the series of the first, so the gap is -lam T/3 by construction"
+ },
+ {
+  "name": "three rods left after one rod fails: this chapter against Chapter 15",
+  "a": 12.745124193175958,
+  "b": 12.745124193193874,
+  "rel": 1.4057403294495756e-12,
+  "cls": "re-run",
+  "note": "both read the Chapter 11 rod model on the present core map; shows only that the two chapters use the same core"
+ },
+ {
+  "name": "share lost with one rod missing: rod model against Chapter 15's Monte Carlo",
+  "a": 0.3590798223632,
+  "b": 0.34093858667020316,
+  "rel": -0.05052145668783212,
+  "cls": "independent",
+  "note": "diffusion-type rod model against a Monte Carlo core; same geometry and nuclear data family"
+ },
+ {
+  "name": "published 5 MW pool, constant spent-fuel heat, 50 to 100 C",
+  "a": 5.6,
+  "b": 5.750208910619705,
+  "rel": 0.026823019753518768,
+  "cls": "re-run",
+  "note": "the same relation M cp dT / P with the paper's volume, heat and temperatures; the difference is the water density"
+ },
+ {
+  "name": "published 5 MW pool, core heat, 50 to 100 C: equilibrium core",
+  "a": 35.8,
+  "b": 54.23180437957634,
+  "rel": 0.5148548709378866,
+  "cls": "independent",
+  "note": "the paper uses ANS-5.1 (1979) decay heat times 1.2; ours is the Chapter 22 summation times 1.2 with the history of the teaching core"
+ },
+ {
+  "name": "published 5 MW pool, core heat, 50 to 100 C: 30 years without a stop",
+  "a": 35.8,
+  "b": 42.6017571072175,
+  "rel": 0.18999321528540516,
+  "cls": "independent",
+  "note": "as the row above with an almost endless irradiation"
+ },
+ {
+  "name": "time to 100 C, equilibrium core: ANS-5.1-1979 groups against the summation",
+  "a": 37.100553422080935,
+  "b": 38.0031414242984,
+  "rel": 0.02432815467599669,
+  "cls": "independent",
+  "note": "fission-product decay data differ (23 exponential groups of the 1979 standard against ENDF/B-VIII.0 summation); history, U-239/Np-239, rack and water are shared"
+ },
+ {
+  "name": "time to 100 C, equilibrium core and rack: ANS-5.1-1979 groups against the summation",
+  "a": 23.33530116695044,
+  "b": 23.637878481276477,
+  "rel": 0.012966505645728453,
+  "cls": "independent",
+  "note": "fission-product decay data differ (23 exponential groups of the 1979 standard against ENDF/B-VIII.0 summation); history, U-239/Np-239, rack and water are shared"
+ },
+ {
+  "name": "bare element: Chapter 32 line sum against the mean photon energy",
+  "a": 717.7,
+  "b": 817.7759316009202,
+  "rel": 0.1394397820829318,
+  "cls": "consistency",
+  "note": "same photon power; mu_en/rho of air is largest near 0.5 MeV, so one mean energy gives too much"
+ },
+ {
+  "name": "decay energy to 1e8 s: Chapter 22 energy() against a converged quadrature of its ratio",
+  "a": 70086408440.06554,
+  "b": 70067796528.64116,
+  "rel": -0.00026555664412870346,
+  "cls": "same model, exact vs numerical",
+  "note": "Chapter 22's 600-node energy against a 8000-node trapezoid of the same ratio function; trapezoid error against an adaptive quadrature (rel 1e-12) at 1000/2000/4000/8000 nodes: 9.6e-05/2.4e-05/6.0e-06/1.5e-06, observed order 2.0; Chapter 22's own energy() uses 600 nodes and sits +2.7e-04 from the adaptive value (base: adaptive); the part below 1e-3 s is a constant ratio"
+ },
+ {
+  "name": "self-limited peak power, 1.50 dollar ramp: ANL against this model",
+  "a": 283.0,
+  "b": 305.95111429772174,
+  "rel": 0.08109934380820405,
+  "cls": "independent",
+  "note": "published ANL value against this book's own point-kinetics plus lumped feedback; the feedback coefficients are ANL's but the solver and the thermal model are not"
+ },
+ {
+  "name": "self-limited energy to the peak, 1.50 dollar ramp: ANL against this model",
+  "a": 5.56,
+  "b": 7.230438820704108,
+  "rel": 0.30043863681728566,
+  "cls": "independent",
+  "note": "same runs as the row above; the energy, which heats the fuel, agrees much less well than the peak power"
+ },
+ {
+  "name": "protected-ramp peak power, 1.50 dollar ramp with scram: ANL against this model",
+  "a": 147.7,
+  "b": 148.5011040476133,
+  "rel": 0.005423859496366335,
+  "cls": "independent",
+  "note": "published ANL value against this book's own point-kinetics plus lumped feedback; scram delay and worth and the feedback coefficients are ANL's, the solver and the thermal model are not; agreement in the third digit from a different solver"
+ },
+ {
+  "name": "peak power against feedback scale: Nordheim-Fuchs exponent against the fitted exponent",
+  "a": 1.0,
+  "b": 1.0000051100976277,
+  "rel": 5.110097627714083e-06,
+  "cls": "same model, exact vs expanded",
+  "note": "the analytic adiabatic result P_max ~ 1/gamma against a fit to full simulations with thermal lag; Nordheim-Fuchs is this model with delayed neutrons and heat transfer dropped, and agreement to five digits is an exact scaling of this model (one feedback scale multiplies both coefficients), a property of the model and not a measurement"
+ },
+ {
+  "name": "ONB power ratio with the ANL factors: ANL published against Chapter 21's model",
+  "a": 1.58,
+  "b": 1.484,
+  "rel": -0.06075949367088613,
+  "cls": "independent",
+  "note": "published benchmark margin against this book's own correlation chain with the same factors; where ANL put the engineering factor is not stated"
+ },
+ {
+  "name": "natural-circulation rise: Chapter 22 table against P/(W cp)",
+  "a": 18.42,
+  "b": 18.41580943370509,
+  "rel": -0.00022750088463152315,
+  "cls": "consistency",
+  "note": "the table's own heat balance recomputed from its flow and power; largest difference over six rows 3.4e-03"
+ }
+]

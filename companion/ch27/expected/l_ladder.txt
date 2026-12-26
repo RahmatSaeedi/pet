@@ -1,0 +1,39 @@
+Fissions behind one curie of Mo-99 (5 d irradiation, 12 h to EOP)
+Mo-99 atoms in 1 Ci .............. 1.2668e+16
+ng of Mo-99 in 1 Ci .............. 2080.7 ng
+survival during 5 d .............. 0.5681
+fissions, no decay ............... 2.0738e+17
+   relative to the first ......... 1.000
+fissions, 1 Ci at EOB ............ 3.6502e+17
+   relative to the first ......... 1.760
+fissions, 1 Ci at EOP ............ 4.1411e+17
+   relative to the first ......... 1.997
+fissions, 1 six-day Ci ........... 1.8822e+18
+   relative to the first ......... 9.076
+energy of 1 six-day Ci ........... 60.72 MJ
+
+T  3 d: survival 0.7013, per six-day Ci 1.5247e+18 (12 h), 1.3440e+18 (0 h)
+T  5 d: survival 0.5681, per six-day Ci 1.8822e+18 (12 h), 1.6591e+18 (0 h)
+T  7 d: survival 0.4693, per six-day Ci 2.2784e+18 (12 h), 2.0083e+18 (0 h)
+T 14 d: survival 0.2748, per six-day Ci 3.8915e+18 (12 h), 3.4302e+18 (0 h)
+
+How far is 1.88e18 from the least possible, and from a slower schedule?
+T -> 0, d = 0 (floor) ............ 9.4259e+17
+   against 5 d, 12 h ............. 0.501
+T = 3 d, d = 0 ................... 1.3440e+18
+   against 5 d, 12 h ............. 0.714
+T = 5 d, d = 0 ................... 1.6591e+18
+   against 5 d, 12 h ............. 0.881
+T = 5 d, d = 12 h ................ 1.8822e+18
+   against 5 d, 12 h ............. 1.000
+T = 5 d, d = 48 h ................ 2.7482e+18
+   against 5 d, 12 h ............. 1.460
+T = 5 d, d = 48 h, eta = 0.8 ..... 3.4353e+18
+   against 5 d, 12 h ............. 1.825
+
+The same walk forward, for 1000 fissions
+atoms made ....................... 61.09
+left at the end of irradiation ... 34.71
+left at the end of processing .... 30.59
+left six days later .............. 6.731
+atoms in 1 Ci / (last / 1000) .... 1.8822e+18

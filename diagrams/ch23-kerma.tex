@@ -1,0 +1,24 @@
+% Chapter 23: why water wins the neutron heating. Left: share of a neutron's
+% energy given in one elastic collision, 2A/(A+1)^2. Right: neutron kerma per
+% gram relative to water in the trap spectrum (l_neutron.py, l_neutron_kerma.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, name=L, log origin x=infty, width=62mm, height=58mm, bar width=3.6mm,
+      xmode=log, xmin=0.005, xmax=1, ymin=0.4, ymax=5.6, ytick={1,...,5}, ymajorgrids=false, xmajorgrids=true,
+      yticklabels={{لوتسیم}, {تلوریم}, {آلومینیم}, {اکسیژن}, {هیدروژن}},
+      y tick label style={font=\footnotesize, text=cInk},
+      xtick={0.01,0.1,1}, xticklabels={$0.01$,$0.1$,$1$},
+      title={کسر انرژی در هر برخورد}]
+    \addplot[draw=c2, fill=c2!45] coordinates {(0.0113,1) (0.0154,2) (0.0689,3) (0.1107,4) (0.5,5)};
+  \end{axis}
+  \begin{axis}[bookplot, xbar, log origin x=infty, at={(L.east)}, anchor=west, xshift=30mm, width=62mm, height=58mm, bar width=3.6mm,
+      xmode=log, xmin=0.005, xmax=1, ymin=0.4, ymax=5.6, ytick={1,...,5}, ymajorgrids=false, xmajorgrids=true,
+      yticklabels={{$\mathrm{Lu_2O_3}$}, {$\mathrm{TeO_2}$}, {مس}, {آلومینیم}, {آب}},
+      y tick label style={font=\footnotesize, text=cInk},
+      xtick={0.01,0.1,1}, xticklabels={$0.01$,$0.1$,$1$},
+      title={گرمایش نوترونی بر گرم، نسبت به آب}]
+    \addplot[draw=c1, fill=c1!45] coordinates {(0.014,1) (0.024,2) (0.031,3) (0.032,4) (1,5)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

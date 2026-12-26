@@ -1,0 +1,35 @@
+Finite differences on the 1-D core row vs the exact nodal k
+nodal k (any node size, exact in 1-D) .. 1.060454
+h cm    cells      k FD  dk/k 1e-5  order  trap/fuel phi2
+------  -----  --------  ---------  -----  --------------
+8.1000      6  1.025345    -3310.7    nan          4.8759
+4.0500     11  1.023946    -3442.7  -0.06          4.8742
+2.0250     22  1.045396    -1420.0   1.28          4.5290
+1.0125     44  1.056049     -415.4   1.77          4.3452
+0.5000     89  1.059314     -107.4   1.92          4.2885
+0.2500    178  1.060168      -27.0   1.99          4.2737
+0.1000    445  1.060408       -4.3   2.00          4.2695
+0.0500    891  1.060442       -1.1   2.02          4.2689
+dk/k = (k - k nodal)/k nodal, in units of 1e-5
+
+Face current of finite differences / exact current, one fuel mode
+(the unknown of the program is the mean flux of a cell)
+transient mode, 1/nu ............. 1.5125 cm
+fundamental mode, 1/mu ........... 13.2040 cm
+h cm    y=h/2L  (sinh y/y)^2  1+y^2/3   theta  (sin t/t)^2
+------  ------  ------------  -------  ------  -----------
+8.1000  2.6778        7.3140   3.3901  0.3067       0.9690
+4.0500  1.3389        1.7602   1.5975  0.1534       0.9922
+2.0250  0.6694        1.1586   1.1494  0.0767       0.9980
+1.0125  0.3347        1.0379   1.0373  0.0383       0.9995
+0.5000  0.1653        1.0091   1.0091  0.0189       0.9999
+0.2500  0.0826        1.0023   1.0023  0.0095       1.0000
+
+Cells of a 3-D mesh over the core box 48.6 x 38.5 x 60 cm, 2 groups
+h cm      cells   unknowns
+----  ---------  ---------
+2.00  1.500e+04  3.000e+04
+1.00  1.147e+05  2.293e+05
+0.50  9.055e+05  1.811e+06
+0.25  7.207e+06  1.441e+07
+nodal unknowns (25 x 24 nodes x 2 groups) .. 1200

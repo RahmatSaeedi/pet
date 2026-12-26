@@ -1,0 +1,23 @@
+FDG doses per year (Ch 1 need): 4310; currency units
+
+option  cost per FDG dose
+------  -----------------
+A                     513
+B                     886
+C                     886
+
+A/B break-even FDG doses per year .. 10154
+reactor annual cost (C), million .. 37.8
+therapy doses per year (teaching) .. 297
+reactor cost per therapy dose .... 127285
+
+One input changed at a time:
+case               A/dose  B/dose  break-even
+-----------------  ------  ------  ----------
+base                  513     886       10154
+rate 0.04             501     795        8910
+rate 0.12             527     990       11566
+capex B x0.7          513     787        8598
+capex B x1.3          513     986       11709
+purchase 250/dose     443     886       13621
+purchase 400/dose     593     886        7866

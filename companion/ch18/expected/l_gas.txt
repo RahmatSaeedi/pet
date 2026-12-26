@@ -1,0 +1,36 @@
+Ion pairs and primary charge for the B-10 main branch (2.31 MeV)
+gas                  W eV  ion pairs  charge fC
+------------------  -----  ---------  ---------
+argon (W measured)  26.29  8.795e+04      14.09
+BF3 (W teaching)    35.00  6.607e+04      10.58
+
+Coaxial field, a = 0.0025 cm, b = 1.27 cm, V = 1200 V
+ln(b/a) .......................... 6.2305
+r cm       E V/cm
+------  ---------
+0.0025  7.704e+04
+0.0050  3.852e+04
+0.0250       7704
+0.1000       1926
+0.5000      385.2
+1.2700      151.7
+
+Teaching avalanche: alpha_T(E) from the register, integrated
+radius where E = first table field .. 0.01926 cm
+same, in wire radii .............. 7.70
+gas multiplication M_g ........... 360.3
+V volt    M_g
+------  -----
+900      23.4
+1000     54.3
+1100    135.2
+1200    360.3
+1300    990.6
+
+Induced charge on the anode (Shockley-Ramo, coaxial)
+avalanche: shares averaged over where the ions are born
+electrons (to the wire): share ... 0.0279
+ions (to the cathode): share ..... 0.9721
+Ion-chamber mode, a pair made at r = b/2 (no avalanche)
+electrons b/2 -> a: share ........ 0.8887
+ions b/2 -> b: share ............. 0.1113

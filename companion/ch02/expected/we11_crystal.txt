@@ -1,0 +1,20 @@
+eta (window x active share) ...... 0.68
+f_line, 26.1-cm scanner .......... 0.0538
+mu LSO / BGO ..................... 0.8697 / 0.9643 1/cm
+
+t mm  eps LSO  eps BGO  s LSO  s BGO
+----  -------  -------  -----  -----
+10      0.395    0.421    8.1    9.2
+15      0.496    0.520   12.8   14.1
+20      0.561    0.581   16.3   17.6
+25      0.603    0.619   18.9   19.9
+30      0.630    0.642   20.6   21.5
+s in cps/kBq for the 70-cm line source (model)
+
+s ratio BGO / LSO at 20 mm ....... 1.075
+BGO length equal to 20 mm LSO .... 18.04 mm
+light yield LSO / BGO ............ 3.29
+decay time BGO / LSO ............. 7.50
+photons per 511 keV, LSO / BGO ... 13797 / 4190
+light per nanosecond at the start, LSO / BGO .. 24.7
+relative timing jitter, BGO (LSO = 1) .. 5.0

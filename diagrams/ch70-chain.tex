@@ -1,0 +1,34 @@
+% Chapter 70: the real chain of the report; numbers from companion/ch70/expected/rerun.json
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{q/.style={blk, minimum width=26mm, text width=25mm, minimum height=13mm, align=center, inner sep=0.8mm}, end/.style={q, line width=1.2pt}, hot/.style={flow, draw=c4, line width=1.5pt}, pc/.style={text=c4, font=\footnotesize, fill=white, inner sep=1pt}}
+  \node[q, draw=c4, line width=1.2pt] (I) at (0,0) {فعالیت هر بیمار\\$250\to275\ \mathrm{MBq}$};
+  % sheet 4
+  \node[q, draw=c1] (D) at (3.5,3.2) {سه ویال، $11{:}30$، گیگابکرل\\$17.42\to19.16$};
+  \node[q, draw=c1] (E) at (6.8,3.2) {دسته، $10{:}00$، گیگابکرل\\$45.55\to50.10$};
+  \node[q, draw=c1] (T) at (10.1,3.2) {زمان لازم باریکه، دقیقه\\$18.88\to20.92$};
+  \node[end, draw=c4, fill=c4!10] (G) at (13.6,3.2) {وقت خالی باریکه، دقیقه\\$1.12\to-0.92$};
+  % sheet 5
+  \node[q, draw=c2] (Y) at (6.8,0.9) {دز کارشناس\\از کار با هر بیمار};
+  \node[end, draw=c2] (W) at (13.6,0.9) {دز سالانه کارشناس\\$2.45\to2.69$};
+  \node[q, draw=c2] (O) at (6.8,-0.9) {دز همسایه، بر هدف\\$0.81\to0.90$};
+  \node[q, draw=c2] (B) at (10.1,-0.9) {سرب لازم\\$20.9\to21.5\ \mathrm{mm}$};
+  \node[q, draw=c2] (S) at (13.6,-0.9) {ورقه سرب\\$14\to14$};
+  % sheet 10
+  \node[q, draw=c3] (X) at (6.8,-3.0) {دسته برگه ده، گیگابکرل\\$46.32\to50.95$};
+  \node[q, draw=c3] (R) at (10.1,-3.0) {موجودی\\بر نیاز};
+  \node[end, draw=c3] (N) at (13.6,-3.0) {نوبت ازدست‌رفته\\$3\to3$};
+  % sheet 1
+  \node[q, draw=cInkB] (A) at (3.5,-4.9) {فعالیت لازم\\در برگه یک};
+  \node[end, draw=cInkB] (Z) at (13.6,-4.9) {نیاز سالانه\\$5014\to5014$};
+  \draw[hot] (I) -- (D); \draw[hot] (D) -- (E); \draw[hot] (E) -- (T); \draw[hot] (T) -- (G);
+  \draw[flow, draw=c2] (I) -- (Y); \draw[flow, draw=c2] (Y) -- (W); \draw[flow, draw=c2] (I) -- (O); \draw[flow, draw=c2] (O) -- (B); \draw[flow, draw=c2] (B) -- (S);
+  \draw[flow, draw=c3] (I) -- (X); \draw[flow, draw=c3] (X) -- (R); \draw[flow, draw=c3] (R) -- (N);
+  \draw[flow, draw=cInkB] (I) -- (A); \draw[cInkB, line width=0.8pt] (A.east) -- (6.2,-4.9); \draw[cInkB, line width=1.2pt] (6.2,-5.2) -- (6.2,-4.6);
+  \node[text=cInkB] at (7.9,-4.9) {نیاز به آن بستگی ندارد};
+  \foreach \n/\t in {D/{+10},E/{+10},T/{+10.8},G/{-180},W/{+10},O/{+10},B/{+3},S/{0},X/{+10},R/{0},N/{0},Z/{0},Y/{+10}} \node[pc, anchor=north] at ([yshift=-0.6mm]\n.south) {$\t\,\%$};
+  \foreach \y/\t/\k in {3.2/{برگه ۴}/c1,0/{برگه ۵}/c2,-3.0/{برگه ۱۰}/c3,-4.9/{برگه ۱}/cInkB} \node[text=\k, font=\small\bfseries, anchor=west] at (15.2,\y) {\t};
+  \node[text=cInk, font=\small\bfseries] at (13.6,4.4) {صفحه آخر};
+\end{tikzpicture}}
+\end{document}

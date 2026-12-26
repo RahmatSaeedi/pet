@@ -1,0 +1,41 @@
+% Chapter 39: map: five heads, supplementary lessons dashed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=27mm, text width=25.5mm, minimum height=9mm, align=center, font=\footnotesize, inner sep=1mm},
+           extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=27mm, text width=25mm] (a) at (12.8,0) {چشمه};
+  \node[blkB, minimum width=27mm, text width=25mm] (b) at (9.6,0) {از سوخت\\تا دودکش};
+  \node[blkC, minimum width=27mm, text width=25mm] (c) at (6.4,0) {باد و پخش};
+  \node[blkD, minimum width=27mm, text width=25mm] (d) at (3.2,0) {از هوا تا دز};
+  \node[blkWarn, minimum width=27mm, text width=25mm] (e) at (0,0) {زنجیره چقدر\\دقیق است؟};
+  \node[lesson, draw=c1] (a1) at (12.8,-1.6) {زنجیره عامل‌ها};
+  \node[lesson, draw=c1] (a2) at (12.8,-2.8) {موجودی قلب};
+  \node[lesson, draw=c1] (a3) at (12.8,-4.0) {اثر زمان};
+  \node[lesson, draw=c2] (b1) at (9.6,-1.6) {سدها و رده‌ها};
+  \node[lesson, draw=c2] (b2) at (9.6,-2.8) {شکل شیمیایی};
+  \node[lesson, draw=c2] (b3) at (9.6,-4.0) {تالار};
+  \node[lesson, draw=c2] (b4) at (9.6,-5.2) {فیلتر و دودکش};
+  \node[lesson, draw=c2] (b5) at (9.6,-6.4) {آرگون ۴۱ کار عادی};
+  \node[lesson, draw=c3] (c1) at (6.4,-1.6) {پخش با گام تصادفی};
+  \node[lesson, draw=c3] (c2) at (6.4,-2.8) {باد و فاصله};
+  \node[lesson, draw=c3] (c3) at (6.4,-4.0) {ستون دود و زمین};
+  \node[lesson, draw=c3] (c4) at (6.4,-5.2) {پایداری هوا};
+  \node[lesson, draw=c3] (c5) at (6.4,-6.4) {غلظت و فاصله};
+  \node[lesson, draw=c4] (d1) at (3.2,-1.6) {تنفس};
+  \node[lesson, draw=c4] (d2) at (3.2,-2.8) {تابش ابر};
+  \node[extra, draw=c4] (d3) at (3.2,-4.0) {زمین و شیر};
+  \node[lesson, draw=c5] (e1) at (0,-1.6) {عدم قطعیت};
+  \node[extra, draw=c5] (e2) at (0,-2.8) {پایش};
+  \node[extra, draw=c3] (g1) at (6.4,-7.9) {خیز ستون دود};
+  \node[extra, draw=c3] (g2) at (6.4,-9.1) {ردپای ساختمان};
+  \node[extra, draw=c3] (g3) at (3.2,-7.9) {نشست و واپاشی};
+  \node[extra, draw=c3] (g4) at (3.2,-9.1) {سقف آمیزش};
+  \node[extra, draw=c3] (g5) at (0,-7.9) {پف};
+  \node[extra, draw=c3] (g6) at (0,-9.1) {میانگین سالانه};
+  \foreach \h/\n in {a/a1,b/b1,c/c1,d/d1,e/e1} \draw[flow, draw=cInkB] (\h) -- (\n);
+  \foreach \u/\v in {a1/a2,a2/a3,b1/b2,b2/b3,b3/b4,b4/b5,c1/c2,c2/c3,c3/c4,c4/c5,d1/d2,d2/d3,e1/e2,c5/g1,g1/g2,g1/g3,g2/g4,g3/g5,g4/g6} \draw[cInkB, line width=0.5pt] (\u) -- (\v);
+  \foreach \u/\v in {a/b,b/c,c/d,d/e} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (11.6,-8.5) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

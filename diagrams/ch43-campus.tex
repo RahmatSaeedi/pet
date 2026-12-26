@@ -1,0 +1,51 @@
+% Chapter 43: lesson e4: four layouts on the 3x3 board with travel cost J.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (12.60,0.00) rectangle ++(1,-1); \node[text=cInk] at (13.10,-0.50) {$\mathrm{R}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (13.60,0.00) rectangle ++(1,-1); \node[text=cInk] at (14.10,-0.50) {$\mathrm{C}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (14.60,0.00) rectangle ++(1,-1); \node[text=cInk] at (15.10,-0.50) {$\mathrm{P}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (12.60,-1.00) rectangle ++(1,-1); \node[text=cInk] at (13.10,-1.50) {$\mathrm{F}$};
+\draw[draw=c1, fill=c1!12, line width=0.6pt] (13.60,-1.00) rectangle ++(1,-1); \node[text=cInk] at (14.10,-1.50) {$\mathrm{T}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (14.60,-1.00) rectangle ++(1,-1); \node[text=cInk] at (15.10,-1.50) {$\mathrm{W}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (12.60,-2.00) rectangle ++(1,-1); \node[text=cInk] at (13.10,-2.50) {$\mathrm{L}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (13.60,-2.00) rectangle ++(1,-1); \node[text=cInk] at (14.10,-2.50) {$\mathrm{M}$};
+\draw[draw=c1, fill=c1!12, line width=0.6pt] (14.60,-2.00) rectangle ++(1,-1); \node[text=cInk] at (15.10,-2.50) {$\mathrm{A}$};
+\draw[flow, draw=c1] (14.10,0.50) -- ++(0,-0.45); \draw[flow, draw=c2] (14.10,-3.50) -- ++(0,0.45);
+\node[font=\footnotesize\bfseries, text=cInk, align=center] at (14.10,1.00) {ترتیب ساختن}; \node[font=\footnotesize, text=cInk] at (14.10,-3.85) {$1441$};
+\draw[draw=c1, fill=c1!12, line width=0.6pt] (8.40,0.00) rectangle ++(1,-1); \node[text=cInk] at (8.90,-0.50) {$\mathrm{A}$};
+\draw[draw=c1, fill=c1!12, line width=0.6pt] (9.40,0.00) rectangle ++(1,-1); \node[text=cInk] at (9.90,-0.50) {$\mathrm{T}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (10.40,0.00) rectangle ++(1,-1); \node[text=cInk] at (10.90,-0.50) {$\mathrm{F}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (8.40,-1.00) rectangle ++(1,-1); \node[text=cInk] at (8.90,-1.50) {$\mathrm{R}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (9.40,-1.00) rectangle ++(1,-1); \node[text=cInk] at (9.90,-1.50) {$\mathrm{P}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (10.40,-1.00) rectangle ++(1,-1); \node[text=cInk] at (10.90,-1.50) {$\mathrm{C}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (8.40,-2.00) rectangle ++(1,-1); \node[text=cInk] at (8.90,-2.50) {$\mathrm{W}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (9.40,-2.00) rectangle ++(1,-1); \node[text=cInk] at (9.90,-2.50) {$\mathrm{M}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (10.40,-2.00) rectangle ++(1,-1); \node[text=cInk] at (10.90,-2.50) {$\mathrm{L}$};
+\draw[flow, draw=c1] (9.90,0.50) -- ++(0,-0.45); \draw[flow, draw=c2] (9.90,-3.50) -- ++(0,0.45);
+\node[font=\footnotesize\bfseries, text=cInk, align=center] at (9.90,1.00) {چیدمان طراح}; \node[font=\footnotesize, text=cInk] at (9.90,-3.85) {$966$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (4.20,0.00) rectangle ++(1,-1); \node[text=cInk] at (4.70,-0.50) {$\mathrm{M}$};
+\draw[draw=c1, fill=c1!12, line width=0.6pt] (5.20,0.00) rectangle ++(1,-1); \node[text=cInk] at (5.70,-0.50) {$\mathrm{A}$};
+\draw[draw=c1, fill=c1!12, line width=0.6pt] (6.20,0.00) rectangle ++(1,-1); \node[text=cInk] at (6.70,-0.50) {$\mathrm{T}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (4.20,-1.00) rectangle ++(1,-1); \node[text=cInk] at (4.70,-1.50) {$\mathrm{R}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (5.20,-1.00) rectangle ++(1,-1); \node[text=cInk] at (5.70,-1.50) {$\mathrm{P}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (6.20,-1.00) rectangle ++(1,-1); \node[text=cInk] at (6.70,-1.50) {$\mathrm{F}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (4.20,-2.00) rectangle ++(1,-1); \node[text=cInk] at (4.70,-2.50) {$\mathrm{W}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (5.20,-2.00) rectangle ++(1,-1); \node[text=cInk] at (5.70,-2.50) {$\mathrm{L}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (6.20,-2.00) rectangle ++(1,-1); \node[text=cInk] at (6.70,-2.50) {$\mathrm{C}$};
+\draw[flow, draw=c1] (5.70,0.50) -- ++(0,-0.45); \draw[flow, draw=c2] (5.70,-3.50) -- ++(0,0.45);
+\node[font=\footnotesize\bfseries, text=cInk, align=center] at (5.70,1.00) {کم‌هزینه‌ترین}; \node[font=\footnotesize, text=cInk] at (5.70,-3.85) {$841$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (-0.00,0.00) rectangle ++(1,-1); \node[text=cInk] at (0.50,-0.50) {$\mathrm{C}$};
+\draw[draw=c1, fill=c1!12, line width=0.6pt] (1.00,0.00) rectangle ++(1,-1); \node[text=cInk] at (1.50,-0.50) {$\mathrm{A}$};
+\draw[draw=c1, fill=c1!12, line width=0.6pt] (2.00,0.00) rectangle ++(1,-1); \node[text=cInk] at (2.50,-0.50) {$\mathrm{T}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (-0.00,-1.00) rectangle ++(1,-1); \node[text=cInk] at (0.50,-1.50) {$\mathrm{R}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (1.00,-1.00) rectangle ++(1,-1); \node[text=cInk] at (1.50,-1.50) {$\mathrm{P}$};
+\draw[draw=c4, fill=c4!12, line width=0.6pt] (2.00,-1.00) rectangle ++(1,-1); \node[text=cInk] at (2.50,-1.50) {$\mathrm{F}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (-0.00,-2.00) rectangle ++(1,-1); \node[text=cInk] at (0.50,-2.50) {$\mathrm{W}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (1.00,-2.00) rectangle ++(1,-1); \node[text=cInk] at (1.50,-2.50) {$\mathrm{M}$};
+\draw[draw=c2, fill=c2!12, line width=0.6pt] (2.00,-2.00) rectangle ++(1,-1); \node[text=cInk] at (2.50,-2.50) {$\mathrm{L}$};
+\draw[flow, draw=c1] (1.50,0.50) -- ++(0,-0.45); \draw[flow, draw=c2] (1.50,-3.50) -- ++(0,0.45);
+\node[font=\footnotesize\bfseries, text=cInk, align=center] at (1.50,1.00) {با منطقه‌بندی}; \node[font=\footnotesize, text=cInk] at (1.50,-3.85) {$843$};
+\draw[flow, draw=c1] (11.6,-5.0) -- ++(0.7,0); \node[note, anchor=east] at (11.5,-5.0) {در عمومی، از شمال}; \draw[flow, draw=c2] (6.4,-5.0) -- ++(0.7,0); \node[note, anchor=east] at (6.3,-5.0) {در خدمات، از جنوب};
+\end{tikzpicture}}
+\end{document}

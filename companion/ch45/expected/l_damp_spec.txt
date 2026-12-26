@@ -1,0 +1,22 @@
+Sa (g) of the same record at three damping ratios
+  T s    z=0.02   z=0.05   z=0.10   Sa2/Sa5   Sa5/Sa10
+  0.05   0.5180   0.5032   0.5108    1.0294    0.9852
+  0.10   0.8037   0.6040   0.4698    1.3307    1.2857
+  0.20   1.0851   0.7633   0.6849    1.4215    1.1145
+  0.30   1.2220   0.8285   0.6185    1.4749    1.3396
+  0.50   1.0786   0.6877   0.5131    1.5683    1.3403
+  1.00   0.4502   0.3365   0.2532    1.3379    1.3289
+  2.00   0.2696   0.2024   0.1410    1.3318    1.4356
+
+candidate scalings of the 2 percent to 5 percent ratio (resonant limits)
+harmonic resonance (5/2) ......... 2.5000
+square root (5/2)^0.5 ............ 1.5811
+fourth-root-type (5/2)^0.25 ...... 1.2574
+measured mean over T = 0.2 .. 1.0 .. 1.4506
+measured mean 5/10 over the same T .. 1.2808
+harmonic resonance (10/5) ........ 2.0000
+exponent p in (5/2)^p from the 2/5 mean .. 0.4060
+exponent p in 2^p from the 5/10 mean .. 0.3571
+
+rigid limit: ratio at the shortest period
+  T = 0.02: 0.4297 0.4293 0.4283

@@ -1,0 +1,39 @@
+The cost of a late finish and the date to announce (A-1372)
+margin per exam (Chapter 43 expansion costs) .. 400 cu
+exams per day (Chapter 5 demand / 365) .. 11.808
+lost margin per day of delay ..... 0.00472 Mcu/d
+standby cost per day (assumed) ... 0.00200 Mcu/d
+delay cost per day, sum .......... 0.00672 Mcu/d
+cost of announcing early, per day .. 0.00100 Mcu/d
+
+Expected delay beyond the due day: an option-like payoff E[(T - due)+]
+case               P(late)  E[delay] d     se  if late, mean d  cost Mcu
+-----------------  -------  ----------  -----  ---------------  --------
+lognormal rho 0     0.7674      35.827  0.080            46.68    0.2409
+lognormal rho 0.6   0.5653      47.590  0.149            84.19    0.3200
+PERT                0.9782      34.416  0.041            35.18    0.2314
+triangular          0.9997      64.730  0.052            64.75    0.4352
+
+Plan said 422 d (zero delay in the plan); the expected delay is not zero
+deterministic delay at the planned durations .. 0.0 d
+expected delay, lognormal rho 0 .. 35.827 d
+
+The date to announce: minimise standby E[(T-D)+] + early E[(D-T)+]
+critical fractile  standby / (standby + early) .. 0.6667
+case                  D*    se  cost at D*  at 422  at P50  at P90
+-----------------  -----  ----  ----------  ------  ------  ------
+lognormal rho 0    468.0  0.12      0.0463  0.0763  0.0507  0.0622
+lognormal rho 0.6  475.7  0.32      0.1015  0.1196  0.1111  0.1371
+PERT               463.8  0.06      0.0210  0.0689  0.0231  0.0279
+
+Cost against the announced date, lognormal rho 0
+announced d  P(done)  standby   early   total
+-----------  -------  -------  ------  ------
+422           0.2326   0.0717  0.0047  0.0763
+440           0.4001   0.0470  0.0103  0.0573
+450           0.4988   0.0359  0.0148  0.0507
+460           0.5953   0.0269  0.0203  0.0472
+470           0.6836   0.0197  0.0267  0.0464
+480           0.7588   0.0141  0.0339  0.0481
+500           0.8708   0.0069  0.0503  0.0572
+520           0.9368   0.0032  0.0684  0.0716

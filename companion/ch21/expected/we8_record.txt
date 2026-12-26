@@ -1,0 +1,15 @@
+WE 21-8: hot-channel record - which value, which source, which owner
+quantity                     value              source      owner
+----------------  ----------------  ------------------  ---------
+power                        10 MW      TECDOC-643 G-0  benchmark
+inlet T, flow      38 C, 1000 m3/h      TECDOC-643 G-0  benchmark
+radial x local                 1.4      TECDOC-643 G-0      Ch 15
+axial                          1.5      TECDOC-643 G-0   Ch 15/19
+engineering                    1.2      TECDOC-643 G-0      Ch 21
+channel velocity         3.064 m/s     Ch 20 hand-over      Ch 20
+pressure in/out        1.667/1.550     Ch 20 hand-over      Ch 20
+fuel share                   0.955     Ch 19 hand-over      Ch 19
+h correlation       Dittus-Boelter  Ch 21 model choice      Ch 21
+ONB               Bergles-Rohsenow      PLTEMP App. IV      Ch 21
+OFI                   W-F eta 32.5     PLTEMP App. VII      Ch 21
+CHF                   Mirshak; S-K      PLTEMP App. IV      Ch 21

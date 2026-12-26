@@ -1,0 +1,108 @@
+c-ladder: revisions in 40 years
+  statute, every 15 a ............ 2.7
+  regulation, every 8 a .......... 5.0
+  licence_condition, every 3 a ... 13.3
+  technical_specification, every 1.5 a .. 26.7
+  procedure, every 0.5 a ......... 80.0
+c-stages: share of the evidence in hand, and what each stage adds
+  siting          0.12   0.12
+  application     0.45   0.33
+  construction    0.70   0.25
+  commissioning   0.95   0.25
+  operation       1.00   0.05
+e-chain: links, product, lower bound for any dependence
+    1  0.9500  0.9500
+    2  0.9025  0.9000
+    4  0.8145  0.8000
+    8  0.6634  0.6000
+   12  0.5404  0.4000
+   20  0.3585  0.0000
+  [0.95, 0.95, 0.7]: product 0.6317, bound 0.6000, weakest 0.70
+  [0.95, 0.95, 0.85]: product 0.7671, bound 0.7500, weakest 0.85
+  [0.99, 0.99, 0.7]: product 0.6861, bound 0.6800, weakest 0.70
+  [0.95, 0.95, 0.0]: product 0.0000, bound 0.0000, weakest 0.00
+p each of 12 links needs for 0.90 .. 0.9913
+nine links, product .............. 0.630
+nine links, lower bound .......... 0.55
+gain of the weak link (0.85/0.70) .. 1.214
+gain of the two strong links ..... 1.086
+e-case: two supports, each wrong with 0.2
+independent: at least one right .. 0.960
+half of the errors shared: both wrong .. 0.110
+all shared ....................... 0.80
+three levels, independent ........ 1.00e-06
+two levels, beta 0.1 ............. 1.0809e-03
+three levels, beta 0.1 ........... 1.0007e-03
+two supports of 0.8 when the activity is 1.2 times: answer over truth .. 0.83
+k-graded: H, d*, left-over
+      1   0.000
+     10   3.219
+    100   7.824
+   1000  12.429
+f-olc: four errors, fractions of the distance normal to limit
+scatter, in squares .............. 0.0640
+scatter in squares, plus the delay .. 0.0790
+scatter moving together (r = 1), plus the delay .. 0.1050
+r = 0.5 between the three, plus the delay .. 0.0931
+5 %: independent, 1.645 sd, plus the delay .. 0.1203
+5 %: together, 1.645 sd, plus the delay .. 0.1630
+share of the largest square ...... 0.878
+largest halved ................... 0.0524
+instrument and drift halved ...... 0.0760
+delay halved ..................... 0.0715
+instrument and drift together, rest in squares .. 0.0821
+setting if normal = 0, limit = 1, linear .. 0.895
+setting, squares plus the delay .. 0.921
+g-review: rounds
+  round 1:   400.0
+  round 2:   140.0
+  round 3:    49.0
+  round 4:    17.1
+  round 5:     6.0
+  round 6:     2.1
+sum of the six rounds, whole questions .. 614
+  start 200, share 0.35: [200, 70, 24, 9, 3, 1], 6 rounds, 307 questions
+  start 400, share 0.175: [400, 70, 12, 2], 4 rounds, 484 questions
+hours for the six rounds ......... 3684
+months with the reviewers of the register .. 6.9
+total of all rounds .............. 615.4
+total over first round ........... 1.5385
+the same with 0.7 left ........... 3.333
+g-inspect: random sample
+10 joints, 5 % bad: all look good .. 0.599
+n for 95 %, share 0.02 ........... 149
+n for 95 %, share 0.05 ........... 59
+n for 95 %, share 0.1 ............ 29
+all 59 good if the share is 0.05 .. 0.0485
+upper bound after 59 good ........ 0.0495
+rule of three .................... 0.0508
+upper bound after 10 good ........ 0.259
+of 100 with 5 bad: n for 95 % .... 45
+  44 give ........................ 0.9493
+  45 give ........................ 0.9538
+of 300 with 5 % bad: n for 95 % .. 54
+of 600 with 5 % bad: n for 95 % .. 56
+one bad in the sample: n that still rejects 5 % .. 93
+two inspections of 30: each, both .. 0.785
+  together ....................... 0.954
+g-mgmt: expected cost of one nonconformance
+half caught at every stage ....... 58.0
+0.8 caught in design ............. 23.8
+h-mod: hours of review
+hours per change, mean ........... 37.4
+hours a year ..................... 4488
+share of the major changes ....... 0.642
+  minor          96.0 changes      384 h
+  significant    20.4 changes     1224 h
+  major           3.6 changes     2880 h
+hours not spent if a tenth of the major ones is written as significant .. 266
+one more sheet multiplies the dose by (16 over 15) .. 0.781
+h-interval: cost a year
+  T=  3:   80.0 +   9.0 =   89.0
+  T=  5:   48.0 +  15.0 =   63.0
+  T=  8:   30.0 +  24.0 =   54.0
+  T= 10:   24.0 +  30.0 =   54.0
+  T= 15:   16.0 +  45.0 =   61.0
+  T= 20:   12.0 +  60.0 =   72.0
+T* ............................... 8.944
+cost at T* ....................... 53.67

@@ -1,0 +1,14 @@
+quantity                    this chapter    published  rel. diff       source
+--------------------------  ------------  -----------  ---------  -----------
+k_inf LEU cell                    1.7264       1.6547    +0.0433   ANL F-1 T8
+Dancoff factor                   0.53429       0.5349    -0.0011      ANL F-1
+I_eff U-238 LEU, b                51.623       55.391    -0.0680   ANL F-1 T7
+Doppler d ln k/dT, 1/C       -2.9891e-05  -2.6213e-05    +0.1403   ANL G-1 T6
+k_eff bare 2-group                1.1747       1.1683    +0.0055  ANL F-1 T10
+Sigma_a2 of the cell, 1/cm       0.12753       0.1241    +0.0277      EIR F-3
+D2 of the cell, cm               0.26045       0.3069    -0.1514      EIR F-3
+Sigma_a of thick water          0.019282      0.01901    +0.0143   ANL F-1 T7
+k from LEU inventory              1.0047       1.0014    +0.0032  ANL F-1 T12
+
+largest relative difference ...... -0.1514
+  in ............................. D2 of the cell, cm

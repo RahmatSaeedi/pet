@@ -1,0 +1,52 @@
+# اندازه‌گیری رادیونوکلئید و فیزیک کنترل کیفیت {#sec-ch30}
+
+<!--
+  Chapter 30 (v5 readability rewrite). Plan: outline/plans/ch30-rewrite.md. Skeleton D-004/D-012
+  and outline/teaching-standard.md. Companion: companion/ch30/.
+  Ids of this chapter (ledger only, never in reader text): A-580...A-599,
+  U-290...U-299 (+ overflow U-900+), D-300...D-309.
+-->
+
+{{< include /chapters/30/_30-a-goals.qmd >}}
+
+## نظریه {#sec-ch30-theory}
+
+{{< include /chapters/30/_30-b-map.qmd >}}
+
+{{< include /chapters/30/_30-c-chamber.qmd >}}
+
+{{< include /chapters/30/_30-d-spectrometry.qmd >}}
+
+{{< include /chapters/30/_30-e-limits.qmd >}}
+
+{{< include /chapters/30/_30-f-halflife.qmd >}}
+
+{{< include /chapters/30/_30-g-purity.qmd >}}
+
+{{< include /chapters/30/_30-h-budget.qmd >}}
+
+{{< include /chapters/30/_30-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch30-examples}
+
+{{< include /chapters/30/_30-m-examples.qmd >}}
+
+{{< include /chapters/30/_30-n-examples.qmd >}}
+
+{{< include /chapters/30/_30-o-record.qmd >}}
+
+{{< include /chapters/30/_30-u-homayoun.qmd >}}
+
+{{< include /chapters/30/_30-w-pitfalls.qmd >}}
+
+{{< include /chapters/30/_30-w2-summary.qmd >}}
+
+{{< include /chapters/30/_30-x-exercises.qmd >}}
+
+{{< include /chapters/30/_30-v1-data.qmd >}}
+
+{{< include /chapters/30/_30-v-tools.qmd >}}
+
+{{< include /chapters/30/_30-y-references.qmd >}}
+
+{{< include /chapters/30/_30-z-scope.qmd >}}

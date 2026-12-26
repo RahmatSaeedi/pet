@@ -1,0 +1,12 @@
+Little's law L = lambda W for the uptake rooms (W = 1 h)
+busy period: one injection every slot / scanners; day: over 8 h
+scanners  pts/d  lam busy  L busy  lam day  L day
+--------  -----  --------  ------  -------  -----
+2            18     2.667   2.667    2.250  2.250
+3            27     4.000   4.000    3.375  3.375
+
+The room is also used for preparation, injection and cleaning (Chapter 60)
+extra minutes per patient ........ 28 min
+stay in the room ................. 88 min
+mean rooms in use, 2 scanners .... 3.91
+mean rooms in use, 3 scanners .... 5.87

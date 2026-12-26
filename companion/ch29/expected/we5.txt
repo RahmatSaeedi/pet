@@ -1,0 +1,22 @@
+Zn 13->8.2 MeV: Y 1.3193e-03 EOB 75.584 GBq
+   element purity 0.99533 (EOB 0.99911), all 0.99533
+   Ga-67  atoms/Ga-68 9.036e-03  activity ratio EOB 1.736e-04 later 1.067e-03
+   Ga-66  atoms/Ga-68 4.654e-03  activity ratio EOB 7.143e-04 later 3.622e-03
+Zn 14->9 MeV: Y 1.4644e-03 EOB 83.893 GBq
+   element purity 0.99040 (EOB 0.99829), all 0.99040
+   Ga-67  atoms/Ga-68 4.979e-02  activity ratio EOB 9.564e-04 later 5.880e-03
+   Ga-66  atoms/Ga-68 4.905e-03  activity ratio EOB 7.528e-04 later 3.818e-03
+   10->6.79 EOB  32.8 0h 0.9995 1h 0.9991 3h 0.9972 5h 0.9919 2.7e-03 9.5e-05
+   11->7.30 EOB  45.9 0h 0.9994 1h 0.9989 3h 0.9968 5h 0.9906 3.1e-03 9.4e-05
+ 11.5->7.54 EOB  53.2 0h 0.9993 1h 0.9989 3h 0.9966 5h 0.9901 3.3e-03 9.3e-05
+   12->7.77 EOB  60.7 0h 0.9993 1h 0.9988 3h 0.9965 5h 0.9897 3.4e-03 9.1e-05
+ 12.5->7.99 EOB  68.3 0h 0.9993 1h 0.9987 3h 0.9962 5h 0.9888 3.5e-03 2.6e-04
+ 13.1->8.23 EOB  77.1 0h 0.9991 1h 0.9984 3h 0.9951 5h 0.9851 3.6e-03 1.3e-03
+ 13.5->8.37 EOB  82.7 0h 0.9988 1h 0.9979 3h 0.9936 5h 0.9802 3.7e-03 2.8e-03
+   14->8.53 EOB  89.1 0h 0.9984 1h 0.9971 3h 0.9908 5h 0.9712 3.8e-03 5.5e-03
+   15->8.78 EOB 100.2 0h 0.9970 1h 0.9946 3h 0.9827 5h 0.9458 3.9e-03 1.4e-02
+irradiation 0.5 h: EOB 43.5 el 0.99589
+irradiation 1 h: EOB 75.6 el 0.99533
+irradiation 2 h: EOB 116.5 el 0.99412
+isotopic mix Zn-64 0.0121 Zn-66 0.0068 Zn-67 0.0010 Zn-70 0.0001 Zn-68 0.9800
+pure Zn-68: el 0.99902 R67 9.799e-04

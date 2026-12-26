@@ -1,0 +1,48 @@
+% Chapter 12: the mean time of a generation as an area. Left: a thousand
+% neutrons to scale, width = number, height = time of one generation (prompt 43.74 us,
+% delayed 12.63 s on average). Right: the 7.275 delayed neutrons magnified,
+% one rectangle per ANL group: width 1000 beta_i, height 1/lambda_i.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  % left panel: 1000 neutrons over 60 mm (0.06 mm each); 12.63 s = 20 mm
+  \draw[cRule, line width=0.6pt] (0,2.6) -- (0,0) -- (6.3,0);
+  \fill[c1] (0,0) rectangle (5.956,0.035);
+  \fill[c2] (5.956,0) rectangle (6.0,2.0);
+  \draw[c2, line width=0.8pt] (5.956,0) rectangle (6.0,2.0);
+  \draw[cRule] (0,2.0) -- (-0.1,2.0);
+  \node[note, anchor=east] at (-0.12,2.0) {$12.6\ \mathrm{s}$};
+  \node[note, anchor=east] at (-0.12,0) {$0$};
+  \draw[dimline] (0,-0.25) -- (5.95,-0.25);
+  \node[note, anchor=north] at (3,-0.3) {۹۹۳ نوترون آنی، هر کدام $44\ \mu\mathrm{s}$};
+  \node[note, anchor=east] at (5.8,1.35) {۷ نوترون\\ تأخیری};
+  \node[note, text=cInk] at (3,3.2) {\textbf{هزار نوترون یک نسل}};
+  \node[note, rotate=90] at (-1.25,1.15) {زمان یک نسل};
+  % magnifier
+  \draw[cInkB, line width=0.4pt, densely dashed] (6.0,2.0) -- (7.3,2.75);
+  \draw[cInkB, line width=0.4pt, densely dashed] (6.0,0) -- (7.3,0);
+  % right panel: 7.275 neutrons over 50 mm (6.873 mm each); 78.74 s = 26 mm (0.0330 cm/s)
+  \begin{scope}[xshift=7.3cm]
+    \def\w{0.6873}\def\hh{0.0330}
+    \draw[cRule, line width=0.6pt] (0,2.75) -- (0,0) -- (5.2,0);
+    \fill[c1!35] (0,0)                rectangle ++(0.27926*\w,78.74*\hh);
+    \fill[c3!45] (0.27926*\w,0)       rectangle ++(1.5178*\w,31.55*\hh);
+    \fill[c2!40] (1.79706*\w,0)       rectangle ++(1.3731*\w,8.569*\hh);
+    \fill[c4!35] (3.17016*\w,0)       rectangle ++(2.9627*\w,3.204*\hh);
+    \fill[cMuted!60] (6.13286*\w,0)   rectangle ++(0.94536*\w,0.715*\hh);
+    \fill[cMuted]    (7.07822*\w,0)   rectangle ++(0.19716*\w,0.2596*\hh);
+    \draw[cInkB, line width=0.5pt] (0,0) rectangle ++(0.27926*\w,78.74*\hh);
+    \draw[cInkB, line width=0.5pt] (0.27926*\w,0) rectangle ++(1.5178*\w,31.55*\hh);
+    \draw[cInkB, line width=0.5pt] (1.79706*\w,0) rectangle ++(1.3731*\w,8.569*\hh);
+    \draw[cInkB, line width=0.5pt] (3.17016*\w,0) rectangle ++(2.9627*\w,3.204*\hh);
+    \node[note, anchor=west] at (0.25,2.45) {گروه ۱: $79\ \mathrm{s}$};
+    \node[note, text=cInk] at (1.038*\w,0.5) {گروه ۲\\ $32\ \mathrm{s}$};
+    \node[note] at (2.48*\w,0.55) {گروه ۳};
+    \node[note] at (4.65*\w,0.35) {گروه ۴};
+    \node[note] at (6.75*\w,0.3) {۵ و ۶};
+    \draw[dimline] (0,-0.25) -- (7.275*\w,-0.25);
+    \node[note, anchor=north] at (3.64*\w,-0.3) {همان ۷ نوترون، بزرگ‌نمایی‌شده};
+    \node[note, text=cInk] at (3.64*\w,3.2) {\textbf{نیمی از مساحت از گروه ۲ است}};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

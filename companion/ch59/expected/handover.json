@@ -1,0 +1,266 @@
+{
+ "wall.zone_a.thickness_cm": {
+  "value": 202.86111438908296,
+  "unit": "cm",
+  "note": "equal to Chapter 34's vault.wall_concrete.zone_a: its wall function and its source, 3.210e+12/s from the WHOLE water of both targets (b), goal 1.0 mSv/a, 1000 h/a, lambda 14.0 cm, r_in 2.0 m, h*(10) 400.0 pSv cm2 (c)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "wall.zone_a.change_from_ch34_placeholder_cm": {
+  "value": -17.921188502651148,
+  "unit": "cm",
+  "note": "NAME KEPT, MEANING CHANGED 2026-12-24: Chapter 34 has no placeholder any more; this is the change of its wall if ONLY the main reaction is counted, with ONE attenuation length for all neutrons (the missing ones are soft and die sooner, so the size is an upper value): Chapter 32's 8.2006e+11/s in place of 3.210e+12/s (the wall at 202.86 cm becomes 184.94 cm)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "wall.zone_a.change_from_half_the_beam_hours_cm": {
+  "value": -9.108576761115273,
+  "unit": "cm",
+  "note": "same function and source; 1000 h/a (Chapter 34, c) halved to 500, which is 2 h/day x 5 d/week (Chapter 32, A-623) x 50 weeks (this chapter, A-1166, c); the wall goes from 202.86 to 193.75 cm; negative = thinner",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "vault.concrete_volume_m3": {
+  "value": 410.9977382193877,
+  "unit": "m3",
+  "note": "closed box shell, interior [6.0, 5.0, 3.0] m (Chapter 32, c), wall 202.86 cm, roof 150 cm and slab 100 cm (A-1160, c); maze and penetrations ignored",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "vault.concrete_mass_t": {
+  "value": 945.2947979045916,
+  "unit": "t",
+  "note": "volume above times concrete density 2.3 g/cm3 (NIST via Chapter 34, tag a); reinforcement ignored",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "vault.outer_plan_m2": {
+  "value": 91.09049785807049,
+  "unit": "m2",
+  "note": "(interior + 2 x 2.029 m) in both plan directions",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "vault.floor_pressure_kPa": {
+  "value": 104.13733323371692,
+  "unit": "kPa",
+  "note": "(concrete + 22.0 t body (A-1162, c)) x g / outer plan; a number to compare, not a bearing limit",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "air.ar41.steady_activity_Bq": {
+  "value": 5403803.104492331,
+  "unit": "Bq",
+  "note": "P 4.8130e+07/s (Chapter 32, m) lam/(lam+lam_v) with ACH 3.0 /h (A-1163, c, a parameter only; 2 /h until 2026-12-24), lam from the book half-life (a); P goes with the room thermal flux 3.492e+06 (Chapter 32, m; main reaction only).  With ALL neutrons of the water target the measured room constants give 3.4e+06 to 7.1e+06 and the model's own 1.4e+07: the value stands at the lower edge, the true one is probably 1 to 2 times it, at most 4",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "air.ar41.steady_concentration_Bq_m3": {
+  "value": 60042.256716581454,
+  "unit": "Bq/m3",
+  "note": "activity above over 90 m3 (Chapter 32 vault, c); same flux basis as that activity: lower edge, probably 1 to 2 times, at most 4",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "air.exhaust.delay_s": {
+  "value": 800.0,
+  "unit": "s",
+  "note": "delay volume 60.0 m3 over exhaust flow 270 m3/h (A-1163, c)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "air.exhaust.survival_plug.Ar-41": {
+  "value": 0.9191400435174106,
+  "unit": "1",
+  "note": "exp(-lam td), td = 800 s, plug flow",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "air.exhaust.survival_plug.N-13": {
+  "value": 0.39556415649634435,
+  "unit": "1",
+  "note": "exp(-lam td), td = 800 s, plug flow; half-life from the book (a)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "air.exhaust.survival_mixed.N-13": {
+  "value": 0.5188222785361679,
+  "unit": "1",
+  "note": "1/(1+lam tau), tau = 800 s, one mixed tank",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "air.threshold.14N_n2n_MeV": {
+  "value": 11.307195246428568,
+  "unit": "MeV",
+  "note": "-Q (A+1)/A with Q = -10.5534 MeV from AME2020 mass excesses (a)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "air.threshold.16O_n2n_MeV": {
+  "value": 16.642938619375,
+  "unit": "MeV",
+  "note": "-Q (A+1)/A with Q = -15.6639 MeV from AME2020 mass excesses (a); above the largest neutron energy this chapter derives from Chapter 28's proton energy (m, l_air.py); Chapter 32 publishes only the mean neutron energy, not a maximum",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "water.neutron_share_above_16O_np_threshold": {
+  "value": 0.009812513033235748,
+  "unit": "1",
+  "note": "published spectrum of ALL neutrons of the water target (Konheiser et al. 2020, b), FLUKA simulation; the MCNP6 one gives 0.00444; Chapter 32's main-reaction model with fluorine always in its ground state gives 0.1092 of ITS neutrons and overestimates the tail (800 slices of 3 to 17.604 MeV)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "air.neutron_share_above_14N_n2n_threshold": {
+  "value": 0.004523690607664558,
+  "unit": "1",
+  "note": "published spectrum of ALL neutrons of the water target (Konheiser et al. 2020, b), FLUKA simulation; the MCNP6 one gives 0.00196; Chapter 32's main-reaction model with fluorine always in its ground state gives 0.06599 of ITS neutrons and overestimates the tail (800 slices of 3 to 17.604 MeV)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "water.sigma_16O_np_spectrum_average_b": {
+  "value": 0.00026986781610597357,
+  "unit": "b",
+  "note": "ENDF/B-VIII.0 MT103 table (a, Chapter 32 overlay) averaged over the published spectrum of ALL neutrons of the water target (Konheiser et al. 2020, b), FLUKA simulation; the MCNP6 one gives 0.000109 b; the main-reaction model gives 0.00356 b",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "water.n16.activity_flow_leaving_field_Bq_per_s": {
+  "value": 176994.55777117764,
+  "unit": "Bq/s",
+  "note": "ONE target, all its neutrons 1.6050e+12/s (Chapter 34 source, b) at 0.5 m with the mean cross section above (0.40 of this value with the MCNP6 spectrum), V 5.0 L, flow 60.0 L/min (A-1167, c); uncollided fluence with no scatter (pushes the value low) and all irradiated water placed at ONE distance (pushes it high); the net direction is not established",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "concrete.ordinary.co60_surface_Bq_g": {
+  "value": 0.7021881922385143,
+  "unit": "Bq/g",
+  "note": "Co mass fraction 1e-05 (A-1164, c), sigma 37.18 b (a, Atlas via PM2012), half-life from the book (a); room thermal flux 3.492e+06 (Chapter 32, m; main reaction only).  With ALL neutrons of the water target the measured room constants give 3.4e+06 to 7.1e+06 and the model's own 1.4e+07: the value stands at the lower edge, the true one is probably 1 to 2 times it, at most 4; duty 0.05704 = 500 h/a over a year (2 h/day x 5 d/week from Chapter 32, A-623, times 50 weeks of this chapter, A-1166, c), 20 a; thermal only",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "concrete.ordinary.eu152_surface_Bq_g": {
+  "value": 1.4266080883344636,
+  "unit": "Bq/g",
+  "note": "Eu mass fraction 1e-06 (A-1164, c), Eu-151 share 0.478, sigma 5900 b and atomic weight 151.964 (A-1165; the cross section read in NUREG/CR-3474, 1984, the other two recalled); half-life 13.537 a read from the Chapter 22 decay library (ENDF/B-VIII.0, a); room thermal flux 3.492e+06 (Chapter 32, m; main reaction only).  With ALL neutrons of the water target the measured room constants give 3.4e+06 to 7.1e+06 and the model's own 1.4e+07: the value stands at the lower edge, the true one is probably 1 to 2 times it, at most 4; duty 0.05704 = 500 h/a over a year (2 h/day x 5 d/week from Chapter 32, A-623, times 50 weeks of this chapter, A-1166, c), 20 a; thermal only",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "concrete.selected.co60_surface_Bq_g": {
+  "value": 0.07021881922385141,
+  "unit": "Bq/g",
+  "note": "Co mass fraction 1e-06 (A-1164, c), sigma 37.18 b (a, Atlas via PM2012), half-life from the book (a); room thermal flux 3.492e+06 (Chapter 32, m; main reaction only).  With ALL neutrons of the water target the measured room constants give 3.4e+06 to 7.1e+06 and the model's own 1.4e+07: the value stands at the lower edge, the true one is probably 1 to 2 times it, at most 4; duty 0.05704 = 500 h/a over a year (2 h/day x 5 d/week from Chapter 32, A-623, times 50 weeks of this chapter, A-1166, c), 20 a; thermal only",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "concrete.selected.eu152_surface_Bq_g": {
+  "value": 0.14266080883344642,
+  "unit": "Bq/g",
+  "note": "Eu mass fraction 1e-07 (A-1164, c), Eu-151 share 0.478, sigma 5900 b and atomic weight 151.964 (A-1165; the cross section read in NUREG/CR-3474, 1984, the other two recalled); half-life 13.537 a read from the Chapter 22 decay library (ENDF/B-VIII.0, a); room thermal flux 3.492e+06 (Chapter 32, m; main reaction only).  With ALL neutrons of the water target the measured room constants give 3.4e+06 to 7.1e+06 and the model's own 1.4e+07: the value stands at the lower edge, the true one is probably 1 to 2 times it, at most 4; duty 0.05704 = 500 h/a over a year (2 h/day x 5 d/week from Chapter 32, A-623, times 50 weeks of this chapter, A-1166, c), 20 a; thermal only",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "line.plug_length_m": {
+  "value": 2.88,
+  "unit": "m",
+  "note": "chamber 2.2619 cm3 (Chapter 29 register, c) over a bore of 1.0 mm (A-1168, c)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "line.activity_per_m_MBq": {
+  "value": 44334.45320738103,
+  "unit": "MBq/m",
+  "note": "EOB 127.68 GBq (Chapter 29, m) over the plug length",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "line.bare_kerma_rate_0p5m_uGy_h": {
+  "value": 29497.664820916812,
+  "unit": "uGy/h",
+  "note": "Gamma 0.134511 (Chapter 32, m) x a_L x 2 arctan(ell/2a)/a at a = 0.5 m; bare",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "line.cover_20cm.transmission": {
+  "value": 0.0875017647411507,
+  "unit": "1",
+  "note": "slant-integrated, mu 0.20217 /cm and G-P buildup both from Chapter 33 (m); infinite-medium buildup: high against a slab, so the cover comes out too thick",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "line.cover_30cm.transmission": {
+  "value": 0.01724454446949498,
+  "unit": "1",
+  "note": "slant-integrated, mu 0.20217 /cm and G-P buildup both from Chapter 33 (m); infinite-medium buildup: high against a slab, so the cover comes out too thick",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "services.accelerator_classroom_load_kW": {
+  "value": 40.0,
+  "unit": "kW",
+  "note": "INVENTED classroom sum of four loads (A-1169, c), NOT a measured or vendor wall draw: it leaves out supply efficiency, chillers and building loads and does NOT close Chapter 52's U-510",
+  "tag": "c",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "services.cooling_water_flow_L_min": {
+  "value": 97.80326202644524,
+  "unit": "L/min",
+  "note": "0.85 of 40.0 kW at dT 5.0 K (A-1169, c)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "interlock.pfd_1oo2_with_common_cause": {
+  "value": 0.00010081,
+  "unit": "1",
+  "note": "beta p + ((1-beta) p)^2 with p 0.001 per demand (A-1170, c) and beta 0.1 read by name from Chapter 5 (A-083); the relation is Chapter 38's",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "maintenance.time_to_reference_d": {
+  "value": 167.93587584289773,
+  "unit": "d",
+  "note": "mix of 7 nuclides, half-lives from the book (a), shares and rate 2000 uSv/h invented (A-1172, c); reference 200 uSv/h is a classroom value",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ },
+ "decom.removal_depth_ordinary_no_wait_envelope_cm": {
+  "value": 11.333350402284173,
+  "unit": "cm",
+  "note": "SUM RULE since 2026-12-24 (name kept; it was the larger of two single depths): the ratios of Co-60 and Eu-152 to the reference add to 2.13; alone they would give 0.00 and 5.33 cm; at twice the flux 21.7 cm, at 3.9 times 31.8 cm (Eu-152 half-life 13.537 a from Chapter 22, a; sigma, abundance and trace content c): ordinary concrete, no wait, 20 a at 500 h/a, exponential profile lambda 15.0 cm (A-1166, c), classroom reference 1.0 Bq/g (A-1173, not a clearance level)",
+  "tag": "m",
+  "source": "Chapter 59 teaching models: inputs are the register group cyc59 (A-1160 ... A-1175, tag c) and keys of other chapters read by name; each note names the tag of every input, and a key's own tag is m unless the note says otherwise",
+  "retrieved": "2026-12-24"
+ }
+}

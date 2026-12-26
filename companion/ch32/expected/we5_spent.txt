@@ -1,0 +1,17 @@
+fission shares (Ch 22): U-235 0.929 U-238 0.006 Pu-239 0.060 Pu-241 0.005
+  share U-235 .................... 0.9287
+  share U-238 .................... 0.0061
+  share Pu-239 ................... 0.0603
+  share Pu-241 ................... 0.0048
+cumulative Cs-137 yield, U-235 (Ch 27) .. 0.06188
+cumulative Cs-137 yield, Pu-239 (Ch 27) .. 0.06607
+mixed yield, U-235 and Pu-239 shares .. 0.06214
+fissions in one element (all cycles) .. 4.4878e+23
+Cs-137 atoms at discharge, hand route .. 2.7482e+22
+Cs-137 atoms at discharge, network .. 2.7242e+22
+network / hand ................... 0.9913
+
+cooling   A hand Bq   A network  Ba/(0.947 Cs)
+-------  ----------  ----------  -------------
+1 a      1.9610e+13  1.9440e+13         1.0000
+10 a     1.5940e+13  1.5801e+13         1.0000

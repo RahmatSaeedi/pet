@@ -1,0 +1,10 @@
+WE 20-6: Monte Carlo of the hot-channel gap (synthetic tolerance)
+samples, seed .................... 20000  2020
+gap sd (mm), relative ............ 0.050  0.0224
+sensitivity d ln v / d ln g ...... 0.6400
+linear sd of v/v0 ................ 0.01435
+MC mean, sd of v/v0 .............. 0.99972  0.01423
+MC 5th percentile of v/v0 ........ 0.9762
+MC 95th pct of rise factor ....... 1.0634
+linear 95 % rise: 1 + 1.645 (1+k) sd/g .. 1.0605
+MC 99.9th pct of rise factor ..... 1.1228

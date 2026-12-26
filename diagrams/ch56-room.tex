@@ -1,0 +1,12 @@
+% Chapter 56: oxygen fraction of a room.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=60, ymin=10, ymax=22, xlabel={زمان پس از آغاز نشت (دقیقه)}, ylabel={اکسیژن (درصد)}]
+    \addplot[s2] table[x=t, y=a, col sep=comma] {data/ch56-room.csv};
+    \addplot[s1] table[x=t, y=b, col sep=comma] {data/ch56-room.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:30,18.8) {یک سیلندر};
+    \node[note, text=cInk, anchor=north] at (axis cs:30,12.4) {گاز بی‌پایان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

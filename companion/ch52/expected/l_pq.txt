@@ -1,0 +1,17 @@
+short-circuit power at the LV bus .. 24.10 MVA
+largest motor start .............. 408 kVA
+dip from that start, grid supply .. 1.66 %
+dip from the CT pulse, grid supply .. 0.37 %
+dip from the CT pulse, on the diesel .. 2.10 %
+dip from the motor start, on the diesel .. 8.85 %
+
+DC-link energy 560 V to 400 V .... 307 J
+scanner electronics load ......... 7.2 kW
+ride-through time ................ 42.7 ms
+in cycles of 50 Hz ............... 2.13
+fault-clearing time of the downstream relay .. 0.211 s (l_prot, 5 kA)
+ratio clearing / ride-through .... 4.9
+
+hand figure of the lesson, recomputed here: two motors together on the diesel
+two motors started together, on the diesel .. 16.26 %
+classroom ceiling (a threshold, not a limit) .. 15 %

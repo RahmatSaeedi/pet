@@ -1,0 +1,61 @@
+% Chapter 10, v5 map: the same core six times; each step adds one thing.
+% Right to left, two rows. Schematic; the small curves are sketches.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    ttl/.style={font=\small\bfseries, text=cInk, align=center},
+    sml/.style={font=\footnotesize, text=cInkB, align=center, text width=43mm},
+    fst/.style={draw=c1, line width=1.1pt},
+    thr/.style={draw=c2, line width=1.1pt, dash pattern=on 4pt off 1.8pt}]
+  % 1 two groups
+  \begin{scope}[shift={(10.6,0)}]
+    \node[blkA, minimum width=19mm, minimum height=7mm] (f) at (1.5,1.55) {گروه سریع};
+    \node[blkB, minimum width=19mm, minimum height=7mm] (t) at (1.5,0.35) {گروه حرارتی};
+    \draw[flow] ([xshift=-4mm]f.south) -- ([xshift=-4mm]t.north);
+    \draw[flow] ([xshift=4mm]t.north) -- ([xshift=4mm]f.south);
+    \node[ttl] at (1.5,2.45) {۱. دو گروه انرژی};
+    \node[sml] at (1.5,-0.65) {کندشدن نوترون سریع، چشمه گروه حرارتی است};
+  \end{scope}
+  % 2 bare core
+  \begin{scope}[shift={(5.3,0)}]
+    \fill[c4!13] (0,0) rectangle (3,1.9);
+    \draw[fst] plot[domain=0:3, samples=40] (\x,{1.65*sin(60*\x)});
+    \draw[thr] plot[domain=0:3, samples=40] (\x,{0.55*sin(60*\x)});
+    \node[ttl] at (1.5,2.45) {۲. قلب برهنه};
+    \node[sml] at (1.5,-0.65) {با کدام $k$ شار غیرصفر ممکن است؟ دو شکل};
+  \end{scope}
+  % 3 reflected slab
+  \begin{scope}[shift={(0,0)}]
+    \fill[c1!11] (0,0) rectangle (3,1.9); \fill[c4!13] (0.8,0) rectangle (2.2,1.9);
+    \draw[fst] plot[smooth] coordinates {(0,0.02) (0.4,0.22) (0.8,0.85) (1.15,1.45) (1.5,1.65) (1.85,1.45) (2.2,0.85) (2.6,0.22) (3,0.02)};
+    \draw[thr] plot[smooth] coordinates {(0,0.04) (0.3,0.5) (0.55,0.86) (0.8,0.55) (1.05,0.36) (1.5,0.4) (1.95,0.36) (2.2,0.55) (2.45,0.86) (2.7,0.5) (3,0.04)};
+    \node[ttl] at (1.5,2.45) {۳. قلب با بازتابنده};
+    \node[sml] at (1.5,-0.65) {چهار شرط در مرز سوخت و آب};
+  \end{scope}
+  % 4 savings
+  \begin{scope}[shift={(10.6,-4.8)}]
+    \draw[cInkB, dashed] (0,0) rectangle (3,1.9);
+    \fill[c4!20] (0.8,0) rectangle (2.2,1.9); \draw[cInkB] (0.8,0) rectangle (2.2,1.9);
+    \draw[dimline] (2.2,0.95) -- (3,0.95); \node[note] at (2.6,1.2) {$\delta$};
+    \node[ttl] at (1.5,2.45) {۴. صرفه‌جویی بازتابنده};
+    \node[sml] at (1.5,-0.65) {قلب چند سانتی‌متر کوچک‌تر می‌شود؟};
+  \end{scope}
+  % 5 round core
+  \begin{scope}[shift={(5.3,-4.8)}]
+    \fill[c1!11] (1.5,0.95) circle (1.05); \fill[c4!20] (1.5,0.95) circle (0.62);
+    \draw[cInkB] (1.5,0.95) circle (1.05) (1.5,0.95) circle (0.62);
+    \node[ttl] at (1.5,2.45) {۵. رآکتور همایون};
+    \node[sml] at (1.5,-0.65) {هر ناحیه واکنش‌پذیری را چقدر تغییر می‌دهد؟};
+  \end{scope}
+  % 6 flux trap
+  \begin{scope}[shift={(0,-4.8)}]
+    \fill[c4!13] (0,0) rectangle (3,1.9); \fill[c1!22] (1.1,0) rectangle (1.9,1.9);
+    \draw[fst] plot[smooth] coordinates {(0,0.75) (0.5,1.05) (0.95,1.2) (1.2,1.05) (1.5,0.92) (1.8,1.05) (2.05,1.2) (2.5,1.05) (3,0.75)};
+    \draw[thr] plot[smooth] coordinates {(0,0.25) (0.6,0.28) (0.95,0.42) (1.15,0.9) (1.5,1.6) (1.85,0.9) (2.05,0.42) (2.4,0.28) (3,0.25)};
+    \node[ttl] at (1.5,2.45) {۶. تله شار};
+    \node[sml] at (1.5,-0.65) {شار بیشتر، با چه اثری بر قلب و برای کدام هدف؟};
+  \end{scope}
+  \draw[flowinfo] (10.2,0.95) -- (8.7,0.95); \draw[flowinfo] (4.9,0.95) -- (3.4,0.95);
+  \draw[flowinfo] (10.2,-3.85) -- (8.7,-3.85); \draw[flowinfo] (4.9,-3.85) -- (3.4,-3.85);
+\end{tikzpicture}}
+\end{document}

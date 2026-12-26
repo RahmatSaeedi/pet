@@ -1,0 +1,13 @@
+Age to 0.625 eV, fission spectrum, 200000 histories, cm^2
+moderator  age theory     MC   +-  first flight 2l^2/6  MC w/o 1st flight   +-
+---------  ----------  -----  ---  -------------------  -----------------  ---
+H2O              17.8   25.4  0.1                  5.3               17.1  0.1
+D2O             109.1  119.0  0.3                  6.7              109.5  0.2
+Be               65.5   70.3  0.2                  4.8               64.9  0.1
+graphite        290.0  301.8  0.6                 12.7              288.2  0.6
+
+water with constant cross sections (1 eV values), 2 MeV source
+age theory ....................... 6.27 cm2
+Monte Carlo ...................... 6.25 cm2
+statistical error ................ 0.01 cm2
+first flight 2 l^2/6 ............. 0.15 cm2

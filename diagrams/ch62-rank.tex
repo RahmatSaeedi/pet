@@ -1,0 +1,11 @@
+% Chapter 62: lesson f-bids: price points before and after a cheap fifth bid.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, ybar, bar width=7mm, xmin=-0.6, xmax=1.6, ymin=0, ymax=112, xtick={0,1}, xticklabels={پیش از پیشنهاد ث,پس از پیشنهاد ث}, ylabel={امتیاز قیمت}, legend style={at={(0.5,1.04)}, anchor=south, legend columns=2}]
+    \addplot[draw=c1, fill=c1!30] coordinates {(0,93.62) (1,85.11)}; \addplot[draw=c2, fill=c2!30] coordinates {(0,85.44) (1,77.67)};
+    \legend{پیشنهاد ب,پیشنهاد ت}
+    \node[note, text=cInk, anchor=south] at (axis cs:0,97) {اختلاف $8.18$}; \node[note, text=cInk, anchor=south] at (axis cs:1,89) {اختلاف $7.44$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

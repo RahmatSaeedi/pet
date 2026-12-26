@@ -1,0 +1,7 @@
+Neutrons absorbed in the unresolved resonance range of the fuel
+(continuous-energy Monte Carlo of the cell, per 1000 absorbed)
+nuclide  from keV  to keV  absorbed  histories/1e6
+-------  --------  ------  --------  -------------
+U-238       20.00     149      1.09             36
+U-235        2.25      25      4.11             36
+both together, per 1000 .......... 5.19

@@ -1,0 +1,15 @@
+meat volume per standard element .. 443.4 cm3
+
+Meat rebuilt from the specification (1e24/cm3), vs ANL tables
+fuel        N(U-235)     N(U-238)        N(Al)  gU/cm3  max dev
+-------  -----------  -----------  -----------  ------  -------
+HEU 93%  1.61797e-03  1.20244e-04  5.70134e-02   0.679  3.7e-04
+MEU 45%  1.84911e-03  2.23147e-03  5.36937e-02   1.604  5.8e-05
+LEU 20%  2.25360e-03  8.90053e-03  3.81728e-02   4.398  4.8e-05
+
+grid area per element (77 x 81 mm) .. 62.37 cm2
+23 slab cells x meat width ....... 62.36 cm2
+plate pitch (plate + channel) .... 3.50 mm
+water / meat volume ratio ........ 4.776
+water / metal volume ratio ....... 1.304
+meat share of the cell volume .... 0.1185

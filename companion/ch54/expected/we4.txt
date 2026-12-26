@@ -1,0 +1,12 @@
+WE 54-4: egress against the smoke layer, medium growth
+smoke detection .................. 38.84 s
+alarm + pre-movement ............. 90.0 s
+walking .......................... 15.00 s
+door queue ....................... 6.84 s
+time needed ...................... 150.68 s
+layer at 2.0 m (closed room) ..... 96.40 s
+available minus needed ........... -54.28 s
+closed solution instead of the zone model .. 98.85 s
+premove 60 -> 30 s: margin ....... -24.28 s
+walk speed 1.2 -> 0.8 m/s: travel .. 22.50 s
+monitor in the path (8 x 20 s): margin .. -214.28 s

@@ -1,0 +1,71 @@
+# طراحی تأسیسات سیکلوترون {#sec-ch59}
+
+<!--
+  Chapter 59 (v5, readability standard). Companion: companion/ch59/. Log: outline/plans/ch59-rewrite.md.
+  Ids (ledger only, never in reader text): A-1160...A-1175 (register group cyc59), U-580...U-589.
+  Scope: physics and arithmetic of one sample room; no interlock setting, no entry procedure, no release limit, no claim of adequacy, no security.
+-->
+
+{{< include /chapters/59/_59-a-goals.qmd >}}
+
+## نظریه {#sec-ch59-theory}
+
+{{< include /chapters/59/_59-b-map.qmd >}}
+
+{{< include /chapters/59/_59-c-concept.qmd >}}
+
+{{< include /chapters/59/_59-c-source.qmd >}}
+
+{{< include /chapters/59/_59-c-thick.qmd >}}
+
+{{< include /chapters/59/_59-c-geometry.qmd >}}
+
+{{< include /chapters/59/_59-d-air.qmd >}}
+
+{{< include /chapters/59/_59-d-exhaust.qmd >}}
+
+{{< include /chapters/59/_59-d-thresh.qmd >}}
+
+{{< include /chapters/59/_59-d-water.qmd >}}
+
+{{< include /chapters/59/_59-d-conc.qmd >}}
+
+{{< include /chapters/59/_59-d-depth.qmd >}}
+
+{{< include /chapters/59/_59-e-line.qmd >}}
+
+{{< include /chapters/59/_59-e-cover.qmd >}}
+
+{{< include /chapters/59/_59-f-power.qmd >}}
+
+{{< include /chapters/59/_59-g-zone.qmd >}}
+
+{{< include /chapters/59/_59-g-ilk.qmd >}}
+
+{{< include /chapters/59/_59-h-maint.qmd >}}
+
+{{< include /chapters/59/_59-h-install.qmd >}}
+
+{{< include /chapters/59/_59-i-decom.qmd >}}
+
+{{< include /chapters/59/_59-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch59-examples}
+
+{{< include /chapters/59/_59-m-examples.qmd >}}
+
+{{< include /chapters/59/_59-u-homayoun.qmd >}}
+
+{{< include /chapters/59/_59-w-pitfalls.qmd >}}
+
+{{< include /chapters/59/_59-w2-summary.qmd >}}
+
+{{< include /chapters/59/_59-x-exercises.qmd >}}
+
+{{< include /chapters/59/_59-v1-data.qmd >}}
+
+{{< include /chapters/59/_59-v-tools.qmd >}}
+
+{{< include /chapters/59/_59-y-references.qmd >}}
+
+{{< include /chapters/59/_59-z-scope.qmd >}}

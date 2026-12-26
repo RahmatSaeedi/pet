@@ -1,0 +1,15 @@
+% Chapter 41: lesson e-trace: needs, requirements, parts, both directions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkA] (n1) at (11,-0.75) {حفاظت\\کارکنان}; \node[blkA] (n2) at (11,-3.75) {تولید\\هر روز}; \node[blkA] (n3) at (11,-6.4) {پایان کار};
+  \node[blk, minimum width=32mm] (r2) at (5.7,0) {قطع باریکه با در}; \node[blk, minimum width=32mm] (r1) at (5.7,-1.5) {دز پشت دیوار};
+  \node[blk, minimum width=32mm] (r5) at (5.7,-3) {هزار ساعت باریکه}; \node[blk, minimum width=32mm] (r3) at (5.7,-4.5) {بیرون بردن گرما}; \node[blkWarn, minimum width=32mm] (r4) at (5.7,-6.4) {برچیدن بتن};
+  \node[blkC] (p2) at (0,0) {مدار فرمان}; \node[blkC] (p1) at (0,-2.25) {دیوار}; \node[blkC] (p3) at (0,-4.5) {تهویه}; \node[blkWarn] (p4) at (0,-6.1) {کانال\\$30$ سانتی‌متری};
+  \draw[flow] (n1) -- (r1); \draw[flow] (n1) -- (r2); \draw[flow] (n2) -- (r5); \draw[flow] (n2) -- (r3); \draw[flow] (n3) -- (r4);
+  \draw[flow] (r1) -- (p1); \draw[flow] (r5) -- (p1); \draw[flow] (r2) -- (p2); \draw[flow] (r3) -- (p3);
+  \node[note, text=c5, anchor=east] (q) at (3.7,-6.4) {بی‌پاسخ};
+  \node[note, text=c5, anchor=west] at (1.35,-6.1) {بی‌منشأ};
+  \node[note, text=cInk] at (11,1.1) {نیاز}; \node[note, text=cInk] at (5.7,1.1) {الزام}; \node[note, text=cInk] at (0,1.1) {جزء};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+WE 40-4: factor that brings the dose from 2.45 to 3 mSv/a
+rate at the patient .............. 1.29
+all times ........................ 1.23
+number of patients ............... 1.22
+  patients a day ................. 8.6
+measured rate over model ......... 1.28
+dose with the measured rate ...... 2.97
+three links, only for ordering
+product 0.95, 0.90, 0.60 ......... 0.513
+bound ............................ 0.450
+product with 0.60 raised to 0.90 .. 0.769
+product with 0.95 raised to 0.99 .. 0.535

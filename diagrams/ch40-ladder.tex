@@ -1,0 +1,11 @@
+% Chapter 40: five instruments; the width is the number of changes in 40 years.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \i/\w/\t/\n in {0/1.5/قانون/2.7,1/2.2/مقررات/5,2/3.4/شرط مجوز/13,3/5.0/مشخصات فنی و سند مبنا/27,4/9.0/دستورالعمل/80}{
+    \fill[c1!\the\numexpr12+\i*9\relax, draw=c1] (6.2-\w,-1.05*\i) rectangle (6.2,-1.05*\i+0.75);
+    \node[note, text=cInk, anchor=west] at (6.4,-1.05*\i+0.37) {\t};
+    \node[note, text=cInk, anchor=east] at (6.1-\w,-1.05*\i+0.37) {$\n$ بار};}
+  \draw[flow, draw=cInkB] (11.2,0.6) -- (11.2,-4.1); \node[note, rotate=90] at (11.6,-1.8) {تغییر بیشتر، تأییدکننده کمتر};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+mu of aluminium at 511 keV ....... 0.2258 1/cm
+acquisition per sleeve ........... 300 s
+
+sleeves  X mm   Q cps    ln Q
+-------  ----  ------  ------
+1        1.25  2003.4  7.6026
+2        2.50  1898.5  7.5488
+3        3.75  1781.4  7.4851
+4        5.00  1671.8  7.4217
+5        6.25  1588.2  7.3703
+
+fitted Q_0 (no sleeve) ........... 2128.6 cps
+true Q_0 of the synthetic data ... 2116.1 cps
+fitted mu = -slope / 2 ........... 0.2367 1/cm
+first sleeve / fitted Q_0 ........ 0.9412
+counts first / last sleeve ....... 601027 / 476450
+weighted fit (w = N): Q_0 ........ 2128.8 cps
+weighted fit (w = N): mu ......... 0.2368 1/cm
+synthetic data (teaching value), not a measurement

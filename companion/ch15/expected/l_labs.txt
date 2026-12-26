@@ -1,0 +1,19 @@
+LEU benchmark core, trap full of water, equilibrium xenon, rods out
+laboratory  k start   k end  rho pcm  step pcm  days  days, 48.4
+----------  -------  ------  -------  --------  ----  ----------
+INTERATOM    1.0278  1.0091     2705      1803    49          46
+ANL          1.0213  1.0014     2086      1946    33          33
+EIR          1.0178  1.0000     1749      1749    29          26
+OSGAE        1.0320  1.0120     3101      1915    55          54
+CEA          1.0394  1.0191     3791      1916    69          68
+CNEA         1.0332  1.0130     3213      1930    57          56
+JAERI        1.0578  1.0412     5464      1507   133         103
+days: own step; last column: the loss rate of the chapter for all
+
+rho start: highest - lowest ...... 3715 pcm
+rho start: standard deviation .... 1229 pcm
+step: lowest, highest ............ 1507, 1946 pcm
+step: standard deviation ......... 158 pcm
+step without JAERI: middle, half width .. 1847 pcm, 5.3 %
+rho needed for +-5 days .......... 242 pcm
+the same as a change of k at k = 1.02 .. 0.0025

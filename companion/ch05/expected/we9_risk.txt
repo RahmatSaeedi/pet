@@ -1,0 +1,9 @@
+risk                        L  C  score   class
+--------------------------  -  -  -----  ------
+C-11/N-13 no backup         3  3      9  medium
+cyclotron target failure    3  3      9  medium
+regional FDG supplier CCF   2  4      8  medium
+Lu-177 supplier outage      2  4      8  medium
+road closure to hospital C  3  2      6  medium
+Ge-68 generator delivery    2  2      4     low
+high risks ....................... 0

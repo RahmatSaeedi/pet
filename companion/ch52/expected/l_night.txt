@@ -1,0 +1,108 @@
+load          conn    df    pf     P      Q
+------------  ----  ----  ----  ----  -----
+rad_monitor    5.0  1.00  0.90   5.0   2.42
+emerg_light    2.0  1.00  1.00   2.0   0.00
+it_comms      12.0  0.90  0.95  10.8   3.55
+cyc_control    3.0  1.00  0.95   3.0   0.99
+scanner       18.0  0.80  0.95  14.4   4.73
+fridge         2.0  0.50  0.80   1.0   0.75
+hotcell_fans  50.0  0.90  0.85  45.0  27.89
+cyc_cooling   30.0  0.80  0.85  24.0  14.87
+lighting      40.0  0.80  0.90  32.0  15.50
+cyc_beam      45.0  0.60  0.92  27.0  11.50
+sum P / Q / S .................... 164.2 kW / 82.2 kvar / 183.6 kVA
+sum of each kVA .................. 184.6 kVA
+connected ........................ 207.0 kW
+need from kW, from kVA ........... 225.8 / 202.0 kVA
+diesel ........................... 250 kVA, 200 kW, stored 250 kJ
+line current of all, 400 V ....... 265.0 A
+
+group            start kW  run kW  start kVA
+---------------  --------  ------  ---------
+fan_exhaust          52.9    22.5      176.5
+fan_supply           52.9    22.5      176.5
+lighting_fridge      33.0    33.0        0.0
+battery_side         37.0    37.0        0.0
+cyc_cooling          63.5    24.0      211.8
+cyc_beam             27.0    27.0        0.0
+start kVA of three motors together .. 564.7 kVA
+dip: one fan / pump / all three .. 9.6 / 11.3 / 25.3 %
+three motors: kW at full voltage, at the dipped voltage .. 169.4, 94.5
+other loads ...................... 97.0 kW
+kW at once, full voltage ......... 266.4 kW
+kW at once, first instant ........ 191.5 kW
+running kW of all groups ......... 166.0 kW
+
+all at once
+  f at 0.1 s ..................... 48.0 Hz
+  f at 0.2 s ..................... 46.2 Hz
+  f at 0.5 s ..................... 41.4 Hz
+  f at 1.0 s ..................... 30.0 Hz
+  end of run ..................... 1.15 s at 25.0 Hz
+  by hand, engine from zero, 0.1 s .. 48.05 Hz
+  mean load, mean engine power to the end .. 235, 71 kW; energy 188 kJ
+  time to 40 Hz .................. 0.58 s
+in steps
+group            t s    kW  lowest Hz  Hz after 5 s
+---------------  ---  ----  ---------  ------------
+fan_exhaust       10  52.9      48.66         49.97
+fan_supply        15  52.9      48.55         49.88
+lighting_fridge   20  33.0      48.88         49.58
+battery_side      25  37.0      48.54         49.40
+cyc_cooling       30  63.5      47.83         49.59
+cyc_beam          35  27.0      48.74         49.41
+  highest Hz ..................... 50.33
+  settled within 0.05 Hz at ...... 72.6 s
+  end of run, 120 s .............. 49.999 Hz
+  carried ........................ 166.0 kW
+
+one step by hand: exhaust fan
+  no engine help, 0.1 s .......... 49.47 Hz
+  no engine help, 0.2 s .......... 48.93 Hz
+  no engine help, 0.3 s .......... 48.39 Hz
+  model: lowest .................. 48.66 Hz at 0.49 s
+  engine highest; fan at 0 ....... 71.7; 43.3 kW
+  no dip, no engine: 0.1, 0.2, 0.3 s .. 49.47, 48.93, 48.39
+  dip only: 0.1, 0.2, 0.3 s ...... 49.56, 49.09, 48.61
+  engine only: 0.1, 0.2, 0.3 s ... 49.48, 49.03, 48.71
+  both: 0.1, 0.2, 0.3 s .......... 49.57, 49.18, 48.88
+  model: f at 0.1, 0.2, 0.3 s .... 49.57, 49.18, 48.88
+  energy missing at the lowest point .. 13.2 kJ
+
+one change at a time, all at once
+  base ........................... stalls at 1.15 s
+  first step 0.3 ................. stalls at 1.00 s
+  first step 0.6 ................. stalls at 1.24 s
+  first step 0.8 ................. stalls at 1.52 s
+  first step 1.0 ................. stalls at 1.81 s
+  turbo lag 1 s .................. stalls at 1.26 s
+  inertia x 2 .................... stalls at 2.27 s
+  no starting excess ............. stalls at 2.34 s
+  no starting excess and first step 1.0 .. lowest 45.2 Hz, ends 49.98
+  400 kVA ........................ stalls at 2.68 s
+  500 kVA ........................ lowest 44.1 Hz, ends 50.00
+  630 kVA ........................ lowest 47.2 Hz, ends 49.99
+  three motors only .............. lowest 25.3 Hz, ends 50.04
+  no motors ...................... lowest 47.2 Hz, ends 49.99
+
+in steps, one change at a time
+  5 s, first step 0.5 ............ lowest 47.83 Hz, settled 73 s
+  5 s, 0.4 ....................... lowest 47.83 Hz, settled 73 s
+  5 s, 0.3 ....................... lowest 47.28 Hz, settled 70 s
+  5 s, 0.25 ...................... lowest 42.73 Hz, settled 55 s
+  5 s, half the inertia .......... lowest 47.31 Hz, settled 73 s
+  5 s, integral gain 10 instead of 1.5 .. lowest 48.43 Hz, settled 39 s
+  5 s, 0.3, turbo lag 8 s ........ stalls 23.6 s after the first step
+  2 s, 0.5 ....................... lowest 47.54 Hz, settled 63 s
+  2 s, 0.3 ....................... stalls 12.8 s after the first step
+  1 s, 0.5 ....................... lowest 47.71 Hz, settled 60 s
+  1 s, 0.3 ....................... stalls 4.5 s after the first step
+all 720 orders of the six groups (time step 5 ms)
+  5 s, first step 0.5 ............ 0 stall; others lowest 47.76 to 48.42 Hz
+    the order of the lesson ...... 47.83 Hz (0: stalls)
+  5 s, first step 0.3 ............ 0 stall; others lowest 46.84 to 48.42 Hz
+    the order of the lesson ...... 47.28 Hz (0: stalls)
+  1 s, first step 0.5 ............ 274 stall; others lowest 38.45 to 47.84 Hz
+    the order of the lesson ...... 47.71 Hz (0: stalls)
+  1 s, first step 0.3 ............ 720 stall
+    the order of the lesson ...... 0.00 Hz (0: stalls)

@@ -1,0 +1,21 @@
+seismic effect E from three components: SRSS and 1.0/0.4/0.4
+SRSS ............................. 57.663 kN
+1.0 / 0.4 / 0.4 .................. 65.000 kN
+E from SRSS: 57.663 kN
+combo   E=+E     E=-E
+C1      168.00   168.00
+C2      234.00   234.00
+C3      227.66   112.34
+C4      165.66    50.34
+E from 1-0.4-0.4: 65.000 kN
+combo   E=+E     E=-E
+C1      168.00   168.00
+C2      234.00   234.00
+C3      235.00   105.00
+C4      173.00    43.00
+
+largest compression (SRSS) ....... 234.00 kN
+smallest (SRSS) .................. 50.34 kN
+smallest (1-0.4-0.4) ............. 43.00 kN
+seismic share of C3 (E=+E, SRSS) .. 0.2533
+seismic share of C4 (E=-E, SRSS) .. 1.1455

@@ -1,0 +1,62 @@
+WE 16-6: TECDOC-233 benchmark, seven laboratories (LEU and HEU)
+case        mean k     sd k  range pcm  sd rho pcm
+---------  -------  -------  ---------  ----------
+LEU fresh  1.17560  0.01022       2006         743
+HEU fresh  1.19227  0.00813       1479         573
+LEU bol    1.03276  0.01324       3715        1229
+HEU bol    1.03500  0.00632       1754         592
+LEU eol    1.01369  0.01384       3957        1328
+HEU eol    1.01237  0.00683       2113         668
+
+Delta rho of each laboratory from INTERATOM, LEU (Table 2-17 check)
+lab        fresh %  BOL %  EOL %
+---------  -------  -----  -----
+INTERATOM    +0.00  +0.00  +0.00
+ANL          +0.00  -0.62  -0.76
+EIR          -0.66  -0.96  -0.90
+OSGAE        +0.94  +0.40  +0.28
+CEA          +1.35  +1.09  +0.97
+CNEA         +0.96  +0.51  +0.38
+JAERI        +1.09  +2.76  +3.06
+
+Reactivity loss BOL -> EOL (one 5 % burnup step), pcm
+enr  INTER   ANL   EIR  OSGAE   CEA  CNEA  JAERI  mean   sd
+---  -----  ----  ----  -----  ----  ----  -----  ----  ---
+LEU   1803  1946  1749   1915  1916  1930   1507  1824  158
+HEU   2176  2237  2188   2209  2212  2223   1878  2160  126
+LEU: sd of BOL rho vs sd of loss, pcm .. 1229 vs 158
+the same in per cent: of mean k, of the mean loss .. 1.3 vs 8.7
+
+ANL: Monte Carlo (VIM, 1e5 histories) vs diffusion (Table 2-18)
+case        k MC   sigma   k diff  diff pcm      z
+---------  -----  ------  -------  --------  -----
+HEU fresh  1.189  0.0033  1.18343      +471  +1.69
+LEU fresh  1.168  0.0033  1.16830       -26  -0.09
+HEU EOL*   1.045  0.0036  1.03366     +1097  +3.15
+LEU EOL*   1.048  0.0034  1.03934      +833  +2.55
+LEU EQ*    1.072  0.0027  1.06847      +330  +1.31
+mean z of the five cases ......... +1.72
+chance of mean z this large if z ~ N(0,1) .. 0.0001
+* without lumped fission products
+diff pcm = (k MC - k diff)/k diff x 1e5 (relative)
+
+This chapter's chains (same data where stated)
+comparison            data     eq.      k A      k B  B-A pcm      z
+-------------------  -----  ------  -------  -------  -------  -----
+cell MOC vs MC        same    same  1.67363  1.67350       -8  -0.18
+cell chain vs ANL    other   other  1.67363  1.65475    -1128      -
+cell chain vs EIR    other   other  1.67363  1.63565    -2269      -
+row FD vs nodal       same    same  1.06044  1.06045       +1      -
+row diffusion vs MC   same  trans.  1.06045  1.07099     +994  +9.49
+B-A pcm = (k B - k A)/k A x 1e5 (relative)
+
+ANL, safety benchmark (aluminium-block trap), LEU BOL: one thing changed
+element model                     k  k, fresh CFE-1  rise pcm
+--------------------------  -------  --------------  --------
+separate regions (Table 9)  1.02354         1.02848      +469
+homogenized (Table 9a)      1.03020         1.03512      +461
+level: homogenized - separate, pcm .. +632
+rise: homogenized - separate, pcm .. -8
+our MC, trap water -> Al block, pcm (2e7 hist. each) .. +526 +- 44
+groups: k with 10, with 5, difference pcm .. 1.01585, 1.02143, +538
+mesh: HEU local peak at cell centres .. 8x5: 1.284, 8x10: 1.342, 8x20: 1.382

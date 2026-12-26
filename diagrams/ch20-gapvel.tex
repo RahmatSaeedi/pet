@@ -1,0 +1,20 @@
+% Chapter 20: the puzzle answered: flow of one channel against its gap, at the pressure difference of its neighbours. Data: diagrams/data/ch20-gapflow.csv (lessons_figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=1.9, xmax=2.5, ymin=0.6, ymax=1.35,
+      xlabel={فاصله دو صفحه یک کانال $g$ ($\mathrm{mm}$)}, ylabel={نسبت دبی به دبی کانال اسمی},
+      xtick={1.9,2.0,2.13,2.23,2.3,2.4,2.5}, restrict x to domain=1.89:2.51,
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}]
+    \addplot[s4] table[x=g, y=guess, col sep=comma] {data/ch20-gapflow.csv};
+    \addplot[s1] table[x=g, y=net, col sep=comma] {data/ch20-gapflow.csv};
+    \addplot[s3] table[x=g, y=lam, col sep=comma] {data/ch20-gapflow.csv};
+    \legend{{حدس ساده $Q\propto g$}, {جریان آشفته این کانال}, {اگر جریان آرام بود $Q\propto g^3$}}
+    \draw[sLimit] (axis cs:2.13,0.6) -- (axis cs:2.13,0.955);
+    \fill[cInk] (axis cs:2.23,1) circle (1.8pt) (axis cs:2.13,0.927) circle (1.8pt);
+    \node[note, text=cInk, anchor=south east] at (axis cs:2.12,0.945) {$0.955$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:2.135,0.925) {$0.927$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:2.235,0.995) {کانال اسمی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

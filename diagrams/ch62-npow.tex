@@ -1,0 +1,12 @@
+% Chapter 62: lesson d-prob: probability that all n arrive, three records.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=64mm, xmin=0, xmax=31, ymin=0, ymax=1.05, xlabel={تعداد محموله‌های لازم}, ylabel={احتمال رسیدن همه}]
+    \addplot[s1] table[col sep=comma, x=n, y=p99] {data/ch62-npow.csv}; \addplot[s2] table[col sep=comma, x=n, y=p95] {data/ch62-npow.csv}; \addplot[s5] table[col sep=comma, x=n, y=p90] {data/ch62-npow.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, c5] coordinates {(10,0.3487)};
+    \node[note, text=cInk, anchor=south] at (axis cs:22,0.83) {هر کدام $0.99$}; \node[note, text=cInk, anchor=south west] at (axis cs:16,0.44) {هر کدام $0.95$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:17,0.17) {هر کدام $0.90$}; \node[note, text=cInk, anchor=north east] at (axis cs:9.6,0.34) {ده محموله: $0.35$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

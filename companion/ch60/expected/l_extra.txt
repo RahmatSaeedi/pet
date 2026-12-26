@@ -1,0 +1,63 @@
+a day by hand: four rooms, only patient 2 is 10 min late (minutes after 7:40)
+pat  comes  room     in  wait  ready   scan  wait s  room free
+---  -----  ----  -----  ----  -----  -----  ------  ---------
+1      0.0     1    0.0   0.0   80.0   80.0     0.0       88.0
+2     32.5     2   32.5   0.0  112.5  112.5     0.0      120.5
+3     45.0     3   45.0   0.0  125.0  125.0     0.0      133.0
+4     67.5     4   67.5   0.0  147.5  157.5    10.0      165.5
+5     90.0     1   90.0   0.0  170.0  170.0     0.0      178.0
+6    112.5     2  120.5   8.0  200.5  202.5     2.0      210.5
+7    135.0     3  135.0   0.0  215.0  215.0     0.0      223.0
+8    157.5     4  165.5   8.0  245.5  247.5     2.0      255.5
+9    180.0     1  180.0   0.0  260.0  260.0     0.0      268.0
+10   202.5     2  210.5   8.0  290.5  292.5     2.0      300.5
+11   225.0     3  225.0   0.0  305.0  305.0     0.0      313.0
+12   247.5     4  255.5   8.0  335.5  337.5     2.0      345.5
+13   270.0     1  270.0   0.0  350.0  350.0     0.0      358.0
+14   292.5     2  300.5   8.0  380.5  382.5     2.0      390.5
+15   315.0     3  315.0   0.0  395.0  395.0     0.0      403.0
+16   337.5     4  345.5   8.0  425.5  427.5     2.0      435.5
+17   360.0     1  360.0   0.0  440.0  440.0     0.0      448.0
+18   382.5     2  390.5   8.0  470.5  472.5     2.0      480.5
+patients who waited for a room, 4 rooms .. 7
+patients who waited for a room, 5 rooms .. 0
+same, 4 rooms, everybody on time .. 0
+same, patient 2 two minutes late .. 0
+same, patient 2 twenty minutes late .. 7
+
+first three drawn days, patients waiting .. 5 9 12
+
+random arrivals, a = 3.9111; C and mean wait, min; fix = fixed stay
+rooms       B       C   C sim      se    wait     sim     se  C fix   w fix
+-----  ------  ------  ------  ------  ------  ------  -----  -----  ------
+4      0.3020  0.9512  0.9455  0.0027  941.64  783.65  37.49  0.944  430.55
+5      0.1911  0.5203  0.5158  0.0022   42.05   41.01   0.52  0.497   21.68
+6      0.1108  0.2635  0.2603  0.0015   11.10   10.86   0.15  0.244    6.10
+7      0.0583  0.1230  0.1215  0.0010    3.50    3.45   0.06  0.113    2.07
+8      0.0277  0.0528  0.0526  0.0006    1.14    1.12   0.03  0.048    0.72
+9      0.0119  0.0208  0.0207  0.0004    0.36    0.35   0.01  0.019    0.25
+arrivals per row ................. 1000000
+
+two scanners, planned 0.00548, failure 0.02013 of the year; common share beta
+beta  both up  one up     none  none d/a  lost/a
+----  -------  ------  -------  --------  ------
+0.00   0.9494  0.0499  0.00066      0.24    82.0
+0.05   0.9504  0.0480  0.00161      0.59    83.2
+0.10   0.9514  0.0460  0.00257      0.94    84.4
+0.20   0.9534  0.0421  0.00449      1.64    86.8
+days per year with one scanner ... 18.2
+
+layout A: hot way shared with cold way .. 2.0 m
+layout A: same, a stretch counted once .. 2.0 m
+layout A: syringe way shared with hot way .. 12.0 m
+layout A: patient way, per day ... 1197 m
+layout A: GBq m per day, patients .. 205
+layout A: GBq m per day, syringes .. 77
+layout B: hot way shared with cold way .. 0.6 m
+layout B: same, a stretch counted once .. 0.6 m
+layout B: syringe way shared with hot way .. 0.2 m
+layout B: patient way, per day ... 581 m
+layout B: GBq m per day, patients .. 100
+layout B: GBq m per day, syringes .. 47
+
+two rooms, a = 1: B, C ........... 0.2000, 0.3333

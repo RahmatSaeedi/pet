@@ -1,0 +1,24 @@
+% Chapter 11: where a thermal absorber is worth most in the reflected slab:
+% thermal flux phi2 against phi2 phi2+ (both = 1 at the core centre), with
+% the exact worth of the 0.5 cm layer at four positions.
+% Data: diagrams/data/ch11-centre-edge.csv and ch11-centre-edge-pts.csv
+% (companion/ch11/we2_centre_edge.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=45, ymin=0, ymax=2.4,
+      xtick={0,5,...,45}, ytick={0,0.5,1,1.5,2},
+      xlabel={فاصله لایه از مرکز قلب (cm)},
+      ylabel={نسبت به مقدار در مرکز قلب}]
+    \draw[sLimit] (axis cs:20,0) -- (axis cs:20,2.4);
+    \node[note, anchor=north east] at (axis cs:19.5,2.38) {قلب};
+    \node[note, anchor=north west] at (axis cs:20.5,2.38) {بازتابنده آب};
+    \addplot[s2] table[x=x, y=flux, col sep=comma] {data/ch11-centre-edge.csv};
+    \addplot[s1] table[x=x, y=ff, col sep=comma] {data/ch11-centre-edge.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] table[x=x, y=w, col sep=comma] {data/ch11-centre-edge-pts.csv};
+    \legend{$\phi_2$, $\phi_2\phi_2^\dagger$, ارزش دقیق لایه}
+    \node[note, anchor=west] at (axis cs:26.5,1.6) {$\phi_2$};
+    \node[note, anchor=north] at (axis cs:9,0.72) {$\phi_2\phi_2^\dagger$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

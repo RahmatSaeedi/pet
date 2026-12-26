@@ -1,0 +1,15 @@
+Lumped model of the TeO2 capsule (target + Al wall)
+target mass, cp (Dulong-Petit) ... 20.0 g, 0.469 J/(g K)
+Al wall mass ..................... 4.76 g
+heat capacity C .................. 13.64 J/K
+power P (target + wall) .......... 87.85 W
+mean target T - bulk (steady) .... 71.74 K
+UA = P / (T_mean - T_b) .......... 1.2246 W/K
+time constant tau = C/UA ......... 11.14 s
+outside conductance on R ......... 2332.7 W/(m2 K)
+kappa for the radial model (uniform source, same centre) .. 1.3192 W/(m K)
+Biot number h R / kappa .......... 10.61
+inside / outside resistance = Bi/2 .. 5.30
+adiabatic rate q/c_p (target) .... 7.885 K/s
+target-only capacity ............. 9.38 J/K
+target-only tau (target power only) .. 9.10 s

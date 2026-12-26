@@ -1,0 +1,30 @@
+scan room volume ................. 120.0 m3
+heat into the room ............... 9.780 kW
+airflow to carry the heat ........ 1.0137 m3/s
+equivalent air changes ........... 30.41 1/h
+Chapter 51 example room_ach (A-1019) .. 30.0 1/h
+airflow at that rate in the scan room .. 1.0000 m3/s
+which one is larger .............. heat
+hot lab volume ................... 48.0 m3
+hot lab flow at A-1019 rate ...... 0.4000 m3/s
+pressure step (Chapter 43, A-847) .. 12.5 Pa
+gap area (Chapter 51 A-1002) ..... 0.020 m2
+leak at Chapter 43 step 12.5 Pa .. 0.0548 m3/s
+leak at Chapter 51 sample step 15 Pa .. 0.0600 m3/s
+leak share of hot lab flow (12.5 Pa) .. 0.137
+leak share of hot lab flow (15 Pa) .. 0.150
+
+ACH, scanner 6.00 kW, idle A-1025 .. 21.08 1/h
+ACH, scanner 9.00 kW, ours A-1189 .. 30.41 1/h
+ACH, scanner 12.00 kW, scan avg A-1039 .. 39.74 1/h
+ACH, scanner 14.40 kW, list demand A-1022 .. 47.20 1/h
+ACH, scanner 18.00 kW, list connected A-1022 .. 58.40 1/h
+scanner heat at which heat ACH equals A-1019 .. 8.868 kW
+
+scanner average load (Chapter 52 WE 5) .. 12.0 kW
+scanner idle load (A-1025) ....... 6.0 kW
+scanner peak (A-1025) ............ 90 kVA
+battery energy to finish a scan (20 min) .. 5.435 kWh
+battery energy for 0.5 h (Chapter 52's duration, OUR eta and DoD) .. 8.152 kWh
+ratio ............................ 1.500
+Chapter 52 class interruption times (s) .. 0.0 15.0 300.0 -1.0

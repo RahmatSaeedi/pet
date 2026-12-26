@@ -1,0 +1,80 @@
+# Chapter 19 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Benchmark values (tag b) read from the IAEA-TECDOC-643 Vol. 3 PDF
+# (https://www-pub.iaea.org/MTCD/Publications/PDF/te_643v3_prn.pdf, accessed
+# 2026-11-28; research/ch19-notes.md). Measured/published values (tag b, with the
+# words "measured" in the note) from Griess et al. 1961 and Huber et al. 2018.
+# Teaching values (tag c) carry ledger ids A-360 ... A-379.
+# The plate geometry, meat conductivity (LEU), hot-channel factors, flow and inlet
+# temperature are in data/homayoun-register.yml (group hrr); clad conductivity,
+# specific heats and densities in Chapter 13's overlay (hrr_safety13, water13).
+
+plate19:
+  title_fa: "داده‌های محک برای رسانش در صفحه سوخت (فصل ۱۹)"
+  meat_conductivity_heu:
+    {value: 1.58, unit: "W/(cm K)", tag: b, name_fa: "رسانندگی گرمایی مغز HEU (آلیاژ UAlx-Al با ۲۱ درصد وزنی U)", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 (p. 12) and App. G-1 Table 34 (p. 59)"}
+  meat_uranium_mass_fraction_heu:
+    {value: 0.21, unit: "-", tag: b, name_fa: "کسر جرمی اورانیم در مغز HEU محک", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 (p. 12)"}
+  paret_k_sensitivity_leu:
+    {value: {k_W_per_cmK: [0.75, 1.00, 1.25, 1.50], dP_pct: [0.63, 0.96, 1.17, 1.30], dT_fuel_pct: [-3.1, -4.7, -5.7, -6.3], dT_clad_pct: [0.14, 0.22, 0.26, 0.29], dT_outlet_pct: [0.44, 0.68, 0.82, 0.91]}, unit: "W/(cm K), % relative to the 0.50 W/(cm K) base", tag: b, name_fa: "تغییر نسبی توان بیشینه و دماهای بیشینه سوخت، غلاف و خروجی با رسانندگی مغز LEU در گذرای ۱٫۵ دلار در نیم ثانیه (PARET، ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 6.4, Table 31 (pp. 56-57)", note: "transient peak values, not steady state; base case 0.50 W/(cm K)"}
+  jaeri_axial_extrapolation_mm:
+    {value: 15, unit: mm, tag: b, name_fa: "طول برون‌یابی کسینوس بریده‌ای که در محاسبه JAERI ضریب قله محوری ۱٫۵ می‌دهد", source: "IAEA-TECDOC-643 Vol. 3 App. G-3 (JAERI) sec. 2.2.1 (p. 95)", note: "17 axial mesh points; 'gives the peak-to-average ratio to be 1.5'"}
+  anl_heu_leu_fuel_temp_note:
+    {value: 13, unit: K, tag: b, name_fa: "اختلاف دمای بیشینه خط مرکزی سوخت LEU و HEU در گذرای ۱٫۵ دلار، که ANL آن را بیشتر به رسانندگی کمتر مغز LEU نسبت می‌دهد", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 6.3.4 (p. 49)", note: "'about 13 C higher for the LEU core'"}
+
+materials19:
+  title_fa: "داده‌های منتشرشده مواد برای رسانش صفحه (فصل ۱۹)"
+  oxide_k_btu:
+    {value: [1.3, 0.2], unit: "Btu/(h ft F) (value, +-)", tag: b, name_fa: "رسانندگی گرمایی لایه محصول خوردگی (بوهمیت) روی آلیاژهای آلومینیم ۱۱۰۰ و ۶۰۶۱، اندازه‌گیری‌شده", source: "J.C. Griess, H.C. Savage, J.G. Rainwater, T.H. Mauney, J.L. English, ORNL-3230 (1961), abstract (OSTI 4826330, accessed 2026-11-28)", note: "measured in heat-flux corrosion loops for HFIR; 1 Btu/(h ft F) = 1.730735 W/(m K) gives 2.25 +- 0.35 W/(m K)"}
+  btu_conversion:
+    {value: 1.730735, unit: "W/(m K) per Btu/(h ft F)", tag: b, name_fa: "ضریب تبدیل یکای رسانندگی گرمایی", source: "NIST SP 811 (2008) Appendix B.9 (thermal conductivity, Btu_IT)"}
+  umo_dispersion_k:
+    {value: {fission_density_per_cm3: [0.0, 4.9e+21, 6.1e+21], k_W_per_mK: [59.0, 18.0, 9.0], T_C: 150}, unit: "f/cm3, W/(m K), C", tag: b, name_fa: "رسانندگی گرمایی سوخت پراکنشی U-Mo/Al تازه و پرتودیده، اندازه‌گیری‌شده (برای نشان دادن مرتبه افت با سوختگی؛ سوخت همایون UAlx-Al است)", source: "T.K. Huber et al., J. Nucl. Mater. 503 (2018), doi:10.1016/j.jnucmat.2018.01.056, abstract (OSTI 1455275, accessed 2026-11-28)", note: "a different dispersion fuel (U-Mo particles); no burnup-dependent measurement of UAlx-Al was found (U-184)"}
+  handbook_k:
+    {value: {copper_pure: 398.0, steel_AISI_304: 13.8, wood_across_grain: 0.15, air_300K: 0.026}, unit: "W/(m K), near 20 C", tag: b, name_fa: "رسانندگی گرمایی مس خالص، فولاد ۳۰۴، چوب در راستای عمود بر الیاف و هوا در حدود دمای اتاق", source: "J.H. Lienhard IV and J.H. Lienhard V, A Heat Transfer Textbook, v6.00, Appendix A (https://ahtt.mit.edu/, accessed 2026-12-11)", note: "for the comparison figure and the door example only; the source gives 0.11-0.15 for wood across the grain"}
+  interaction_layer_k:
+    {value: [2.1, 2.7], unit: "W/(m K)", tag: b, name_fa: "رسانندگی گرمایی لایه برهم‌کنش اورانیم–مولیبدن با آلومینیم پس از پرتودهی، اندازه‌گیری‌شده", source: "Shu et al., Scripta Materialia 271 (2025) 116972, doi:10.1016/j.scriptamat.2025.116972 (OSTI 3013837, accessed 2026-12-11)", note: "measured on micrometre-size samples; frontier box only"}
+  u3si2_particle_k_drop:
+    {value: [0.25, 0.35], unit: "fraction of the fresh value", tag: b, name_fa: "کاهش رسانندگی ذره‌های سیلیسید اورانیم پرتودیده با نوترون نسبت به ماده تازه", source: "Pavlov et al., J. Nucl. Mater. 557 (2021) 153280, doi:10.1016/j.jnucmat.2021.153280, abstract (accessed 2026-12-11)", note: "frontier box only; not the benchmark fuel"}
+
+ch19:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۱۹ (رسانش در صفحه سوخت)"
+  plate_model:
+    {value: {flow_channels: 551, heated_faces: 2, bond: "metallurgical (no contact resistance in the base case)", clad_over_meat_only: true}, unit: "", tag: c, name_fa: "مدل آموزشی صفحه: یک کانال برای هر صفحه، گرما از دو رو، پیوند فلزی مغز و غلاف بدون مقاومت تماس در حالت پایه", ledger: A-360, note: "same channel count as Chapter 13's A-240; Chapter 20 owns the real flow split"}
+  deposit_share_cases:
+    {value: [0.8495, 0.955, 0.9757], unit: "share of the deposited energy that becomes heat in the plate", tag: c, name_fa: "سه سهم نهشت انرژی شکافت در صفحه برای حساسیت (فقط پاره‌ها، فرض ANL، همه به‌جز انرژی جنبشی نوترون)", ledger: A-361, note: "0.8495 and 0.9757 are bounds computed from the ENDF/B-VIII.0 components with the capture gammas of Chapter 23 (199.08 MeV per fission, ch19.capture_gamma_MeV); without them the lower bound would be 0.8715; 0.955 = 1 - hrr_safety13.moderator_direct_heating"}
+  asym_case:
+    {value: {h_ratio: [1.0, 0.8, 0.6, 0.4], dTb_K: [0.0, 2.0, 5.0]}, unit: "-, K", tag: c, name_fa: "نسبت ضریب انتقال گرمای دو روی صفحه و اختلاف دمای آب دو کانال در درس سرمایش نامتقارن", ledger: A-362, note: "illustrative (a narrower channel on one side); Chapter 20 owns real channel tolerances"}
+  contact_h:
+    {value: [1.0e+5, 3.0e+5, 1.0e+6], unit: "W/(m2 K)", tag: c, name_fa: "رسانایی تماس فرضی میان مغز و غلاف برای نشان دادن اثر یک پیوند ناقص", ledger: A-363, note: "illustration only; the base case has a metallurgical bond (A-360)"}
+  k_temperature:
+    {value: {beta_meat_per_K: -5.0e-4, beta_clad_per_K: 0.0, T_ref_C: 50.0}, unit: "1/K, 1/K, C", tag: c, name_fa: "ضریب دمایی خطی فرضی رسانندگی مغز برای درس تبدیل کیرشهوف", ledger: A-364, note: "sign and size chosen to show the method; not a measured UAlx-Al value"}
+  flux_depression:
+    {value: [0.0, 0.02, 0.05, 0.10], unit: "relative rise of q''' from meat centre to meat surface", tag: c, name_fa: "افزایش نسبی چگالی گرما از وسط تا سطح مغز (فرورفتگی شار حرارتی در مغز)", ledger: A-365, note: "range around the transmission estimate 1 - exp(-Sigma_a t_m/2) = 0.039 of the Ch 6 meat"}
+  edge_geometry:
+    {value: {margin_mm: 1.75, groove_bc: "adiabatic", nx_meat: 6, nx_clad: 6, ny: 140}, unit: "mm, -, cells", tag: c, name_fa: "هندسه آموزشی لبه صفحه: پهنای غلاف بی‌سوخت کنار مغز و شبکه‌بندی دوبعدی", ledger: A-366, note: "margin = (66.5 - 63)/2 mm (channel inner width minus meat width); the groove of the side plate taken as insulated"}
+  fv_meshes:
+    {value: [2, 4, 8, 16, 32, 64], unit: "cells per meat half-thickness", tag: c, name_fa: "شبکه‌های حجم محدود برای وارسی همگرایی حل عددی صفحه", ledger: A-367}
+  transient_case:
+    {value: {step_rel: 0.1, t_end_s: 0.5, nt: 2000}, unit: "-, s, steps", tag: c, name_fa: "پله ده درصدی توان و زمان شبیه‌سازی رسانش گذرا", ledger: A-368}
+  axial_mesh:
+    {value: 241, unit: "points over 60 cm", tag: c, name_fa: "شمار نقطه‌های محوری در انتگرال‌گیری عددی دمای آب", ledger: A-369}
+  dispersion_phases:
+    {value: {k_matrix_W_per_mK: 237.0, k_particle_W_per_mK: [0.0, 10.0, 20.0]}, unit: "W/(m K)", tag: c, name_fa: "رسانندگی فرضی زمینه آلومینیمی و ذره‌های پراکنده برای وارون‌سازی فرمول ماکسول", ledger: A-370, note: "237 W/(m K) is a handbook value of pure Al at room temperature used as a teaching value [داده نیازمند تأیید] (U-185); particle values span insulating to weakly conducting"}
+  burnup_k_cases:
+    {value: [0.50, 0.40, 0.30, 0.20, 0.10], unit: "W/(cm K)", tag: c, name_fa: "رسانندگی فرضی مغز پرتودیده برای حساسیت (مثال ۱۹-۴)", ledger: A-371, note: "range chosen by the measured U-Mo/Al trend (materials19.umo_dispersion_k); not a UAlx-Al measurement"}
+  burned_power_ratio:
+    {value: [1.0, 0.9, 0.8], unit: "local power of the burned plate over the fresh-plate value", tag: c, name_fa: "نسبت توان صفحه سوخته به صفحه کم‌سوخته در همان جایگاه", ledger: A-372}
+  oxide_thickness_um:
+    {value: [0.0], unit: "micrometre", tag: c, name_fa: "صفحه بی‌اکسید (حالت مرجع)؛ ضخامت اکسید از فصل ۲۴ به‌صورت بازه خوانده می‌شود", ledger: A-373, note: "RETIRED as a thickness list 2026-11-29 (D-912): Ch 19 reads the hot-spot oxide band (Pawel lower, Griess upper) by name from companion/ch24/expected/l_griess.txt and we1_oxide.txt via c19.oxide_band(); only the clean-plate case 0 remains here"}
+  unc_inputs:
+    {value: {k_meat_rel: 0.20, k_clad_rel: 0.05, h_rel: 0.20, qpp_rel: 0.05, t_meat_rel: 0.05, k_ox_rel: 0.155, n_mc: 20000, seed: 1919}, unit: "relative 1-sigma", tag: c, name_fa: "عدم قطعیت‌های فرضی ورودی‌ها برای انتشار عدم قطعیت دمای نقطه داغ (مثال ۱۹-۷)", ledger: A-374, note: "k_ox_rel = 0.35/2.25 from Griess 1961; others illustrative; oxide thickness is NOT sampled (D-912): WE 19-7 is run at the upper end of Ch 24's one-cycle band and reports the lower end beside it"}
+  clad_source_share:
+    {value: [0.0, 0.02, 0.05, 0.10], unit: "share of the plate heat deposited in the clad", tag: c, name_fa: "سهم گرمای صفحه که در غلاف نهشته می‌شود (بتا و گاما) برای درس چشمه غلاف", ledger: A-375, note: "teaching range; the betas of Chapter 19 (range comparable to the meat half-thickness) and gammas make a few per cent plausible; not computed (U-183)"}
+  measurement_case:
+    {value: {u_dT_K: 0.10, u_flow_rel: 0.02, u_Tdiff_K: 0.5, u_qpp_rel: 0.05, tip_depth_mm: 0.3}, unit: "K, -, K, -, mm", tag: c, name_fa: "عدم قطعیت‌های فرضی خواندن دما و دبی و عمق نوک دماسنج در درس سنجش وارون", ledger: A-376, note: "teaching values to show the inverse use of the plate relations; no instrumented element of the HRR is implied"}
+  rod_comparison:
+    {value: {linear_power_W_per_cm: 200.0, k_oxide_fuel_W_per_mK: 3.0}, unit: "W/cm, W/(m K)", tag: c, name_fa: "توان بر واحد طول و رسانندگی فرضی یک میله سوخت اکسیدی برای مقایسه با صفحه", ledger: A-377, note: "teaching values of the box that compares a rod with the plate"}
+  core_estimates:
+    {value: {water_rise_factor: 1.9, film_factor_local_high: 2.3, power_map_u_K: 3.0, plate_share_photons: 0.92, upstream_half_3d: 0.62, u3si2_volume_share: 0.39, u3si2_pore_share: 0.106, flux_route: {flux_source: 1.076, cell_to_meat: 1.071, sigma_f_in_meat: 1.068, burnup_position: 1.024, plutonium: 0.908, conventions: 1.009}}, unit: "-, -, K, -, -, -, -, -", tag: c, name_fa: "برآوردهای مونت‌کارلوی همین کتاب برای قلب محک: ضریب گرم شدن آب کانال داغ، سهم نهشت انرژی در صفحه، سهم نیمه پایینی با میله‌های نیمه‌وارد و شش ضریب راه شار نوترون", ledger: A-378, note: "own estimates, research/ch19-montecarlo (one power map, approximate burned fuel); u3si2_volume_share is the particle share Chapter 24 assumes"}
+  capture_gamma_MeV:
+    {value: {in_core: 2.877, outside: 1.938, al28: 0.184}, unit: "MeV per fission", tag: c, name_fa: "انرژی گاماهای گیراندازی نوترون در قلب، بیرون قلب و گامای آلومینیم ۲۸، به ازای هر شکافت", ledger: A-379, note: "calculated in Chapter 23 (sec-ch23-b-capture) for this core; with the 194.08 MeV of the fission itself the sum is 199.08 MeV"}

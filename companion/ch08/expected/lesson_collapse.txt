@@ -1,0 +1,13 @@
+three-group toy library, infinite medium, chi = (1, 0, 0)
+g    phi_g  Sa_g phi_g  nuSf_g phi_g
+-  -------  ----------  ------------
+1  16.1290     0.03226       0.04839
+2  18.6104     0.22333       0.18610
+3   4.9628     0.74442       1.24069
+k-inf, three groups .............. 1.47519
+
+collapsed fast group (groups 1 + 2) with two weightings
+weights       Sa_F    S_F->T    nuSf_F  1/3<Str>  <1/3Str>    k-inf
+--------  --------  --------  --------  --------  --------  -------
+true phi  0.007357  0.021429  0.006750    0.7619    0.9167  1.47519
+equal     0.007000  0.020000  0.006500    0.7843    0.9444  1.47531

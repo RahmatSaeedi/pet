@@ -1,0 +1,23 @@
+% Chapter 25: slot-days used by three weekly plans against the capacity of the
+% trap (21) and of the core (42). Numbers typed from
+% companion/ch25/expected/l_g_sched.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1.5mm, y=1mm, font=\small]
+  \foreach \t/\k/\i/\lab in {40/0/0/{همه هفت روز در تله شار (۵ هدف)},
+                            20/0/1/{کمترین شمار هدف (۵ هدف)},
+                            8/42/2/{کمترین روز-جایگاه تله شار (۱۱ هدف)}} {
+    \filldraw[fill=c1!40, draw=c1] (0,-\i*11) rectangle (\t,-\i*11+4.5);
+    \node[anchor=east, font=\footnotesize] at (\t-0.4,-\i*11+2.25) {$\t$};
+    \ifnum\k>0 \filldraw[fill=c3!40, draw=c3] (0,-\i*11-5) rectangle (\k,-\i*11-0.5);
+       \node[anchor=east, font=\footnotesize] at (\k-0.4,-\i*11-2.75) {$\k$}; \fi
+    \node[anchor=east] at (-1.5,-\i*11+0.5) {\lab};}
+  \draw[c5, line width=0.9pt, dash pattern=on 4pt off 2pt] (21,6) -- (21,-29);
+  \node[note, anchor=south, text=c5] at (21,6) {ظرفیت تله شار: ۲۱};
+  \draw[c3, line width=0.9pt, dash pattern=on 4pt off 2pt] (42,6) -- (42,-29);
+  \node[note, anchor=south, text=c3!70!black] at (42,6) {ظرفیت قلب: ۴۲};
+  \draw[cRule] (0,7) -- (0,-29);
+  \filldraw[fill=c1!40, draw=c1] (5,-34) rectangle (8,-31); \node[note, anchor=west] at (8.5,-32.5) {روز-جایگاه در تله شار};
+  \filldraw[fill=c3!40, draw=c3] (30,-34) rectangle (33,-31); \node[note, anchor=west] at (33.5,-32.5) {روز-جایگاه در قلب};
+\end{tikzpicture}}
+\end{document}

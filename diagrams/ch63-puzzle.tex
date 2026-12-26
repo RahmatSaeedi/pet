@@ -1,0 +1,17 @@
+% Chapter 63: puzzle: the wall, the duct and four approved documents.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \fill[cFill] (5.4,-2.1) rectangle (9.2,2.1); \draw[cInkB, line width=0.8pt] (5.4,-2.1) -- (5.4,2.1) (9.2,-2.1) -- (9.2,2.1);
+  \draw[dimline] (5.4,2.4) -- node[above, font=\footnotesize, text=cInk] {دیوار: $216$ سانتی‌متر} (9.2,2.4);
+  \draw[draw=c2, line width=1pt, fill=c2!18, fill opacity=0.75] (3.6,-1.5) rectangle (5.75,1.1);
+  \node[text=cInk, align=center] at (4.45,-0.2) {کانال هوا};
+  \draw[c5, line width=1pt] (5.4,-1.5) rectangle (5.75,1.1);
+  \draw[flow, draw=c5] (6.6,-0.2) -- (5.85,-0.2); \node[text=cInk, anchor=west, align=center] at (6.6,-0.2) {$3$ سانتی‌متر\\درون بتن};
+  \node[note] at (4.45,1.6) {اتاق هواساز}; \node[note] at (10.3,1.6) {اتاق\\سیکلوترون};
+  \node[note] at (6.4,-2.5) {اندازه‌ها به مقیاس نیست};
+  \foreach \y/\t in {1.8/{محاسبه حفاظ، ویرایش $3$},0.6/{نقشه دیوار، ویرایش $3$},-0.6/{نقشه کانال هوا، ویرایش $3$},-1.8/{سفارش در، ویرایش $2$}}{
+    \node[blkA, minimum width=42mm, minimum height=8mm, font=\footnotesize] at (0,\y) {\t}; \draw[c3, line width=1.3pt] (-2.65,\y) -- (-2.52,\y-0.14) -- (-2.3,\y+0.17);}
+  \node[note] at (0,2.65) {هر چهار سند تأییدشده};
+\end{tikzpicture}}
+\end{document}

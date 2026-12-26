@@ -1,0 +1,274 @@
+{
+ "capacity.slots_per_scanner_day_real": {
+  "value": 9.066666666666666,
+  "unit": "1/d",
+  "note": "8 h x 0.85 / (20 + 25) min; all three read from the register (pet.* of Chapters 1 and 2, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: pet.* register rows of Chapters 1 and 2 (c)",
+  "retrieved": "2026-12-04"
+ },
+ "capacity.slack_min_per_scanner_day": {
+  "value": 75.0,
+  "unit": "min",
+  "note": "480 min of the day less 9 whole slots of 45 min (inputs pet.* of Chapters 1 and 2, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: pet.* register rows of Chapters 1 and 2 (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.little_mean_occupied": {
+  "value": 3.9111111111111114,
+  "unit": "rooms",
+  "note": "Little's law: 2 scanners / 45 min x hold 88 min = prep 15 + injection 5 + uptake 60 (pet_protocol, c) + cleaning 8 (A-1180, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: pet_protocol register row (c); A-1180 room times (c); pet.scanners (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.erlang_b.6_rooms_poisson": {
+  "value": 0.11077304606671351,
+  "unit": "-",
+  "note": "Erlang B at offered load 3.9111 Erlang, 6 rooms; a POISSON comparator, not the scheduled clinic (A-1180, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1180 room times (c); pet_protocol register row (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.des.patients_waiting_per_day.R5": {
+  "value": 0.266875,
+  "unit": "1/d",
+  "note": "simulated days (one pass, fastday.py), 40000 days, seed 60, 5 rooms, se 0.0040; lateness sd 8.0 min, overhead cv 0.25, no-show 0.05 (A-1181, c; no-show read from pet.cancellation_rate, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1180 room times (c); A-1181 variability (c); A-1182 simulation basis (c); pet.cancellation_rate (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.des.patients_waiting_per_day.R6": {
+  "value": 0.001,
+  "unit": "1/d",
+  "note": "simulated days (one pass, fastday.py), 40000 days, seed 60, 6 rooms, se 0.0002; lateness sd 8.0 min, overhead cv 0.25, no-show 0.05 (A-1181, c; no-show read from pet.cancellation_rate, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1180 room times (c); A-1181 variability (c); A-1182 simulation basis (c); pet.cancellation_rate (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.des.share_outside_uptake_window": {
+  "value": 0.15481954881311497,
+  "unit": "-",
+  "note": "share of patients whose injection-to-scan time exceeds 75 min (tracer_menu window, read, a), 6 rooms, 4000 days, se 0.0025; the delay is queueing at the scanner, not at the rooms (A-1180, A-1181, A-1182, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: tracer_menu uptake window (a); A-1180 room times (c); A-1181 variability (c); A-1182 simulation basis (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.des.last_scan_delay_min": {
+  "value": 12.672234516848768,
+  "unit": "min",
+  "note": "mean delay of the last scan beyond its own planned end, 6 rooms, 4000 days, seed 60, se 0.154 min; interval = slot = 45 min, so the plan has no slack between patients (A-1180, A-1181, A-1182, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1180 room times (c); A-1181 variability (c); A-1182 simulation basis (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.des.mean_daily_peak_in_use": {
+  "value": 5.131,
+  "unit": "rooms",
+  "note": "6 rooms, 4000 days, seed 60, se 0.0063 (A-1180, A-1181, A-1182, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1180 room times (c); A-1181 variability (c); A-1182 simulation basis (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.first_free.busiest_over_average": {
+  "value": 1.4570889795202384,
+  "unit": "-",
+  "note": "first-free rule, 6 rooms, 4000 simulated days, seed 60: busiest 4.153 patients/day over the average 2.850; one run, no se is published for a ratio of a maximum over rooms (A-1180, A-1181, A-1182, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1180 room times (c); A-1181 variability (c); A-1182 simulation basis (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.first_free.busiest_visits_per_year": {
+  "value": 1038.3125,
+  "unit": "1/a",
+  "note": "busiest room 4.153 patients/day x 250 d (days_per_year of ch34.uptake_room, c); simulation as above (A-1182, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1180 room times (c); A-1181 variability (c); A-1182 simulation basis (c); ch34.uptake_room days_per_year (A-662, c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.first_free.extra_concrete_cm": {
+  "value": 1.6014492334888082,
+  "unit": "cm",
+  "note": "first-order: Chapter 34's narrow-beam TVL 11.336 cm (m) x log10 of the load ratio 1.384 = 1038 over the 750 visits per year of that wall (every slot filled); not a redesign of Chapter 34's wall",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: Chapter 34 key barrier.curve.concrete_TVL_narrow (m); A-1182 simulation basis (c)",
+  "retrieved": "2026-12-04"
+ },
+ "rooms.first_free.extra_lead_mm": {
+  "value": 1.830996038230189,
+  "unit": "mm",
+  "note": "first-order: ln(load ratio 1.384) / Chapter 34's total mu of lead 1.7765 /cm (m); buildup ignored; base 750 visits per year",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: Chapter 34 key atten.mu_Pb_511keV_total (m); A-1182 simulation basis (c)",
+  "retrieved": "2026-12-04"
+ },
+ "area.net_m2.two_scanners_six_rooms": {
+  "value": 265.0,
+  "unit": "m2",
+  "note": "sum of the room areas of A-1184 (c) with 6 uptake rooms and 2 scanner trios",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1184 room areas (c); A-1185 area factors (c)",
+  "retrieved": "2026-12-04"
+ },
+ "area.gross_m2.two_scanners_six_rooms": {
+  "value": 371.0,
+  "unit": "m2",
+  "note": "net 265.0 m2 x circulation 1.4 (A-1185, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1184 room areas (c); A-1185 area factors (c)",
+  "retrieved": "2026-12-04"
+ },
+ "area.added_gross_m2.third_scanner_three_rooms": {
+  "value": 110.59999999999997,
+  "unit": "m2",
+  "note": "3 scanners and 9 rooms against 2 and 6; areas A-1184 and factor A-1185 (c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1184 room areas (c); A-1185 area factors (c)",
+  "retrieved": "2026-12-04"
+ },
+ "staff.seats_on_shift": {
+  "value": 3.5142156862745093,
+  "unit": "persons",
+  "note": "23.897 h of work per day over 8.0 h x 0.85 productive (A-1186, c); 17.100 patients per day (pet.*, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1186 staffing (c); pet.* register rows of Chapters 1 and 2 (c)",
+  "retrieved": "2026-12-04"
+ },
+ "staff.fte_needed": {
+  "value": 4.312901069518716,
+  "unit": "FTE",
+  "note": "seats x 250 operating days / 220 working days per person x (1 + 0.08) (A-1186, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1186 staffing (c); pet.* register rows of Chapters 1 and 2 (c)",
+  "retrieved": "2026-12-04"
+ },
+ "staff.collective_dose_bare_person_mSv": {
+  "value": 38.47459132162358,
+  "unit": "person mSv/a",
+  "note": "4275 patients per year x Chapter 35's bare air kerma per patient 8.7378 uGy (m) x 1.030 Sv/Gy (effective dose, from the front; ratio of two keys of Chapter 35); independent of how many people share the work",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: Chapter 35 key dose.workflow.technologist_per_patient.unshielded (m); Chapter 35 key dose.workflow.technologist_annual.unshielded (m); pet.* register rows of Chapters 1 and 2 (c); ch34.uptake_room days_per_year (A-662, c)",
+  "retrieved": "2026-12-04"
+ },
+ "hotlab.peak_building_GBq.deliveries_1": {
+  "value": 27.088872007582,
+  "unit": "GBq",
+  "note": "vials plus injected patients, 1 deliveries of the day, lead 30.0 min before each block (A-1192, c); F-18 half-life from the book's data (a)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1192 hot-lab basis (c); F-18 half-life, data/nuclear-data.yml (a)",
+  "retrieved": "2026-12-04"
+ },
+ "hotlab.peak_building_GBq.deliveries_2": {
+  "value": 7.248720294487064,
+  "unit": "GBq",
+  "note": "vials plus injected patients, 2 deliveries of the day, lead 30.0 min before each block (A-1192, c); F-18 half-life from the book's data (a)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1192 hot-lab basis (c); F-18 half-life, data/nuclear-data.yml (a)",
+  "retrieved": "2026-12-04"
+ },
+ "hotlab.peak_building_GBq.deliveries_3": {
+  "value": 4.44032667978138,
+  "unit": "GBq",
+  "note": "vials plus injected patients, 3 deliveries of the day, lead 30.0 min before each block (A-1192, c); F-18 half-life from the book's data (a)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1192 hot-lab basis (c); F-18 half-life, data/nuclear-data.yml (a)",
+  "retrieved": "2026-12-04"
+ },
+ "hotlab.peak_building_GBq.deliveries_6": {
+  "value": 2.6065435338558163,
+  "unit": "GBq",
+  "note": "vials plus injected patients, 6 deliveries of the day, lead 30.0 min before each block (A-1192, c); F-18 half-life from the book's data (a)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1192 hot-lab basis (c); F-18 half-life, data/nuclear-data.yml (a)",
+  "retrieved": "2026-12-04"
+ },
+ "hotlab.largest_vial_GBq.deliveries_2": {
+  "value": 5.899211835640572,
+  "unit": "GBq",
+  "note": "two deliveries, overfill 1.15, syringe 250 MBq at injection (A-1192, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1192 hot-lab basis (c)",
+  "retrieved": "2026-12-04"
+ },
+ "services.scan_room.airflow_for_heat_m3_s": {
+  "value": 1.0136815920398012,
+  "unit": "m3/s",
+  "note": "9.780 kW over rho 1.2 x cp 1005.0 x 8.0 K (A-1189, c); the scanner heat 9.0 kW is our own assumption, not one of Chapter 52's three scanner powers",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1189 services (c); A-1184 room areas (c)",
+  "retrieved": "2026-12-04"
+ },
+ "services.scan_room.equivalent_ach": {
+  "value": 30.41044776119404,
+  "unit": "1/h",
+  "note": "airflow above over the volume 120 m3 (A-1184, A-1185, c); airflow (m) from A-1189 (c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1189 services (c); A-1184 room areas (c); A-1185 area factors (c)",
+  "retrieved": "2026-12-04"
+ },
+ "services.ups.energy_to_finish_scan_kWh": {
+  "value": 5.434782608695651,
+  "unit": "kWh",
+  "note": "Chapter 52's scanner average load 12.0 kW (A-1039, c) for 20.0 min / (eta 0.92 x depth 0.8) (A-1189, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: Chapter 52 elec.we_inputs.we5 scan_avg_kW (A-1039, c); A-1189 services (c)",
+  "retrieved": "2026-12-04"
+ },
+ "vendor.archive_TB_per_year": {
+  "value": 5.9849999999999985,
+  "unit": "TB/a",
+  "note": "4275 studies of 1.40 GB (A-1190, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1190 data volume (c); pet.* register rows of Chapters 1 and 2 (c); ch34.uptake_room days_per_year (A-662, c)",
+  "retrieved": "2026-12-04"
+ },
+ "avail.scanner.renewal.run_to_failure": {
+  "value": 0.9681697612732095,
+  "unit": "-",
+  "note": "8.00 failures/a, repair 1.50 d, 0 planned windows of 1.0 d (A-1187, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1187 reliability (c)",
+  "retrieved": "2026-12-04"
+ },
+ "avail.scanner.renewal.time_based_pm": {
+  "value": 0.9743885530475294,
+  "unit": "-",
+  "note": "5.00 failures/a, repair 1.50 d, 2 planned windows of 1.0 d (A-1187, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1187 reliability (c)",
+  "retrieved": "2026-12-04"
+ },
+ "avail.scanner.renewal.contract": {
+  "value": 0.982342745317305,
+  "unit": "-",
+  "note": "5.00 failures/a, repair 0.90 d, 2 planned windows of 1.0 d (A-1187, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1187 reliability (c)",
+  "retrieved": "2026-12-04"
+ },
+ "avail.suite.lost_patients_per_year.time_based_pm": {
+  "value": 81.97751030282267,
+  "unit": "1/a",
+  "note": "binomial states of 2 equal independent scanners, overtime 2.0 h absorbs 2.667 patients/day (A-1187, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1187 reliability (c); pet.* register rows of Chapters 1 and 2 (c); ch34.uptake_room days_per_year (A-662, c)",
+  "retrieved": "2026-12-04"
+ },
+ "maint.backlog_days_to_clear.one_day_window": {
+  "value": 1.1875000000000002,
+  "unit": "d",
+  "note": "one scanner down for 1 day: 9 slots less 2.667 absorbed, cleared at 5.333 patients/day (A-1187, c)",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1187 reliability (c); pet.* register rows of Chapters 1 and 2 (c)",
+  "retrieved": "2026-12-04"
+ },
+ "access.scan_room.floor_pressure_kPa": {
+  "value": 11.441091666666667,
+  "unit": "kPa",
+  "note": "2.8 t on 2.4 m2 (A-1188, c); a number to compare, not a bearing limit",
+  "tag": "m",
+  "source": "Chapter 60 teaching model; inputs: A-1188 access (c)",
+  "retrieved": "2026-12-04"
+ }
+}

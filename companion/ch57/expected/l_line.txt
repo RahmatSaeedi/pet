@@ -1,0 +1,19 @@
+Decay along the line: fraction of the activity left at each station (A-1122)
+total, nearby stations ........... 41.0 min
+total, distant stations .......... 72.0 min
+station   t near min  t far min
+--------  ----------  ---------
+receive          0.0        0.0
+process          9.5       20.0
+dispense        23.5       44.0
+qc              31.0       62.0
+
+nuclide   T1/2 h  left near  left far  extra loss %
+-------  -------  ---------  --------  ------------
+F-18       1.829    0.77190   0.63467        17.778
+Cu-64     12.701    0.96339   0.93661         2.780
+Lu-177   159.528    0.99704   0.99480         0.224
+I-131    192.605    0.99754   0.99569         0.186
+
+ratio of the far to the near transit .. 1.756
+F-18: minutes for 1 % loss ....... 1.592 min

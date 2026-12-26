@@ -1,0 +1,12 @@
+% Chapter 64: lesson d-second: large flaws left against the share of the scatter that belongs to the flaw.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=70mm, ymode=log, xmin=0, xmax=1, ymin=0.008, ymax=2, xtick={0,0.25,0.5,0.75,1}, ytick={0.01,0.1,1}, yticklabels={$0.01$,$0.1$,$1$}, xlabel={سهم خود عیب از واریانس لگاریتم سیگنال}, ylabel={عیب بزرگ مانده از $10000$ عیب}, legend pos=south east]
+    \addplot[s1] table[col sep=comma, x=rho, y=same] {data/ch64-second.csv};
+    \addplot[s2] table[col sep=comma, x=rho, y=other] {data/ch64-second.csv};
+    \addplot[s4] coordinates {(0,0.962) (1,0.962)};
+    \legend{همان روش دو بار,دو روش مختلف,یک بار}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

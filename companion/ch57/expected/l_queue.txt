@@ -1,0 +1,19 @@
+Waiting for a cell: Erlang C on the pooled batch stream (A-1138)
+batches per week ................. 8
+mean time in a cell .............. 5.062 h
+arrival rate ..................... 0.2000 per h
+offered load a = lambda E[S] ..... 1.0125 cells
+offered load / availability ...... 1.0324 cells
+cells    rho   P(wait)      Wq h  Wq / E[S]
+-----  -----  --------  --------  ---------
+1      1.032  unstable  unstable   unstable
+2      0.516    0.3515     1.839      0.363
+3      0.344    0.0983     0.253      0.050
+4      0.258    0.0227     0.039      0.008
+
+c = 2, service cv^2 0.00: Wq about 0.919 h (Allen-Cunneen, an approximation)
+c = 2, service cv^2 0.25: Wq about 1.149 h (Allen-Cunneen, an approximation)
+c = 2, service cv^2 1.00: Wq about 1.839 h (Allen-Cunneen, an approximation)
+c = 2, service cv^2 2.00: Wq about 2.758 h (Allen-Cunneen, an approximation)
+check c = 1, rho < 1: P(wait) = rho (M/M/1 identity) .. 0.6000
+check c = 1, a = 0.6: Wq = rho E[S]/(1-rho) .. 1.5000

@@ -1,0 +1,15 @@
+Porous pressed oxide: Maxwell-Eucken kappa_eff / kappa_dense
+(columns 3: dense kappa 2.0 W/(m K), helium at T_s 59.6 C, 0.1673 W/(m K))
+porosity  empty pores  He in pores   1 - P
+--------  -----------  -----------  ------
+0.00           1.0000       1.0000  1.0000
+0.10           0.8571       0.8736  0.9000
+0.20           0.7273       0.7575  0.8000
+0.30           0.6087       0.6503  0.7000
+0.40           0.5000       0.5512  0.6000
+0.50           0.4000       0.4592  0.5000
+Dense 2.0 W/(m K), porosity 0.30, helium in the pores:
+Maxwell-Eucken (closed pores) .... 1.301 W/(m K)
+Landauer (pores that join) ....... 1.228 W/(m K)
+argon in the pores: Maxwell-Eucken .. 1.227 W/(m K)
+argon in the pores: Landauer ..... 1.116 W/(m K)

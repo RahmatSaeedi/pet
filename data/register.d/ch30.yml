@@ -1,0 +1,47 @@
+# Chapter 30 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group ch30 (tag c): teaching values of Chapter 30 (a teaching
+# dose-calibrator chamber, a teaching HPGe efficiency curve, synthetic calibration
+# and decay records, assumed backgrounds and counting times, input uncertainties of
+# the assay budgets), ledger ids A-580 ... A-599. Nothing here is a setting, an
+# acceptance limit or a procedure of any instrument, product or pharmacopoeia.
+
+ch30:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۳۰ (محفظه یونش، طیف‌سنج HPGe، رکوردهای ساختگی و بودجه‌های عدم قطعیت)"
+  chamber:
+    {value: {pressure_atm: 10.0, temperature_K: 293.15, wall_Al_mm: 2.0}, unit: "atm, K, mm", tag: c, name_fa: "محفظه چاهکی آموزشی: فشار گاز آرگون، دما و ضخامت دیواره آلومینیمی", ledger: A-580, note: "illustrative; real calibrators use their own gas, pressure and wall (open item U-291)"}
+  well:
+    {value: {r_in_cm: 2.0, r_out_cm: 6.0, length_cm: 25.0}, unit: "cm", tag: c, name_fa: "هندسه آموزشی ناحیه حساس چاهک: شعاع داخلی و بیرونی گاز و طول", ledger: A-581}
+  container:
+    {value: {wall_mm: 1.0, vial_radius_cm: 1.1, volumes_mL: [0.5, 1.0, 2.0, 5.0, 10.0], syringe_radius_cm: 0.45}, unit: "mm, cm, mL", tag: c, name_fa: "ظرف آموزشی: دیواره پلاستیکی هم‌ارز آب، شعاع ویال و حجم‌های آزمون، شعاع سرنگ", ledger: A-582}
+  saturation:
+    {value: {a_s_GBq: 1000.0}, unit: GBq, tag: c, name_fa: "فعالیت مقیاس بازترکیب در مدل آموزشی بازده جمع‌آوری 1/(1+A/Z_rec)", ledger: A-583, note: "shape only: about 1 % loss at 10 GBq"}
+  hpge:
+    {value: {eps_a: 0.030, eps_b: 0.90, eps_ec_keV: 35.0, noise_fwhm_keV: 1.0, pt_floor: 0.25, pt_amp: 0.65, pt_scale_keV: 200.0, close_factor: 8.0, pulse_dead_us: 8.0}, unit: "-, keV, us", tag: c, name_fa: "طیف‌سنج HPGe آموزشی: منحنی بازده قله، نویز الکترونیکی، نسبت قله به کل، ضریب نزدیک‌شدن چشمه، زمان مرده هر تپ", ledger: A-584, note: "eps(E)=a (E/100 keV)^-b exp(-(Ec/E)^2) at the teaching distance"}
+  nai:
+    {value: {fwhm_662_pct: 7.0}, unit: "%", tag: c, name_fa: "پهنای کامل در نیم‌بیشینه آموزشی NaI(Tl) در 662 keV", ledger: A-585, note: "typical textbook figure, not read from a source in this session; U-290"}
+  background:
+    {value: {b0_cps_per_keV: 0.012, scale_keV: 300.0, b1_cps_per_keV: 4.0e-4}, unit: "cps/keV, keV", tag: c, name_fa: "پیوستار زمینه آموزشی طیف‌سنج: b(E)=b0 exp(-E/E0)+b1", ledger: A-586}
+  calibration_set:
+    {value: {live_time_s: 3600.0, cert_rel_unc: 0.010, age_d: {Co-57: 90.0, Ba-133: 400.0, Cs-137: 400.0, Co-60: 400.0, Am-241: 400.0, Na-22: 200.0}, a_ref_Bq: {Co-57: 3.0e+4, Ba-133: 4.0e+4, Cs-137: 4.0e+4, Co-60: 3.0e+4, Am-241: 6.0e+4, Na-22: 3.0e+4}, seed: 3001}, unit: "s, -, d, Bq", tag: c, name_fa: "مجموعه آموزشی کالیبراسیون بازده: زمان زنده، عدم قطعیت گواهی (مشترک)، سن و فعالیت مرجع هر چشمه، دانه تصادفی", ledger: A-587, note: "synthetic record generated from the teaching efficiency curve"}
+  halflife_record:
+    {value: {nuclide: "Ga-68", interval_s: 600.0, n_intervals: 18, rate0_cps: 20.0, impurity_fraction: 0.002, seed: 3002}, unit: "s, cps, -", tag: c, name_fa: "رکورد ساختگی بررسی نیمه‌عمر: شمارش‌های متوالی نمونه Ga-68 با و بدون ناخالصی بلندعمر", ledger: A-588}
+  assay_inputs:
+    {value: {readings: 5, repeat_rel: 0.003, ref_source_rel: 0.010, setting_rel: 0.012, geometry_rel: 0.006, linearity_rel: 0.004, bkg_rel: 0.001, timing_s: 15.0, decay_corr_rel: 0.0005}, unit: "-, s", tag: c, name_fa: "ورودی‌های بودجه اندازه‌گیری با دزکالیبراتور: تکرار، چشمه مرجع، تنظیم، هندسه، خطی بودن، زمینه، زمان", ledger: A-589}
+  hpge_assay_inputs:
+    {value: {live_time_s: 1800.0, geometry_rel: 0.010, summing_rel: 0.005, dead_rel: 0.002, timing_s: 20.0, source_a_Bq: 5.0e+5}, unit: "s, -, Bq", tag: c, name_fa: "ورودی‌های بودجه اندازه‌گیری با HPGe: زمان زنده، هندسه، جمع‌شدن، زمان مرده، زمان‌بندی، فعالیت چشمه", ledger: A-590}
+  limits_inputs:
+    {value: {k_alpha: 1.645, k_beta: 1.645, count_s: {Mo-99: 1800.0, Ge-68: 3600.0, Lu-177m: 3600.0}, window_fwhm_factor: 2.5}, unit: "-, s", tag: c, name_fa: "ورودی‌های حد تصمیم و آشکارسازی: چندک‌ها، زمان شمارش هر ناخالصی و پهنای پنجره بر حسب FWHM", ledger: A-591}
+  shelf_times:
+    {value: {tc99m_h: [0.0, 6.0, 12.0, 24.0], ga68_h: [0.0, 1.0, 2.0, 4.0], lu177_d: [0.0, 7.0, 14.0, 21.0]}, unit: "h, d", tag: c, name_fa: "زمان‌های آموزشی پس از شویش یا پایان بمباران برای رشد کسر ناخالصی", ledger: A-592}
+  mo99_eluate:
+    {value: {x_e: 1.0e-4, k_regrowth: 0.0, note: "A(Mo-99)/A(Tc-99m) in the eluate at elution time"}, unit: "-", tag: c, name_fa: "نسبت فعالیت Mo-99 به Tc-99m در شویه در لحظه شویش (آموزشی)", ledger: A-593, note: "illustration of ratio growth; not a label value and not a limit"}
+  reporting:
+    {value: {k_cov: 2.0, df_min_for_normal: 30}, unit: "-", tag: c, name_fa: "ضریب پوشش گزارش و حد درجه آزادی مؤثر برای ضریب 2", ledger: A-594}
+  limits_products:
+    {value: {tc99m_aliquot_MBq: 1000.0, ga68_at_elution_MBq: 1110.0, lu177_aliquot_MBq: 1.0, pb_mm: 6.0, sideband_ratio: 0.5, ge68_wait_h: 8.0}, unit: "MBq, mm, -, h", tag: c, name_fa: "فعالیت محصول در نمونه شمارش‌شده برای حد آشکارسازی ناخالصی (Tc-99m پشت سرب، Ga-68 در لحظه شویش، Lu-177 در یک بخش آزمون)، ضخامت سرب، نسبت کناره‌ها n/2m و صبر برای Ge-68", ledger: A-595, note: "Ga-68 value is the lower label eluate activity at start of life (Chapter 4 register gen_ge68.smpc_eluted_start_end_GBq[0]); the rest are teaching values"}
+  we_inputs:
+    {value: {lu_rho_t: 8.1e-4, lu_count_a_Bq: 2.0e+5, lu_count_s: 1800.0, mo_count_s: 7200.0, mo_sideband_sum: 76.0, mo_gross: 61.0, ga_t_min: [0.0, 30.0, 60.0, 90.0, 120.0], ga_counts: [10060.0, 7310.0, 5440.0, 3960.0, 2990.0], dc_reading_MBq: 262.0, dc_delay_min: 20.0, hp_a_MBq: 292.0, hp_u_rel: 0.0125, target_level: 1.0e-3}, unit: "-, Bq, s, min, MBq", tag: c, name_fa: "ورودی‌های مثال‌های حل‌شده: سری ساخت لوتسیم با نسبت ایزومر، شمارش Mo-99 با پنجره‌های کناری، شمارش‌های کوتاه Ga-68، خوانش دزکالیبراتور، نتیجه HPGe و سطح هدف ناخالصی", ledger: A-596, note: "teaching values for the worked examples; the target level is an illustrative level, not a limit; hp_u_rel is the budget of a 511 keV line without the emission probability (efficiency 0.47, geometry 1.0, summing 0.5, dead time 0.2, clock 0.21 %)"}
+  puzzle:
+    {value: {a_true_Bq: 2.0e+9, dilution: 4000.0, u_dilution: 0.002, u_cgeo: 0.010, v_vial_mL: 5.0, holder_set_cm: 8.0, holder_vial_cm: 4.2, days_after_eob: 7.0, ratio_t0: 2.0e-4, seed: 3030}, unit: "Bq, -, -, -, mL, cm, cm, d, -, -", tag: c, name_fa: "جهان ساختگی معمای فصل: فعالیت درست ویال لوتسیم ۱۷۷، ضریب رقیق‌سازی قطره، عدم قطعیت آن و عدم قطعیت ضریب هندسه، حجم ویال، ارتفاع ته مایع روی نگه‌دارنده بلند (تنظیم) و کوتاه (ویال)، زمان پس از پایان تابش، نسبت ایزومر و دانه تصادفی", ledger: A-597, note: "teaching values of the chapter puzzle; the setting was made with the same kind of vial on the tall holder (liquid from 8.0 cm), the vial was read on the short one (4.2 cm); ratio_t0 is the teaching value also used by the impurity hand-over, whose computing owner is Chapter 25 (lu_direct ... ratio_177m_177 = 1.997e-4)"}
+  three_counts:
+    {value: {nuclide: Ga-68, mid_min: [0.0, 30.0, 60.0], n0_counts: 10000.0, seed: 3033}, unit: "min, counts, -", tag: c, name_fa: "سه شمارش ساختگی ده‌دقیقه‌ای گالیم ۶۸ برای برازش نیمه‌عمر با دست", ledger: A-598, note: "synthetic record drawn once from Poisson with the stated seed"}

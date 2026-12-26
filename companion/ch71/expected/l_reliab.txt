@@ -1,0 +1,70 @@
+Patients without FDG per year (Chapter 1 need / 250 working days)
+FDG patients per working day ..... 17.24
+
+quantity               this chapter  Chapter 5 program
+---------------------  ------------  -----------------
+A: two suppliers, CCF       30.2742            30.2742
+B: cyclotron + backup        6.4643             6.4643
+
+B with the supplier at its register availability, the cyclotron chain varied
+cyclotron-side availability          avail.  days lost/a  patients/a
+----------------------------------  -------  -----------  ----------
+register (A-083)                    0.97000        0.375        6.46
+inherent, 40 d / 1.2 d (Ch 66 key)  0.97087        0.364        6.28
+Ch 66 FDG line, one crew            0.95268        0.592       10.20
+Ch 66 FDG line, own crews           0.96126        0.484        8.35
+MTTR 3.0 d (Ch 5 high)              0.93023        0.872       15.03
+MTTR 0.5 d (Ch 5 low)               0.98765        0.154        2.66
+
+the supplier availability varied (A uses it twice, with CCF)
+supplier availability   avail.  A lost  B lost  B (1 crew)
+----------------------  ------  ------  ------  ----------
+register                0.9500   30.27    6.46       10.20
+records, posterior 5 %  0.9402   38.25    7.73       12.20
+
+B, worst corner (MTTR 3 d, supplier p5) .. 17.98 pat/a
+A, supplier at posterior 5 % ..... 38.25 pat/a
+A (register) over B (worst corner) .. 1.68
+target: days without FDG per year, at most .. 1
+B case                              days lost/a  meets target
+----------------------------------  -----------  ------------
+register (A-083)                          0.375           yes
+inherent, 40 d / 1.2 d (Ch 66 key)        0.364           yes
+Ch 66 FDG line, one crew                  0.592           yes
+Ch 66 FDG line, own crews                 0.484           yes
+MTTR 3.0 d (Ch 5 high)                    0.872           yes
+MTTR 0.5 d (Ch 5 low)                     0.154           yes
+B, Ch 66 one crew, supplier p5, days/a .. 0.707
+B, MTTR 3 d, register supplier, days/a .. 0.872
+
+Lu-177 weekly supply: the reactor availability on three bases
+supplier weekly availability ..... 0.970
+two suppliers with CCF, weekly ... 0.99627
+weekly reactor availability at the tie .. 0.8757
+
+reactor basis                    a_r  + supplier  lost/a  a_r>=tie
+----------------------------  ------  ----------  ------  --------
+Chapter 5 weekly (A-083)      0.8000     0.99400    1.78        no
+Ch 66 R unit, unplanned only  0.9600     0.99880    0.36       yes
+... x planned-outage share    0.8169     0.99451    1.63        no
+Ch 66 line R,S,T, 1 crew      0.9301     0.99790    0.62       yes
+... x planned-outage share    0.7915     0.99375    1.86        no
+two suppliers (CCF): doses lost a year .. 1.11
+one supplier: doses lost a year .. 8.91
+planned outage per year .......... 54.243 d
+planned-outage share of the weeks .. 0.14902
+therapy doses per year ........... 297
+
+The supply effect beside the scanner shortfall (Chapter 1's fleet)
+need, all tracers, scans a year .. 5014.5
+opening fleet capacity, scans a year .. 4500
+shortfall no isotope option removes .. 514.5
+A minus B patients lost a year ... 23.81
+that difference over the shortfall .. 0.0463
+A patients lost over need ........ 0.0060
+
+hospital   km  F-18 factor  within cap 5
+--------  ---  -----------  ------------
+A          30         2.75           yes
+B         100         3.77           yes
+C         200         5.86            no

@@ -1,0 +1,36 @@
+A = r^2 - s^2 (per stature^2) .... -0.4864
+
+stature H    shoulder  reach(max)  shoulder-to-point dist at x=0.60
+1.452 m    1.205    0.653 m   z=1.20 m: 0.600  ok=True
+1.564 m    1.298    0.704 m   z=1.20 m: 0.608  ok=True
+1.697 m    1.409    0.764 m   z=1.20 m: 0.635  ok=True
+1.820 m    1.511    0.819 m   z=1.20 m: 0.676  ok=True
+
+panel point at horizontal distance x = 0.6 m; reachable statures:
+z m    H_low   H_high   accommodated (mixed)
+1.00   1.366   2.047   0.9991
+1.10   1.333   2.421   0.9998
+1.20   1.346   2.749   0.9997
+1.30   1.378   3.059   0.9984
+1.40   1.421   3.357   0.9912
+1.50   1.471   3.649   0.9568
+1.60   1.526   3.935   0.8512
+1.70   1.584   4.218   0.6582
+1.80   1.646   4.497   0.4340
+1.90   1.709   4.775   0.2256
+2.00   1.775   5.051   0.0756
+
+best panel height (grid) ......... 1.10 m
+accommodation there .............. 0.9998
+women accommodated there ......... 0.9997
+men accommodated there ........... 1.0000
+
+accommodation at the best height for other panel depths x:
+  x=0.30 m: best z = 0.925 m, accommodated 1.0000
+  x=0.45 m: best z = 0.975 m, accommodated 1.0000
+  x=0.60 m: best z = 1.105 m, accommodated 0.9998
+  x=0.70 m: best z = 1.290 m, accommodated 0.7599
+
+x=0.60 z=1.20 roots .............. 1.3460 2.7494
+reach_ok just inside both ........ True
+reach_ok just outside both ....... False

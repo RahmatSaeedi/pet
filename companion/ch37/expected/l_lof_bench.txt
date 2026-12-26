@@ -1,0 +1,20 @@
+Benchmark loss of flow (12 MW start, trip at 85 % flow) vs ANL
+(ANL times include 1 s of steady operation before the flow decay,
+ so the table prints the ANL trip time minus 1.0 s)
+tau   trip s  ANL-1  hot fuel C   ANL  avg out C  hot out C   ANL
+----  ------  -----  ----------  ----  ---------  ---------  ----
+1 s    0.163   0.16       100.9  90.3       49.6       57.4  60.3
+25 s   4.063   4.08       101.5  86.8       49.9       58.0  58.8
+(model: first peak up to 15 % flow; hot fuel = Ch 13 hot-spot
+ estimate on the two-node temperatures; ANL = PARET hot channel.
+ avg out = core-average outlet 2 Tc - Tin, NOT comparable with
+ ANL; hot out = Tin + 1.68 (avg out - Tin), the coolant hot-channel
+ factor 1.4 x 1.2 of the same estimate, the like-for-like column)
+
+Flow and power when the rods start (0.2 s after the trip)
+tau   core flow at trip  at rod start  ANL definition, at rod start
+----  -----------------  ------------  ----------------------------
+1 s               0.936         0.799                         0.696
+25 s              0.841         0.834                         0.843
+(the trip level of 85 % is a level of the PUMP flow; ANL lets the
+ core flow itself follow the exponential)

@@ -1,0 +1,26 @@
+Ch 20 mean channel velocity ...... 3.064 m/s
+551 inner channels x inner flow .. 248.58 kg/s
+flow per channel (inner channel) .. 0.4511 kg/s
+cp of the water (Ch 13) .......... 4179.0 J/(kg K)
+plate power (all power) .......... 18149 W
+rise in the mean channel ......... 9.626 K
+three bases for 'the mean rise' (10 MW, cp of water at 38 C; U-902)
+cp at 38 C (NIST isobar, Ch 13 register) .. 4179.2 J/(kg K)
+basis                              flow kg/s  rise K
+---------------------------------  ---------  ------
+551 inner channels (this chapter)     248.58   9.626
+flow through the elements (Ch 20)     269.97   8.863
+loop flow (Ch 13 = Ch 22 nominal)     275.83   8.675
+inner flow vs element flow, base elements .. -7.92 %
+this rise vs element rise, base element rise .. +8.60 %
+Ch 20 coolant-rise factor of its hot channel .. 1.0782
+element rise x that factor ....... 9.557 K
+mean channel, s from the midplane along the flow (inlet at -30)
+s cm   T_b C  share of rise
+----  ------  -------------
+-30   38.000         0.0000
+-15   39.856         0.1928
+0     42.813         0.5000
+15    45.770         0.8072
+30    47.626         1.0000
+half of the rise at the midplane .. 0.5000

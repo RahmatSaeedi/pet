@@ -1,0 +1,49 @@
+DS-X task 1: the batch filled to exactly the need
+vials at the door ................ 7.617, 6.223, 5.186 GBq
+sum at the door; at end of bombardment .. 19.027; 46.318 GBq
+door over end of bombardment ..... 0.41078
+more than Chapter 58's 45.5 ...... 1.80 %
+current; saturation; beam time ... 50.0 uA; 404.9 GBq; 19.24 min
+activity at minute 0 ............. 46.32 GBq
+activity at minute 5 ............. 44.88 GBq
+activity at minute 20 ............ 40.82 GBq
+activity at minute 35 ............ 26.93 GBq
+activity at minute 49 ............ 24.65 GBq
+activity at minute 75 ............ 20.92 GBq
+activity at minute 90 ............ 19.03 GBq
+largest need of one patient, hospitals A, B, C .. 1.685, 1.582, 1.685 GBq
+one more minute: cell, packages, driver .. 0.246, 0.955, 0.120 uGy
+shares of hospital A on leaving .. 0.45, 0.54, 0.65, 0.79, 0.95, 1.15, 1.39,
+    1.68 GBq
+shares of hospital B on leaving .. 0.61, 0.74, 0.90, 1.08, 1.31, 1.58 GBq
+shares of hospital C on leaving .. 0.95, 1.15, 1.39, 1.68 GBq
+
+Task 2: one delay at six places: activity left, appointments lost,
+    patient-hours waited
+10 min, before ................... 1.0000   0   3.00 h
+10 min, beam ..................... 0.9703   1   2.83 h
+10 min, cell ..................... 0.9388   1   2.83 h
+10 min, tests .................... 0.9388   3   2.50 h
+10 min, road ..................... 0.9388   1   0.83 h
+10 min, ward ..................... 0.9388   1   0.33 h
+    van A, van B, van C .......... [1, 1, 1]
+    missing at the door .......... 1.164 GBq
+    missing in each vial ......... 0.466, 0.381, 0.317 GBq
+30 min, before ................... 1.0000   0   9.00 h
+30 min, beam ..................... 0.9163   1   8.50 h
+30 min, cell ..................... 0.8274   2   8.00 h
+30 min, tests .................... 0.8274   3   7.50 h
+30 min, road ..................... 0.8274   1   2.50 h
+30 min, ward ..................... 0.8274   1   1.00 h
+    van A, van B, van C .......... [1, 1, 1]
+    missing at the door .......... 3.284 GBq
+    missing in each vial ......... 1.315, 1.074, 0.895 GBq
+60 min, before ................... 1.0000   0   18.00 h
+60 min, beam ..................... 0.8471   2   16.00 h
+60 min, cell ..................... 0.6846   4   14.00 h
+60 min, tests .................... 0.6846   5   13.00 h
+60 min, road ..................... 0.6846   2   4.00 h
+60 min, ward ..................... 0.6846   1   2.00 h
+    van A, van B, van C .......... [2, 2, 1]
+    missing at the door .......... 6.000 GBq
+    missing in each vial ......... 2.402, 1.963, 1.636 GBq

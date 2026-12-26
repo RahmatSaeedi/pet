@@ -1,0 +1,39 @@
+% Chapter 4: probability tree of the 920.637 keV level of Tc-99. Each branch is
+% one gamma transition with its share of the level's outflow (I(1+alpha) of
+% the transition / sum over the level); the verdict says whether the path
+% passes through the 142.7 keV level (Tc-99m). Read from right to left.
+% Values: data/nuclear.d/ch04.yml (ENSDF via LiveChart), shares from
+% companion/ch04 (lesson on transition flows).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{lv/.style={blk, minimum width=30mm, minimum height=8mm, text width=28mm},
+           vd/.style={minimum width=32mm, minimum height=8mm, text width=30mm},
+           el/.style={font=\footnotesize, text=cInk, inner sep=1.5pt},
+           hd/.style={font=\footnotesize\bfseries, text=cInkB, align=center}}
+  % ---- root
+  \node[blkD, minimum width=26mm, minimum height=10mm] (root) at (11.6,0) {تراز $920.6\ \mathrm{keV}$};
+  % ---- branches: y / gamma / share / width / level / verdict style / verdict
+  \foreach \y/\g/\p/\w/\lev/\vs/\vt [count=\i] in {
+      2.8/739.5/0.7377/2.0pt/{تراز $181.1$}/blkWarn/{نمی‌رسد},
+      1.4/777.9/0.2601/1.3pt/{تراز $142.7$ ($^{99m}\mathrm{Tc}$)}/blkC/{می‌رسد},
+      0/411.5/0.00091/0.6pt/{تراز $509.1$}/blkC/{می‌رسد ($366.4\ \mathrm{keV}$)},
+      -1.4/249.0/0.00024/0.6pt/{تراز $671.5$}/blkC/{می‌رسد},
+      -2.8/158.8/0.00106/0.6pt/{تراز $762.0$}/blkWarn/{نمی‌رسد}}{
+    \node[lv] (l\i) at (5.0,\y) {\lev};
+    \node[\vs, vd] (v\i) at (0.4,\y) {\vt};
+    \draw[draw=cInk, line width=\w, line join=round, -{Stealth[length=2.6mm]}]
+      (root.west) -- (9.2,\y) -- (l\i.east)
+      node[pos=0.5, above, el] {$\g\ \mathrm{keV}$}
+      node[pos=0.5, below, el] {$\p$};
+    \draw[flow] (l\i.west) -- (v\i.east);
+  }
+  % ---- column headers
+  \node[hd] at (7.95,3.85) {گذار گاما\\ و سهم جریان};
+  \node[hd] at (5.0,3.85) {تراز بعدی};
+  \node[hd] at (0.4,3.85) {به تراز $^{99m}\mathrm{Tc}$\\ می‌رسد؟};
+  % ---- note
+  \node[note, anchor=north, font=\small] at (5.8,-3.6)
+    {احتمال رسیدن: $0.2601+0.00091+0.00024=0.2613$};
+\end{tikzpicture}}
+\end{document}

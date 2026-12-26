@@ -1,0 +1,20 @@
+% Chapter 9: power iteration on a bare one-group slab (40 cm, 40 cells).
+% Relative error of k (identical for both first guesses) and the flux-shape
+% error for a flat (symmetric) and a left-half (lopsided) first guess. The
+% flat guess decays by k_3/k_1 = 0.35 per step, the lopsided one by
+% k_2/k_1 = 0.59; k never sees the antisymmetric mode.
+% Data: diagrams/data/ch09-power-iter.csv (companion/ch09/lessons.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, log basis y=10, xmin=0, xmax=15, ymin=1e-8, ymax=5,
+      xlabel={شماره تکرار (نسل)}, ylabel={خطای نسبی},
+      xtick={0,3,6,9,12,15}, ytick={1e-8,1e-6,1e-4,1e-2,1},
+      legend style={at={(0.03,0.03)}, anchor=south west, legend columns=1}, legend cell align=right]
+    \addplot[s1, mark=*, mark size=1.2pt] table[x=it, y=ek, col sep=comma] {data/ch09-power-iter.csv};
+    \addplot[s2] table[x=it, y=sflat, col sep=comma] {data/ch09-power-iter.csv};
+    \addplot[s3] table[x=it, y=sleft, col sep=comma] {data/ch09-power-iter.csv};
+    \legend{{خطای $k$ (هر دو حدس)}, {شکل شار، حدس یکنواخت}, {شکل شار، حدس نیمه چپ}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

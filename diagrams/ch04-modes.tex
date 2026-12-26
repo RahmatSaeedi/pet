@@ -1,0 +1,24 @@
+% Chapter 4: a Mo-99/Tc-99m column as a point in the plane of its atom numbers.
+% Three starts fall quickly onto the slow direction N2 = 0.0879 N1 and then slide
+% along it to the origin. Dots every 6 h. Pale arrows: direction of motion (equal length).
+% Data: diagrams/data/ch04-modes-{a,b,c,arrows}.csv (companion/ch04/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=70mm, xmin=0, xmax=1.08, ymin=0, ymax=0.215,
+      xlabel={تعداد اتم‌های مادر، $N_1$}, ylabel={تعداد اتم‌های دختر، $N_2$}, clip=false,
+      xtick={0,0.25,0.5,0.75,1}, ytick={0,0.05,0.1,0.15,0.2}, yticklabel style={/pgf/number format/fixed}]
+    \addplot[draw=cInkB!45, line width=3.2pt, domain=0:1.03, samples=2] {0.087867*x};
+    \addplot[draw=cInkB!55, line width=0.5pt, -{Stealth[length=1.5mm]}, quiver={u=\thisrow{u}, v=\thisrow{v}}]
+      table[x=x, y=y, col sep=comma] {data/ch04-modes-arrows.csv};
+    \addplot[s5, solid, mark=*, mark size=1.3pt, mark repeat=6] table[x=n1, y=n2, col sep=comma] {data/ch04-modes-c.csv};
+    \addplot[s3, solid, mark=*, mark size=1.3pt, mark repeat=6] table[x=n1, y=n2, col sep=comma] {data/ch04-modes-b.csv};
+    \addplot[s2, solid, mark=*, mark size=1.3pt, mark repeat=6] table[x=n1, y=n2, col sep=comma] {data/ch04-modes-a.csv};
+    \node[note, anchor=west, text=cInk] at (axis cs:1.015,0.20) {آغاز ۳};
+    \node[note, anchor=west, text=cInk] at (axis cs:1.015,0.05) {آغاز ۲};
+    \node[note, anchor=south west, text=cInk] at (axis cs:1.015,0.002) {آغاز ۱};
+    \node[note, anchor=south, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:0.28,0.050) {بردار ویژه کند: $N_2=0.0879\,N_1$};
+    \draw[flow, draw=cInkB] (axis cs:0.62,0.145) -- (axis cs:0.40,0.145) node[midway, above, note, fill=white, inner sep=1pt, yshift=1.5pt] {گذر زمان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,8 @@
+U-238 gas, neutron at 6.6743 eV: spread of the relative energy
+
+T K    v_n m/s  sd V_x m/s  sd MC meV  sqrt(2EkT/A)  Delta meV
+-----  -------  ----------  ---------  ------------  ---------
+293.6  35733.4       101.3     37.786        37.829     53.498
+600.0  35733.4       144.8     54.017        54.078     76.477
+sd V_x = sqrt(kT/M), spread of the atom velocity along the path;
+sqrt(2EkT/A) in meV; Delta = sqrt(2) x that spread

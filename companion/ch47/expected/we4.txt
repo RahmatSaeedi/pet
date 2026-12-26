@@ -1,0 +1,22 @@
+rainfall depth over the fire duration .. 52.178 mm
+fire water ....................... 360.000 m3
+rain runoff from the apron (C = 0.90) .. 42.264 m3
+spill ............................ 4.000 m3
+sum .............................. 406.264 m3
+design volume (freeboard 0.20) ... 487.517 m3
+inner plan area at 2.5 m depth ... 195.01 m2
+square side ...................... 13.964 m
+outer plan area .................. 215.05 m2
+base depth ....................... 3.800 m
+concrete weight .................. 5331.3 kN
+weight with the cover soil ....... 7192.7 kN
+uplift at the 100-year flood table (depth 1.07 m) .. 5760.4 kN
+flotation factor W/U ............. 1.2486
+flood level se (Chapter 42 note) .. 0.392 m
+flood level generator truth (same note) .. 7.058 m
+same tank, flood table at that truth: W/U .. 1.0189
+concentration if 2000 MBq of F-18 is washed in .. 4.9229e+06 Bq/m3
+F-18 hold time to the reference .. 16.362 h
+Ga-68 hold time .................. 10.093 h
+time to pump out at 10 m3/h ...... 48.752 h
+volume without the rain term ..... 364.000 m3

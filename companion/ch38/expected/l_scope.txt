@@ -1,0 +1,24 @@
+one change at a time (teaching model, per year)
+case                 f(LH)      f(UT)  LH ratio  UT ratio
+---------------  ---------  ---------  --------  --------
+base             4.060e-07  9.367e-05     1.000     1.000
+beta 0.02        1.488e-07  2.222e-05     0.366     0.237
+beta 0.20        7.277e-07  1.831e-04     1.792     1.954
+all IE x 3       1.218e-06  2.810e-04     3.000     3.000
+HEP x 5          2.030e-06  9.367e-05     5.000     1.000
+flap valve x 10  1.062e-06  9.367e-05     2.617     1.000
+
+total f(LH)+f(UT), N = 200000 samples
+mean ............................. 9.410e-05
+standard error of the mean ....... 3.3e-07
+point estimate (means in) ........ 9.408e-05
+5 % / 50 % / 95 % ................ 1.07e-05 / 5.18e-05 / 3.07e-04
+share of samples above the mean .. 0.283
+95 % over 5 % .................... 28.8
+beta q_rod x total frequency, share of the total .. 0.765
+
+order of the two end states: f(UT) / f(LH)
+  base ........................... 231
+  second circuit without power ... 18
+  loss of flow takes the pumps ... 11
+  both ........................... 7

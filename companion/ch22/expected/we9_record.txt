@@ -1,0 +1,26 @@
+Decision record: decay-heat and LOF teaching basis of Chapter 22
+Evidence for the three decay-heat options (one Ch 14 cycle, HRR)
+option                                        check   value
+-----------------  --------------------------------  ------
+Way-Wigner 0.0622              WW/summation at 10 s   0.838
+                                WW/summation at 1 h   0.814
+                                WW/summation at 1 d   1.047
+34 groups                 max |fit/sum - 1| (pulse)  0.0120
+                   1e13 s history, 30 d, groups/sum  1.0164
+ENDF summation           mean sum/Dickens (2-1e4 s)   1.008
+                          max |sum - Dickens|/sigma    1.24
+                      yield rel. sd at 1 h (linear)  0.0191
+
+Evidence for the history choice (P/P0 after the last cycle)
+cooling  1 cycle  50 cycles  ratio
+-------  -------  ---------  -----
+1 s      0.05581    0.05684  1.018
+1 d      0.00321    0.00423  1.318
+30 d     0.00052    0.00131  2.494
+actinides / fission products at 1 d .. 0.060
+
+Evidence for the LOF teaching model (slow benchmark case)
+hot-fuel estimate - ANL PARET .... 14.7 K
+flow passes zero (dynamic model, 12 MW) .. 85.90 s
+flow passes zero (quasi-static, 10 MW, scram 0, W = c) .. 94.52 s
+flow passes zero (quasi-static, 12 MW, rods in, W = c^1.143) .. 88.18 s

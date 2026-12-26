@@ -1,0 +1,1262 @@
+# =====================================================================
+#  OUTLINE — the book's structure (optional; see tools/gen_stubs.py).
+#
+#  Edit here, then run:   python tools/gen_stubs.py
+#  It creates a stub .qmd for every entry that has no file yet and rewrites
+#  the chapter list between the marker comments in _quarto-full.yml. A stub
+#  starts with `# title {#sec-chNN}`, so any chapter can be cross-referenced
+#  (@sec-ch12) before it is written.
+#  If you would rather list chapters in _quarto.yml by hand, delete this
+#  folder and the two marker comments, and never run gen_stubs.py.
+#
+#  Chapter fields:
+#    n          chapter number (unique)          -> chapters/NN-slug.qmd
+#    slug       kebab-case ASCII file slug
+#    title_fa   Persian title (reader-facing; used in new stubs)
+#    title_en   English title          (optional, planning only)
+#    style      v5 = rewritten to outline/readability-standard.md (2026-12)
+#    prereqs    chapter numbers        (optional)
+#    objectives planning bullets       (optional, copied into the stub as a comment)
+#    status     planned | drafting | written | verified   (optional; lint and
+#               tools/check_coverage.py read it: `verified` =
+#               0 overflows, lint clean, coverage complete)
+#
+#  There are no page budgets any more (author, 2026-12-11: "Let's remove the
+#  minimum page numbers to avoid encouraged padding"). A chapter is as long as
+#  its ideas. The first draft's targets are in CLAUDE.md, D-017.
+#
+#  Small book: a flat `chapters:` list, as below.
+#  Large book: group chapters into parts instead:
+#
+#    parts:
+#      - title_fa: "بخش ۱ — مبانی"
+#        chapters:
+#          - {n: 1, slug: vectors, title_fa: "بردارها"}
+#          - {n: 2, slug: fourier, title_fa: "تبدیلِ فوریه", prereqs: [1]}
+#
+#    appendices:
+#      - {id: A, slug: answer-key, title_fa: "کلیدِ پاسخ‌ها"}   -> appendices/A-answer-key.qmd
+#
+#  Very large book (print/e-book in several volumes; the website stays whole):
+#
+#    volumes:
+#      - {n: 1, chapters: "1-5", parts: [I], pages: 512, status: fixed}
+#      - {n: 2, chapters: "6-11 and appendices A-X", parts: [II], status: provisional}
+#
+#  tools/build_volume.py N renders volume N; theme/volume-xref.lua prints a
+#  reference into another volume as «فصلِ N، جلدِ M». Volumes group whole parts.
+# =====================================================================
+
+
+volumes:
+# One print volume per Part; Part II in three (author, 2026-11-19, U-001 closed).
+- n: 1
+  chapters: 1-5
+  parts:
+  - I
+  status: decided
+- n: 2
+  chapters: 6-9
+  parts:
+  - II
+  status: decided
+- n: 3
+  chapters: 10-13
+  parts:
+  - II
+  status: decided
+- n: 4
+  chapters: 14-18
+  parts:
+  - II
+  status: decided
+- n: 5
+  chapters: 19-24
+  parts:
+  - III
+  status: decided
+- n: 6
+  chapters: 25-31
+  parts:
+  - IV
+  status: decided
+- n: 7
+  chapters: 32-35
+  parts:
+  - V
+  status: decided
+- n: 8
+  chapters: 36-40
+  parts:
+  - VI
+  status: decided
+- n: 9
+  chapters: 41-44
+  parts:
+  - VII
+  status: decided
+- n: 10
+  chapters: 45-47
+  parts:
+  - VIII
+  status: decided
+- n: 11
+  chapters: 48-56
+  parts:
+  - IX
+  status: decided
+- n: 12
+  chapters: 57-61
+  parts:
+  - X
+  status: decided
+- n: 13
+  chapters: 62-69
+  parts:
+  - XI
+  status: decided
+- n: 14
+  chapters: 70-73 and appendices A-M
+  parts:
+  - XII
+  status: decided
+parts:
+- title_fa: بخش اول — مأموریت پزشکی و مبانی هسته‌ای تولید
+  title_en: Medical mission and the nuclear basis of production
+  roman: I
+  chapters:
+  - n: 1
+    slug: clinical-need-to-requirements
+    style: v5
+    title_fa: از نیاز بالینی PET تا الزامات تولید رادیونوکلئید
+    title_en: From clinical PET need to radionuclide production requirements
+    status: verified
+    objectives:
+    - the PET/CT clinical pathway
+    - the tracer menu (FDG, PSMA ligands, DOTATATE, amyloid and tau agents, FES, ⁸²Rb cardiac, ⁶⁴Cu agents)
+    - administered vs calibrated activity
+    - the EOB → EOS → QC → dispatch → injection chain
+    - decay-corrected vs non-decay-corrected yield
+    - demand forecasting
+    - turning clinical objectives into verifiable production requirements
+    - stakeholder and design-authority roles
+  - n: 2
+    slug: pet-imaging-physics
+    style: v5
+    title_fa: فیزیک تصویربرداری PET و پیامدهای آن برای تأمین ردیاب
+    title_en: PET imaging physics and its implications for tracer supply
+    status: verified
+    objectives:
+    - annihilation and coincidence detection
+    - true, scattered and random coincidences
+    - sensitivity
+    - noise-equivalent count rate (NECR)
+    - time-of-flight (TOF)
+    - spatial resolution components (detector, positron range, non-collinearity)
+    - long-axial-FOV scanners
+    - SUV quantitation
+    - NEMA NU 2 performance metrics
+    - patient effective dose from published dose coefficients (ICRP 128)
+  - n: 3
+    slug: nuclear-physics-of-production
+    style: v5
+    title_fa: فیزیک هسته‌ای تولید رادیونوکلئیدهای پزشکی
+    title_en: Nuclear physics of medical radionuclide production
+    status: verified
+    objectives:
+    - nuclear stability
+    - decay modes (β⁺, EC, β⁻, IT, branching)
+    - Q-values and thresholds
+    - the Coulomb barrier
+    - compound-nucleus and direct reactions
+    - excitation functions
+    - reaction channels (n,γ), (n,p), (n,α), (n,f), (p,n), (p,α), (p,2n), (d,n)
+    - nuclear-data sources and their uncertainties
+  - n: 4
+    slug: decay-chains-and-generators
+    style: v5
+    title_fa: واپاشی، زنجیره‌های واپاشی و ژنراتورهای رادیونوکلئیدی
+    title_en: Decay chains and radionuclide generators
+    status: verified
+    objectives:
+    - Bateman equations
+    - branching
+    - transient and secular equilibrium
+    - generator ingrowth and elution efficiency
+    - breakthrough as a quality concept
+    - useful generator life
+  - n: 5
+    slug: production-route-selection
+    style: v5
+    title_fa: 'انتخاب مسیر تولید: رآکتور، سیکلوترون، ژنراتور یا تأمین خارجی'
+    title_en: 'Choosing the production route: reactor, cyclotron, generator, or purchased supply'
+    status: verified
+    objectives:
+    - specific activity
+    - carrier-added vs no-carrier-added product
+    - mass limits in receptor targeting (concept)
+    - logistics radius set by half-life
+    - multi-source reliability
+    - MCDA
+    - lifecycle burden
+- title_fa: بخش دوم — فیزیک رآکتور پژوهشی
+  title_en: Research-reactor physics
+  roman: II
+  chapters:
+  - n: 6
+    slug: neutron-interactions-and-spectra
+    style: v5
+    title_fa: برهم‌کنش نوترون با ماده و طیف نوترونی رآکتور
+    title_en: Neutron interactions and reactor neutron spectra
+    status: verified
+    objectives:
+    - microscopic and macroscopic cross sections
+    - mean free path
+    - 1/v behaviour and resonances (Breit–Wigner)
+    - Doppler broadening (concept)
+    - elastic kinematics, ξ, lethargy
+    - Maxwellian, 1/E and fission spectra
+    - Westcott and Høgdahl conventions
+    - cadmium ratio
+  - n: 7
+    slug: transport-and-diffusion
+    style: v5
+    title_fa: نظریه ترابرد و پخش نوترون
+    title_en: Neutron transport and diffusion theory
+    status: verified
+    objectives:
+    - the Boltzmann equation
+    - P₁ approximation and Fick's law, with validity limits
+    - diffusion length
+    - boundary and interface conditions
+    - extrapolation distance
+    - one-group criticality
+    - geometric and material buckling
+    - finite-difference discretization
+    - power iteration
+  - n: 8
+    slug: slowing-down-and-multigroup
+    style: v5
+    title_fa: نظریه کندشدن نوترون و روش‌های چندگروهی
+    title_en: Neutron slowing down and multigroup methods
+    status: verified
+    objectives:
+    - slowing-down density
+    - Fermi age
+    - migration area
+    - resonance escape (narrow-resonance and wide-resonance approximations)
+    - multigroup equations
+    - group collapsing and flux weighting
+  - n: 9
+    slug: multiplication-lattice-homogenization
+    style: v5
+    title_fa: تکثیر نوترون، فیزیک شبکه و همگن‌سازی
+    title_en: Neutron multiplication, lattice physics and homogenization
+    status: verified
+    objectives:
+    - the four- and six-factor formulas
+    - heterogeneity, disadvantage factor and the Wigner–Seitz cell
+    - resonance self-shielding (equivalence theory concept)
+    - cell homogenization
+    - 'LEU conversion physics: higher uranium density, U₃Si₂-Al and U-Mo (RERTR)'
+  - n: 10
+    slug: two-group-reflectors-flux-traps
+    style: v5
+    title_fa: نظریه دوگروهی، بازتابنده و تله شار
+    title_en: Two-group theory, reflectors and flux traps
+    status: verified
+    objectives:
+    - two-group diffusion
+    - reflected slab and cylinder
+    - reflector savings
+    - thermal flux peaking in reflectors and water holes
+    - the flux-trap principle
+  - n: 11
+    slug: perturbation-adjoint-worth
+    style: v5
+    title_fa: نظریه اختلال، شار الحاقی و ارزش واکنش‌پذیری
+    title_en: Perturbation theory, adjoint flux and reactivity worth
+    status: verified
+    objectives:
+    - adjoint flux and neutron importance
+    - first-order perturbation theory
+    - sample reactivity worth and danger coefficient
+    - rod worth by perturbation
+    - limits of first-order theory
+  - n: 12
+    slug: point-kinetics
+    style: v5
+    title_fa: سینتیک نقطه‌ای رآکتور
+    title_en: Point reactor kinetics
+    status: verified
+    objectives:
+    - prompt and delayed neutrons
+    - β and β_eff
+    - point-kinetics equations
+    - the inhour equation
+    - reactor period
+    - prompt jump
+    - ramp insertions
+    - negative reactivity and the longest-lived precursor
+  - n: 13
+    slug: dynamics-feedback-stability
+    style: v5
+    title_fa: دینامیک رآکتور، پسخوراند واکنش‌پذیری و پایداری
+    title_en: Reactor dynamics, reactivity feedback and stability
+    status: verified
+    objectives:
+    - temperature coefficients (fuel, moderator, void)
+    - power coefficient
+    - lumped-parameter thermal–neutronic models
+    - zero-power transfer function
+    - stability with feedback
+    - spatial xenon oscillation (concept; why small cores are stable)
+    - Nordheim–Fuchs self-limiting excursions
+    - SPERT and BORAX history
+  - n: 14
+    slug: burnup-poisons-core-management
+    style: v5
+    title_fa: سوختن سوخت، سموم نوترونی و مدیریت قلب
+    title_en: Fuel burnup, fission-product poisons and core management
+    status: verified
+    objectives:
+    - depletion equations
+    - ¹³⁵Xe and ¹⁴⁹Sm
+    - post-shutdown xenon peak
+    - burnup units
+    - linear reactivity model
+    - cycle length
+    - fuel requirements
+    - interaction between isotope schedules and operating cycles
+  - n: 15
+    slug: reactivity-control-core-design
+    style: v5
+    title_fa: کنترل واکنش‌پذیری و اصول طراحی قلب رآکتور پژوهشی
+    title_en: Reactivity control and research-reactor core design principles
+    status: verified
+    objectives:
+    - rod worth (integral and differential)
+    - the reactivity budget
+    - shutdown margin as a concept
+    - peaking factors
+    - loading-pattern objectives
+    - compact high-flux vs larger cores
+    - competing goals of isotope flux and safety margins
+  - n: 16
+    slug: computational-methods-nuclear-data
+    style: v5
+    title_fa: 'روش‌های محاسباتی: قطعی، گره‌ای و مونت‌کارلو؛ داده‌های هسته‌ای'
+    title_en: 'Computational methods: deterministic, nodal and Monte Carlo; nuclear data'
+    status: verified
+    objectives:
+    - evaluated libraries (ENDF/B-VIII, JEFF-3.3, JENDL-5) and processing
+    - lattice → core calculation chain
+    - nodal methods
+    - Monte Carlo principles, tallies, statistics and variance reduction
+    - depletion coupling
+    - software quality assurance
+  - n: 17
+    slug: sensitivity-and-uncertainty
+    style: v5
+    title_fa: تحلیل حساسیت و عدم قطعیت
+    title_en: Sensitivity and uncertainty analysis
+    status: verified
+    objectives:
+    - sensitivity coefficients
+    - covariance data
+    - the sandwich rule
+    - random sampling
+    - order statistics and Wilks' formula
+    - BEPU
+    - tolerance limits
+  - n: 18
+    slug: neutron-detection-flux-measurement
+    style: v5
+    title_fa: آشکارسازی نوترون و اندازه‌گیری شار
+    title_en: Neutron detection and flux measurement
+    status: verified
+    objectives:
+    - gas detectors (BF₃, ³He)
+    - fission chambers
+    - compensated ion chambers
+    - self-powered neutron detectors (SPNDs)
+    - activation foils
+    - Cd-ratio method
+    - counting statistics
+    - dead time
+    - flux mapping as a concept
+- title_fa: بخش سوم — ترموهیدرولیک و مواد
+  title_en: Thermal hydraulics and materials
+  roman: III
+  chapters:
+  - n: 19
+    slug: plate-fuel-heat-conduction
+    style: v5
+    title_fa: تولید گرما و رسانش در سوخت صفحه‌ای
+    title_en: Heat generation and conduction in plate fuel
+    status: verified
+    objectives:
+    - volumetric heat generation
+    - slab conduction with generation and cladding
+    - chopped-cosine axial power
+    - axial temperatures
+    - burnup effects on conductivity
+  - n: 20
+    slug: plate-assembly-hydraulics
+    style: v5
+    title_fa: هیدرولیک مجموعه‌های سوخت صفحه‌ای
+    title_en: Hydraulics of plate-type fuel assemblies
+    status: verified
+    objectives:
+    - flow distribution in parallel channels
+    - friction and form losses
+    - bypass flow
+    - 'plate stability: Miller critical velocity'
+    - flow-induced vibration (concept)
+    - effects of manufacturing tolerance
+  - n: 21
+    slug: convection-hot-channel
+    style: v5
+    title_fa: انتقال گرمای جابه‌جایی و تحلیل کانال داغ
+    title_en: Convective heat transfer and hot-channel analysis
+    status: verified
+    objectives:
+    - hydraulic diameter
+    - Dittus–Boelter and Sieder–Tate correlations
+    - ONB (Bergles–Rohsenow)
+    - OFI (Whittle–Forgan)
+    - CHF (Mirshak, Sudo–Kaminaga)
+    - hot-channel factors
+    - deterministic vs statistical combination
+  - n: 22
+    slug: decay-heat-natural-circulation
+    style: v5
+    title_fa: گرمای واپاشی، گردش طبیعی و گذرای از دست رفتن جریان
+    title_en: Decay heat, natural circulation and loss-of-flow behaviour
+    status: verified
+    objectives:
+    - decay heat (Way–Wigner; ANS-5.1 concept)
+    - pump coastdown
+    - flow reversal in downward-flow cores
+    - natural circulation
+    - pool heat-up
+  - n: 23
+    slug: gamma-heating-targets
+    style: v5
+    title_fa: گرمایش گاما و خنک‌سازی هدف‌های پرتودهی
+    title_en: Gamma heating and cooling of irradiation targets
+    status: verified
+    objectives:
+    - prompt and delayed gamma heating
+    - target and capsule heating
+    - conduction in cylindrical targets
+    - gap conductance
+    - material temperature limits
+    - interface with experiment safety review
+  - n: 24
+    slug: research-reactor-materials
+    style: v5
+    title_fa: 'مواد رآکتور پژوهشی: سوخت، غلاف، بازتابنده، خوردگی و آسیب پرتویی'
+    title_en: 'Research-reactor materials: fuel, cladding, reflector, corrosion and irradiation damage'
+    status: verified
+    objectives:
+    - aluminium alloys
+    - oxide growth (Griess-type correlations)
+    - dispersion-fuel swelling and blistering
+    - beryllium reflector swelling, poisoning and replacement
+    - stainless steels
+    - dpa and the NRT model
+    - irradiation of concrete (links to Ch 46)
+- title_fa: بخش چهارم — مهندسی تولید ایزوتوپ و بهره‌برداری چندمنظوره
+  title_en: Isotope-production engineering and multipurpose use
+  roman: IV
+  chapters:
+  - n: 25
+    slug: activation-equation
+    style: v5
+    title_fa: معادله فعال‌سازی و بهینه‌سازی پرتودهی
+    title_en: The activation equation and irradiation optimization
+    status: verified
+    objectives:
+    - activation, saturation and decay
+    - target burnup and product burnout
+    - indirect routes
+    - specific activity
+    - carrier-added vs no-carrier-added product
+    - impurity activation
+    - target enrichment
+  - n: 26
+    slug: irradiation-positions-targets
+    style: v5
+    title_fa: موقعیت‌های پرتودهی و طراحی مفهومی هدف
+    title_en: Irradiation positions and conceptual target design
+    status: verified
+    objectives:
+    - in-core, flux-trap, reflector and pneumatic positions
+    - self-shielding
+    - flux depression
+    - interaction between targets
+    - encapsulation objectives
+    - experiment safety review
+  - n: 27
+    slug: fission-product-isotopes
+    style: v5
+    title_fa: 'تولید ایزوتوپ از شکافت: مبانی و ملاحظات عدم اشاعه'
+    title_en: 'Fission-product isotopes: fundamentals and non-proliferation (conceptual)'
+    status: verified
+    objectives:
+    - fission yields
+    - fission vs (n,γ) ⁹⁹Mo
+    - 6-day-curie accounting
+    - HEU-to-LEU history and policy
+    - waste
+    - safeguards
+    - supply-chain fragility (OECD-NEA)
+  - n: 28
+    slug: cyclotron-physics
+    style: v5
+    title_fa: فیزیک سیکلوترون
+    title_en: Cyclotron physics
+    status: verified
+    objectives:
+    - Lorentz force
+    - cyclotron frequency
+    - isochronism
+    - negative-ion acceleration and stripping extraction
+    - beam current and power
+    - Bethe–Bloch stopping power
+    - CSDA range
+    - Bragg curve
+    - thick-target yield integral
+  - n: 29
+    slug: cyclotron-targetry
+    style: v5
+    title_fa: 'هدف‌های سیکلوترون: بازده، گرما و خلوص رادیونوکلئیدی'
+    title_en: 'Cyclotron targetry: yield, heat and radionuclidic purity'
+    status: verified
+    objectives:
+    - liquid ([¹⁸O]H₂O), gas (¹⁴N(p,α)¹¹C) and solid targets (⁶⁴Ni, ⁸⁹Y, ⁶⁸Zn)
+    - heat removal
+    - choosing energy windows
+    - recovery of enriched material
+    - component activation
+  - n: 30
+    slug: radionuclide-measurement-qc
+    style: v5
+    title_fa: اندازه‌گیری رادیونوکلئید و فیزیک کنترل کیفیت
+    title_en: Radionuclide measurement and quality-control physics
+    status: verified
+    objectives:
+    - dose calibrators (ionization chamber, geometry, calibration settings)
+    - HPGe and NaI gamma spectrometry
+    - efficiency calibration
+    - Currie detection limits
+    - half-life verification
+    - radionuclidic purity
+    - GUM uncertainty budgets
+  - n: 31
+    slug: multipurpose-reactor-use
+    style: v5
+    title_fa: 'کاربردهای چندمنظوره رآکتور: تحلیل فعال‌سازی نوترونی، آلایش سیلیکون و باریکه‌ها'
+    title_en: 'Multipurpose reactor use: NAA, NTD silicon and neutron beams'
+    status: verified
+    objectives:
+    - NAA (relative and k₀ methods)
+    - neutron transmutation doping (³⁰Si(n,γ)³¹Si → ³¹P)
+    - neutron radiography (L/D)
+    - beam tubes
+    - allocating capacity among users
+- title_fa: بخش پنجم — حفاظت در برابر پرتو و حفاظ‌سازی
+  title_en: Radiation protection and shielding
+  roman: V
+  chapters:
+  - n: 32
+    slug: campus-radiation-sources
+    style: v5
+    title_fa: چشمه‌های پرتو در پردیس
+    title_en: Radiation sources across the campus
+    status: verified
+    objectives:
+    - core neutrons and gammas
+    - ¹⁶N and ⁴¹Ar
+    - activated targets
+    - spent fuel
+    - cyclotron prompt neutrons and activation
+    - hot-cell inventories
+    - the PET patient as a source
+  - n: 33
+    slug: shielding-theory
+    style: v5
+    title_fa: نظریه حفاظ‌سازی فوتون و نوترون و مباحث پیشرفته
+    title_en: Photon and neutron shielding theory, including advanced topics
+    status: verified
+    objectives:
+    - narrow- vs broad-beam attenuation
+    - buildup factors (ANS-6.4.3, G-P)
+    - point kernel
+    - line, area and volume sources
+    - neutron removal
+    - hydrogenous and borated shields
+    - capture gammas
+    - duct streaming
+    - skyshine
+    - Monte Carlo variance reduction
+  - n: 34
+    slug: shielding-pet-hotlab-cyclotron
+    style: v5
+    title_fa: روش طراحی حفاظ بخش PET/CT، آزمایشگاه داغ و سیکلوترون
+    title_en: Shielding methodology for the PET/CT suite, hot lab and cyclotron
+    status: verified
+    objectives:
+    - the AAPM TG-108 method
+    - occupancy
+    - design goals vs limits
+    - NCRP 144 methods for cyclotron vaults
+    - self-shielded cyclotrons
+    - dispensing and syringe shields
+    - waste-store shielding
+  - n: 35
+    slug: dosimetry-alara-monitoring
+    style: v5
+    title_fa: دزیمتری، ALARA، دز بیمار و پایش
+    title_en: Dosimetry, ALARA, patient dose and monitoring
+    status: verified
+    objectives:
+    - dose quantities
+    - the ICRP 103 system
+    - dose constraints
+    - MIRD
+    - ICRP dose coefficients (occupational intake, patients)
+    - ALARA optimization (α-value)
+    - monitoring programmes
+- title_fa: بخش ششم — ایمنی، تحلیل ایمنی و صدور مجوز
+  title_en: Safety analysis and licensing
+  roman: VI
+  chapters:
+  - n: 36
+    slug: safety-principles-graded-approach
+    style: v5
+    title_fa: اصول ایمنی رآکتورهای پژوهشی و رویکرد درجه‌بندی‌شده
+    title_en: Safety principles for research reactors and the graded approach
+    status: verified
+    objectives:
+    - fundamental safety functions
+    - defence in depth
+    - plant states
+    - design-basis accidents and design-extension conditions
+    - safety classification
+    - graded approach (IAEA SSR-3; graded-approach guidance for research reactors)
+  - n: 37
+    slug: deterministic-safety-analysis
+    style: v5
+    title_fa: 'تحلیل ایمنی قطعی: رویدادهای آغازگر و گذراها'
+    title_en: 'Deterministic safety analysis: initiating events and transients'
+    status: verified
+    objectives:
+    - postulated initiating event (PIE) categories (IAEA SSG-20 annex)
+    - conservative vs BEPU
+    - acceptance-criteria concepts
+    - single-failure analysis
+    - codes (RELAP5, PARET, PLTEMP) and their V&V
+  - n: 38
+    slug: psa-and-reliability
+    style: v5
+    title_fa: ارزیابی احتمالاتی ایمنی و قابلیت اطمینان
+    title_en: Probabilistic safety assessment and reliability
+    status: verified
+    objectives:
+    - reliability and availability
+    - fault and event trees
+    - minimal cut sets
+    - common-cause failure (β-factor)
+    - importance measures (Fussell–Vesely, RAW)
+    - Bayesian updating
+    - human reliability concepts
+  - n: 39
+    slug: source-term-dispersion
+    style: v5
+    title_fa: عبارت چشمه، پراکنش جوی و پیامدهای محیطی
+    title_en: Source term, atmospheric dispersion and environmental consequences
+    status: verified
+    objectives:
+    - source-term concept
+    - routine vs accident releases
+    - Gaussian plume
+    - Pasquill–Gifford stability classes
+    - Briggs plume rise
+    - joint-frequency annual averages
+    - dose pathways
+    - emergency-planning frameworks (GSR Part 7) at concept level
+  - n: 40
+    slug: licensing-and-sar
+    style: v5
+    title_fa: چارچوب مجوز، استانداردها و گزارش تحلیل ایمنی
+    title_en: Licensing framework, standards and the safety analysis report
+    status: verified
+    objectives:
+    - licensing stages
+    - SAR structure (IAEA SSG-20; NUREG-1537 as comparator)
+    - operational limits and conditions as a concept (ANSI/ANS-15.1)
+    - management system (GSR Part 2)
+    - the jurisdiction register
+- title_fa: بخش هفتم — فرآیند طراحی، ساختگاه و طرح جامع
+  title_en: Design process, site and master plan
+  roman: VII
+  chapters:
+  - n: 41
+    slug: design-process-design-basis
+    style: v5
+    title_fa: فرآیند طراحی تأسیسات هسته‌ای و مبنای طراحی
+    title_en: The nuclear-facility design process and design basis
+    status: verified
+    objectives:
+    - design phases (pre-conceptual, conceptual, preliminary, detailed)
+    - design inputs
+    - design basis vs design criteria
+    - safety, seismic and quality classification
+    - code mapping by class (ASME III, ACI 349, ASCE 43, IEEE 603, as comparators)
+    - systems engineering (V-model)
+    - requirements management
+    - BIM and digital engineering
+    - design reviews
+  - n: 42
+    slug: site-evaluation-external-hazards
+    style: v5
+    title_fa: ارزیابی ساختگاه و مخاطرات خارجی
+    title_en: Site evaluation and external hazards
+    status: verified
+    objectives:
+    - IAEA SSR-1
+    - 'seismic hazard: Gutenberg–Richter, ground-motion models, hazard curve, uniform hazard spectrum
+      (PSHA)'
+    - flooding (Gumbel)
+    - extreme wind
+    - aircraft-crash frequency
+    - external explosion and industrial hazards
+    - meteorology
+    - data quality
+  - n: 43
+    slug: campus-master-plan-zoning
+    style: v5
+    title_fa: طرح جامع پردیس و منطقه‌بندی عملکردی
+    title_en: Campus master planning and functional zoning
+    status: verified
+    objectives:
+    - radiological areas (controlled and supervised, GSR Part 3)
+    - GMP zoning
+    - flows of people, patients, material, product, waste and maintenance
+    - separating clinical and industrial traffic
+    - expansion
+    - security zoning as a concept only, with no layout
+  - n: 44
+    slug: architecture-human-factors
+    style: v5
+    title_fa: معماری، عوامل انسانی و جریان‌ها
+    title_en: Architecture, human factors and flows
+    status: verified
+    objectives:
+    - human-factors engineering process (NUREG-0711 as comparator)
+    - task and link analysis
+    - control-room ergonomics (concept)
+    - accessibility
+    - wayfinding
+    - decontaminable finishes
+    - maintenance access
+    - envelope and durability
+- title_fa: بخش هشتم — مهندسی سازه و عمران
+  title_en: Structural and civil engineering
+  roman: VIII
+  chapters:
+  - n: 45
+    slug: structural-seismic-methods
+    style: v5
+    title_fa: روش‌های تحلیل سازه‌ای و لرزه‌ای
+    title_en: Structural and seismic analysis methods
+    status: verified
+    objectives:
+    - load combinations
+    - SDOF and MDOF dynamics
+    - response-spectrum and modal analysis
+    - damping
+    - soil–structure interaction (concept)
+    - seismic design categories and limit states (ASCE 43 as comparator)
+    - in-structure response spectra
+    - equipment anchorage
+    - qualification (IEEE 344 as comparator)
+  - n: 46
+    slug: pool-structures-concrete
+    style: v5
+    title_fa: سازه‌های استخر، بتن حفاظ و اثرات حرارتی و پرتویی
+    title_en: Pool structures, shielding concrete, and thermal and radiation effects
+    status: verified
+    objectives:
+    - pool liners and leak detection (concept)
+    - hydrostatic and hydrodynamic loads (Housner)
+    - thermal gradients
+    - gamma heating of concrete
+    - high-density concrete
+    - cracking and leak tightness
+    - mass-concrete placement
+  - n: 47
+    slug: civil-foundations-drainage
+    style: v5
+    title_fa: عمران، پی و زهکشی
+    title_en: Civil works, foundations and drainage
+    status: verified
+    objectives:
+    - geotechnical investigation
+    - bearing capacity
+    - settlement
+    - groundwater
+    - segregating stormwater from potentially contaminated drainage
+    - roads and hardstanding
+    - firewater retention
+- title_fa: بخش نهم — سامانه‌های فرآیندی و ساختمانی
+  title_en: Process and building systems
+  roman: IX
+  chapters:
+  - n: 48
+    slug: pool-primary-cooling
+    style: v5
+    title_fa: استخر و سامانه خنک‌سازی اولیه
+    title_en: Pool and primary cooling systems
+    status: verified
+    objectives:
+    - functions
+    - configurations (downward and upward core flow, hot-water layer, decay tank, natural-circulation
+      valves as a concept)
+    - energy balance
+    - heat exchangers (LMTD and ε-NTU)
+    - pumps and system curves
+    - NPSH
+    - flywheel coastdown
+    - piping
+    - anti-siphon as a design question
+  - n: 49
+    slug: secondary-cooling-heat-rejection
+    style: v5
+    title_fa: خنک‌سازی ثانویه و دفع گرما به محیط
+    title_en: Secondary cooling and heat rejection
+    status: verified
+    objectives:
+    - cooling towers (Merkel, approach and range)
+    - dry coolers
+    - water consumption
+    - climate sensitivity
+    - water treatment
+    - Legionella control
+  - n: 50
+    slug: water-chemistry-purification
+    style: v5
+    title_fa: شیمی آب و تصفیه
+    title_en: Water chemistry and purification
+    status: verified
+    objectives:
+    - aluminium corrosion vs pH and conductivity
+    - ion exchange
+    - filtration
+    - removal of activity and corrosion products
+    - spent resin as waste
+    - pool evaporation
+  - n: 51
+    slug: ventilation-confinement-gmp-air
+    style: v5
+    title_fa: تهویه، محصورسازی و سامانه‌های هوای GMP
+    title_en: Ventilation, confinement and GMP air systems
+    status: verified
+    objectives:
+    - confinement vs containment
+    - ventilation zoning and pressure cascades
+    - HEPA and iodine adsorbers
+    - decontamination factors
+    - isolation
+    - stacks
+    - the containment–GMP interface
+    - standards (ISO 17873, ISO 26802, ASME AG-1, ISO 14644 as comparators)
+  - n: 52
+    slug: electrical-power
+    style: v5
+    title_fa: سامانه‌های برق
+    title_en: Electrical power systems
+    status: verified
+    objectives:
+    - normal, standby, UPS and DC power
+    - classification and separation (IEEE 603 / 308 as comparators)
+    - load lists
+    - diesel and battery sizing methods
+    - reliability block diagrams
+    - short-circuit basics
+    - power quality for scanners and the cyclotron
+    - grounding
+  - n: 53
+    slug: ic-data-cyber-governance
+    style: v5
+    title_fa: ابزار دقیق، کنترل، سامانه‌های داده و حاکمیت امنیت سایبری
+    title_en: Instrumentation, control, data systems and cybersecurity governance
+    status: verified
+    objectives:
+    - protection vs control
+    - redundancy, diversity and independence
+    - the single-failure criterion
+    - voting logic reliability
+    - setpoint methodology concepts (ISA-67.04)
+    - software qualification
+    - production data systems (MES, LIMS) and traceability
+    - cybersecurity governance (IAEA NSS 17-T, IEC 62645) at framework level
+  - n: 54
+    slug: fire-protection
+    style: v5
+    title_fa: حفاظت در برابر آتش
+    title_en: Fire protection
+    status: verified
+    objectives:
+    - fire hazard analysis
+    - fire load
+    - compartmentation
+    - detection
+    - choosing suppression in radiological and GMP areas
+    - conflicts between smoke control and confinement
+    - firewater runoff
+    - NFPA 801 as comparator
+  - n: 55
+    slug: radioactive-waste-systems
+    style: v5
+    title_fa: سامانه‌های پسماند پرتوزا
+    title_en: Radioactive waste systems
+    status: verified
+    objectives:
+    - classification (IAEA GSG-1)
+    - decay-in-storage for short-lived waste
+    - liquid hold-up and batch release
+    - solid waste
+    - spent resins
+    - cyclotron foils and targets
+    - generator disposal
+    - spent-fuel storage and return options (concept)
+    - clearance (jurisdiction-specific values)
+  - n: 56
+    slug: auxiliary-systems
+    style: v5
+    title_fa: 'سامانه‌های جانبی: هوای فشرده، انتقال پنوماتیک، گازها و جابه‌جایی بار'
+    title_en: 'Auxiliary systems: compressed air, pneumatic transfer, gases and load handling'
+    status: verified
+    objectives:
+    - compressed air
+    - pneumatic transfer (concept)
+    - target and process gases
+    - crane and heavy-load handling (load-drop screening concept)
+    - lab gases
+- title_fa: بخش دهم — تأسیسات تولید و بالینی
+  title_en: Production and clinical facilities
+  roman: X
+  chapters:
+  - n: 57
+    slug: hot-cells
+    style: v5
+    title_fa: سلول‌های داغ و تأسیسات پردازش ایزوتوپ
+    title_en: Hot cells and isotope-processing facilities
+    status: verified
+    objectives:
+    - heavy cells vs mini-cells vs isolators
+    - shielding-wall method
+    - lead-glass windows
+    - manipulators
+    - cell ventilation and filters
+    - transfer ports (DPTE concept)
+    - leak-tightness classes (ISO 10648)
+    - maintenance and replacement
+    - decontamination
+  - n: 58
+    slug: radiopharmacy-gmp-qc
+    style: v5
+    title_fa: رادیوداروسازی، GMP و آزمایشگاه‌های کنترل کیفیت
+    title_en: Radiopharmacy, GMP and QC laboratories
+    status: verified
+    objectives:
+    - the containment-vs-asepsis conflict
+    - EU GMP Annex 1 grades and Annex 3
+    - PIC/S
+    - ISO 14644
+    - airlocks and cascades
+    - qualification (DQ/IQ/OQ/PQ)
+    - environmental monitoring objectives
+    - release authority
+    - QC lab planning
+  - n: 59
+    slug: cyclotron-facility-design
+    style: v5
+    title_fa: طراحی تأسیسات سیکلوترون
+    title_en: Cyclotron facility design
+    status: verified
+    objectives:
+    - self-shielded vs vault
+    - vault shielding
+    - activated air
+    - cooling-water activation
+    - target transfer lines
+    - utilities (vendor class)
+    - maintenance activation
+    - concrete activation and decommissioning
+  - n: 60
+    slug: pet-ct-suite-design
+    style: v5
+    title_fa: طراحی بخش PET/CT
+    title_en: PET/CT suite design
+    status: verified
+    objectives:
+    - room data sheets
+    - space programme
+    - number of uptake rooms
+    - patient and staff flows
+    - hot lab
+    - accessibility
+    - vendor interfaces
+    - maintenance windows
+    - IAEA PET-centre planning guidance
+  - n: 61
+    slug: logistics-packaging-transport
+    style: v5
+    title_fa: لجستیک، بسته‌بندی و حمل‌ونقل
+    title_en: Logistics, packaging and transport
+    status: verified
+    objectives:
+    - IAEA SSR-6
+    - package types (excepted, Type A, Type B)
+    - A₁/A₂ concept
+    - transport index and labels
+    - routing
+    - air transport
+    - contingency
+    - chain of custody
+- title_fa: بخش یازدهم — اجرای پروژه و چرخه عمر
+  title_en: Project delivery and lifecycle
+  roman: XI
+  chapters:
+  - n: 62
+    slug: procurement-contracts-vendors
+    style: v5
+    title_fa: تدارکات، قراردادها و یکپارچه‌سازی فروشندگان
+    title_en: Procurement, contracts and vendor integration
+    status: verified
+    objectives:
+    - procurement strategies
+    - design responsibility
+    - vendor data
+    - long-lead items
+    - supplier qualification
+    - interface control
+  - n: 63
+    slug: design-assurance-configuration
+    style: v5
+    title_fa: تضمین طراحی، مدیریت پیکربندی و مهندسی دیجیتال
+    title_en: Design assurance, configuration management and digital engineering
+    status: verified
+    objectives:
+    - design reviews
+    - verification
+    - traceability
+    - document control
+    - software configuration
+    - change control
+    - BIM
+    - as-built records
+    - turnover
+  - n: 64
+    slug: construction-management-quality
+    style: v5
+    title_fa: مدیریت ساخت و سوابق کیفیت
+    title_en: Construction management and quality records
+    status: verified
+    objectives:
+    - contractor qualification
+    - work packages
+    - inspection and hold points
+    - nonconformance (NCR) and corrective action
+    - material traceability
+    - turnover dossiers
+    - regulatory oversight
+  - n: 65
+    slug: verification-commissioning-readiness
+    style: v5
+    title_fa: صحه‌گذاری، راه‌اندازی و آمادگی
+    title_en: Verification, commissioning and readiness
+    status: verified
+    objectives:
+    - construction completion vs system verification vs commissioning vs qualification vs authorization
+      vs clinical launch
+    - evidence
+    - readiness reviews
+    - open items
+  - n: 66
+    slug: operations-maintenance-ram-ageing
+    style: v5
+    title_fa: بهره‌برداری، نگهداری، قابلیت اطمینان–دسترس‌پذیری–نگهداشت‌پذیری و پیری
+    title_en: Operations, maintenance, RAM and ageing
+    status: verified
+    objectives:
+    - RAM
+    - RCM
+    - FMEA
+    - spares
+    - ageing management (IAEA SSG-10)
+    - competency and training governance
+  - n: 67
+    slug: physical-protection-emergency-governance
+    style: v5
+    title_fa: حفاظت فیزیکی و آمادگی اضطراری (فقط سطح حاکمیتی)
+    title_en: Physical protection and emergency preparedness (governance only)
+    status: verified
+    objectives:
+    - graded physical protection (IAEA NSS 13 / INFCIRC/225 Rev. 5 concepts)
+    - security–safety interface
+    - emergency-preparedness frameworks
+    - responder interfaces
+  - n: 68
+    slug: decommissioning
+    style: v5
+    title_fa: از کاراندازی و پایان عمر
+    title_en: Decommissioning and end of life
+    status: verified
+    objectives:
+    - strategies (immediate, deferred)
+    - designing for decommissioning
+    - activation inventories
+    - funding
+    - records
+  - n: 69
+    slug: cost-schedule-risk-economics
+    style: v5
+    title_fa: هزینه، زمان‌بندی، ریسک و اقتصاد تولید ایزوتوپ
+    title_en: Cost, schedule, risk and isotope-production economics
+    status: verified
+    objectives:
+    - cost breakdown structure
+    - estimate classes
+    - contingency
+    - schedule risk
+    - levelized cost per delivered GBq
+    - full-cost recovery (OECD-NEA)
+    - real options and staged investment
+- title_fa: بخش دوازدهم — یکپارچه‌سازی، مطالعه موردی و شواهد دسترسی
+  title_en: Integration, case study and access evidence
+  roman: XII
+  chapters:
+  - n: 70
+    slug: teaching-cdr
+    style: v5
+    title_fa: گزارش طراحی مفهومی آموزشی پردیس همایون
+    title_en: The teaching Conceptual Design Report for the Homayoun campus
+    status: verified
+    objectives:
+    - consistency checks across sections
+    - a design-review record (a mock independent review)
+    - an open-items register
+    - an explicit "not resolved at CDR level" list
+  - n: 71
+    slug: option-comparison
+    style: v5
+    title_fa: مطالعه موردی مقایسه گزینه‌ها
+    title_en: Option comparison case study
+    status: verified
+    objectives:
+    - (A) purchased regional supply plus generators
+    - (B) on-site cyclotron plus generators
+    - (C) mixed campus with reactor and cyclotron
+  - n: 72
+    slug: coordination-failures-lessons
+    style: v5
+    title_fa: شکست‌های هماهنگی طراحی و درس‌ها
+    title_en: Design coordination failures and lessons
+    status: verified
+    objectives:
+    - scope drift
+    - unowned interfaces
+    - late vendor data
+    - assumptions treated as requirements
+    - incomplete site data
+    - changes after procurement
+    - weak turnover records
+    - under-resourced commissioning
+    - a mismatch between isotope supply and imaging schedules
+    - infrastructure built without patient-service capacity
+  - n: 73
+    slug: patient-access-evidence
+    style: v5
+    title_fa: مهندسی شواهد بهبود دسترسی بیماران
+    title_en: Engineering evidence that patient access improved
+    status: verified
+    objectives:
+    - availability
+    - supply interruptions
+    - scanner downtime
+    - cancellations
+    - wait time
+    - travel burden
+    - referral completion
+    - equity
+appendices:
+- id: A
+  slug: glossary
+  title_fa: واژه‌نامه فارسی–انگلیسی
+  title_en: Glossary and acronyms
+  status: planned
+- id: B
+  slug: symbols-units
+  title_fa: نمادها و یکاها
+  title_en: Symbols and SI units
+  status: planned
+- id: C
+  slug: nuclear-data-sheet
+  title_fa: برگه داده‌های هسته‌ای
+  title_en: Nuclear data sheet
+  status: planned
+- id: D
+  slug: homayoun-data-register
+  title_fa: ثبت داده‌های پردیس همایون
+  title_en: Homayoun data register
+  status: planned
+- id: E
+  slug: worked-example-register
+  title_fa: فهرست مثال‌های حل‌شده
+  title_en: Worked-example register
+  status: planned
+- id: F
+  slug: companion-scripts
+  title_fa: اسکریپت‌های پایتون همراه
+  title_en: Companion Python scripts
+  status: planned
+- id: G
+  slug: answers
+  title_fa: پاسخ تمرین‌ها
+  title_en: Answers to exercises
+  status: planned
+- id: H
+  slug: benchmarks-validation
+  title_fa: محک‌ها و منابع صحه‌گذاری
+  title_en: Benchmarks and validation sources
+  status: planned
+- id: I
+  slug: management-templates
+  title_fa: الگوهای مدیریتی
+  title_en: Management templates
+  status: planned
+- id: J
+  slug: facility-design-templates
+  title_fa: الگوهای طراحی تأسیسات
+  title_en: Facility-design templates
+  status: planned
+- id: K
+  slug: design-review-checklists
+  title_fa: فهرست بررسی طراحی به تفکیک رشته
+  title_en: Design-review checklists
+  status: planned
+- id: L
+  slug: cdr-structure
+  title_fa: ساختار گزارش طراحی مفهومی
+  title_en: Teaching CDR outline and DS map
+  status: planned
+- id: M
+  slug: verified-bibliography
+  title_fa: کتاب‌نامه تأییدشده
+  title_en: Verified bibliography
+  status: planned

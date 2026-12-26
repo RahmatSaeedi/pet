@@ -1,0 +1,15 @@
+% Chapter 36: water above the core top, two limiting cases, equilibrium core and full rack. Data: ch36-level.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=100, ymin=0, ymax=9.5, height=68mm, xtick={0,20,40,60,80,100}, ytick={0,2,4,6,8},
+      xlabel={زمان پس از خاموشی (روز)}, ylabel={آب بالای قلب (متر)}]
+    \addplot[s1] table[x=d, y=heatfirst, col sep=comma] {data/ch36-level.csv};
+    \addplot[s2, densely dashed] table[x=d, y=boilall, col sep=comma] {data/ch36-level.csv};
+    \draw[cInkB, densely dotted] (axis cs:23.6,0) -- (axis cs:23.6,8.5);
+    \node[note, anchor=south west] at (axis cs:24.2,0.2) {آغاز جوش: روز $23.6$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:34,8.35) {اول گرم شدن، بعد تبخیر};
+    \node[note, text=cInk, anchor=north west] at (axis cs:36,6.6) {تبخیر از همان آغاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

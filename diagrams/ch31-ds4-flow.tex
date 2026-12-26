@@ -1,0 +1,31 @@
+% Chapter 31, design studio DS-IV: eight tasks (right) fill four sheets (left);
+% the first measurement sends the reader back to sheet 1.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{tk/.style={draw=c1, fill=c1!8, rounded corners=2pt, text width=60mm, align=center, minimum height=7.2mm},
+           sh/.style={draw=c2, fill=c2!9, rounded corners=2pt, text width=46mm, align=center}}
+  \foreach \k/\t in {
+    0/{۱. چند بکرل، و از کدام دستگاه؟},
+    1/{۲. چند دقیقه باریکه؟},
+    2/{۳. روز سیکلوترون جور درمی‌آید؟},
+    3/{۴. یک کپسول لوتسیم چقدر می‌دهد؟},
+    4/{۵. چند کوری شش‌روزه؟ فقط شمارش},
+    5/{۶. چه چیز دیگری در ویال است؟},
+    6/{۷. جایگاه‌ها به چه کسی می‌رسند؟},
+    7/{۸. کدام عددها با هم نمی‌خوانند؟}} {
+    \node[tk] (t\k) at (9.4,-1.0*\k) {\t};}
+  \foreach \u/\v in {t0/t1, t1/t2} \draw[flow] (\u) -- (\v);
+  % 1 gives 4 the weekly need, 2 gives 6 the minutes of beam
+  \draw[flow] ([yshift=1.5mm]t1.east) -- ++(0.45,0) |- (t5.east);
+  \draw[flow] (t0.east) -- ++(1.0,0) |- (t3.east);
+  \node[sh, minimum height=27mm] (s1) at (1.6,-1.0) {\textbf{برگه ۱}\\ نیاز، و روز سیکلوترون};
+  \node[sh, minimum height=17mm] (s2) at (1.6,-3.5) {\textbf{برگه ۲}\\ رآکتور، روی کاغذ};
+  \node[sh, minimum height=27mm] (s3) at (1.6,-6.0) {\textbf{برگه ۳}\\ ویال، جایگاه‌ها و ناهم‌خوانی‌ها};
+  \node[sh, minimum height=8.5mm] (s4) at (1.6,-8.35) {\textbf{برگه ۴:} تصمیم و پرسش‌های باز};
+  \foreach \t/\y in {t0/0, t1/-1, t2/-2, t3/-3, t4/-4, t5/-5, t6/-6, t7/-7}
+    \draw[flow] (\t.west) -- (4.05,\y);
+  \draw[flow] (s3) -- (s4);
+  \draw[flowinfo] (s4.west) -- (-1.5,-8.35) -- node[left, text width=21mm, align=center] {بازنویسی پس از اولین اندازه‌گیری} (-1.5,-1.0) -- (s1.west);
+\end{tikzpicture}}
+\end{document}

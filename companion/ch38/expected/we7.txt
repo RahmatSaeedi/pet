@@ -1,0 +1,22 @@
+lam = 5e-07 /h; test downtime 0.5 h; beta 0.1; diverse beta 0.02
+option                       hidden U  test burden
+--------------------------  ---------  -----------
+one train, 720 h            1.800e-04    6.944e-04
+two trains, 720 h           1.803e-05    1.389e-03
+two trains, 168 h           4.201e-06    5.952e-03
+three trains, 720 h         1.800e-05    2.083e-03
+two diverse trains, 720 h   3.631e-06    1.389e-03
+two diverse trains, 2160 h  1.108e-05    4.630e-04
+
+two trains, 720 h: U / U(one train) .. 0.1001
+two trains, 168 h: U / U(one train) .. 0.0233
+three trains, 720 h: U / U(one train) .. 0.1000
+two diverse trains, 720 h: U / U(one train) .. 0.0202
+two diverse trains, 2160 h: U / U(one train) .. 0.0616
+
+n = 2, T = 720 h: independent term .. 2.624e-08
+n = 2, T = 720 h: common term .... 1.800e-05
+common / independent ............. 686
+n = 3 over n = 2 (same T, beta) .. 0.9985
+T = 168 h over T = 720 h (n = 2) .. 0.2331
+burden 168 h over 720 h .......... 4.286

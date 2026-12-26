@@ -1,0 +1,14 @@
+% Chapter 49: saturation pressure and the 50 per cent air
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=50, ymin=0, ymax=12.5, xlabel={دما (درجه)}, ylabel={فشار بخار (کیلوپاسکال)}]
+    \addplot[s1] table[x=T, y=ps, col sep=comma] {data/ch49-psat.csv};
+    \draw[sLimit] (axis cs:30,0) -- (axis cs:30,4.247); \draw[flowinfo] (axis cs:30,2.123) -- (axis cs:18.45,2.123); \draw[sLimit] (axis cs:18.45,2.123) -- (axis cs:18.45,0);
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(30,4.247) (30,2.123) (18.45,2.123)};
+    \node[note, text=cInk, anchor=west] at (axis cs:31,3.9) {اشباع: $30.4$ میلی‌گرم در هر لیتر}; \node[note, text=cInk, anchor=west] at (axis cs:31,2.0) {$50$ درصد: $15.2$ میلی‌گرم};
+    \node[note, text=cInk, anchor=south east] at (axis cs:18,2.3) {نقطه شبنم: $18.4$ درجه}; \node[note, text=cInk, anchor=east] at (axis cs:43,9) {فشار بخار اشباع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

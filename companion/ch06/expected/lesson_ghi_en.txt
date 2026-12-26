@@ -1,0 +1,20 @@
+Exponential integrals E_n(tau) = int_1^inf exp(-tau t) t^-n dt
+
+tau           E1          E2          E3   exp(-tau)        2 E3
+----  ----------  ----------  ----------  ----------  ----------
+0.0          inf  1.0000e+00  5.0000e-01  1.0000e+00  1.0000e+00
+0.1   1.8229e+00  7.2255e-01  4.1629e-01  9.0484e-01  8.3258e-01
+0.5   5.5977e-01  3.2664e-01  2.2160e-01  6.0653e-01  4.4321e-01
+1.0   2.1938e-01  1.4850e-01  1.0969e-01  3.6788e-01  2.1938e-01
+2.0   4.8901e-02  3.7534e-02  3.0133e-02  1.3534e-01  6.0267e-02
+5.0   1.1483e-03  9.9647e-04  8.7780e-04  6.7379e-03  1.7556e-03
+10.0  4.1570e-06  3.8302e-06  3.5488e-06  4.5400e-05  7.0975e-06
+E1(0) is infinite; E2(0) = 1, E3(0) = 1/2
+
+1 mm Cd cover at 0.5 eV (first Cd-113 level only, 0 K)
+Cd atoms per cm3 ................. 4.6339e+22
+capture per Cd-113 atom .......... 1123 b
+total per Cd atom (abund. x cap + scat.) .. 143.8 b
+optical thickness tau ............ 0.6663
+beam transmission exp(-tau) ...... 0.5136
+isotropic transmission 2 E3(tau) .. 0.3484

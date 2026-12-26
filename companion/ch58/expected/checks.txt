@@ -1,0 +1,12 @@
+Chapter 58 checks
+contaminated per 1000: formula ... 27.639
+  simulation, se, n .............. 27.457, 0.166, 1000000
+left after the instant test: formula .. 26.799
+  simulation, se ................. 26.639, 0.164
+100 clean: exact, 3/n ............ 2.951, 3.000 %
+one operator: greedy, all orders .. 26, 26 min
+loss of waiting at p 0.01: formula .. 0.1404
+  simulation, se, n .............. 0.1406, 0.0011, 4000000
+counts in one hour: closed form, sum .. 9.06990e+07, 9.06990e+07
+nine batches, last release: program, sum .. 279, 279 min
+surface before a clean: closed form, 6 steps .. 161.6162, 161.6162

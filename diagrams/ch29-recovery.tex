@@ -1,0 +1,18 @@
+% Chapter 29: cost of one batch against the share recovered; teaching prices.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=1, ymin=0, ymax=850, xlabel={کسر بازیابی $r$}, ylabel={هزینه هر بار (یورو)}, xtick={0,.25,.5,.75,1}, ytick={0,200,400,600,800}, clip=false]
+    \addplot[s1] table[x=r, y=ni, col sep=comma] {data/ch29-recovery.csv};
+    \addplot[s2] table[x=r, y=zn, col sep=comma] {data/ch29-recovery.csv};
+    \draw[sLimit] (axis cs:0,656) -- (axis cs:1,656);
+    \draw[sLimit] (axis cs:0,79) -- (axis cs:1,79);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(.229,656)};
+    \node[note, anchor=south west] at (axis cs:.55,656) {نیکل، بی‌بازیابی};
+    \node[note, anchor=south west] at (axis cs:.56,430) {نیکل، با بازیابی};
+    \node[note, anchor=south west] at (axis cs:.12,190) {فلز روی، با بازیابی};
+    \node[note, anchor=south west] at (axis cs:0,4) {فلز روی، بی‌بازیابی};
+    \node[note, anchor=south west] at (axis cs:.23,665) {$r^*$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

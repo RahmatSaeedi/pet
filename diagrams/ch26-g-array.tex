@@ -1,0 +1,17 @@
+% Chapter 26: rate of each rod in arrays of 4 and 9, trap and infinite water. Data: data/ch26-array.csv (l_depression.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=7, ymin=0.4, ymax=1, xtick={1,2,3,4,5,6}, ytick={0.4,0.5,0.6,0.7,0.8,0.9,1},
+      xlabel={شعاع هدف ($\mathrm{mm}$)}, ylabel={آهنگ هر هدف نسبت به هدف تنها}]
+    \addplot[s1, mark=*, mark size=1.6pt, mark options={solid}] coordinates {(1,0.8896) (3,0.7635) (6,0.6346)};
+    \addplot[s2, mark=square*, mark size=1.6pt, mark options={solid}] coordinates {(1,0.8691) (3,0.7300) (6,0.5942)};
+    \addplot[only marks, mark=o, mark size=2.2pt, c1, line width=0.9pt] coordinates {(1,0.8468) (3,0.7083) (6,0.6052)};
+    \addplot[only marks, mark=square, mark size=2.2pt, c2, line width=0.9pt] coordinates {(1,0.7514) (3,0.5737) (6,0.4637)};
+    \node[note, anchor=west] at (axis cs:6.1,0.650) {چهار، تله شار};
+    \node[note, anchor=west] at (axis cs:6.1,0.572) {۹، تله شار};
+    \node[note, anchor=north east] at (axis cs:2.95,0.70) {چهار، آب بی‌کران};
+    \node[note, anchor=north east] at (axis cs:2.95,0.565) {۹، آب بی‌کران};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

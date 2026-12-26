@@ -1,0 +1,18 @@
+% Chapter 56: capsule in the tube.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[line width=1pt, draw=cInkB] (0,0.8) -- (12,0.8) (0,-0.8) -- (12,-0.8);
+  \fill[c1!12] (6.9,-0.78) rectangle (12,0.78);
+  \fill[c1!5] (0,-0.78) rectangle (5.1,0.78);
+  \draw[draw=c2, fill=c2!20, rounded corners=5pt, line width=0.8pt] (5.1,-0.7) rectangle (6.9,0.7);
+  \node[note, text=cInk] at (6,0) {کپسول};
+  \draw[flow, draw=c1] (11.6,0) -- (9.9,0);
+  \node[note, text=cInk] at (8.6,0) {فشار بیشتر};
+  \node[note, text=cInk] at (2.6,0) {فشار کمتر};
+  \draw[flow, draw=c5] (8.2,1.1) -- (10.4,1.1);
+  \draw[flow, draw=c5] (1.6,1.1) -- (3.8,1.1);
+  \node[note, text=cInk, anchor=south] at (6,1.0) {اصطکاک هوا با دیواره};
+  \draw[flow] (7.4,-1.3) -- node[note, below, text=cInk] {حرکت} (4.6,-1.3);
+\end{tikzpicture}}
+\end{document}

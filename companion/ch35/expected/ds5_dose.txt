@@ -1,0 +1,95 @@
+DS-V task 4: a year at the bedside (technologist, 1750 patients)
+task        s  f x rate uGy/h    uGy
+--------  ---  --------------  -----
+assay      45           210.2  2.627
+inject     30           373.6  3.114
+escort     60            59.9  0.998
+position  150            41.0  1.708
+release    30            35.0  0.292
+syringe / patient (uGy) .......... 5.741
+  patient ........................ 2.997
+bare: per patient (uGy) .......... 8.738
+  effective dose a year (mSv) .... 15.750
+shield: per patient (uGy) ........ 3.571
+  effective dose a year (mSv) .... 6.437
+distance: per patient (uGy) ...... 1.620
+  effective dose a year (mSv) .... 2.920
+all: per patient (uGy) ........... 1.357
+  effective dose a year (mSv) .... 2.446
+patients a year, campus .......... 4500
+bare: year with 4.5 patients a day (mSv) .. 10.125
+  and 81 % of them come .......... 8.176
+all: year with 4.5 patients a day (mSv) .. 1.572
+  and 81 % of them come .......... 1.270
+all technologists together, bare (person-mSv) .. 40.5
+measured over model, 152 patients, no urine loss .. 1.278
+three measures with that rate at the patient (mSv) .. 2.970
+patient this much stronger gives 3 mSv .. 1.294
+all times this much longer give 3 mSv .. 1.227
+
+the same person behind the wall (mSv a year)
+product of the three use factors .. 0.3452
+none: transmission ............... 1.0000
+  technologist, half the day ..... 0.7420
+  clerk, full time at 2.5 m, as designed .. 2.1497
+narrow: transmission ............. 0.0838
+  technologist, half the day ..... 0.0622
+  clerk, full time at 2.5 m, as designed .. 0.1801
+sheets: transmission ............. 0.0379
+  technologist, half the day ..... 0.0281
+  clerk, full time at 2.5 m, as designed .. 0.0814
+one more: transmission ........... 0.0296
+  technologist, half the day ..... 0.0220
+  clerk, full time at 2.5 m, as designed .. 0.0636
+bedside over office, bare ........ 560
+bedside over office, three measures .. 87
+bedside, three measures, over office without a wall .. 3.3
+full programme: three measures + office without a wall .. 3.188
+full programme: three measures + 14 sheets .. 2.474
+full programme: bare + 14 sheets .. 15.778
+expected year: three measures + office without a wall .. 1.869
+expected year: three measures + 14 sheets .. 1.292
+expected year: bare + 14 sheets .. 8.199
+
+DS-V task 5: what one step is worth, alpha 1e5 per person-Sv
+capital recovery factor .......... 0.0651
+sheet: saved (mSv a year, one person) .. 0.0178
+  worth a year ................... 1.78
+  capital it repays .............. 27
+wall: saved (mSv a year, one person) .. 2.0683
+  worth a year ................... 206.83
+  capital it repays .............. 3180
+shield: saved (mSv a year, one person) .. 9.3131
+  worth a year ................... 931.31
+  capital it repays .............. 14316
+distance: saved (mSv a year, one person) .. 3.5172
+  worth a year ................... 351.72
+  capital it repays .............. 5407
+assay last: saved (mSv a year, one person) .. 0.4735
+  worth a year ................... 47.35
+  capital it repays .............. 728
+assay first: saved (mSv a year, one person) .. 4.7355
+  worth a year ................... 473.55
+  capital it repays .............. 7280
+shield over sheet ................ 524
+
+DS-V task 6: what the dosimeter sees
+sigma_net (mSv) .................. 0.0283
+L_C (mSv) ........................ 0.0465
+Hp(10) over effective dose, front .. 1.216
+who              month mSv  year mSv       z  P(seen)  P(12 zeros)
+---------------  ---------  --------  ------  -------  -----------
+bedside, bare       1.5959   19.1503  -54.78   1.0000       0.0000
+bedside, all        0.2478    2.9741   -7.12   1.0000       0.0000
+office, no wall     0.0752    0.9022   -1.01   0.8445       0.0000
+office, narrow      0.0063    0.0756    1.42   0.0775       0.3800
+office, sheets      0.0028    0.0342    1.54   0.0613       0.4684
+no dose             0.0000    0.0000    1.65   0.0500       0.5405
+noise of a sum of twelve (mSv) ... 0.098
+dosimeter on the wall one year, sheets (mSv) .. 0.1133
+  z .............................. -2.36
+  P(seen) ........................ 0.991
+dosimeter on the wall one year, narrow (mSv) .. 0.2508
+  z .............................. -7.22
+  P(seen) ........................ 1.000
+the two walls apart, in sigma_net .. 4.9

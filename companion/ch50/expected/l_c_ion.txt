@@ -1,0 +1,13 @@
+Lesson c: the ionic product of water against temperature (IAPWS R11-24)
+T, C    pKw   neutral pH    [H+] mol/L   van't Hoff pKw
+    0  14.959      7.480    3.315e-08    14.898
+   25  13.994      6.997    1.007e-07    13.994
+   38  13.592      6.796    1.600e-07    13.581
+   50  13.264      6.632    2.333e-07    13.230
+  100  12.254      6.127    7.468e-07    12.008
+
+water molecules in one litre ..... 3.343e+25
+H+ ions in one litre of pure water, 25 C .. 6.063e+16
+molecules per H+ ion ............. 5.513e+08
+1e-5 mol/L strong acid at 38 C: pH .. 5.000
+  [OH-] there .................... 2.561e-09 mol/L

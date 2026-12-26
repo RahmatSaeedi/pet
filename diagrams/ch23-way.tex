@@ -1,0 +1,33 @@
+% Chapter 23: the way of the heat in a fuel plate (top, Ch 19) and in the
+% target capsule (bottom), right to left. Stations as in _ch19-waybody.tex.
+\input{_preamble}
+\begin{document}
+\tikzset{
+  way/.style  = {draw=cInkB, line width=0.6pt, rounded corners=2pt, minimum width=17mm,
+                 minimum height=13mm, text width=15.5mm, align=center, inner sep=1mm,
+                 font=\footnotesize, text=cInk},
+  waynote/.style = {font=\scriptsize, text=cInkB, align=center}}
+\newcommand{\St}[5]{\node[way, fill=#3!16, draw=#3, line width=0.9pt] (#4) at (#1,#2) {#5};}
+\babelsublr{\begin{tikzpicture}
+  \node[font=\small\bfseries, text=cInk, anchor=east] at (14.6,1.3) {صفحه سوخت};
+  \St{12.0}{0}{c2}{a1}{مغز سوخت}
+  \St{9.8}{0}{cInkB}{a2}{غلاف}
+  \St{7.6}{0}{c3}{a3}{لایه مرزی آب}
+  \St{5.4}{0}{c1}{a4}{آب کانال}
+  \St{3.2}{0}{c1}{a5}{استخر}
+  \foreach \u/\v in {a1/a2, a2/a3, a3/a4, a4/a5} \draw[flow, draw=c5] (\u) -- (\v);
+  \node[waynote] at (12.0,-1.05) {نیم‌ضخامت $0.25$ میلی‌متر};
+  \node[font=\small\bfseries, text=cInk, anchor=east] at (14.6,-2.1) {کپسول هدف};
+  \St{12.0}{-3.4}{c4}{b1}{هدف}
+  \St{9.8}{-3.4}{c2}{b2}{شکاف گازی}
+  \St{7.6}{-3.4}{cInkB}{b3}{دیواره آلومینیمی}
+  \St{5.4}{-3.4}{c3}{b4}{لایه مرزی آب}
+  \St{3.2}{-3.4}{c1}{b5}{آب تله}
+  \St{1.0}{-3.4}{c1}{b6}{استخر}
+  \foreach \u/\v in {b1/b2, b2/b3, b3/b4, b4/b5, b5/b6} \draw[flow, draw=c5] (\u) -- (\v);
+  \node[waynote] at (12.0,-4.45) {شعاع $6$ میلی‌متر};
+  \node[waynote] at (9.8,-4.45) {$0.05$ میلی‌متر گاز};
+  \node[waynote] at (12.0,1.0) {شکافت};
+  \node[waynote] at (12.0,-2.4) {فوتون و نوترون};
+\end{tikzpicture}}
+\end{document}

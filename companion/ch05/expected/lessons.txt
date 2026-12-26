@@ -1,0 +1,96 @@
+Road budget of F-18: T1/2 log2(F), and what is left for the road
+F   budget min  road min   km
+--  ----------  --------  ---
+2        109.8     -10.2    0
+3        174.0      54.0   54
+4        219.5      99.5  100
+5        254.9     134.9  135
+10       364.6     244.6  245
+supplier 300 km away, total min .. 420
+its F ............................ 14.2
+
+hospital  km/h  min to 1st inj.     F
+--------  ----  ---------------  ----
+A           45              160  2.75
+B           67              210  3.77
+C           75              280  5.86
+patient of the book (B, 14:00), F .. 4.55
+C-11 made and used in the same house, 45 min, F .. 4.63
+
+One gram of pure F-18
+activity ......................... 3.521e+18 Bq
+injections of 250 MBq in it ...... 1.41e+10
+mass of one injection ............ 71 pg
+atoms in one injection ........... 2.375e+12
+half-life ratio Lu-177 / F-18 .... 87.2
+
+The down day
+latest call, reserve at the supplier .. 4:45
+latest call, batch made on request .. 3:15
+minutes from call to arrival, on request .. 270
+case                            arrival  1st injection  late min
+------------------------------  -------  -------------  --------
+reserve at supplier, call 5:10     8:10           8:25        25
+made on request, call 5:10         9:40           9:55       115
+known the evening before           7:45           8:00         0
+campus patients .................. 15
+last injection of the plan ....... 13:15
+injected by the planned end, on request .. 9
+patients a year pushed past the planned end, batch on request .. 36
+last injection, on request ....... 15:10
+activity at arrival / dispatch / supplier EOB .. 14.07 / 30.0 / 78 GBq
+failures a year; first mornings .. 6.1
+days lost a year by these failures .. 7.3
+
+One year of 250 independent days
+hole     mean days    sd  P(>=1)  P(>=2)  P(>=3)  P(>=5)
+-------  ---------  ----  ------  ------  ------  ------
+0.05000     12.500  3.45   1.000   1.000   1.000   0.995
+0.03000      7.500  2.70   1.000   0.996   0.981   0.872
+0.00250      0.625  0.79   0.465   0.130   0.025   0.000
+0.00702      1.756  1.32   0.828   0.525   0.257   0.033
+0.00340      0.850  0.92   0.573   0.209   0.055   0.002
+0.00204      0.510  0.71   0.400   0.093   0.015   0.000
+0.00150      0.375  0.61   0.313   0.055   0.007   0.000
+cyclotron + supplier: one year in ... has 2 or more .. 10.7
+
+beta from 18 single and 2 double events .. 0.18
+
+Mo-99: capacity left over demand
+out   left  over demand  over demand + 35 %
+---  -----  -----------  ------------------
+0    26200         2.62                1.94
+1    17600         1.76                1.30
+2    11400         1.14                0.84
+Mo-99 left after 1 / 6 days ...... 0.777 / 0.220
+two weeks of stock: make at the start .. 34 x
+Lu-177 one week early: buy ....... 2.08 x
+
+Fund for 260 M in year 40
+rate  PV factor  PV M  yearly set-aside M
+----  ---------  ----  ------------------
+0.02     0.4529   118                4.30
+0.04     0.2083    54                2.74
+0.08     0.0460    12                1.00
+real rate for 8 % nominal, 5 % inflation .. 0.0286
+
+Reactor bill charged to FDG: share, cost/dose, score, totals, flip weight
+share  C per dose  score     A     B     C   flip
+-----  ----------  -----  ----  ----  ----  -----
+0.00          886   5.79  7.65  6.69  6.45  0.226
+0.01          974   5.27  7.65  6.69  6.35  0.245
+0.05         1325   3.88  7.65  6.69  6.07  0.291
+0.25         3079   1.67  7.65  6.69  5.63  0.352
+1.00         9659   0.53  7.65  6.69  5.40  0.380
+price of a saved scan, B against A, no shared cause in B .. 67499
+
+Lesson f2: the empty years, and a wait that is worth nothing
+year  doses  buy  make  make dearer by M
+----  -----  ---  ----  ----------------
+1      1597  842  2316              2.35
+10     4752  495   808              1.49
+futures 5000 or 9000 doses: value of waiting .. 0
+half-life of money at 8 / 4 / 2 %, a .. 9.0 / 17.7 / 35.0
+
+Lesson g-routes, question 2: a generator twice as dear
+cost per dose; break-even doses .. 524; 712

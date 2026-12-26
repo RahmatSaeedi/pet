@@ -1,0 +1,21 @@
+assignments evaluated ............ 362880 (200 rechecked with model.route_all)
+correlation J, Nx ................ 0.334
+Nx: min / median / max ........... 37 / 74 / 120
+layouts below the designer's in both numbers .. 292
+
+Pareto front in (J, Nx), sorted by J; dJ/dN to the next score; lowest J + q N
+J        Nx  price  V           layout
+-------  --  -----  -  ---------------
+841.42   66         4  MAT / RPF / WLC
+842.44   59   0.14  4  MAT / RPF / CLW
+851.02   51   1.07  5  WAT / RPF / MLC
+866.68   49   7.83  3  RAT / PLF / WMC
+881.69   47   7.51  3  CAT / PLF / RMW
+921.95   44  13.42  4  CAT / PLF / WRM
+985.53   41  21.19  3  FTA / PRM / WCL
+988.06   40   2.54  3  FTA / CPL / WRM
+1085.73  37  32.55  2  WTM / PFA / RCL
+lowest J + 5 N ................... 851.0 + 5 x 51 = 1106.0
+lowest J + 10 N .................. 881.7 + 10 x 47 = 1351.7
+chosen by some price q ........... (841.4,66)  (842.4,59)  (851.0,51)
+    (881.7,47)  (921.9,44)  (988.1,40)  (1085.7,37)

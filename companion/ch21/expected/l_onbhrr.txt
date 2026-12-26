@@ -1,0 +1,23 @@
+ONB in the HRR hot channel (benchmark factors; teaching model)
+smallest T_ONB - T_w at 10 MW .... 41.86 K
+ONB power ratio r (flow fixed) ... 2.248
+  power at first ONB ............. 22.48 MW
+  where (z from inlet) ........... 33.25 cm
+  wall temperature there ......... 125.15 C
+  bulk there ..................... 59.11 C
+  heat flux there ................ 1281.6 kW/m2
+  outlet at that power ........... 74.34 C
+
+ladder: from the Ch 17 point model to this chapter's channel
+model                     v m/s  p bar  where   gap K
+------------------------  -----  -----  -----  ------
+Ch 17 WE 17-4 printed     3.400    1.7    mid  47.272
+this model, Ch 17 inputs  3.400    1.7    mid  47.339
++ Ch 20 velocity          3.064    1.7    mid  44.109
++ Ch 20 pressure (base)   3.064   p(z)    mid  42.625
+base, whole channel       3.064   p(z)    min  41.865
+Ch 17 inputs: h at midplane ...... 18985 W/(m2 K)
+Ch 17 inputs: wall at midplane ... 75.722 C
+Ch 15 teaching wall (all power, mean h) .. 78.0 C
+base: wall at midplane ........... 78.95 C
+  h at the midplane .............. 17580 W/(m2 K)

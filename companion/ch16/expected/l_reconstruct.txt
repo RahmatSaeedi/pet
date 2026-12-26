@@ -1,0 +1,30 @@
+U-238 capture, 0 K single-level sum, 1-20 eV: adaptive linearization
+level E0 ......................... 6.67428 eV
+Gamma_n, Gamma_gamma ............. 1.4923, 22.711 meV
+total width Gamma ................ 24.2033 meV
+peak capture at E0 ............... 22763.5 b
+
+tolerance  points  max rel error  estimate  in core
+---------  ------  -------------  --------  -------
+1e-02         174       9.99e-03       143        9
+3e-03         320       3.06e-03       262       17
+1e-03         554       1.00e-03       453       29
+3e-04        1011       5.37e-04       827       49
+1e-04        1770       9.99e-05      1433       92
+
+the same halving on one Lorentz line alone
+tolerance  estimate  line alone  all levels  alone/est  all/alone
+---------  --------  ----------  ----------  ---------  ---------
+1e-02           143         168         174      1.172      1.036
+3e-03           262         302         320      1.154      1.060
+1e-03           453         516         554      1.139      1.074
+3e-04           827         946        1011      1.143      1.069
+1e-04          1433        1646        1770      1.149      1.075
+
+a real file: ENDF/B-VIII.0, U-238
+resolved resonances below 20 keV .. 3312
+energy points of the processed file, 0 K .. 448,168
+energy points of the processed file, 294 K .. 155,207
+energy points of the processed file, 600 K .. 131,066
+energy points of the processed file, 1200 K .. 112,256
+points per resonance at 294 K .... 47

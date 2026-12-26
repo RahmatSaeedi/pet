@@ -1,0 +1,13 @@
+1/v absorber in a Maxwellian: <v0/v> and G averaged over n(v)
+<v0/v> at T = 293.6 K ............ 1.12834
+<v0/v> at T = 311.15 K ........... 1.09606
+(2/sqrt(pi) sqrt(T0/T); T0 = 293.5812 K from k T0 = m v0^2 / 2)
+
+body              x(2200)  G(2200)  G Maxwell   linear  change %
+----------------  -------  -------  ---------  -------  --------
+Au foil 25 um      0.0291  0.96288    0.96131  0.95931     -0.16
+Au foil 100 um     0.1165  0.89096    0.88824  0.88049     -0.31
+Co wire R 0.5 mm   0.3381  0.81933    0.81491  0.80197     -0.54
+Cu rod R 1.5 mm    0.0963  0.94108    0.93733  0.93542     -0.40
+G(2200): Sigma_a at 2200 m/s only; linear: 1 - <v0/v>(1 - G(2200))
+Maxwellian at 38 C (311.15 K); scattering by the closure

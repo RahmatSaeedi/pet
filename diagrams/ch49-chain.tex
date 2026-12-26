@@ -1,0 +1,13 @@
+% Chapter 49: the chain of heat with temperatures
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA] (p) at (11.4,0) {استخر\\و قلب}; \node[blkB] (x) at (7.6,0) {مبدل}; \node[blkC] (t) at (3.8,0) {برج}; \node[blkD] (a) at (0,0) {هوای بیرون};
+  \foreach \u/\v/\h/\l in {p/x/$46.7$/$38.0$, x/t/$37.2$/$30.0$} {
+    \draw[flow, draw=c2] ([yshift=2.5mm]\u.west) -- node[note, above] {\h} ([yshift=2.5mm]\v.east);
+    \draw[flow, draw=c1] ([yshift=-2.5mm]\v.east) -- node[note, below] {\l} ([yshift=-2.5mm]\u.west); }
+  \draw[flow, draw=cInk, line width=1.4pt] (t.west) -- node[note, above] {$10\ \mathrm{MW}$} (a.east);
+  \node[note] at (9.5,-1.35) {مدار اول}; \node[note] at (5.7,-1.35) {مدار دوم}; \node[note] at (1.9,-1.35) {هوا و بخار};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% "The way of an atom": six stations from the beam to the measurement, right to
+% left. Shared body of ch28-way.tex; Part IV chapters (29 onward) can reuse it.
+% Before \input, define one switch per station, "on" (lit) or "off":
+%   \WA beam or neutrons   \WB target   \WC atoms made
+%   \WD decay and impurities   \WE vial   \WF measurement
+\def\wayon{on}
+\tikzset{
+  way/.style    = {draw=cInkB, line width=0.6pt, rounded corners=2pt, minimum width=16.5mm,
+                   minimum height=15mm, text width=14.5mm, align=center, inner sep=1mm,
+                   font=\footnotesize, text=cInk},
+  wayoff/.style = {way, draw=cRule, fill=white, text=cMuted}}
+\newcommand{\WayBox}[5]{% x, switch, colour, name, text
+  \ifx#2\wayon \node[way, fill=#3!16, draw=#3, line width=0.9pt] (#4) at (#1,0) {#5};%
+  \else \node[wayoff] (#4) at (#1,0) {#5};\fi}
+\babelsublr{\begin{tikzpicture}
+  \WayBox{11.0}{\WA}{c1}{wa}{باریکه یا نوترون}
+  \WayBox{8.8}{\WB}{c2}{wb}{هدف}
+  \WayBox{6.6}{\WC}{c3}{wc}{اتم‌های ساخته‌شده}
+  \WayBox{4.4}{\WD}{c4}{wd}{واپاشی و ناخالصی}
+  \WayBox{2.2}{\WE}{cInkB}{we}{ویال}
+  \WayBox{0}{\WF}{c1}{wf}{اندازه‌گیری}
+  \foreach \u/\v in {wa/wb, wb/wc, wc/wd, wd/we, we/wf} \draw[flow, draw=c5] (\u) -- (\v);
+\end{tikzpicture}}

@@ -1,0 +1,22 @@
+Lesson f2: Darcy pressure drop, clean and with a cake (A-990)
+flow ............................. 5.00 m3/h
+filter area ...................... 0.50 m2
+face velocity q = Q/A ............ 2.7778 mm/s
+clean pressure drop mu q L / k ... 18.869 kPa
+
+captured mass rate (all the released oxide) .. 0.2238 g/d
+cake mass per area  m/A, its pressure drop, and the total
+days   m/A g/m2   dp cake kPa   dp total kPa   ratio to clean
+   30     13.426       12.667        31.536        1.671
+  100     44.752       42.222        61.092        3.238
+  365    163.346      154.112       172.981        9.167
+  730    326.693      308.224       327.093       17.335
+
+cake mass per area that doubles the drop .. 20.000 g/m2
+= mass on the whole filter ....... 10.000 g
+days to that mass ................ 44.7 d
+
+flow through a fixed pump (more flow, same filter): dp ~ q
+  flow x0.5: clean drop   9.435 kPa
+  flow x1.0: clean drop  18.869 kPa
+  flow x2.0: clean drop  37.739 kPa

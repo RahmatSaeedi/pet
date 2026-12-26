@@ -1,0 +1,7 @@
+WE 46-6: bar 12 mm, ratio 0.015, tank wall 0.4 m, 4 m of water
+l_t (mm) ......................... 200.0
+steel stress (MPa) ............... 184.5
+w (mm) ........................... 0.1845
+flow, zeta 0.04 (L/d per m) ...... 197.2
+flow, zeta 0.05 (L/d per m) ...... 246.5
+flow, zeta 0.125 (L/d per m) ..... 616.1

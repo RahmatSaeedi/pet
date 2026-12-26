@@ -1,0 +1,41 @@
+DS-II task 4: kinetics parameters and feedback (owner Ch 12, 13)
+
+(a) Kinetics, ANL LEU benchmark data (book dollar)
+beta_eff ......................... 0.007275
+Lambda ........................... 43.74 us
+one dollar ....................... 727.5 pcm
+mean delay of delayed neutrons ... 12.625 s
+sum beta_i / lambda_i ............ 0.09185 s
+lambda-bar = beta / sum .......... 0.0792 1/s
+Lambda / beta (prompt time scale) .. 6.012 ms
+inhour unit (period 1 h) ......... 2.527 pcm
+stable period at +0.1 $ (inhour) .. 94.28 s
+  small-rho estimate ell_eff/rho .. 126.3 s
+Lambda in s; sum to 7 digits ..... 0.00004374, 0.0918503 s
+ell_eff = Lambda + sum ........... 0.0918941 s
+stable period at +0.01 $ (inhour) .. 1227 s
+  small-rho estimate ell_eff/rho .. 1263 s
+stable period at +0.5 $ .......... 5.371 s
+period at exactly 1 $ ............ 126.5 ms
+1/lambda_1, longest family ....... 78.74 s
+negative period after -10 $ ...... 79.05 s
+
+(b) Feedback, ANL LEU tables 38 -> 50 C (Ch 13)
+water temperature ................ -8.07 pcm/K
+water density .................... -12.29 pcm/K
+fuel temperature (Doppler) ....... -2.58 pcm/K
+isothermal sum ................... -22.93 pcm/K
+  in cents per kelvin ............ -3.15 c/K
+Doppler sqrt(T) fit, b ........... -94.76 pcm/sqrt(K)
+power coefficient (two-node) ..... -13.38 pcm/MW
+  at half flow ................... -25.86 pcm/MW
+power defect 0 -> 10 MW .......... -133.8 pcm
+  in dollars ..................... -0.184 $
+
+(c) What the feedback means for targets (final-state theorem)
+power change per pcm at 10 MW .... 0.0748 MW
+Te target absorption worth (Ch 11) .. -14.46 pcm
+  in cents ....................... -1.988 c
+  power change if only it is removed .. 1.08 MW
+  stable period of that step, no feedback .. 600 s
+  small-rho estimate ell_eff/rho .. 636 s

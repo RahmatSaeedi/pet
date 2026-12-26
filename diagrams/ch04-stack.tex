@@ -1,0 +1,19 @@
+% Chapter 4: where the atoms of a Mo-99 column are, after a complete elution.
+% Stacked shares: Mo-99, Tc-99m, Tc-99. Data: diagrams/data/ch04-stack.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=64mm, xmin=0, xmax=72, ymin=0, ymax=1.0,
+      ymajorgrids=false,
+      xlabel={زمان پس از شویش کامل (ساعت)}, ylabel={کسری از اتم‌های آغازین},
+      xtick={0,12,24,36,48,60,72}, ytick={0,0.25,0.5,0.75,1}]
+    \addplot[draw=none, fill=c4!30] table[x=t, y=one, col sep=comma] {data/ch04-stack.csv} \closedcycle;
+    \addplot[draw=c2, line width=0.8pt, fill=c2!70] table[x=t, y=n12, col sep=comma] {data/ch04-stack.csv} \closedcycle;
+    \addplot[draw=c1, line width=0.8pt, fill=c1!22] table[x=t, y=n1, col sep=comma] {data/ch04-stack.csv} \closedcycle;
+    \node[text=cInk, font=\small] at (axis cs:24,0.38) {$^{99}\mathrm{Mo}$};
+    \node[text=cInk, font=\small] at (axis cs:57,0.80) {$^{99}\mathrm{Tc}$};
+    \node[text=cInk, font=\small, anchor=west] (tc) at (axis cs:33,0.955) {$^{99m}\mathrm{Tc}$};
+    \draw[cInk, line width=0.5pt] (axis cs:33.5,0.925) -- (axis cs:27,0.785);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

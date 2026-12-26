@@ -1,0 +1,29 @@
+Two-group constants read as factors (EIR, LEU fresh)
+p2 = S12/(Sa1+S12) ............... 0.77392
+(eta f)2 = nuSf2/Sa2 ............. 1.84287
+eps2 = 1 + nuSf1 Sa2/(nuSf2 S12) .. 1.14738
+k_inf = eps2 p2 (eta f)2 ......... 1.63644
+share of k_inf from fast-group fission .. 0.1285
+
+Leakage, ANL buckling 7.8367e-03 1/cm2
+L1^2 = D1/(Sa1+S12) .............. 47.20 cm2
+L2^2 = D2/Sa2 .................... 2.473 cm2
+P_FNL = 1/(1+L1^2 B2) ............ 0.72997
+P_TNL = 1/(1+L2^2 B2) ............ 0.98099
+k_inf P_FNL P_TNL ................ 1.17183
+k_eff exact two-group bare ....... 1.17475
+P_FNL = exp(-L1^2 B2) ............ 0.69078
+k with exp(-L1^2 B2) ............. 1.10893
+P_FNL = exp(-tau B2), Ch 8 age 39.63 cm2 .. 0.73303
+k with exp(-tau B2), Ch 8 age .... 1.17675
+
+One generation, per 1000 fission neutrons (heterogeneous factors)
+step                        neutrons
+--------------------------  --------
+born fast                     1000.0
+after fast fission x eps      1005.7
+not leaked fast x P_FNL        734.2
+escaped resonances x p         684.9
+not leaked thermal x P_TNL     671.9
+absorbed in uranium x f        607.2
+new fission neutrons x eta    1236.2

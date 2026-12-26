@@ -1,0 +1,17 @@
+Z total .......................... 0.04149 pu on 1 MVA
+R and X .......................... 0.00704 + j0.04089
+X/R at the fault ................. 5.809
+initial symmetrical I_k .......... 36.53 kA
+peak factor kappa ................ 1.5823
+peak current i_p ................. 81.74 kA
+with c = 1 (no voltage factor) ... 34.79 kA
+i_p with c = 1 ................... 77.85 kA
+fault level S_k = sqrt3 V I_k .... 25.31 MVA
+
+numeric first peak, worst-case closing .. 78.10 kA
+steady-state peak sqrt2 V/Z ...... 49.20 kA
+
+withstand constant k ............. 143.0 A s^0.5 / mm2
+min area for I_k and t = 0.1 s ... 80.8 mm2
+min area for I_k and t = 0.5 s ... 180.6 mm2
+min area for I_k and t = 1.0 s ... 255.4 mm2

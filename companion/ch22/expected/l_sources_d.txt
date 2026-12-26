@@ -1,0 +1,7 @@
+Heat stored above the inlet temperature at 10 MW (two-node, Ch 13)
+coolant mean rise T_c - T_in ..... 4.34 K
+fuel above coolant T_f - T_c ..... 13.28 K
+stored in fuel node .............. 1.060 MJ
+stored in channel water .......... 0.881 MJ
+total stored ..................... 1.941 MJ
+decay energy in the first 10 s ... 4.885 MJ

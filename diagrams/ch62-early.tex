@@ -1,0 +1,16 @@
+% Chapter 62: lesson f-longlead: five items ordered on day 90; who is late on day 340.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{scope}[x=0.027cm]
+  \foreach \d in {0,90,180,270,340,420} {\draw[cGridline, line width=0.4pt] (\d,0.6) -- (\d,-4.3); \node[note] at (\d,-4.6) {$\d$};}
+  \foreach \y/\n/\l in {0/الف/330, -0.9/ب/310, -1.8/ج/270, -2.7/د/330, -3.6/ه/210}{
+    \draw[draw=c1, fill=c1!18, line width=0.7pt] (90,{\y+0.28}) rectangle ({min(340,90+\l)},{\y-0.28});
+    \node[note, text=cInk, anchor=west] at (430,\y) {قلم \n};}
+  \foreach \y/\e in {0/420, -0.9/400, -1.8/360, -2.7/420} \draw[draw=c5, fill=c5!45, line width=0.7pt] (340,{\y+0.28}) rectangle (\e,{\y-0.28});
+  \draw[sLimit] (340,0.6) -- (340,-4.3); \draw[sLimit] (90,0.6) -- (90,-4.3);
+  \node[note, text=cInk, anchor=south] at (340,0.65) {روز نیاز}; \node[note, text=cInk, anchor=south] at (90,0.65) {نقشه نهایی};
+  \end{scope}
+  \node[note] at (6,-5.1) {روز پس از نخستین روز سفارش};
+\end{tikzpicture}}
+\end{document}

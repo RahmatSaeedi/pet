@@ -1,0 +1,12 @@
+% Chapter 39: activity of key nuclides at shutdown.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=9mm, ymode=log, log origin=infty, ymin=1e13, ymax=1e17, xmin=0.4, xmax=6.6, width=120mm,
+     xtick={1,...,6}, xticklabels={{Kr-88},{Xe-133},{I-131},{I-133},{Cs-137},{Sr-90}}, ylabel={فعالیت در خاموشی ($\mathrm{Bq}$)}]
+    \addplot[draw=c1, fill=c1!45] coordinates {(1,1.036e16) (2,2.079e16) (3,8.990e15) (4,2.085e16) (5,3.351e14) (6,3.115e14)};
+    \draw[cInkB, densely dashed] (axis cs:4.6,1.913e16) -- (axis cs:5.4,1.913e16);
+    \node[note, text=cInk, align=center, anchor=south] at (axis cs:5.2,2.6e16) {فعالیت اشباع سزیم ۱۳۷:\\$57$ برابر مقدار کنونی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

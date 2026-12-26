@@ -1,0 +1,26 @@
+% Chapter 11: HRR teaching model, traverse along x through the trap row:
+% fast and thermal flux and importance, fast values = 1 at the trap centre.
+% Data: diagrams/data/ch11-traverse.csv (companion/ch11/we5_hrr_model.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-48.6, xmax=48.6, ymin=0, ymax=1.75,
+      xtick={-40,-30,...,40}, ytick={0,0.5,1,1.5},
+      xlabel={مختصه $x$ در امتداد ردیف تله شار (cm)},
+      ylabel={مقدار نسبی}]
+    \fill[c3!10] (axis cs:-4.05,0) rectangle (axis cs:4.05,1.75);
+    \draw[sLimit] (axis cs:-24.3,0) -- (axis cs:-24.3,1.75);
+    \draw[sLimit] (axis cs:24.3,0) -- (axis cs:24.3,1.75);
+    \node[note, anchor=south] at (axis cs:0,1.58) {تله شار};
+    \node[note, anchor=south] at (axis cs:-14,1.58) {قلب};
+    \node[note, anchor=south] at (axis cs:14,1.58) {قلب};
+    \node[note, anchor=south] at (axis cs:36,1.58) {آب};
+    \node[note, anchor=south] at (axis cs:-36,1.58) {آب};
+    \addplot[s1] table[x=x, y=p1, col sep=comma] {data/ch11-traverse.csv};
+    \addplot[s2] table[x=x, y=p2, col sep=comma] {data/ch11-traverse.csv};
+    \addplot[s3] table[x=x, y=a1, col sep=comma] {data/ch11-traverse.csv};
+    \addplot[s4] table[x=x, y=a2, col sep=comma] {data/ch11-traverse.csv};
+    \legend{$\phi_1$, $\phi_2$, $\phi_1^\dagger$, $\phi_2^\dagger$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

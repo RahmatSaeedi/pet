@@ -1,0 +1,22 @@
+two plans by hand: trips x distance (m)
+pair  trips  dA  n dA  dB  n dB
+----  -----  --  ----  --  ----
+S-R      18  12   216  12   216
+R-U      18  20   360   8   144
+U-H      36  12   432  12   432
+U-S      54   8   432   4   216
+S-K      16  12   192   8   128
+trips a day ...................... 142
+plan A = RHK/WSU: walk ........... 1632 m/d
+  per technologist ............... 408 m/d
+  patients together .............. 864 m/d
+  crossings of routes / bag passes a day .. 5 / 9
+     patient R-U  x  bag H-W
+     patient R-U  x  bag W-V
+     patient S-E  x  bag U-W
+     patient S-E  x  bag H-W
+     patient S-E  x  bag W-V
+plan B = RUW/KSH: walk ........... 1136 m/d
+  per technologist ............... 284 m/d
+  patients together .............. 576 m/d
+  crossings of routes / bag passes a day .. 0 / 0

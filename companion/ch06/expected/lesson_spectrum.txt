@@ -1,0 +1,9 @@
+Illustrative spectra at 311.15 K; joining at 5 kT, fission above 1e+06 eV
+
+position     phi_th    f   phi_epi   phi tot  <0.5eV    epi  >0.1M    >1M
+---------  --------  ---  --------  --------  ------  -----  -----  -----
+flux trap  1.60e+14   23  6.96e+12  3.10e+14   0.629  0.274  0.097  0.045
+in-core    3.10e+13  5.4  5.74e+12  1.38e+14   0.315  0.506  0.179  0.083
+graphite   6.00e+13   60  1.00e+12  8.75e+13   0.811  0.139  0.049  0.023
+pneumatic  1.00e+13  150  6.67e+10  1.28e+13   0.914  0.064  0.022  0.010
+fluxes in n/(cm2 s); phi_epi per unit lethargy; shares of phi tot

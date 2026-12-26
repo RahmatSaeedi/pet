@@ -1,0 +1,28 @@
+# =====================================================================
+#  Chapter 68 overlay of data/nuclear-data.yml (decommissioning).
+#  Adds keys only. Retrieved 2026-12-05 from the IAEA LiveChart API
+#  (https://nds.iaea.org/relnsd/v1/data?fields=ground_states&nuclides=...),
+#  which serves ENSDF/NUBASE ground-state data. Tag (a) for every value:
+#  an evaluated library, read from the API response on the date above.
+#  * Fe-55  half-life 2.744 a (unc 0.009), EC 100 %  (ENSDF cut-off 30-Apr-2007)
+#  * C-14   half-life 5700 a (unc 30), B- 100 %      (ENSDF cut-off 1-Jul-1990)
+#  * Fe-54  abundance 5.845 atom %                    (ENSDF cut-off 20-Jun-2014)
+#  * C-13   abundance 1.06 atom % (unc 0.06)          (NIST table of neutron scattering lengths and cross
+#                                                     sections, page of carbon, read 2026-12-24)
+#  Nothing else in this file. Half-lives already held by the book (Co-60,
+#  Ni-63, Ni-59, Mn-54, H-3, Cs-137, Eu-152) are read from their own owners.
+# =====================================================================
+
+nuclides:
+  Fe-55:
+    half_life: {value: 2.744, unc: 0.009, unit: a, source: "ENSDF via IAEA LiveChart API (Huo Junde, cut-off 30-Apr-2007), accessed 2026-12-05"}
+    decay:
+      - {mode: EC, br: 100}
+  C-14:
+    half_life: {value: 5700, unc: 30, unit: a, source: "ENSDF via IAEA LiveChart API (F. Ajzenberg-Selove, cut-off 1-Jul-1990), accessed 2026-12-05"}
+    decay:
+      - {mode: B-, br: 100}
+
+abundance:
+  C-13: {value: 1.06, unc: 0.06, source: "NIST Center for Neutron Research, neutron scattering lengths and cross sections, carbon, accessed 2026-12-24"}
+  Fe-54: {value: 5.845, source: "ENSDF via IAEA LiveChart API (Yang Dong and Huo Junde, cut-off 20-Jun-2014), accessed 2026-12-05"}

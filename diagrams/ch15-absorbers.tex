@@ -1,0 +1,20 @@
+% Chapter 15: share of each metal in the absorption of the Ag-In-Cd blade in
+% three energy groups. Numbers: companion/ch15/expected/l_materials.txt and
+% diagrams/data/ch15-absorbers.csv (group 1 of the file = highest energy).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=0.55mm, font=\small]
+  \foreach \v in {0,25,50,75,100} {\draw[cGridline] (0,\v) -- (122,\v); \node[note, anchor=east] at (-2,\v) {$\v$};}
+  \node[note, rotate=90] at (-14,50) {سهم از جذب (درصد)};
+  \foreach \x/\cd/\inn in {10/68.84/80.80, 50/1.80/83.96, 90/1.85/19.61} {
+    \filldraw[fill=c1!45, draw=c1] (\x,0) rectangle (\x+22,\cd);
+    \filldraw[fill=c2!40, draw=c2] (\x,\cd) rectangle (\x+22,\inn);
+    \filldraw[fill=cInkB!25, draw=cInkB] (\x,\inn) rectangle (\x+22,100);}
+  \node at (21,34) {کادمیم ۶۹}; \node[font=\footnotesize] at (21,74.8) {ایندیم ۱۲}; \node[font=\footnotesize] at (21,90.4) {نقره ۱۹};
+  \node at (61,43) {ایندیم ۸۲}; \node[font=\footnotesize] at (61,92) {نقره ۱۶};
+  \node[font=\footnotesize] at (101,10.7) {ایندیم ۱۸}; \node at (101,60) {نقره ۸۰};
+  \node[anchor=north, align=center] at (21,-3) {گروه حرارتی\\ زیر $0.625\ \mathrm{eV}$\\ پویش آزاد $0.14\ \mathrm{cm}$};
+  \node[anchor=north, align=center] at (61,-3) {$0.625$ تا\\ $1.86\ \mathrm{eV}$\\ پویش آزاد $0.27\ \mathrm{cm}$};
+  \node[anchor=north, align=center] at (101,-3) {$1.86\ \mathrm{eV}$ تا\\ $5.5\ \mathrm{keV}$\\ پویش آزاد $2.3\ \mathrm{cm}$};
+\end{tikzpicture}}
+\end{document}

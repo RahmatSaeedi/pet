@@ -1,0 +1,26 @@
+% Chapter 10: flux depression in the benchmark trap by a homogenized thermal
+% absorber dSa2 (fixed power). Points: finite-volume results (WE 10-10);
+% line: the one-parameter balance model 1/(1 + dSa2/S_eff), S_eff fitted;
+% total: total absorption rate in the targets relative to its ceiling.
+% Data: diagrams/data/ch10-load.csv, ch10-load-points.csv
+% (companion/ch10/lessons.py, lesson h).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=0.06, ymin=0, ymax=1.05,
+      scaled x ticks=false,
+      xtick={0,0.01,0.02,0.03,0.04,0.05,0.06},
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      ytick={0,0.2,0.4,0.6,0.8,1},
+      xlabel={سطح مقطع جذب افزوده هدف‌ها $\Delta\Sigma_{a2}$ ($\mathrm{cm^{-1}}$)},
+      ylabel={نسبت}]
+    \addplot[s2] table[x=dsa, y=fit, col sep=comma] {data/ch10-load.csv};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] table[x=dsa, y=ratio, col sep=comma] {data/ch10-load-points.csv};
+    \addplot[s3] table[x=dsa, y expr=1-\thisrow{fit}, col sep=comma] {data/ch10-load.csv};
+    \draw[sLimit] (axis cs:0.0498,0) -- (axis cs:0.0498,0.5);
+    \node[note, anchor=south west, text=cInk] at (axis cs:0.021,0.72) {شار میانگین در تله شار، نسبت به تله شار بدون هدف};
+    \node[note, anchor=north west, text=cInk] at (axis cs:0.016,0.2) {جذب کل در هدف‌ها، نسبت به سقف آن};
+    \node[note, anchor=east] at (axis cs:0.0494,0.06) {$\Sigma_\mathrm{eff}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,26 @@
+Solid cylinder, uniform source (TeO2 capsule, constant kappa)
+q''' (from l_source) ............. 1.5274e+07 W/m3
+R ................................ 6.00 mm
+q' = q''' pi R^2 ................. 1727.4 W/m
+surface temperature T_s (chain, He) .. 59.6 C
+kappa_eff of pressed TeO2 at T_s .. 1.2606 W/(m K)
+(He in the pores, kappa_He) ...... 0.1673 W/(m K)
+dT_c = q'''R^2/(4 kappa) ......... 109.04 K
+dT_c = q'/(4 pi kappa) ........... 109.04 K
+source shape factor f_c (l_mc_rings) .. 0.914
+dT_c = f_c q'/(4 pi kappa), first estimate .. 99.65 K
+surface heat flux q''(R) = q'''R/2 .. 45.82 kW/m2
+
+Same q per gram, other radii (TeO2): dT_c grows as R^2
+R mm  q' W/m  dT_c K
+----  ------  ------
+3.0    431.9   27.26
+6.0   1727.4  109.04
+12.0  6909.7  436.17
+
+target  q' W/m  kappa W/mK   dT_c K
+------  ------  ----------  -------
+TeO2    1727.4       1.261  109.043
+MoO3    1497.3       1.261   94.517
+Lu2O3     61.3       5.762    0.847
+Cu       279.9     401.000    0.056

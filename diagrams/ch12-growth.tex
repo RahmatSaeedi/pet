@@ -1,0 +1,22 @@
+% Chapter 12: the puzzle. Relative power after k = 1.001: prompt neutrons only
+% (8e9 in one second, a vertical line here), mean-generation estimate with a
+% period of 92 s, and the six-group answer with the prompt jump (ANL data).
+% Data: diagrams/data/ch12-growth.csv (companion/ch12/l_story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-1.5, xmax=120, ymin=0, ymax=10, clip=true,
+      xlabel={زمان پس از تغییر $k$ (s)}, ylabel={توان نسبی $n/n_0$},
+      xtick={0,20,40,60,80,100,120}, ytick={0,1,2,4,6,8,10}]
+    \addplot[s5, solid, line width=1.4pt] coordinates {(0,1) (0.1,10)};
+    \addplot[s2] table[x=t, y=avg, col sep=comma] {data/ch12-growth.csv};
+    \addplot[s1, line width=1.5pt] table[x=t, y=full, col sep=comma] {data/ch12-growth.csv};
+    \fill[c1] (axis cs:60,3.724) circle (2pt);
+    \draw[sLimit] (axis cs:0,3.724) -- (axis cs:60,3.724) -- (axis cs:60,0);
+    \node[note, anchor=south] at (axis cs:48,3.8) {یک دقیقه: $3.7$ برابر};
+    \node[note, anchor=west, text=cInk, text width=36mm] at (axis cs:3,7) {فقط نوترون آنی:\\ هشت میلیارد برابر\\ در یک ثانیه};
+    \node[note, anchor=east, text=cInk] at (axis cs:95,7.0) {جواب کامل};
+    \node[note, anchor=west] at (axis cs:82,1.5) {برآورد با زمان میانگین نسل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

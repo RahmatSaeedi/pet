@@ -1,0 +1,38 @@
+Region of the puzzle (invented patients)
+                  before  after
+----------------  ------  -----
+city               0.800  0.850
+villages           0.400  0.500
+village fraction   0.100  0.400
+region             0.760  0.710
+
+change of the region ............. -0.050
+from the groups (new mix) ........ +0.070
+from the mix (old shares) ........ -0.120
+the other split: old mix, new shares ... +0.055, -0.105
+village fraction above which it falls .. 0.2571
+village patients with 900 city ... 312
+fixed weights, old mix ........... 0.760 -> 0.815 (+0.055)
+fixed weights, new mix ........... 0.640 -> 0.710 (+0.070)
+
+The 500 people who were not in the table before, counted before as well:
+none of them on time before ...... 0.507
+all of them on time before ....... 0.840
+after ............................ 0.710
+equal if on time before .......... 305.0 of 500
+with 100 people still waiting .... before 0.475 ... 0.850, after 0.666
+old villages 30 %, newcomers 54 % ...... 0.500
+
+The rule of the plan on this table (rise, twice its standard error)
+city ............................. 0.050, 0.0357: larger than chance
+villages ......................... 0.100, 0.1061: not larger than chance
+
+How often does the region fall although both groups rise? (400000 draws, seed
+  7373)
+shares and mixes anything .............. 4.81 % (se 0.03)
+rise 0-10 points, mix moves <= 0.1 ..... 3.48 % (se 0.03)
+same, mix moves <= 0.3 ................. 13.71 % (se 0.05)
+same, mix moves <= 1 ................... 25.60 % (se 0.07)
+same, mix unchanged .................... 0.00 % (se 0.00)
+rise 0-2 points, mix moves <= 0.3 ...... 34.10 % (se 0.07)
+rise 0-30 points, mix moves <= 0.3 ..... 3.27 % (se 0.03)

@@ -1,0 +1,18 @@
+% Chapter 11, lesson i-onegroup: two shortcuts divided by the two-group worth
+% at four positions (P1 = 1 by definition): the square of the thermal flux and
+% a one-group model. Data: diagrams/data/ch11-onegroup.csv (figs_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=66mm, ymode=log, xmin=1.5, xmax=5.5, ymin=0.15, ymax=12,
+      xtick={2,3,4,5}, xticklabels={{P2\\ گوشه پر از آب},{P3\\ گرافیت},{P4\\ آب، گام اول},{P5\\ آب، گام دوم}},
+      xticklabel style={align=center, font=\footnotesize, text=cInk},
+      ytick={0.2,0.5,1,2,5,10}, yticklabels={$0.2$,$0.5$,$1$,$2$,$5$,$10$},
+      ylabel={نسبت برآورد به مقدار دوگروهی}, legend style={at={(0.5,-0.28)}}]
+    \draw[cInk, line width=0.8pt] (axis cs:1.5,1) -- (axis cs:5.5,1);
+    \addplot[only marks, mark=*, mark size=2.8pt, color=c2] table[x expr=\thisrow{i}-0.1, y expr=\thisrow{sq}/\thisrow{g2}, col sep=comma] {data/ch11-onegroup.csv};
+    \addplot[only marks, mark=square*, mark size=2.6pt, color=c4] table[x expr=\thisrow{i}+0.1, y expr=\thisrow{g1}/\thisrow{g2}, col sep=comma] {data/ch11-onegroup.csv};
+    \legend{مربع شار حرارتی, مدل تک‌گروهی}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,9 @@
+rods   peak  z peak  T_b there   z_w  T_w max  T_m max  upper half  upstream
+----  -----  ------  ---------  ----  -------  -------  ----------  --------
+100   1.311    29.8      47.13  23.2    81.53    84.06       1.000     0.646
+67    1.497    23.2      47.84  18.8    86.65    89.57       0.759     0.656
+50    1.622    19.2      48.45  15.8    90.39    93.58       0.618     0.673
+33    1.647    14.8      49.97  12.2    92.17    95.43       0.633     0.731
+z cm above the bottom of the fuel; water enters at z = 60;
+'upper half' = mean power of the upper (inlet) half of the plate
+'upstream' = share of the plate power made above z_w; s = 30 - z

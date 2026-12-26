@@ -1,0 +1,15 @@
+% Chapter 20: where 1000 m3/h go: shares of the standard elements, the control elements and the bypass (teaching model). Values: companion/ch20/expected/we2_network.txt, l_figs.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % bar of length 12 = 100 %: 80.2, 17.5 (of which slots 5.56), 2.3
+  \fill[c1!35, draw=c1] (12,0) rectangle (2.376,1.1);
+  \fill[c3!35, draw=c3] (2.376,0) rectangle (0.943,1.1);
+  \path[pattern=north east lines, pattern color=c3, draw=c3] (0.943,0) rectangle (0.276,1.1);
+  \fill[c5!55, draw=c5] (0.276,0) rectangle (0,1.1);
+  \node[text=cInk, align=center] at (7.2,0.55) {۲۱ مجموعه استاندارد: $80.2$ درصد};
+  \draw[flowinfo] (1.66,-0.65) -- (1.66,-0.05); \node[anchor=north, text=cInk, align=center] at (2.9,-0.65) {کانال‌های چهار\\ مجموعه کنترل: $11.9$};
+  \draw[flowinfo] (0.61,1.75) -- (0.61,1.15); \node[anchor=south, text=cInk, align=center] at (1.9,1.75) {شکاف‌های جاذب: $5.6$};
+  \draw[flowinfo] (0.14,-0.65) -- (0.14,-0.05); \node[anchor=north, text=cInk, align=center] at (-0.1,-0.65) {کنارگذر:\\ $2.3$};
+\end{tikzpicture}}
+\end{document}

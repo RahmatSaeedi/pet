@@ -1,0 +1,17 @@
+% Chapter 26: review of an experiment as a chain: the book stops before the decision (right to left)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+
+  \tikzset{c/.style={minimum width=23mm, minimum height=14mm, text width=21mm, align=center}}
+  \node[blkA, c] (a) at (12.8,0) {توصیف آزمایش};
+  \node[blkA, c] (b) at (9.9,0) {فهرست خطرها};
+  \node[blkA, c] (d) at (7.0,0) {تحلیل، با فرض‌ها};
+  \node[blkB, c] (e) at (3.6,0) {بازنگری به دست شخص مستقل};
+  \node[blkB, c] (f) at (0.7,0) {تصمیم مسئول};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flowinfo] (e.south) -- ++(0,-0.6) -| node[note, pos=0.25, below] {پرسش‌های بی‌پاسخ برمی‌گردند} (a.south);
+  \draw[boundary] (5.75,1.35) rectangle (14.15,-2.1); \node[note, anchor=south] at (9.95,1.4) {کار این کتاب، روی کاغذ};
+  \node[note, anchor=south] at (2.15,1.4) {بیرون از این کتاب};
+\end{tikzpicture}}
+\end{document}

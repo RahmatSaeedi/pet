@@ -1,0 +1,45 @@
+tube radius a .................... 3.0 cm
+tube length L .................... 600 cm
+normalisation of the distance density .. 1.000000
+
+z cm     axis/phi_in  mean exact  mean/axis  grid/exact   dx/z
+-------  -----------  ----------  ---------  ----------  -----
+0.001     4.9983e-01  4.9904e-01     0.9984      8.1887  25.00
+0.010     4.9833e-01  4.9280e-01     0.9889      1.3257   2.50
+0.030     4.9500e-01  4.8191e-01     0.9735      1.0081   0.83
+0.100     4.8334e-01  4.5245e-01     0.9361      1.0000   0.25
+1.000     3.4189e-01  2.6657e-01     0.7797      1.0000   0.03
+3.000     1.4645e-01  1.1611e-01     0.7928      1.0000   0.01
+10.000    2.1087e-02  1.9931e-02     0.9452      1.0000   0.00
+30.000    2.4814e-03  2.4633e-03     0.9927      1.0000   0.00
+100.000   2.2485e-04  2.2470e-04     0.9993      1.0000   0.00
+grid = 120-node Gauss grid; dx = a/120 = 0.025 cm; the integrand has width z
+physical ceiling of the flux for a one-sided isotropic inlet: 0.5 phi_in
+grid value at z = 0.001 cm (ceiling 0.5) .. 4.0865
+
+nodes   dx cm    ratio  step change  true error
+-----  ------  -------  -----------  ----------
+24     0.1250  0.86128                   +1.51%
+48     0.0625  0.86045       -0.10%      +1.41%
+120    0.0250  0.85632       -0.48%      +0.93%
+step change = what a node-to-node comparison would report;
+true error = against the exact route below (same side, so the step hides it)
+
+exact route: integrated / disc, quadrature .. 0.8484475
+  quadrature error estimate ...... 4.7e-14
+closed form, mean chord, L >> a .. 0.8484475
+  closed form / quadrature - 1 ... -3.7e-08
+limit L -> infinity: 8/(3 pi) .... 0.8488264
+Monte Carlo ratio (ray tracing) .. 0.84810
+  standard error ................. 0.00072
+  histories ...................... 4,000,000
+  (MC - exact) / standard error .. -0.49
+
+Ar-41 per s, disc (axis) model ... 5.9484e+08 1/s
+Ar-41 per s, cross-section integrated .. 5.0469e+08 1/s
+integrated / axis model .......... 0.8484
+axis model above integrated (integrated base) .. +0.1786
+integrated below axis model (axis-model base) .. -0.1516
+bound / integrated ............... 472.6
+bound / axis model (lesson d2) ... 401.0
+same isotropic one-sided inlet, no walls, no scattering in the tube

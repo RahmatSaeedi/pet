@@ -1,0 +1,48 @@
+From the target to a delivered GBq (A-1366)
+F-18 half-life (nuclear data) .... 109.77 min
+decay during synthesis (35 min) .. 0.8017
+decay-corrected synthesis yield .. 0.65
+decay during transport ........... 0.5665
+delivered over end of bombardment .. 0.2952
+activity per dose at injection (Chapter 43) .. 0.250 GBq
+end-of-bombardment activity per dose .. 0.8469 GBq
+doses per a ...................... 4310
+delivered activity per a ......... 1077.5 GBq
+end-of-bombardment activity per a .. 3650.1 GBq
+target-hours at 167 GBq per h .... 21.86 h
+target-hours at the 20000-dose capacity .. 101.42 h
+
+Cost per delivered GBq at the Chapter 5 steady state (r = 0.08)
+cost per dose .................... 886.28 cu
+cost per delivered GBq ........... 3545.1 cu/GBq
+cost per EOB GBq ................. 1046.5 cu/GBq
+
+Transport time: the two bounds on the cost per delivered GBq
+h    delivered/EOB  EOB needed x  all fixed  variable only  all prop.
+---  -------------  ------------  ---------  -------------  ---------
+0.5         0.4312        0.6846     3545.1         3488.4     2427.1
+1.0         0.3568        0.8274     3545.1         3514.1     2933.3
+1.5         0.2952        1.0000     3545.1         3545.1     3545.1
+2.0         0.2443        1.2086     3545.1         3582.7     4284.5
+3.0         0.1672        1.7653     3545.1         3682.9     6258.1
+4.0         0.1145        2.5784     3545.1         3829.3     9140.9
+
+Scanner electricity per exam: Chapter 52's FOUR kW figures, none averaged
+each read BY NAME from Chapter 52; the key is printed beside the load
+which load, and the key it comes from            kW  cu per exam
+---------------------------------------------  ----  -----------
+scan average (elec.we_inputs.we5.scan_avg_kW)  12.0        0.576
+effective (connected x demand 0.8)             14.4        0.691
+connected (elec.loads scanner P_kW)            18.0        0.864
+idle (elec.scanner.P_idle_kW)                   6.0        0.288
+widest spread: connected minus scan average .. 0.288 cu per exam
+   as a share of the cost per dose .. 3.250e-04
+the two Chapter 52 loads that are BOTH called average .. 18.0 and 12.0 kW
+   the larger over the smaller ... 1.500
+   their spread as a share of the cost per dose .. 3.250e-04
+
+Scanners behind the demand (IAEA planning figure 2000 scans per a)
+scanners to deliver Q0 doses ..... 2.155
+Chapter 43 capacity figure ....... 2250
+Chapter 43 planning figure ....... 2000
+scanners at the Chapter 43 capacity figure .. 1.916

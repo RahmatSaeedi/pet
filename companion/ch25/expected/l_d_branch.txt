@@ -1,0 +1,26 @@
+Te-130(n,g): ground state Te-131 (25 min) and isomer Te-131m
+capture rate per Te-130 atom ..... 3.3774e-11 1/s
+isomer fraction f ................ 0.0540
+Te-131m half-life ................ 33.25 h
+Te-131m beta / IT branching ...... 0.741
+
+Te-131 directly .................. 0.9460
+Te-131m beta ..................... 0.0400
+Te-131m IT, Te-131 ............... 0.0140
+sum of the three paths ........... 1.0000
+
+Inventory at the end of a 5 d irradiation of 1 g natural TeO2
+Te-130 atoms in the target ....... 1.2859e+21
+I-131 activity at EOB ............ 14.8573 GBq
+Te-131m activity at EOB .......... 2.1530 GBq
+Te-131 activity at EOB ........... 41.6422 GBq
+atoms still to become I-131 ...... 0.0311 x I-131
+
+t h  A(I-131) GBq  A(Te-131m) GBq  N_I / N_I(EOB)
+---  ------------  --------------  --------------
+0         14.8573          2.1530          1.0000
+12        14.3953          1.6765          0.9689
+24        13.8497          1.3055          0.9322
+48        12.7886          0.7916          0.8608
+96        10.8383          0.2910          0.7295
+168        8.3977          0.0649          0.5652

@@ -1,0 +1,35 @@
+Loss of forced cooling (outside conductance x f) at t = 0
+h factor  shutdown  T_c 10 s  T_c 60 s  T_c 300 s
+--------  --------  --------  --------  ---------
+1.0             no     163.9     164.0      164.0
+1.0            yes     115.7      66.3       57.8
+0.1             no     185.9     306.7      340.7
+0.1            yes     132.0     109.8       84.1
+0.0             no     196.7     584.9      > 733
+0.0            yes     140.2     221.1      528.0
+h = 0 at power: centre reaches 733 C at .. 78.8 s
+(melting temperature of TeO2 is a material property, not a limit;
+ the constant-kappa model is meaningless above it)
+delayed gamma fraction at 60 s (Ch 22) .. 0.2117
+trap-water capture photons in the TeO2 heating (stop at shutdown) .. 0.146 W/g
+photon heating that decays after shutdown .. 3.484 W/g
+mean target temperature at the start .. 111.7 C
+centre at the start .............. 163.8 C
+hand count from the mean: (733 - mean)/rate .. 78.8 s
+hand count from the centre: (733 - centre)/rate .. 72.2 s
+diffusion time R^2 rho cp / kappa .. 52.9 s
+shutdown, full cooling: heating at 60 s / heating at power .. 0.1994
+  quasi-steady centre at 60 s .... 64.7 C
+no cooling, shutdown: mean delayed fraction over 0-60 s .. 0.246
+  hand: mean target T at 60 s = mean + qg avg 60/cp .. 221.5 C
+h = 0 with shutdown, Way-Wigner: T_c 300 s .. 399.2 C
+Flow only to 1/10 of its value: laminar, outside Dittus-Boelter
+Re at 1/10 of the flow ........... 1824
+laminar Nu, flat channel heated on one side (Ch 21) .. 5.385
+laminar h = Nu k / D_h ........... 564 W/(m2 K)
+film dT, laminar ................. 82.1 K
+outer wall, laminar (bulk + rise + film) .. 122.8 C
+saturation temperature at 1.7 bar .. 115.15 C
+inverse: h that brings the outer wall to saturation .. 617 W/(m2 K)
+  that is h at full flow divided by .. 18.0
+saturation slope near 1.7 bar (NIST, Ch 21) .. 1.81 K per 0.1 bar

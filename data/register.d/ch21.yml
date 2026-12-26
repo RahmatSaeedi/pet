@@ -1,0 +1,49 @@
+# Chapter 21 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Convective heat transfer and hot-channel analysis. Benchmark values are
+# reused from hrr (TECDOC-233/643) and hrr_safety13 / water13 (Ch 13); this
+# file adds NIST water data above 100 C and at saturation (tag b), published
+# correlation parameters (tag b) and the chapter's teaching values (tag c,
+# ledger ids A-400 ... A-419). Research note: research/ch21-notes.md.
+
+ch21_water:
+  title_fa: "خواص آب در ۱٫۷ بار بالای ۱۰۰ درجه و در اشباع (فصل ۲۱)"
+  water_isobar_hot:
+    {value: {T_C: [105, 110, 115], rho: [954.73, 950.96, 947.08], cp: [4.2216, 4.2283, 4.2356], mu: [0.00026749, 0.00025462, 0.00024284], k: [0.67897, 0.68036, 0.68145]}, unit: "C, kg/m3, kJ/(kg K), Pa s, W/(m K)", tag: b, name_fa: "ادامه جدول خواص آب مایع در ۱٫۷ بار از ۱۰۵ تا ۱۱۵ درجه", source: "NIST Chemistry WebBook, fluid properties of water (IAPWS-95), isobar 0.17 MPa, accessed 2026-11-28", note: "extends water13.nist_isobar (20-100 C, identical digits in the overlap)"}
+  sat_017:
+    {value: {T_C: 115.15, rho_l: 946.97, rho_v: 0.96976, h_fg_kJkg: 2215.58, sigma_Nm: 0.055941, k_l: 0.68147, mu_l: 0.00024250, cp_l_kJkgK: 4.2358}, unit: "C, kg/m3, kg/m3, kJ/kg, N/m, W/(m K), Pa s, kJ/(kg K)", tag: b, name_fa: "خواص آب و بخار اشباع در ۰٫۱۷ مگاپاسکال", source: "NIST Chemistry WebBook, saturation properties of water, 0.17 MPa, accessed 2026-11-28", note: "h_fg = h_v 2698.8 - h_l 483.22 kJ/kg"}
+  sat_1bar:
+    {value: {T_C: 99.726, p_MPa: 0.10043, rho_l: 958.55, rho_v: 0.59272, h_fg_kJkg: 2257.09, sigma_Nm: 0.058965, k_l: 0.67711, mu_l: 0.00028239, cp_l_kJkgK: 4.2154}, unit: "C, MPa, kg/m3, kg/m3, kJ/kg, N/m, W/(m K), Pa s, kJ/(kg K)", tag: b, name_fa: "خواص آب و بخار اشباع در حدود ۱ بار (سطر ۹۹٫۷۲۶ درجه جدول اشباع)", source: "NIST Chemistry WebBook, saturation table of water (pressure increments), row at 99.726 C / 0.10043 MPa, accessed 2026-12-11", note: "h_fg = h_v 2675.1 - h_l 418.01 kJ/kg; used only for the household-kettle comparison of lesson e-tangency (1.004 bar, not exactly 1 atm)"}
+  sat_curve:
+    {value: {p_bar: [1.5, 1.6, 1.7, 1.8, 1.9, 2.0], T_C: [111.35, 113.30, 115.15, 116.91, 118.60, 120.21]}, unit: "bar, C", tag: b, name_fa: "دمای اشباع آب میان ۱٫۵ و ۲ بار", source: "NIST Chemistry WebBook, saturation properties of water, 0.15-0.20 MPa, accessed 2026-11-28"}
+  if97_region4_n:
+    {value: [0.11670521452767e+4, -0.72421316703206e+6, -0.17073846940092e+2, 0.12020824702470e+5, -0.32325550322333e+7, 0.14915108613530e+2, -0.48232657361591e+4, 0.40511340542057e+6, -0.23855557567849e+0, 0.65017534844798e+3], unit: "-", tag: b, name_fa: "ضریب‌های معادله دمای اشباع بر حسب فشار (ناحیه ۴ فرمول‌بندی صنعتی IAPWS-IF97)", source: "Wagner et al., J. Eng. Gas Turbines Power 122 (2000) 150 (IAPWS-IF97), Region 4 backward equation", note: "checked against the NIST saturation points of sat_curve to 0.002 K (companion/ch21 test)"}
+
+ch21_corr:
+  title_fa: "پارامترهای منتشرشده رابطه‌های آغاز ناپایداری جریان، شار گرمای بحرانی و ضریب‌های کانال داغ"
+  whittle_forgan:
+    {value: {eta: 32.5, eta_mean: 24.93, eta_sd: 3.70, n_values: 74, lh_dh_range: [83, 191]}, unit: "-", tag: b, name_fa: "پارامتر ویتل–فورگان: مقدار پیشنهادی ۳۲٫۵ و میانگین و انحراف معیار ۷۴ مقدار اندازه‌گیری‌شده", source: "PLTEMP/ANL V4.2 guide (ANL/RERTR/TM-11-22 Rev. 1, 2015) App. VII pp. 124-126, input ETA p. 85; Whittle and Forgan, Nucl. Eng. Des. 6 (1967) 89"}
+  mirshak_range:
+    {value: {v_m_s: [1.52, 13.72], p_bar: [1.7, 5.8], dTsub_K: [5, 75], fit_error: 0.16}, unit: "m/s, bar, K, -", tag: b, name_fa: "بازه داده‌های رابطه میرشاک و خطای برازش آن", source: "PLTEMP/ANL V4.2 guide App. IV p. 98; Mirshak, Durant and Towell, DP-355 (1959)"}
+  sudo_kaminaga_range:
+    {value: {gap_mm: [2.25, 5.0], l_de: [8, 240], G_kg_m2s: [-25800, 6250], p_MPa: [0.1, 0.72], dTin_K: [1, 213], min_error: -0.33}, unit: "mm, -, kg/(m2 s), MPa, K, -", tag: b, name_fa: "بازه داده‌های طرح سودو–کامیناگا و کمینه خطای آن", source: "PLTEMP/ANL V4.2 guide App. IV pp. 104-105; Kaminaga, Yamamoto and Sudo, J. Nucl. Sci. Technol. 35 (1998) 943, pp. 944-945"}
+  pltemp_table_v1:
+    {value: {random: {meat_thickness: {Fq: 1.07, Ffilm: 1.07}, u235_homogeneity: {Fq: 1.20, Ffilm: 1.20}, u235_loading: {Fq: 1.03, Fbulk: 1.015, Ffilm: 1.03}, power_density: {Fq: 1.10, Fbulk: 1.05, Ffilm: 1.10}, channel_spacing: {Fbulk: 1.155, Ffilm: 1.03}, flow_distribution: {Fbulk: 1.20, Ffilm: 1.16}}, systematic: {power_measurement: {Fq: 1.05, Fbulk: 1.05, Ffilm: 1.05}, flow_measurement: {Fbulk: 1.10, Ffilm: 1.08}, heat_transfer_coefficient: {Ffilm: 1.20}}, printed_random: {Fq: 1.24, Fbulk: 1.26, Ffilm: 1.29}, printed_systematic: {Fq: 1.05, Fbulk: 1.16, Ffilm: 1.36}, printed_product: {Fq: 1.30, Fbulk: 1.45, Ffilm: 1.75}}, unit: "-", tag: b, name_fa: "جدول نمونه ضریب‌های کانال داغ راهنمای PLTEMP (زیرضریب‌های تصادفی و سیستماتیک و ترکیب‌های چاپ‌شده)", source: "PLTEMP/ANL V4.2 guide App. V (Feldman) Table V-1 p. 117", note: "a published worked example for a generic plate-fuel case, not HRR values; Fw column omitted"}
+  woodruff_example:
+    {value: {Fq: [1.07, 1.02, 1.20, 1.05, 1.10], Fq_printed: {mult: 1.51, stat: 1.24}, onb_kW: {none: 818, stat: 442, mult: 301}}, unit: "-, kW", tag: b, name_fa: "نمونه حل‌شده ضریب‌های کانال داغ وودراف و توان آغاز جوشش با سه روش", source: "Woodruff, ANL/RERTR/TM-28 (1997) p. 9"}
+  anl_margins_leu:
+    {value: {radial_local: 1.61, axial: 1.5, total_nuclear: 2.42, engineering: 1.58, onb_margin: 1.58, eta_min_cm3K_Ws: 234, dnb_margin_mirshak: 5.26}, unit: "-, cm3 K/(W s)", tag: b, name_fa: "حاشیه‌های گرمایی–آبی پایای منتشرشده ANL برای قلب تعادلی LEU مسئله ایمنی محک (بلوک آلومینیم در تله شار)", source: "IAEA-TECDOC-643 Vol. 2 App. A-2 (ANL), sec. 3.3, p. 36", note: "published analysis results of the equilibrium core of the safety problem (aluminium block in the trap, D-010) with its own factors; quoted for comparison only, not limits; never combined with the water-trap core of Ch 15/19"}
+  entrance_lengths:
+    {value: {hydro_slot: 0.011, hydro_tube: 0.056, thermal_slot_H: 0.0115439}, unit: "-", tag: b, name_fa: "طول ورودی بی‌بعد جریان آرام: هیدرودینامیکی شکاف و لوله، L/(D_h Re)، و گرمایی شکاف با شار یکنواخت روی هر دو دیواره و سرعت توسعه‌یافته، L/(D_h Re Pr)", source: "hydrodynamic: Chapter 20 (eq-ch20-entrance); thermal: Shah and Bhatti (1987) in Kakac, Shah and Aung (eds.), Handbook of Single-Phase Convective Heat Transfer, read as quoted in Crespi-Llorens and Galanis, Int. J. Heat Mass Transfer 115 (2017) 991, p. 999, opened 2026-12-11", note: "the handbook itself was not opened; value as quoted (D-937 category 1)"}
+
+ch21:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۲۱ (انتقال گرمای جابه‌جایی و تحلیل کانال داغ)"
+  gap_tolerance:
+    {value: {nominal_mm: 2.23, minus_mm: 0.10, friction_alpha: 0.2}, unit: "mm, mm, -", tag: c, name_fa: "رواداری آموزشی فاصله دو صفحه (۲٫۲۳ منهای ۰٫۱۰ میلی‌متر) و نمای رینولدز در قانون اصطکاک", ledger: A-400, note: "illustrative tolerance; not a manufacturing specification"}
+  hcf_teaching:
+    {value: {random: {meat_thickness: {Fq: 1.07}, u235_homogeneity: {Fq: 1.10}, u235_loading: {Fq: 1.03, Fbulk: 1.015}, power_density_calc: {Fq: 1.10, Fbulk: 1.05}, flow_distribution: {Fbulk: 1.10, Fh: 1.079}}, systematic: {power_measurement: {Fq: 1.05, Fbulk: 1.05}, flow_measurement: {Fbulk: 1.05, Fh: 1.040}, h_correlation: {Fh: 1.20}}}, unit: "-", tag: c, name_fa: "جدول آموزشی زیرضریب‌های کانال داغ برای قلب همایون (به‌علاوه زیرضریب فاصله دو صفحه از رواداری آموزشی)", ledger: A-401, note: "structure of PLTEMP Table V-1 and Woodruff TM-28; values chosen for teaching, several equal to the published examples; the channel-gap subfactors are computed from A-400 (or read from Ch 20); flow subfactors on h are (1+X)^0.8 (Woodruff TM-28 p. 7); not HRR data"}
+  monte_carlo:
+    {value: {n: 20000, seed: 20261128, k_sigma: 2.0}, unit: "-", tag: c, name_fa: "نمونه‌گیری مونت‌کارلو ضریب‌های کانال داغ: تعداد نمونه، دانه و فرض این‌که هر رواداری دو انحراف معیار است", ledger: A-402}
+  scans:
+    {value: {T_in_C: [30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50], flow_frac: [1.0, 0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3, 0.25, 0.2]}, unit: "C, -", tag: c, name_fa: "بازه‌های آموزشی دمای ورودی و کسر دبی برای سنجش حساسیت حاشیه‌ها", ledger: A-403, note: "teaching scans only; no operating range is implied"}
+  model_choices:
+    {value: {h_corr: "Dittus-Boelter", p_hot_channel_bar: 1.7, chf_subcooling: "heated exit (Mirshak)", eta_base: 32.5, n_axial: 241}, unit: "", tag: c, name_fa: "انتخاب‌های مدل آموزشی کانال داغ: رابطه پایه h، فشار کانال، زیرسردی در میرشاک، پارامتر ویتل–فورگان پایه و شمار گره‌های محوری", ledger: A-404}

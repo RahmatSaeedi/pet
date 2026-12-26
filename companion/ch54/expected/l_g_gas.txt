@@ -1,0 +1,12 @@
+oxygen, ambient and target ....... 20.9 %
+target ........................... 14.0 %
+vented: ln(y0/y) ................. 0.4007
+sealed: y0/y - 1 ................. 0.4929
+room volume ...................... 192.0 m3
+agent volume, vented ............. 76.93 m3
+agent volume, sealed ............. 94.63 m3
+sealed / vented .................. 1.2300
+small-change check ln(1+x) at y0/y=1.05 .. 0.9758
+vented, target 16 % .............. 51.29 m3
+vented, target 12 % .............. 106.53 m3
+vented, target 10 % .............. 141.54 m3

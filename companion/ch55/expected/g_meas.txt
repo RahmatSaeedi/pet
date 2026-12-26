@@ -1,0 +1,19 @@
+g-meas: below the level, with an uncertain reading
+u ................................ 0.1803
+1 + k u .......................... 1.2966
+largest reading .................. 0.7713 Bq/g
+extra half-lives ................. 0.3747
+extra wait F-18 .................. 41.1 min
+extra wait Co-58 ................. 26.6 d
+extra wait Ge-68 ................. 101.5 d
+extra wait Co-60 ................. 721.4 d
+reading 0.25: upper .............. 0.324 Bq/g
+reading 0.50: upper .............. 0.648 Bq/g
+reading 0.80: upper .............. 1.037 Bq/g
+reading 0.95: upper .............. 1.232 Bq/g
+reading 0.80: extra half-lives ... 0.053
+four counts: u ................... 0.1250
+four counts: 1 + k u ............. 1.2056
+floor of many counts ............. 1.1645
+largest reading over the level, upper .. 1.037 extra F-18 5.8 min, Co-60 102 d
+two errors with one common cause: u .. 0.25

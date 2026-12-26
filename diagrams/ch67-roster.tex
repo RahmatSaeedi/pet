@@ -1,0 +1,11 @@
+% Chapter 67: a complete meeting: two kinds of week against independent absence
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=66mm, xmin=0.7, xmax=5.3, ymin=0, ymax=1.05, xtick={1,2,3,4,5}, ytick={0,0.5,1}, yticklabels={$0$,$0.5$,$1$}, xlabel={تعداد کسانی که هر وظیفه را بلدند}, ylabel={احتمال کامل بودن نشست}]
+    \addplot[s2, mark=*, mark size=1.6pt, mark options=solid] coordinates {(1,0.0996) (2,0.5422) (3,0.7326) (4,0.8340) (5,0.9043)};
+    \addplot[s1, mark=square*, mark size=1.5pt, mark options=solid] coordinates {(1,0.0292) (2,0.4463) (3,0.8182) (4,0.9504) (5,0.9871)};
+    \legend{غیبت‌های هم‌زمان (دو نوع هفته),غیبت‌های مستقل با همان میانگین حضور}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

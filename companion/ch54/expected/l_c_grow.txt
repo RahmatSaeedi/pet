@@ -1,0 +1,13 @@
+t-squared growth: Q = alpha t^2  (alpha in kW/s^2)
+class      alpha  t100kW s  t1MW s  Q60 kW  Q120 kW
+---------  -----  --------  ------  ------  -------
+slow       0.003     182.6   577.4    10.8     43.2
+medium     0.012     91.29   288.7    43.2    172.8
+fast       0.047     46.13   145.9   169.2    676.8
+ultrafast   0.19     22.94   72.55     684     2736
+
+fast: ratio t1MW / t100kW ........ 3.1623
+sqrt(10) ......................... 3.1623
+fast: doubling of t .............. 4.0000
+alpha ratio fast / medium ........ 3.9167
+time ratio medium / fast to 1 MW .. 1.9791

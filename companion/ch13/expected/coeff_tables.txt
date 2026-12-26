@@ -1,0 +1,26 @@
+ANL LEU tables, drho relative to 38 C (TECDOC-643 G-1 Tables 4-6)
+
+effect   max |drho - (1/k38 - 1/k)|
+-------  --------------------------
+water T                    4.62e-07
+density                    3.70e-06
+Doppler                    4.70e-07
+
+Mean coefficient from 38 C to T_hi, pcm/C (1 pcm = 1e-5)
+range        water T  density  Doppler
+-----------  -------  -------  -------
+38 -> 50 C    -8.067  -12.292   -2.575
+38 -> 75 C    -7.973  -14.668   -2.562
+38 -> 100 C   -7.873  -17.355   -2.527
+38 -> 200 C        -        -   -2.412
+
+isothermal sum 38->50 C .......... -22.933 pcm/C
+  in dollars ..................... -3.152 cents/C
+isothermal sum 38->100 C ......... -27.755 pcm/C
+ratio (38->100)/(38->50) ......... 1.210
+
+Doppler law drho = a + b sqrt(T_K), fitted to Table 6
+b ................................ -94.764 pcm/sqrt(K)
+largest residual ................. 2.147 pcm
+local slope at 38 C, b/(2 sqrt T) .. -2.6861 pcm/C
+local slope at 200 C ............. -2.1783 pcm/C

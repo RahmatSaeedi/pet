@@ -1,0 +1,9 @@
+n = low-burnup (5 %) elements moved next to the trap, swapped
+with 45 % elements from the edge (same element set)
+n        k   trap flux  max RxL    at       W4
+-  -------  ----------  -------  ----  -------
+0  1.05821  1.6295e+14    1.876  r3c3  -0.1447
+1  1.06252  1.6515e+14    2.531  r3c4  -0.1426
+2  1.06691  1.6725e+14    2.552  r3c4  -0.1404
+3  1.07145  1.6932e+14    2.574  r5c3  -0.1382
+4  1.07606  1.7128e+14    2.539  r3c3  -0.1359

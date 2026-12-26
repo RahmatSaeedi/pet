@@ -1,0 +1,16 @@
+% Chapter 26: gold total cross section and flux inside two foils near 4.9 eV. Data: data/ch26-lump.csv (l_figures.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=top, height=48mm, ymode=log, xmin=3, xmax=7, ymin=10, ymax=100000, ytick={10,100,1000,10000,100000}, xtick={3,4,5,6,7}, xticklabels={}, ylabel={$\sigma_\mathrm t$ (بارن)}]
+    \addplot[sInk] table[x=E, y=st, col sep=comma] {data/ch26-lump.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.below south west)}, yshift=-3mm, anchor=above north west, height=58mm, xmin=3, xmax=7, ymin=0, ymax=1.05, xtick={3,4,5,6,7}, ytick={0,0.2,0.4,0.6,0.8,1},
+      xlabel={انرژی نوترون ($\mathrm{eV}$)}, ylabel={شار درون بر شار رسنده}]
+    \addplot[s1] table[x=E, y=g25, col sep=comma] {data/ch26-lump.csv};
+    \addplot[s2] table[x=E, y=g100, col sep=comma] {data/ch26-lump.csv};
+    \draw[cInkB] (axis cs:5.12,0.55) -- (axis cs:5.6,0.55) node[right, note] {ورقه $25\ \mathrm{\mu m}$};
+    \draw[cInkB] (axis cs:5.24,0.40) -- (axis cs:5.6,0.32) node[right, note] {ورقه $100\ \mathrm{\mu m}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

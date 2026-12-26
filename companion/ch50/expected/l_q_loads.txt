@@ -1,0 +1,32 @@
+Lessons e4, e5: the ionic load with the balance of the lesson, and its range
+  low   kL 1.00e-06 m/s  kL A 0.086 m3/h  C/Cs 0.019  air 0.0212 eq/d
+  lake  kL 8.61e-06 m/s  kL A 0.744 m3/h  C/Cs 0.142  air 0.1594 eq/d
+  high  kL 2.00e-05 m/s  kL A 1.728 m3/h  C/Cs 0.277  air 0.3116 eq/d
+make-up, corrosion upper, gibbsite .. 0.0020, 0.0373, 0.0051 eq/d
+low end .......................... 0.0283 eq/d
+low air with the upper corrosion .. 0.0605 eq/d
+middle ........................... 0.1987 eq/d
+high end ......................... 0.3510 eq/d
+ceiling, no gas left in the water .. 0.4706 eq/d
+air grows by ..................... 14.7
+sum grows by ..................... 5.8
+  share of air at the base ....... 0.350
+  1 + (n - 1) s .................. 5.80
+corrosion current x 0.1 and x 10 .. 0.0269 to 0.3962 eq/d
+make-up x 10 ..................... 0.0787 eq/d
+j that gives 0.05 with the low kL .. 0.072 uA/cm2
+
+mixed bed 20 L, equal sites: of each kind .. 14.6 eq
+load on anion sites, cation sites .. 0.161, 0.039 eq/d
+front of the anion resin at the outlet after .. 81 d
+front of the cation resin ........ 332 d
+the simple count (36 eq, one capacity) .. 162 d
+  its anion load alone ........... 200 d
+anion front over the range of the air .. 42 to 563 d
+70 % of the anion sites .......... 63 d
+
+with bicarbonate taken too: C/Cs .. 0.087
+  air load ....................... 0.170 eq/d
+  the most it can still grow ..... 1.09
+film thickness D/kL .............. 0.30 mm
+CO2 comes back with V/(kL A) ..... 11 d

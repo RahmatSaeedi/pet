@@ -1,0 +1,22 @@
+% Chapter 14: production and removal of Xe-135 at full-power equilibrium, per
+% 100 xenon atoms. Arrow widths proportional to the rate (4 is drawn with its
+% own width too). gamma_I/gamma = 0.96, s = 0.792 (expected/l_xenon.txt).
+\input{_preamble}
+% \fatarrow{tail x}{head x}{y}{half width}{options}: block arrow
+\newcommand{\fatarrow}[5]{%
+  \pgfmathsetmacro{\fxh}{ifthenelse(#1>#2,#2+6,#2-6)}%
+  \filldraw[#5] (#1,#3+#4) -- (\fxh,#3+#4) -- (\fxh,#3+#4+2.2) -- (#2,#3) -- (\fxh,#3-#4-2.2) -- (\fxh,#3-#4) -- (#1,#3-#4) -- cycle;}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=1mm, font=\small]
+  \node[blk, minimum width=30mm, minimum height=52mm, draw=c2, line width=1.2pt, fill=c2!9, text width=28mm] (x) at (0,0) {\textbf{زنون ۱۳۵}\\[1mm] در قلب};
+  \fatarrow{60}{17}{-5}{11.5}{fill=c3!35, draw=c3}
+  \node[align=center] at (41,-5) {واپاشی ید: ۹۶};
+  \fatarrow{60}{17}{19}{0.5}{fill=c2!60, draw=c2}
+  \node[anchor=south] at (41,21.5) {ساخت مستقیم: ۴};
+  \fatarrow{-17}{-60}{-8}{9.5}{fill=c1!35, draw=c1}
+  \node[align=center] at (-35,-8) {جذب نوترون: ۷۹};
+  \fatarrow{-17}{-60}{16}{2.5}{fill=c4!35, draw=c4}
+  \node[anchor=south] at (-37,20) {واپاشی زنون: ۲۱};
+  \node[font=\small\bfseries] at (41,33) {ورود: ۱۰۰}; \node[font=\small\bfseries] at (-37,33) {خروج: ۱۰۰};
+\end{tikzpicture}}
+\end{document}

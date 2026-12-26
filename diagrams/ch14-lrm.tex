@@ -1,0 +1,15 @@
+% Chapter 14: published table minus fitted line, in reactivity.
+% Data: diagrams/data/ch14-lrm.csv (companion/ch14/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=60mm, xmin=2, xmax=53, ymin=-650, ymax=450, ybar, bar width=6mm,
+      xtick={5,10,...,50}, ytick={-600,-400,-200,0,200,400}, axis x line*=bottom,
+      xlabel={سوختگی (درصد)}, ylabel={جدول منهای خط ($\mathrm{pcm}$)}]
+    \addplot[fill=c1!40, draw=c1] table[x=B, y=d, col sep=comma] {data/ch14-lrm.csv};
+    \draw[cInk, line width=0.8pt] (axis cs:2,0) -- (axis cs:53,0);
+    \node[note, text=cInk] at (axis cs:27.5,390) {خط کمتر از جدول می‌دهد};
+    \node[note, text=cInk] at (axis cs:27.5,-330) {دو سر: خط بیشتر از جدول می‌دهد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+state                 decides  1  2  3  4  5  6
+----------------  -----------  -  -  -  -  -  -
+no_open_file           campus  2  3  -  -  -  -
+waiting                campus  -  3  -  -  1  -
+campus_review          campus  -  -  4  5  6  5
+joint_review      joint_board  -  -  -  5  6  5
+regulator_review    regulator  -  -  -  3  6  -
+follow_up              campus  -  3  -  -  1  -
+events: 1 new_request; 2 review_starts; 3 partner_joins; 4 file_transferred; 5
+  review_ends; 6 decider_absent
+rules 15 of 36, empty 21; unreachable [], no way back []
+events without a rule in state: {1: [2, 3, 4, 5, 6], 2: [3, 4, 5], 3: [1, 2,
+  4, 5, 6], 4: [1, 2, 6], 5: [1], 6: [1, 2, 5, 6]}
+the decider changes in 8 cells
+three people, 8 cases of presence: none 1, exactly one 3, two or three 4;
+  ordered list gives one decider in 7

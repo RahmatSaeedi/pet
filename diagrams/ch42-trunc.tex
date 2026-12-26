@@ -1,0 +1,12 @@
+% Chapter 42: lesson d-trunc: untruncated and truncated laws. Data: ch42-trunc.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=60mm, ymode=log, xmin=4.5, xmax=7.6, ymin=5e-4, ymax=1.2, xlabel={بزرگا $M$}, ylabel={سهم زمین‌لرزه‌های بزرگ‌تر از $M$}]
+    \addplot[s2] table[x=M, y=untrunc, col sep=comma] {data/ch42-trunc.csv};
+    \addplot[s1, unbounded coords=jump, restrict y to domain=-8:1] table[x=M, y=trunc, col sep=comma] {data/ch42-trunc.csv};
+    \draw[sLimit] (axis cs:7.3,5e-4) -- (axis cs:7.3,0.03);
+    \node[note, text=cInk, anchor=south] at (axis cs:7.2,0.033) {$M_\mathrm{max}=7.3$}; \node[note, text=cInk, anchor=west] at (axis cs:5.9,0.12) {بدون بریدگی}; \node[note, text=cInk, anchor=east] at (axis cs:6.75,0.0035) {بریده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

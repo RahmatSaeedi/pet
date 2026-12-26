@@ -1,0 +1,27 @@
+% Chapter 17 map: seven stations, right to left, two rows; the five
+% supplementary lessons on dashed lines.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{st/.style={draw=#1, fill=#1!9, rounded corners=2pt, line width=0.8pt, minimum width=35mm, minimum height=19mm, align=center, inner sep=1.5mm},
+           dp/.style={draw=cInkB, densely dashed, fill=white, rounded corners=2pt, line width=0.6pt, minimum width=35mm, align=center, inner sep=1.2mm, font=\footnotesize, text=cInk}}
+  \node[st=c1] (a) at (12.6,0) {\textbf{خطا و حساسیت}\\[0.5mm] \footnotesize خطای مستقل و مشترک؛\\ \footnotesize اثر یک درصد تغییر ورودی};
+  \node[st=c1] (b) at (8.4,0) {\textbf{قاعده ساندویچ}\\[0.5mm] \footnotesize همبستگی، ماتریس\\ \footnotesize کوواریانس و منشأ آن};
+  \node[st=c2] (c) at (4.2,0) {\textbf{شار الحاقی}\\[0.5mm] \footnotesize دو بار حل به جای هزار بار؛\\ \footnotesize $k$، ارزش، شار در تله شار};
+  \node[st=c2] (d) at (0,0) {\textbf{نمونه‌گیری تصادفی}\\[0.5mm] \footnotesize انحراف معیار نمونه،\\ \footnotesize نمونه همبسته};
+  \node[st=c3] (e) at (0,-3.4) {\textbf{حدهای آماری}\\[0.5mm] \footnotesize حد تحمل، آماره ترتیبی،\\ \footnotesize فرمول ویلکس};
+  \node[st=c3] (f) at (4.2,-3.4) {\textbf{آزمایش و داده}\\[0.5mm] \footnotesize ترکیب اندازه‌گیری\\ \footnotesize با کتابخانه};
+  \node[st=c4] (g) at (8.4,-3.4) {\textbf{بودجه‌ها}\\[0.5mm] \footnotesize بودجه $k$ و زنجیره\\ \footnotesize شار تا فعالیت};
+  \node[st=c4] (h) at (12.6,-3.4) {\textbf{آنچه بیرون می‌ماند}\\[0.5mm] \footnotesize منبعی که در بودجه\\ \footnotesize نوشته نشده است};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g); \draw[flow] (g) -- (h);
+  \node[dp] (b1) at (8.4,1.8) {جهت‌های اصلی کوواریانس};
+  \node[dp] (c1) at (4.2,1.8) {اهمیت تعمیم‌یافته};
+  \node[dp] (d1) at (0,1.8) {رتبه‌بندی ورودی‌ها از نمونه‌ها};
+  \node[dp] (f1) at (4.2,-5.3) {معرف بودن آزمایش};
+  \node[dp] (f2) at (0,-5.3) {چند داده، چند آزمایش};
+  \draw[cInkB, densely dashed] (b) -- (b1); \draw[cInkB, densely dashed] (c) -- (c1); \draw[cInkB, densely dashed] (d) -- (d1);
+  \draw[cInkB, densely dashed] (f) -- (f1) -- (f2);
+  \node[note, anchor=west] at (6.6,-5.3) {خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,60 @@
+% Chapter 42: map: five heads; supplementary lessons in dashed boxes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lesson/.style={blk, minimum width=27mm, text width=25.5mm, minimum height=9mm, font=\footnotesize, inner sep=1mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=27mm, text width=25mm] (a) at (12.8,0) {شمردن};
+  \node[blkB, minimum width=27mm, text width=25mm] (b) at (9.6,0) {زمین‌لرزه};
+  \node[blkC, minimum width=27mm, text width=25mm] (c) at (6.4,0) {بیشینه‌ها};
+  \node[blkD, minimum width=27mm, text width=25mm] (d) at (3.2,0) {باد و حادثه\\بیرونی};
+  \node[blkWarn, minimum width=27mm, text width=25mm] (e) at (0,0) {داده و\\مقایسه};
+  \node[lesson, draw=c1] (a1) at (12.8,-1.6) {بسامد فراگذشت};
+  \draw[flow, draw=cInkB] (a) -- (a1);
+  \node[lesson, draw=c1] (a2) at (12.8,-2.8) {احتمال در عمر};
+  \draw[cInkB, line width=0.5pt] (a1) -- (a2);
+  \node[lesson, draw=c1] (a3) at (12.8,-4.0) {دو نوع عدم قطعیت};
+  \draw[cInkB, line width=0.5pt] (a2) -- (a3);
+  \node[lesson, draw=c2] (b1) at (9.6,-1.6) {بزرگا و شتاب};
+  \draw[flow, draw=cInkB] (b) -- (b1);
+  \node[lesson, draw=c2] (b2) at (9.6,-2.8) {گوتنبرگ–ریشتر};
+  \draw[cInkB, line width=0.5pt] (b1) -- (b2);
+  \node[lesson, draw=c2] (b3) at (9.6,-4.0) {مدل حرکت زمین};
+  \draw[cInkB, line width=0.5pt] (b2) -- (b3);
+  \node[lesson, draw=c2] (b4) at (9.6,-5.2) {جمع خطر};
+  \draw[cInkB, line width=0.5pt] (b3) -- (b4);
+  \node[lesson, draw=c2] (b5) at (9.6,-6.4) {منحنی خطر};
+  \draw[cInkB, line width=0.5pt] (b4) -- (b5);
+  \node[lesson, draw=c2] (b6) at (9.6,-7.6) {بسامد خرابی};
+  \draw[cInkB, line width=0.5pt] (b5) -- (b6);
+  \node[extra, draw=c2] (b7) at (9.6,-8.8) {بزرگای بیشینه};
+  \draw[cInkB, line width=0.5pt] (b6) -- (b7);
+  \node[extra, draw=c2] (b8) at (9.6,-10.0) {هندسه چشمه};
+  \draw[cInkB, line width=0.5pt] (b7) -- (b8);
+  \node[extra, draw=c2] (b9) at (9.6,-11.2) {طیف خطر یکنواخت};
+  \draw[cInkB, line width=0.5pt] (b8) -- (b9);
+  \node[lesson, draw=c3] (c1) at (6.4,-1.6) {توزیع گامبل};
+  \draw[flow, draw=cInkB] (c) -- (c1);
+  \node[lesson, draw=c3] (c2) at (6.4,-2.8) {برازش سی عدد};
+  \draw[cInkB, line width=0.5pt] (c1) -- (c2);
+  \node[lesson, draw=c3] (c3) at (6.4,-4.0) {پراکندگی و برون‌یابی};
+  \draw[cInkB, line width=0.5pt] (c2) -- (c3);
+  \node[extra, draw=c3] (c4) at (6.4,-5.2) {شکل دنباله};
+  \draw[cInkB, line width=0.5pt] (c3) -- (c4);
+  \node[lesson, draw=c4] (d1) at (3.2,-1.6) {تندباد};
+  \draw[flow, draw=cInkB] (d) -- (d1);
+  \node[lesson, draw=c4] (d2) at (3.2,-2.8) {سقوط هواپیما};
+  \draw[cInkB, line width=0.5pt] (d1) -- (d2);
+  \node[lesson, draw=c4] (d3) at (3.2,-4.0) {انفجار تانکر};
+  \draw[cInkB, line width=0.5pt] (d2) -- (d3);
+  \node[lesson, draw=c4] (d4) at (3.2,-5.2) {داده هواشناسی};
+  \draw[cInkB, line width=0.5pt] (d3) -- (d4);
+  \node[lesson, draw=c4] (d5) at (3.2,-6.4) {غربال};
+  \draw[cInkB, line width=0.5pt] (d4) -- (d5);
+  \node[extra, draw=c5] (e1) at (0,-1.6) {فهرست ناقص};
+  \draw[flow, draw=cInkB] (e) -- (e1);
+  \node[extra, draw=c5] (e2) at (0,-2.8) {مقایسه ساختگاه‌ها};
+  \draw[cInkB, line width=0.5pt] (e1) -- (e2);
+  \foreach \u/\v in {a/b,b/c,c/d,d/e} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (3.2,-9.4) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

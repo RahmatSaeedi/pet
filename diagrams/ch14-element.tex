@@ -1,0 +1,28 @@
+% Chapter 14: heavy metal of one standard element before and at 50 % burnup.
+% Horizontal scale: 1950 g = 130 mm. Masses in g from the nine-nuclide chain
+% at constant power (l_numerics.py): U-235 195, U-236 31, U-238 1536,
+% plutonium 16; the rest, 171 g, has fissioned.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=0.0667mm, y=1mm, font=\small, lab/.style={font=\footnotesize, text=cInkB, align=center}]
+  % before
+  \filldraw[fill=cInkB!14, draw=cInkB] (0,24) rectangle (1560,36);
+  \filldraw[fill=c2!50, draw=c2] (1560,24) rectangle (1950,36);
+  \node at (780,30) {اورانیم ۲۳۸: $1560$};
+  \node at (1755,30) {اورانیم ۲۳۵: $390$};
+  \node[anchor=south west] at (0,36.5) {\textbf{مجموعه تازه}، $1950$ گرم اورانیم};
+  % after
+  \filldraw[fill=cInkB!14, draw=cInkB] (0,-4) rectangle (1536,8);
+  \filldraw[fill=c3!45, draw=c3] (1536,-4) rectangle (1552,8);
+  \filldraw[fill=c1!35, draw=c1] (1552,-4) rectangle (1583,8);
+  \filldraw[fill=c2!50, draw=c2] (1583,-4) rectangle (1779,8);
+  \filldraw[pattern=north east lines, pattern color=cInkB, draw=cInkB] (1779,-4) rectangle (1950,8);
+  \node at (768,2) {اورانیم ۲۳۸: $1536$};
+  \node at (1681,2) {$195$};
+  \node[anchor=south west] at (0,8.5) {\textbf{همان مجموعه در ۵۰ درصد}};
+  \draw[cInkB, line width=0.4pt] (1544,-4) -- (1120,-11) ; \node[lab, anchor=north] at (1080,-10.5) {پلوتونیم: $16$};
+  \draw[cInkB, line width=0.4pt] (1567,-4) -- (1440,-17) ; \node[lab, anchor=north] at (1430,-16.5) {اورانیم ۲۳۶: $31$};
+  \draw[cInkB, line width=0.4pt] (1864,-4) -- (1864,-11) ; \node[lab, anchor=north] at (1830,-10.5) {شکافته: $171$};
+  \draw[sLimit] (1779,8) -- (1779,24); \draw[sLimit] (1583,8) -- (1560,24);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,32 @@
+% Chapter 17: correlation matrix of the twelve group constants as a table of
+% squares. Data: ch17-corr.csv (lessons_puzzle.py).
+\input{_preamble}
+\usepackage{pgfplotstable}
+\begin{document}
+\pgfplotstableread[col sep=comma]{data/ch17-corr.csv}\cm
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \foreach \k in {0,...,143} {
+    \pgfplotstablegetelem{\k}{i}\of\cm \edef\ii{\pgfplotsretval}
+    \pgfplotstablegetelem{\k}{j}\of\cm \edef\jj{\pgfplotsretval}
+    \pgfplotstablegetelem{\k}{r}\of\cm \edef\rr{\pgfplotsretval}
+    \pgfmathtruncatemacro{\shade}{min(100,round(90*\rr))}
+    \pgfmathtruncatemacro{\isz}{\rr>0.001 ? 1 : 0}
+    \ifnum\isz=1
+      \filldraw[fill=c1!\shade, draw=cGridline] ({0.62*\jj},{-0.62*\ii}) rectangle ++(0.62,-0.62);
+    \else
+      \draw[cGridline] ({0.62*\jj},{-0.62*\ii}) rectangle ++(0.62,-0.62);
+    \fi
+  }
+  \foreach \k/\n in {1/{D_1}, 2/{D_2}, 3/{\Sigma_{a1}}, 4/{\Sigma_{a2}}, 5/{\nu\Sigma_{f1}}, 6/{\nu\Sigma_{f2}}, 7/{\Sigma_{12}}, 8/{D_1}, 9/{D_2}, 10/{\Sigma_{a1}}, 11/{\Sigma_{a2}}, 12/{\Sigma_{12}}} {
+    \node[anchor=east, text=cInk] at (0.55,{-0.62*\k-0.31}) {$\n$};
+    \node[anchor=south, text=cInk, rotate=60, anchor=west] at ({0.62*\k+0.28},-0.5) {$\n$};
+  }
+  \draw[cInk, line width=0.9pt] (0.62,{-0.62*8}) -- (8.06,{-0.62*8});
+  \draw[cInk, line width=0.9pt] ({0.62*8},-0.62) -- ({0.62*8},-8.06);
+  \node[text=cInk] at (-1.2,-2.8) {سوخت}; \node[text=cInk] at (-1.2,-6.5) {آب};
+  \foreach \x/\y/\v in {1/8/0.8, 2/9/0.8, 4/6/0.33, 4/11/0.06, 5/6/0.21, 7/12/0.9} {
+    \node[font=\scriptsize, text=cInk] at ({0.62*\y+0.31},{-0.62*\x-0.31}) {$\v$};
+    \node[font=\scriptsize, text=cInk] at ({0.62*\x+0.31},{-0.62*\y-0.31}) {$\v$};
+  }
+\end{tikzpicture}}
+\end{document}

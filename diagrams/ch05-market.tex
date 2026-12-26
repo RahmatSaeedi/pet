@@ -1,0 +1,28 @@
+% Chapter 5: weekly Mo-99 capacity of the six reactors of 2019 stacked and
+% the demand line; then the two largest removed. Data: diagrams/data/
+% ch05-market.csv; demand 10 000, with reserve 13 500 (A-092; NEA 2019).
+\input{_preamble}
+\usepackage{pgfplotstable}
+\begin{document}
+\pgfplotstableread[col sep=comma]{data/ch05-market.csv}\mtab
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=0.46cm, y=1cm]
+  % capacity axis to the left (right to left), unit 1000 six-day Ci per week
+  \foreach \v in {0,5,...,25} {\node[text=cMuted] at ({27-\v},0.85) {$\v$};
+     \draw[cGridline, line width=0.4pt] ({27-\v},0.6) -- ({27-\v},-4.2);}
+  \foreach \row/\from/\y in {0/0/0, 1/1/-1.5, 2/2/-3.0} {
+    \pgfmathsetmacro{\acc}{0}
+    \foreach \k in {\from,...,5} {
+      \pgfplotstablegetelem{\k}{cap}\of\mtab
+      \pgfmathsetmacro{\w}{\pgfplotsretval/1000}
+      \pgfmathsetmacro{\acn}{\acc+\w}
+      \pgfmathtruncatemacro{\shade}{60-9*\k}
+      \draw[white, line width=1pt, fill=c1!\shade] ({27-\acc},\y+0.2) rectangle ({27-\acn},\y-0.5);
+      \global\let\acc\acn}
+    \xdef\dummy{\acc}}
+  \draw[c5, line width=1.1pt] (17,0.6) -- (17,-4.2); \node[text=c5] at (17,-4.5) {نیاز جهان};
+  \draw[c2, line width=1.1pt, densely dashed] (13.5,0.6) -- (13.5,-4.2); \node[text=c2, anchor=east] at (14.3,-4.85) {نیاز با ذخیره ۳۵ درصدی};
+  \node[anchor=west, font=\small\bfseries] at (27.6,-0.15) {هر شش رآکتور};
+  \node[anchor=west, font=\small\bfseries] at (27.6,-1.65) {بدون بزرگ‌ترین};
+  \node[anchor=west, font=\small\bfseries] at (27.6,-3.15) {بدون دو بزرگ‌تر};
+\end{tikzpicture}}
+\end{document}

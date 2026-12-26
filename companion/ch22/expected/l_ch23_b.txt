@@ -1,0 +1,10 @@
+Start-up: delayed gamma power after t_on at power / equilibrium
+equilibrium delayed gamma (1e13 s), P/P0 .. 0.03072
+  as a share of Ch 23's power-on photons .. 0.374
+after start  WW total  sum gamma  photon heating x
+-----------  --------  ---------  ----------------
+1 min          0.5628     0.4135             0.781
+1 h            0.8088     0.7712             0.914
+1 d            0.9006     0.9151             0.968
+30 d           0.9516     0.9730             0.990
+(photon heating x = 1 - share x (1 - build-up), Ch 23's start-up form)

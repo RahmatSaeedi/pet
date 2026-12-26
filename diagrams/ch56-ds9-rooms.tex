@@ -1,0 +1,17 @@
+% Written by companion/ch56/ds9_fig.py; do not edit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, width=122mm, height=70mm, ybar, bar width=6mm, xmin=-0.55, xmax=3.55, ymin=-20, ymax=16,
+  xtick={0,1,2,3}, xticklabels={{هر سه بادزن\\کار می‌کنند},{دریچه‌های خروجی\\بسته},{دریچه ورودی\\بسته},{همه\\بسته}}, x tick label style={align=center, text=cInk, font=\footnotesize},
+  axis x line=bottom, ylabel={فشار نسبت به بیرون ($\mathrm{Pa}$)}, legend style={at={(0.5,-0.24)}, anchor=north, legend columns=3}]
+\addplot[draw=c1, fill=c1!55] coordinates {(0,2.9) (1,12.77) (2,-7.63) (3,-0.0)};
+\addlegendentry{راهرو}
+\addplot[draw=c3, fill=c3!55] coordinates {(0,-5.43) (1,11.01) (2,-12.94) (3,-0.0)};
+\addlegendentry{آزمایشگاه}
+\addplot[draw=c2, fill=c2!60] coordinates {(0,-10.08) (1,10.82) (2,-16.78) (3,-0.0)};
+\addlegendentry{سلول}
+\draw[draw=cInkB, line width=0.8pt] ({rel axis cs:0,0}|-{axis cs:0,0}) -- ({rel axis cs:1,0}|-{axis cs:0,0});
+\end{axis}
+\end{tikzpicture}}
+\end{document}

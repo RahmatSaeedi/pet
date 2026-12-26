@@ -1,0 +1,21 @@
+300 weight perturbations; each w_ij multiplied by exp(sigma z), z~N(0,1)
+
+sigma = 0.262 (low) ..............
+  best layout unchanged (or mirror) .. 0.623
+  mean regret of the base best layout .. 0.0108
+  standard error of that mean .... 0.0012
+  standard error of the unchanged share .. 0.028
+  share of draws with regret above 5 % .. 0.067
+  largest regret ................. 0.1198
+  mean Spearman over all arrangements .. 0.9904
+  smallest Spearman .............. 0.8894
+
+sigma = 0.693 (high) .............
+  best layout unchanged (or mirror) .. 0.360
+  mean regret of the base best layout .. 0.0720
+  standard error of that mean .... 0.0060
+  standard error of the unchanged share .. 0.028
+  share of draws with regret above 5 % .. 0.413
+  largest regret ................. 0.7051
+  mean Spearman over all arrangements .. 0.9111
+  smallest Spearman .............. 0.2877

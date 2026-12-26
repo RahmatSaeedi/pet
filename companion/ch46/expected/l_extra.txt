@@ -1,0 +1,213 @@
+Lessons e3, e4, f4, i3, i4: extra computed material
+E'_eff = E_eff/(1-nu) (GPa) ...... 17.500
+tau_1 (d) ........................ 3.1415
+
+e3: load combination on the two faces of the 7 m wall base
+hydrostatic, water face (+) (MPa) .. 1.4950
+thermal clamped bound, warm water (MPa) .. 1.5750
+  warm water, creep factor 0.5
+    water face -0.0800 MPa (-0.032 f_ct); outer  0.0800 ( 0.032)
+  cold water (reversed gradient), creep 0.5
+    water face  3.0700 MPa ( 1.228 f_ct); outer -3.0700 (-1.228)
+  warm water, no creep
+    water face -1.6550 MPa (-0.662 f_ct); outer  1.6550 ( 0.662)
+  cold water, no creep
+    water face  4.6450 MPa ( 1.858 f_ct); outer -4.6450 (-1.858)
+thermal / hydrostatic bending ratio .. 1.0535
+dT at which the two bendings cancel exactly (K) .. 17.085
+dT (reversed) at which tension on water face reaches f_ct (K) .. 11.486
+  along the height (cantilever, M(z) = rho g (h-z)^3/6), warm water:
+free top edge: vertical stress is zero; horizontal, uniaxial (MPa) .. 1.260
+   z/h   hydro water face  outer-face sum of the two pure cases  /f_ct
+   0.00         1.4950           0.0800   0.0320
+   0.25         0.6307           0.9443   0.3777
+   0.50         0.1869           1.3881   0.5553
+
+e4: thermal shock, water face stepped by 18 K, far face fixed, free plate
+  t (d)  surface (MPa)  /f_ct  far face (MPa)  sqrt(a t) (m)
+    0.02    -2.8011   -1.1204    -0.1684     0.0381
+    0.10    -2.4035   -0.9614    -0.3428     0.0852
+    0.30    -1.9343   -0.7737    -0.5164     0.1475
+    0.50    -1.6493   -0.6597    -0.5980     0.1905
+    1.00    -1.2062   -0.4825    -0.6672     0.2694
+    2.00    -0.7509   -0.3004    -0.6009     0.3810
+    3.00    -0.5123   -0.2049    -0.4703     0.4666
+    5.00    -0.2616   -0.1046    -0.2583     0.6024
+   10.00    -0.0529   -0.0212    -0.0529     0.8519
+   20.00    -0.0022   -0.0009    -0.0022     1.2047
+largest far-face stress (MPa) .... -0.6687
+at time (d) ...................... 1.100
+surface stress at t -> 0: E'_eff alpha dT (MPa) .. 3.1500
+steady linear-gradient bound E'_eff alpha dT/2 (MPa) .. 1.5750
+steady linear profile reached: max |T - line| (K) at 200 d .. 7.11e-15
+  force balance of the shock stress (free plate): integral of sigma over x
+    t  0.1 d: compression  -241.158, tension   241.158 kN/m
+      net   0.00000 kN/m, zero crossings at x (m): 0.1540, 1.0280
+    t  0.3 d: compression  -301.913, tension   301.913 kN/m
+      net  -0.00000 kN/m, zero crossings at x (m): 0.2130, 1.0530
+    t  0.5 d: compression  -311.685, tension   311.685 kN/m
+      net   0.00000 kN/m, zero crossings at x (m): 0.2430, 1.0730
+    t  0.7 d: compression  -306.234, tension   306.234 kN/m
+      net   0.00000 kN/m, zero crossings at x (m): 0.2620, 1.0900
+    t  1.0 d: compression  -287.424, tension   287.424 kN/m
+      net  -0.00000 kN/m, zero crossings at x (m): 0.2800, 1.1110
+    t  2.0 d: compression  -213.282, tension   213.282 kN/m
+      net  -0.00000 kN/m, zero crossings at x (m): 0.3110, 1.1490
+    t  3.0 d: compression  -155.169, tension   155.169 kN/m
+      net   0.00000 kN/m, zero crossings at x (m): 0.3220, 1.1630
+largest compressive force over a 0.01 d scan (kN/m) .. -311.685
+at time (d) ...................... 0.50
+
+f4: warm-up of the gamma-heated wall (mid case, 1 MeV)
+q0 (W/m3) ........................ 1047.647
+steady maximum (C) ............... 38.8275
+at depth (m) ..................... 0.0730
+  t (d)   T at hot point (C)  gap (K)  fraction of rise
+   0.100       30.5893     8.2382     0.5624
+   0.500       35.4323     3.3952     0.8197
+   1.000       36.6938     2.1336     0.8867
+   2.000       37.6040     1.2234     0.9350
+   3.141       38.0520     0.7754     0.9588
+   5.000       38.4151     0.4123     0.9781
+  10.000       38.7442     0.0833     0.9956
+  20.000       38.8240     0.0035     0.9998
+e-folding of the last mode: tau_1 (d) .. 3.1415
+gap at the hot point at t = 0 (K) .. 18.8275
+first time the gap is below 1 percent of that (d) .. 7.45
+same, in units of tau_1 .......... 2.372
+steady wall without heating at that depth (C) .. 37.1240
+steady excess due to the gamma heating (K) .. 1.7035
+  t (d)   excess of the heated wall over the unheated one (K)   fraction
+   0.100       0.7873                            0.4622
+   0.500       1.2771                            0.7497
+   1.000       1.4290                            0.8389
+   2.000       1.5440                            0.9064
+   3.141       1.6020                            0.9404
+   5.000       1.6494                            0.9683
+  10.000       1.6925                            0.9936
+  20.000       1.7030                            0.9997
+first time the excess reaches 95 percent of steady (d) .. 3.640
+same, in units of tau_1 .......... 1.159
+
+  photon effect by depth: share of its final value after a step in power,
+  and day of 95 percent (what is left after a stop = 1 - share)
+  depth (m)     1 h     4 h     6 h    12 h    24 h   95 % (d)
+    0.073     0.291   0.563   0.638   0.750   0.839     3.64
+    0.100     0.216   0.495   0.578   0.706   0.810     4.14
+    0.200     0.058   0.263   0.358   0.529   0.686     5.75
+    0.500     0.001   0.011   0.029   0.119   0.303     8.76
+    1.000     0.000   0.000   0.000   0.002   0.033    10.93
+  mean        0.040   0.113   0.149   0.235   0.360     8.98
+
+  heat flow through the faces during the warm-up (W/m2, + = leaving the wall)
+  t (d)   water face   air face   absorbed q0(1-e^-mu t)/mu   stored rate
+    0.001  -2017.502     -0.000      70.257              2087.760
+    0.010   -617.669      0.000      70.257               687.926
+    0.100   -157.952      0.000      70.257               228.209
+    0.300    -63.300      0.000      70.257               133.558
+    0.500    -33.591      0.000      70.257               103.849
+    1.000     -3.417      0.069      70.257                73.605
+    2.000     18.066      2.201      70.257                49.990
+    3.141     28.577      7.111      70.257                34.569
+    5.000     37.075     14.060      70.257                19.123
+   10.000     44.769     21.595      70.257                 3.894
+   20.000     46.635     23.460      70.257                 0.162
+   60.000     46.716     23.541      70.257                 0.001
+water face turns from absorbing to releasing heat at t (d) .. 1.101
+
+i3: the explicit scheme for the 2 m slab, Fo = a dt/dx2 = 0.4
+  nx  10 dx 0.2000 m steps     55 dt 0.21818 d peak  49.15432 K
+  nx  20 dx 0.1000 m steps    218 dt 0.05505 d peak  46.24434 K
+  nx  40 dx 0.0500 m steps    871 dt 0.01378 d peak  45.52924 K
+  nx  80 dx 0.0250 m steps   3484 dt 0.00344 d peak  45.35162 K
+series peak, 2 m (K) ............. 45.29254
+  grids 10/20/40: differences  2.90998  0.71510
+    r  4.069  log2 r  2.025  error estimate  0.23298 K
+  grids 20/40/80: differences  0.71510  0.17762
+    r  4.026  log2 r  2.009  error estimate  0.05870 K
+Richardson extrapolated peak from 20/40/80 (K) .. 45.29292
+series minus extrapolated (K) .... -0.00038
+  explicit scheme at nx = 20 for several Fo (largest |theta| in K)
+    Fo 0.40: steps   218, largest |theta|   4.6246e+01
+    Fo 0.49: steps   178, largest |theta|   4.6480e+01
+    Fo 0.51: steps   171, largest |theta|   4.6568e+01
+    Fo 0.60: steps   146, largest |theta|   5.1710e+18
+  largest stable explicit step: dt_max = dx2/(2a) (d)
+    nx  10: dt_max 0.27560 d, used 0.22048 d
+    nx  20: dt_max 0.06890 d, used 0.05512 d
+    nx  40: dt_max 0.01722 d, used 0.01378 d
+    nx  80: dt_max 0.00431 d, used 0.00344 d
+
+i4: film number for the 2 m slab, half thickness 1 m
+  hf     5.0 W/m2K: Bi = hf H/(2 k) =    2.941
+  hf    10.0 W/m2K: Bi = hf H/(2 k) =    5.882
+  hf    50.0 W/m2K: Bi = hf H/(2 k) =   29.412
+  hf  1000.0 W/m2K: Bi = hf H/(2 k) =  588.235
+  hf   5.0: core peak  50.2443 K at  3.64 d, face 21.2992
+    face/core 0.4239, face flux hf*theta  106.496 W/m2, k/hf  0.340 m
+  hf  10.0: core peak  48.4941 K at  3.34 d, face 12.9608
+    face/core 0.2673, face flux hf*theta  129.608 W/m2, k/hf  0.170 m
+  hf  50.0: core peak  46.2480 K at  3.03 d, face  3.0791
+    face/core 0.0666, face flux hf*theta  153.956 W/m2, k/hf  0.034 m
+
+  surface-node stability of the film scheme (dt = 0.3 dx^2/a, hf = 50):
+  (interior Fo = 0.3 is fine; the face node has its own limit)
+    nx  10: hf dx/k  5.882, max |face|  3.674e+36 K
+    nx  20: hf dx/k  2.941, max |face|  2.005e+47 K
+    nx  24: hf dx/k  2.451, max |face|  6.856e+30 K
+    nx  26: hf dx/k  2.262, max |face|  2.100e+16 K
+    nx  27: hf dx/k  2.179, max |face|  1.762e+07 K
+    nx  28: hf dx/k  2.101, max |face|  3.762e+00 K
+    nx  29: hf dx/k  2.028, max |face|  3.583e+00 K
+    nx  30: hf dx/k  1.961, max |face|  3.574e+00 K
+    nx  40: hf dx/k  1.471, max |face|  3.564e+00 K
+
+  surface tension from the core-face difference dTd:
+    linear profile (lesson e2): E'_eff alpha dTd / 2
+    parabolic profile, symmetric free plate: E'_eff alpha (2/3) dTd
+same, parabolic, hf 10, with E of day 3 in place of 28 GPa (MPa) .. 2.67
+    hf  5.0 dTd  28.945 K: linear  2.533 MPa (1.013 f_ct)
+                          parabolic  3.377 MPa (1.351 f_ct)
+    hf 10.0 dTd  35.533 K: linear  3.109 MPa (1.244 f_ct)
+                          parabolic  4.146 MPa (1.658 f_ct)
+    hf 50.0 dTd  43.169 K: linear  3.777 MPa (1.511 f_ct)
+                          parabolic  5.036 MPa (2.015 f_ct)
+  face slope check: hf theta_face / k  against  2 dTd / L (L = H/2 = 1 m)
+    hf  5.0:   62.64 K/m against   57.89 K/m
+    hf 10.0:   76.24 K/m against   71.07 K/m
+    hf 50.0:   90.56 K/m against   86.34 K/m
+
+d4: higher sloshing modes, 10 m x 7 m pool, flat S_a = 0.1 g (assumed)
+  n  m_n/M  m_n/m_1  1/(2n-1)^3  T_n  T_n/T_1  eta_n  eta_n/eta_1
+  1  0.359633   1.00000    1.000000  3.6240  1.0000  0.40528  1.00000
+     closed form 8L/(pi^2 (2n-1)^2) S_a/g =  0.40528 m
+  2  0.013651   0.03796    0.037037  2.0667  0.5703  0.04503  0.11111
+     closed form 8L/(pi^2 (2n-1)^2) S_a/g =  0.04503 m
+  3  0.002949   0.00820    0.008000  1.6009  0.4417  0.01621  0.04000
+     closed form 8L/(pi^2 (2n-1)^2) S_a/g =  0.01621 m
+  4  0.001075   0.00299    0.002915  1.3530  0.3733  0.00827  0.02041
+     closed form 8L/(pi^2 (2n-1)^2) S_a/g =  0.00827 m
+  5  0.000506   0.00141    0.001372  1.1932  0.3293  0.00500  0.01235
+     closed form 8L/(pi^2 (2n-1)^2) S_a/g =  0.00500 m
+  6  0.000277   0.00077    0.000751  1.0793  0.2978  0.00335  0.00826
+     closed form 8L/(pi^2 (2n-1)^2) S_a/g =  0.00335 m
+  7  0.000168   0.00047    0.000455  0.9928  0.2740  0.00240  0.00592
+     closed form 8L/(pi^2 (2n-1)^2) S_a/g =  0.00240 m
+  8  0.000109   0.00030    0.000296  0.9243  0.2550  0.00180  0.00444
+     closed form 8L/(pi^2 (2n-1)^2) S_a/g =  0.00180 m
+sum of all m_n/M (n=1..inf) ...... 0.378725
+  first 1 modes carry 0.359633 of M; tail  0.019093; tail/total  0.0504
+  first 2 modes carry 0.373284 of M; tail  0.005441; tail/total  0.0144
+  first 3 modes carry 0.376233 of M; tail  0.002493; tail/total  0.0066
+  first 4 modes carry 0.377307 of M; tail  0.001418; tail/total  0.0037
+  first 8 modes carry 0.378367 of M; tail  0.000359; tail/total  0.0009
+Catalan sum  sum (-1)^(n+1)/(2n-1)^2 .. 0.915966
+signed sum of wall rises / first mode .. 0.915966
+eta_1 (m) ........................ 0.40528
+signed sum of wall rises (m) ..... 0.37123
+absolute-sum bound = L S_a/g (m) .. 0.50000
+absolute-sum / first mode (= pi^2/8) .. 1.233701
+  convective shear per mode (kN): 98.750, 3.748, 0.810, 0.295
+SRSS of modes 1-4 (kN) ........... 98.8250
+SRSS(1-4) / mode 1 ............... 1.000758
+absolute sum of modes 1-4 / mode 1 .. 1.049147

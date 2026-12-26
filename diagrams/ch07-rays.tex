@@ -1,0 +1,18 @@
+% Chapter 7, lesson j-sn: 2, 4 and 16 directions of the double Gauss rule
+% (cosines of companion/ch07/sn.py quadrature), slab normal to the right.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \s/\t in {0/۲ جهت,5/۴ جهت,10/۱۶ جهت}{
+    \begin{scope}[shift={(\s,0)}]
+      \draw[cRule, line width=0.6pt] (0,0) circle (1.7);
+      \draw[cMuted, densely dashed, line width=0.5pt] (0,-1.9) -- (0,1.9);
+      \node[note, anchor=north] at (0,-2.0) {\t};
+    \end{scope}}
+  \foreach \m in {0.5,-0.5} {\draw[-{Stealth[length=1.8mm]}, c1, line width=1pt] (0,0) -- ({acos(\m)}:1.7); \draw[-{Stealth[length=1.8mm]}, c1, line width=1pt] (0,0) -- ({-acos(\m)}:1.7);}
+  \foreach \m in {0.2113,0.7887,-0.2113,-0.7887} {\draw[-{Stealth[length=1.8mm]}, c1, line width=1pt] (5,0) -- ++({acos(\m)}:1.7); \draw[-{Stealth[length=1.8mm]}, c1, line width=1pt] (5,0) -- ++({-acos(\m)}:1.7);}
+  \foreach \m in {0.0199,0.1017,0.2372,0.4083,0.5917,0.7628,0.8983,0.9801,-0.0199,-0.1017,-0.2372,-0.4083,-0.5917,-0.7628,-0.8983,-0.9801}
+    {\draw[-{Stealth[length=1.6mm]}, c1, line width=0.7pt] (10,0) -- ++({acos(\m)}:1.7); \draw[-{Stealth[length=1.6mm]}, c1, line width=0.7pt] (10,0) -- ++({-acos(\m)}:1.7);}
+  \draw[flowinfo] (12.2,0) -- (13.4,0) node[note, anchor=west] {$x$};
+\end{tikzpicture}}
+\end{document}

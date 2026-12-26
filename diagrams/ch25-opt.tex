@@ -1,0 +1,15 @@
+% Chapter 25: three criteria for the Lu-177 irradiation time, each normalised to
+% its own maximum. Data: diagrams/data/ch25-opt.csv (companion/ch25/l_g_opt.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, restrict x to domain=0:28, xmin=0, xmax=28, ymin=0, ymax=1.08, xtick={0,3,7,12.5,21,28},
+      xticklabels={0,3,7,12.5,21,28},
+      xlabel={زمان تابش $T$ (روز)}, ylabel={مقدار تقسیم بر بیشینه خودش}, legend columns=2, legend style={at={(0.5,-0.26)}, anchor=north}]
+    \addplot[s1] table[x=T_d, y=A_eob, col sep=comma] {data/ch25-opt.csv};
+    \addplot[s2] table[x=T_d, y=rate_burn, col sep=comma] {data/ch25-opt.csv};
+    \addplot[s4] table[x=T_d, y=rate_plain, col sep=comma] {data/ch25-opt.csv};
+    \legend{{فعالیت در پایان تابش، $A(T)$}, {فعالیت در هر روز جایگاه، $A/(T+\tau)$}, {همان، بی مصرف هدف و بی سوختن فراورده}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

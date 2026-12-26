@@ -1,0 +1,19 @@
+HRR benchmark grid 6 x 5 = 30 positions: 21 standard + 4 control
+elements, 1 water-filled trap, 4 water corners (Chapter 11 core map);
+graphite blocks on two faces. Fluxes in n/(cm2 s), 10 MW.
+position             n       phi2     phi_th      f  source
+------------------  --  ---------  ---------  -----  --------------
+flux trap, centre    1  2.585e+14  2.204e+14   35.0  ANL BOL, Ch 17
+flux trap, average   1  1.902e+14  1.589e+14   23.0  ANL BOL, Ch 6
+in-core (fuel avg)  25  4.472e+13  3.142e+13    5.4  ANL BOL
+water corner         4          -          -      -  not published
+graphite row         8  6.372e+13  6.000e+13   60.0  Ch 10 model
+reflector pitch 4    1  9.180e+13          -      -  Ch 10 model
+reflector pitch 5    1  2.602e+13          -      -  Ch 10 model
+pneumatic tube       1          -  1.000e+13  150.0  illustrative
+
+trap centre / core average (ANL) .. 5.781
+trap average / core average (ANL) .. 4.253
+trap / core, phi_th (activation ratio) .. 5.056
+pneumatic phi_th / trap average phi_th .. 0.063
+phi2 = n vbar kind (group flux); phi_th = n_th v0 (D-904); '-' = none

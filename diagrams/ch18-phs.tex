@@ -1,0 +1,18 @@
+% Pulse-height spectra of two tubes, wall-effect model; x = energy / Q.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=1050, ymin=1e-4, ymax=1.5, ymode=log, clip=true, unbounded coords=jump,
+      xtick={0,200,400,600,800,1000}, xticklabels={$0$,$0.2$,$0.4$,$0.6$,$0.8$,$1$},
+      xlabel={انرژی به جا مانده در گاز، نسبت به $Q$}, ylabel={کسر تپ‌ها در هر بازه}]
+    \addplot[s1, const plot mark mid] table[x=x_permille, y=bf3, col sep=comma] {data/ch18-phs.csv};
+    \addplot[s2, const plot mark mid] table[x=x_permille, y=he3, col sep=comma] {data/ch18-phs.csv};
+    \draw[cRule, line width=0.6pt] (axis cs:363,1e-4) -- (axis cs:363,0.25);
+    \draw[cRule, line width=0.6pt] (axis cs:250,1e-4) -- (axis cs:250,0.25);
+    \node[note, anchor=south west, align=right] at (axis cs:355,0.25) {فقط لیتیم: $0.36$};
+    \node[note, anchor=south east, align=right] at (axis cs:260,0.25) {فقط تریتیم: $0.25$};
+    \node[anchor=south, font=\footnotesize, text=cInk] at (axis cs:720,0.012) {لوله هلیم ۳};
+    \node[anchor=north, font=\footnotesize, text=cInk] at (axis cs:720,0.0009) {لوله $\mathrm{BF_3}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

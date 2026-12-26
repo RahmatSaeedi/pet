@@ -1,0 +1,11 @@
+% Chapter 48: what is left of N-16 after the tank
+% Numbers and data: companion/ch48/l_a.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=120, ymin=1e-5, ymax=1, xlabel={زمان ماند میانگین (ثانیه)}, ylabel={کسر مانده}]
+    \addplot[s1] table[x=t, y=plug, col sep=comma] {data/ch48-tank.csv}; \addplot[s3] table[x=t, y=cells, col sep=comma] {data/ch48-tank.csv}; \addplot[s5] table[x=t, y=mixed, col sep=comma] {data/ch48-tank.csv};
+    \node[note, text=cInk, anchor=south] at (axis cs:92,0.11) {مخزن کاملاً آمیخته}; \node[note, text=cInk, anchor=south west] at (axis cs:83,0.0045) {هشت خانه}; \node[note, text=cInk, anchor=north east] at (axis cs:78,0.0006) {جریان پیستونی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

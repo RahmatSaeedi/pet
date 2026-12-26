@@ -1,0 +1,13 @@
+% Chapter 37: the five parts of a claim.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{c/.style={minimum width=23mm, minimum height=15mm, text width=21mm, align=center}}
+  \node[blkA, c] (a) at (11.2,0) {مدل\\و دامنه‌اش};
+  \node[blkB, c] (b) at (8.4,0) {رویداد\\و شرط‌ها};
+  \node[blkC, c] (d) at (5.6,0) {خروجی\\و جای آن};
+  \node[blkD, c] (e) at (2.8,0) {عدد\\و خطایش};
+  \node[blkWarn, c] (f) at (0,0) {معیار،\\مالک و سال};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d); \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+\end{tikzpicture}}
+\end{document}

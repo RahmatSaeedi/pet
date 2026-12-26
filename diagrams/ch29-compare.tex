@@ -1,0 +1,16 @@
+% Chapter 29: one energy axis, five targets: where the proton enters and where it leaves.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{scope}[x=6.2mm, y=9mm]
+  \draw[cInkB, line width=.5pt] (0,-.6) -- (18.3,-.6);
+  \foreach \e in {0,3,6,9,12,15,18} {\draw[cGridline] (\e,-.6) -- (\e,4.6); \node[font=\footnotesize, text=cMuted, anchor=north] at (\e,-.65) {$\e$};}
+  \node[note, anchor=north] at (9,-1.2) {انرژی پروتون ($\mathrm{MeV}$)؛ باریکه از راست می‌آید};
+  \foreach \y/\a/\b/\c/\n/\t in {4/3/17.26/c1/{آب، فلوئور ۱۸}/{$3.1\ \mathrm{mm}$},3/4/17.26/c3/{نیتروژن، کربن ۱۱}/{محفظه: $20\ \mathrm{cm}$},2/6.9/10.9/c4/{نیکل، مس ۶۴}/{$0.14\ \mathrm{mm}$},1/8.2/13.0/c4/{فلز روی، گالیم ۶۸}/{$0.26\ \mathrm{mm}$},0/9.1/13.7/c4/{ایتریم، زیرکونیم ۸۹}/{$0.46\ \mathrm{mm}$}}
+   {\fill[cGridline!70] (\b,\y-.24) rectangle (18,\y+.24);
+    \draw[draw=\c, fill=\c!35] (\a,\y-.24) rectangle (\b,\y+.24);
+    \node[font=\footnotesize] at ({(\a+\b)/2},\y) {\t};
+    \node[note, anchor=west] at (18.4,\y) {\n};}
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

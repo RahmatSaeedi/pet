@@ -1,0 +1,12 @@
+The syringe on the road: F-18, T1/2 = 109.77 min
+lambda ........................... 0.006315 1/min
+lambda t for 150 min (11:30 to 14:00) .. 0.9472
+left after 150 min ............... 0.3878
+correction factor, 150 min ....... 2.5784
+activity at 11:30 for 250 MBq at 14:00, decay only .. 644.6 MBq
+left after 60 min ................ 0.6846
+left after 180 min ............... 0.3209
+C-11 to F-18 activity, same number of nuclei .. 5.39
+
+100 simulated nuclei (seed 1104): still there after 0, 1, 2, 3 half-lives
+  100, 46, 25, 14

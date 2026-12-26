@@ -1,0 +1,28 @@
+grid outage unavailability, one feeder .. 9.132e-05
+two feeders, beta 0.10 ........... 9.139e-06
+two transformers, beta 0.10 ...... 2.003e-05
+utility path (feeders, transformers) .. 2.917e-05
+one diesel (start + 24 h run) .... 3.400e-02
+two diesels, beta 0.10 ........... 4.336e-03
+diesel path with the transfer switch .. 5.332e-03
+sources in parallel .............. 1.555e-07
+LV bus (one, in series) .......... 1.600e-06
+supply unavailability with the bus .. 1.756e-06
+share of it due to the bus ....... 91.1 %
+
+sources, common cause removed (beta = 0) .. 1.042e-10
+ratio with / without common cause .. 1493.2
+
+enumeration of the 32 states ..... 1.756e-06
+ratio reduction / enumeration .... 1.000000
+
+what-if figures of the lesson, recomputed here (not part of the base case)
+bus repair time 4 h instead of 8 h .. 9.555e-07
+reduction ........................ 45.6 %
+paired bus, beta 0.10: bus block .. 1.600e-07
+paired bus: supply unavailability .. 3.155e-07
+improvement factor ............... 5.56
+share of the bus in that case .... 50.7 %
+sources in parallel (upstream duplications) .. 1.555e-07
+one common grid for both feeders: sources .. 5.94e-07
+  ratio to the base case; share of the bus .. 3.8; 73 %

@@ -1,0 +1,17 @@
+% Chapter 27: probability that the available weekly capacity is below x, ten published units, each out independently with probability 0.15 (teaching value). Sum over 1024 subsets; dashed second curve: the nine units without MURR. Data: data/ch27-outage.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=5, xmax=31, ymin=0.00001, ymax=1.5,
+      xtick={5,10,15,20,25,30}, ytick={0.00001,0.0001,0.001,0.01,0.1,1},
+      xlabel={ظرفیت (هزار کوری شش‌روزه در هفته)}, ylabel={احتمال کمتر بودن از آن}, clip=true]
+    \addplot[s1, mark=none, const plot] table[x=cap, y=p, col sep=comma] {data/ch27-outage.csv};
+    \addplot[s2, mark=none, const plot] table[x=cap, y=p9, col sep=comma] {data/ch27-outage.csv};
+    \legend{ده رآکتور جدول, بی \foreignlanguage{english}{MURR}}
+    \draw[sLimit, draw=c5] (axis cs:10,0.00001) -- (axis cs:10,0.00269) -- (axis cs:5,0.00269);
+    \draw[sLimit] (axis cs:13.5,0.00001) -- (axis cs:13.5,0.01397) -- (axis cs:5,0.01397);
+    \node[note, anchor=north west] at (axis cs:10.1,0.0004) {تقاضا\\ $0.0027$};
+    \node[note, anchor=north west] at (axis cs:13.7,0.0045) {تقاضا به‌علاوه\\ ۳۵ درصد ذخیره\\ $0.0140$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

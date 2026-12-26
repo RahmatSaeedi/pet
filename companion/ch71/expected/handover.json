@@ -1,0 +1,106 @@
+{
+ "rank.margin_B_over_C.base": {
+  "value": 0.24000000000000005,
+  "unit": "score points",
+  "note": "sum of weight x (B score - C score) over seven criteria, Chapter 5 weights (A-084, c); equals 4 x (weight of the three burden rows minus weight of breadth and strategic) because the seven score differences are 0, 0, -4, +4, +4, +4, -4 (Chapter 5 scores: two computed, five judged, c)",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "rank.flip_weight_move_B_over_C.base": {
+  "value": 0.030000000000000006,
+  "unit": "weight",
+  "note": "weight that must move from the burden group to the reach group to tie B and C: margin 0.2400 over the range 8 of the score differences; base weights",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "rank.p_B_beats_C.dirichlet50": {
+  "value": 0.7142059057950974,
+  "unit": "probability",
+  "note": "exact probability that B stands above C for Dirichlet weight vectors of concentration 50 (Chapter 5 A-094, c) about the base weights; 200000 sampled vectors give 0.7149 (se 0.00101); scores held at Chapter 5's values",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "rank.share_of_all_weightings_first.buy": {
+  "value": 0.771088,
+  "unit": "fraction",
+  "note": "option A first, seven rows; every weighting of the rows equally likely (a choice, not data), Chapter 5 scores held; one million draws, se at most 0.0005",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "rank.share_of_all_weightings_first.cyclotron": {
+  "value": 0.00809842585170286,
+  "unit": "fraction",
+  "note": "option B first, seven rows; by integration, sampled value 0.00814",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "rank.share_of_all_weightings_first.cyclotron_and_reactor": {
+  "value": 0.220775,
+  "unit": "fraction",
+  "note": "option C first, seven rows; every weighting of the rows equally likely (a choice, not data), Chapter 5 scores held; one million draws, se at most 0.0005",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "rank.largest_lead_of_cyclotron_over_both": {
+  "value": 0.5453423812461445,
+  "unit": "score points",
+  "note": "largest lead of option B over the better of A and C for any weights >= 0 (linear programme), Chapter 5 scores",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "rank.doses_a_year_where_B_passes_A.base": {
+  "value": 11084.836312135532,
+  "unit": "doses/a",
+  "note": "doses a year above which the total of B exceeds that of A, base weights, only the cost row recomputed (rate 0.08, Chapter 5 costs, c); above the volume of equal cost per dose, which Chapter 69 publishes",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "value.requirement_Mcu_per_a.at_rate_ch5": {
+  "value": 37.80364199015219,
+  "unit": "Mcu/a",
+  "note": "annual cost of the reactor increment, if one were built (Chapter 5 c: capex 260, fixed 16, 40 a), at the rate of Chapter 5 0.08, with no share charged to PET: what its other missions must bring for C to cost no more than B; a REQUIREMENT, not a forecast (U-703)",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "supply.lost_appointments_A_minus_B": {
+  "value": 21.480271800000022,
+  "unit": "appointments/a",
+  "note": "lost appointments a year, option A (two like suppliers, beta 0.1) minus option B (cyclotron and one supplier, beta 0.02), common cause in BOTH; Chapter 5 availabilities (A-083, c), 250 working days; linear in the days without FDG, an assumption",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag",
+  "retrieved": "2026-12-05"
+ },
+ "burden.cyclotron_activated_concrete_m3": {
+  "value": 5.440008193096403,
+  "unit": "m3",
+  "note": "Chapter 59's ACTIVATED-CONCRETE removal envelope for the cyclotron VAULT: ordinary concrete, no wait, 20 a at 500 h/a, 48 m2 active area, depth of all nuclides together (A-1166 exponential length 15 cm, teaching; reference 1 Bq/g is NOT a clearance level); in-place concrete, floor not counted, a teaching envelope and not a design value; tags: the Chapter 59 keys and the Chapter 68 keys are m (computed by those chapters); the inputs under them are c (teaching: ordinary concrete, 20 a at 500 h/a, the 15 cm exponential length A-1166, the 1 Bq/g reference that is not a clearance level); this chapter's ratio, geometric mean and margin are m, and Chapter 5's judged score 6 and the base weights are c (A-084)",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag; Chapter 59 key decom.removal_depth_ordinary_no_wait_envelope_cm, vault.concrete_mass_t and vault.concrete_volume_m3 (tag m) and Chapter 59's printed l_decom output (active area, wait to zero depth; read by label); Chapter 68 keys waste.container_volume_total_m3.shutdown, waste.mass_total_t.shutdown and clock.grid.years_to_gamma_class_C (tag m)",
+  "retrieved": "2026-12-05"
+ },
+ "burden.cyclotron_activated_concrete_t": {
+  "value": 12.512018844121725,
+  "unit": "t",
+  "note": "same estimand as the volume key above times Chapter 59's concrete density (2.3 t per m3); tags: the Chapter 59 keys and the Chapter 68 keys are m (computed by those chapters); the inputs under them are c (teaching: ordinary concrete, 20 a at 500 h/a, the 15 cm exponential length A-1166, the 1 Bq/g reference that is not a clearance level); this chapter's ratio, geometric mean and margin are m, and Chapter 5's judged score 6 and the base weights are c (A-084)",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag; Chapter 59 key decom.removal_depth_ordinary_no_wait_envelope_cm, vault.concrete_mass_t and vault.concrete_volume_m3 (tag m) and Chapter 59's printed l_decom output (active area, wait to zero depth; read by label); Chapter 68 keys waste.container_volume_total_m3.shutdown, waste.mass_total_t.shutdown and clock.grid.years_to_gamma_class_C (tag m)",
+  "retrieved": "2026-12-05"
+ },
+ "burden.cyclotron_years_to_zero_removal": {
+  "value": 10.65,
+  "unit": "a",
+  "note": "Chapter 59: years of waiting until the removal depth of ALL nuclides together is zero (sum rule, flux x 1; 1 Bq/g is a reference, not a clearance level); a different estimand from Chapter 68's years to gamma class C; tags: the Chapter 59 keys and the Chapter 68 keys are m (computed by those chapters); the inputs under them are c (teaching: ordinary concrete, 20 a at 500 h/a, the 15 cm exponential length A-1166, the 1 Bq/g reference that is not a clearance level); this chapter's ratio, geometric mean and margin are m, and Chapter 5's judged score 6 and the base weights are c (A-084)",
+  "tag": "m",
+  "source": "Chapter 71 comparison of the three options defined in Chapter 5 (register group opt71, A-1400 ... A-1406, tag c); the inputs are Chapter 5's register and programs (tag c) unless the extra clause below names another owner and its tag; Chapter 59 key decom.removal_depth_ordinary_no_wait_envelope_cm, vault.concrete_mass_t and vault.concrete_volume_m3 (tag m) and Chapter 59's printed l_decom output (active area, wait to zero depth; read by label); Chapter 68 keys waste.container_volume_total_m3.shutdown, waste.mass_total_t.shutdown and clock.grid.years_to_gamma_class_C (tag m)",
+  "retrieved": "2026-12-05"
+ }
+}

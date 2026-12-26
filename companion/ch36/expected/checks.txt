@@ -1,0 +1,36 @@
+1oo2 with a common cause: this chapter against Chapter 5
+   0.002064  0.002064  rel -2.19e-14  [re-run]
+2oo3 at beta 0.1: closed form against enumeration of 8 states
+   0.00124154  0.00124154  rel +0.00e+00  [consistency]
+standby unavailability at 8760 h: exact against lam T / 2
+   0.00870906  0.00876  rel +5.85e-03  [same model, exact vs expanded]
+three rods left after one rod fails: this chapter against Chapter 15
+   12.7451  12.7451  rel +1.41e-12  [re-run]
+share lost with one rod missing: rod model against Chapter 15's Monte Carlo
+   0.35908  0.340939  rel -5.05e-02  [independent]
+published 5 MW pool, constant spent-fuel heat, 50 to 100 C
+   5.6  5.75021  rel +2.68e-02  [re-run]
+published 5 MW pool, core heat, 50 to 100 C: equilibrium core
+   35.8  54.2318  rel +5.15e-01  [independent]
+published 5 MW pool, core heat, 50 to 100 C: 30 years without a stop
+   35.8  42.6018  rel +1.90e-01  [independent]
+time to 100 C, equilibrium core: ANS-5.1-1979 groups against the summation
+   37.1006  38.0031  rel +2.43e-02  [independent]
+time to 100 C, equilibrium core and rack: ANS-5.1-1979 groups against the su
+   23.3353  23.6379  rel +1.30e-02  [independent]
+bare element: Chapter 32 line sum against the mean photon energy
+   717.7  817.776  rel +1.39e-01  [consistency]
+decay energy to 1e8 s: Chapter 22 energy() against a converged quadrature of
+   7.00864e+10  7.00678e+10  rel -2.66e-04  [same model, exact vs numerical]
+self-limited peak power, 1.50 dollar ramp: ANL against this model
+   283  305.951  rel +8.11e-02  [independent]
+self-limited energy to the peak, 1.50 dollar ramp: ANL against this model
+   5.56  7.23044  rel +3.00e-01  [independent]
+protected-ramp peak power, 1.50 dollar ramp with scram: ANL against this mod
+   147.7  148.501  rel +5.42e-03  [independent]
+peak power against feedback scale: Nordheim-Fuchs exponent against the fitte
+   1  1.00001  rel +5.11e-06  [same model, exact vs expanded]
+ONB power ratio with the ANL factors: ANL published against Chapter 21's mod
+   1.58  1.484  rel -6.08e-02  [independent]
+natural-circulation rise: Chapter 22 table against P/(W cp)
+   18.42  18.4158  rel -2.28e-04  [consistency]

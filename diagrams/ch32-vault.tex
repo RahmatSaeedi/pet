@@ -1,0 +1,22 @@
+% Chapter 32: fast and slow neutrons in the cyclotron room, schematic.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \fill[cFill] (-1,-1) rectangle (8.2,4.6);
+  \fill[white] (0,0) rectangle (7.2,3.6);
+  \draw[cInkB, line width=0.8pt] (0,0) rectangle (7.2,3.6);
+  \fill[c2] (2.2,1.7) circle (3pt);
+  \node[note, anchor=north] at (2.2,1.5) {هدف};
+  \draw[flow, draw=c2] (2.35,1.8) -- (6.9,3.1);
+  \draw[flow, draw=c2] (2.15,1.85) -- (1.2,3.45);
+  \draw[flow, draw=c2] (2.35,1.65) -- (5.2,0.1);
+  \draw[c2, line width=0.8pt, densely dotted] (5.2,0) -- (5.5,-0.35) -- (5.15,-0.55) -- (5.65,-0.25);
+  \draw[flow, draw=c1, densely dashed] (5.65,-0.2) -- (6.2,1.7);
+  \draw[c1, line width=0.8pt, densely dashed] (6.2,1.7) -- (7.15,2.2);
+  \draw[c1, line width=0.8pt, densely dotted] (7.2,2.2) -- (7.5,2.35) -- (7.35,2.6) -- (7.25,2.45);
+  \draw[flow, draw=c1, densely dashed] (7.15,2.45) -- (4.0,2.0);
+  \node[note, anchor=west, text=cInk] at (8.6,3.1) {خط پیوسته: نوترون سریع};
+  \node[note, anchor=west, text=cInk] at (8.6,2.2) {خط‌چین: نوترون کند};
+  \node[note, anchor=west] at (8.6,1.3) {در بتن کند می‌شود،\\بخشی به اتاق برمی‌گردد};
+\end{tikzpicture}}
+\end{document}

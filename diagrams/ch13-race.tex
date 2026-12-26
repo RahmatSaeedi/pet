@@ -1,0 +1,19 @@
+% Chapter 13: 1.50 $ step from 1 W: power on a logarithmic axis, with feedback
+% and without it. Data: data/ch13-race.csv (l_figures.py), ms and MW.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=350, ymin=1e-6, ymax=1e4,
+      xlabel={زمان پس از پله $1.5$ دلار ($\mathrm{ms}$)}, ylabel={توان ($\mathrm{MW}$)},
+      xtick={0,50,100,150,200,250,300,350}, ytick={1e-6,1e-4,1e-2,1,100,1e4}]
+    \addplot[s1] table[x=t, y=p, col sep=comma] {data/ch13-race.csv};
+    \addplot[s2, restrict x to domain=0:275] table[x=t, y=nofb, col sep=comma] {data/ch13-race.csv};
+    \draw[sLimit] (axis cs:0,10) -- (axis cs:350,10);
+    \node[note, anchor=south west] at (axis cs:2,11) {توان کار، $10\ \mathrm{MW}$};
+    \fill[cInk] (axis cs:179,10) circle (1.8pt);
+    \node[note, text=cInk, anchor=north west] at (axis cs:186,5) {$179$ میلی‌ثانیه: سوخت فقط\\ $1.7$ درجه گرم شده است};
+    \node[note, text=cInk, anchor=south east] at (axis cs:330,4e2) {قله: $306\ \mathrm{MW}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:262,6e3) {بدون پسخوراند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

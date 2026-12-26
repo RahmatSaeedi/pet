@@ -1,0 +1,17 @@
+Equilibrium xenon in the 2D model: solved with and without it
+state         k with Xe  k without  share pcm  worth pcm  ratio
+------------  ---------  ---------  ---------  ---------  -----
+rods out        1.05821    1.09420       2085       3108   1.49
+four rods in    0.91772    0.94604       2056       3262   1.59
+same constants and diffusion theory as Chapter 14, other geometry
+
+importance of a thermal neutron absorbed by xenon / new neutron .. 1.49
+fuel cell 29 % burned: nuSf2 / Sa2 .. 1.646
+k of a core of that fuel (Ch 10 model) .. 1.037
+ratio of the two ................. 1.59
+
+Published for the same core: CEA, TECDOC-233 App. F-5 Table 2 (p. 558)
+state  k without  k with Xe  worth pcm  Ch 14  Ch 14/CEA
+-----  ---------  ---------  ---------  -----  ---------
+start    1.07580    1.03940       3255   3197       0.98
+end      1.05468    1.01913       3307   3230       0.98

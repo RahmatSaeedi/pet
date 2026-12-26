@@ -1,0 +1,47 @@
+% Chapter 7, lesson b-current: counting the neutrons of direction Omega that
+% cross a small surface dA (seen edge-on, normal e_x) in a time dt. They are
+% the ones inside the oblique cylinder of base dA and slant length v dt
+% behind the surface; its height, measured along the normal, is v dt cos(theta)
+% and its volume is dA v dt cos(theta). Right part: the partial
+% currents J+ (crossing towards +x) and J- (towards -x). Geometry only:
+% theta = 40 deg, slant length 2.2 (no data).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, scale=1.15]
+  % oblique cylinder behind the surface
+  \filldraw[fill=c1!10, draw=c1, line width=0.6pt]
+    (0,1) -- (0,-1) -- (-1.685,-2.414) -- (-1.685,-0.414) -- cycle;
+  \foreach \s in {-0.6,0,0.6}
+    \draw[->, c2, line width=0.8pt] (-1.35+0.05*\s,-0.95+\s) -- (-0.35+0.05*\s,-0.11+\s);
+  % surface dA (edge-on) and its normal
+  \draw[cInk, line width=2.2pt] (0,-1) -- (0,1);
+  \node[anchor=south] at (0,1.05) {$dA$};
+  \draw[->, cInk, line width=0.9pt] (0,0) -- (0.95,0) node[right] {$\mathbf{e}_x$};
+  % direction and angle
+  \draw[->, c2, line width=1.2pt] (-1.685,-1.414) -- (-1.03,-0.865);
+  \node[c2] at (-2.05,-1.25) {$\boldsymbol{\Omega}$};
+  \draw[cInkB, line width=0.4pt, densely dashed] (0,-1) -- (0.9,-1);
+  \draw[->, c4, line width=0.6pt] (0.55,-1) arc[start angle=0, end angle=40, radius=0.55];
+  \node[c4] at (0.78,-0.75) {$\theta$};
+  \draw[cInkB, line width=0.4pt] (0,-1) -- (0.62,-0.48);
+  % slant length v dt
+  \draw[dimline] (-1.865,-0.20) -- (-0.18,1.21);
+  \node[note, anchor=south east] at (-0.95,0.55) {$v\,dt$};
+  % height along the normal, v dt cos(theta)
+  \draw[cInkB, line width=0.3pt, densely dotted] (-1.685,-2.414) -- (-1.685,-2.95);
+  \draw[cInkB, line width=0.3pt, densely dotted] (0,-1) -- (0,-2.95);
+  \draw[dimline] (-1.685,-2.80) -- (0,-2.80);
+  \node[note, anchor=north] at (-0.84,-2.88) {$v\,dt\cos\theta$};
+  % partial currents
+  \begin{scope}[shift={(4.2,0)}]
+    \draw[cInk, line width=2.2pt] (0,-1.3) -- (0,1.3);
+    \foreach \y/\a in {0.9/25, 0.3/-10, -0.3/40, -0.9/5}
+      \draw[->, c1, line width=0.8pt] ({-1.1*cos(\a)},{\y-1.1*sin(\a)*0.5}) -- (-0.05,\y);
+    \foreach \y/\a in {0.6/20, 0/-30, -0.6/10}
+      \draw[->, c3, line width=0.8pt] ({1.1*cos(\a)},{\y+1.1*sin(\a)*0.5}) -- (0.05,\y);
+    \node[c1] at (-1.15,-1.65) {$J_+$};
+    \node[c3] at (1.15,-1.65) {$J_-$};
+    \node[note, anchor=north] at (0,-2.0) {$J=J_+-J_-$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

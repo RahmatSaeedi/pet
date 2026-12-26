@@ -1,0 +1,25 @@
+stage            p_i   reach   found   cost_i   share of cost
+task analysis    0.35  1.0000  0.3500      1.0     0.013
+HSI design       0.40  0.6500  0.2600      3.0     0.029
+mock-up          0.50  0.3900  0.1950      9.0     0.066
+integrated V&V   0.60  0.1950  0.1170     27.0     0.118
+operation        0.80  0.0780  0.0624     81.0     0.189
+
+survive all five stages .......... 0.01560
+expected cost per problem ........ 26.698
+  of which escape term ........... 15.600
+only the last two stages: survive .. 0.08000
+only the last two: expected cost .. 122.120
+ratio of the two plans ........... 4.574
+
+remove one stage (others kept):
+  without task analysis   cost   40.536  survive 0.02400
+  without HSI design      cost   42.964  survive 0.02600
+  without mock-up         cost   48.757  survive 0.03120
+  without integrated V&V  cost   54.521  survive 0.03900
+  without operation       cost   84.044  survive 0.07800
+
+escape cost   full plan   last two   ratio   escape share (full plan)
+      100       12.658     50.120   3.959      0.123
+     1000       26.698    122.120   4.574      0.584
+    10000      167.098    842.120   5.040      0.934

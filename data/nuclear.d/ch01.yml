@@ -1,0 +1,8 @@
+# =====================================================================
+#  Chapter 1 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Two SI/CODATA constants used in the lesson on the
+#  positron and the annihilation photon (E = m c^2 in joules).
+# =====================================================================
+constants:
+  e_C: {value: 1.602176634e-19, source: "SI exact (CODATA 2018)"}
+  me_kg: {value: 9.1093837015e-31, source: "CODATA 2018"}

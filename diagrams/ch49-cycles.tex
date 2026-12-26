@@ -1,0 +1,12 @@
+% Chapter 49: make-up against cycles
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=1.3, xmax=10, ymin=0, ymax=13, xlabel={دور غلظت $C$}, ylabel={آب (کیلوگرم بر ثانیه)}]
+    \addplot[s1, domain=1.45:10, samples=80] {3.9323*x/(x-1)}; \addplot[s3, domain=1.32:10, samples=80] {3.9323/(x-1)-0.0921}; \draw[sLimit] (axis cs:1.3,3.932) -- (axis cs:10,3.932);
+    \node[note, text=cInk, anchor=south west] at (axis cs:4,5.2) {آب جبرانی}; \node[note, text=cInk, anchor=south west] at (axis cs:4.2,1.2) {تخلیه}; \node[note, text=cInk, anchor=north east] at (axis cs:10,3.8) {تبخیر};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(4,5.243) (4,1.219)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

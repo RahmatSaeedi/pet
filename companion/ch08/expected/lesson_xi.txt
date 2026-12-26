@@ -1,0 +1,16 @@
+xi = <ln(E/E')> by the trapezoidal rule (200 intervals) and closed form
+nuclide  xi numeric  xi exact  n 2MeV>1eV  n >0.0253
+-------  ----------  --------  ----------  ---------
+H-2         0.72615   0.72613        20.0       25.0
+Be-9        0.20800   0.20800        69.8       87.4
+C-12        0.15892   0.15892        91.3      114.4
+O-16        0.12098   0.12098       119.9      150.3
+Al-27       0.07294   0.07294       198.9      249.3
+U-238       0.00845   0.00845      1716.9     2152.0
+
+18 collisions on hydrogen from 2 MeV (200000 neutrons)
+mean energy, MC .................. 7.77 eV
+mean energy, 2 MeV/2^18 .......... 7.63 eV
+exp(<ln E>), MC .................. 0.0303 eV
+2 MeV exp(-18 xi) ................ 0.0305 eV
+median energy, MC ................ 0.042 eV

@@ -1,0 +1,41 @@
+1. Water alone (thick water): Sigma_a below 0.625 eV, 1/cm
+2200 m/s value ................... 0.02224
+spectrum program, 120 points ..... 0.01930
+spectrum program, 240 points ..... 0.01928
+spectrum program, 480 points ..... 0.01928
+convergence estimate at 240 points .. 3.4e-04
+ANL, reflector water ............. 0.01901
+Monte Carlo, water outside the core .. 0.01898
+water of the 20 % cell, program .. 0.01509
+water of the 20 % cell, Monte Carlo .. 0.01464
+
+2. f of the 20 % cell with a uniform flux
+cross sections                     sig_a5  sig_a8  water Sa  sig_aAl       f
+---------------------------------  ------  ------  --------  -------  ------
+all at 2200 m/s                     686.1   2.684   0.02224   0.2310  0.9117
+lattice spectrum (ours)             446.9   1.833   0.01509   0.1567  0.9084
+MIXED: lattice U, reflector water   392.6   1.656   0.01901   0.1974  0.8737
+Monte Carlo, homogeneous mixture .. 0.9077
+
+3. Three fuels: f uniform flux, f collision probability, f Monte Carlo;
+   eta of the printed set, of our spectrum, of the Monte Carlo
+fuel        1/v  f flat    f CP    f MC  eta ANL  eta own  eta MC
+-------  ------  ------  ------  ------  -------  -------  ------
+HEU 93%  0.7167  0.8726  0.8675  0.8645   2.0711   2.0691  2.0697
+MEU 45%  0.7020  0.8875  0.8825  0.8796   2.0607   2.0591  2.0596
+LEU 20%  0.6783  0.9084  0.9036  0.9009   2.0361   2.0355  2.0359
+
+   sigma_a of U-235, thermal group (b): averaged with the flux in the
+   meat, and with the mean flux of the cell
+fuel     own meat  own cell  MC meat  MC cell  printed  pr/MC meat  pr/MC cell
+-------  --------  --------  -------  -------  -------  ----------  ----------
+HEU 93%     474.4     455.1    449.3    430.5    422.8       0.941       0.982
+MEU 45%     463.9     443.4    438.2    418.5    411.1       0.938       0.982
+LEU 20%     446.9     424.7    421.2    400.0    392.6       0.932       0.982
+
+total cross section of water, cell / thick (MC) .. 0.857
+thermal flux clad / meat, full Monte Carlo .. 1.017
+thermal flux water / meat, full Monte Carlo .. 1.067
+thermal flux extra / meat, full Monte Carlo .. 1.082
+D of water: ANL thick water ...... 0.147 cm
+D of water: in the cell .......... 0.172 cm

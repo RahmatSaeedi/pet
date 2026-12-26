@@ -1,0 +1,14 @@
+A = dp0/q0^2 + k ................. 668.8889 Pa/(m3/s)^2
+a = filter drop per unit flow .... 300.0000 Pa/(m3/s)
+flow, clean filters (quadratic) .. 1.077595 m3/s
+pressure, clean filters .......... 532.297 Pa
+flow, clean filters (bisection) .. 1.077595 m3/s
+difference of the two routes ..... 0.00e+00 m3/s
+flow, loaded filters (f = 2.5) ... 0.838949 m3/s
+pressure, loaded filters ......... 755.902 Pa
+flow fall, base: clean flow ...... 0.2215
+filter part of the drop, loaded .. 629.212 Pa
+air power q dp, clean ............ 573.60 W
+air power q dp, loaded ........... 634.16 W
+speed ratio that restores the clean flow .. 1.20035
+air power at that speed over clean power .. 1.9110

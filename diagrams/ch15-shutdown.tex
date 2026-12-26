@@ -1,0 +1,19 @@
+% Chapter 15: reactivity of four states of the core with the bank in, on one
+% axis. Numbers: companion/ch15/expected/l_shutdown.txt; the third bar uses the
+% worth of three rods of the 2-D model; the last one is the published Monte
+% Carlo k = 1.037 of the all-fresh case.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=0.62mm, y=1mm, font=\small]
+  % x = rho*1000
+  \foreach \v/\l in {-120/-0.12,-80/-0.08,-40/-0.04} {\draw[cGridline] (\v,-4) -- (\v,46); \node[note, anchor=north] at (\v,-5) {$\l$};}
+  \node[note, anchor=north] at (0,-5) {$0$}; \draw[cGridline] (40,-4) -- (40,46); \node[note, anchor=north] at (40,-5) {$+0.04$};
+  \fill[c5!10] (0,-4) rectangle (48,46);
+  \draw[cInk, line width=1pt] (0,-4) -- (0,48); \node[anchor=south] at (0,48) {بحرانی};
+  \foreach \y/\v/\c in {36/-121.7/c1, 24/-89.7/c1, 12/-38/c2, 0/35.9/c5} \filldraw[fill=\c!45, draw=\c] (0,\y) rectangle (\v,\y+7);
+  \node[anchor=west] at (2,39.5) {چهار میله در قلب، با زنون}; \node[anchor=west] at (2,27.5) {زنون واپاشیده}; \node[anchor=west] at (2,15.5) {یک میله بیرون، بی‌زنون};
+  \node[anchor=east, align=center] at (-2,3.5) {همه سوخت نو، چهار میله در قلب};
+  \node at (-60,39.5) {$-0.122$}; \node at (-45,27.5) {$-0.090$}; \node at (-19,15.5) {$-0.038$}; \node at (18,3.5) {$+0.036$};
+  \node[note, anchor=north] at (-40,-11) {واکنش‌پذیری قلب $\rho$};
+\end{tikzpicture}}
+\end{document}

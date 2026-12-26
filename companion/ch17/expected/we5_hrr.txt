@@ -1,0 +1,27 @@
+2-D model k (Ch 11) .............. 1.05821
+S_k and S_R (R = trap thermal flux per fission), adjoint/GPT:
+constant          S_k      S_R  S_R direct
+------------  -------  -------  ----------
+fuel Sa1      -0.1340  -0.0094     +0.0000
+fuel Sa2      -0.8695  +0.5828     +0.0000
+fuel nuSf1    +0.0918  -0.1040     -0.0917
+fuel nuSf2    +0.9082  -0.8960     -0.9083
+fuel S12      +0.2488  -0.5873     +0.0000
+fuel D1       -0.1088  -0.0647     +0.0000
+fuel D2       +0.0058  -0.1871     +0.0000
+water Sa2     -0.0578  -0.2398     +0.0000
+water S12     -0.0014  +0.5643     +0.0000
+water D2      +0.0126  -0.2585     +0.0000
+graphite S12  +0.0014  -0.0069     +0.0000
+graphite D2   +0.0010  -0.0021     +0.0000
+re-solved check (+-1 %):
+constant      S_k      S_R
+--------  -------  -------
+fuel Sa2  -0.8696  +0.5828
+fuel S12  +0.2488  -0.5873
+water D2  +0.0126  -0.2585
+u(k) (%) ......................... 0.740
+u(R) (%) ......................... 1.070
+correlation of k and R ........... -0.1257
+u(R) without correlations (%) .... 1.634
+u(R) if nu-bar were a fission-rate error (%) .. 1.162

@@ -1,0 +1,45 @@
+architecture                 P(fail) per demand  events per a  years per event
+---------------------------  ------------------  ------------  ---------------
+1oo1                                 1.0000e-03    5.0000e-01        2.000e+00
+1oo2 independent (beta = 0)          1.0000e-06    5.0000e-04        2.000e+03
+1oo2 with beta                       1.0081e-04    5.0405e-02        1.984e+01
+1oo2 with beta = 0.3                 3.0049e-04    1.5024e-01        6.656e+00
+beta p alone (the common-cause term) .. 1.0000e-04
+((1-beta)p)^2 alone (independent term) .. 8.1000e-07
+common-cause share of the 1oo2 probability .. 99.20 %
+gain of 1oo2 over 1oo1 (independent) .. 1000.0
+gain of 1oo2 over 1oo1 (with beta) .. 9.920
+proof-test interval .............. 6 month
+implied dangerous undetected rate lam_DU = 2p/T .. 4.5662e-07 1/h
+  p at a 1-month test, 1oo1 ...... 1.6667e-04
+  p(1oo2, beta) at a 1-month test .. 1.6689e-05
+  p at a 3-month test, 1oo1 ...... 5.0000e-04
+  p(1oo2, beta) at a 3-month test .. 5.0202e-05
+  p at a 6-month test, 1oo1 ...... 1.0000e-03
+  p(1oo2, beta) at a 6-month test .. 1.0081e-04
+  p at a 12-month test, 1oo1 ..... 2.0000e-03
+  p(1oo2, beta) at a 12-month test .. 2.0324e-04
+  p at a 24-month test, 1oo1 ..... 4.0000e-03
+  p(1oo2, beta) at a 24-month test .. 4.1296e-04
+three diverse devices, all must fail (independent) .. 1.000e-09
+three devices with a common cause on the same sensor type .. 1.008e-07
+expected dose per year, 1oo1 ..... 2.5544e+01 mSv/a
+expected dose per year, 1oo2 independent (beta = 0) .. 2.5544e-02 mSv/a
+expected dose per year, 1oo2 with beta .. 2.5751e+00 mSv/a
+expected dose per year, 1oo2 with beta = 0.3 .. 7.6758e+00 mSv/a
+1oo2 at beta = 0.3: p, gain over 1oo1 .. 3.0049e-04
+  gain over 1oo1 at beta = 0.3 ... 3.33
+1oo2 at beta = 0.1: p, gain over 1oo1 .. 1.0081e-04
+  gain over 1oo1 at beta = 0.1 ... 9.92
+1oo2 at beta = 0.03: p, gain over 1oo1 .. 3.0941e-05
+  gain over 1oo1 at beta = 0.03 .. 32.32
+1oo2 at beta = 0.01: p, gain over 1oo1 .. 1.0980e-05
+  gain over 1oo1 at beta = 0.01 .. 91.07
+Monte Carlo demands (1oo2 with beta) .. 20000000
+  failures counted ............... 2054
+  estimate ....................... 1.0270e-04
+  standard error ................. 2.27e-06
+  exact (formula) ................ 1.0081e-04
+  (estimate - exact) / se ........ 0.83
+Monte Carlo 1oo1: estimate ....... 1.0069e-03
+  standard error ................. 7.09e-06

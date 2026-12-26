@@ -1,0 +1,22 @@
+% Chapter 10, lesson h-principle: balance of 100 fast neutrons that enter the
+% water of the flux trap (net). Widths of the arrows are proportional to the
+% numbers. Numbers: companion/ch10/expected/trap_balance.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=0.36mm, font=\small]
+  % vertical scale: 1 unit = 1 neutron; flow runs right to left
+  \fill[c1!30] (132,0) rectangle (96,100);
+  \node[align=center] at (114,50) {۱۰۰ نوترون سریع\\ از سوخت به آب\\ تله شار می‌رسد};
+  % losses while fast (5)
+  \fill[cInkB!35] (96,95.5) -- (96,100) .. controls (88,100) and (86,112) .. (78,122) -- (74,119) .. controls (83,108) and (86,95.5) .. cycle;
+  \node[anchor=east, align=right] at (74,127) {۱ جذب می‌شود و ۴ در راستای محور نشت می‌کند};
+  % slowed down
+  \fill[c2!38] (96,0) rectangle (58,95.5);
+  \node[align=center] at (77,48) {۹۵ نوترون در آب\\ کند می‌شود و به گروه\\ حرارتی می‌رسد};
+  % returned
+  \fill[c2!38] (58,0) -- (58,62.3) .. controls (48,62.3) and (46,50) .. (36,50) -- (36,-12.3) .. controls (46,-12.3) and (48,0) .. cycle;
+  \node[align=center, anchor=east] at (33,19) {۶۲ نوترون حرارتی\\ به سوخت برمی‌گردد};
+  \fill[cInkB!35] (58,62.8) -- (58,95.5) .. controls (48,95.5) and (46,104) .. (36,104) -- (36,71.3) .. controls (46,71.3) and (48,62.8) .. cycle;
+  \node[align=center, anchor=east] at (33,88) {۳۳ نوترون حرارتی\\ در آب جذب می‌شود};
+\end{tikzpicture}}
+\end{document}

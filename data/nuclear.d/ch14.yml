@@ -1,0 +1,166 @@
+# =====================================================================
+#  Chapter 14 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Retrieved 2026-11-19 (LiveChart extraction stamp
+#  2026-11-20 UTC). Research note: research/ch14-notes.md.
+#  * nuclides: half-lives of the poison chains and of the heavy-metal chain,
+#    ENSDF via the IAEA LiveChart API (fields=ground_states / levels),
+#    https://nds.iaea.org/relnsd/v1/data . I-135 and Xe-135 are Chapter 13's
+#    (data/nuclear.d/ch13.yml), not repeated here.
+#  * neutron_xs.nuclides: thermal (2200 m/s) cross sections, Westcott factors
+#    (293.6 K) and resonance integrals of the nuclides that Chapter 6 did not
+#    store. Same rule as Chapter 6 (D-060): Atlas 2006 (Mughabghab) where
+#    printed, else ENDF/B-VII.1, both as reprinted by Pritychenko and
+#    Mughabghab 2012 (arXiv:1208.2879v3, ar5iv HTML tables III, IV, VI, VII,
+#    IX, X); the other value is kept as `endf71`, and the 2017 standards
+#    (IAEA std2017 TNC) as `std2017` for Pu-239 and Pu-241.
+#  * fission_yields (NEW top-level key; the Appendix C generator must learn
+#    it): thermal (0.0253 eV) independent and cumulative yields per fission,
+#    ENDF/B-VIII.0 neutron fission-yield sublibrary (files nfy-092_U_235.endf
+#    and nfy-094_Pu_239.endf, MF8 MT454/MT459, from
+#    https://www.nndc.bnl.gov/endf-b8.0/zips/ENDF-B-VIII.0_nfy.zip); the
+#    evaluation is England and Rider (ENDF-349) carried unchanged into
+#    ENDF/B-VII.1 and VIII.0 (file header "EVAL-JUL89 T.R. ENGLAND ET AL,
+#    ENDF-349, REV1-OCT92"). jeff311_*: the same products from JEFF-3.1.1
+#    as served by the LiveChart API (fields=independent_fy/cumulative_fy;
+#    the LiveChart API guide names JEFF 3.1.1 as the fission-yield source).
+#    Xe-135m = ENDF isomer flag 1 (526.551 keV level, LiveChart level 2).
+#  Generated once by a scratch script from the downloaded files; do not edit.
+# =====================================================================
+meta:
+  sources:
+    ENDF8-NFY: "ENDF/B-VIII.0 neutron fission product yields sublibrary (England and Rider, ENDF-349), NNDC ENDF-B-VIII.0_nfy.zip, retrieved 2026-11-19"
+    JEFF311-LC: "JEFF-3.1.1 fission yields via IAEA LiveChart API (fields=independent_fy, cumulative_fy), retrieved 2026-11-19"
+    LiveChart-ch14: "IAEA LiveChart API ground_states and levels (ENSDF), retrieved 2026-11-19"
+
+nuclides:
+  Te-135:
+    half_life: {value: 19.0, unc: 0.2, unit: s, source: "ENSDF via LiveChart ground_states (B. Singh, A.A. Rodionov, Yu.L. Khazov; cut-off 22-Jan-2008)"}
+    decay: [{mode: "B-", br: 100}]
+  Xe-135m:
+    half_life: {value: 15.29, unc: 0.05, unit: min, source: "ENSDF via LiveChart levels, 526.551 keV level (cut-off 22-Jan-2008)"}
+    decay: [{mode: "IT", br: 99.4}, {mode: "B-", br: 0.6}]
+  Nd-149:
+    half_life: {value: 1.726, unc: 0.005, unit: h, source: "ENSDF via LiveChart ground_states (B. Singh and J. Chen; cut-off 23-Aug-2022)"}
+    decay: [{mode: "B-", br: 100}]
+  Pm-149:
+    half_life: {value: 53.08, unc: 0.09, unit: h, source: "ENSDF via LiveChart ground_states (B. Singh and J. Chen; cut-off 23-Aug-2022)"}
+    decay: [{mode: "B-", br: 100}]
+  Pm-151:
+    half_life: {value: 28.40, unc: 0.04, unit: h, source: "ENSDF via LiveChart ground_states"}
+    decay: [{mode: "B-", br: 100}]
+  Sm-151:
+    half_life: {value: 90, unc: 8, unit: a, source: "ENSDF via LiveChart ground_states"}
+    decay: [{mode: "B-", br: 100}]
+  Rh-105:
+    half_life: {value: 35.341, unc: 0.019, unit: h, source: "ENSDF via LiveChart ground_states"}
+    decay: [{mode: "B-", br: 100}]
+  Eu-155:
+    half_life: {value: 4.753, unc: 0.014, unit: a, source: "ENSDF via LiveChart ground_states"}
+    decay: [{mode: "B-", br: 100}]
+  Cs-137:
+    half_life: {value: 30.08, unc: 0.09, unit: a, source: "ENSDF via LiveChart ground_states (E. Browne and J.K. Tuli; cut-off 1-Oct-2006)"}
+    decay: [{mode: "B-", br: 100}]
+  U-239:
+    half_life: {value: 23.45, unc: 0.02, unit: min, source: "ENSDF via LiveChart ground_states"}
+    decay: [{mode: "B-", br: 100}]
+  Np-239:
+    half_life: {value: 2.356, unc: 0.003, unit: d, source: "ENSDF via LiveChart ground_states"}
+    decay: [{mode: "B-", br: 100}]
+  Pu-241:
+    half_life: {value: 14.329, unc: 0.029, unit: a, source: "ENSDF via LiveChart ground_states (C.D. Nesaraja; cut-off 30-Sep-2015)"}
+    decay: [{mode: "B-", br: 99.998}, {mode: "A", br: 0.00247}]
+
+neutron_xs:
+  nuclides:
+    U-236:
+      role: "fuel chain (parasitic absorber)"
+      sigma_g: {value: 5.09, unc: 0.1, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 5.134}
+      g_g: {value: 1.003, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 345, unc: 15, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 341.7}
+    Pu-239:
+      role: "fuel chain (fissile, bred from U-238)"
+      sigma_f: {value: 748.1, unc: 2.0, unit: b, source: "Atlas2006 via PM2012 Table III", endf71: 747.9, std2017: 752.4, std2017_unc: 2.2}
+      sigma_g: {value: 269.3, unc: 2.9, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 270.7, std2017: 269.8, std2017_unc: 2.5}
+      g_f: {value: 1.056, unc: 0.0013, unit: "", source: "Atlas2006 via PM2012 Table VI", endf71: 1.055}
+      g_g: {value: 1.130, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.146}
+      I_f: {value: 303, unc: 10, unit: b, source: "Atlas2006 via PM2012 Table IX", endf71: 302.7}
+      I_g: {value: 180, unc: 20, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 181.4}
+    Pu-240:
+      role: "fuel chain"
+      sigma_g: {value: 289.5, unc: 1.4, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 287.6}
+      g_g: {value: 1.026, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.028}
+      I_g: {value: 8452, unc: 200, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 8497}
+    Pu-241:
+      role: "fuel chain (fissile)"
+      sigma_f: {value: 1011, unc: 6.2, unit: b, source: "Atlas2006 via PM2012 Table III", endf71: 1012, std2017: 1023.6, std2017_unc: 10.8}
+      sigma_g: {value: 362.1, unc: 5.1, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 363.0, std2017: 362.3, std2017_unc: 6.1}
+      g_f: {value: 1.046, unc: 0.006, unit: "", source: "Atlas2006 via PM2012 Table VI", endf71: 1.047}
+      g_g: {value: 1.038, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 1.029}
+      I_f: {value: 570, unc: 15, unit: b, source: "Atlas2006 via PM2012 Table IX", endf71: 569.7}
+      I_g: {value: 162, unc: 8, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 180.0}
+    I-135:
+      role: "poison precursor"
+      sigma_g: {value: 80.03, unit: b, source: "ENDF/B-VII.1 via PM2012 Table IV (no Atlas value)"}
+      g_g: {value: 1.000, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 34.61, unit: b, source: "ENDF/B-VII.1 via PM2012 Table X"}
+    Pm-149:
+      role: "poison precursor"
+      sigma_g: {value: 1400, unc: 300, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 1401}
+      g_g: {value: 1.000, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 1577, unit: b, source: "ENDF/B-VII.1 via PM2012 Table X (no Atlas value)"}
+    Sm-151:
+      role: "poison"
+      sigma_g: {value: 15170, unc: 300, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 15140}
+      g_g: {value: 0.9274, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 0.9275}
+      I_g: {value: 3765, unc: 160, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 3439}
+    Rh-105:
+      role: "poison"
+      sigma_g: {value: 11000, unc: 3000, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 15830}
+      g_g: {value: 0.9973, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 17000, unc: 3000, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 17000}
+    Eu-155:
+      role: "poison (precursor of Gd-155)"
+      sigma_g: {value: 3950, unc: 125, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 3761}
+      g_g: {value: 1.022, unit: "", source: "ENDF/B-VII.1 via PM2012 Table VII"}
+      I_g: {value: 23200, unc: 300, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 15520}
+    Gd-155:
+      role: "poison"
+      sigma_g: {value: 60900, unc: 500, unit: b, source: "Atlas2006 via PM2012 Table IV", endf71: 60740}
+      g_g: {value: 0.8390, unit: "", source: "Atlas2006 via PM2012 Table VII", endf71: 0.8439}
+      I_g: {value: 1537, unc: 100, unit: b, source: "Atlas2006 via PM2012 Table X", endf71: 1539}
+
+fission_yields:
+  units: "fraction per fission, thermal (0.0253 eV) incident neutrons"
+  source: "ENDF/B-VIII.0 nfy (England and Rider, ENDF-349); jeff311_*: JEFF-3.1.1 via LiveChart"
+  U-235:
+    Te-135: {ind: 0.0321618, ind_unc: 0.00192971, cum: 0.0333923, cum_unc: 0.00133569, jeff311_ind: 0.036828, jeff311_cum: 0.038367}
+    I-135: {ind: 0.0292737, ind_unc: 0.000819663, cum: 0.0628187, cum_unc: 0.000879461, jeff311_ind: 0.025486, jeff311_cum: 0.063853}
+    Xe-135: {ind: 0.000785125, ind_unc: 4.71075e-05, cum: 0.065385, cum_unc: 0.000457695, jeff311_ind: 0.00069118, jeff311_cum: 0.06614}
+    Xe-135m: {ind: 0.00178122, ind_unc: 0.000106873, cum: 0.0110156, cum_unc: 0.000154218, jeff311_ind: 0.0016686, jeff311_cum: 0.01221}
+    Nd-149: {ind: 6.80752e-05, ind_unc: 4.35681e-05, cum: 0.0108162, cum_unc: 0.000302855, jeff311_ind: 6.8489e-05, jeff311_cum: 0.010527}
+    Pm-149: {ind: 3.86973e-08, ind_unc: 2.47662e-08, cum: 0.0108163, cum_unc: 0.000216326, jeff311_ind: 4.7103e-08, jeff311_cum: 0.010527}
+    Sm-149: {ind: 1.70988e-12, ind_unc: 1.09432e-12, cum: 0.0108163, cum_unc: 0.000108163, jeff311_ind: 2.424e-12, jeff311_cum: 0.010527}
+    Pm-151: {ind: 6.41955e-06, ind_unc: 4.10851e-06, cum: 0.00418767, cum_unc: 8.37535e-05, jeff311_ind: 6.7418e-06, jeff311_cum: 0.004204}
+    Sm-151: {ind: 4.74966e-09, ind_unc: 3.03979e-09, cum: 0.00418767, cum_unc: 4.18767e-05, jeff311_ind: 5.2127e-09, jeff311_cum: 0.004204}
+    Rh-105: {ind: 0.0, ind_unc: 0.0, cum: 0.0096416, cum_unc: 0.000192832, jeff311_ind: 1.222e-08, jeff311_cum: 0.0094552}
+    Eu-155: {ind: 2.62981e-08, ind_unc: 1.68308e-08, cum: 0.000321357, cum_unc: 1.28543e-05, jeff311_ind: 2.9413e-08, jeff311_cum: 0.00030849}
+    Cs-137: {ind: 0.000599988, ind_unc: 6.59986e-05, cum: 0.0618832, cum_unc: 0.000309416, jeff311_ind: 0.00072248, jeff311_cum: 0.062208}
+    Mo-99: {ind: 0.00042814, ind_unc: 6.85024e-05, cum: 0.0610873, cum_unc: 0.000855223, jeff311_ind: 1.7968e-05, jeff311_cum: 0.061318}
+    Nd-148: {ind: 9.9293e-06, ind_unc: 6.35475e-06, cum: 0.0167354, cum_unc: 5.8574e-05, jeff311_ind: 1.0961e-05, jeff311_cum: 0.016808}
+    I-131: {ind: 3.91572e-05, ind_unc: 4.3073e-06, cum: 0.0289069, cum_unc: 0.000289069, jeff311_ind: 1.3637e-05, jeff311_cum: 0.028784}
+  Pu-239:
+    Te-135: {ind: 0.0219297, ind_unc: 0.00504383, cum: 0.0224866, cum_unc: 0.00517192, jeff311_ind: 0.02092, jeff311_cum: 0.021367}
+    I-135: {ind: 0.0428742, ind_unc: 0.00257245, cum: 0.0654188, cum_unc: 0.00183173, jeff311_ind: 0.0419, jeff311_cum: 0.063267}
+    Xe-135: {ind: 0.00314131, ind_unc: 0.000125652, cum: 0.0760829, cum_unc: 0.000760829, jeff311_ind: 0.0030585, jeff311_cum: 0.073602}
+    Xe-135m: {ind: 0.0075228, ind_unc: 0.00481459, cum: 0.0171394, cum_unc: 0.00548459, jeff311_ind: 0.0073835, jeff311_cum: 0.017828}
+    Nd-149: {ind: 0.000498264, ind_unc: 0.000318889, cum: 0.012163, cum_unc: 0.000340565, jeff311_ind: 0.00057411, jeff311_cum: 0.012623}
+    Pm-149: {ind: 2.42997e-06, ind_unc: 1.55518e-06, cum: 0.0121655, cum_unc: 0.000170316, jeff311_ind: 2.7188e-06, jeff311_cum: 0.012626}
+    Sm-149: {ind: 8.1899e-10, ind_unc: 5.24154e-10, cum: 0.0121655, cum_unc: 8.51582e-05, jeff311_ind: 9.7022e-10, jeff311_cum: 0.012626}
+    Pm-151: {ind: 0.000107699, ind_unc: 6.89272e-05, cum: 0.00738379, cum_unc: 0.000103373, jeff311_ind: 0.00014037, jeff311_cum: 0.0077566}
+    Sm-151: {ind: 3.84995e-07, ind_unc: 2.46397e-07, cum: 0.00738417, cum_unc: 5.16892e-05, jeff311_ind: 5.2815e-07, jeff311_cum: 0.0077571}
+    Rh-105: {ind: 1.37998e-06, ind_unc: 8.83189e-07, cum: 0.0564375, cum_unc: 0.00112875, jeff311_ind: 1.7853e-06, jeff311_cum: 0.057595}
+    Eu-155: {ind: 1.92998e-06, ind_unc: 1.23518e-06, cum: 0.00165722, cum_unc: 0.000182294, jeff311_ind: 3.696e-06, jeff311_cum: 0.0017404}
+    Cs-137: {ind: 0.00597316, ind_unc: 0.000955705, cum: 0.0660739, cum_unc: 0.000330369, jeff311_ind: 0.0045666, jeff311_cum: 0.065881}
+    Mo-99: {ind: 0.000375065, ind_unc: 0.000240042, cum: 0.062117, cum_unc: 0.000869638, jeff311_ind: 0.00019121, jeff311_cum: 0.061845}
+    Nd-148: {ind: 0.000137298, ind_unc: 8.78709e-05, cum: 0.0164209, cum_unc: 8.21047e-05, jeff311_ind: 0.00013892, jeff311_cum: 0.016583}
+    I-131: {ind: 0.000229337, ind_unc: 0.000146776, cum: 0.0385635, cum_unc: 0.000385635, jeff311_ind: 0.00023392, jeff311_cum: 0.037241}

@@ -1,0 +1,13 @@
+% Chapter 35: mean recorded year against the true year for 12, 4 and 1 badges. Data: ch35-period.csv (figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=1.2, ymin=0, ymax=1.25, xlabel={دز سالانه واقعی ($\mathrm{mSv}$)}, ylabel={میانگین دز ثبت‌شده ($\mathrm{mSv}$)}]
+    \addplot[sLimit, domain=0:1.2, samples=2] {x};
+    \addplot[s1] table[x=true_a, y=n12, col sep=comma] {data/ch35-period.csv};
+    \addplot[s2] table[x=true_a, y=n4, col sep=comma] {data/ch35-period.csv};
+    \addplot[s3] table[x=true_a, y=n1, col sep=comma] {data/ch35-period.csv};
+    \legend{مقدار واقعی, ماهانه, فصلی, سالانه}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

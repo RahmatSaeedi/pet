@@ -1,0 +1,19 @@
+% Chapter 24: oxide growth at the benchmark hot spot, log-log axes; the slope is the
+% time exponent; dotted: first-cycle rate continued without slowing down.
+% Data: diagrams/data/ch24-loglog.csv (lessons_j.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=20, xmax=12000, ymin=0.005, ymax=300,
+      xlabel={زمان کار (ساعت)}, ylabel={ضخامت ($\mathrm{\mu m}$)}, legend columns=3]
+    \addplot[s4] table[x=h, y=linear, col sep=comma] {data/ch24-loglog.csv};
+    \addplot[s1] table[x=h, y=griess, col sep=comma] {data/ch24-loglog.csv};
+    \addplot[s3] table[x=h, y=pawel, col sep=comma] {data/ch24-loglog.csv};
+    \legend{رشد خطی (نمای یک), گریس, پاول}
+    \draw[densely dashed, draw=cInkB, line width=0.6pt] (axis cs:792,0.005) -- (axis cs:792,300);
+    \node[note, anchor=south east] at (axis cs:770,0.006) {پایان چرخه اول};
+    \node[note, anchor=north] at (axis cs:3600,24) {شیب $0.78$};
+    \node[note, anchor=north] at (axis cs:3600,0.25) {شیب $0.74$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 8: collapsing two fast groups of the demonstration library into one.
+% Width = flux, height = absorption cross section, area = reaction rate.
+% Values: companion/ch08/expected/lesson_collapse.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=62mm, xmin=0, xmax=36, ymin=0, ymax=0.0145,
+      xtick={0,16.1,34.7}, xticklabels={$0$,$16.1$,$34.7$}, ytick={0,0.002,0.0074,0.012},
+      yticklabels={$0$,$0.002$,$0.0074$,$0.012$}, ymajorgrids=false,
+      xlabel={شار دو گروه، پشت سر هم ($\mathrm{cm}$)}, ylabel={$\Sigma_a$ ($\mathrm{cm^{-1}}$)}]
+    \addplot[draw=c1, fill=c1!25] coordinates {(0,0) (0,0.002) (16.1,0.002) (16.1,0)} \closedcycle;
+    \addplot[draw=c2, fill=c2!25] coordinates {(16.1,0) (16.1,0.012) (34.7,0.012) (34.7,0)} \closedcycle;
+    \addplot[sInk, dash pattern=on 6pt off 2.5pt] coordinates {(0,0.007357) (34.7,0.007357) (34.7,0)};
+    \node[note, text=cInk] at (axis cs:8,0.0010) {گروه ۱: $0.032$};
+    \node[note, text=cInk] at (axis cs:25.4,0.0035) {گروه ۲: $0.223$};
+    \node[note, anchor=south west] at (axis cs:0.4,0.0075) {یک گروه با همان مساحت: $0.255$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

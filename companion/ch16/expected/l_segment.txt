@@ -1,0 +1,11 @@
+One characteristic segment: thermal group, water region
+Sigma_t (transport) G3 ........... 1.94221 1/cm
+region width ..................... 0.1115 cm
+direction cosine mu .............. 0.50
+path length s = width/mu ......... 0.2230 cm
+optical length tau ............... 0.43311
+exp(-tau) ........................ 0.64849
+q/Sigma_t (flat source level) .... 0.51488
+psi in ........................... 0.2000
+psi out .......................... 0.31068
+segment average .................. 0.25932

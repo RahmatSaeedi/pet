@@ -1,0 +1,22 @@
+% Chapter 8 opening: energy of one simulated neutron after each collision,
+% with the three strongest U-238 resonances.
+% Data: diagrams/data/ch08-diary.csv (companion/ch08/story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=78mm, ymode=log, xmin=0, xmax=18, ymin=0.03, ymax=6e6,
+      xtick={0,2,...,18}, ytick={0.1,1,10,100,1000,10000,100000,1000000},
+      yticklabels={$0.1$,$1$,$10$,$10^{2}$,$10^{3}$,$10^{4}$,$10^{5}$,$10^{6}$},
+      xlabel={شماره برخورد}, ylabel={انرژی پس از برخورد ($\mathrm{eV}$)}]
+    \addplot[s5] coordinates {(0,36.7) (18,36.7)};
+    \addplot[s5, forget plot] coordinates {(0,20.9) (18,20.9)};
+    \addplot[s5, forget plot] coordinates {(0,6.67) (18,6.67)};
+    \addplot[s1, const plot, mark=none] table[x=n, y=E, col sep=comma] {data/ch08-diary.csv};
+    \addplot[only marks, mark=*, mark size=1.3pt, c1, forget plot] table[x=n, y=E, col sep=comma] {data/ch08-diary.csv};
+    \node[note, anchor=south west] at (axis cs:0.2,36.7) {سه تشدید بزرگ $^{238}\mathrm{U}$};
+    \node[note, anchor=south west, text=cInk] at (axis cs:7.2,1.5e5) {برخورد ۷ با هیدروژن: انرژی یک‌هفتم شد};
+    \draw[flow] (axis cs:14.2,2.4) node[note, anchor=east] {بدون برخورد در بازه تشدید} -- (axis cs:15.8,4.2);
+    \legend{انرژی تشدید, انرژی نوترون}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

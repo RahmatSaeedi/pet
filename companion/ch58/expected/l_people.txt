@@ -1,0 +1,12 @@
+People as particle source; the chance of one open step
+room 18 m2 x 3 m, 30 changes per h: Q .. 0.450 m3/s
+  1 working: C 4.444e+04 /m3; on the opening 0.0889; p 0.00067
+  2 working: C 8.889e+04 /m3; on the opening 0.1778; p 0.00133
+  3 working: C 1.333e+05 /m3; on the opening 0.2667; p 0.00200
+  4 working: C 1.778e+05 /m3; on the opening 0.3556; p 0.00267
+3 people at rest: C .............. 3.333e+04 /m3
+replacement time V/Q ............. 120 s
+chance of at least one particle on the opening .. 0.234
+sphere of unit density that settles at 2 mm/s .. 8.07 um
+0.5 um settles slower by the factor .. 199
+people at 2e5 per m3 ............. 4.50

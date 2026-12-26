@@ -1,0 +1,30 @@
+material   Sigma_t /cm    Sigma_a  Sigma_s  1/Sigma_t cm
+---------  -----------  ---------  -------  ------------
+water           3.4655    0.02220   3.4433        0.2886
+aluminium       0.1036    0.01386   0.0898        9.6513
+cadmium       113.8171  113.55750   0.2596        0.0088
+Sigma = N (sigma_a + sigma_s), Lamarsh Table II.3 at 2200 m/s;
+water per molecule (sigma_s 103 b): the measured thermal
+value, between the Chapter 6 free (45 b) and bound (167 b)
+
+primary-beam transmission e^{-Sigma t} (no scattered neutrons)
+object          t cm  transmission  contrast
+-------------  -----  ------------  --------
+water          0.500       0.17680   0.82320
+aluminium      5.000       0.59567   0.40433
+water 0.05 cm  0.050       0.84091   0.15909
+Cd 0.01 cm     0.010       0.32040   0.67960
+Al 0.05 cm     0.050       0.99483   0.00517
+
+0.5 cm water inside 5 cm aluminium:
+signal behind Al only ............ 0.59567
+signal behind Al with water layer .. 0.11091
+contrast of the water layer (base: Al only) .. 0.81380
+attenuation length ratio, Al / water .. 33.45
+
+incident neutrons per pixel (fluence x pixel area) .. 1000.0
+counts behind Al only / behind Al + water .. 595.7
+  with water layer ............... 110.9
+signal-to-noise of the water layer, (Na - Nb)/sqrt(Na + Nb) .. 18.24
+threshold used (illustrative) .... 3.0
+thinnest water layer detected at that threshold (cm) .. 0.0542

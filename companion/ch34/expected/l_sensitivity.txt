@@ -1,0 +1,28 @@
+j8: thickness against its inputs, wall of WE 34-1 (lead)
+base: slab MC (mm) / narrow (mm) .. 21.06 / 17.27
+ln2 / mu (mm) .................... 3.902
+ln10 / mu (mm) ................... 12.96
+ln2 / mu, concrete (cm) .......... 3.41
+input        B exponent   change   dx narrow   dx slab MC
+T            -1        2.0       +3.90        +4.50
+T            -1        0.5       -3.90        -4.48
+T            -1        1.1       +0.54        +0.62
+d            +2        2.0       -7.80        -9.04
+d            +2        0.5       +7.80        +8.96
+d            +2        1.1       -1.07        -1.24
+workload     -1        2.0       +3.90        +4.50
+workload     -1        0.5       -3.90        -4.48
+workload     -1        1.1       +0.54        +0.62
+P            +1        2.0       -3.90        -4.48
+P            +1        0.5       +3.90        +4.50
+P            +1        1.1       -0.54        -0.62
+
+slope dx/dln(input): narrow = |exponent|/mu exactly
+T             5.629 mm per unit of ln
+d            11.258 mm per unit of ln
+workload      5.629 mm per unit of ln
+P             5.629 mm per unit of ln
+
+slab MC slope at the base point (centred difference, +-10 % in B)
+dx/dln(1/B), slab MC (mm) ........ 6.498
+1/mu (mm) ........................ 5.629

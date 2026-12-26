@@ -1,0 +1,41 @@
+== we1: three packages, readings, invented category table
+package 1: index; rounded up; category by surface, by index .. 0.42; 0.5; (1,
+    1)
+package 2: index; rounded up; category by surface, by index .. 3.60; 3.6; (1,
+    2)
+package 3: index; rounded up; category by surface, by index .. 5.20; 5.2; (2,
+    2)
+sum .............................. 9.3
+== we2: the second delivery of the imaging department comes late
+activity on arrival, no margin ... 5130 MBq
+ratio of two patients; S_9 ... S_5 .. 1.1527; 16.978, 13.862, 11.158, 8.813,
+    6.778
+delays at which appointments go .. 0.0, 32.1, 66.5, 103.8, 145.4, 193.2,
+    250.9, 327.1, 448.5 min
+10 min late: served, slide ....... (8, 10.0)
+30 min late: served, slide ....... (8, 30.0)
+60 min late: served, slide ....... (7, 60.0)
+activity for 30 min of margin .... 6200 MBq
+on arrival with the 15 percent of Chapter 60 .. 5899 MBq
+== we3: vans and lead pots of the campus
+minutes away ..................... 98, 198, 338; sum 634
+three of three; three of four .... 0.8574; 0.9860
+common cause 0.1 of the 0.05: three of four .. 0.9836
+days of 250 short: independent; with common cause .. 3.5; 4.1
+Binomial(6, 1/2), at most 4, 5 ... 0.8906, 0.9844
+== we4: driver to hospital C, two seats, 30 mm of lead
+1.5 m: start rate; dose of 160 min .. 2.383 uGy/h; 3.999 uGy
+0.8 m: start rate; dose of 160 min .. 7.604 uGy/h; 12.763 uGy
+activity on leaving .............. 4510 MBq
+narrow beam only, 1.5 m .......... 1.757 uGy
+ratio of the seats ............... 3.192
+== we5: second supplier, p = 0.05, 12 patients
+days in 250: only the main source; both; sum .. 10.69; 1.81; 12.50
+both fail; without common cause .. 0.00725; 0.00250
+lead 120: slots; late; both; price; sum .. 1; 10.7; 21.8; 60; 92.4; sum
+    without a common cause 79.4
+lead 240: slots; late; both; price; sum .. 5; 53.4; 21.8; 30; 105.2; sum
+    without a common cause 96.9
+lead 360: slots; late; both; price; sum .. 9; 96.2; 21.8; 15; 132.9; sum
+    without a common cause 129.4
+no backup ........................ 150

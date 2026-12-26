@@ -1,0 +1,19 @@
+Cadmium filter: energies in eV (beam = normal incidence,
+iso = isotropic incidence 2 E3(tau)); E_eq = step cut-off giving
+the same rate for a 1/v detector in a 1/E flux
+
+t mm  T=0.5 beam  E_eq beam  T=0.5 iso  E_eq iso  T(0.0253)
+----  ----------  ---------  ---------  --------  ---------
+0.5        0.408      0.428      0.468     0.509   3.41e-03
+1.0        0.495      0.543      0.578     0.653   1.17e-05
+2.0        0.615      0.701      0.735     0.885   1.36e-10
+
+Cadmium ratio R_Cd = 1 + f/Q0 (Q0 = I0/sigma0, data file values)
+monitor     Q0     f=5    f=12    f=23     f=60    f=150
+-------  -----  ------  ------  ------  -------  -------
+Au-197    15.7   1.318   1.764   2.464    4.819   10.547
+Co-59     1.99   3.512   7.029  12.556   31.146   76.365
+In-115    16.3   1.306   1.735   2.408    4.673   10.182
+Zr-94     5.67   1.882   3.117   5.058   11.586   27.464
+Zr-96      231   1.022   1.052   1.100    1.260    1.651
+Lu-176   0.538  10.292  23.300  43.741  112.500  279.749

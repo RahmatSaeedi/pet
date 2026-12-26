@@ -1,0 +1,26 @@
+% Chapter 12: flux = amplitude times shape. Left: the flux across a core at
+% three times (amplitudes 1, 1.8, 3). Right: each divided by its amplitude.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=A, width=64mm, height=58mm, xmin=-1, xmax=1, ymin=0, ymax=3.4,
+      xlabel={جای نقطه در قلب}, ylabel={شار در سه لحظه}, xtick=\empty, ytick=\empty, ymajorgrids=false,
+      domain=-1:1, samples=81]
+    \addplot[s1] {cos(90*x)};
+    \addplot[s2] {1.8*cos(90*x)};
+    \addplot[s3] {3*cos(90*x)};
+    \node[note, anchor=south] at (axis cs:0,1.0) {$n(t_1)$};
+    \node[note, anchor=south] at (axis cs:0,1.8) {$n(t_2)$};
+    \node[note, anchor=south] at (axis cs:0,3.0) {$n(t_3)$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(A.east)}, anchor=west, xshift=16mm, width=64mm, height=58mm,
+      xmin=-1, xmax=1, ymin=0, ymax=3.4,
+      xlabel={جای نقطه در قلب}, ylabel={شار تقسیم بر دامنه}, xtick=\empty, ytick=\empty, ymajorgrids=false,
+      domain=-1:1, samples=81]
+    \addplot[s1, line width=3pt, opacity=0.35] {cos(90*x)};
+    \addplot[s2, line width=1.6pt] {cos(90*x)};
+    \addplot[s3] {cos(90*x)};
+    \node[note, anchor=south, text=cInk] at (axis cs:0,1.1) {شکل $\psi(\mathbf r)$: هر سه یکی‌اند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+Brute-force fine calculation of the HRR core: counting unknowns
+elements (standard + control) .... 25
+plates per standard element ...... 23
+x cells per plate ................ 15
+y cells, z cells ................. 77, 60
+space cells ...................... 3.985e+07
+energy points .................... 1.0e+05
+directions ....................... 288
+unknowns ......................... 1.148e+15
+memory at 8 bytes each ........... 9181 TB
+two-group nodal unknowns ......... 1200
+ratio brute force / nodal ........ 9.56e+11

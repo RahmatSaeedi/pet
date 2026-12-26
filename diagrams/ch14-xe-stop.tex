@@ -1,0 +1,32 @@
+% Chapter 14: the four xenon rates just before and just after the shutdown.
+% Same numbers and scale as ch14-xe-flows.
+\input{_preamble}
+% \fatarrow{tail x}{head x}{y}{half width}{options}: block arrow
+\newcommand{\fatarrow}[5]{%
+  \pgfmathsetmacro{\fxh}{ifthenelse(#1>#2,#2+6,#2-6)}%
+  \filldraw[#5] (#1,#3+#4) -- (\fxh,#3+#4) -- (\fxh,#3+#4+2.2) -- (#2,#3) -- (\fxh,#3-#4-2.2) -- (\fxh,#3-#4) -- (#1,#3-#4) -- cycle;}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=0.72mm, font=\small]
+  \foreach \dy/\ttl/\on in {0/{پیش از خاموشی}/1, -78/{درست پس از خاموشی}/0} {
+   \begin{scope}[shift={(0,\dy)}]
+    \node[font=\small\bfseries, anchor=south] at (0,33) {\ttl};
+    \node[blk, minimum width=28mm, minimum height=40mm, draw=c2, line width=1.2pt, fill=c2!9, text width=26mm] at (0,0) {زنون ۱۳۵};
+    \fatarrow{60}{16}{-5}{11.5}{fill=c3!35, draw=c3}
+    \node at (40,-5) {واپاشی ید: ۹۶};
+    \fatarrow{-16}{-60}{16}{2.5}{fill=c4!35, draw=c4}
+    \node[anchor=south] at (-37,20.5) {واپاشی زنون: ۲۱};
+    \ifnum\on=1
+      \fatarrow{60}{16}{18}{0.5}{fill=c2!60, draw=c2}
+      \node[anchor=south] at (40,21) {ساخت مستقیم: ۴};
+      \fatarrow{-16}{-60}{-8}{9.5}{fill=c1!35, draw=c1}
+      \node at (-34,-8) {جذب نوترون: ۷۹};
+    \else
+      \fatarrow{-16}{-60}{-8}{9.5}{fill=white, draw=cMuted, dashed}
+      \node[text=cInkB] at (-34,-8) {جذب نوترون: ۰};
+      \draw[dashed, cMuted] (60,18) -- (16,18);
+      \node[anchor=south, text=cInkB] at (40,20) {ساخت مستقیم: ۰};
+    \fi
+   \end{scope}}
+  \node[note, anchor=north] at (0,-109) {پس از خاموشی: ورود ۹۶، خروج ۲۱، زنون زیاد می‌شود};
+\end{tikzpicture}}
+\end{document}

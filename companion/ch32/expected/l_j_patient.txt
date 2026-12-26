@@ -1,0 +1,41 @@
+administered activity (Ch 2, A-008) .. 250 MBq
+F-18 half-life (ENDF/B-VIII.0) ... 109.770 min
+Gamma_K, point source (lesson b2) .. 0.1345 uGy m2/(MBq h)
+kerma at 1 m, bare point, at injection .. 33.63 uGy/h
+mu water 511 keV (Ch 2) .......... 0.0958 1/cm
+torso radius (teaching) .......... 12.0 cm
+mu R ............................. 1.150
+uncollided escape fraction, cylinder .. 0.4472
+Gamma_K x escape fraction ........ 0.0602 uGy m2/(MBq h)
+published patient constant (TG-108, Sv basis) .. 0.092 uSv m2/(MBq h)
+published / (Gamma_K x escape) ... 1.529
+published / Gamma_K (patient over bare point) .. 0.684
+uncollided lower bound T ......... 0.4472
+ratio above the bound by ......... 1.529
+scattered share implied, (ratio - T)/ratio .. 0.346
+
+mu_en/rho air at 511 keV ......... 0.02964 cm2/g
+mu_en/rho water at 511 keV ....... 0.03297 cm2/g
+f = water / air (soft-tissue dose per kerma) .. 1.1123
+published, read as tissue Gy: 0.092 / f .. 0.08272 uGy m2/(MBq h)
+patient over bare point, 0.092 / f / Gamma_K .. 0.6149
+scattered share implied then ..... 0.273
+bound on any unread factor f, ratio / T .. 1.529
+f = water/air inside the bound (margin) .. 0.417
+bound on f against the torso radius (a teaching value):
+R cm       T  f_max
+----  ------  -----
+9     0.5309  1.288
+12    0.4472  1.529
+15    0.3832  1.785
+20    0.3059  2.236
+
+moment         t min  A MBq  uGy/h torso  uGy/h bare
+-------------  -----  -----  -----------  ----------
+injection          0  250.0        15.04       33.63
+end of uptake     60  145.5         8.75       19.57
+mid scan          70  136.6         8.22       18.37
+end of scan       80  128.2         7.71       17.25
+2 h              120   99.6         5.99       13.40
+1 m from a patient; air kerma of uncollided photons; bare = no body
+integrated over the scan, 1 m .... 2.74 uGy

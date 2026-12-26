@@ -1,0 +1,17 @@
+oxide: upper end of the 1-cycle band .. 11.87 um
+hot-spot rise, centre - water .... 39.703 K
+input  rel u  c_i u_i K
+-----  -----  ---------
+qs     0.050      1.985
+t      0.050      0.074
+km     0.200     -0.295
+kc     0.050     -0.061
+h      0.200     -6.792
+kox    0.155     -0.472
+first-order sigma of the rise .... 7.099 K
+rise at the lower end (Pawel) .... 36.685 K
+rise with the mixed-ref. oxide, 1 cycle .. 40.951 K
+Monte Carlo mean ................. 41.338 K
+Monte Carlo sigma ................ 8.603 K
+Monte Carlo 95th percentile ...... 56.817 K
+samples .......................... 20000

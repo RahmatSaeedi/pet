@@ -1,0 +1,62 @@
+# تضمین طراحی، مدیریت پیکربندی و مهندسی دیجیتال {#sec-ch63}
+
+<!--
+  Chapter 63 (v5, readability rewrite). Plan and log: outline/plans/ch63-rewrite.md. Companion: companion/ch63/.
+  Ids of this chapter (ledger only, never in reader text): A-1240...A-1258, U-620...U-629, U-1080.
+-->
+
+{{< include /chapters/63/_63-a-goals.qmd >}}
+
+## نظریه {#sec-ch63-theory}
+
+{{< include /chapters/63/_63-b-map.qmd >}}
+
+{{< include /chapters/63/_63-c-escape.qmd >}}
+
+{{< include /chapters/63/_63-c-kind.qmd >}}
+
+{{< include /chapters/63/_63-c-closure.qmd >}}
+
+{{< include /chapters/63/_63-d-trace.qmd >}}
+
+{{< include /chapters/63/_63-d-setcover.qmd >}}
+
+{{< include /chapters/63/_63-e-docs.qmd >}}
+
+{{< include /chapters/63/_63-e-baseline.qmd >}}
+
+{{< include /chapters/63/_63-f-merge.qmd >}}
+
+{{< include /chapters/63/_63-g-graph.qmd >}}
+
+{{< include /chapters/63/_63-g-branch.qmd >}}
+
+{{< include /chapters/63/_63-h-clash.qmd >}}
+
+{{< include /chapters/63/_63-i-tolerance.qmd >}}
+
+{{< include /chapters/63/_63-j-asbuilt.qmd >}}
+
+{{< include /chapters/63/_63-j-turnover.qmd >}}
+
+{{< include /chapters/63/_63-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch63-examples}
+
+{{< include /chapters/63/_63-m-examples.qmd >}}
+
+{{< include /chapters/63/_63-u-homayoun.qmd >}}
+
+{{< include /chapters/63/_63-w-pitfalls.qmd >}}
+
+{{< include /chapters/63/_63-w2-summary.qmd >}}
+
+{{< include /chapters/63/_63-x-exercises.qmd >}}
+
+{{< include /chapters/63/_63-v1-data.qmd >}}
+
+{{< include /chapters/63/_63-v-tools.qmd >}}
+
+{{< include /chapters/63/_63-y-references.qmd >}}
+
+{{< include /chapters/63/_63-z-scope.qmd >}}

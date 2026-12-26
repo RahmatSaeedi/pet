@@ -1,0 +1,11 @@
+% Chapter 41: lesson f-estimate: 40 million at four gates (values of we3_estimate).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, xmin=15, xmax=85, ymin=-0.6, ymax=3.6, ymajorgrids=false, xmajorgrids=true, ytick={0,1,2,3}, yticklabels={{$55$ درصد: رده دو},{$35$ درصد: رده سه},{$12$ درصد: رده چهار},{$1$ درصد: رده پنج}}, xlabel={هزینه (میلیون)}]
+    \draw[c1, line width=5pt] (axis cs:20,3) -- (axis cs:80,3); \draw[c1, line width=5pt] (axis cs:28,2) -- (axis cs:60,2); \draw[c1, line width=5pt] (axis cs:32,1) -- (axis cs:52,1); \draw[c1, line width=5pt] (axis cs:34,0) -- (axis cs:48,0);
+    \addplot[only marks, mark=*, mark size=2.6pt, cInk] coordinates {(40,0) (40,1) (40,2) (40,3)};
+    \draw[sLimit, c5] (axis cs:57,-0.6) -- (axis cs:57,3.5); \node[note, text=cInk, anchor=west] at (axis cs:57.5,0.4) {دو سال بعد: $57$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,26 @@
+% Chapter 1: one regional batch, three hospitals: need at arrival plus what the
+% road takes = allocation at dispatch (GBq).
+% Data: diagrams/data/ch01-overfill.csv (companion/ch01/lessons.py):
+% need 5.416/3.227/1.728, alloc 6.972/5.697/4.747.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1.32cm, y=1cm]
+  \newcommand{\row}[6]{%
+    \fill[c1!75] (0,#1) rectangle (#2,#1+0.62);
+    \fill[c2!55] (#2,#1) rectangle (#3,#1+0.62);
+    \fill[pattern=north east lines, pattern color=white] (#2,#1) rectangle (#3,#1+0.62);
+    \node[text=white, font=\small\bfseries] at (#2/2,#1+0.31) {#4};
+    \node[fill=c2!14, rounded corners=1.5pt, inner sep=1.6pt, text=cInk, font=\small\bfseries] at (#2/2+#3/2,#1+0.31) {#5};
+    \node[anchor=west, text=cInk] at (#3+0.12,#1+0.31) {#6};}
+  \row{2.2}{5.416}{6.972}{$5.42$}{$1.56$}{$6.97$}
+  \row{1.1}{3.227}{5.697}{$3.23$}{$2.47$}{$5.70$}
+  \row{0}{1.728}{4.747}{$1.73$}{$3.02$}{$4.75$}
+  \foreach \y/\n/\t/\p in {2.2/{الف}/{$40$}/{$8$}, 1.1/{ب}/{$90$}/{$6$}, 0/{ج}/{$160$}/{$4$}}{
+    \node[anchor=east, text=cInk, font=\small\bfseries] at (-0.15,\y+0.46) {بیمارستان \n};
+    \node[anchor=east, text=cInkB, font=\scriptsize] at (-0.15,\y+0.12) {\p\ بیمار، \t\ دقیقه راه};}
+  \draw[cRule] (0,-0.15) -- (0,3);
+  \fill[c1!75] (0.5,-0.72) rectangle (0.75,-0.5); \node[anchor=west, text=cInk] at (0.8,-0.61) {نیاز هنگام رسیدن (GBq)};
+  \fill[c2!55] (3.8,-0.72) rectangle (4.05,-0.5); \fill[pattern=north east lines, pattern color=white] (3.8,-0.72) rectangle (4.05,-0.5);
+  \node[anchor=west, text=cInk] at (4.1,-0.61) {واپاشی در راه (GBq)};
+\end{tikzpicture}}
+\end{document}

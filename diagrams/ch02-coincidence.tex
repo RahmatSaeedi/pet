@@ -1,0 +1,53 @@
+% Chapter 2: true, scattered and random coincidences. Top: how one line is made
+% (schematic). Bottom: 60 simulated lines of each kind from the same two hot points.
+% Data: diagrams/data/ch02-lor-*.csv (companion/ch02/journey.py), ring radius 10.
+\input{_preamble}
+\newcommand{\panel}[1]{%
+  \draw[cInkB, line width=3pt, dash pattern=on 4pt off 1.2pt] (#1,0) circle (2.1);
+  \draw[cRule, fill=cFill, line width=0.6pt] (#1,0) ellipse (1.25 and 0.9);
+}
+\newcommand{\linespanel}[3]{%
+  \begin{axis}[at={(#1cm,-5.6cm)}, anchor=center, scale only axis, width=46.2mm, height=46.2mm, hide axis,
+      xmin=-11, xmax=11, ymin=-11, ymax=11]
+    \addplot[#3, opacity=0.65, line width=0.5pt, quiver={u=\thisrow{x2}-\thisrow{x1}, v=\thisrow{y2}-\thisrow{y1}},
+      restrict expr to domain={\coordindex}{0:59}] table[x=x1, y=y1, col sep=comma] {data/ch02-lor-#2.csv};
+  \end{axis}
+  \draw[cInkB, line width=3pt, dash pattern=on 4pt off 1.2pt] (#1,-5.6) circle (2.1);
+}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % ---------------- true (right)
+  \panel{10}
+  \fill[c1] (10.35,0.2) circle (2.2pt);
+  \draw[c1, line width=1.1pt, ->] (10.35,0.2) -- (11.86,1.0);
+  \draw[c1, line width=1.1pt, ->] (10.35,0.2) -- (8.25,-0.92);
+  \draw[c5, line width=0.9pt, dash pattern=on 4pt off 2pt, yshift=-1.3pt] (11.86,1.0) -- (8.25,-0.92);
+  \node[text=cInk] at (10,2.5) {درست};
+  % ---------------- scattered (middle)
+  \panel{5}
+  \fill[c1] (4.7,-0.3) circle (2.2pt);
+  \draw[c1, line width=1.1pt] (4.7,-0.3) -- (5.65,0.15);
+  \fill[c2] (5.65,0.15) circle (1.8pt);
+  \draw[c1, line width=1.1pt, ->] (5.65,0.15) -- (5.93,1.8);
+  \draw[c1, line width=1.1pt, ->] (4.7,-0.3) -- (3.15,-1.03);
+  \draw[c5, line width=0.9pt, dash pattern=on 4pt off 2pt] (5.93,1.8) -- (3.15,-1.03);
+  \node[text=cInk] at (5,2.5) {پراکنده};
+  % ---------------- random (left)
+  \panel{0}
+  \fill[c1] (-0.4,0.35) circle (2.2pt);
+  \fill[c3] (0.45,-0.4) circle (2.2pt);
+  \draw[c1, line width=1.1pt, ->] (-0.4,0.35) -- (-0.9,1.83);
+  \draw[c1, line width=1.1pt, dotted] (-0.4,0.35) -- (-0.1,-0.6);
+  \draw[c3, line width=1.1pt, ->] (0.45,-0.4) -- (1.3,-1.6);
+  \draw[c3, line width=1.1pt, dotted] (0.45,-0.4) -- (0.1,0.5);
+  \draw[c5, line width=0.9pt, dash pattern=on 4pt off 2pt] (-0.9,1.83) -- (1.3,-1.6);
+  \node[text=cInk] at (0,2.5) {تصادفی};
+  % ---------------- many lines
+  \linespanel{10}{true}{c1}
+  \linespanel{5}{scat}{c2}
+  \linespanel{0}{rand}{c5}
+  % ---------------- key
+  \node[text=cInkB, font=\footnotesize] at (5,-2.8) {خط پر: راه فوتون \quad نقطه‌چین: فوتون ثبت‌نشده \quad خط‌چین: خط پاسخ};
+  \node[text=cInkB, font=\footnotesize] at (5,-8.2) {شصت خط پاسخ از هر نوع، از همان دو لکه};
+\end{tikzpicture}}
+\end{document}

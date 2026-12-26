@@ -1,0 +1,30 @@
+Decay heat by summation: ENDF/B-VIII.0 decay + NFY sublibraries
+radioactive nuclides in the network .. 923
+energy per fission Q (benchmark) .. 201.34 MeV
+HRR fission mixture (ANL EOL shares, Ch 14 WE 14-8):
+  U-235 0.9287, U-238 0.0061, Pu-239 0.0603, Pu-241 0.0048
+
+Decay energy released after one fission, summed over all time
+mixture  beta MeV  gamma MeV  total MeV
+-------  --------  ---------  ---------
+U-235       6.637      6.236     13.038
+HRR         6.579      6.186     12.928
+released within 1e13 s (decay power at shutdown after 1e13 s, per
+fission/s); the rest belongs to Zr-96, Nd-144, Mo-100, Sm-147 ...:
+  U-235 .......................... 12.656 MeV
+  HRR ............................ 12.549 MeV
+excess all time minus 1e13 s (U-235), by component:
+  light particles 0.2250, photons 0.0007, heavy 0.1566 MeV
+
+P/P0 after operation at 10 MW (HRR mixture, no U-239/Np-239)
+t s         1e13 s  40.14 FPD    1 day
+---------  -------  ---------  -------
+0          0.06233    0.06055  0.05736
+1          0.05759    0.05581  0.05262
+10         0.04497    0.04319  0.04000
+100        0.02995    0.02817  0.02498
+1000       0.01858    0.01681  0.01363
+3600       0.01290    0.01113  0.00799
+8.64e+04   0.00498    0.00322  0.00083
+8.64e+05   0.00281    0.00117  0.00008
+3.154e+07  0.00077    0.00002  0.00000

@@ -1,0 +1,11 @@
+% Chapter 48: three tanks of one volume
+% Numbers and data: companion/ch48/l_a.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\t in {11/{کاملاً آمیخته}, 5.5/{چهار خانه}, 0/{جریان پیستونی}} {\draw[line width=0.9pt, cInk] (\x,0) rectangle (\x+4,1.8); \node[note, text=cInk] at (\x+2,-0.45) {\t}; \draw[flow, draw=c1] (\x+4.38,0.9) -- (\x+4.05,0.9); \draw[flow, draw=c1] (\x-0.05,0.9) -- (\x-0.38,0.9);}
+  \draw[flow, draw=c2] (12.4,0.6) arc[start angle=200, end angle=520, radius=0.55];
+  \foreach \x in {6.5,7.5,8.5} \draw[line width=0.9pt, cInk] (\x,0) -- (\x,1.8); \foreach \x in {5.75,6.75,7.75,8.75} \draw[flow, draw=c2, line width=0.6pt] (\x,0.75) arc[start angle=200, end angle=520, radius=0.27];
+  \foreach \y in {0.3,0.7,1.1,1.5} \draw[flow, draw=c2] (3.6,\y) -- (0.4,\y);
+\end{tikzpicture}}
+\end{document}

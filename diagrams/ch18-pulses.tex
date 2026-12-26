@@ -1,0 +1,20 @@
+% The same chamber in three fluxes; each trace divided by its own mean.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \pgfplotsset{tr/.style={bookplot, width=112mm, height=34mm, xmin=0, xmax=1, ytick=\empty, xtick=\empty, ymajorgrids=false, ymin=0}}
+  \begin{axis}[tr, at={(0,0)}, name=a]
+    \addplot[c1, line width=0.8pt] table[x=t, y=y, col sep=comma] {data/ch18-pulses-low.csv};
+  \end{axis}
+  \begin{axis}[tr, at={(0,-29mm)}]
+    \addplot[c1, line width=0.8pt] table[x=t, y=y, col sep=comma] {data/ch18-pulses-mid.csv};
+  \end{axis}
+  \begin{axis}[tr, at={(0,-58mm)}, ymax=1.7, xlabel={زمان}]
+    \addplot[c1, line width=0.8pt] table[x=t, y=y, col sep=comma] {data/ch18-pulses-high.csv};
+  \end{axis}
+  \node[anchor=west, align=right] at (10.2,1.0) {\textbf{شار کم}\\ \footnotesize بشمارید};
+  \node[anchor=west, align=right] at (10.2,-1.9) {\textbf{شار میانی}\\ \footnotesize تپ‌ها روی هم می‌افتند};
+  \node[anchor=west, align=right] at (10.2,-4.8) {\textbf{شار زیاد}\\ \footnotesize جریان را بخوانید};
+  \node[rotate=90, font=\footnotesize, text=cInkB] at (-0.45,-1.9) {جریان محفظه};
+\end{tikzpicture}}
+\end{document}

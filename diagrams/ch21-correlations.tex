@@ -1,0 +1,21 @@
+% Chapter 21: Nusselt number of three single-phase correlations and the
+% Colburn analogy vs Reynolds number, water at the mean channel temperature
+% (Sieder-Tate with the wall 20 K above the bulk). Vertical line: nominal Re.
+% Data: diagrams/data/ch21-correlations.csv (companion/ch21/lessons_c.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=4000, xmax=100000, ymin=20, ymax=600,
+      xlabel={عدد رینولدز $\mathrm{Re}$},
+      ylabel={عدد ناسلت $\mathrm{Nu}$},
+      legend style={at={(0.5,-0.22)}, anchor=north}, legend columns=4]
+    \addplot[s1] table[x=Re, y=DB, col sep=comma] {data/ch21-correlations.csv};
+    \addplot[s2] table[x=Re, y=ST, col sep=comma] {data/ch21-correlations.csv};
+    \addplot[s3] table[x=Re, y=GN, col sep=comma] {data/ch21-correlations.csv};
+    \addplot[s4] table[x=Re, y=COLB, col sep=comma] {data/ch21-correlations.csv};
+    \addplot[sLimit] coordinates {(20935,20) (20935,600)};
+    \legend{دیتوس–بولتر, سیدر–تیت, گنیلینسکی, قیاس کولبرن}
+    \node[text=cInk, anchor=west] at (axis cs:22000,30) {کانال میانگین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

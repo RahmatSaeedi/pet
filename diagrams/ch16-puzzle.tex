@@ -1,0 +1,16 @@
+% Chapter 16, opening: the printout. Two programs, one quantity
+% (companion/ch16/l_puzzle.py, thick-water constants).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[draw=cInkB, line width=0.6pt, fill=cFill, rounded corners=2pt] (0,0) rectangle (12.4,4.5);
+  \node[text=cInk, anchor=north] at (6.2,4.35) {\textbf{سهم مغز سوخت از جذب‌های حرارتی سلول محک}};
+  \draw[cRule, line width=0.6pt] (0.5,3.55) -- (11.9,3.55);
+  \node[blkA, minimum width=50mm, minimum height=11mm] (a) at (8.9,2.75) {روش احتمال برخورد};
+  \node[blkC, minimum width=50mm, minimum height=11mm] (b) at (8.9,1.35) {روش مشخصه‌ها};
+  \node[text=cInk, font=\Large] (va) at (3.2,2.75) {$0.8929$};
+  \node[text=cInk, font=\Large] (vb) at (3.2,1.35) {$0.8929$};
+  \draw[flow] (a.west) -- (va.east); \draw[flow] (b.west) -- (vb.east);
+  \node[note] at (6.2,0.42) {دو روش، دو برنامه، چهار رقم یکسان};
+\end{tikzpicture}}
+\end{document}

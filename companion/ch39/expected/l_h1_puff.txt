@@ -1,0 +1,23 @@
+Puff of 1 Bq released at the stack, observed at x = 1 km, class D
+transit time x/u ................. 200.0 s
+puff length sigma_x / u (duration of passage) .. 15.26 s
+sigma_y, sigma_z at 1 km ......... 76.28, 37.95 m
+peak concentration at the ground .. 4.20799e-07 Bq/m3
+
+time nodes  integral Bq s/m3  rel error
+----------  ----------------  ---------
+100           1.60911916e-05  -1.44e-15
+400           1.60911916e-05  -1.22e-15
+1600          1.60911916e-05  -1.22e-15
+6400          1.60911916e-05  -1.22e-15
+closed form Q/(pi u sy sz) exp(-H2/2sz2) .. 1.60911916e-05 Bq s/m3
+the closed form is the plume chi/Q of a unit release
+
+peak concentration of the puff over the time-mean of a plume of the
+same total released over T seconds (plume rate Q/T)
+T s   puff peak  plume (Q/T)  ratio
+----  ---------  -----------  -----
+10    4.208e-07    1.609e-06  0.262
+60    4.208e-07    2.682e-07   1.57
+600   4.208e-07    2.682e-08   15.7
+3600  4.208e-07    4.470e-09   94.1

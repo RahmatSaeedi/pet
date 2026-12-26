@@ -1,0 +1,12 @@
+% Chapter 49: the wet cloth: gain and loss
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=15, xmax=31, ymin=-6, ymax=35, xlabel={دمای پارچه (درجه)}, ylabel={گرما (کیلوژول، برای هر کیلوگرم هوا)}, restrict y to domain=-6.6:35]
+    \addplot[s2] table[x=T, y=gain, col sep=comma] {data/ch49-cloth.csv}; \addplot[s1] table[x=T, y=loss, col sep=comma] {data/ch49-cloth.csv};
+    \draw[sLimit] (axis cs:22.0,-6) -- (axis cs:22.0,8.1); \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(22.0,8.1)};
+    \node[note, text=cInk, anchor=west] at (axis cs:22.3,-3) {دمای تر: $22.0$ درجه}; \node[note, text=cInk, anchor=east] at (axis cs:27.2,27) {تبخیر از پارچه می‌برد}; \node[note, text=cInk, anchor=south west] at (axis cs:15.3,15.5) {هوا به پارچه می‌دهد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

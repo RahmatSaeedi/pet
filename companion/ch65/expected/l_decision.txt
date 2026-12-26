@@ -1,0 +1,36 @@
+go now or wait one more review cycle (A-1293)
+loss ratio per week of delay ..... 0.020
+cycle length ..................... 3 weeks
+break-even gain in P(ready) ...... 0.060
+P(ready) now ..................... 0.80
+
+P after  gain  wait pays
+-------  ----  ---------
+0.84     0.04      False
+0.88     0.08       True
+0.93     0.13       True
+
+expected loss in units of the loss of a premature launch
+P after  go now  wait one cycle
+-------  ------  --------------
+0.84      0.200           0.220
+0.88      0.200           0.180
+0.93      0.200           0.130
+
+break-even loss ratio per week for each cycle gain
+  P after 0.84 ................... 0.0133
+  P after 0.88 ................... 0.0267
+  P after 0.93 ................... 0.0433
+
+conditional go with open class-B items
+items left  P(at least one bites)
+----------  ---------------------
+0                         0.00000
+1                         0.05000
+2                         0.09750
+3                         0.12458
+4                         0.14208
+5                         0.15066
+sum of the probabilities (union bound) .. 0.160
+exact for all five ............... 0.15066
+union bound minus exact .......... 0.00934

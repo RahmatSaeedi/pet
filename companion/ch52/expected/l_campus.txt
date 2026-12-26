@@ -1,0 +1,20 @@
+campus demand S (all classes) .... 761.5 kVA
+loading of one unit with both in service .. 23.8 %
+loading of one unit after losing the other .. 47.6 %
+planning ceiling after the loss .. 80 %
+largest demand the pair can carry .. 1280 kVA
+
+fault current, tie open .......... 34.79 kA
+fault current, tie closed ........ 63.47 kA
+ratio closed / open .............. 1.824
+a closed tie would need breakers rated for .. 63.5 kA at least
+
+sensitivities of the lesson (scalar impedance sum, recomputed here)
+base case, tie open .............. 34.78 kA
+base case, tie closed ............ 63.45 kA
+grid twice as strong, tie open ... 36.54 kA
+  increase ....................... 5.1 %
+  ratio closed / open ............ 1.904
+u_k = 8 %, tie open .............. 26.73 kA
+u_k = 8 %, tie closed ............ 49.77 kA
+  decrease of the open case ...... 23.1 %

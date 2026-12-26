@@ -1,0 +1,12 @@
+Thermal expansion of target and can (TeO2, He)
+alpha target, alpha Al wall ...... 1.00e-05 2.36e-05 1/K
+cold gap (assembled at 20 C) ..... 50.0 um
+target mean T, wall mean T (no exp.) .. 111.7 44.3 C
+target growth a R dT ............. 5.50 um
+wall bore growth a R_i dT ........ 3.47 um
+gas  cold um  hot um  T_c fixed C  T_c expanding C
+---  -------  ------  -----------  ---------------
+He        20   18.50        154.8            154.3
+He        50   48.00        163.8            163.2
+Ar        20   16.20        208.2            198.6
+Ar        50   42.64        278.8            262.2

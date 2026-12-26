@@ -1,0 +1,20 @@
+% Chapter 28: CSDA range of protons in water (mm) and copper (tenths of a mm)
+% against energy, PSTAR. Data: diagrams/data/ch28-range.csv
+% (companion/ch28/p_stopping.py; column cu_10um is copper in units of 0.1 mm).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=20, ymin=0, ymax=8.5,
+      xlabel={انرژی پروتون $T$ (MeV)}, ylabel={برد},
+      xtick={0,5,10,15,18,20}, ytick={0,2,4,6,8}, legend pos=north west]
+    \addplot[s1] table[x=T, y=water_mm, col sep=comma] {data/ch28-range.csv};
+    \addplot[s2] table[x=T, y=cu_10um, col sep=comma] {data/ch28-range.csv};
+    \draw[cInkB, densely dotted] (axis cs:18,0) -- (axis cs:18,6.67);
+    \fill[c1] (axis cs:18,3.524) circle (1.6pt);
+    \fill[c2] (axis cs:18,6.67) circle (1.6pt);
+    \node[note, anchor=west] at (axis cs:18.2,3.3) {$3.52\ \mathrm{mm}$};
+    \node[note, anchor=east] at (axis cs:17.8,6.9) {$0.667\ \mathrm{mm}$};
+    \legend{{آب (میلی‌متر)},{مس (دهم میلی‌متر)}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,9 @@
+Estimate / exact worth for three weight functions:
+layer         dSa2  exact drho  w=phi+   w=phi   w=one
+-----------  -----  ----------  ------  ------  ------
+core centre  0.001  -1.023e-04  1.0013  0.1597  0.6452
+core centre  0.010  -1.012e-03  1.0127  0.1615  0.6526
+core centre  0.100  -9.087e-03  1.1275  0.1798  0.7266
+refl. peak   0.001  -4.151e-05  1.0046  1.7913  3.3934
+refl. peak   0.010  -3.986e-04  1.0460  1.8652  3.5333
+refl. peak   0.100  -2.855e-03  1.4607  2.6046  4.9340

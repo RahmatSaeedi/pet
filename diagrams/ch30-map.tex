@@ -1,0 +1,46 @@
+% Chapter 30: concept map. Four columns of lessons (read from right to left,
+% each from top to bottom); dashed arrows show which idea feeds which. The
+% bottom box is the campus question the chapter answers.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, node distance=3.2mm]
+  \tikzset{c/.style={minimum width=31mm, minimum height=7mm, text width=29mm, align=center},
+           hd/.style={font=\small\bfseries, text=cInk, align=center}}
+  \node[hd] at (12.6,1.45) {مدل و دزکالیبراتور};
+  \node[hd] at (8.4,1.45) {طیف‌سنجی گاما};
+  \node[hd] at (4.2,1.45) {حدها، نیمه‌عمر\ و خلوص};
+  \node[hd] at (0,1.45) {بودجه و\ پاسخ معما};
+  \node[blkA, c] (a1) at (12.6,0) {مدل اندازه‌گیری};
+  \node[blkA, c, below=of a1] (a2) {از فوتون تا جریان};
+  \node[blkA, c, below=of a2] (a3) {پاسخ هر نوکلئید و تنظیم};
+  \node[blkA, c, below=of a3] (a4) {جای ویال، ظرف و حجم};
+  \node[blkA, c, below=of a4] (a5) {بازترکیب، زمینه و سرب};
+  \node[blkB, c] (b1) at (8.4,0) {طیف: قله و پیوستار};
+  \node[blkB, c, below=of b1] (b2) {تفکیک‌پذیری انرژی};
+  \node[blkB, c, below=of b2] (b3) {مساحت قله};
+  \node[blkB, c, below=of b3] (b4) {بازده و انرژی};
+  \node[blkB, c, below=of b4] (b5) {جمع هم‌زمانی و زمان مرده};
+  \node[blkB, c, below=of b5] (b6) {از مساحت تا فعالیت};
+  \node[blkC, c] (c1) at (4.2,0) {شاهد و حدهای کوری};
+  \node[blkC, c, below=of c1] (c2) {حد آشکارسازی ناخالصی‌ها};
+  \node[blkC, c, below=of c2] (c3) {برازش نیمه‌عمر};
+  \node[blkC, c, below=of c3] (c4) {وارسی باقی‌مانده};
+  \node[blkC, c, below=of c4] (c5) {نسبت و سهم ناخالصی};
+  \node[blkC, c, below=of c5] (c6) {رشد نسبت ناخالصی با زمان};
+  \node[blkD, c] (d1) at (0,0) {بودجه دزکالیبراتور};
+  \node[blkD, c, below=of d1] (d2) {بودجه ژرمانیم و همبستگی};
+  \node[blkD, c, below=of d2] (d3) {مقایسه دو نتیجه و پاسخ معما};
+  \foreach \u/\v in {a1/a2, a2/a3, a3/a4, a4/a5,
+                     b1/b2, b2/b3, b3/b4, b4/b5, b5/b6,
+                     c1/c2, c2/c3, c3/c4, c4/c5, c5/c6,
+                     d1/d2, d2/d3}
+    \draw[flow] (\u) -- (\v);
+  \draw[flowinfo] (a5.west) -- ++(-0.4,0) |- (b1.east);
+  \draw[flowinfo] (b6.west) -- ++(-0.4,0) |- (c1.east);
+  \draw[flowinfo] (c6.west) -- ++(-0.4,0) |- (d1.east);
+  \node[blkWarn, minimum width=92mm, text width=90mm, align=center, below=7mm of c6, xshift=-21mm] (q)
+    {پرسش سارا: در ویال چقدر فعالیت است، و چه چیز دیگری؟\ هر نتیجه با عدم قطعیتش.};
+  \draw[flow] (c6.south) -- (q.north -| c6.south);
+  \draw[flow] (d3.south) -- (q.north -| d3.south);
+\end{tikzpicture}}
+\end{document}

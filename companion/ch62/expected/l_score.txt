@@ -1,0 +1,49 @@
+Four bids, three price-scoring rules, weights [0.4, 0.3, 0.2, 0.1] (A-1227)
+bid  price  technical  delivery d  record
+---  -----  ---------  ----------  ------
+P      100         78         300      80
+Q       94         82         330      70
+R       88         66         360      60
+S      103         84         290      70
+
+Rule ratio: price score = 100 Pmin / P
+bid  price pts  tech  deliv pts  record    total
+---  ---------  ----  ---------  ------  -------
+P       88.000  78.0     96.667    80.0  85.9333
+Q       93.617  82.0     87.879    70.0  86.6226
+R      100.000  66.0     80.556    60.0  81.9111
+S       85.437  84.0    100.000    70.0  86.3748
+winner ........................... Q
+
+Rule minmax: price score = 100 (Pmax - P)/(Pmax - Pmin)
+bid  price pts  tech  deliv pts  record    total
+---  ---------  ----  ---------  ------  -------
+P       20.000  78.0     96.667    80.0  58.7333
+Q       60.000  82.0     87.879    70.0  73.1758
+R      100.000  66.0     80.556    60.0  81.9111
+S        0.000  84.0    100.000    70.0  52.2000
+winner ........................... R
+
+Rule ref: price score = 100 (1 - (P - 100)/50)
+bid  price pts  tech  deliv pts  record    total
+---  ---------  ----  ---------  ------  -------
+P      100.000  78.0     96.667    80.0  90.7333
+Q      112.000  82.0     87.879    70.0  93.9758
+R      124.000  66.0     80.556    60.0  91.5111
+S       94.000  84.0    100.000    70.0  89.8000
+winner ........................... Q
+
+Lowest price: R
+Ranking under the ratio rule: Q > S > P > R
+gap between first and second (points) .. 0.2478
+
+Add bidder T: price 80, technical 50, delivery 400, record 40
+rule       set  winner  score Q  score S
+------  ------  ------  -------  -------
+ratio   before       Q  86.6226  86.3748
+ratio    after       S  83.2183  83.2680
+minmax  before       R  73.1758  52.2000
+minmax   after       T  64.8279  52.2000
+new bidder's own score (ratio rule) .. 73.5000
+Q minus S before ................. 0.2478
+Q minus S after .................. -0.0497

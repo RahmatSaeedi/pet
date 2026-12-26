@@ -1,0 +1,20 @@
+% Chapter 23: film drop and target centre temperature against the water
+% velocity (TeO2 capsule, helium). Open marks: Re below 10^4, outside the
+% range of Dittus-Boelter. Data: companion/ch23/expected/l_velocity.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=L, width=72mm, height=58mm, xmin=0, xmax=4.5, ymin=0, ymax=14,
+      xlabel={سرعت آب ($\mathrm{m/s}$)}, title={افت دمای لایه مرزی ($\mathrm K$)}]
+    \addplot[s1] coordinates {(0.5,12.64) (1,7.26) (2,4.17) (4,2.39)};
+    \addplot[only marks, mark=o, mark size=2.4pt, color=c1, mark options={fill=white}] coordinates {(0.5,12.64) (1,7.26)};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c1] coordinates {(2,4.17) (4,2.39)};
+  \end{axis}
+  \begin{axis}[bookplot, at={(L.east)}, anchor=west, xshift=22mm, width=72mm, height=58mm, xmin=0, xmax=4.5, ymin=150, ymax=180,
+      xlabel={سرعت آب ($\mathrm{m/s}$)}, title={دمای مرکز هدف ($^\circ\mathrm C$)}]
+    \addplot[s2] coordinates {(0.5,172.9) (1,167.1) (2,163.8) (4,162.0)};
+    \addplot[only marks, mark=o, mark size=2.4pt, color=c2, mark options={fill=white}] coordinates {(0.5,172.9) (1,167.1)};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c2] coordinates {(2,163.8) (4,162.0)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

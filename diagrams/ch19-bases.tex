@@ -1,0 +1,23 @@
+% Chapter 19: one power, three base volumes. Values: companion/ch19/expected/
+% l_density.txt (10 MW over 10 622, 26 447 and 93 555 cm3).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \tikzset{basecap/.style={font=\footnotesize, text=cInk, align=center, anchor=north}}
+  % meat only
+  \foreach \i in {0,1,2}{ \fill[c2!45] (8.9+0.75*\i,0) rectangle (9.0+0.75*\i,3); }
+  \draw[cRule] (8.55,0) rectangle (10.85,3);
+  \node[basecap] at (9.7,-0.15) {فقط مغز\\$941\ \mathrm{W/cm^3}$};
+  % plate
+  \foreach \i in {0,1,2}{ \fill[cInkB!40] (4.825+0.75*\i,0) rectangle (5.075+0.75*\i,3);
+      \fill[c2!45] (4.9+0.75*\i,0) rectangle (5.0+0.75*\i,3); }
+  \draw[cRule] (4.55,0) rectangle (6.85,3);
+  \node[basecap] at (5.7,-0.15) {مغز و غلاف\\$378\ \mathrm{W/cm^3}$};
+  % cell
+  \fill[c1!18] (0.55,0) rectangle (2.85,3);
+  \foreach \i in {0,1,2}{ \fill[cInkB!40] (0.825+0.75*\i,0) rectangle (1.075+0.75*\i,3);
+      \fill[c2!45] (0.9+0.75*\i,0) rectangle (1.0+0.75*\i,3); }
+  \draw[cInkB] (0.55,0) rectangle (2.85,3);
+  \node[basecap] at (1.7,-0.15) {همه خانه شبکه، با آب\\$107\ \mathrm{W/cm^3}$};
+\end{tikzpicture}}
+\end{document}

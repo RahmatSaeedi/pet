@@ -1,0 +1,18 @@
+allocation of a weekly mission availability to five subsystems
+mission availability ............. 0.950
+
+subsystem  weight  equal share  weighted share
+    1         4      0.98979         0.98305
+    2         2      0.98979         0.99149
+    3         3      0.98979         0.98726
+    4         2      0.98979         0.99149
+    5         1      0.98979         0.99573
+
+product, equal ................... 0.950000
+product, weighted ................ 0.950000
+unavailability per subsystem, equal .. 0.01021
+sum of the five (the 'add them' guess) .. 0.05103
+mission unavailability ........... 0.05000
+
+parents with no child (widows) ... 1
+children with no parent (orphans) .. 1

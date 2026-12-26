@@ -1,0 +1,21 @@
+% Chapter 14: ANL EPRI-CELL k_inf of the LEU cell vs U-235 burnup (points;
+% the 0 % row is without Xe and Sm) and the least-squares line of the linear
+% reactivity model over 5-50 % (A-262). Data: diagrams/data/ch14-kinf.csv
+% (l_kinf.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=52, ymin=1.30, ymax=1.68,
+      xlabel={سوختگی $B$ (درصد اتم‌های $^{235}\mathrm{U}$)},
+      ylabel={$k_\infty$},
+      ytick={1.30,1.40,1.50,1.60},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}]
+    \addplot[s1, only marks, mark=*, mark size=1.8pt] table[x=B, y=kinf, col sep=comma] {data/ch14-kinf.csv};
+    \addplot[s2, domain=0:50] table[x=B, y=kfit, col sep=comma] {data/ch14-kinf.csv};
+    \legend{{جدول ANL}, {خط برازش ۵ تا ۵۰ درصد}}
+    \node[note, anchor=west] at (axis cs:1.5,1.655) {بدون زنون و ساماریم};
+    \draw[flowinfo] (axis cs:5.5,1.61) -- (axis cs:5.2,1.572);
+    \node[note, anchor=west] at (axis cs:6,1.615) {افت زنون و ساماریم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

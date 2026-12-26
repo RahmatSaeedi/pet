@@ -1,0 +1,19 @@
+WE 69-4: from a base estimate and a class to a budget at 80 % (A-1360, A-1361)
+direct cost (Chapter 5 capex of option B) .. 14.000 Mcu
+base estimate .................... 17.3880 Mcu
+class 3 band ..................... -0.20 / +0.30
+sigma ............................ 0.18942
+median over estimate ............. 1.01980
+z at 0.80 ........................ 0.8416
+P80 over estimate ................ 1.19606
+P80 budget ....................... 20.7971 Mcu
+contingency at P80 ............... 3.4091 Mcu
+   as % of the base estimate ..... 19.61
+P(actual > estimate) ............. 0.54123
+expected overrun over the estimate .. 1.6959 Mcu
+probability that estimate + 10 % suffices .. 0.65529
+sampled P80 (200000 histories, 20 batches) .. 20.7716 Mcu
+   standard error of that quantile .. 0.0160 Mcu
+   difference in standard errors .. -1.60
+sampled P(actual > estimate) ..... 0.54222
+   standard error ................ 0.00112

@@ -1,0 +1,17 @@
+U-238 level at 6.6743 eV, Gamma = 24.20 meV (0 K)
+capture line inside E0 +- 0.6 eV (1/v background left out)
+
+T K     Delta meV     peak b  FWHM meV  area b eV  area/area0
+------  ---------  ---------  --------  ---------  ----------
+0.0           0.0  2.276e+04      24.2      854.4      1.0000
+293.6        53.5       7195     102.7      854.3      1.0000
+600.0        76.5       5387     140.7      854.3      0.9999
+900.0        93.7       4532     169.2      854.2      0.9999
+1200.0      108.2       3997     193.3      854.2      0.9998
+
+check of psi at 293.6 K: Faddeeva vs direct convolution (b)
+E eV    Faddeeva  convolution
+------  --------  -----------
+6.6243    3738.7       3738.7
+6.6743    7195.3       7195.3
+6.7243    3710.8       3710.8

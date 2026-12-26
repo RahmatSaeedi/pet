@@ -1,0 +1,12 @@
+ML Gumbel from 40 annual maxima: loc = 21.512, scale = 2.969 m/s
+gust factor G(3 s) with I = 0.15, T_i = 4.0 s = 1.4044
+
+T [a]    y_T  V10min    se  gust 3 s  gust @ +1.96 se  q [Pa]
+-----  -----  ------  ----  --------  ---------------  ------
+50     3.902   33.10  1.65      46.5             51.0    1296
+475    6.162   39.81  2.46      55.9             62.7    1875
+10000  9.210   48.85  3.56      68.6             78.4    2825
+
+same level written as a ratio to the 50-year value
+  V(1e4)/V(50) = 1.4762; q ratio = 2.1791
+  an error of +1 se in V(1e4) changes q by x1.151

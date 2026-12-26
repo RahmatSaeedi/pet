@@ -1,0 +1,10 @@
+% Chapter 46: heavy concrete: thickness falls, mass per area does not.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=-0.05, xmax=0.8, ymin=0, ymax=1.25, xtick={0,0.25,0.5,0.75}, xticklabels={$0$,$25$,$50$,$75$}, xlabel={سهم جرمی آهن (درصد)}, ylabel={نسبت به بتن معمولی}]
+    \addplot[s1, mark=*, mark options={solid}] coordinates {(0,1) (0.25,0.840) (0.5,0.674) (0.75,0.500)}; \addlegendentry{ضخامت}
+    \addplot[s2, mark=square*, mark options={solid}] coordinates {(0,1) (0.25,1.021) (0.5,1.043) (0.75,1.066)}; \addlegendentry{جرم هر متر مربع}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

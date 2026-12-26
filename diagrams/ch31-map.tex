@@ -1,0 +1,40 @@
+% Chapter 31: concept map: three uses of the same neutrons and the sharing of places (right to left).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, node distance=3.2mm]
+  \tikzset{c/.style={minimum width=31mm, minimum height=7mm, text width=29mm, align=center},
+           hd/.style={font=\small\bfseries, text=cInk, align=center}}
+  \node[hd] at (12.6,1.35) {شمردن اتم‌ها};
+  \node[hd] at (8.4,1.35) {عوض کردن اتم‌ها};
+  \node[hd] at (4.2,1.35) {گذشتن از جسم};
+  \node[hd] at (0,1.35) {تقسیم جایگاه‌ها};
+  \node[blkA, c] (a1) at (12.6,0) {روش نسبی};
+  \node[blkA, c, below=of a1] (a2) {بودجه و حد آشکارسازی};
+  \node[blkA, c, below=of a2] (a3) {روش $k_0$};
+  \node[blkA, c, densely dashed, below=of a3] (a4) {قرارداد شار، کادمیم، تداخل، خودحفاظی};
+  \node[blkB, c] (b1) at (8.4,0) {فسفر از سیلیکون};
+  \node[blkB, c, below=of b1] (b2) {تأخیر سیلیکون ۳۱};
+  \node[blkB, c, below=of b2] (b3) {یکنواختی در شمش};
+  \node[blkB, c, below=of b3] (b4) {چرخاندن و وارونه کردن};
+  \node[blkB, c, densely dashed, below=of b4] (b5) {آسیب شبکه بلور};
+  \node[blkC, c] (c1) at (4.2,0) {کنتراست و نویز};
+  \node[blkC, c, below=of c1] (c2) {شار و ناتیزی};
+  \node[blkC, c, densely dashed, below=of c2] (c3) {تیزی در جسم ضخیم};
+  \node[blkC, c, below=of c3] (c4) {نوترون یا فوتون};
+  \node[blkC, c, below=of c4] (c5) {لوله باریکه};
+  \node[blkC, c, densely dashed, below=of c5] (c6) {صافی بیسموت};
+  \node[blkD, c] (d1) at (0,0) {ظرفیت یک جایگاه};
+  \node[blkD, c, below=of d1] (d2) {برنامه‌ریزی خطی};
+  \node[blkD, c, below=of d2] (d3) {قیمت سایه‌ای};
+  \node[blkD, c, densely dashed, below=of d3] (d4) {دامنه اعتبار قیمت};
+  \foreach \u/\v in {a1/a2, a2/a3, a3/a4, b1/b2, b2/b3, b3/b4, b4/b5,
+                     c1/c2, c2/c3, c3/c4, c4/c5, c5/c6, d1/d2, d2/d3, d3/d4}
+    \draw[flow] (\u) -- (\v);
+  \node[blkWarn, minimum width=92mm, text width=90mm, align=center] (q) at (6.3,-8.3)
+    {یک جایگاه، چند کاربر:\\ هر ساعتی که به یکی داده شود، از دیگری گرفته می‌شود.};
+  \draw[flowinfo] (a4.south) |- ([yshift=4mm]q.north) -- (q.north);
+  \draw[flowinfo] (b5.south) -- (b5.south |- q.north);
+  \draw[flowinfo] (d4.south) |- (q.west);
+  \draw[flowinfo] (c6.south) -- (c6.south |- q.north);
+\end{tikzpicture}}
+\end{document}

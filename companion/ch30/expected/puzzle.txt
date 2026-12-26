@@ -1,0 +1,49 @@
+One Lu-177 vial, two instruments (synthetic teaching world)
+true activity in the vial ........ 2.0000e+09 Bq
+K Lu-177, vial on the short holder .. 0.4027 pA/MBq
+K Lu-177, vial on the tall holder (setting) .. 0.4389 pA/MBq
+K tall / K short, Lu-177 ......... 1.0899
+K tall / K short, F-18 ........... 1.0890
+K F-18, vial, tall / short ....... 11.8596 / 10.8907 pA/MBq
+current from the vial ............ 805.4 pA
+random draw of the readings ...... 0.390 %
+
+dose calibrator reading R ........ 1.8422e+09 Bq
+  u_c (budget copied from F-18) .. 1.729 %
+  U = 2 u_c ...................... 3.457 %
+germanium, aliquot A ............. 5.0106e+05 Bq
+  u_c aliquot .................... 1.376 %
+germanium, vial = aliquot x 4000 .. 2.0042e+09 Bq
+  u_c with dilution 0.2 % ........ 1.390 %
+  U = 2 u_c ...................... 2.781 %
+gap R/A_hp - 1 (base: germanium) .. -8.08 %
+normalised difference z (standard u) .. -3.83
+
+Suspects, each changed alone: new gap (base: germanium)
+suspect                                gap %
+-------------------------------------  -----
+eps(208) fit -> true                   -7.78
+Lu-177m share of 208 keV removed       -7.89
+Lu-177m current taken off the reading  -9.08
+dead time +0.2 % on germanium          -7.90
+dilution -0.2 %                        -7.90
+5 min clock offset                     -8.05
+recombination corrected                -8.08
+height factor K_tall/K_short            0.18
+isomer share of the 208 keV rate .. 0.214 %
+Lu-177m/Lu-177 at 7 d ............ 4.028e-04
+K isomer / K Lu-177 (gamma lines) .. 27.15
+isomer share of the chamber current .. 1.082 %
+F-18 activity of equal current ... 61.9 MBq
+collection efficiency at that current .. 0.999938
+
+Completed budget of the dose calibrator
+C_geo = K_tall / K_short ......... 1.0899
+u(C_geo) (teaching) .............. 1.0 %
+A_dc = R C_geo ................... 2.0078e+09 Bq
+  u_c ............................ 1.997 %
+  U = 2 u_c ...................... 3.994 %
+gap A_dc/A_hp - 1 ................ 0.18 %
+normalised difference z .......... 0.07
+A_dc / A_true - 1 ................ 0.39 %
+A_hp / A_true - 1 ................ 0.21 %

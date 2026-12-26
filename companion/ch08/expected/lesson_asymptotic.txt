@@ -1,0 +1,11 @@
+HRR power ........................ 10 MW
+equivalent core volume pi R^2 H .. 9.7301e+04 cm3
+fission rate density ............. 3.1860e+12 1/(cm3 s)
+nu-bar (U-235, thermal) .......... 2.4298
+source density S = nu F .......... 7.7413e+12 1/(cm3 s)
+xi Sigma_s of the mixture (1 eV) .. 0.7885 1/cm
+E phi(E) = S/(xi Sigma_s), no leakage .. 9.8172e+12 1/(cm2 s)
+ANL phi_2 (0.625 eV - 5.531 keV) .. 5.2788e+13 1/(cm2 s)
+lethargy width of that group ..... 9.0881
+ANL phi_2 per unit lethargy ...... 5.8085e+12 1/(cm2 s)
+ratio ANL / infinite medium ...... 0.592

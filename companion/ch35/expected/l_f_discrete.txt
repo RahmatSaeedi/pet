@@ -1,0 +1,21 @@
+alpha (per person-Sv) ............ 100000
+alpha (per person-mSv) ........... 100.0
+CRF .............................. 0.06505
+
+option     B  annual X  S (p-mSv)  X + alpha S
+------  ----  --------  ---------  -----------
+none    1.00         0      72.00         7200
+A       0.20      3903      14.40         5343
+B       0.05      6830       3.60         7190
+C       0.02     12360       1.44        12504
+lowest total ..................... A
+
+incremental step (next better wall)
+step       dC  dS (p-mSv)  per p-mSv  per p-Sv
+-------  ----  ----------  ---------  --------
+none->A  3903       57.60       67.8     67762
+A->B     2927       10.80      271.0    271048
+B->C     5529        2.16     2559.9   2559894
+
+constraint 3.0 mSv/a: meeting it, cheapest .. A B C  ->  A
+constraint 0.9 mSv/a: meeting it, cheapest .. B C  ->  B

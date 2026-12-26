@@ -1,0 +1,22 @@
+A vial in a lead container: kerma at the hand during a carry (A-1133)
+vial ............................. 7.4 GBq
+hand distance .................... 0.30 m
+carry time ....................... 20 s
+nuclide  Pb mm          T      uGy/h  uGy per carry
+-------  -----  ---------  ---------  -------------
+Lu-177       0  1.000e+00  3.353e+02      1.863e+00
+Lu-177      10  4.474e-04  1.500e-01      8.336e-04
+Lu-177      20  7.596e-06  2.547e-03      1.415e-05
+Lu-177      30  1.407e-07  4.718e-05      2.621e-07
+I-131        0  1.000e+00  4.200e+03      2.333e+01
+I-131       10  7.971e-02  3.348e+02      1.860e+00
+I-131       20  1.416e-02  5.947e+01      3.304e-01
+I-131       30  3.654e-03  1.534e+01      8.524e-02
+
+Lu-177 unshielded kerma per carry .. 1.863 uGy
+Lu-177 per year, unshielded ...... 465.8 uGy
+Lu-177 reduction per added 10 mm Pb (mean, 0 to 30) .. 192.27
+I-131 unshielded kerma per carry .. 23.331 uGy
+I-131 per year, unshielded ....... 5832.8 uGy
+I-131 reduction per added 10 mm Pb (mean, 0 to 30) .. 6.49
+I-131 per-year kerma at 30 mm, hand .. 21.3109 uGy

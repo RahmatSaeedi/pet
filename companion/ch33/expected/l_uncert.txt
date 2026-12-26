@@ -1,0 +1,40 @@
+Concrete 1.0 MeV: mu 0.14912 /cm, rho 2.3 g/cm3, X0 = 4 mfp -> t0 = 26.82 cm
+spreads (c): thickness 3%, density 4%, each mass fraction 5%
+sd of ln(mu/rho) from composition alone: 0.0012
+B(4) = 6.6341  (table, point source; rel se 0.0018)
+B(3.95) = 6.5391, B(4.05) = 6.7304: d ln B/dX = 0.2884, S = 0.7116
+sd of ln X = sqrt(sum of squares) = 0.05001; exp only (B = 1): X sd = 0.2001
+
+Response T = exp(-X) B(X) against depth (same samples each)
+X mfp      S    X*S  sd lin   sd MC    mean  2.5 %  97.5 %
+-----  -----  -----  ------  ------  ------  -----  ------
+1      0.412  0.412  0.0206  0.0206  0.9997  0.958   1.039
+2      0.563  1.127  0.0563  0.0563  1.0002  0.890   1.111
+4      0.712  2.846  0.1423  0.1426  1.0063  0.743   1.301
+7      0.821  5.744  0.2871  0.2933  1.0334  0.558   1.694
+10     0.912  9.123  0.4560  0.4835  1.0844  0.395   2.244
+
+Depth 4 mfp, 200000 samples, T relative to nominal
+pct     T/T0
+----  ------
+2.5   0.7433
+16.0  0.8655
+50.0  1.0003
+84.0  1.1478
+97.5  1.3012
+mean T/T0 1.0063; median 1.0003; mean-1 +0.63% (base nominal)
+sd T/T0 0.1426; sd ln T 0.1428; linear sd 0.1423
+skewness: ln T -0.181, T +0.248; lognormal with the same sd: +0.434
+2.5 % is -25.7%, 97.5 % is +30.1%
+
+Variance share of ln T, one input at a time (base: all together)
+input        share
+-----------  -----
+thickness    35.8%
+density      63.8%
+composition   0.1%
+sum of shares 99.7%
+
+Model difference: B slab 4.440 (rel se 0.002) against B point 6.634
+slab/point - 1 = -33.1% (base: point); band width 97.5/2.5 = 1.750
+at 10 mfp: slab 11.84, point 21.76, slab/point - 1 = -45.6%

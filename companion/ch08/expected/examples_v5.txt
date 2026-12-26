@@ -1,0 +1,51 @@
+WE 8-1: reflector of 20 cm (Lamarsh D, L, tau)
+material   a cm    a/L       g  albedo  sqrt(2 tau)
+--------  -----  -----  ------  ------  -----------
+water     20.34  7.137  0.1123   0.798          7.3
+Be        21.07  1.003  0.0624   0.882         14.3
+graphite  21.79  0.369  0.0806   0.851         27.1
+
+WE 8-3: k-inf with the fast and the thermal constants of two sets
+fast set  thermal set   k-inf
+--------  -----------  ------
+ours             ours  1.7018
+ours              EIR  1.6912
+EIR              ours  1.6463
+EIR               EIR  1.6364
+ratio of Sigma_a2, ours/EIR ...... 1.431
+ratio of nuSigma_f2, ours/EIR .... 1.441
+ratio of Sigma_a1, ours/EIR ...... 0.727
+
+WE 8-5: spread of r^2 (20,000 histories) and histories needed
+moderator    tau   +-  spread of r^2 / mean  n for 0.5 %
+---------  -----  ---  --------------------  -----------
+water       25.8  0.3                  1.64       108167
+graphite   300.5  2.0                  0.94        35437
+the same spread for a Gaussian, sqrt(2/3) .. 0.82
+
+WE 8-6: bare cylinder, H = 60 cm, edge distance 3.73 cm (fast neutrons)
+k = k_inf/((1 + B2 tau)(1 + B2 L2))
+age         tau cm2  B2 1/cm2  R cm  elements
+----------  -------  --------  ----  --------
+simulated      55.3   0.01213  20.4        21
+age theory     39.6   0.01664  16.3        13
+equivalent radius of the 30-position box .. 24.4 cm
+
+WE 8-7: fuel temperature rise that takes away 0.5 $ (beta_eff 0.007275)
+coefficient                1/K  K for 0.5 $  $ per 100 K
+-------------------  ---------  -----------  -----------
+homogeneous mixture  -3.80e-05           96         0.52
+published, ANL       -2.58e-05          141         0.35
+Chapter 9 lattice    -2.60e-05          140         0.36
+
+WE 8-8: water and aluminium, infinite medium
+Al: xi Sigma_s, Sigma_a0 ......... 0.0062, 0.01393 1/cm
+water fraction  xi Sigma_s  Sigma_a0     f  Mo-98 epi share
+--------------  ----------  --------  ----  ---------------
+1.0                 1.3816   0.02226  62.1            0.453
+0.5                 0.6939   0.01809  38.3            0.573
+0.2                 0.2813   0.01560  18.0            0.741
+
+WE 8-9: error of k for a reactivity error (k 1.692, beta_eff 0.007275)
+0.1 $ ............................ 208 1e-5
+0.02 $ ........................... 42 1e-5

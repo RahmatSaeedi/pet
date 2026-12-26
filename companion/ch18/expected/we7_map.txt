@@ -1,0 +1,26 @@
+Fit: phi0 0.9844, z0 1.65 cm, H 76.45 cm, rms 0.0174
+reference foil z_ref ............. 3.0 cm
+reference foil phi_th ............ 2.090e+14 1/(cm2 s)
+fitted shape at z_ref (peak = 1) .. 0.99846
+absolute peak phi_th ............. 2.0932e+14 1/(cm2 s)
+absolute midplane phi_th ......... 2.0884e+14 1/(cm2 s)
+absolute axial average (active height) .. 1.5982e+14 1/(cm2 s)
+
+Refits of 2000 noisy records (noise 2 %)
+z0: mean, sd ..................... 1.51, 0.16 cm
+H: mean, sd ...................... 76.03, 0.66 cm
+axial avg/peak: mean, sd ......... 0.7613, 0.0037
+
+C/E against Chapter 10 (ANL, BOL, trap volume average)
+C: axial average phi_th .......... 1.5887e+14 1/(cm2 s)
+C: midplane = average / 0.7627 ... 2.0830e+14 1/(cm2 s)
+C/E axial average ................ 0.9941
+C/E midplane ..................... 0.9974
+u_rel of E (ref foil and shape) .. 3.83 %
+z cm   C 1/(cm2 s)  E 1/(cm2 s)     C/E
+-----  -----------  -----------  ------
+-27.0   9.1485e+13   8.0253e+13  1.1400
+-15.0   1.6953e+14   1.6221e+14  1.0451
+0.0     2.0830e+14   2.0884e+14  0.9974
+15.0    1.6953e+14   1.7861e+14  0.9492
+27.0    9.1485e+13   1.0565e+14  0.8659

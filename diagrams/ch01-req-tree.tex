@@ -1,0 +1,27 @@
+% Chapter 1: decomposition tree mission -> clinical objectives -> production
+% requirements. Numbers: companion/ch01/expected (we1, we2, deliverables).
+% Drawn top-down; siblings right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small,
+    mis/.style={blkC, text width=66mm, minimum height=10mm},
+    obj/.style={blkA, text width=33mm, minimum height=11mm},
+    req/.style={blk, text width=33mm, minimum height=15mm, font=\footnotesize},
+    src/.style={text=cInkB, font=\scriptsize}]
+  \node[mis] (m) at (0,0) {مأموریت: بیماران منطقه به‌موقع به تصویربرداری و درمان پرتویی دسترسی داشته باشند};
+  \node[obj] (o1) at (5.4,-2.0)  {هدف ۱: پوشش نیاز};
+  \node[obj] (o2) at (0,-2.0)    {هدف ۲: تحویل به‌موقع};
+  \node[obj] (o3) at (-5.4,-2.0) {هدف ۳: پیوستگی تأمین};
+  \node[req] (r1) at (5.4,-4.2)  {دست‌کم $18$ بیمار در روز، از روز آغاز کار};
+  \node[req] (r2) at (1.8,-4.2)  {دو سری ساخت با دست‌کم $9.0$ و $7.2$ گیگابکرل};
+  \node[req] (r3) at (-1.8,-4.2) {محموله دست‌کم $30$ دقیقه پیش از نخستین تزریق برسد};
+  \node[req, draw=c5, dashed] (r4) at (-5.4,-4.2) {چند درصد روزها برنامه کامل است؟ \textbf{هنوز باز}};
+  \node[src] at (5.4,-5.25)  {از مثال ۱-۱};
+  \node[src] at (1.8,-5.25)  {از درس سری ساخت};
+  \node[src] at (-1.8,-5.25) {از جدول زمانی حمل};
+  \node[src] at (-5.4,-5.25) {فصل ۵ و ۶۶};
+  \foreach \o in {o1,o2,o3} {\draw[flow] (m.south) -- (\o.north);}
+  \draw[flow] (o1) -- (r1); \draw[flow] (o2.south) -- (r2.north);
+  \draw[flow] (o2.south) -- (r3.north); \draw[flow] (o3) -- (r4);
+\end{tikzpicture}}
+\end{document}

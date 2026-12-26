@@ -1,0 +1,17 @@
+% Chapter 20: pressure of the water (total, gravity term taken out) below the pool along one standard element. Data: diagrams/data/ch20-chain.csv (lessons_d.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, legend pos=south west, xmin=-0.3, xmax=7.6, ymin=-32, ymax=2, height=80mm, ylabel style={align=center},
+      ylabel={انرژی مکانیکی هر متر مکعب آب\\ نسبت به استخر ($\mathrm{kPa}$)},
+      xtick={0,1,2,3,4,5,6,7},
+      xticklabels={استخر, ورود به جعبه, ورود به کانال, کانال‌ها, خروج از کانال, ورود به نازل, نازل, خروج از نازل},
+      x tick label style={rotate=35, anchor=north east, font=\footnotesize}]
+    \addplot[s1, const plot, mark=*, mark size=1.5pt] table[x=step, y=p, col sep=comma] {data/ch20-chain.csv};
+    \addplot[s2, only marks, mark=square*, mark size=1.6pt] table[x=step, y=s, col sep=comma] {data/ch20-chain.csv};
+    \legend{{انرژی مکانیکی}, {فشار ایستا در همان‌جا}}
+    \node[note, text=cInk, anchor=west] at (axis cs:3.15,-10) {اصطکاک کانال‌ها: $17.7$};
+    \node[note, text=cInk, anchor=east] at (axis cs:6.85,-24) {خروج از نازل: $5.1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,26 @@
+% Chapter 16: the way of one number, drawn once. Seven arguments, each "on" or
+% "off": evaluated file, processing, lattice, core, printed number, Monte
+% Carlo road, burnup loop.
+\tikzset{
+  chon/.style  = {draw=c1, fill=c1!16, line width=1.1pt, text=cInk},
+  choff/.style = {draw=cRule, fill=white, line width=0.6pt, text=cMuted},
+  mcon/.style  = {draw=c3, fill=c3!16, line width=1.1pt, text=cInk},
+  mcoff/.style = {draw=cRule, fill=white, line width=0.6pt, text=cMuted},
+  lpon/.style  = {draw=c2, line width=1.3pt, text=cInk},
+  lpoff/.style = {draw=cRule, line width=0.6pt, text=cMuted},
+  chbox/.style = {rounded corners=2pt, minimum width=25mm, minimum height=10mm, align=center, font=\footnotesize, inner sep=1mm},
+}
+\newcommand{\ChainPic}[7]{%
+  \node[chbox, ch#1] (sa) at (12.4,0) {پرونده\\ ارزیابی‌شده};
+  \node[chbox, ch#2] (sb) at (9.3,0) {پردازش داده};
+  \node[chbox, ch#3] (sc) at (6.2,0) {محاسبه شبکه};
+  \node[chbox, ch#4] (sd) at (3.1,0) {محاسبه قلب};
+  \node[chbox, ch#5] (se) at (0,0) {عدد چاپ‌شده};
+  \node[chbox, mc#6, minimum width=56mm, minimum height=7mm] (mc) at (4.65,-1.35) {محاسبه مونت‌کارلو};
+  \foreach \u/\v in {sa/sb, sb/sc, sc/sd, sd/se}
+    \draw[-{Stealth[length=2mm]}, line width=0.7pt, draw=cInkB] (\u) -- (\v);
+  \draw[-{Stealth[length=2mm]}, line width=0.7pt, draw=cInkB] (sb.south) |- (mc.east);
+  \draw[-{Stealth[length=2mm]}, line width=0.7pt, draw=cInkB] (mc.west) -| (se.south);
+  \draw[-{Stealth[length=2mm]}, lp#7] (sd.north) -- ++(0,0.42) -| (sc.north);
+  \node[lp#7, draw=none, font=\scriptsize, anchor=south] at (4.65,0.92) {محاسبه سوختگی: ترکیب تازه};
+}

@@ -1,0 +1,50 @@
+# Chapter 46 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group ch46: teaching values of Chapter 46 (pool structures,
+# shielding concrete, thermal and radiation effects). Ledger ids A-1520 ... A-1539.
+# Entries are tag c (teaching assumption) except the three marked b (read, source named).
+# No structural code, concrete handbook or materials datasheet was read:
+# the values are typical textbook orders of magnitude chosen so that a
+# calculation can run, and each worked example also shows the sensitivity to
+# them. NOTHING here is a design limit, an allowable stress, a temperature limit
+# or an adequacy criterion.
+# Ledger ids in use: A-1520 ... A-1537 (A-1538, A-1539 unused).
+# Open items: U-450 (closed 2026-12-24: the dose scale was read; the first draft had 1e10 rad as 1e10 Gy) ... U-455 (see chapters/46/_46-u-homayoun.qmd comments).
+
+ch46:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۴۶ (سازه‌های استخر، بتن حفاظ و اثرات حرارتی و پرتویی)"
+  pool:
+    {value: {half_length_m: 5.0, depth_m: 7.0, wall_thickness_m: 1.5, width_m: 4.0, water_level_below_top_m: 0.0}, unit: "m", tag: c, name_fa: "استخر مستطیلی آموزشی: طول ۱۰ متر (نیم‌طول ۵)، عمق آب ۷ متر، ضخامت دیوار ۱٫۵ متر، عرض ۴ متر", ledger: A-1520, note: "a generic rectangular open pool of the order of a research-reactor pool; it is NOT the HRR pool, whose dimensions the benchmark does not publish for the building; a design takes the real geometry from the structural drawings"}
+  concrete_mech:
+    {value: {E_GPa: 28.0, nu: 0.20, alpha_per_K: 1.0e-5, f_ct_MPa: 2.5, creep_factor: 0.5, rho_kg_m3: 2300.0}, unit: "GPa, -, 1/K, MPa, -, kg/m3", tag: c, name_fa: "خواص مکانیکی بتن معمولی آموزشی: مدول یانگ ۲۸ گیگاپاسکال، پواسون ۰٫۲، ضریب انبساط ۱۰ در ده‌میلیونیم بر کلوین، مقاومت کششی ۲٫۵ مگاپاسکال، ضریب کاهش خزشی ۰٫۵، چگالی ۲۳۰۰", ledger: A-1521, note: "typical textbook orders of magnitude, not read from a code or datasheet (U-451); the density 2300 kg/m3 equals the NIST ordinary-concrete density already in the book data (nuclear.d/ch34, 2.300 g/cm3); creep_factor multiplies E to give an effective modulus under slow thermal loading"}
+  concrete_thermal:
+    {value: {k_W_mK: 1.7, cp_J_kgK: 880.0}, unit: "W/(m K), J/(kg K)", tag: c, name_fa: "خواص گرمایی بتن آموزشی: رسانندگی ۱٫۷ وات بر متر کلوین، گرمای ویژه ۸۸۰ ژول بر کیلوگرم کلوین", ledger: A-1522, note: "typical textbook orders of magnitude, not read from a datasheet (U-451); real values depend on aggregate, moisture and temperature"}
+  liner:
+    {value: {E_GPa: 193.0, nu: 0.29, alpha_per_K: 1.7e-5, thickness_mm: 4.0}, unit: "GPa, -, 1/K, mm", tag: c, name_fa: "روکش فولاد زنگ‌نزن آموزشی: مدول ۱۹۳ گیگاپاسکال، پواسون ۰٫۲۹، ضریب انبساط ۱۷ در ده‌میلیونیم بر کلوین، ضخامت ۴ میلی‌متر", ledger: A-1523, note: "austenitic stainless steel orders of magnitude, not read from a materials datasheet (U-455); Chapter 24 does not own pool-liner metals (the reactor's own materials only)"}
+  pool_thermal:
+    {value: {water_C: 38.0, ambient_C: 20.0, mean_construction_C: 20.0}, unit: "degC", tag: c, name_fa: "دماهای آموزشی: آب استخر ۳۸ درجه، هوای ساختمان و بیرون دیوار ۲۰ درجه، دمای ساخت ۲۰ درجه", ledger: A-1524, note: "illustrative; a real pool temperature is a plant parameter and is not an operating limit of this book"}
+  seismic:
+    {value: {sa_impulsive_g: 0.30, sa_convective_g: 0.10, freeboard_m: 0.5}, unit: "g, g, m", tag: c, name_fa: "شتاب طیفی آموزشی: ۰٫۳ برابر g برای مؤلفه ضربه‌ای (سخت)، ۰٫۱ برابر g برای مؤلفه جابه‌جایی (آهسته)، ارتفاع آزاد ۰٫۵ متر", ledger: A-1525, note: "the two spectral accelerations are teaching numbers, NOT from any seismic hazard map or response spectrum of a code; Housner's decomposition is derived in the chapter, the 1963 paper and the design codes were not read (U-452)"}
+  gamma_face:
+    {value: {energy_MeV: 1.0, psi_far_MeV_cm2_s: 1.0e+9, psi_mid_MeV_cm2_s: 1.0e+11, psi_near_MeV_cm2_s: 1.0e+13}, unit: "MeV, MeV/(cm2 s)", tag: c, name_fa: "میدان گامای آموزشی روی وجه داخلی دیوار: انرژی ۱ مگا‌الکترون‌ولت (تک‌انرژی)، شار انرژی ۱۰^۹ (دیوار دور از قلب)، ۱۰^۱۱ (میانی) و ۱۰^۱۳ (دیوار نزدیک قلب) مگا‌الکترون‌ولت بر سانتی‌متر مربع بر ثانیه", ledger: A-1526, note: "teaching values: the book computes the gamma field in the core region in Chapter 23 but no chapter publishes an energy flux at a pool wall of a building, so the wall-face field is a parameter swept in the lessons (it is linear in the heating rate)"}
+  hydration:
+    {value: {heat_kJ_per_kg_cement: 350.0, cement_kg_m3: 350.0, tau_hydration_d: 1.5, placing_C: 20.0}, unit: "kJ/kg, kg/m3, d, degC", tag: c, name_fa: "هیدراتاسیون آموزشی: گرمای ۳۵۰ کیلوژول بر کیلوگرم سیمان، ۳۵۰ کیلوگرم سیمان در مترمکعب، ثابت زمانی ۱٫۵ روز، دمای بتن‌ریزی ۲۰ درجه", ledger: A-1527, note: "typical orders of magnitude for a Portland cement, not read from a datasheet (U-451); the exponential release with one time constant is a teaching simplification of the real S-shaped release curve (U-454)"}
+  reinforcement:
+    {value: {bar_diameter_mm: 16.0, steel_ratio_eff: 0.02, bond_stress_MPa: 2.5, E_steel_GPa: 200.0}, unit: "mm, -, MPa, GPa", tag: c, name_fa: "میلگرد و پیوند آموزشی: قطر میلگرد ۱۶ میلی‌متر، نسبت مؤثر فولاد ۲ درصد (نسبت به ناحیه کششی مؤثر)، تنش پیوند ثابت ۲٫۵ مگاپاسکال، مدول فولاد ۲۰۰ گیگاپاسکال", ledger: A-1528, note: "constant bond stress is a simplification (real bond is a function of slip); the steel ratio is that of the effective tension zone around the bars, not of the gross wall section; all values are teaching orders of magnitude (U-451)"}
+  leakage:
+    {value: {viscosity_Pa_s: 9.0e-4, reduction_factor: 0.05, crack_width_mm: [0.1, 0.2, 0.3]}, unit: "Pa s, -, mm", tag: c, name_fa: "نشت از ترک: گرانروی آب ۰٫۹ میلی‌پاسکال ثانیه، ضریب کاهش زبری و پیچ‌وخم ۰٫۰۵، عرض‌های ۰٫۱ و ۰٫۲ و ۰٫۳ میلی‌متر", ledger: A-1529, note: "viscosity of water near 25 degC to two figures (a handbook value, not re-read here, so tag c); the reduction factor for roughness, tortuosity and partial self-healing is a teaching number spanning an order of magnitude (U-453)"}
+  high_density:
+    {value: {iron_mass_fractions: [0.0, 0.25, 0.5, 0.75], rel_cost_per_m3: [1.0, 1.6, 2.2, 2.8], pool_wall_ordinary_m: 1.5}, unit: "-", tag: c, name_fa: "بتن چگالی بالای آموزشی: بتن معمولی به‌علاوه سنگدانه آهن با کسر جرمی ۰ و ۰٫۲۵ و ۰٫۵ و ۰٫۷۵ و هزینه نسبی هر مترمکعب ۱ و ۱٫۶ و ۲٫۲ و ۲٫۸", ledger: A-1530, note: "a MODEL of high-density concrete as ordinary concrete plus an iron aggregate (the book holds NIST attenuation data for Fe and for ordinary concrete; it holds none for barium, so barite concrete is not computed, U-453); the relative costs are teaching numbers only, not prices"}
+  radiation_life:
+    {value: {life_years: 40.0, fast_flux_cm2_s: 1.0e+8}, unit: "a, 1/(cm2 s)", tag: c, name_fa: "عمر و تابش‌گیری آموزشی دیوار: ۴۰ سال، شار سریع ۱۰^۸ نوترون بر سانتی‌متر مربع بر ثانیه با آستانه انرژی ۰٫۱ مگاالکترون‌ولت (هم‌پایه فصل ۲۴)", ledger: A-1531, note: "life and fast flux are teaching assumptions; the flux is read as E > 0.1 MeV to match the basis of the Chapter 24 fluence scale. The FLUENCE comparison scale (1e19 n/cm2, E > 0.1 MeV) is NOT held here: it is read by name from Chapter 24 (materials24.concrete_field, tag b, Field et al. 2015 via Le Pape and Rosseel)."}
+  dose_scale:
+    {value: 1.0e+8, unit: "Gy", tag: b, name_fa: "مقیاس مقایسه‌ای دز جذب‌شده بتن: ۱۰^۸ گری", ledger: A-1532, source: "INEEL/EXT-04-02319 (2004), citing ANSI/ANS-6.4-1985: strength degraded above 1e10 rad; the same 1e8 Gy in Hajdu et al., NENE 2021 paper 1017, citing EPRI", note: "opened 2026-12-24; a comparison scale, not a limit; the other review value quoted there is 2e8 Gy"}
+  vault_pour:
+    {value: {film_W_m2K: 10.0, compare_thickness_m: [0.3, 0.5, 1.0, 1.5, 3.0], decision_day: 14.0}, unit: "W/(m2 K), m, d", tag: c, name_fa: "دیوار اتاقک سیکلوترون پس از بتن‌ریزی: ضریب لایه هوا ۱۰ وات بر مترمربع کلوین روی هر دو وجه، ضخامت‌های مقایسه، روز چهاردهم", ledger: A-1533, note: "the wall thickness itself is read by name from Chapter 34; the film coefficient lies in the range of Tia et al. 2010 (5.6 W/(m2 K) in still air plus 3.95 per m/s of wind)"}
+  restraint:
+    {value: {R: 0.4, relaxation: 0.65, strain_capacity_3d: 6.6e-5, strain_capacity_28d: 1.23e-4}, unit: "-", tag: b, name_fa: "ضریب گیرداری ۰٫۴، ضریب واهلش ۰٫۶۵، ظرفیت کرنش کششی ۶۶ میلیونیم در سه روز و ۱۲۳ میلیونیم در ۲۸ روز", ledger: A-1534, source: "Klemczak and Zmij, Materials 14 (2021) 477", note: "opened 2026-12-24; values quoted there, after the guide CIRIA C660 (not read by us), for their slab (R 0.3 to 0.4 on existing mass concrete); used here for a wall as a teaching choice"}
+  young_concrete:
+    {value: {age_d: [1, 2, 3, 7, 14, 28], E_GPa: [13.445, 16.892, 18.064, 20.236, 22.248, 25.213], f_t_MPa: [1.25, 1.66, 1.93, 2.206, 2.972, 3.303]}, unit: "d, GPa, MPa", tag: b, name_fa: "مدول یانگ و استحکام کششی اندازه‌گیری‌شده بتن جوان، مخلوط ۱", ledger: A-1535, source: "Tia et al. 2010 (University of Florida, FDOT BD545), table 6-3", note: "opened 2026-12-24; another concrete than ours, used for the shape with age"}
+  measured_block:
+    {value: {depth_m: 1.0668, k_W_mK: 2.2, rhocp_J_m3K: 2675596.0, film_W_m2K: 5.6, polystyrene_m: 0.0762, k_polystyrene: 0.06246, plywood_m: 0.01905, k_plywood: 0.15, ambient_C: 23.0, t_h: [20, 60, 100, 140, 200, 240, 288], centre_C: [67.2, 60.1, 51.2, 43.8, 36.2, 32.6, 29.4]}, unit: "m, W/(m K), J/(m3 K), W/(m2 K), degC, h", tag: b, name_fa: "بلوک بتنی اندازه‌گیری‌شده به ضلع ۱٫۰۷ متر، مخلوط ۱، وجه بالا باز: خواص و دمای مرکز", ledger: A-1536, source: "Tia et al. 2010, tables 6-1 and 6-2, section 5.5 and figure 5-6", note: "opened 2026-12-24; the peak 67 C at 20 h is printed, the other temperatures were read from the curve, reading error about 0.5 K; thermocouple accuracy 2.2 K"}
+  primer:
+    {value: {band_mm: [2.0, 2.0, 100.0], band_force_N: 1.0, band_stretch_mm: 25.0, rod_diameter_mm: 10.0, rod_length_m: 1.0, rod_mass_kg: 1000.0}, unit: "mm, N, mm, mm, m, kg", tag: c, name_fa: "کش لاستیکی و میله فولادی درس نخست", ledger: A-1537, note: "invented to give round numbers of the right order"}

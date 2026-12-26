@@ -1,0 +1,58 @@
+# مواد رآکتور پژوهشی: سوخت، غلاف، بازتابنده، خوردگی و آسیب پرتویی {#sec-ch24}
+
+<!--
+  Chapter 24 (v5 rewrite). Plan: outline/plans/ch24-rewrite.md (v4: ch24-plan.md). Skeleton D-004/D-012
+  and outline/teaching-standard.md. Companion: companion/ch24/.
+  Ids of this chapter (ledger only, never in reader text): A-460...A-479,
+  U-230...U-239, D-240...D-249. DS-III (items ch24-x1...x3) is the last
+  section, _24-zz-ds3.qmd (written after Part III was verified, D-016).
+  Do not run gen_stubs over this file.
+-->
+
+{{< include /chapters/24/_24-a-goals.qmd >}}
+
+## نظریه {#sec-ch24-theory}
+
+{{< include /chapters/24/_24-b-basics.qmd >}}
+
+{{< include /chapters/24/_24-c-dpa.qmd >}}
+
+{{< include /chapters/24/_24-d-aluminium.qmd >}}
+
+{{< include /chapters/24/_24-e-oxide.qmd >}}
+
+{{< include /chapters/24/_24-f-fuel.qmd >}}
+
+{{< include /chapters/24/_24-g-beryllium.qmd >}}
+
+{{< include /chapters/24/_24-h-steel.qmd >}}
+
+{{< include /chapters/24/_24-i-concrete.qmd >}}
+
+{{< include /chapters/24/_24-j-supp.qmd >}}
+
+{{< include /chapters/24/_24-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch24-examples}
+
+{{< include /chapters/24/_24-m-examples.qmd >}}
+
+{{< include /chapters/24/_24-n-examples.qmd >}}
+
+{{< include /chapters/24/_24-u-homayoun.qmd >}}
+
+{{< include /chapters/24/_24-v1-data.qmd >}}
+
+{{< include /chapters/24/_24-v-tools.qmd >}}
+
+{{< include /chapters/24/_24-w-pitfalls.qmd >}}
+
+{{< include /chapters/24/_24-w2-summary.qmd >}}
+
+{{< include /chapters/24/_24-x-exercises.qmd >}}
+
+{{< include /chapters/24/_24-y-references.qmd >}}
+
+{{< include /chapters/24/_24-z-scope.qmd >}}
+
+{{< include /chapters/24/_24-zz-ds3.qmd >}}

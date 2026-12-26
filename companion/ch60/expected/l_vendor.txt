@@ -1,0 +1,10 @@
+study size (PET + CT) ............ 1.40 GB
+studies per year ................. 4275
+archive per year ................. 5.985 TB
+archive over the retention ....... 29.92 TB
+raw data kept (30 d, all patients) .. 4.104 TB
+effective network rate ........... 0.0625 GB/s
+time to send one study ........... 22.4 s
+time to send one raw study ....... 128.0 s
+peak studies per hour (2 scanners) .. 2.667
+network busy share, images ....... 0.01659

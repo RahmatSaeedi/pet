@@ -1,0 +1,290 @@
+{
+ "inventory.total_activity.shutdown": {
+  "value": 1.766137948578006e+18,
+  "unit": "Bq",
+  "note": "Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.group.noble.after_hold": {
+  "value": 6.266032738301563e+16,
+  "unit": "Bq",
+  "note": "noble nuclides, 1 h after shutdown (hold time c); Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.group.halogen.after_hold": {
+  "value": 8.119423074155075e+16,
+  "unit": "Bq",
+  "note": "halogen nuclides, 1 h after shutdown (hold time c); Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.group.alkali.after_hold": {
+  "value": 1.9968813489513084e+16,
+  "unit": "Bq",
+  "note": "alkali nuclides, 1 h after shutdown (hold time c); Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.group.tellurium.after_hold": {
+  "value": 3.551507470937186e+16,
+  "unit": "Bq",
+  "note": "tellurium nuclides, 1 h after shutdown (hold time c); Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.group.other.after_hold": {
+  "value": 4.505915869881809e+17,
+  "unit": "Bq",
+  "note": "other nuclides, 1 h after shutdown (hold time c); Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.Xe-133.shutdown": {
+  "value": 2.0785611204043556e+16,
+  "unit": "Bq",
+  "note": "Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.I-131.shutdown": {
+  "value": 8989627803567617.0,
+  "unit": "Bq",
+  "note": "Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.I-133.shutdown": {
+  "value": 2.0846999205214196e+16,
+  "unit": "Bq",
+  "note": "Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.Cs-137.shutdown": {
+  "value": 335070023512687.3,
+  "unit": "Bq",
+  "note": "Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "inventory.Kr-88.shutdown": {
+  "value": 1.0362976123909914e+16,
+  "unit": "Bq",
+  "note": "Chapter 22 ENDF/B-VIII.0 summation network (923 nuclides, tag a), 10 MW with fissions per joule from the benchmark (tag b), ANL EOL fission shares (tag b), 7 cycles of 40.14 full-power days (Chapter 14) separated by 7.0 d (cycle count c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "release.RC1.vented.noble_total": {
+  "value": 64985370779205.47,
+  "unit": "Bq",
+  "note": "release fractions {'noble': 0.03, 'halogen': 0.02, 'alkali': 0.02, 'tellurium': 0.001, 'other': 0.0001}, pool DF, hall and filter factors, element share 0.04 and hold 1.0 h: ALL (c), A-765...A-769; published ranges in SRS 53 are quoted in the chapter; inventory from the Chapter 39 'm' keys",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "release.RC1.vented.I-131": {
+  "value": 3580483313.6768928,
+  "unit": "Bq",
+  "note": "release fractions {'noble': 0.03, 'halogen': 0.02, 'alkali': 0.02, 'tellurium': 0.001, 'other': 0.0001}, pool DF, hall and filter factors, element share 0.04 and hold 1.0 h: ALL (c), A-765...A-769; published ranges in SRS 53 are quoted in the chapter; inventory from the Chapter 39 'm' keys",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "release.RC1.isolated.noble_total": {
+  "value": 43733059869322.47,
+  "unit": "Bq",
+  "note": "release fractions {'noble': 0.03, 'halogen': 0.02, 'alkali': 0.02, 'tellurium': 0.001, 'other': 0.0001}, pool DF, hall and filter factors, element share 0.04 and hold 1.0 h: ALL (c), A-765...A-769; published ranges in SRS 53 are quoted in the chapter; inventory from the Chapter 39 'm' keys",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "release.RC1.isolated.I-131": {
+  "value": 69370852675.42545,
+  "unit": "Bq",
+  "note": "release fractions {'noble': 0.03, 'halogen': 0.02, 'alkali': 0.02, 'tellurium': 0.001, 'other': 0.0001}, pool DF, hall and filter factors, element share 0.04 and hold 1.0 h: ALL (c), A-765...A-769; published ranges in SRS 53 are quoted in the chapter; inventory from the Chapter 39 'm' keys",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "release.RC2.vented.noble_total": {
+  "value": 2166179025973516.0,
+  "unit": "Bq",
+  "note": "release fractions {'noble': 1.0, 'halogen': 0.5, 'alkali': 0.4, 'tellurium': 0.2, 'other': 0.01}, pool DF, hall and filter factors, element share 0.04 and hold 1.0 h: ALL (c), A-765...A-769; published ranges in SRS 53 are quoted in the chapter; inventory from the Chapter 39 'm' keys",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "release.RC2.vented.I-131": {
+  "value": 89512082841.92233,
+  "unit": "Bq",
+  "note": "release fractions {'noble': 1.0, 'halogen': 0.5, 'alkali': 0.4, 'tellurium': 0.2, 'other': 0.01}, pool DF, hall and filter factors, element share 0.04 and hold 1.0 h: ALL (c), A-765...A-769; published ranges in SRS 53 are quoted in the chapter; inventory from the Chapter 39 'm' keys",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "release.RC2.isolated.noble_total": {
+  "value": 1457768662310749.0,
+  "unit": "Bq",
+  "note": "release fractions {'noble': 1.0, 'halogen': 0.5, 'alkali': 0.4, 'tellurium': 0.2, 'other': 0.01}, pool DF, hall and filter factors, element share 0.04 and hold 1.0 h: ALL (c), A-765...A-769; published ranges in SRS 53 are quoted in the chapter; inventory from the Chapter 39 'm' keys",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "release.RC2.isolated.I-131": {
+  "value": 1734271316885.6362,
+  "unit": "Bq",
+  "note": "release fractions {'noble': 1.0, 'halogen': 0.5, 'alkali': 0.4, 'tellurium': 0.2, 'other': 0.01}, pool DF, hall and filter factors, element share 0.04 and hold 1.0 h: ALL (c), A-765...A-769; published ranges in SRS 53 are quoted in the chapter; inventory from the Chapter 39 'm' keys",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "ar41.release_rate.stack": {
+  "value": 38561.19440299567,
+  "unit": "Bq/s",
+  "note": "production 5.0469e+08 1/s read from Chapter 32 (section_integrated, tag m there), decay constant 1.0540e-04 1/s (Chapter 32, tag a), ventilation 1.0 per h (c); A = R lam/(lam+v), Q = v A",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "chi_q.stack.C.500m": {
+  "value": 2.2100589568280055e-05,
+  "unit": "s/m3",
+  "note": "stack 30 m + rise = 36.4 m, wind 4.464 m/s at stack height, class C; sigma Briggs open country (b); stack, wind and end of rise (c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "chi_q.stack.D.500m": {
+  "value": 1.9691109553183726e-05,
+  "unit": "s/m3",
+  "note": "stack 30 m + rise = 34.1 m, wind 5.896 m/s at stack height, class D; sigma Briggs open country (b); stack, wind and end of rise (c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "chi_q.stack.E.500m": {
+  "value": 3.771299607992402e-06,
+  "unit": "s/m3",
+  "note": "stack 30 m + rise = 36.5 m, wind 4.407 m/s at stack height, class E; sigma Briggs open country (b); stack, wind and end of rise (c)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "ar41.concentration.D.500m": {
+  "value": 0.7525559663321996,
+  "unit": "Bq/m3",
+  "note": "ground centreline, class D, 500 m, about 10 min average; Q from key ar41.release_rate.stack, chi/Q as above",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC1.vented.cloud_kerma.300m": {
+  "value": 1.1535998411316117e-05,
+  "unit": "Gy",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC1.vented.effective_inhalation.300m": {
+  "value": 4.1920711682470884e-07,
+  "unit": "Sv",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value; iodine vapour only, adult, published coefficients (b, GSR Part 3)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC1.vented.thyroid_inhalation.300m": {
+  "value": 1.0798396536981415e-05,
+  "unit": "Gy",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC1.isolated.cloud_kerma.300m": {
+  "value": 1.3221435844739739e-05,
+  "unit": "Gy",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC1.isolated.effective_inhalation.300m": {
+  "value": 9.606133813750235e-05,
+  "unit": "Sv",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value; iodine vapour only, adult, published coefficients (b, GSR Part 3)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC1.isolated.thyroid_inhalation.300m": {
+  "value": 0.0023956805077319896,
+  "unit": "Gy",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC2.vented.cloud_kerma.300m": {
+  "value": 0.0003844065106508298,
+  "unit": "Gy",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC2.vented.effective_inhalation.300m": {
+  "value": 1.0480177920617722e-05,
+  "unit": "Sv",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value; iodine vapour only, adult, published coefficients (b, GSR Part 3)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC2.vented.thyroid_inhalation.300m": {
+  "value": 0.00026995991342453545,
+  "unit": "Gy",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC2.isolated.cloud_kerma.300m": {
+  "value": 0.00043783675448969147,
+  "unit": "Gy",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC2.isolated.effective_inhalation.300m": {
+  "value": 0.0024015334534375583,
+  "unit": "Sv",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value; iodine vapour only, adult, published coefficients (b, GSR Part 3)",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ },
+ "dose.RC2.isolated.thyroid_inhalation.300m": {
+  "value": 0.059892012693299745,
+  "unit": "Gy",
+  "note": "300 m, class D, centreline, time-integrated over the passage; thyroid dose uses a one-organ model with (c) biokinetics; cloud dose = photon kernel with buildup integrated over the whole plume, one energy per nuclide; release inputs all (c); sigma from the Briggs open-country formulas (b); NOT a design value",
+  "tag": "m",
+  "source": "Chapter 39 model",
+  "retrieved": "2026-12-24"
+ }
+}

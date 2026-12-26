@@ -1,0 +1,8 @@
+WE 24-6: meat swelling and channel narrowing at discharge
+where                   F 1/cm3  dV/V %  dt um  gap %
+--------------------  ---------  ------  -----  -----
+element average       1.012e+21    6.27   32.0   1.44
+hot element x F_R     1.417e+21    8.78   44.8   2.01
+hot spot x F_R x F_z  1.858e+21   11.52   58.7   2.63
+axial peak/average used (cosine) .. 1.3111
+upper bound: no swelling taken up by the as-made porosity

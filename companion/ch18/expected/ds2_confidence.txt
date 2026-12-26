@@ -1,0 +1,42 @@
+DS-II task 7: book value against published value (read by name)
+quantity                   book        source    published                diff
+------------------  -----------  ------------  -----------  ---------  -------
+k_inf, LEU cell         1.72637     Ch 9 cell      1.65475        ANL   +4.3 %
+k_inf, LEU cell         1.67363   Ch 16 chain      1.65475        ANL   +1.1 %
+k, fresh core           1.18055     Ch 10 1-D       1.1683        ANL   +1.0 %
+k, BOL core             1.05821     Ch 11 2-D      1.02127        ANL   +3.6 %
+trap/fuel phi2             5.82   Ch 10 rings      5.78099        ANL   +0.7 %
+trap/fuel phi2            5.287     Ch 11 2-D      5.78099        ANL   -8.5 %
+phi1/phi2 fuel            4.091  Ch 10 24.2 %      3.70558    ANL BOL  +10.4 %
+Lambda, us                41.16     Ch 11 2-D        43.74        ANL   -5.9 %
+beta_eff               0.007531     Ch 12 age     0.007275        ANL   +3.5 %
+dlnk/dT Dop, 1/K    -2.9891e-05     Ch 9 cell  -2.6213e-05   ANL core  +14.0 %
+xenon in core, pcm      3196.81         Ch 14         3255        CEA   -1.8 %
+burnup step, pcm           1694     Ch 14 LRM       1940.9        ANL  -12.7 %
+critical, % out            73.2   Ch 15 sin^2         68.6  ANL table   +6.7 %
+four-rod bank          0.125769      Ch 15 MC       0.1447        ANL  -13.1 %
+diff = book / published - 1
+k, BOL core: difference of rho ... +3418 pcm
+k 1 % above 1.02127: drho ........ 969 pcm
+trap/fuel, published CNEA, ANL, EIR .. 5.70, 5.78, 6.19
+  highest over lowest ............ +0.086
+
+The same core, several published calculations, relative to ANL
+quantity  lowest  highest  high/low
+--------  ------  -------  --------
+days       0.789    3.113     3.943
+rho        0.839    2.620     3.124
+step       0.774    1.000     1.291
+fuel       0.955    1.135     1.187
+trap       0.986    1.071     1.086
+days: cycle length; rho: excess at the start; step: loss over the
+burnup step; fuel: U-235 per year; trap: trap centre / fuel phi2
+
+Uncertainty statements of Ch 16-18 (1 sd unless stated)
+u(k) from nuclear data, 2-D model .. 0.740 %
+u(trap flux per fission), data ... 1.070 %
+u(phi_th), one gold pair (synthetic) .. 3.76 %
+u(A Lu-177), Ch 17 final answer .. 5.48 %
+rho needed for +-5 days (Ch 15) .. 242 pcm
+C/E bias, 16 LEU benchmarks, VIII.1 .. -43 pcm
+  95 % half-width (t x se); se ... 65; 31 pcm

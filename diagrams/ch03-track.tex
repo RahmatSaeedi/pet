@@ -1,0 +1,21 @@
+% Chapter 3: an 18 MeV proton in the enriched water: energy against depth, and
+% where F-18 is born. Data: diagrams/data/ch03-track.csv (story.py; PSTAR and the
+% IAEA recommended cross section, TECDOC-1211 Table 5.2.5a).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[name=top, bookplot, width=118mm, height=50mm, xmin=0, xmax=3.8, ymin=0, ymax=20,
+      ylabel={انرژی (MeV)}, xtick={0,0.5,...,3.5}, xticklabels=\empty, ytick={0,5,10,15}]
+    \addplot[s1, line width=1.6pt] table[x=mm, y=E, col sep=comma] {data/ch03-track.csv};
+    \draw[c5, dashed, line width=0.8pt] (axis cs:0,2.575) -- (axis cs:3.8,2.575);
+    \node[anchor=south west, font=\footnotesize, text=c5] at (axis cs:0.05,2.6) {انرژی آستانه};
+    \node[anchor=west, font=\footnotesize] at (axis cs:0.15,8.6) {افت انرژی در هر میلی‌متر: اول کم، در پایان زیاد};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.below south west)}, anchor=north west, yshift=-3mm,
+      width=118mm, height=50mm, xmin=0, xmax=3.8, ymin=0, ymax=170,
+      xlabel={عمق در آب (mm)}, ylabel={هسته تولیدشده در هر $0.1\,\mathrm{mm}$}, xtick={0,0.5,...,3.5}, ytick={0,50,100,150}]
+    \addplot[draw=c3, fill=c3!28, line width=1.6pt] table[x=mm, y=rate, col sep=comma] {data/ch03-track.csv} \closedcycle;
+    \node[font=\footnotesize, align=center] at (axis cs:1.35,110) {برای یک میلیون پروتون:\\ جمعاً حدود $1330$ هسته $^{18}\mathrm{F}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

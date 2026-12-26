@@ -1,0 +1,29 @@
+% Chapter 71: lesson e-linear: three straight lines over the weight; the highest one wins
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[name=L, bookplot, width=72mm, height=62mm, xmin=0, xmax=1, ymin=0, ymax=10.4, xtick={0,0.2,...,1}, xlabel={وزن معیار اول}, ylabel={امتیاز کل}, title={طرح سوم: چهار و چهار}]
+    \addplot[s1, domain=0:1, samples=2] {10*x};
+    \addplot[s3, domain=0:1, samples=2] {10*(1-x)};
+    \addplot[s2, domain=0:1, samples=2] {4};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(0.5,5)};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.5,5.3) {پنج};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.2,8.9) {طرح دوم};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.8,8.9) {طرح اول};
+    \node[note, text=cInk, anchor=north] at (axis cs:0.5,3.8) {طرح سوم};
+  \end{axis}
+  \begin{axis}[at={(L.east)}, anchor=west, xshift=17mm, bookplot, width=72mm, height=62mm, xmin=0, xmax=1, ymin=0, ymax=10.4, xtick={0,0.2,...,1}, xlabel={وزن معیار اول}, title={طرح سوم: شش و شش}]
+    \addplot[s1, domain=0:1, samples=2] {10*x};
+    \addplot[s3, domain=0:1, samples=2] {10*(1-x)};
+    \addplot[s2, domain=0:1, samples=2] {6};
+    \addplot[c2, line width=2.6pt, domain=0.4:0.6, samples=2] {6};
+    \draw[sLimit] (axis cs:0.4,0) -- (axis cs:0.4,6);
+    \draw[sLimit] (axis cs:0.6,0) -- (axis cs:0.6,6);
+    \node[note, text=cInk, anchor=south] at (axis cs:0.5,6.3) {این‌جا اول است};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.2,8.9) {طرح دوم};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.8,8.9) {طرح اول};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.02,6.1) {طرح سوم};
+  \end{axis}
+  \node[note, text=cInk] at (6.7,-1.75) {آبی: طرح اول، ده و صفر \qquad سبز: طرح دوم، صفر و ده \qquad نارنجی: طرح سوم};
+\end{tikzpicture}}
+\end{document}

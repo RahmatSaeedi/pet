@@ -1,0 +1,20 @@
+% Chapter 13: poles (crosses) and zeros (circles) of the zero-power transfer
+% function on the negative real axis, logarithmic in |s|.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=44mm, width=125mm, xmode=log, xmin=0.008, xmax=400, ymin=-1, ymax=1.2,
+      x dir=reverse, axis y line=none, ymajorgrids=false, ytick=\empty,
+      xlabel={فاصله از صفر، $|s|$ ($\mathrm{s^{-1}}$)},
+      xtick={0.01,0.1,1,10,100}, xticklabels={0.01,0.1,1,10,100}]
+    \draw[draw=cInkB, line width=0.6pt] (axis cs:400,0) -- (axis cs:0.008,0);
+    \addplot[only marks, mark=x, mark size=4pt, line width=1.3pt, color=c2] coordinates
+      {(166.78,0) (3.757,0) (1.236,0) (0.1994,0) (0.07115,0) (0.01511,0)};
+    \addplot[only marks, mark=o, mark size=3pt, line width=1.1pt, color=c1] coordinates
+      {(3.8521,0) (1.3985,0) (0.3121,0) (0.1167,0) (0.0317,0) (0.0127,0)};
+    \node[note, text=cInk, anchor=south] at (axis cs:166.78,0.25) {نوترون‌های آنی:\\ $-\beta/\Lambda$};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.2,0.25) {شش صفر ($\circ$) در $-\lambda_i$ و پنج قطب ($\times$) در میان آن‌ها};
+    \node[note, anchor=north east] at (axis cs:0.008,-0.25) {قطب هفتم در $s=0$ است $\rightarrow$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

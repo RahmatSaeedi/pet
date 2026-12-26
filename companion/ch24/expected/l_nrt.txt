@@ -1,0 +1,28 @@
+Lesson c-nrt: damage energy and displacements per recoil (NRT)
+Al: E_L = 86.93 Z^(7/3) .......... 34545 eV
+Al: k (Lindhard) ................. 0.1423
+Al: E_d .......................... 25 eV
+Fe: E_L = 86.93 Z^(7/3) .......... 174096 eV
+Fe: k (Lindhard) ................. 0.1569
+Fe: E_d .......................... 40 eV
+Aluminium recoils
+T keV        eps  T_dam keV  T_dam/T     N_KP   N_NRT
+-------  -------  ---------  -------  -------  ------
+0.05      0.0014      0.043    0.860      1.0     1.0
+0.10      0.0029      0.084    0.845      2.0     1.4
+1.00      0.0289      0.784    0.784     20.0    12.5
+10.00     0.2895      6.861    0.686    200.0   109.8
+50.00     1.4474     27.835    0.557   1000.0   445.4
+100.00    2.8948     47.241    0.472   2000.0   755.9
+1000.00  28.9477    149.651    0.150  20000.0  2394.4
+10 keV neutron on Al: head-on T .. 1.390 keV
+  N_NRT head-on .................. 17.2
+  mean N_NRT (isotropic CM) ...... 8.8
+Al: Lindhard limit 25 Z^(4/3) A .. 20.62 MeV
+Al: head-on T at 20 MeV .......... 2.78 MeV
+Al: neutron energy for head-on T = limit .. 148.39 MeV
+Al: fission neutrons above it .... 0.0000
+Be: Lindhard limit 25 Z^(4/3) A .. 1.43 MeV
+Be: head-on T at 20 MeV .......... 7.24 MeV
+Be: neutron energy for head-on T = limit .. 3.95 MeV
+Be: fission neutrons above it .... 0.1087

@@ -1,0 +1,9 @@
+WE 57-1: Lu-177 wall, two lines and a correction
+required transmission ............ 0.0254
+w, mu of 208 keV ................. 0.654, 10.30
+w, mu of 321 keV ................. 0.022, 3.99
+first guess ...................... 0.3155 cm
+  321 keV passes 0.0062; corrected x = 0.3430 cm
+  321 keV passes 0.0056; corrected x = 0.3397 cm
+  321 keV passes 0.0057; corrected x = 0.3401 cm
+all kept lines ................... 3.47 mm

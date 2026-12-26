@@ -1,0 +1,16 @@
+% Chapter 41: lesson d-seismic: failure frequency against capacity over design level. Data: ch41-quake.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=68mm, ymode=log, xmin=1, xmax=3.7, ymin=5e-7, ymax=1e-3, xtick={1,1.5,2,2.5,3}, xlabel={میانه ظرفیت تقسیم بر سطح طراحی}, ylabel={بسامد خرابی (در سال)}]
+    \addplot[s3] table[x=k, y=b2, col sep=comma] {data/ch41-quake.csv};
+    \addplot[s1] table[x=k, y=b4, col sep=comma] {data/ch41-quake.csv};
+    \addplot[s2] table[x=k, y=b6, col sep=comma] {data/ch41-quake.csv};
+    \draw[sLimit] (axis cs:1,1e-4) -- (axis cs:3,1e-4);
+    \node[note, text=cInk, anchor=south east] at (axis cs:3,1.05e-4) {بسامد فراگذشت از سطح طراحی};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.02,1.65e-5) {$\beta=0.6$};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.02,3.8e-6) {$\beta=0.4$};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.02,1.0e-6) {$\beta=0.2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

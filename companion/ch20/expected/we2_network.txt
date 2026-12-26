@@ -1,0 +1,62 @@
+WE 20-2: HRR core hydraulic network at 1000 m3/h (inlet density)
+property temperature (C) ......... 42.338
+rho (kg/m3), mu (Pa s) ........... 991.31  6.2611e-04
+volume flow at T (m3/h) .......... 1001.68
+fitting K on nozzle velocity ..... 1.3100
+
+Case 1: blades withdrawn, bypass paths open
+core loss dp (kPa) ............... 25.628
+bisection steps .................. 46
+  21 standard (m3/h, share) ......   803.52  0.8022
+  4 control (m3/h, share) ........   175.24  0.1749
+  trap orifice (m3/h, share) .....     5.12  0.0051
+  8 holes (m3/h, share) ..........    14.76  0.0147
+  nozzle leaks (m3/h, share) .....     3.04  0.0030
+total (m3/h) ..................... 1001.68
+bypass share ..................... 0.0229
+flow per standard element (m3/h) .. 38.263
+flow per control element (m3/h) .. 43.811
+channel loss std / ctl (kPa) ..... 18.967 / 16.895
+  std inner x22, gap 2.230 mm (m/s) .. 3.0641
+  std outer x1, gap 2.730 mm (m/s) .. 3.4811
+  ctl fuel x18, gap 2.230 mm (m/s) .. 2.8864
+  ctl outer x1, gap 2.730 mm (m/s) .. 3.2852
+  ctl slot x2, gap 5.730 mm (m/s) .. 5.0764
+
+Case 2: blades inserted (slots split in two)
+core loss dp (kPa) ............... 27.322
+bisection steps .................. 46
+  21 standard (m3/h, share) ......   832.16  0.8308
+  4 control (m3/h, share) ........   145.77  0.1455
+  trap orifice (m3/h, share) .....     5.29  0.0053
+  8 holes (m3/h, share) ..........    15.24  0.0152
+  nozzle leaks (m3/h, share) .....     3.23  0.0032
+total (m3/h) ..................... 1001.68
+bypass share ..................... 0.0237
+flow per standard element (m3/h) .. 39.627
+flow per control element (m3/h) .. 36.442
+channel loss std / ctl (kPa) ..... 20.177 / 21.279
+  std inner x22, gap 2.230 mm (m/s) .. 3.1733
+  std outer x1, gap 2.730 mm (m/s) .. 3.6049
+  ctl fuel x18, gap 2.230 mm (m/s) .. 3.2412
+  ctl outer x1, gap 2.730 mm (m/s) .. 3.6724
+  ctl slot-half x4, gap 1.315 mm (m/s) .. 2.2995
+
+Case 3: blades withdrawn, no bypass
+core loss dp (kPa) ............... 26.737
+bisection steps .................. 46
+  21 standard (m3/h, share) ......   822.37  0.8210
+  4 control (m3/h, share) ........   179.30  0.1790
+total (m3/h) ..................... 1001.68
+bypass share ..................... 0.0000
+flow per standard element (m3/h) .. 39.161
+flow per control element (m3/h) .. 44.826
+channel loss std / ctl (kPa) ..... 19.760 / 17.595
+  std inner x22, gap 2.230 mm (m/s) .. 3.1360
+  std outer x1, gap 2.730 mm (m/s) .. 3.5626
+  ctl fuel x18, gap 2.230 mm (m/s) .. 2.9536
+  ctl outer x1, gap 2.730 mm (m/s) .. 3.3616
+  ctl slot x2, gap 5.730 mm (m/s) .. 5.1927
+
+ctl fuel / std inner velocity .... 0.9420
+std inner / 551-channel estimate .. 0.9013

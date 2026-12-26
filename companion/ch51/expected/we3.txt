@@ -1,0 +1,16 @@
+prefilter stage P (DF 8, bypass 5e-4) .. 1.25438e-01
+HEPA stage P (DF 800, bypass 5e-4) .. 1.74938e-03
+DF of one HEPA stage with bypass .. 571.63
+DF of two HEPA stages if independent .. 3.2676e+05
+pair with common cause, <P> ...... 3.52323e-04
+pair with common cause, DF ....... 2838.30
+pair, ratio of DF to the independent DF .. 0.00869
+pair sampled, <P> ................ 3.52206e-04
+standard error of that sample mean .. 3.49e-07
+sampled minus formula, in standard errors .. -0.336
+histories n ...................... 4.000e+06
+prefilter + pair, total DF ....... 22627.23
+prefilter + one HEPA stage, DF ... 4557.11
+iodine bed (no bypass), penetration .. 1.66667e-02
+nominal product of the ratings 8 x 800 x 800 .. 5.120e+06
+fraction of the nominal DF the chain keeps .. 0.00442

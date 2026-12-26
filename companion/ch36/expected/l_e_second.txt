@@ -1,0 +1,46 @@
+hand route from day 30: days = (energy missing) / (power at day 30)
+core         E30 GJ  missing  P30 kW  days  t100 d  P(t100)  d per GJ
+-----------  ------  -------  ------  ----  ------  -------  --------
+one cycle     32.05    19.41    5.24  42.9   121.4     1.31       8.9
+equilibrium   45.36     6.10    9.55   7.4    38.0     8.18       1.4
+eq. + rack    60.26    -8.80   15.30  -6.7    23.6    16.81       0.7
+group of 1 a mean life: r per cycle, gain .. 0.879, 3.91
+Cs-137, eq. core over one cycle .. 5.45
+
+second route: ANS-5.1-1979 U-235 groups, same history and pool
+equilibrium core: ANS, this book .. 37.1, 38.0 d
+with the rack: ANS, this book .... 23.3, 23.6 d
+Park et al. stage 1, endless operation, R = 0.128 .. 39.3 h
+Park et al. stage 1, endless operation, R = 0.25 .. 37.7 h
+Park et al. stage 1, endless operation, R = 0.36 .. 36.3 h
+Park et al. stage 1, endless operation, R = 0.4 .. 35.8 h
+Park et al. stage 1, endless operation, R = 0.6 .. 33.5 h
+
+eq. + rack with 13 % more core heat .. 20.5 d
+with the loss 0.8 kW/K: power at the hottest moment
+  day, core kW, all kW, loss kW .. 17.5, 13.1, 18.9, 18.9
+
+after 100 C (eq. core + rack)
+power, level fall per day ........ 16.8 kW, 2.8 cm/d
+level 1 m lower on day ........... 69 d
+level at the core top, no loss, rack constant .. 709 d
+energy for that .................. 493 GJ
+if all heat had evaporated water: fall at that day .. 0.99 m
+one metre of boiling pool ........ 51.9 GJ
+
+100 kW core, one cycle, all heat to 1e8 s .. 0.70 GJ
+  rise of a 20 t pool ............ 8.4 K
+whole core index at 1 m, 1 d (element / share) .. 1.72e+04 Gy/h
+  over the hot cell .............. 6.28e+06
+
+natural circulation, water at 100 against 42 C: flow x .. 1.96
+  core rise at that day, hot pool .. 2.3 K
+  same heat, pool at 38 C ........ 4.5 K
+sqrt law from 1 h to 1 d: factor, W, rise .. 0.538, 1.01, 7.6
+sqrt law at 60 kW from 1 h: W, rise .. 1.38, 10.4
+
+spurious trip: 1oo2, 2oo3 ........ 0.0199, 3.0e-04
+expected number in the life: f = 0.1, 1e-4 .. 4, 0.004
+valves, q = 0.001: two crews, one crew, ratio .. 1.100e-03, 1.198e-03, 1.09
+valves, q = 0.005: two crews, one crew, ratio .. 1.196e-03, 1.682e-03, 1.41
+valves, q = 0.01: two crews, one crew, ratio .. 1.361e-03, 2.324e-03, 1.71

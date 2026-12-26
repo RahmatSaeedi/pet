@@ -1,0 +1,20 @@
+Lesson c-dpa: displacement cross sections (ENDF/B-VIII.0, NRT)
+nuclide  s_el(1MeV) b  s_d(1MeV) b  fis avg b  iso avg b  el share
+-------  ------------  -----------  ---------  ---------  --------
+Al-27           2.895         1128       1593       2180     0.817
+Fe-56           1.973          360        851       1247     0.652
+Ni-58           3.219          634        759       1122     0.778
+s_d in barn x displacements; fis avg: weighted with the U-235
+thermal-fission spectrum (ENDF/B-VIII.0 PFNS, Chapter 6 data)
+Al hand check: mean T at bin ..... 46.21 keV
+Al hand check: T_dam(mean T) ..... 26.11 keV
+Al hand check: N_NRT(mean T) ..... 418
+Al: s_el x N(mean T) ............. 1210 b
+Al: exact elastic mean (bin) ..... 1119 b
+Fe: arc-dpa / NRT, fission avg ... 0.312
+Al: arc-dpa / NRT, fission avg ... 0.441
+Al: arc-dpa / NRT, fission avg, b = -1.5 .. 0.440
+Al: arc-dpa / NRT, fission avg, b = -0.5 .. 0.463
+Al: arc-dpa / NRT, fission avg, b = -0.2 .. 0.593
+Al: continuum inelastic, upper share of fis avg s_d .. 0.0016
+Fe: continuum inelastic, upper share of fis avg s_d .. 0.0397

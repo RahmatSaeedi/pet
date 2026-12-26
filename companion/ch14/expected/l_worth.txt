@@ -1,0 +1,47 @@
+(1) One-group worth = xenon share of the neutron balance
+BOL flux, U-235 yields ........... -2131.2 pcm
+EOL flux, U-235 yields ........... -2153.4 pcm
+EOL fission share U-235 alone, U-236 .. 0.9287, 0.00016
+EOL fission split U5+U6/U8/Pu9/Pu1 .. 0.9289, 0.0061, 0.0603, 0.0048
+EOL mixture gamma, nu ............ 0.06608, 2.4593
+EOL flux, mixture yields ......... -2150.2 pcm
+ANL EOL Xe share of lost neutrons .. 0.02275
+ANL k_eff EOL .................... 1.00142
+ANL share per produced neutron ... 0.02271
+ratio model / ANL (share) ........ 0.9467
+
+(2) Two-group EIR cell (fresh LEU row), phi2 = ANL BOL core
+k_inf clean (rebuilt) ............ 1.63644
+added Sa2 xenon, samarium ........ 5.5921e-03, 1.1565e-03 1/cm
+k_inf with xenon; with Xe + Sm ... 1.57494, 1.56288
+thermal share of fissions, theta .. 0.8715
+thermal share of absorptions, t .. 0.7739
+xenon dSa2/Sa2 = share x k_inf / t .. 0.0451
+new neutrons per thermal absorption .. 1.843
+first-order worth ................ -2400 pcm
+one-group share in the cell ...... 2131.1 pcm
+two-group xenon worth ............ -2386.1 pcm
+two-group samarium worth ......... -490.0 pcm
+two-group Xe + Sm ................ -2876.1 pcm
+ratio two-group / one-group ...... 1.1197
+adjoint ratio phi2*/phi1* (inf) .. 1.1261
+
+(3) Chapter 13's number taken apart
+g sigma_0 of Xe-135 .............. 3.0740e+06 b
+phi_th (n_th v0, Chapter 6) ...... 3.1000e+13
+burnout per atom Ch 13 / here .... 9.5294e-05, 8.0206e-05 1/s
+ratio of burnout rates ........... 1.1881
+r Ch 13 / here ................... 4.5236, 3.8074
+saturation Ch 13 / here .......... 0.8190, 0.7920
+gamma JEFF / ENDF ................ 0.06614, 0.06538
+rho_X Ch 13 rebuilt .............. -2229.2 pcm
+  factor from yields ............. 1.0115
+  factor from saturation ......... 1.0341
+
+(4) Non-uniform flux: bare-cylinder cosine shape, BOL mean flux
+peak / mean flux of the shape .... 2.0068
+saturation at mean, at peak ...... 0.7920, 0.8843
+<shape^2> (volume mean) .......... 1.1601
+phi-weighted saturation / s(mean) .. 1.0077
+phi^2-weighted (worth) / s(mean) .. 1.0345
+spatial worth, one group ......... -2204.8 pcm

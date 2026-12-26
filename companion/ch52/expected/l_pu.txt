@@ -1,0 +1,8 @@
+V_base 20000 V: I_base ........... 28.87 A
+V_base 20000 V: Z_base ........... 400.0000 ohm
+V_base 400 V: I_base ............. 1443.38 A
+V_base 400 V: Z_base ............. 0.1600 ohm
+transformer 6 % on 1.6 MVA, on 1 MVA .. 0.03750 pu
+grid 250 MVA on 1 MVA ............ 0.00400 pu
+6 % transformer in ohm at 400 V .. 0.006000 ohm
+check: u_k V^2 / S_n ............. 0.006000 ohm

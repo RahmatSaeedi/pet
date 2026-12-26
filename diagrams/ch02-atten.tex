@@ -1,0 +1,20 @@
+% Chapter 2: photons without interaction against thickness, water and LSO.
+% Data: diagrams/data/ch02-atten.csv (companion/ch02/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=125mm, height=66mm, xmin=0, xmax=30, ymin=0, ymax=105,
+      xlabel={ضخامت ($\mathrm{cm}$)}, ylabel={فوتون بی‌برخورد (درصد)},
+      xtick={0,5,10,15,20,25,30}, ytick={0,25,50,75,100}]
+    \addplot[s1, restrict x to domain=0:30] table[x=x, y expr=100*\thisrow{w}, col sep=comma] {data/ch02-atten.csv};
+    \addplot[s2, restrict x to domain=0:30] table[x=x, y expr=100*\thisrow{lso}, col sep=comma] {data/ch02-atten.csv};
+    \draw[cRule, line width=0.6pt] (axis cs:0,50) -- (axis cs:7.235,50) -- (axis cs:7.235,0);
+    \addplot[only marks, mark=*, mark size=2pt, c1] coordinates {(7.235,50) (14.47,25) (21.7,12.5) (20,14.7)};
+    \addplot[only marks, mark=*, mark size=2pt, c2] coordinates {(0.797,50) (2,17.6)};
+    \node[text=cInk, font=\small, anchor=south west] at (axis cs:7.4,50) {آب: نصف در $7.2\ \mathrm{cm}$};
+    \node[text=cInk, font=\small, anchor=south west] at (axis cs:14.6,25) {یک‌چهارم};
+    \node[text=cInk, font=\small, anchor=south west] at (axis cs:21.9,12.5) {یک‌هشتم};
+    \node[text=cInk, font=\small, anchor=west, fill=white, inner sep=1.5pt] at (axis cs:2.4,18) {$2\ \mathrm{cm}$ بلور: $18$ درصد بی‌برخورد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

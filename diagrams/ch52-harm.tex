@@ -1,0 +1,12 @@
+% Chapter 52: Spectrum of six- and twelve-pulse rectifiers.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, ybar, bar width=3pt, xmin=2, xmax=26, ymin=0, ymax=0.25, ytick={0,0.05,0.1,0.15,0.2,0.25}, yticklabels={$0$,$0.05$,$0.10$,$0.15$,$0.20$,$0.25$}, xtick={5,7,11,13,17,19,23,25}, legend cell align=right, xlabel={مرتبه هارمونیک}, ylabel={دامنه نسبت به موج اصلی}]
+    \addplot[draw=c1, fill=c1!60] table[x=h, y=six, col sep=comma] {data/ch52-harm.csv};
+    \addplot[draw=c2, fill=c2!60] table[x=h, y=twelve, col sep=comma] {data/ch52-harm.csv};
+    \legend{شش‌پالسی, دوازده‌پالسی}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,25 @@
+% Chapter 15: two thin black sheets in a bare slab of 60 cm. Top: flux with no,
+% one and two sheets (normalised to its own maximum; with one sheet only the
+% widest piece carries the chain). Bottom: interaction ratio against separation.
+% Data: diagrams/data/ch15-sheetflux.csv, ch15-sheets.csv (companion/ch15/lessons_e.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[name=p, bookplot, width=116mm, height=52mm, xmin=0, xmax=60, ymin=0, ymax=1.15,
+      xtick={0,20,40,60}, ytick={0,0.5,1}, xlabel={جا در تیغه (سانتی‌متر)}, ylabel={شار نسبی}]
+    \addplot[s1] table[x=x, y=none, col sep=comma] {data/ch15-sheetflux.csv};
+    \addplot[s2] table[x=x, y=one, col sep=comma] {data/ch15-sheetflux.csv};
+    \addplot[s3] table[x=x, y=two, col sep=comma] {data/ch15-sheetflux.csv};
+    \draw[cInk, line width=2pt] (axis cs:20,0) -- (axis cs:20,1.15); \draw[cInk, line width=2pt] (axis cs:40,0) -- (axis cs:40,1.15);
+    \node[note, text=cInk, anchor=west] at (axis cs:61,0.95) {آبی: بی‌ورقه}; \node[note, text=cInk, anchor=west] at (axis cs:61,0.70) {نارنجی: یک ورقه}; \node[note, text=cInk, anchor=west] at (axis cs:61,0.45) {سبز: دو ورقه};
+  \end{axis}
+  \begin{axis}[bookplot, at={(p.south west)}, anchor=north west, yshift=-19mm, width=116mm, height=58mm,
+      xmin=0, xmax=58, ymin=0, ymax=3.6, xtick={0,10,20,30,40,50}, ytick={0,1,2,3},
+      xlabel={فاصله دو ورقه (سانتی‌متر)}, ylabel={نسبت برهم‌کنش $I$}]
+    \addplot[s4] table[x=s, y=ratio, col sep=comma] {data/ch15-sheets.csv};
+    \draw[sLimit] (axis cs:0,1) -- (axis cs:58,1);
+    \fill[c5] (axis cs:7.75,1) circle (1.1mm); \node[note, text=cInk, anchor=north west] at (axis cs:8.2,0.95) {$7.75$};
+    \node[note, text=cInk, anchor=west] at (axis cs:26,0.45) {زیر یک: سایه‌اندازی}; \node[note, text=cInk, anchor=west] at (axis cs:27,2.6) {بالای یک: ضدسایه‌اندازی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

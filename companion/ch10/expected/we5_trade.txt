@@ -1,0 +1,39 @@
+Trap radius sweep, fuel area kept; fluxes at fixed power,
+relative to the fuel-average phi2 with the benchmark trap
+r_t cm        k   rho $  centre  trap avg  capacity  peaking  Pareto
+------  -------  ------  ------  --------  --------  -------  ------
+0.000   1.19458   +0.00   1.276     1.276      0.00    1.306     yes
+1.000   1.19567   +0.11   2.197     1.971      0.10    1.692     yes
+2.000   1.19657   +0.19   3.799     3.035      0.61    2.120     yes
+3.000   1.19381   -0.07   5.346     4.002      1.81    2.387     yes
+4.456   1.18055   -1.37   6.756     4.891      4.89    2.502     yes
+5.500   1.16546   -2.88   7.069     5.145      7.84    2.461     yes
+6.500   1.14846   -4.62   6.947     5.171     11.00    2.380     yes
+8.000   1.12117   -7.53   6.291     4.971     16.02    2.239     yes
+10.000  1.08532  -11.58   5.065     4.516     22.74    2.071     yes
+12.000  1.05223  -15.57   3.846     4.027     29.21    1.942     yes
+rho: relative to the core without a trap; beta_eff 0.007275
+
+r_t cm  centre phi2 n/cm2/s (anchored, axial avg)
+------  -----------------------------------------
+1.000                                   9.824e+13
+2.000                                   1.699e+14
+3.000                                   2.391e+14
+4.456                                   3.021e+14
+5.500                                   3.161e+14
+6.500                                   3.107e+14
+8.000                                   2.813e+14
+10.000                                  2.265e+14
+12.000                                  1.720e+14
+
+radius of the largest centre flux .. 5.65 cm
+  centre flux there (relative) ... 7.074
+teaching reactivity budget ....... 3.0 $
+  within it, best centre flux at .. 5.500 cm
+  within it, best capacity at .... 5.500 cm
+
+budget $  best centre r_t cm  best capacity r_t cm
+--------  ------------------  --------------------
+1.5                    4.456                 4.456
+3.0                    5.500                 5.500
+6.0                    5.500                 6.500

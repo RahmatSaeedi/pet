@@ -1,0 +1,20 @@
+% Chapter 23: a thin shell of a cylindrical target. The heat made inside
+% radius r crosses the shell's surface 2 pi r per unit length.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \fill[c4!14] (0,0) circle (2.6);
+  \fill[c4!38] (0,0) circle (1.6);
+  \fill[c2!35, even odd rule] (0,0) circle (1.85) (0,0) circle (1.6);
+  \draw[cInk, line width=0.6pt] (0,0) circle (2.6);
+  \draw[cInkB, line width=0.4pt] (0,0) circle (1.6) (0,0) circle (1.85);
+  \fill[cInk] (0,0) circle (0.5mm);
+  \draw[dimline] (0,0) -- (160:1.6) node[midway, above, text=cInkB] {$r$};
+  \draw[dimline] (0,0) -- (0:2.6) node[pos=0.8, below, text=cInkB] {$R$};
+  \foreach \a in {30,75,120,210,255,300} \draw[flow, draw=c5] (\a:1.9) -- (\a:2.45);
+  \node[note, anchor=west, align=left] at (3.0,1.6) {گرمای ساخته‌شده درون $r$:\\ $\pi r^2q'''$};
+  \node[note, anchor=west, align=left] at (3.0,0.3) {از سطح پوسته می‌گذرد:\\ $2\pi r\,q''$};
+  \node[note, anchor=west, align=left] at (3.0,-1.1) {پوسته به ضخامت $dr$};
+  \draw[cInkB, line width=0.4pt] (2.95,-1.1) -- (-20:1.75);
+\end{tikzpicture}}
+\end{document}

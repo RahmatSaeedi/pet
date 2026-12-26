@@ -1,0 +1,16 @@
+Monte Carlo with fresh fuel: k and its standard deviation
+cell, U-238 at 294 K ............. 1.65739 +- 0.00028
+cell, U-238 at 600 K ............. 1.64250 +- 0.00029
+core, U-238 at 294 K ............. 1.18128 +- 0.00023
+core, U-238 at 600 K ............. 1.17276 +- 0.00024
+core, trap water 10 % less dense .. 1.18474 +- 0.00019
+
+d ln k / dT of the fuel temperature, 294 to 600 K, 1e-5/K
+cell ............................. -2.95 +- 0.08
+core ............................. -2.37 +- 0.09
+cell over core ................... 1.25 +- 0.06
+
+Water of the flux trap 10 % less dense
+two-group model, Chapter 11 ...... +189 pcm
+  in dollars ..................... +0.26 $
+Monte Carlo, fresh fuel .......... +247 +- 21 pcm

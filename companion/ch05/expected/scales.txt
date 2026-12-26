@@ -1,0 +1,18 @@
+Reliability criterion: patients without FDG per year
+ratio = 10 min/x; interval = 10 (worst - x)/(worst - 0)
+
+case                lost/a  ratio  interval
+------------------  ------  -----  --------
+A, 1 supplier        215.5   0.30      0.00
+A, 2 suppliers CCF    30.3   2.14      8.59
+A, 2 identical        10.8   6.00      9.50
+B (cyc.+backup)        6.5  10.00      9.70
+
+Trade-off implied by the baseline weights (A to B):
+one reliability point ............ 21.55 patients/a
+one cost point, chord A-B ........ 88.64 per dose
+one cost point, local slope at A .. 51.34 per dose
+w_rel / w_cost ................... 1.100
+FDG doses per year ............... 4310
+implied money per lost patient ... 19500
+same with the local slope ........ 11296

@@ -1,0 +1,322 @@
+{
+ "yield.u235.thermal.mo99.cumulative": {
+  "value": 0.0610873,
+  "unit": "per fission",
+  "note": "cumulative yield of Mo-99, U-235 thermal fission; read from the evaluated file (Ch 14 data set)",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "yield.pu239.thermal.mo99.cumulative": {
+  "value": 0.062117,
+  "unit": "per fission",
+  "note": "cumulative yield of Mo-99, Pu-239 thermal fission; read from the evaluated file",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "yield.u235.thermal.i131.cumulative": {
+  "value": 0.0289069,
+  "unit": "per fission",
+  "note": "cumulative yield of I-131, U-235 thermal fission; read from the evaluated file (Ch 14 data set)",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "yield.pu239.thermal.i131.cumulative": {
+  "value": 0.0385635,
+  "unit": "per fission",
+  "note": "cumulative yield of I-131, Pu-239 thermal fission; read from the evaluated file",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "yield.u235.thermal.cs137.cumulative": {
+  "value": 0.0618832,
+  "unit": "per fission",
+  "note": "cumulative yield of Cs-137, U-235 thermal fission; read from the evaluated file (Ch 14 data set)",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "yield.pu239.thermal.cs137.cumulative": {
+  "value": 0.0660739,
+  "unit": "per fission",
+  "note": "cumulative yield of Cs-137, Pu-239 thermal fission; read from the evaluated file",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "yield.u235.thermal.sr90.cumulative": {
+  "value": 0.0578194,
+  "unit": "per fission",
+  "note": "cumulative yield of Sr-90, U-235 thermal fission; read from the evaluated file (Ch 14 data set)",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "yield.pu239.thermal.sr90.cumulative": {
+  "value": 0.0210408,
+  "unit": "per fission",
+  "note": "cumulative yield of Sr-90, Pu-239 thermal fission; read from the evaluated file",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "yield.u235.thermal.mo99.independent": {
+  "value": 0.00042814,
+  "unit": "per fission",
+  "note": "independent (direct) yield of Mo-99, U-235 thermal; read from the evaluated file",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "yield.u235.thermal.mo99.relative_unc_1sigma": {
+  "value": 0.014000013096011774,
+  "unit": "fraction",
+  "note": "evaluation uncertainty of the Mo-99 cumulative yield, one sigma, as a fraction of the yield; a ratio of two entries of the same evaluated file",
+  "tag": "a",
+  "source": "ENDF/B-VIII.0 neutron-induced fission yields via data/nuclear-data.yml",
+  "retrieved": "2026-11-19"
+ },
+ "chain.mo99.arrival_fraction.5d": {
+  "value": 0.9998819857095131,
+  "unit": "1",
+  "note": "atoms of Mo-99 present at 5 d of constant-rate fission / atoms at the cumulative-yield value; chain Zr-99, Nb-99, Nb-99m, Mo-99 with ENSDF half-lives and branchings (tag a) and ENDF/B-VIII.0 yields (tag a); upstream members faster than the first state are folded into it (stated approximation)",
+  "tag": "m",
+  "source": "Chapter 27 chain model (companion/ch27/model.py), lesson sec-ch27-c-chain",
+  "retrieved": "2026-12-23"
+ },
+ "chain.i131.arrival_fraction.5d": {
+  "value": 0.9472472989098252,
+  "unit": "1",
+  "note": "same definition at 5 d for the I-131 chain; Te-131m (33.25 h) delays the last member; ENSDF half-lives and ENDF/B-VIII.0 yields (tag a)",
+  "tag": "m",
+  "source": "Chapter 27 chain model (companion/ch27/model.py), lesson sec-ch27-c-chain",
+  "retrieved": "2026-12-23"
+ },
+ "fission.rate_per_MW": {
+  "value": 3.1e+16,
+  "unit": "1/s",
+  "note": "1 MW x 3.1e+10 fission/J; the conversion is the benchmark convention of IAEA-TECDOC-233 (tag b), the product is this book's arithmetic",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "mo99.activity.eob.per_MW.5d": {
+  "value": 36688.439542916225,
+  "unit": "Ci/MW",
+  "note": "Mo-99 activity at end of irradiation per MW of fission power in the targets, 5 d at constant power, no decay delay applied (EOB basis); the 5 d is the teaching irradiation of A-520 (tag c); fission conversion tag b, yield and half-life tag a; teaching result, not a design value",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "mo99.activity.saturation.per_MW": {
+  "value": 51181.251351351355,
+  "unit": "Ci/MW",
+  "note": "F Y: fission rate per MW times the cumulative Mo-99 yield, the saturation limit (EOB basis, no decay delay); fission conversion tag b, yield tag a",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.half_life_used": {
+  "value": 65.924,
+  "unit": "h",
+  "note": "Mo-99 half-life used throughout the chapter (the NEA report uses 66 h, tag b); the book's evaluated value, D-009",
+  "tag": "a",
+  "source": "ENSDF (NuDat 3) via data/nuclear-data.yml, D-009",
+  "retrieved": "2026-11-19"
+ },
+ "sixday.factor.eop_to_6day": {
+  "value": 0.22001389191901227,
+  "unit": "1",
+  "note": "2^(-144 h / T) with T = 65.924 h; NEA convention (tag b): six days after end of processing (EOP); measured from EOP, so independent of the EOB->EOP delay",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.factor.6day_to_eop": {
+  "value": 4.545167540457412,
+  "unit": "1",
+  "note": "EOP activity per six-day curie; the reciprocal of the EOP->six-day factor; measured from EOP, so independent of the EOB->EOP delay (the delay basis enters only through the delay_*h keys)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.loss_per_hour": {
+  "value": 0.010459255002338241,
+  "unit": "fraction/h",
+  "note": "decay loss per hour of distribution at T = 65.924 h; NEA quotes about 1 %/h (T = 66 h, tag b)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.loss_per_day": {
+  "value": 0.22302266448101415,
+  "unit": "fraction/day",
+  "note": "decay loss per day at T = 65.924 h; NEA quotes 22.3 % (tag b)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.extra_day_increase": {
+  "value": 0.2870388289151897,
+  "unit": "fraction",
+  "note": "increase of EOP production that offsets one extra day of distribution, T = 65.924 h; NEA quotes 28.7 % (tag b)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.factor.eob_to_6day.delay_0h": {
+  "value": 0.22001389191901227,
+  "unit": "1",
+  "note": "EOB activity to six-day activity for a delay of 0 h from EOB to EOP (2^(-(0 + 144) h / 65.924 h)); the delay grid is the teaching grid A-530 (tag c)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.factor.eob_to_6day.delay_6h": {
+  "value": 0.20656283769591588,
+  "unit": "1",
+  "note": "EOB activity to six-day activity for a delay of 6 h from EOB to EOP (2^(-(6 + 144) h / 65.924 h)); the delay grid is the teaching grid A-530 (tag c)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.factor.eob_to_6day.delay_12h": {
+  "value": 0.19393414454345256,
+  "unit": "1",
+  "note": "EOB activity to six-day activity for a delay of 12 h from EOB to EOP (2^(-(12 + 144) h / 65.924 h)); the delay grid is the teaching grid A-530 (tag c)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.factor.eob_to_6day.delay_24h": {
+  "value": 0.17094580752039634,
+  "unit": "1",
+  "note": "EOB activity to six-day activity for a delay of 24 h from EOB to EOP (2^(-(24 + 144) h / 65.924 h)); the delay grid is the teaching grid A-530 (tag c)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.factor.eob_to_6day.delay_36h": {
+  "value": 0.15068243489352565,
+  "unit": "1",
+  "note": "EOB activity to six-day activity for a delay of 36 h from EOB to EOP (2^(-(36 + 144) h / 65.924 h)); the delay grid is the teaching grid A-530 (tag c)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "sixday.factor.eob_to_6day.delay_48h": {
+  "value": 0.13282101804533894,
+  "unit": "1",
+  "note": "EOB activity to six-day activity for a delay of 48 h from EOB to EOP (2^(-(48 + 144) h / 65.924 h)); the delay grid is the teaching grid A-530 (tag c)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.weekly_nameplate_sum": {
+  "value": 30590.0,
+  "unit": "6-day Ci/week",
+  "note": "sum of the per-week column of NEA/NDC/R(2023)1 Appendix 1 Table 1, ten reactors (tag b); the sum is this book's arithmetic; it includes MURR (3000), whose customer stopped in 2023; without it 27590",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.yearly_sum": {
+  "value": 1148500.0,
+  "unit": "6-day Ci/year",
+  "note": "sum of the printed per-year column of NEA/NDC/R(2023)1 Appendix 1 Table 1, ten reactors (tag b) (2027 level); the sum is this book's arithmetic",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.average_weekly": {
+  "value": 22086.53846153846,
+  "unit": "6-day Ci/week",
+  "note": "yearly sum / 52 weeks (A-527, tag c); without MURR 19087",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "demand.weekly.end_2022": {
+  "value": 10000.0,
+  "unit": "6-day Ci/week",
+  "note": "global weekly demand at end of 2022, approximately, in six-day curies (EOP + 6 d convention); read as printed",
+  "tag": "b",
+  "source": "NEA/NDC/R(2023)1 p. 12 (register nea27.demand_end_2022)",
+  "retrieved": "2026-12-02"
+ },
+ "demand.weekly.with_orc": {
+  "value": 13500.0,
+  "unit": "6-day Ci/week",
+  "note": "demand x (1 + 0.35), NEA outage reserve capacity; demand and margin both tag b, the product is this book's arithmetic",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.n_minus_1.rest_weekly": {
+  "value": 21990.0,
+  "unit": "6-day Ci/week",
+  "note": "weekly nameplate with the largest unit (BR-2) removed; NEA/NDC/R(2023)1 Appendix 1 Table 1, ten reactors (tag b); without MURR 18990",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "capacity.n_minus_1.rest_over_demand": {
+  "value": 2.199,
+  "unit": "1",
+  "note": "rest / demand (10000 six-day Ci per week, tag b)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "world.demand.activity_at_eop": {
+  "value": 45451.675404574125,
+  "unit": "Ci",
+  "note": "10000 six-day Ci per week (tag b) x 4.545 (EOP per six-day curie); EOP basis, independent of the delay and irradiation assumptions (recovery 100 %, A-522 tag c)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "world.fission_power_lower_bound": {
+  "value": 1.4054534979567177,
+  "unit": "MW",
+  "note": "fission power in the targets so that one weekly batch delivers the demand; 5 d irradiation (A-520, tag c), 12 h from EOB to EOP (A-521, tag c), 100 % recovery (A-522, tag c; no loss in processing); a LOWER BOUND ONLY for this irradiation length and this delay, and only against losses after the irradiation; a shorter irradiation or delay needs less (floor for T -> 0 and no delay: 0.704 MW), a longer delay needs more; not a design value",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "world.u235_fissioned_per_week": {
+  "value": 7.346154459837252,
+  "unit": "g",
+  "note": "U-235 fissioned in one weekly batch of the same case (5 d irradiation (A-520, tag c), 12 h from EOB to EOP (A-521, tag c), 100 % recovery (A-522, tag c; no loss in processing))",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "ng.rate_per_atom.trap": {
+  "value": 6.693262173913043e-11,
+  "unit": "1/s",
+  "note": "Mo-98(n,gamma) rate per atom: sigma_0 and I_0 of Mo-98 (tag a, Hogdahl form), phi_th = n_th v0 of the Ch 10 trap (teaching conversion of the benchmark group flux, tag c), f = 23 (mean of the water-filled trap, Ch 17 Monte Carlo, tag m); rests on the (c) spectrum of phi_th",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "ng.specific_activity.5d_natural": {
+  "value": 1.9770772956923008,
+  "unit": "Ci/g Mo",
+  "note": "natural Mo, 5 d irradiation (A-525, tag c), no decay delay (EOB basis), flux as in ng.rate_per_atom.trap (tag c spectrum); teaching result; published range 1-10 Ci/g (tag b). Mass of Mo per six-day curie: 2.299 g if the delay from EOB to EOP is 0 h (EOP per six-day curie 4.545 / this SA), 2.608 g if it is 12 h (A-521)",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ },
+ "ng.specific_activity.carrier_free": {
+  "value": 480616.28812340164,
+  "unit": "Ci/g",
+  "note": "lambda N_A / M with M = 98.9077 g/mol (Mo-99 atomic mass, AME2020 tag a) and the ENSDF half-life (tag a); carrier-free, independent of flux and irradiation time",
+  "tag": "m",
+  "source": "Chapter 27 model",
+  "retrieved": "2026-12-23"
+ }
+}

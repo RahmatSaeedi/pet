@@ -1,0 +1,19 @@
+RC1, vented path: factors from core inventory to the stack (Bq)
+nuclide     A(1 h)   elem  release  1/DFpool    hall   1-eta     Q (Bq)
+-------  ---------  -----  -------  --------  ------  ------  ---------
+Xe-133   2.079e+16  0.040   0.0300    1.0000  0.9945  1.0000  2.481e+13
+I-131    8.983e+15  0.040   0.0200    0.0100  0.9964  0.0500  3.580e+09
+Cs-137   3.351e+14  0.040   0.0200    0.0010  1.0000  0.0010  2.681e+05
+Te-132   1.337e+16  0.040   0.0010    0.0010  0.9911  0.0010  5.302e+05
+Sr-90    3.115e+14  0.040   0.0001    0.0010  1.0000  0.0010  1.246e+03
+
+Xe-133 product of factors ........ 1.193e-03
+Xe-133 fraction of core inventory released .. 1.193e-03
+I-131 product of factors ......... 3.986e-07
+I-131 fraction of core inventory released .. 3.986e-07
+Cs-137 product of factors ........ 8.000e-10
+Cs-137 fraction of core inventory released .. 8.000e-10
+Te-132 product of factors ........ 3.964e-11
+Te-132 fraction of core inventory released .. 3.964e-11
+Sr-90 product of factors ......... 4.000e-12
+Sr-90 fraction of core inventory released .. 4.000e-12

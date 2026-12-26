@@ -1,0 +1,32 @@
+ramp: clean batches and weeks to certify each stage (A-1294)
+bound  clean batches  weeks at rate
+-----  -------------  -------------
+0.2               14            4.7
+0.1               29            9.7
+0.05              59           19.7
+
+each stage counted from zero, and cumulatively (the clean batches of
+an earlier stage are reused for the later bound)
+cumulative batches at the last stage .. 59
+weeks if stages restart from zero .. 34.0 weeks
+weeks if clean batches carry over .. 19.7 weeks
+
+one failure inside the run costs batches (one defect allowed)
+bound  0 failures  <= 1  <= 2
+-----  ----------  ----  ----
+0.2            14    22    30
+0.1            29    46    61
+0.05           59    93   124
+
+why the ratios are alike: n p_b tends to a Poisson mean mu_f
+with P(Poisson(mu_f) <= f) = 1 - confidence; n ~ mu_f / p_b
+failures f    mu_f  mu_f / mu_0
+----------  ------  -----------
+0           2.9957        1.000
+1           4.7439        1.584
+2           6.2958        2.102
+bound  mu/b vs exact, 0       f = 1         f = 2
+-----  ----------------  ----------  ------------
+0.2          15.0 vs 14  23.7 vs 22    31.5 vs 30
+0.1          30.0 vs 29  47.4 vs 46    63.0 vs 61
+0.05         59.9 vs 59  94.9 vs 93  125.9 vs 124

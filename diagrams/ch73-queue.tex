@@ -1,0 +1,35 @@
+% Chapter 73: ten waits before and after, and three people still waiting (written by companion/ch73/figdata.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, width=120mm, height=64mm, xmin=0, xmax=60, ymin=0.3, ymax=3.6, ytick={1,2.5}, yticklabels={}, ymajorgrids=false, xmajorgrids=true, xlabel={انتظار (روز)}]
+    \fill[cInkB] (axis cs:6,2.50) circle (1.1mm);
+    \fill[cInkB] (axis cs:7,2.50) circle (1.1mm);
+    \fill[cInkB] (axis cs:8,2.50) circle (1.1mm);
+    \fill[cInkB] (axis cs:9,2.50) circle (1.1mm);
+    \fill[cInkB] (axis cs:10,2.50) circle (1.1mm);
+    \fill[cInkB] (axis cs:10,2.67) circle (1.1mm);
+    \fill[cInkB] (axis cs:11,2.50) circle (1.1mm);
+    \fill[cInkB] (axis cs:12,2.50) circle (1.1mm);
+    \fill[cInkB] (axis cs:13,2.50) circle (1.1mm);
+    \fill[cInkB] (axis cs:54,2.50) circle (1.1mm);
+    \fill[c1] (axis cs:9,1.00) circle (1.1mm);
+    \fill[c1] (axis cs:10,1.00) circle (1.1mm);
+    \fill[c1] (axis cs:10,1.17) circle (1.1mm);
+    \fill[c1] (axis cs:11,1.00) circle (1.1mm);
+    \fill[c1] (axis cs:11,1.17) circle (1.1mm);
+    \fill[c1] (axis cs:11,1.34) circle (1.1mm);
+    \fill[c1] (axis cs:11,1.51) circle (1.1mm);
+    \fill[c1] (axis cs:12,1.00) circle (1.1mm);
+    \fill[c1] (axis cs:12,1.17) circle (1.1mm);
+    \fill[c1] (axis cs:13,1.00) circle (1.1mm);
+    \draw[c5, line width=1pt, -{Stealth}] (axis cs:40,1.00) -- (axis cs:47,1.00); \draw[c5, fill=white, line width=0.8pt] (axis cs:40,1.00) circle (1.1mm);
+    \draw[c5, line width=1pt, -{Stealth}] (axis cs:40,1.20) -- (axis cs:47,1.20); \draw[c5, fill=white, line width=0.8pt] (axis cs:40,1.20) circle (1.1mm);
+    \draw[c5, line width=1pt, -{Stealth}] (axis cs:40,1.40) -- (axis cs:47,1.40); \draw[c5, fill=white, line width=0.8pt] (axis cs:40,1.40) circle (1.1mm);
+    \draw[sInk] (axis cs:14,2.25) -- (axis cs:14,3.0); \node[anchor=south, text=cInk] at (axis cs:15.5,3.0) {میانگین $14$};
+    \draw[sInk] (axis cs:11,0.75) -- (axis cs:11,1.75); \node[anchor=south, text=cInk] at (axis cs:12,1.75) {میانگین $11$};
+    \node[anchor=east, text=cInk] at (axis cs:-1,2.5) {پیش از تغییر}; \node[anchor=east, text=cInk] at (axis cs:-1,1.0) {پس از تغییر};
+    \node[anchor=south, text=cInk] at (axis cs:46,1.5) {هنوز منتظر}; \node[anchor=south, text=cInk] at (axis cs:54,2.6) {یک نفر، $54$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

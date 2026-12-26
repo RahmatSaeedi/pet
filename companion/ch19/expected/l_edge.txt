@@ -1,0 +1,15 @@
+plate thickness t = 2(a + c) ..... 1.27 mm
+unfueled margin b ................ 1.75 mm
+fin parameter m = sqrt(2h/(k t)) .. 385.8 1/m
+decay length 1/m ................. 2.592 mm
+m b .............................. 0.6751
+tanh(m b) ........................ 0.5883
+margin heat per m of height (fin) .. 699.3 W/m
+meat heat per m of height ........ 28887 W/m
+2-D: T at the plate centre ....... 57.359 C
+1-D: meat centre ................. 57.359 C
+2-D: meat centre at the meat edge .. 51.013 C
+2-D: wall at the plate centre line .. 56.290 C
+share of the heat leaving via the margin .. 0.0288
+2-D energy balance (out / made) .. 1.000000
+surface flux differs >1 % within .. 8.04 mm of the meat edge

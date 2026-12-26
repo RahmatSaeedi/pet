@@ -1,0 +1,10 @@
+Fuel-average phi2 from the power (order of magnitude)
+fissions per second .............. 3.100e+17 1/s
+fuel volume (25 positions x 60 cm) .. 93555 cm3
+fission rate density ............. 3.314e+12 1/(cm3 s)
+neutrons per fission (U-235, thermal) .. 2.4298
+fuel  phi1/phi2  nuSf1 r + nuSf2  phi2 n/cm2/s
+----  ---------  ---------------  ------------
+bu0       4.382          0.25696     3.133e+13
+bu29      3.986          0.20466     3.934e+13
+ANL core average phi2 (20 % BOL) .. 4.4719e+13 n/cm2/s

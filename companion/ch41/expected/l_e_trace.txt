@@ -1,0 +1,26 @@
+traceability of the book's own requirements, chapters 1-40
+book files read 2026-12-03 (counts are of that day)
+
+item kind   items  mapped  labels ok  with program  sections/item
+audit          10      10         10             3          2.10
+bullet        312     312        310           287          3.44
+example       189     189        189           188          1.02
+pattern       499     499        497            23          1.17
+
+items in chapters 1-40 ........... 1010
+items of the whole book (73 chapters) .. 1800
+widow items (requirement, no section) in 1-40 .. 0
+lesson-level sections in 1-40 .... 935
+orphan lessons (no requirement cites) .. 167
+orphan share ..................... 0.179
+bullet items with program evidence .. 0.920
+example items with program evidence .. 0.995
+
+labels cited across the book ..... 1715
+cited labels not found on disk ... 0
+cited labels that are not a section .. 9
+hand-over files (producer chapters) .. 19
+published leaf keys .............. 654
+read by another chapter .......... 200
+share read by another chapter .... 0.306
+producer-consumer pairs .......... 39

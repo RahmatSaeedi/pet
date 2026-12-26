@@ -1,0 +1,10 @@
+Ramp 0.1 $/s from critical: one-group PJA closed form vs ODEs
+a = rate x beta .................. 7.2750e-04 1/s
+exponent (lam beta + a)/a ........ 1.7920
+t s  closed form  1-group ODE  6-group ODE
+---  -----------  -----------  -----------
+1         1.1158       1.1149       1.1304
+3         1.4942       1.4915       1.6696
+5         2.3306       2.3208       3.2843
+8          9.493       9.1964         41.8
+9         30.371        26.92       410.92

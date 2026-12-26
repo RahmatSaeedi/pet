@@ -1,0 +1,17 @@
+Flow balance at the Tc-99 levels (per 100 Mo-99 decays):
+in = beta feeding + transitions ending there; out = transitions
+leaving (photons + conversion electrons, I (1 + alpha))
+level keV  beta in  gamma in      out
+---------  -------  --------  -------
+1141.862    0.1110    0.0000   0.1113
+1004.075    0.1460    0.0000   0.1403
+920.637    16.4000    0.0000  16.5665
+761.950     0.0000    0.0327   0.0219
+671.500     0.0570    0.0121   0.0654
+509.125     1.1600    0.0554   1.2113
+181.094     0.0000   12.4541  11.8472
+142.684    82.2000    5.5803   0.0000
+140.511     0.0000    4.9242   0.0000
+0.000       0.0000    6.9472   0.0000
+(142.684 keV is Tc-99m: its out-flow is its own slow decay,
+ not part of the Mo-99 data set; 0 keV is the ground state)

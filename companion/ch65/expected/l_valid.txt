@@ -1,0 +1,27 @@
+age of evidence at the readiness date (A-1283)
+single test lane; the last test ends at the readiness date
+
+order                    systems first to last  E[invalid]
+-----------------------  ---------------------  ----------
+as listed                 EL HV CW CA RM DR HC     0.48237
+rate/duration ascending   EL CW CA HV DR HC RM     0.44237
+reverse of that           RM HC DR HV CA CW EL     0.86193
+brute force best          EL CW CA HV DR HC RM     0.44237
+
+orders searched .................. 5040
+smith order equals brute force ... True
+expected invalid, worst order .... 0.86193
+
+sys  r /wk  d day     r/d  age wk  P(invalid)
+---  -----  -----  ------  ------  ----------
+EL   0.010      5  0.0020     5.4      0.0526
+CW   0.020      4  0.0050     4.6      0.0879
+CA   0.010      2  0.0050     4.2      0.0411
+HV   0.060      8  0.0075     2.6      0.1444
+DR   0.040      4  0.0100     1.8      0.0695
+HC   0.080      6  0.0133     0.6      0.0469
+RM   0.050      3  0.0167     0.0      0.0000
+
+linearised sum of r*age (smith order) .. 0.46400
+exact sum of 1-exp(-r*age) ....... 0.44237
+stale share at 0.05 per week for 2 weeks (Ch 63 law) .. 0.09516

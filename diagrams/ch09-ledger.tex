@@ -1,0 +1,19 @@
+% Chapter 9: the same atoms, mixed or as a plate: one generation of 1000
+% neutrons, counted with the four factors (companion/ch09/expected/story.txt).
+\input{_preamble}
+\input{_ch09-road}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \y/\lab/\a/\b/\c/\st in {0/همگن/۹۲۵/۸۴۰/۱۷۱۱/full, -30/صفحه/۹۳۸/۸۴۸/۱۷۲۶/now} {
+    \node[full] (p1) at (111mm,\y mm) {\textbf{۱۰۰۶}\\[-0.6mm]\footnotesize نوترون سریع};
+    \node[\st] (p2) at (74mm,\y mm) {\textbf{\a}\\[-0.6mm]\scriptsize گذشته از تشدیدهای\\[-1mm]\scriptsize اورانیم ۲۳۸};
+    \node[\st] (p3) at (37mm,\y mm) {\textbf{\b}\\[-0.6mm]\footnotesize جذب در اورانیم};
+    \node[\st] (p4) at (0mm,\y mm) {\textbf{\c}\\[-0.6mm]\footnotesize نوترون تازه};
+    \draw[gate] (p1) -- (p2); \draw[gate] (p2) -- (p3); \draw[gate] (p3) -- (p4);
+    \node[anchor=west, text=cInk, font=\small\bfseries] at (126mm,\y mm) {\lab};
+  }
+  \node[note, text=cInk, anchor=center] at (92.5mm,-15mm) {جذب تشدیدی:\\ ۸۱ در برابر ۶۷};
+  \node[note, text=cInk, anchor=center] at (55.5mm,-15mm) {جذب در آب و فلز:\\ ۸۵ در برابر ۹۰};
+  \node[note, text=cInk, anchor=center] at (9mm,-15mm) {۱۵ تا بیشتر};
+\end{tikzpicture}}
+\end{document}

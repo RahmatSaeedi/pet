@@ -1,0 +1,109 @@
+# دزیمتری، ALARA، دز بیمار و پایش {#sec-ch35}
+
+<!--
+  Chapter 35 (v5, readability rewrite). Plan and log:
+  outline/plans/ch35-rewrite.md. Companion: companion/ch35/.
+  Ids of this chapter (ledger only, never in reader text): A-680...A-694,
+  U-340...U-349, D-350...D-359 (unused). The design studio (_35-zz-ds5.qmd)
+  is a separate piece of work.
+-->
+
+{{< include /chapters/35/_35-a-goals.qmd >}}
+
+## نظریه {#sec-ch35-theory}
+
+{{< include /chapters/35/_35-b-map.qmd >}}
+
+### از انرژی تا دز مؤثر {#sec-ch35-c}
+
+{{< include /chapters/35/_35-c-kerma.qmd >}}
+
+{{< include /chapters/35/_35-c-protect.qmd >}}
+
+{{< include /chapters/35/_35-c-integral.qmd >}}
+
+{{< include /chapters/35/_35-c-levers.qmd >}}
+
+### چه کسی عدد را انتخاب می‌کند؟ {#sec-ch35-d}
+
+{{< include /chapters/35/_35-d-system.qmd >}}
+
+{{< include /chapters/35/_35-d-constraint.qmd >}}
+
+{{< include /chapters/35/_35-d-release.qmd >}}
+
+### دز از درون بدن {#sec-ch35-e}
+
+{{< include /chapters/35/_35-e-mird.qmd >}}
+
+{{< include /chapters/35/_35-e-bladder.qmd >}}
+
+{{< include /chapters/35/_35-e-coeff.qmd >}}
+
+{{< include /chapters/35/_35-e-uncertainty.qmd >}}
+
+{{< include /chapters/35/_35-e-patient.qmd >}}
+
+{{< include /chapters/35/_35-e-intake.qmd >}}
+
+### دز کمتر، تا کجا به‌صرفه است؟ {#sec-ch35-f}
+
+{{< include /chapters/35/_35-f-workflow.qmd >}}
+
+{{< include /chapters/35/_35-f-discrete.qmd >}}
+
+{{< include /chapters/35/_35-f-alara.qmd >}}
+
+{{< include /chapters/35/_35-f-sens.qmd >}}
+
+{{< include /chapters/35/_35-f-robust.qmd >}}
+
+### دزیمتر چه می‌داند؟ {#sec-ch35-g}
+
+{{< include /chapters/35/_35-g-monitor.qmd >}}
+
+{{< include /chapters/35/_35-g-zeros.qmd >}}
+
+{{< include /chapters/35/_35-g-period.qmd >}}
+
+{{< include /chapters/35/_35-g-programme.qmd >}}
+
+{{< include /chapters/35/_35-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch35-examples}
+
+{{< include /chapters/35/_35-m-we1.qmd >}}
+
+{{< include /chapters/35/_35-m-we2.qmd >}}
+
+{{< include /chapters/35/_35-m-we3.qmd >}}
+
+{{< include /chapters/35/_35-n-we4.qmd >}}
+
+{{< include /chapters/35/_35-n-we5.qmd >}}
+
+{{< include /chapters/35/_35-o-we6.qmd >}}
+
+{{< include /chapters/35/_35-o-we7.qmd >}}
+
+{{< include /chapters/35/_35-o-we8.qmd >}}
+
+{{< include /chapters/35/_35-o-record.qmd >}}
+
+{{< include /chapters/35/_35-u-homayoun.qmd >}}
+
+{{< include /chapters/35/_35-w-pitfalls.qmd >}}
+
+{{< include /chapters/35/_35-w2-summary.qmd >}}
+
+{{< include /chapters/35/_35-x-exercises.qmd >}}
+
+{{< include /chapters/35/_35-v1-data.qmd >}}
+
+{{< include /chapters/35/_35-v-tools.qmd >}}
+
+{{< include /chapters/35/_35-y-references.qmd >}}
+
+{{< include /chapters/35/_35-z-scope.qmd >}}
+
+{{< include /chapters/35/_35-zz-ds5.qmd >}}

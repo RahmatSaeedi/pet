@@ -1,0 +1,17 @@
+% Chapter 31: position factor of the k0 method against f. Data: data/ch31-k0.csv (figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, xmin=3, xmax=300, ymin=0, ymax=4, xlabel={نسبت شار حرارتی به اپی‌ترمال، $f$},
+      ylabel={$(f+Q_{0,\mathrm{Au}})/(f+Q_{0,x})$}, xtick={3,10,30,100,300}, xticklabels={3,10,30,100,300}]
+    \addplot[s1] table[x=f, y=co, col sep=comma] {data/ch31-k0.csv};
+    \addplot[s2] table[x=f, y=mo, col sep=comma] {data/ch31-k0.csv};
+    \draw[sLimit] (axis cs:3,1) -- (axis cs:300,1);
+    \foreach \x/\t in {5.4/{درون قلب}, 23/{تله شار}, 60/{ردیف گرافیت}, 150/{لوله پنوماتیکی}} {
+      \edef\tmp{\noexpand\draw[cRule, line width=0.5pt] (axis cs:\x,0) -- (axis cs:\x,3.55);
+        \noexpand\node[note, font=\noexpand\scriptsize] at (axis cs:\x,3.75) {\t};}\tmp}
+    \node[note, anchor=west] at (axis cs:6.4,2.75) {کبالت، $Q_0=1.99$};
+    \node[note, anchor=west] at (axis cs:7,0.22) {مولیبدن، $Q_0=51.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

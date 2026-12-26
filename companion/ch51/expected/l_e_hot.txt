@@ -1,0 +1,22 @@
+fluorine-18 batch on arrival (Chapter 32 inputs) .. 1.8947e+10 Bq
+airborne fraction (register, tag c) .. 1.0e-03
+activity airborne at once ........ 1.8947e+07 Bq
+cell n = ACH/3600 ................ 0.01667 1/s
+cell concentration just after the puff .. 5.2631e+06 Bq/m3
+cell time constant 1/n ........... 60.0 s
+
+F-18  T1/2 109.77 min  leaves cell 0.99373  hold   0 min
+         survives 1.0000  released 1.8828e+07 Bq
+F-18  T1/2 109.77 min  leaves cell 0.99373  hold  20 min
+         survives 0.8814  released 1.6594e+07 Bq
+F-18  T1/2 109.77 min  leaves cell 0.99373  hold  60 min
+         survives 0.6846  released 1.2890e+07 Bq
+C-11  T1/2  20.36 min  leaves cell 0.96708  hold   0 min
+         survives 1.0000  released 1.8323e+07 Bq
+C-11  T1/2  20.36 min  leaves cell 0.96708  hold  20 min
+         survives 0.5062  released 9.2759e+06 Bq
+C-11  T1/2  20.36 min  leaves cell 0.96708  hold  60 min
+         survives 0.1297  released 2.3771e+06 Bq
+hold time per decade, F-18 (ln10 T1/2 / ln2) .. 364.6 min
+hold time per decade, C-11 ....... 67.6 min
+hold time per decade, Ar-41 ...... 364.1 min

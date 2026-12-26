@@ -1,0 +1,31 @@
+WE 14-2: xenon peak after a shutdown from equilibrium
+BOL: phi = 4.4719e+13, r_X = 3.8074
+  q = (gamma_I/gamma)(1 + r_X) ... 4.6187
+  t_peak closed form, exact ...... 8.397, 8.397 h
+  X_max/X0 closed form, exact .... 1.9071, 1.9071
+  rho_X equilibrium .............. -2131.2 pcm
+  extra at the peak .............. -1933.2 pcm
+  ANL excess (rods out) .......... 2082.7 pcm
+  overshoot never exceeds the excess
+  worth in the core (1.5 x): eq., extra .. 3197, 2900 pcm
+  core worth > excess from, to ... 3.43, 15.54 h
+EOL: phi = 4.7048e+13, r_X = 4.0057
+  q = (gamma_I/gamma)(1 + r_X) ... 4.8092
+  t_peak closed form, exact ...... 8.501, 8.501 h
+  X_max/X0 closed form, exact .... 1.9640, 1.9640
+  rho_X equilibrium .............. -2153.4 pcm
+  extra at the peak .............. -2075.9 pcm
+  ANL excess (rods out) .......... 141.8 pcm
+  overshoot > excess from, to .... 0.23, 25.91 h
+  worth in the core (1.5 x): eq., extra .. 3230, 3114 pcm
+  core worth > excess from, to ... 0.16, 26.30 h
+
+Flux sensitivity (local flux = factor x BOL core average)
+factor      r  t_peak h  Xmax/X0   rho_eq    extra
+------  -----  --------  -------  -------  -------
+0.5     1.904      6.71   1.3754  -1764.2   -662.4
+1.0     3.807      8.40   1.9071  -2131.2  -1933.2
+1.5     5.711      9.15   2.4587  -2290.0  -3340.3
+2.0     7.615      9.58   3.0167  -2378.6  -4796.8
+2.5     9.519      9.86   3.5775  -2435.1  -6276.6
+rho in pcm as if the whole core had that flux

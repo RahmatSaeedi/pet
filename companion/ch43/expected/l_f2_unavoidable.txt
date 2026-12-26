@@ -1,0 +1,23 @@
+door orders ...................... 40320
+sum of K over the 6 flow pairs ... 12
+mean weighted crossings .......... 4.0000
+sum K / 3 (expected) ............. 4.0000
+orders with zero weighted score .. 7168 (0.1778)
+orders with no interleaving at all .. 5376 (0.1333)
+
+bridges of the zone graph (edges every route of the flow must use)
+  people_to_B    B-C C-D D-SUP EXT-SUP
+  material_to_B  B-C C-D D-SUP EXT-SUP
+  product_out    A-B EXT-SUP
+  waste_out      A-B B-CTRL CTRL-SUP EXT-SUP
+bridges shared by product and waste .. 2 A-B EXT-SUP
+
+option                      Lp  Lw  shared  score  all 4 flows  cycles/d
+--------------------------  --  --  ------  -----  -----------  --------
+base: product through CTRL   4   4       4     12           21       136
+1 product avoids CTRL        5   4       2      6           24       162
+2 + waste exit CTRL-EXT      5   3       1      3           15       154
+3 + waste port A-CTRL        5   2       0      0           12       146
+
+three houses, three wells on ONE corridor: crossings: door orders .. 3:72
+    5:432  9:216

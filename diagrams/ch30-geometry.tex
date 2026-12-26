@@ -1,0 +1,17 @@
+% Chapter 30: response of the teaching chamber to a liquid column, relative to
+% a point source at the well centre, against the filled volume; vial and
+% syringe, Lu-177 and F-18. Data: diagrams/data/ch30-geometry.csv (figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=10.5, ymin=0.84, ymax=0.98,
+      xlabel={حجم مایع (mL)}, ylabel={$K/K_\mathrm{centre}$},
+      legend style={legend columns=2}]
+    \addplot[s1] table[x=V, y=lu_syr, col sep=comma] {data/ch30-geometry.csv};
+    \addplot[s2] table[x=V, y=lu_vial, col sep=comma] {data/ch30-geometry.csv};
+    \addplot[s3] table[x=V, y=f_syr, col sep=comma] {data/ch30-geometry.csv};
+    \addplot[s4] table[x=V, y=f_vial, col sep=comma] {data/ch30-geometry.csv};
+    \legend{لوتسیم ۱۷۷، سرنگ, لوتسیم ۱۷۷، ویال, فلوئور ۱۸، سرنگ, فلوئور ۱۸، ویال}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

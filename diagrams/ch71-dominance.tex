@@ -1,0 +1,17 @@
+% Chapter 71: lesson c-dominance: a small share ends the dominance
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=104mm, height=58mm, xmin=0, xmax=11, ymin=750, ymax=1800, xtick={0,5,8}, xlabel={تعداد محصول‌هایی که خود پردیس می‌سازد}, ylabel={هزینه هر دوز (واحد)}]
+    \addplot[only marks, mark=*, mark size=2.8pt, c2] coordinates {(5,886.4)};
+    \addplot[only marks, mark=triangle*, mark size=3.8pt, c3] coordinates {(8,886.4) (8,974.1) (8,1325) (8,1763.6)};
+    \draw[flow, draw=cInkB] (axis cs:8.35,900) -- (axis cs:8.35,1750);
+    \node[note, text=cInk, anchor=south] at (axis cs:5,915) {سیکلوترون};
+    \node[note, text=cInk, anchor=west] at (axis cs:8.5,815) {سهم صفر};
+    \node[note, text=cInk, anchor=west] at (axis cs:8.5,990) {یک درصد};
+    \node[note, text=cInk, anchor=west] at (axis cs:8.5,1325) {پنج درصد};
+    \node[note, text=cInk, anchor=west] at (axis cs:8.5,1745) {ده درصد};
+    \draw[sLimit] (axis cs:0,886.4) -- (axis cs:11,886.4);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

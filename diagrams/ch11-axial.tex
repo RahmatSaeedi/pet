@@ -1,0 +1,18 @@
+% Chapter 11, lesson f-axial: axial shape c(z) of the flux (production) and
+% its square (worth of a small target), active height 60 cm, equivalent
+% height 76 cm. Data: diagrams/data/ch11-axial.csv (companion/ch11/figs_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-30, xmax=30, ymin=0, ymax=1.1,
+      xtick={-30,-15,0,15,30}, ytick={0,0.25,0.5,0.75,1},
+      xlabel={ارتفاع هدف از صفحه میانی (cm)}, ylabel={نسبت به صفحه میانی}]
+    \addplot[s2] table[x=z, y=c, col sep=comma] {data/ch11-axial.csv};
+    \addplot[s1] table[x=z, y=c2, col sep=comma] {data/ch11-axial.csv};
+    \node[note, anchor=west, text=cInk] at (axis cs:16.5,0.83) {تولید، $c(z)$};
+    \node[note, anchor=north east, text=cInk] at (axis cs:14.5,0.62) {ارزش، $c(z)^2$};
+    \fill[c2] (axis cs:30,0.3247) circle (1.8pt); \node[note, anchor=south west] at (axis cs:30,0.32) {$0.33$};
+    \fill[c1] (axis cs:30,0.1054) circle (1.8pt); \node[note, anchor=south west] at (axis cs:30,0.10) {$0.11$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

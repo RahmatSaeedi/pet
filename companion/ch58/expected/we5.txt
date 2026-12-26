@@ -1,0 +1,58 @@
+WE 58-5: three modules against one QC station (A-1620)
+module bound ..................... 18.33 min per batch
+QC bound, 26 min ................. 26.00 min per batch
+QC bound, 22 min ................. 22.00 min per batch
+dispense bound ................... 10.00 min per batch
+
+1 station, 26 min
+batch   me   ds   qs   qe  QC queue
+-----  ---  ---  ---  ---  --------
+1       35   35   45   71         0
+2       35   45   71   97        16
+3       35   55   97  123        32
+4       90   90  123  149        23
+5       90  100  149  175        39
+6       90  110  175  201        55
+7      145  145  201  227        46
+8      145  155  227  253        62
+9      145  165  253  279        78
+last release ..................... 279 min
+longest wait module end to release .. 134.0 min
+mean decay cost of the wait ...... 40.59 %
+QC busy share of the span ........ 83.9 %
+
+1 station, 22 min
+batch   me   ds   qs   qe  QC queue
+-----  ---  ---  ---  ---  --------
+1       35   35   45   67         0
+2       35   45   67   89        12
+3       35   55   89  111        24
+4       90   90  111  133        11
+5       90  100  133  155        23
+6       90  110  155  177        35
+7      145  145  177  199        22
+8      145  155  199  221        34
+9      145  165  221  243        46
+last release ..................... 243 min
+longest wait module end to release .. 98.0 min
+mean decay cost of the wait ...... 33.13 %
+QC busy share of the span ........ 81.5 %
+
+2 stations, 26 min
+batch   me   ds   qs   qe  QC queue
+-----  ---  ---  ---  ---  --------
+1       35   35   45   71         0
+2       35   45   55   81         0
+3       35   55   71   97         6
+4       90   90  100  126         0
+5       90  100  110  136         0
+6       90  110  126  152         6
+7      145  145  155  181         0
+8      145  155  165  191         0
+9      145  165  181  207         6
+last release ..................... 207 min
+longest wait module end to release .. 62.0 min
+mean decay cost of the wait ...... 25.98 %
+QC busy share of the span ........ 56.5 %
+four modules, 1 test line(s): last release, mean decay cost .. 279 min, 46.4 %
+four modules, 2 test line(s): last release, mean decay cost .. 181 min, 27.7 %

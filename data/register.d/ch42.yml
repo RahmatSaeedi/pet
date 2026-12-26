@@ -1,0 +1,104 @@
+# Chapter 42 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group `site` (tag c unless stated): TEACHING values of Chapter 42
+# (site evaluation and external hazards). Ledger ids A-820 ... A-835 (A-821 = the fault, A-832 = the area source, A-833 = the hand table).
+#
+# PROVENANCE, stated once and plainly (D-937): the Homayoun campus site is FICTIONAL.
+# Apart from two entries (tag b: `gmpe_published`, A-834, and `port_pirie`, A-835, both opened
+# 2026-12-24, and the factor `ground_factor` of `explosion`, whose source is in its note), NO number below was read from a seismic catalogue, a hydrological record, a wind
+# climate, an air-traffic count or a hazardous-materials inventory. Every other value is a round number chosen so that the calculation
+# has the order of magnitude of a real site and stays inside the ranges that such
+# sources allow (D-014's pattern); none is recalled from a named source and none may
+# be attributed to one. The FUNCTIONAL FORMS (Gutenberg-Richter, the lognormal
+# ground-motion model, Gumbel, Hopkinson-Cranz scaling, the four-factor aircraft
+# product) are built in the chapter or are named published forms whose COEFFICIENTS
+# here are teaching assumptions. They are open item U-410.
+# Nothing here is a design-basis value, a limit, a screening criterion or an adequacy claim.
+
+site:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۴۲ (ارزیابی ساختگاه و مخاطرات خارجی)"
+  catalogue:
+    {value: {years: 100.0, mc: 4.5, dm: 0.1, b_true: 0.9, mmax_true: 7.5, nu_true: 1.2, seed: 4201},
+     unit: "a, magnitude units, 1/a", tag: c,
+     name_fa: "فهرست لرزه‌ای مصنوعی منطقه: طول فهرست، کمینه بزرگای کامل، پهنای بازه بزرگا، b و بیشینه بزرگای واقعی (فقط برای تولید داده) و نرخ سالانه", ledger: A-820,
+     note: "the catalogue is synthetic: generated from the true values listed here, then analysed as if the truth were unknown (U-410)"}
+  source_fault:
+    {value: {kind: line, nu: 0.15, b: 0.85, m0: 4.5, mu: 7.3, x1: -20.0, x2: 60.0, d0: 15.0, h: 8.0},
+     unit: "1/a, km", tag: c,
+     name_fa: "چشمه خطی (گسل) آموزشی: نرخ سالانه بزرگای بیش از کمینه، b، بیشینه بزرگا، دو سر گسل نسبت به پای عمود ساختگاه و فاصله عمود", ledger: A-821}
+  source_area:
+    {value: {kind: disk, nu: 0.45, b: 1.0, m0: 4.5, mu: 6.5, radius: 60.0, h: 8.0},
+     unit: "1/a, km", tag: c,
+     name_fa: "چشمه ناحیه‌ای آموزشی: قرص به شعاع ۶۰ کیلومتر به مرکز ساختگاه با لرزه‌خیزی پس‌زمینه", ledger: A-832}
+  gmpe:
+    {value: {pga: {c0: -1.55, c1: 0.95, c2: -1.15, c3: -0.004, sigma: 0.60},
+             T0p1: {c0: -1.20, c1: 0.90, c2: -1.15, c3: -0.004, sigma: 0.62},
+             T0p2: {c0: -0.95, c1: 1.00, c2: -1.15, c3: -0.004, sigma: 0.64},
+             T0p5: {c0: -1.45, c1: 1.30, c2: -1.20, c3: -0.003, sigma: 0.67},
+             T1p0: {c0: -2.25, c1: 1.60, c2: -1.25, c3: -0.002, sigma: 0.70},
+             T2p0: {c0: -3.35, c1: 1.90, c2: -1.30, c3: -0.001, sigma: 0.72}},
+     unit: "-", tag: c,
+     name_fa: "ضریب‌های مدل حرکت زمین آموزشی (c0 تا c3 و پراکندگی لگاریتمی) برای شتاب بیشینه زمین و پنج دوره تناوب", ledger: A-822,
+     note: "the form ln Y = c0 + c1 (M-6) + c2 ln(R/10) + c3 (R-10) is the common skeleton of published models; the coefficients are NOT those of any published model"}
+  life_and_levels:
+    {value: {life_y: 60.0, tr_a: 475.0, tr_b: 2475.0, tr_c: 10000.0, fragility_am_g: 1.0, fragility_beta: 0.40},
+     unit: "a, g, -", tag: c,
+     name_fa: "عمر تأسیسات، سه دوره بازگشت نمونه و ظرفیت میانه و پراکندگی منحنی شکنندگی آموزشی", ledger: A-830,
+     note: "the three return periods are teaching examples, not design-basis choices"}
+  flood:
+    {value: {loc_m: 4.0, scale_m: 0.55, xi_true: 0.08, n_years: 30, seed: 4202, hist_years: 150.0, tr_hist: 25.0},
+     unit: "m, a", tag: c,
+     name_fa: "رودخانه آموزشی: بیشینه سالانه تراز آب مصنوعی (موقعیت، مقیاس و شکل واقعی تنها برای تولید داده)، طول ثبت منظم و دوره تاریخی", ledger: A-823,
+     note: "synthetic annual maxima from a GEV with a small positive shape; analysed as if the truth were unknown (U-411)"}
+  wind:
+    {value: {loc_ms: 22.0, scale_ms: 2.6, n_years: 40, seed: 4203, turb_int: 0.15, length_scale_m: 100.0, mean_ms: 25.0, t_avg_s: 600.0},
+     unit: "m/s, s, m", tag: c,
+     name_fa: "باد آموزشی: بیشینه سالانه سرعت میانگین ده‌دقیقه‌ای، شدت آشفتگی، مقیاس طول و سرعت میانگین مرجع", ledger: A-824}
+  aircraft:
+    {value: {L_m: 60.0, W_m: 40.0, H_m: 20.0, cot_phi: 5.0, span_airliner_m: 35.0, span_ga_m: 12.0,
+             ap_dist_km: 14.0, ap_moves: 40000.0, ap_p: 2.0e-7, ap_rho_km: 6.0, ap_kappa: 3.0,
+             aw_flights: 15000.0, aw_p_per_km: 4.0e-10, aw_width_km: 15.0,
+             ga_moves: 20000.0, ga_p: 4.0e-6, ga_dist_km: 14.0, skid_airliner_m: 100.0, skid_ga_m: 18.0},
+     unit: "m, km, 1/a", tag: c,
+     name_fa: "ورودی‌های بسامد سقوط هواپیما: ابعاد هدف، فرودگاه، مسیر هوایی و هوانوردی عمومی", ledger: A-825,
+     note: "all counts and crash rates are invented orders of magnitude, no air-traffic or accident statistic was read (U-412); the effective-area relation is DOE-STD-3014 as printed in ORNL/TM-2018/778"}
+  explosion:
+    {value: {truck_kg: 25000.0, h_c_MJ_kg: 44.0, yield: 0.10, tnt_MJ_kg: 4.184, dist_m: 400.0,
+             trips: 2000.0, p_km: 1.0e-9, ground_factor: 2.0, p_ps_kpa: [5.0, 10.0, 20.0]},
+     unit: "kg, MJ/kg, m, 1/a, kPa", tag: c,
+     name_fa: "ورودی‌های حادثه تانکر در جاده: جرم سوخت، گرمای سوختن، بازده، فاصله، بسامد سفر و سه فشار نمونه", ledger: A-826,
+     note: "the TNT energy is a definition (1 g TNT = 4184 J); the heat of combustion, yield and trip numbers are teaching values; the Kinney-Graham relation was read in arXiv:2408.04078, Eq. (5), not in the 1985 book (U-413); it is a relation for a burst in free air. ground_factor: a burst on an ideal rigid ground acts like twice the mass (the energy fills half a sphere; Cook, Bauer and Spriggs 2021); p_km is an accidental explosion per tanker and km"}
+  screening:
+    {value: {depot_dist_km: 3.0, depot_release_per_a: 1.0e-3, sector_deg: 22.5, cutoff_per_a: 1.0e-7, cond_prob: 0.1},
+     unit: "km, 1/a", tag: c,
+     name_fa: "ورودی‌های غربال مخاطرات صنعتی: انبار شیمیایی همسایه، بسامد رهاسازی، پهنای بخش و بسامد برش آموزشی", ledger: A-827,
+     note: "the cut-off frequency is an illustration of how screening works, not a published criterion and not a limit"}
+  met:
+    {value: {weib_c_ms: 5.5, weib_k: 2.0, prev_dir_deg: 270.0, prev_kappa: 1.5, prev_w: 0.6, years: 10, seed: 4204, stab_p0: 0.5, stab_u0: 3.0, s_unst: 0.5, s_neut: 1.0, s_stab: 2.5, calm_floor_ms: 0.5, site_dir_deg: 90.0},
+     unit: "m/s, deg, a", tag: c,
+     name_fa: "هواشناسی مصنوعی ساختگاه: توزیع وایبول سرعت باد، جهت غالب و طول ثبت", ledger: A-828}
+  mcda:
+    {value: {nx: 10, ny: 10, seed: 4205, w_seis: 0.30, w_flood: 0.25, w_pop: 0.20, w_water: 0.10, w_access: 0.15, excl_pga_g: 0.45, excl_flood_m: 2.0},
+     unit: "-", tag: c,
+     name_fa: "شبکه جغرافیایی آموزشی ده در ده و وزن‌های معیارهای انتخاب ساختگاه", ledger: A-829}
+  oscillator:
+    {value: {duration_s: 20.0, dt_s: 0.005, f_lo_hz: 0.2, f_hi_hz: 25.0, fc_hz: 3.0, pga_g: 0.30, zeta: 0.05, seed: 4206},
+     unit: "s, Hz, g", tag: c,
+     name_fa: "شتاب‌نگاشت مصنوعی و میرایی برای طیف پاسخ آموزشی", ledger: A-831}
+  hand_hazard:
+    {value: {m: [5.5, 6.5, 7.2], nu: [0.09, 0.009, 0.001], r_km: [15.0, 40.0], p_r: [0.3, 0.7], z_g: 0.3},
+     unit: "magnitude, 1/a, km, -, g", tag: c,
+     name_fa: "چشمه کوچک جدول دستی خطر: سه بزرگا با نرخ سالانه، دو فاصله با احتمال، و شتاب پرسش", ledger: A-833,
+     note: "rates follow b = 1 with 0.1 events per year above M 5"}
+  gmpe_published:
+    {value: {a1: 1.85329, a2: 0.0029, a3: -0.02807, a4: -1.23452, a5: 0.2529, a6: 7.5, a7: -0.5096, c1: 6.75, sigma: 0.7146},
+     unit: "-", tag: b,
+     name_fa: "ضریب‌های منتشرشده مدل حرکت زمین اکار و همکاران برای شتاب بیشینه، فاصله تا تصویر سطحی گسل", ledger: A-834,
+     source: "Akkar, Sandikkaya and Bommer, Bull. Earthquake Eng. 12(1) (2014) 359-387, Eq. (2), Tables 3 and 4a; accepted version read 2026-12-24",
+     note: "Akkar, Sandikkaya and Bommer (2014), Tables 3 and 4a, accepted version opened 2026-12-24; used only for comparison"}
+  port_pirie:
+    {value: {first_year: 1923, x_m: [4.03, 3.83, 3.65, 3.88, 4.01, 4.08, 4.18, 3.80, 4.36, 3.96, 3.98, 4.69, 3.85, 3.96, 3.85, 3.93, 3.75, 3.63, 3.57, 4.25, 3.97, 4.05, 4.24, 4.22, 3.73, 4.37, 4.06, 3.71, 3.96, 4.06, 4.55, 3.79, 3.89, 4.11, 3.85, 3.86, 3.86, 4.21, 4.01, 4.11, 4.24, 3.96, 4.21, 3.74, 3.85, 3.88, 3.66, 4.11, 3.71, 4.18, 3.90, 3.78, 3.91, 3.72, 4.00, 3.66, 3.62, 4.33, 4.55, 3.75, 4.08, 3.90, 3.88, 3.94, 4.33],
+             gev_mu: 3.875, gev_sigma: 0.198, gev_xi: -0.050},
+     unit: "m, a", tag: b,
+     name_fa: "بیشینه سالانه تراز دریا در بندر پیری استرالیا، ۱۹۲۳ تا ۱۹۸۷، و برازش منتشرشده توزیع مقدار فرین تعمیم‌یافته", ledger: A-835,
+     source: "OpenTURNS documentation, Estimate a GEV on the Port Pirie sea-levels data, and data set portpirie.csv; read 2026-12-24",
+     note: "65 annual maxima distributed with the OpenTURNS documentation (data of Coles, 2001); fit printed on its page; opened 2026-12-24"}

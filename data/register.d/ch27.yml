@@ -1,0 +1,148 @@
+# Chapter 27 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Research note: research/ch27-notes.md (sources, access date
+# 2026-12-02, status of every fact).
+# Group nea27 (tag b): published OECD-NEA numbers (demand, capacities, conversion dates).
+# Group policy27 (tag b): published definitions and policy history. Definitions
+# only; no layout, no limit, no setting.
+# Group ch27 (tag c): teaching values of Chapter 27, ledger ids A-520 ... A-539.
+# Shared keys read from other chapters (not repeated): reliability.nea_orc_margin and
+# reliability.nea_mo99_weekly_demand (Ch 5), hrr.fissions_per_joule, hrr.power (Ch 10),
+# spectra06.* (Ch 6), hrr_anl.* (Ch 10).
+
+nea27:
+  title_fa: "اعداد منتشرشده OECD-NEA درباره تقاضا و ظرفیت مولیبدن ۹۹ (فصل ۲۷)"
+  six_day_curie_definition:
+    {value: "99Mo activity remaining six days after it leaves the processing facility (end of processing, EOP)", unit: "", tag: b, name_fa: "تعریف کوری شش‌روزه", source: "NEA/NDC/R(2023)1 p. 12 footnote 3; read on the rendered page, 2026-12-02"}
+  demand_2014_base:
+    {value: 9000, unit: "6-day Ci per week (EOP)", tag: b, name_fa: "تقاضای جهانی هفتگی مبنا (۲۰۱۴)", source: "NEA/NDC/R(2023)1 p. 12 (the 2015 review estimate, kept as the 2014 base)"}
+  demand_estimate_2011:
+    {value: 12000, unit: "6-day Ci per week (EOP)", tag: b, name_fa: "برآورد تقاضای جهانی هفتگی NEA 2011", source: "NEA/NDC/R(2023)1 p. 12 (the estimate that preceded the 2012 value)"}
+  demand_estimate_2012:
+    {value: 10000, unit: "6-day Ci per week (EOP)", tag: b, name_fa: "برآورد تقاضای جهانی هفتگی NEA 2012", source: "NEA/NDC/R(2023)1 p. 12"}
+  demand_end_2022:
+    {value: 10000, unit: "6-day Ci per week (EOP)", tag: b, name_fa: "تقاضای جهانی هفتگی در پایان ۲۰۲۲ (تقریبی)", source: "NEA/NDC/R(2023)1 p. 12: approximately 10 000, about 11 % above the 2014 base"}
+  demand_growth_to_2027_baseline:
+    {value: 0.05, unit: "", tag: b, name_fa: "رشد بیشتر تقاضا تا ۲۰۲۷ در سناریوی پایه (۵ درصد)", source: "NEA/NDC/R(2023)1 p. 12"}
+  growth_mature:
+    {value: 0.005, unit: "1/a", tag: b, name_fa: "رشد سالانه تقاضا در بازارهای بالغ", source: "NEA/NDC/R(2023)1 p. 12; NEA No. 7743 (2025) sec. 2"}
+  growth_emerging:
+    {value: 0.05, unit: "1/a", tag: b, name_fa: "رشد سالانه تقاضا در بازارهای نوظهور", source: "NEA/NDC/R(2023)1 p. 12; NEA No. 7743 (2025) sec. 2"}
+  share_mature_2022:
+    {value: 0.786, unit: "", tag: b, name_fa: "سهم بازارهای بالغ از تقاضای جهانی در پایان ۲۰۲۲", source: "NEA/NDC/R(2023)1 p. 12"}
+  share_emerging_2022:
+    {value: 0.214, unit: "", tag: b, name_fa: "سهم بازارهای نوظهور از تقاضای جهانی در پایان ۲۰۲۲", source: "NEA/NDC/R(2023)1 p. 12"}
+  distribution_loss_per_hour_quoted:
+    {value: 0.01, unit: "1/h", tag: b, name_fa: "افت واپاشی تقریبی در هر ساعت توزیع (نقل شده در گزارش)", source: "NEA/NDC/R(2023)1 p. 13: approximately 1 % per hour"}
+  extra_day_loss_quoted:
+    {value: 0.223, unit: "", tag: b, name_fa: "افت واپاشی یک روز توزیع اضافی (نقل شده)", source: "NEA/NDC/R(2023)1 p. 13"}
+  extra_day_production_increase_quoted:
+    {value: 0.287, unit: "", tag: b, name_fa: "افزایش لازم تولید در EOP برای جبران یک روز اضافی (نقل شده)", source: "NEA/NDC/R(2023)1 p. 13"}
+  half_life_quoted_h:
+    {value: 66, unit: h, tag: b, name_fa: "نیمه‌عمر Mo-99 به کار رفته در گزارش NEA (۶۶ ساعت)", source: "NEA/NDC/R(2023)1 p. 13 (the book's evaluated value is 65.924 h)"}
+  exams_per_year:
+    {value: 4.0e+7, unit: "examinations/a", tag: b, name_fa: "تعداد آزمون‌های تصویربرداری سالانه با Tc-99m (حدود)", source: "NEA/NDC/R(2023)1 p. 11; NEA No. 7743 (2025) ch. 2: over 40 million"}
+  share_of_nm_scans:
+    {value: 0.80, unit: "", tag: b, name_fa: "سهم Tc-99m از آزمون‌های تشخیصی پزشکی هسته‌ای (حدود)", source: "NEA/NDC/R(2023)1 p. 11"}
+  reactor_table_ndc2023:
+    {value: {BR-2: {fuel: HEU, targets: LEU, days: 203, weeks: 29, per_week: 8600, per_year: 249400, end: 2036},
+             HFR: {fuel: LEU, targets: LEU, days: 265, weeks: 38, per_week: 6200, per_year: 235600, end: 2030},
+             LVR-15: {fuel: LEU, targets: LEU, days: 210, weeks: 30, per_week: 3000, per_year: 90000, end: 2028},
+             MARIA: {fuel: LEU, targets: LEU, days: 200, weeks: 36, per_week: 2200, per_year: 79200, end: 2040},
+             MURR: {fuel: HEU, targets: "enriched Mo-98 (not uranium)", days: 339, weeks: 52, per_week: 3000, per_year: 156000, end: 2037},
+             OPAL: {fuel: LEU, targets: LEU, days: 308, weeks: 44, per_week: 3200, per_year: 140800, end: 2057},
+             RA-3/RA-10: {fuel: LEU, targets: LEU, days: 230, weeks: 46, per_week: 500, per_year: 23000, end: 2027},
+             SAFARI-1: {fuel: LEU, targets: LEU, days: 305, weeks: 44, per_week: 3000, per_year: 130700, end: 2030},
+             RIAR: {fuel: HEU, targets: HEU, days: 350, weeks: 50, per_week: 540, per_year: 27000, end: 2025},
+             KARPOV: {fuel: HEU, targets: HEU, days: 336, weeks: 48, per_week: 350, per_year: 16800, end: 2025}},
+     unit: "days/a; weeks/a; 6-day Ci per week; 6-day Ci per year (2027 level); year", tag: b,
+     name_fa: "جدول ۱ پیوست ۱ گزارش NEA/NDC/R(2023)1: رآکتورهای تابش‌دهنده کنونی",
+     source: "NEA/NDC/R(2023)1 Appendix 1 Table 1 (p. 37), read on the rendered page; end = estimated end of operation (RIAR, KARPOV: at least until 2025; RA-3/RA-10: 2027 or earlier). Notes of the table: BR-2 capacity planned to rise from 2022; OPAL limited by processing; RA-10 adds 96 000 per year by 2027, not in this row. SAFARI-1 3000 x 44 = 132000 differs by 1 % from the printed 130700."}
+  reactor_table_nea7743:
+    {value: {BR2: {commissioned: 1961, per_week: 8600}, SAFARI-1: {commissioned: 1965, per_week: 6200},
+             LVR-15: {commissioned: 1957, per_week: 3200}, MARIA: {commissioned: 1974, per_week: 3000},
+             HFR: {commissioned: 1961, per_week: 3000}, OPAL: {commissioned: 2006, per_week: 2200}},
+     unit: "year; 6-day Ci per week", tag: b, name_fa: "جدول ۲ گزارش NEA شماره ۷۷۴۳ (۲۰۲۵): رآکتورهای با ظرفیت بیش از ۲۰۰۰ در هفته",
+     source: "NEA No. 7743 (2025) sec. 2.1 Table 2. The per-reactor weekly values of five reactors differ from NEA/NDC/R(2023)1 Table 1 (same six values, different reactors); sums equal 26200 (open item U-260)"}
+  processor_table_ndc2023:
+    {value: {ANM: 3200, CNEA: 500, Curium: 5000, IRE: 3500, MURR/NorthStar: 3000, NTP: 3000, RIAR: 540, KARPOV: 350},
+     unit: "6-day Ci per week", tag: b, name_fa: "جدول ۲ پیوست ۱ گزارش NEA/NDC/R(2023)1: ظرفیت هفتگی کارخانه‌های فرآوری",
+     source: "NEA/NDC/R(2023)1 Appendix 1 Table 2 (p. 38), read 2026-12-23. MURR/NorthStar: scale-up phase; NorthStar halted Mo-99 in 2023 (NEA No. 7743)"}
+  reactor_table_2018:
+    {value: {HFR: 6200, LVR-15: 3000, MARIA: 2200, SAFARI-1: 3000}, unit: "6-day Ci per week", tag: b,
+     name_fa: "ظرفیت هفتگی چهار رآکتور در گزارش سال ۲۰۱۸ آژانس انرژی هسته‌ای",
+     source: "NEA/SEN/HLGMR(2018)3 (August 2018) Appendix 1 Table 1 (p. 28), read 2026-12-23. Agrees with the 2023 table; narrows U-260"}
+  share_six_reactors:
+    {value: 0.95, unit: "", tag: b, name_fa: "سهم شش رآکتور جدول از عرضه جهانی Mo-99 (حدود)", source: "NEA No. 7743 (2025) sec. 2.1, citing Ferrucci et al. 2022"}
+  conversion_dates:
+    {value: {fuel_LVR15: 2011, fuel_MARIA: 2014, fuel_OPAL: "LEU by design (commissioned 2006)", fuel_BR2: "some HEU until a planned complete phase-out in 2026",
+             targets_Curium: 2017, targets_NECSA: 2018, targets_MARIA: 2018, targets_IRE: "since early 2023"},
+     unit: year, tag: b, name_fa: "تاریخ‌های تبدیل سوخت رآکتور و هدف از HEU به LEU", source: "NEA No. 7743 (2025) sec. 2.1 'Transitioning from HEU to LEU'"}
+  hfr_outage_2024:
+    {value: "October 2024: HFR shut down for a structural issue needing immediate repair; with scheduled maintenance elsewhere it worsened the Mo-99 and Tc-99m shortage", unit: "", tag: b, name_fa: "خاموشی ناخواسته HFR در اکتبر ۲۰۲۴", source: "NEA No. 7743 (2025) sec. 2.1"}
+  sa_fission_min:
+    {value: 1.0e+4, unit: "Ci/g", tag: b, name_fa: "فعالیت ویژه Mo-99 شکافتی (بیش از)", source: "Ross and Diamond, arXiv:1506.08065 (2015), 'typically greater than 10 000 Ci/g'"}
+  sa_ng_range:
+    {value: [1, 10], unit: "Ci/g", tag: b, name_fa: "فعالیت ویژه Mo-99 گیراندازی (بازه معمول)", source: "Ross and Diamond, arXiv:1506.08065 (2015), 'typically in the range of 1 to 10 Ci/g'"}
+
+policy27:
+  title_fa: "تعریف‌ها و تاریخچه سیاست‌گذاری منتشرشده (فصل ۲۷)"
+  heu_threshold_pct:
+    {value: 20, unit: "% 235U by weight", tag: b, name_fa: "مرز HEU و LEU", source: "IAEA Safeguards Glossary 2022 (INVS No. 3 Rev. 1) 4.11 and 4.12"}
+  sq_heu_kg:
+    {value: 25, unit: "kg 235U", tag: b, name_fa: "مقدار معنادار برای HEU (مواد کاربرد مستقیم)", source: "IAEA Safeguards Glossary 2022, 3.19 Table 1"}
+  sq_leu_kg:
+    {value: 75, unit: "kg 235U", tag: b, name_fa: "مقدار معنادار برای اورانیم با کمتر از ۲۰ درصد 235 (مواد کاربرد غیرمستقیم)", source: "IAEA Safeguards Glossary 2022, 3.19 Table 1 (or 10 t natural, 20 t depleted)"}
+  rertr_start:
+    {value: 1978, unit: year, tag: b, name_fa: "آغاز برنامه RERTR", source: "James Martin Center for Nonproliferation Studies, 'Civilian HEU: Past and Current Reduction Efforts' (middlebury.edu, read 2026-12-23): 'In 1978, the United States initiated the ... RERTR'. The programme's own page refuses automated reading"}
+  amipa:
+    {value: {act: "American Medical Isotopes Production Act of 2012, secs. 3171-3178 of Pub. L. 112-239 (NDAA FY2013)", enacted: "2013-01-02", export_ban_after_years: 7, max_extension_years: 6},
+     unit: "", tag: b, name_fa: "قانون تولید ایزوتوپ پزشکی ایالات متحده (۲۰۱۲) و شرط ممنوعیت صادرات HEU", source: "86 FR 73270 (27 Dec 2021, doc. 2021-28017), read 2026-12-23: Act of 2 January 2013; ban effective seven years after, delay up to six years"}
+  heu_export_certification:
+    {value: {first: "2020-01-02 (insufficient supply, up to two years)", final: "2022-01-02 (sufficient supply without HEU; export ban in force)"},
+     unit: "", tag: b, name_fa: "گواهی کفایت عرضه بدون HEU در ایالات متحده", source: "86 FR 73270 and the notice 85 FR 3362 that it cites, read 2026-12-23"}
+  heu_use_2010:
+    {value: {kg_per_year: [40, 50], consumed_max: 0.05, share_heu_targets_min: 0.95, demand_ci_week: 12000}, unit: "kg HEU/a; fraction of 235U; fraction; Ci/week", tag: b,
+     name_fa: "کاربرد HEU در هدف‌های مولیبدن (وضعیت ۲۰۱۰)", source: "IAEA GC(54)/INF/3 Attachment 7 (2010), sections B and D, read 2026-12-23"}
+  br2_leu_request:
+    {value: "2026-04: SCK CEN asked the regulator for approval to run BR2 on LEU; HEU of 93 % until then", unit: "", tag: b,
+     name_fa: "درخواست تبدیل سوخت BR-2 به LEU", source: "International Panel on Fissile Materials blog, 27 April 2026, read 2026-12-23"}
+  br2_leu_news_2026:
+    {value: "approval of the conversion expected in 2027, conversion soon after", unit: "", tag: b,
+     name_fa: "خبر سپتامبر ۲۰۲۶ درباره زمان تبدیل BR-2", source: "Interesting Engineering, 24 September 2026, quoting Argonne National Laboratory; a news site, secondary source; read 2026-12-23"}
+  hfr_restart_2024:
+    {value: "2024-11-04", unit: "", tag: b, name_fa: "راه‌اندازی دوباره HFR پس از خاموشی اکتبر ۲۰۲۴", source: "Nuclear Medicine Europe communication, 7 November 2024, read 2026-12-23"}
+
+ch27:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۲۷ (حسابداری شکافت و ظرفیت؛ مفهومی)"
+  irradiation_days:
+    {value: 5.0, unit: d, tag: c, name_fa: "مدت تابش هدف شکافتی در حساب‌های آموزشی", ledger: A-520, note: "sweep 3, 5, 7 d; not a design or schedule"}
+  eob_to_eop_hours:
+    {value: 12.0, unit: h, tag: c, name_fa: "تأخیر فرضی از پایان تابش تا پایان فرآوری (EOP)؛ فقط یک فاصله زمانی", ledger: A-521, note: "sweep 0 to 48 h; the book does not describe what happens in that interval"}
+  recovery_efficiency:
+    {value: 1.0, unit: "", tag: c, name_fa: "بازده فرضی از Mo-99 تولیدشده تا Mo-99 تحویلی (حد بالا)", ledger: A-522, note: "set to 1: the accounting gives the LOWER BOUND of the fission count; real losses are outside the book (scope)"}
+  heu_enrichment_pct:
+    {value: 93, unit: "% 235U", tag: c, name_fa: "غنای نمونه HEU در مقایسه حسابداری", ledger: A-523, note: "a commonly published research-reactor value, used as a round number; not a statement about any producer"}
+  leu_enrichment_pct:
+    {value: 19.75, unit: "% 235U", tag: c, name_fa: "غنای نمونه LEU در مقایسه حسابداری", ledger: A-524, note: "the usual practical ceiling below the 20 % line; round number"}
+  ng_irradiation_days:
+    {value: 5.0, unit: d, tag: c, name_fa: "مدت تابش نمونه (n,γ) مولیبدن طبیعی", ledger: A-525, note: "sweep 2 to 7 d; activation equation is Chapter 25's"}
+  ng_enrichment_mo98:
+    {value: 0.98, unit: "", tag: c, name_fa: "کسر Mo-98 در مولیبدن غنی‌شده برای مقایسه", ledger: A-526, note: "illustrative round number; enriched-Mo targets exist (NDC Table 1, MURR) but no enrichment level is quoted from a source"}
+  weeks_per_year_demand:
+    {value: 52, unit: "weeks/a", tag: c, name_fa: "هفته‌های سال برای تبدیل تقاضای هفتگی به سالانه", ledger: A-527}
+  outage_case_reactor:
+    {value: "BR-2", unit: "", tag: c, name_fa: "رآکتور بزرگ‌ترین سهم در آزمون (n-1) آموزشی", ledger: A-528, note: "chosen because it has the largest weekly capacity in the 2023 table"}
+  waste_basis_days:
+    {value: 5.0, unit: d, tag: c, name_fa: "مدت تابش برای شمارش فعالیت فراورده‌های شکافت بلندعمر", ledger: A-529}
+  decay_grid_hours:
+    {value: [0, 6, 12, 24, 36, 48], unit: h, tag: c, name_fa: "زمان‌های جدول ضریب‌های EOB تا کوری شش‌روزه", ledger: A-530}
+  unit_out_probability:
+    {value: 0.15, unit: "", tag: c, name_fa: "احتمال فرضی خاموشی یک رآکتور در یک هفته (مستقل)", ledger: A-531, note: "teaching value; no outage statistics are quoted from a source; see sweep"}
+  unit_out_sweep:
+    {value: [0.05, 0.10, 0.15, 0.25, 0.40], unit: "", tag: c, name_fa: "مقدارهای احتمال خاموشی برای تحلیل حساسیت", ledger: A-532}
+  puzzle_activity_ci:
+    {value: 1000.0, unit: Ci, tag: c, name_fa: "فعالیت محموله ساختگی معمای فصل در پایان فرآوری", ledger: A-533, note: "invented shipment; round number, no producer is described"}
+  puzzle_arrival_hours:
+    {value: 48.0, unit: h, tag: c, name_fa: "زمان رسیدن محموله ساختگی به گیرنده، پس از پایان فرآوری", ledger: A-534, note: "invented"}
+  common_event_probability:
+    {value: 0.01, unit: "", tag: c, name_fa: "احتمال فرضی یک رویداد مشترک در هفته که همه رآکتورهای اروپایی جدول را متوقف کند", ledger: A-535, note: "teaching value, swept 0 to 0.05; no outage statistics are quoted"}

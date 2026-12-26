@@ -1,0 +1,28 @@
+F-18 half-life ................... 109.77 min
+T in half-lives  fraction of saturation
+---------------  ----------------------
+0.5                              0.2929
+1.0                              0.5000
+2.0                              0.7500
+3.0                              0.8750
+4.0                              0.9375
+5.0                              0.9688
+
+Cu-64 half-life .................. 12.70 h
+Lu-177 half-life ................. 159.53 h
+I-131 half-life .................. 192.60 h
+
+EOB activity of the FDG batch (A-624) .. 31.4 GBq
+transit EOB to cell .............. 80 min
+fraction left at cell entry ...... 0.6034
+entry activity if decay in transit counted .. 18.95 GBq
+time integral in the cell, EOB value .. 56.28 GBq h
+time integral in the cell, decayed entry .. 33.96 GBq h
+EOB entry over decayed entry ..... 1.6573
+same ratio from exp(+lam t_tr) ... 1.6573
+
+peak activity in the cell is the entry activity itself; the
+integral over the stay differs by the same factor for any cell time
+  integral ratio, stay 1 h ....... 1.6573
+  integral ratio, stay 3 h ....... 1.6573
+  integral ratio, stay 6 h ....... 1.6573

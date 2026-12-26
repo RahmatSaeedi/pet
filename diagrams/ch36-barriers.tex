@@ -1,0 +1,14 @@
+% Chapter 36: four barriers in series; numbers are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \x/\t/\e/\c in {11.4/ماده سوخت/0.2/c5, 8.2/غلاف/0.1/c2, 5.0/آب استخر/0.05/c1, 1.8/ساختمان/0.3/c3}{
+    \node[blk, draw=\c, fill=\c!10, minimum width=20mm, minimum height=15mm] (n\e) at (\x,0) {\t\\{\footnotesize $\eta=\e$}};}
+  \draw[flow, line width=2.2pt, draw=cInkB] (13.9,0) -- (12.5,0);
+  \draw[flow, line width=1.6pt, draw=cInkB] (10.35,0) -- (9.25,0);
+  \draw[flow, line width=1.1pt, draw=cInkB] (7.15,0) -- (6.05,0);
+  \draw[flow, line width=0.7pt, draw=cInkB] (3.95,0) -- (2.85,0);
+  \draw[flow, line width=0.4pt, draw=cInkB] (0.75,0) -- (-0.5,0);
+  \foreach \x/\t in {13.4/$1$, 9.8/$0.2$, 6.6/$0.02$, 3.4/$0.001$, 0.0/$0.0003$} \node[note, text=cInk, anchor=south] at (\x,0.85) {\t};
+\end{tikzpicture}}
+\end{document}

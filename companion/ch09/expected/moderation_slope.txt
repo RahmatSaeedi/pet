@@ -1,0 +1,15 @@
+Terms of d ln k_inf / d r_W, r_W = water-to-meat volume ratio
+w cm      r_W  dlnp/drW  dlnf/drW       sum  dlnk/drW
+------  -----  --------  --------  --------  --------
+0.0600  2.757  +0.02126  -0.01448  +0.00678  +0.00678
+0.1115  4.776  +0.00916  -0.01436  -0.00520  -0.00520
+0.2000  8.247  +0.00405  -0.01397  -0.00991  -0.00991
+
+The rule of the lesson: (-ln p - water share of absorption) / r_W,
+with a constant resonance integral, and the slope of the full calculation
+cell                 r_W   -ln p   water     rule     full
+------------------  ----  ------  ------  -------  -------
+LEU 20%             2.76  0.0972  0.0402  +0.0207  +0.0068
+LEU 20%, benchmark  4.78  0.0694  0.0679  +0.0003  -0.0052
+LEU 20%             8.25  0.0485  0.1126  -0.0078  -0.0099
+HEU 93%, benchmark  4.78  0.0044  0.0907  -0.0181  -0.0183

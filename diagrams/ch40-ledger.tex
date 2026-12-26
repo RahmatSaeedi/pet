@@ -1,0 +1,9 @@
+% Chapter 40: tags travel through the calculation of the wall.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \n/\y/\s/\t in {a/1.8/blkA/ثابت کرما\\سند,b/0/blkA/نسبت بدن\\سند,c/-1.8/blkWarn/$750$ بیمار در سال\\فرض} \node[\s, minimum width=36mm] (\n) at (9.4,\y) {\t};
+  \node[blk, minimum width=30mm, minimum height=20mm] (m) at (4.7,0) {محاسبه}; \node[blkWarn, minimum width=34mm] (r) at (0,0) {دز پشت دیوار\\اعتبار: فرض};
+  \draw[flow] (a.west)--(m.north east); \draw[flow] (b)--(m); \draw[flow, draw=c5] (c.west)--(m.south east); \draw[flow, draw=c5] (m)--(r);
+\end{tikzpicture}}
+\end{document}

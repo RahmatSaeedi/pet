@@ -1,0 +1,12 @@
+sandwich against sampling when the input sd grows five-fold
+(24000 samples each; shift = sample mean / base - 1):
+C scale  resp.  sandw %  sample %  se(sd) %  shift %   se %    skew
+-------  -----  -------  --------  --------  -------  -----  ------
+x1           k    0.873     0.870     0.004   -0.000  0.006  +0.025
+x1         R_t    1.130     1.132     0.005   -0.002  0.007  +0.039
+x5           k    4.364     4.376     0.020   +0.012  0.028  +0.064
+x5         R_t    5.650     5.739     0.026   -0.015  0.037  +0.243
+input sd (%) after the factor five:
+fuel D1 11.2  fuel D2 11.2  fuel Sa1 10.0  fuel Sa2 1.3
+fuel nSf1 9.4  fuel nSf2 2.6  fuel S12 7.9  water D1 11.2
+water D2 11.2  water Sa1 25.0  water Sa2 1.1  water S12 7.9

@@ -1,0 +1,30 @@
+Q-values from AME2020 mass excesses and two-body sharing at rest
+(columns: Q, energy of the first and of the second product, keV)
+reaction               Q keV  E1 keV  E2 keV
+--------------------  ------  ------  ------
+B-10(n,a0) Li-7 g.s.  2789.9  1776.5  1013.5
+B-10(n,a1) Li-7*      2312.3  1472.3   840.0
+He-3(n,p)H-3           763.8   572.5   191.3
+Li-6(n,t)He-4         4783.5  2727.9  2055.5
+Li-7 first excited level (ENSDF) .. 477.612 keV
+B-10 alpha1 branch (2017 std) .... 0.9370
+
+U-235 fission: fragment kinetic energy (ENDF/B-VIII.0 EFR) split
+by momentum for a teaching pair of mass numbers
+EFR (both fragments) ............. 169.13 MeV
+light fragment A = 95 ............ 100.5 MeV
+heavy fragment A = 139 ........... 68.7 MeV
+
+Thermal (2200 m/s) cross sections of the converter reactions, b
+reaction                 sigma b         source
+-----------------------  -------  -------------
+B-10(n,a) absorption      3835.0     Sears 1992
+B-10(n,a) 2017 standard   3844.1   Carlson 2018
+He-3(n,p) absorption      5333.0     Sears 1992
+Li-6(n,t) absorption       940.0     Sears 1992
+Li-6(n,t) 2017 standard    938.0   Carlson 2018
+U-235(n,f)                 586.7  ENDF/B-VIII.0
+
+O2 gas 1 atm: atoms per cm3 ...... 5.0070e+19
+O free-atom sigma_s (Sears bound) .. 3.745 b
+thermal mean free path in O2 ..... 53.3 m

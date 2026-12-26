@@ -1,0 +1,54 @@
+# هیدرولیک مجموعه‌های سوخت صفحه‌ای {#sec-ch20}
+
+<!--
+  Chapter 20 (v5, readability rewrite). Plan and log: outline/plans/ch20-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch20/.
+  Ids of this chapter (ledger only, never in reader text): A-380...A-399,
+  U-190...U-199, D-200...D-209.
+-->
+
+{{< include /chapters/20/_20-a-goals.qmd >}}
+
+## نظریه {#sec-ch20-theory}
+
+{{< include /chapters/20/_20-b-flow.qmd >}}
+
+{{< include /chapters/20/_20-c-friction.qmd >}}
+
+{{< include /chapters/20/_20-d-losses.qmd >}}
+
+{{< include /chapters/20/_20-e-parallel.qmd >}}
+
+{{< include /chapters/20/_20-f-bypass.qmd >}}
+
+{{< include /chapters/20/_20-g-miller.qmd >}}
+
+{{< include /chapters/20/_20-h-fiv.qmd >}}
+
+{{< include /chapters/20/_20-i-tolerance.qmd >}}
+
+{{< include /chapters/20/_20-j-loop.qmd >}}
+
+{{< include /chapters/20/_20-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch20-examples}
+
+{{< include /chapters/20/_20-m-examples.qmd >}}
+
+{{< include /chapters/20/_20-n-examples.qmd >}}
+
+{{< include /chapters/20/_20-u-homayoun.qmd >}}
+
+{{< include /chapters/20/_20-w-pitfalls.qmd >}}
+
+{{< include /chapters/20/_20-w2-summary.qmd >}}
+
+{{< include /chapters/20/_20-x-exercises.qmd >}}
+
+{{< include /chapters/20/_20-v1-data.qmd >}}
+
+{{< include /chapters/20/_20-v-tools.qmd >}}
+
+{{< include /chapters/20/_20-y-references.qmd >}}
+
+{{< include /chapters/20/_20-z-scope.qmd >}}

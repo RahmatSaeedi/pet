@@ -1,0 +1,25 @@
+error probability of one decision with k branches: p = c log2(k)
+  k=2: bits 1.000  p = 0.0200  signed 0.0060
+  k=3: bits 1.585  p = 0.0317  signed 0.0095
+  k=4: bits 2.000  p = 0.0400  signed 0.0120
+  k=5: bits 2.322  p = 0.0464  signed 0.0139
+  k=8: bits 3.000  p = 0.0600  signed 0.0180
+
+route    length  decisions  sum p    success   E[time] s  extra s
+A short      80         6   0.1751    0.8371      82.43    15.76
+B long      120         2   0.0155    0.9845     101.40     1.40
+time difference B - A ............ 18.97 s
+A faster in the error-free case by .. 33.33 s
+break-even detour time for A = B .. 208.87 s
+
+A with every decision signed: success .. 0.9486
+A with every decision signed: E[time] .. 71.39 s
+
+all simple routes S -> E on the toy graph:
+route         dist  decisions  success   E[time] s
+S-a-c-E         75         3    0.9300      68.95
+S-b-d-E         75         3    0.9300      68.95
+S-a-d-E         85         3    0.9189      78.34
+S-b-d-a-c-E    145         5    0.8825     131.94
+shortest route ................... S-a-c-E
+fastest expected route ........... S-a-c-E

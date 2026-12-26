@@ -1,0 +1,19 @@
+Thermal one-group constants of the half cell (1/cm), A-160
+region  width cm  Sigma_a  Sigma_tr  source
+------  --------  -------  --------  ------
+meat      0.0255  1.02941    1.1955  0.0000
+clad      0.0380  0.00944    0.0978  0.0000
+water     0.1115  0.01509    1.9422  0.0669
+extra     0.0402  0.01089    0.5701  0.0171
+meat: optical thickness (tr) ..... 0.0610
+water: diffusion length .......... 3.373 cm
+
+two-region diffusion: F .......... 1.00080
+two-region diffusion: E .......... 1.00060
+
+method                        f  zeta = phi_w/phi_meat
+-----------------------  ------  ---------------------
+flat                     0.9084                 1.0000
+diffusion, 2 regions     0.9079                 1.0072
+diffusion, FD 4 regions  0.9079                 1.0071
+collision probability    0.9036                 1.0658

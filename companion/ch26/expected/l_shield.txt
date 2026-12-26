@@ -1,0 +1,62 @@
+Shielding factors of the three teaching targets (thermal, 38 C)
+target      R cm  Sigma_a       P       G       r   F_inc       S   4-arr
+---------  -----  -------  ------  ------  ------  ------  ------  ------
+Lu Lu-176  0.040  21.3394  0.7690  0.3059  0.1860  0.8672  0.2653  0.9358
+Te Te-130  0.600   0.0732  0.0831  0.9423  1.3426  0.8985  0.8467  0.8974
+Cu Cu-63   0.150   0.3210  0.0906  0.9373  0.5256  0.9535  0.8938  0.9680
+G: Lu = energy-dependent lump (thermal + resonance, trap spectrum);
+Te, Cu = Maxwell 1/v. S = G F_inc multiplies the Ch 25 capture RATE;
+F_inc = S/G with 1/(1 + P r) inside the energy average; P at 2200 m/s
+4-arr = mean mutual factor of a 2 x 2 layout (infinite medium, 2.2 cm)
+Lu: G if 1/v were right .......... 0.4663
+Lu: F_inc by diffusion (Robin) ... 1.2156
+Te: G if 1/v were right .......... 0.9423
+Te: F_inc by diffusion (Robin) ... 0.9108
+Cu: G if 1/v were right .......... 0.9373
+Cu: F_inc by diffusion (Robin) ... 0.9810
+
+Real length (l_finite.py), used for the capacity; '/ long' = S x 4-arr over
+the same product of infinitely long cylinders
+target   L cm       G   F_inc       S   4-arr   S x 4  / long
+------  -----  ------  ------  ------  ------  ------  ------
+Lu      0.400  0.3221  0.9432  0.3038  0.9954  0.3024  1.2181
+Te      4.282  0.9483  0.9320  0.8838  0.9405  0.8312  1.0940
+Cu      0.789  0.9463  0.9821  0.9294  0.9959  0.9256  1.0699
+
+Lu target: Sigma_a sums every absorber of the pellet (Lu-176, Lu-175 and
+3 O per 2 Lu). The retired Lu-176-only basis, for the record:
+Sigma_a, every absorber (used) ... 21.3394 1/cm
+Sigma_a, Lu-176 only ............. 21.1957 1/cm
+share of absorption by Lu-175 and O .. 0.67 %
+S, Lu-176 only (retired) ......... 0.2662
+change of S, used vs retired (base: retired) .. -0.35 %
+
+Sensitivity to the Lu-176 cross section (U-050: 3.8 % between libraries)
+G nominal ........................ 0.3059
+G, Lu-176 Sigma_a x 1.038 ........ 0.2978
+   change (base: G nominal) ...... -2.6 %
+G, Lu-176 Sigma_a x 0.962 ........ 0.3144
+   change (base: G nominal) ...... +2.8 %
+
+Lu target: S by the Monte Carlo of the reversed problem (400000 histories)
+S chain .......................... 0.2653
+S Monte Carlo .................... 0.2653 +- 0.0007
+one target alone: activity at the end of 7 d .. 1788.5 GBq
+  over the value without self-shielding .. 0.3590
+one target alone: at delivery .... 1377.9 GBq
+one target alone: Lu-176 used .... 10.34 %
+
+Lu target seen as Lu-176 only is used up: G at the end of 7 d
+Lu-176 used in 7 d with S x array .. 10.30 %
+S at the end, base: S at the start .. +8.3 %
+delivery with the mean S instead of the start S .. +3.8 %
+
+Finite length by the chord rule (isotropic incident flux, 2200 m/s, G of the
+body; infinite cylinder of radius R against the finite cylinder, same R, L)
+target   R cm   L cm    4V/S     2R   G inf   G fin  change %
+------  -----  -----  ------  -----  ------  ------  --------
+Lu      0.040  0.400  0.0727  0.080  0.4505  0.4700     +4.33
+Te      0.600  4.282  1.0525  1.200  0.9459  0.9522     +0.67
+Cu      0.150  0.789  0.2521  0.300  0.9411  0.9501     +0.96
+change % has base G of the infinite cylinder; the rest of the gain of a short
+target is in F_inc (fewer returns) and in the mutual factor (see above)

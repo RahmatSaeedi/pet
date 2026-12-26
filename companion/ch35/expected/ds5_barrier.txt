@@ -1,0 +1,29 @@
+DS-V task 3: the office wall in lead
+B^-gamma ......................... 695.0
+archer (mm) ...................... 20.90
+  sheets of 1.6 mm ............... 14
+own (mm) ......................... 21.06
+  sheets of 1.6 mm ............... 14
+gate (mm) ........................ 20.38
+  sheets of 1.6 mm ............... 13
+dose over goal behind 11 sheets .. 1.712
+dose over goal behind 13 sheets .. 1.041
+dose over goal behind 14 sheets .. 0.814
+dose over goal behind 15 sheets .. 0.636
+dose over goal behind 16 sheets .. 0.497
+mm per unit ln(dose) ............. 6.50
+14 sheets by hand with that slope .. 0.814
+one more sheet multiplies the dose by .. 0.782
+body factor at 2.5 m; third scanner .. 1.131
+14 sheets with body .............. 0.921
+14 sheets with body and third scanner .. 1.381
+lead that brings it back to the goal (mm) .. 2.10
+  whole sheets ................... 2
+  dose over goal with them ....... 0.843
+one sheet on 24 m2 (kg) .......... 436
+
+the finished cyclotron wall, goal 1 mSv/a at lambda = 14 cm
+concrete (cm) .................... 202.9
+lambda 15 cm: dose (mSv/a) ....... 2.63
+lambda 16.8 cm: dose (mSv/a) ..... 11.2
+1/Sigma_R, 1 % hydrogen (cm) ..... 10.6

@@ -1,0 +1,28 @@
+Film picture of the HRR mean channel at 10 MW (teaching model)
+mean coolant temperature ......... 42.34 C
+h, Dittus-Boelter at the mean .... 18485 W/(m2 K)
+water conductivity k ............. 0.6315 W/(m K)
+mean heat flux, all of P ......... 240.1 kW/m2
+mean heat flux through the clad .. 229.3 kW/m2
+film drop q''/h (clad flux) ...... 12.40 K
+equivalent still film k/h ........ 34.2 micrometre
+  as a fraction of the gap ....... 0.0153
+hot-spot heat flux (x 2.520) ..... 577.7 kW/m2
+hot-spot film drop with the mean h .. 31.25 K
+still water to the mid-plane, k/(g/2) .. 566 W/(m2 K)
+  film drop at the hot spot ...... 1020 K
+
+two velocity bases of the mean channel (same T, Dittus-Boelter):
+  Ch 20 channel velocity: v, Re, h .. 3.064  20935  17011
+  551 channels, no bypass: v, Re, h .. 3.400  23227  18485
+  film drop and k/h at the Ch 20 velocity .. 13.48 K  37.1 um
+
+h at other velocities, Ch 20 base (same temperature): DB ~ v^0.8, and
+the rule of lesson c-limits (min(DB, Gnielinski) below Re 1e4)
+v/v_nom  v m/s     Re   h DB  film K  h rule  film K
+-------  -----  -----  -----  ------  ------  ------
+0.25     0.766   5234   5612   40.85    5125   44.73
+0.50     1.532  10467   9770   23.46    9770   23.46
+0.75     2.298  15701  13514   16.96   13514   16.96
+1.00     3.064  20935  17011   13.48   17011   13.48
+1.25     3.830  26168  20336   11.27   20336   11.27

@@ -1,0 +1,30 @@
+% Chapter 3: decay scheme of Cu-64 to scale (1 MeV = 3 cm). Ground-state
+% levels from AME2020 atomic mass excesses relative to Ni-64 (Ni-64 0,
+% Zn-64 1.0956, Cu-64 1.6746 MeV; companion/ch03/expected/decay_q.txt and
+% stability_isobars.txt); branchings from ENSDF (we3_cu64.txt). The beta+
+% arrow starts 2 m_e c^2 = 1.022 MeV below the parent level. Schematic
+% placement left/right; vertical scale exact.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \def\s{3.0}
+  % levels
+  \draw[line width=1.4pt, c4] (2.5,1.6746*\s) -- (5.5,1.6746*\s) node[right, text=cInk] {$^{64}\mathrm{Cu}\ (Z=29)$};
+  \draw[line width=1.4pt, c1] (-1.0,0) -- (2.0,0) node[left=32mm, text=cInk] {$^{64}\mathrm{Ni}\ (Z=28)$};
+  \draw[line width=1.4pt, c3] (6.0,1.0956*\s) -- (9.0,1.0956*\s) node[right, text=cInk] {$^{64}\mathrm{Zn}\ (Z=30)$};
+  % EC arrow
+  \draw[-{Stealth[length=2.4mm]}, line width=0.9pt, cInk] (3.0,1.6746*\s) -- (1.2,0);
+  \node[note, anchor=east, align=center] at (1.8,2.3) {$\mathrm{EC}$\\ $44.0\%$\\ $Q=1674.6\ \mathrm{keV}$};
+  % beta+ arrow with the 2 m_e c^2 step
+  \draw[densely dashed, cInkB, line width=0.6pt] (3.6,1.6746*\s) -- (3.6,0.6526*\s);
+  \draw[-{Stealth[length=2.4mm]}, line width=0.9pt, c2] (3.6,0.6526*\s) -- (1.8,0);
+  \node[note, anchor=west, align=left] at (3.7,3.5) {$2m_\mathrm{e}c^2$\\ $1022\ \mathrm{keV}$};
+  \node[note, anchor=west, align=center] at (2.9,0.9) {$\beta^+$ $17.49\%$\\ $Q=652.6\ \mathrm{keV}$};
+  % beta- arrow
+  \draw[-{Stealth[length=2.4mm]}, line width=0.9pt, c3] (5.0,1.6746*\s) -- (6.8,1.0956*\s);
+  \node[note, anchor=west, align=center] at (7.2,4.3) {$\beta^-$ $38.5\%$\\ $Q=579.6\ \mathrm{keV}$};
+  % energy scale bar
+  \draw[dimline] (10.4,0) -- (10.4,1.0*\s);
+  \node[note, anchor=west] at (10.5,0.5*\s) {$1\ \mathrm{MeV}$};
+\end{tikzpicture}}
+\end{document}

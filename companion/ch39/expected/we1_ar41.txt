@@ -1,0 +1,12 @@
+Q release rate ................... 3.8561e+04 Bq/s
+u at stack height ................ 5.896 m/s
+H effective (30 + rise) .......... 34.10 m
+sigma_y, sigma_z at 500 m ........ 39.04, 22.68 m
+exp(-H^2/2 sz^2) ................. 0.32287
+chi/Q ground centreline .......... 1.9691e-05 s/m3
+decay in flight .................. 0.99110
+C ground centreline .............. 7.5256e-01 Bq/m3
+kerma rate, semi-infinite ........ 0.2312 nGy/h
+whole plume / half space ......... 0.3074
+kerma rate, whole plume .......... 0.0711 nGy/h
+a year of it (8000 h, wind always this way) .. 0.569 uGy

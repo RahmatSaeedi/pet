@@ -1,0 +1,21 @@
+Variance reduction: neutrons through 30 cm of water (EIR two-group)
+fast diffusion length L1 (importance scale) .. 4.700 cm
+importance ratio per cell exp(h/L1) .. 1.2371
+histories ........................ 500 x 1000 batches
+method                transmitted  std. err.       R  events/hist    FOM
+--------------------  -----------  ---------  ------  -----------  -----
+analog                  6.766e-03    1.2e-04  0.0175         80.6   80.7
+implicit capture        6.631e-03    1.0e-04  0.0154        133.5   63.6
+splitting               6.640e-03    2.5e-05  0.0037       1018.8  141.6
+implicit + splitting    6.800e-03    1.6e-04  0.0229        140.3   27.3
+FOM = 1/(R^2 T) with T = events in millions
+relative error of R, 1/sqrt(2 x batches) .. 0.022
+relative error of FOM, twice that .. 0.045
+analog R from sqrt((1-p)/(p N)) .. 0.0173
+splitting: R divided by .......... 4.71
+  worth this many times the histories .. 22.2
+  each history longer by ......... 12.6
+  net gain in FOM ................ 1.75
+implicit: R relative to analog ... 0.876
+  events relative to analog ...... 1.66
+  FOM relative to analog ......... 0.79

@@ -1,0 +1,16 @@
+Chapter 13 hand-over numbers (teaching results, not design)
+quantity                                value     unit  model or reference
+----------------------------------  ---------  -------  ------------------
+Doppler coefficient                     -2.58    pcm/C         ANL 38-50 C
+water coefficient (T + density)        -20.36    pcm/C         ANL 38-50 C
+power coefficient, two nodes           -13.38   pcm/MW      teaching model
+power coefficient, one node             -9.95   pcm/MW      teaching model
+power defect at 10 MW                 -0.1839        $           two nodes
+fuel-node time constant               0.08364        s           two nodes
+one-node time constant                 0.1142        s            one node
+slowest pole at 10 MW               -0.008566      1/s  two nodes, six gr.
+gamma, Doppler only                     4.288  1e-10/J      adiabatic fuel
+gamma, fuel and water mixed             8.713  1e-10/J      adiabatic lump
+slow ramp peak power                    12.28       MW            ANL 12.4
+1.50 $ ramp peak, defined shutdown      148.5       MW           ANL 147.7
+1.50 $ ramp peak, no shutdown             306       MW             ANL 283

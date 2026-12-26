@@ -1,0 +1,50 @@
+# تولید گرما و رسانش در سوخت صفحه‌ای {#sec-ch19}
+
+<!--
+  Chapter 19 (v5, readability rewrite). Plan and log: outline/plans/ch19-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch19/.
+  Ids of this chapter (ledger only, never in reader text): A-360...A-379,
+  U-182...U-189 (U-179...U-181 taken by DS-II), D-190...D-199.
+-->
+
+{{< include /chapters/19/_19-a-goals.qmd >}}
+
+## نظریه {#sec-ch19-theory}
+
+{{< include /chapters/19/_19-c-conduction.qmd >}}
+
+{{< include /chapters/19/_19-b-source.qmd >}}
+
+{{< include /chapters/19/_19-d-plate.qmd >}}
+
+{{< include /chapters/19/_19-f-axial.qmd >}}
+
+{{< include /chapters/19/_19-g-burnup.qmd >}}
+
+{{< include /chapters/19/_19-i-limits.qmd >}}
+
+{{< include /chapters/19/_19-e-beyond.qmd >}}
+
+{{< include /chapters/19/_19-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch19-examples}
+
+{{< include /chapters/19/_19-m-examples.qmd >}}
+
+{{< include /chapters/19/_19-n-examples.qmd >}}
+
+{{< include /chapters/19/_19-u-homayoun.qmd >}}
+
+{{< include /chapters/19/_19-w-pitfalls.qmd >}}
+
+{{< include /chapters/19/_19-w2-summary.qmd >}}
+
+{{< include /chapters/19/_19-x-exercises.qmd >}}
+
+{{< include /chapters/19/_19-v1-data.qmd >}}
+
+{{< include /chapters/19/_19-v-tools.qmd >}}
+
+{{< include /chapters/19/_19-y-references.qmd >}}
+
+{{< include /chapters/19/_19-z-scope.qmd >}}

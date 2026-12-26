@@ -1,0 +1,44 @@
+% Chapter 13: the two-node thermal picture of one fuel plate and its water
+% channel. Heat is born in the meat, crosses the clad and the film into the
+% water, and the flow carries it out. Fuel node = meat + clad (C_f), coolant
+% node = water in the channels (C_c); resistances: meat and clad conduction
+% and the film, lumped into 1/hA; the flow term W c_p.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  % plate cross-section (thickness exaggerated), water on both sides
+  \fill[c4!18] (0,0) rectangle (1.6,5);
+  \fill[c4!18] (4.4,0) rectangle (6.0,5);
+  \fill[cRule!45] (1.6,0) rectangle (2.2,5);
+  \fill[cRule!45] (3.8,0) rectangle (4.4,5);
+  \fill[c5!30] (2.2,0) rectangle (3.8,5);
+  \draw[cInk] (1.6,0) rectangle (4.4,5);
+  \draw[cInk] (2.2,0) -- (2.2,5) (3.8,0) -- (3.8,5);
+  \node[note] at (3.0,5.35) {مغز سوخت};
+  \node[note] at (1.9,-0.35) {غلاف};
+  \node[note] at (4.1,-0.35) {غلاف};
+  \node[note] at (0.8,5.35) {آب};
+  \node[note] at (5.2,5.35) {آب};
+  % flow arrows (downward flow)
+  \draw[flow] (0.8,4.6) -- (0.8,0.4);
+  \draw[flow] (5.2,4.6) -- (5.2,0.4);
+  % temperature profile (parabola in the meat, linear in the clad, film drop)
+  \draw[c1, line width=1.1pt] plot[smooth] coordinates {(0.3,2.1) (1.2,2.15) (1.6,2.5)};
+  \draw[c1, line width=1.1pt] (1.6,2.5) -- (1.62,3.3);
+  \draw[c1, line width=1.1pt] (1.62,3.3) -- (2.2,3.36);
+  \draw[c1, line width=1.1pt] plot[smooth, domain=2.2:3.8] (\x,{3.36+0.7*(1-((\x-3.0)/0.8)^2)});
+  \draw[c1, line width=1.1pt] (3.8,3.36) -- (4.38,3.3);
+  \draw[c1, line width=1.1pt] (4.38,3.3) -- (4.4,2.5);
+  \draw[c1, line width=1.1pt] plot[smooth] coordinates {(4.4,2.5) (4.8,2.15) (5.7,2.1)};
+  \node[note, anchor=south] at (3.0,4.1) {$T$};
+  % node diagram on the left (signal right to left)
+  \node[blkD, minimum width=34mm, text width=32mm, align=center] (fuel) at (-4.0,3.6)
+     {گره سوخت\\ ظرفیت گرمایی $C_f$\\ دما $T_f$};
+  \node[blkC, minimum width=34mm, text width=32mm, align=center] (cool) at (-4.0,1.0)
+     {گره آب\\ ظرفیت گرمایی $C_c$\\ دما $T_c$};
+  \draw[flow] (-0.6,4.6) -- node[above, note] {$(1-f_d)P$} (fuel.east |- 0,4.6);
+  \draw[flow] (-0.6,1.8) -- node[above, note] {$f_dP$} (cool.east |- 0,1.8);
+  \draw[flow] (fuel.south) -- node[right, note] {$hA\,(T_f-T_c)$} (cool.north);
+  \draw[flow] (cool.west) -- ++(-1.0,0) node[left, note, text width=20mm, align=center] {$2Wc_p\,(T_c-T_\mathrm{in})$\\ با جریان بیرون};
+\end{tikzpicture}}
+\end{document}

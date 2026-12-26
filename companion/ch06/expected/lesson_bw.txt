@@ -1,0 +1,23 @@
+Au-197, first level (single-level Breit-Wigner, 0 K)
+E_r .............................. 4.8997 eV
+Gamma_n, Gamma_gamma ............. 14.96, 121.40 meV
+g_J .............................. 0.6250
+sigma_pk = (4 pi/k^2) g_J Gn/G ... 36814 b
+capture peak sigma_pk Gg/G ....... 32775 b
+
+E eV     capture b  ratio to peak
+-------  ---------  -------------
+3.53610     96.219         0.0029
+4.83152      16516         0.5039
+4.89970      32775         1.0000
+4.96788      16263         0.4962
+6.26330     72.286         0.0022
+rows: E_r - 10G, E_r - G/2, E_r, E_r + G/2, E_r + 10G
+
+low-energy limit: this level alone vs all stored levels
+E eV    one level b  all levels b  one level x sqrt(E/E0)
+------  -----------  ------------  ----------------------
+0.0253        89.22          98.6                   89.22
+0.1000        46.29         50.99                   92.02
+1.0000        22.17         23.62                   139.4
+evaluated sigma_gamma at 0.0253 eV .. 98.65 b

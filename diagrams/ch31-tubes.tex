@@ -1,0 +1,17 @@
+% Chapter 31: total value with none, one or two tubes, split by user. Data: expected/l_g_alloc.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar stacked, width=95mm, height=68mm, bar width=14mm, ymin=0, ymax=27000, xtick={0,1,2},
+      xticklabels={بی لوله, یک لوله, دو لوله}, enlarge x limits=0.3, ylabel={ارزش (واحد نسبی)},
+      ytick={0,10000,20000}]
+    \addplot[draw=c2, fill=c2!45] coordinates {(0,19357)(1,16987)(2,13967)};
+    \addplot[draw=c1, fill=c1!45] coordinates {(0,2065)(1,2065)(2,2065)};
+    \addplot[draw=c4, fill=c4!35] coordinates {(0,0)(1,2800)(2,5600)};
+    \legend{سیلیکون, تحلیل, باریکه}
+    \node[note, anchor=south] at (axis cs:0,21500) {$21\,422$};
+    \node[note, anchor=south] at (axis cs:1,21950) {$21\,852$};
+    \node[note, anchor=south] at (axis cs:2,21730) {$21\,632$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

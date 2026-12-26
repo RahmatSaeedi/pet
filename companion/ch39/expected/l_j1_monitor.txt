@@ -1,0 +1,19 @@
+Weekly air sample, gamma counting of I-131
+sampled volume ................... 168.0 m3
+background counts B .............. 250
+sigma_net = sqrt(2 B) ............ 22.36 counts
+decision threshold L_C ........... 36.78 counts
+detection limit L_D .............. 73.57 counts
+counts per (Bq/m3) ............... 14515.2
+decision concentration ........... 2.5341e-03 Bq/m3
+detection concentration .......... 5.0682e-03 Bq/m3
+
+RC1 vented at 300 m: I-131 time-integrated 4.054e+04 Bq s/m3
+mean over the sampling week ...... 6.7022e-02 Bq/m3
+signal / detection concentration .. 13.224
+isolated path, same week ......... 1.6924e+01 Bq/m3
+signal / detection concentration .. 3339.179
+
+one or more false alarms in 52 samples .. 0.931
+Chapter 35 one-badge detection limit .. 0.0931 mSv
+Ar-41 annual kerma at 500 m, busiest sector (lesson h2): see that output

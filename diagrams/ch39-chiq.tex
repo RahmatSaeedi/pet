@@ -1,0 +1,14 @@
+% Chapter 39: ground chi/Q against distance, stack and ground release, class D. Data: ch39-chiq.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=100, xmax=10000, ymin=1e-7, ymax=3e-3, xlabel={فاصله از دودکش (متر)}, ylabel={$\chi/Q$ روی زمین ($\mathrm{s/m^3}$)}, clip=true]
+    \addplot[s1] table[x=x, y=stack, col sep=comma] {data/ch39-chiq.csv};
+    \addplot[s2] table[x=x, y=low, col sep=comma] {data/ch39-chiq.csv};
+    \fill[c1] (axis cs:501,1.98e-5) circle (2pt);
+    \node[note, text=cInk, anchor=north] at (axis cs:560,1.0e-5) {بیشینه، $500\ \mathrm{m}$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:330,1.6e-4) {چشمه روی زمین};
+    \node[note, text=cInk, anchor=west] at (axis cs:195,7e-7) {ارتفاع مؤثر $34\ \mathrm{m}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

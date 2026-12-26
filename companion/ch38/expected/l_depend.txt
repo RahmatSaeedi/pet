@@ -1,0 +1,19 @@
+base: q2 with power lost / power there .. 8.105e-07 / 4.692e-07
+base: f(LH) ...................... 4.060e-07 /a
+share of f(LH) from loss of flow .. 0.58
+
+A: the second circuit stops too when grid and diesel are both gone
+new cut .......................... 0.607 x 0.0337 x 0.00119 = 2.44e-05
+q2, power lost ................... 2.501e-05
+  over the base .................. 30.9
+f(LH) ............................ 5.246e-06 /a
+  over the base .................. 12.9
+
+B: after loss of flow the main pumps are the ones that stopped
+q2, loss of flow ................. 1.728e-05
+  over the base .................. 36.8
+f(LH) ............................ 8.809e-06 /a
+  over the base .................. 21.7
+
+A and B together: f(LH) .......... 1.365e-05 /a
+f(UT), unchanged ................. 9.367e-05 /a

@@ -1,0 +1,16 @@
+histories per medium ............. 20000
+
+medium    L cm  <r2> MC  std err    6 L2  coll MC  St/Sa
+------  ------  -------  -------  ------  -------  -----
+H2O      2.850     49.4      0.5    48.7    106.6  105.8
+Be      21.926   2857.0     30.4  2884.6    642.2  641.0
+
+Fraction absorbed beyond r = u L: Monte Carlo vs diffusion kernel
+medium  u      MC  (1+u) e^-u
+------  -  ------  ----------
+H2O     1  0.7352      0.7358
+H2O     2  0.4036      0.4060
+H2O     3  0.2016      0.1991
+Be      1  0.7312      0.7358
+Be      2  0.4031      0.4060
+Be      3  0.1951      0.1991

@@ -1,0 +1,25 @@
+% Flux window of five methods (teaching detectors), log axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=-1.6, xmax=11, ymin=-0.7, ymax=5.1, ytick=\empty,
+      ymajorgrids=false, xmajorgrids=true,
+      xtick={0,2,4,6,8,10}, xticklabels={$1$,$10^{2}$,$10^{4}$,$10^{6}$,$10^{8}$,$10^{10}$},
+      xlabel={شار در جای آشکارساز ($\mathrm{cm^{-2}\,s^{-1}}$)}]
+    \draw[c1, line width=5pt] (axis cs:-1.010,4) -- (axis cs:3.734,4);
+    \draw[c1, line width=5pt] (axis cs:2.894,3) -- (axis cs:8.939,3);
+    \draw[c2, line width=5pt] (axis cs:8.894,2) -- (axis cs:10,2);
+    \draw[c3, line width=5pt] (axis cs:3.966,1) -- (axis cs:10,1);
+    \draw[c3, line width=5pt] (axis cs:5.653,0) -- (axis cs:10,0);
+    \node[font=\footnotesize, anchor=south] at (axis cs:3.15,4.12) {شمارنده $\mathrm{BF_3}$، شمارش تپ};
+    \node[font=\footnotesize, anchor=south] at (axis cs:5.9,3.12) {محفظه شکافت، شمارش تپ};
+    \node[font=\footnotesize, anchor=south east] at (axis cs:10.9,2.12) {محفظه شکافت، حالت کمپبل};
+    \node[font=\footnotesize, anchor=south] at (axis cs:7.0,1.12) {محفظه یونش جبران‌شده};
+    \node[font=\footnotesize, anchor=south] at (axis cs:7.8,0.12) {محفظه یونش بدون جبران};
+    \draw[sLimit] (axis cs:0.699,-0.7) -- (axis cs:0.699,4.9);
+    \draw[sLimit] (axis cs:10,-0.7) -- (axis cs:10,4.9);
+    \node[note, anchor=south] at (axis cs:0.699,4.9) {رآکتور خاموش};
+    \node[note, anchor=south] at (axis cs:10,4.9) {توان کامل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

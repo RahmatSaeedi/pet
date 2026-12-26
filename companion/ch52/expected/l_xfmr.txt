@@ -1,0 +1,19 @@
+rated current, 400 V side ........ 2309.4 A
+rated current, 20 kV side ........ 46.19 A
+ratio of currents ................ 50.000
+u_r = Pk / S ..................... 0.01063
+u_x = sqrt(u_k^2 - u_r^2) ........ 0.05905
+fault current at LV, stiff source .. 38.49 kA
+
+voltage drop at load, pf 0.85 lagging
+loading  approx %  exact %
+-------  --------  -------
+0.50       2.0069   1.9816
+0.80       3.2111   3.1454
+1.00       4.0139   3.9103
+
+efficiency at loading 0.25 ....... 99.102 %
+efficiency at loading 0.5 ........ 99.112 %
+efficiency at loading 0.75 ....... 98.923 %
+efficiency at loading 1.0 ........ 98.684 %
+loading of best efficiency ....... 0.3597

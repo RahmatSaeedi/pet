@@ -1,0 +1,19 @@
+Services through the wall: leak budget and the air they bring (A-1130)
+penetrations ..................... 6
+leak per penetration at the test pressure .. 0.010 %/h
+all penetrations ................. 0.060 %/h
+cell total (Chapter 57 test) ..... 0.400 %/h
+penetrations as a share of the cell leak .. 15.0 %
+rest of the cell (doors, ports, seams) .. 0.340 %/h
+
+free air per stroke (Chapter 56 inputs) .. 1.977 L
+in-cell actuators x strokes ...... 160 per h
+compressed air used by the cell .. 5.272 L/min
+plant use, Chapter 56 key air.use_free_L_min .. 128.34 L/min
+the cell as an ADDITION to that use (base: Chapter 56 use) .. 4.11 %
+the cell as a SHARE of the grown total (base: use + cell) .. 3.95 %
+twice the actuators, as an addition .. 8.22 %
+twice the actuators, as a share of the grown total .. 7.59 %
+cell exhaust ..................... 720 L/min
+actuator exhaust as a share of the cell exhaust .. 0.73 %
+largest clear angle, 30 mm bore, 100 mm wall .. 31.0 deg

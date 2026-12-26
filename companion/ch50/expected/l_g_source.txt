@@ -1,0 +1,53 @@
+Lesson g4: what source does a given water concentration imply? (A-991)
+(Chapter 55's 1000 Bq/m3 of Co-60 is a classroom INPUT, tag c, not a result)
+
+step 1: the Co-60 the pool must make each second
+Co-60 concentration (Chapter 55, classroom) .. 1000.0 Bq/m3
+pool activity A = C V ............ 2.000e+05 Bq
+removal k = eta Q / V ............ 6.2500e-06 1/s
+production Ndot = A (lam + k)/lam .. 3.0018e+08 atoms/s
+
+step 2: the dissolved Co-59 that production needs (core fraction f)
+core fraction f = Q t_c / V ...... 2.7197e-04
+capture rate per dissolved atom r .. 5.0617e-13 1/s
+Co-59 atoms in the water N = Ndot / r .. 5.9304e+20
+= Co mass in the pool ............ 0.0580 g
+Co-59 that must ENTER per second (N k) .. 3.7065e+15 atoms/s
+= element mass per day ........... 0.0313 g/d
+
+step 3: which metal carries that cobalt?
+aluminium the clad releases at 0.1 uA/cm2 (lesson d3) .. 0.3355 g/d
+cobalt fraction the released aluminium would need .. 0.0934
+steel at 0.1 wt % Co that must corrode .. 31.34 g/d
+ratio steel needed / aluminium released (mass) .. 93.4
+steel density (Chapter 24, tag b) .. 8.03 g/cm3
+steel volume removed per year .... 1425.5 cm3/a
+aluminium volume removed per year .. 45.4 cm3/a
+ratio of volumes (not of masses) .. 31.4
+
+area x penetration that steel would need: A = V / p
+p um/a   area m2
+  0.01       142547
+  0.10        14255
+  1.00         1425
+clad: area x penetration ......... 45.40 m2 um/a
+steel would need area x penetration .. 1425.5 m2 um/a
+
+step 4: the same chain run FORWARD (a consistency check, not a validation)
+steel     0.10 g/d -> pool Co-60 concentration     3.191 Bq/m3
+steel     1.00 g/d -> pool Co-60 concentration    31.909 Bq/m3
+steel    31.34 g/d -> pool Co-60 concentration  1000.000 Bq/m3
+
+step 4b: what the answer depends on (steel at 0.1 wt % Co)
+  pool register    200 m3 ->   31.339 g/d
+  pool geometry    240 m3 ->   31.343 g/d
+sum of the alloying elements, teaching Al-6061 (A-470) .. 2.070 wt %
+
+step 5: the same cobalt activated INSIDE the steel, in the core flux
+capture rate per atom in solid steel in the core (sigma phi) .. 1.8612e-09 1/s
+ratio solid / dissolved = 1 / f .. 3676.9
+Co-59 standing in the flux for eps = 1 .. 0.016 mg
+release fraction eps   steel mass standing in the core (0.1 wt % Co)
+    1.00                     15.78 mg
+    0.10                    157.84 mg
+    0.01                   1578.37 mg

@@ -1,0 +1,21 @@
+link.cost_as_built                   2.915751e+02 weight m
+link.cost_best                       1.736481e+02 weight m
+anthro.stature_p5_mixed              1.476222e+00 m
+anthro.stature_p95_mixed             1.793276e+00 m
+anthro.joint_accommodation_rho08     8.495139e-01 1
+sight.required_eye_height            1.157143e+00 m
+alarm.wait_mm1_60_per_h              1.350000e+02 s
+alarm.p_late_at_6_per_h              5.504915e-03 1
+access.ramp_force_1_12               1.010198e+02 N
+decon.df8_stainless                  6.020033e+02 1
+decon.df8_bare_concrete              1.632817e+00 1
+decay.F18_df_12h                     9.429891e+01 1
+select.first_place_score             3.950000e+00 1
+route.plug_mass_t                    6.718759e+00 t
+route.min_corridor_m                 1.838478e+00 m
+lift.leg_tension_60deg_kN            3.805375e+01 kN
+route.dose_per_pass_2m_uGy           4.890956e-01 uGy
+envelope.U_value                     3.799479e-01 W/(m2 K)
+envelope.condensation_margin         6.666383e+00 K
+life.carbonation_median_a            1.777778e+02 a
+life.p_init_50a                      5.213325e-02 1

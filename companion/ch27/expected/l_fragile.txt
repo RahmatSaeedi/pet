@@ -1,0 +1,45 @@
+Lesson 10: fragility arithmetic
+stock kept after 1 d ............. 0.7770
+stock kept after 3 d ............. 0.4691
+stock kept after 7 d ............. 0.1709
+stock lost after 7 d ............. 0.8291
+
+reactor   age in 2026
+--------  -----------
+BR2                65
+SAFARI-1           61
+LVR-15             69
+MARIA              52
+HFR                65
+OPAL               20
+mean age of the six .............. 55.33 a
+
+unit out in a week, q (teaching) .. 0.15
+both BR-2 and HFR out, q^2 ....... 0.0225
+capacity of all ten units ........ 30590 6-day Ci/wk
+left after the 1 largest are out .. 21990 6-day Ci/wk
+left after the 2 largest are out .. 15790 6-day Ci/wk
+left after the 3 largest are out .. 12590 6-day Ci/wk
+left after the 4 largest are out .. 9590 6-day Ci/wk
+demand ........................... 10000 6-day Ci/wk
+demand + 35 % .................... 13500 6-day Ci/wk
+P(available < demand) ............ 0.00269
+P(available < demand + 35 %) ..... 0.01397
+
+the same without MURR
+capacity of the nine units ....... 27590 6-day Ci/wk
+left after the 1 largest are out .. 18990 6-day Ci/wk
+left after the 2 largest are out .. 12790 6-day Ci/wk
+left after the 3 largest are out .. 9590 6-day Ci/wk
+left after the 4 largest are out .. 6590 6-day Ci/wk
+P(available < demand) ............ 0.00937
+   one week in ................... 2.05 a
+P(available < demand + 35 %) ..... 0.03417
+
+q     P, ten units  P, nine units
+----  ------------  -------------
+0.05       0.00004        0.00036
+0.10       0.00055        0.00284
+0.15       0.00269        0.00937
+0.25       0.01911        0.04185
+0.40       0.10714        0.16154

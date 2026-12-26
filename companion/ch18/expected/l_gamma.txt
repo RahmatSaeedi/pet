@@ -1,0 +1,35 @@
+Aluminium calorimeter (teaching record A-354)
+true gamma heating q ............. 1.500 W/g
+specific heat c_p (Al, PARET) .... 0.892 J/(g K)
+loss coefficient h_L ............. 0.0100 W/(g K)
+adiabatic rate q/c_p ............. 1.6816 K/s
+time constant tau = c_p/h_L ...... 89.2 s
+steady rise T_inf = q/h_L ........ 150.0 K
+
+t s  T true K  T meas K
+---  --------  --------
+0       0.000    -0.023
+10     15.908    15.881
+20     30.129    30.081
+30     42.841    42.782
+60     73.447    73.464
+90     95.311    95.272
+180   130.061   130.083
+300   144.807   144.818
+450   149.034   148.917
+600   149.820   149.817
+
+Heating from the record (first 4 points, then the whole record)
+initial slope .................... 1.4261 K/s
+initial slope, noise-free record .. 1.4274 K/s
+q = c_p x slope .................. 1.2721 W/g
+fit: T_inf ....................... 150.03 K
+fit: tau ......................... 89.25 s
+fit: q = c_p T_inf / tau ......... 1.4994 W/g
+fit: rms residual ................ 0.0526 K
+naive q = c_p T(600)/600 ......... 0.2227 W/g
+
+Gamma thermometer, aluminium rod
+radial: q rho R^2/(4k) ........... 0.0900 K
+axial: q rho l^2/(8k) ............ 4.498 K
+sensitivity, axial ............... 2.999 K per W/g

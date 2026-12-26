@@ -1,0 +1,34 @@
+1. k_inf of the fuel rows: published vs recomputed
+row   published  recomputed  rel. diff
+----  ---------  ----------  ---------
+bu0    1.635652    1.636437   +4.8e-04
+bu5    1.545050    1.545664   +4.0e-04
+bu10   1.525530    1.526180   +4.3e-04
+bu29   1.440267    1.441105   +5.8e-04
+bu48   1.338159    1.338815   +4.9e-04
+
+2. Two-group rows: published vs own five-group collapse
+   (sources: all in group 1 | 60 % group 1, 40 % group 2)
+material   const.   published  collapse 1  collapse 2  pub/mean
+---------  ------  ----------  ----------  ----------  --------
+water         S12  5.1658e-02  4.4311e-02  5.2817e-02      1.06
+water         Sa2  1.7799e-02  1.8409e-02  1.8409e-02      0.97
+graphite      S12  2.2160e-02  2.2784e-03  2.3796e-03      9.51
+graphite      Sa2  1.9624e-04  2.1154e-04  2.1154e-04      0.93
+beryllium     S12  6.1550e-03  6.8784e-03  7.1528e-03      0.88
+beryllium     Sa2  5.5285e-04  5.9881e-04  5.9881e-04      0.92
+
+3. EIR (two-group) against ANL (App. F-1)
+quantity                    EIR       ANL  EIR/ANL
+-------------------  ----------  --------  -------
+k_inf fresh LEU          1.6364    1.6547    0.989
+water D2 (cm)           0.16525     0.147    1.124
+water Sa2 (1/cm)       0.017799   0.01901    0.936
+graphite D2 (cm)        0.88595     0.842    1.052
+graphite Sa2 (1/cm)  0.00019624  0.000251    0.782
+
+4. Graphite reflector 24.3 cm, slab of WE 10-1
+published S12: savings ........... 12.71 cm
+published S12: L1 = sqrt(D1/S_R1) .. 7.95 cm
+corrected S12: savings ........... 10.52 cm
+corrected S12: L1 = sqrt(D1/S_R1) .. 25.12 cm

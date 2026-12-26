@@ -1,0 +1,28 @@
+WE 27-9: six numbers and their hidden words
+number                       value  unit
+---------------------------  -----  ----
+Ci at EOP per six-day Ci     4.545     1
+Ci at EOB per six-day Ci     5.156     1
+fission power, world demand  1.405    MW
+nameplate capacity / demand  3.059     1
+same without the largest     2.199     1
+(n,g) specific activity      1.977  Ci/g
+
+Ci at EOP per six-day Ci:
+  when, where, per what: EOP; per Ci left six days later
+  does not show: when the product arrives
+Ci at EOB per six-day Ci:
+  when, where, per what: EOB, 12 h before EOP; per six-day Ci
+  does not show: the factor for another delay
+fission power, world demand:
+  when, where, per what: targets, 5 d, 12 h, no loss; per 10 000 six-day Ci/wk
+  does not show: the real power (a lower bound for this T and d)
+nameplate capacity / demand:
+  when, where, per what: a week with all ten units; per end-2022 demand
+  does not show: the capacity of a given week
+same without the largest:
+  when, where, per what: same base
+  does not show: any outage probability
+(n,g) specific activity:
+  when, where, per what: EOB, 5 d in the trap; per g natural Mo
+  does not show: the work of a generator

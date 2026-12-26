@@ -1,0 +1,19 @@
+% Chapter 13: the three stages of the response to 0.10 $ from 10 MW, two-node
+% model, logarithmic time. Data: diagrams/data/ch13-step.csv (we2_step.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, xmin=1e-3, xmax=600, ymin=9.6, ymax=16.2,
+      xlabel={زمان پس از پله ($\mathrm{s}$)}, ylabel={توان ($\mathrm{MW}$)},
+      xtick={1e-3,1e-2,1e-1,1,10,100}, ytick={10,11,12,13,14,15,16}]
+    \addplot[s1] table[x=t, y=p2, col sep=comma] {data/ch13-step.csv};
+    \draw[sLimit] (axis cs:0.03,9.6) -- (axis cs:0.03,16);
+    \draw[sLimit] (axis cs:0.3,9.6) -- (axis cs:0.3,16);
+    \draw[draw=cInkB, line width=0.6pt, densely dotted] (axis cs:30,15.439) -- (axis cs:600,15.439);
+    \node[note, text=cInk] at (axis cs:0.0055,14.2) {۱. جهش آنی\\ تا $11.1\ \mathrm{MW}$};
+    \node[note, text=cInk] at (axis cs:0.095,14.2) {۲. گرم شدن:\\ دو سنت\\ جبران می‌شود};
+    \node[note, text=cInk] at (axis cs:3.2,14.2) {۳. پیش‌سازها:\\ ثابت زمانی\\ حدود یک دقیقه};
+    \node[note, anchor=south east] at (axis cs:600,15.5) {$15.4\ \mathrm{MW}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

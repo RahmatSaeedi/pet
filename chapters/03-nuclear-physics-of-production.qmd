@@ -1,0 +1,72 @@
+# فیزیک هسته‌ای تولید رادیونوکلئیدهای پزشکی {#sec-ch03}
+
+<!--
+  Chapter 3 (v5, readability rewrite). Plan and status: outline/plans/ch03-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch03/.
+-->
+
+{{< include /chapters/03/_03-a-goals.qmd >}}
+
+## نظریه {#sec-ch03-theory}
+
+{{< include /chapters/03/_03-b-nucleus.qmd >}}
+
+{{< include /chapters/03/_03-b-binding.qmd >}}
+
+{{< include /chapters/03/_03-b-semf.qmd >}}
+
+{{< include /chapters/03/_03-c-valley.qmd >}}
+
+{{< include /chapters/03/_03-c-spectrum.qmd >}}
+
+{{< include /chapters/03/_03-c-branching.qmd >}}
+
+{{< include /chapters/03/_03-d-reactions.qmd >}}
+
+{{< include /chapters/03/_03-d-threshold.qmd >}}
+
+{{< include /chapters/03/_03-e-barrier.qmd >}}
+
+{{< include /chapters/03/_03-e-tunnel.qmd >}}
+
+{{< include /chapters/03/_03-e-gamow.qmd >}}
+
+{{< include /chapters/03/_03-f-xs.qmd >}}
+
+{{< include /chapters/03/_03-f-excitation.qmd >}}
+
+{{< include /chapters/03/_03-f-neutron.qmd >}}
+
+{{< include /chapters/03/_03-g-channels.qmd >}}
+
+{{< include /chapters/03/_03-i-production.qmd >}}
+
+{{< include /chapters/03/_03-i-purity.qmd >}}
+
+{{< include /chapters/03/_03-h-data.qmd >}}
+
+{{< include /chapters/03/_03-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch03-examples}
+
+{{< include /chapters/03/_03-m-examples.qmd >}}
+
+{{< include /chapters/03/_03-n-examples.qmd >}}
+
+{{< include /chapters/03/_03-o-examples.qmd >}}
+
+{{< include /chapters/03/_03-u-homayoun.qmd >}}
+
+{{< include /chapters/03/_03-w-pitfalls.qmd >}}
+
+{{< include /chapters/03/_03-w2-summary.qmd >}}
+
+{{< include /chapters/03/_03-x-exercises.qmd >}}
+
+{{< include /chapters/03/_03-v1-data.qmd >}}
+
+{{< include /chapters/03/_03-v-tools.qmd >}}
+
+{{< include /chapters/03/_03-y-references.qmd >}}
+
+{{< include /chapters/03/_03-z-scope.qmd >}}

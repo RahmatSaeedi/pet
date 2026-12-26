@@ -1,0 +1,14 @@
+Sterility sample
+share of the batch in the sample .. 0.030
+N     exact  exp form
+---  ------  --------
+1    0.0300    0.0296
+2    0.0591    0.0582
+5    0.1413    0.1393
+10   0.2626    0.2592
+20   0.4562    0.4512
+50   0.7819    0.7769
+100  0.9524    0.9502
+N seen with 95 % ................. 98.4
+share needed to see one with 95 % .. 0.95
+sample 1 mL: one unit seen ....... 0.10

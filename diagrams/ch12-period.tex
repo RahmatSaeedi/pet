@@ -1,0 +1,21 @@
+% Chapter 12, WE 12-3: reactivity (in each set's own dollar) against the
+% stable period T, for the HRR families and the two U-235 thermal sets.
+% Dashed line: rho = 1 $ (prompt critical). Data: diagrams/data/ch12-inhour.csv
+% (companion/ch12/we3_inhour.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=0.005, xmax=1e4, ymin=1e-3, ymax=3,
+      xlabel={دوره پایدار $T$ (s)}, ylabel={واکنش‌پذیری (دلار همان مجموعه)},
+      xtick={0.01,0.1,1,10,100,1000,10000}, ytick={0.001,0.01,0.1,1},
+      yticklabels={$0.001$,$0.01$,$0.1$,$1$}]
+    \addplot[s1] table[x=T, y=hrr, col sep=comma] {data/ch12-inhour.csv};
+    \addplot[s2] table[x=T, y=endf, col sep=comma] {data/ch12-inhour.csv};
+    \addplot[s3] table[x=T, y=keepin, col sep=comma] {data/ch12-inhour.csv};
+    \draw[sLimit] (axis cs:0.005,1) -- (axis cs:1e4,1);
+    \legend{{همایون، $\mathrm{ANL}$}, {$\mathrm{ENDF/B\mbox{-}VIII.0}$}, {کیپین}}
+    \node[note, anchor=south west] at (axis cs:300,1.08) {بحرانی آنی، $\rho=1\ \$$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+Quasi-static flow reversal: when does the pump push equal buoyancy?
+pump-driven pressure dp0 c(t)^2 (affinity law), buoyancy at the
+forced-flow temperatures; scram at t = 0 (power from l_scram)
+dp0 = core loss + buoyancy at 10 MW .. 25.637 kPa
+coastdown     t* s      c*    P/P0  Tc-Tin K   B Pa
+----------  ------  ------  ------  --------  -----
+exp 1 s       3.39  0.0339  0.0953     12.20  29.42
+exp 25 s     94.52  0.0228  0.0307      5.83  13.33
+hyp 14.8 s  762.81  0.0190  0.0180      4.11   9.26
+heat-up of stagnant channel water at P/P0 = 0.0307 (exp 25 s) .. 1.51 K/s
+channel water heat capacity Cc ... 203.1 kJ/K

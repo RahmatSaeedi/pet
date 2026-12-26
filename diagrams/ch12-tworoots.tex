@@ -1,0 +1,20 @@
+% Chapter 12: the two time constants 1/omega_1 and 1/|omega_2| of the one-group
+% model against reactivity (ANL beta and Lambda, lambda-bar 0.0792 1/s).
+% Data: diagrams/data/ch12-onerootsvsrho.csv (companion/ch12/l_story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, log basis y=10, xmin=0, xmax=1.02, ymin=1e-3, ymax=1e3, clip=true,
+      xlabel={واکنش‌پذیری (دلار)}, ylabel={ثابت زمانی (s)},
+      xtick={0,0.2,0.4,0.6,0.8,1}, ytick={1e-3,1e-2,1e-1,1,10,100,1000},
+      yticklabels={$0.001$,$0.01$,$0.1$,$1$,$10$,$100$,$1000$}]
+    \addplot[s1, smooth, line width=1.5pt, restrict x to domain=0.04:1.001] table[x=d, y expr=1/\thisrow{w1}, col sep=comma] {data/ch12-onerootsvsrho.csv};
+    \addplot[s5, line width=1.5pt, restrict x to domain=0.02:1.001] table[x=d, y expr=1/\thisrow{w2neg}, col sep=comma] {data/ch12-onerootsvsrho.csv};
+    \draw[sLimit] (axis cs:1,1e-3) -- (axis cs:1,1e3);
+    \draw[dimline] (axis cs:0.5,0.0135) -- (axis cs:0.5,11.2);
+    \node[note, anchor=west] at (axis cs:0.51,0.35) {هزار برابر};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.16,75) {ثابت زمانی جمله کند، $1/\omega_1$: پیش‌سازها};
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.16,0.0062) {ثابت زمانی جمله تند، $1/\lvert\omega_2\rvert$: زنجیره آنی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

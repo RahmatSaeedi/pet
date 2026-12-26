@@ -1,0 +1,50 @@
+# لجستیک، بسته‌بندی و حمل‌ونقل {#sec-ch61}
+
+<!--
+  Chapter 61 (v5, readability standard). Companion: companion/ch61/. Log: outline/plans/ch61-rewrite.md.
+  Ids (ledger only, never in reader text): A-1200...A-1215 (register groups logi61, ds10), U-600...U-609.
+  Scope: arithmetic of teaching packages and trips; no A1/A2 values, categories or limits of any regulation, no route,
+  time or place of a real transport, no guarding or tracking, no instruction for an accident or a spill.
+-->
+
+{{< include /chapters/61/_61-a-goals.qmd >}}
+
+## نظریه {#sec-ch61-theory}
+
+{{< include /chapters/61/_61-b-map.qmd >}}
+
+{{< include /chapters/61/_61-c-decay.qmd >}}
+
+{{< include /chapters/61/_61-c-late.qmd >}}
+
+{{< include /chapters/61/_61-d-package.qmd >}}
+
+{{< include /chapters/61/_61-e-road.qmd >}}
+
+{{< include /chapters/61/_61-g-handover.qmd >}}
+
+{{< include /chapters/61/_61-s-extra.qmd >}}
+
+{{< include /chapters/61/_61-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch61-examples}
+
+{{< include /chapters/61/_61-m-examples.qmd >}}
+
+{{< include /chapters/61/_61-u-homayoun.qmd >}}
+
+{{< include /chapters/61/_61-w-pitfalls.qmd >}}
+
+{{< include /chapters/61/_61-w2-summary.qmd >}}
+
+{{< include /chapters/61/_61-x-exercises.qmd >}}
+
+{{< include /chapters/61/_61-v1-data.qmd >}}
+
+{{< include /chapters/61/_61-v-tools.qmd >}}
+
+{{< include /chapters/61/_61-y-references.qmd >}}
+
+{{< include /chapters/61/_61-z-scope.qmd >}}
+
+{{< include /chapters/61/_61-zz-ds10.qmd >}}

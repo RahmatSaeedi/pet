@@ -1,0 +1,19 @@
+What the fire load of each room is made of (shares of its total)
+rph: wood 46.2%, paper 22.2%, polyethylene 28.1%, ethanol 3.5%
+flt: charcoal 87.5%, polyethylene 12.5%
+cab: pvc_cable 100.0%
+
+flt without the charcoal ......... 1720.0 MJ
+flt charcoal share ............... 0.8746
+flt charcoal if the bed is half .. 257.33 MJ/m2
+flt density / rph density ........ 2.985
+cab density / rph density ........ 2.610
+
+Dry waste kept in the room (Chapter 55 register, A-1083)
+bag mass per week ................ 67.2 kg
+mean heat of paper and polyethylene .. 30.0 MJ/kg
+fire load added per week ......... 2016.0 MJ
+four weeks of waste .............. 8064.0 MJ
+four weeks / room load ........... 0.8771
+density added by four weeks ...... 134.40 MJ/m2
+room density with four weeks ..... 287.63 MJ/m2

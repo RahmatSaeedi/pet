@@ -1,0 +1,13 @@
+% Chapter 32: one spent assembly: photon power and air kerma rate (data/ch32-spent.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=68mm, width=122mm, xmode=log, ymode=log, xmin=0.7, xmax=15000, ymin=0.5, ymax=1500, xtick={1,7,30,100,365.25,3652.5,10957.5}, xticklabels={{۱ روز},{۷ روز},{۳۰ روز},{۱۰۰ روز},{۱ سال},{۱۰ سال},{۳۰ سال}}, x tick label style={font=\footnotesize, text=cInkB, rotate=30, anchor=north east}, xlabel={زمان پس از بیرون آمدن از قلب}, ylabel={آهنگ کرمای هوا در یک متری ($\mathrm{Gy/h}$)}]
+    \addplot[s1, mark=*, mark size=1.8pt] coordinates {(1,717.7) (7,415.1) (30,196.1) (100,77.26) (365.25,7.689) (3652.5,1.223) (10957.5,0.767)};
+    \node[note, anchor=south west] at (axis cs:1.05,740) {$718$};
+    \node[note, anchor=south west] at (axis cs:30,205) {$196$};
+    \node[note, anchor=south west] at (axis cs:380,8) {$7.7$};
+    \node[note, anchor=south] at (axis cs:3652,1.4) {$1.2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

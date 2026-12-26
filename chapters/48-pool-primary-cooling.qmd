@@ -1,0 +1,109 @@
+# استخر و سامانه خنک‌سازی اولیه {#sec-ch48}
+
+<!--
+  Chapter 48 (v5, readability rewrite). Plan and log: outline/plans/ch48-rewrite.md.
+  Companion: companion/ch48/. Ids of this chapter (ledger only, never in reader text):
+  A-940...A-957 (data/register.d/ch48.yml), U-470...U-476 (U-473 closed).
+-->
+
+{{< include /chapters/48/_48-a-goals.qmd >}}
+
+## نظریه {#sec-ch48-theory}
+
+{{< include /chapters/48/_48-b-map.qmd >}}
+
+### مدار و ترازنامه {#sec-ch48-c}
+
+{{< include /chapters/48/_48-c-roles.qmd >}}
+
+{{< include /chapters/48/_48-c2-config.qmd >}}
+
+{{< include /chapters/48/_48-c3-balance.qmd >}}
+
+### فشار و پمپ {#sec-ch48-e}
+
+{{< include /chapters/48/_48-e0-pressure.qmd >}}
+
+{{< include /chapters/48/_48-e-loss.qmd >}}
+
+{{< include /chapters/48/_48-e2-system.qmd >}}
+
+{{< include /chapters/48/_48-e3-pump.qmd >}}
+
+{{< include /chapters/48/_48-e4-npsh.qmd >}}
+
+{{< include /chapters/48/_48-e5-hammer.qmd >}}
+
+{{< include /chapters/48/_48-e6-meas.qmd >}}
+
+### مبدل و استخر {#sec-ch48-d}
+
+{{< include /chapters/48/_48-d-lmtd.qmd >}}
+
+{{< include /chapters/48/_48-d4-pool.qmd >}}
+
+{{< include /chapters/48/_48-d2-ntu.qmd >}}
+
+{{< include /chapters/48/_48-d3-plate.qmd >}}
+
+### پمپ می‌ایستد {#sec-ch48-f}
+
+{{< include /chapters/48/_48-f-coast.qmd >}}
+
+{{< include /chapters/48/_48-f2-flywheel.qmd >}}
+
+{{< include /chapters/48/_48-g-decayhx.qmd >}}
+
+### آب کم می‌شود {#sec-ch48-g}
+
+{{< include /chapters/48/_48-g3-siphon.qmd >}}
+
+{{< include /chapters/48/_48-g4-uncover.qmd >}}
+
+{{< include /chapters/48/_48-g2-drain.qmd >}}
+
+{{< include /chapters/48/_48-g5-level.qmd >}}
+
+### آب پرتوزا {#sec-ch48-h}
+
+{{< include /chapters/48/_48-h4-tank.qmd >}}
+
+{{< include /chapters/48/_48-h3-source.qmd >}}
+
+{{< include /chapters/48/_48-h-layer.qmd >}}
+
+{{< include /chapters/48/_48-h2-plume.qmd >}}
+
+{{< include /chapters/48/_48-h5-surface.qmd >}}
+
+{{< include /chapters/48/_48-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch48-examples}
+
+{{< include /chapters/48/_48-m-we1.qmd >}}
+
+{{< include /chapters/48/_48-n-we2.qmd >}}
+
+{{< include /chapters/48/_48-o-we3.qmd >}}
+
+{{< include /chapters/48/_48-p-we4.qmd >}}
+
+{{< include /chapters/48/_48-q-we5.qmd >}}
+
+{{< include /chapters/48/_48-r-we6.qmd >}}
+
+{{< include /chapters/48/_48-u-homayoun.qmd >}}
+
+{{< include /chapters/48/_48-w-pitfalls.qmd >}}
+
+{{< include /chapters/48/_48-w2-summary.qmd >}}
+
+{{< include /chapters/48/_48-x-exercises.qmd >}}
+
+{{< include /chapters/48/_48-v1-data.qmd >}}
+
+{{< include /chapters/48/_48-v-tools.qmd >}}
+
+{{< include /chapters/48/_48-y-references.qmd >}}
+
+{{< include /chapters/48/_48-z-scope.qmd >}}

@@ -1,0 +1,18 @@
+Lesson g-swelling: helium swelling and replacement planning
+SAFARI linear swelling per 1e22 .. 0.185 %
+volume swelling 3 dL/L per 1e22 .. 0.555 %
+depth cm  phi1/avg   phi>1MeV  fluence/a  years to lim
+--------  --------  ---------  ---------  ------------
+0.00         0.875  5.019e+13  1.307e+21          30.6
+3.85         0.624  3.575e+13  9.311e+20          43.0
+7.70         0.438  2.509e+13  6.533e+20          61.2
+illustrative fluence for planning .. 4.00e+22 n/cm2
+core-average phi(E>1 MeV) ........ 5.7326e+13 n/(cm2 s)
+front face, spectrum share x 1.0 .. 30.6 years
+front face, spectrum share x 0.7 .. 43.7 years
+front face, spectrum share x 0.5 .. 61.2 years
+strain difference front-back at the limit .. 3.7012e-03
+curvature de/thickness ........... 4.807e-04 1/cm
+bow of a free 60 cm block kappa L^2/8 .. 2.16 mm
+reported: Petten replacement ..... 5.0e+22 n/cm2
+reported: BR2 upper value ........ 6.4e+22 n/cm2

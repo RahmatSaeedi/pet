@@ -1,0 +1,58 @@
+The three options as Chapter 5 defines them (register mcda.options, A-084)
+  A: A purchased FDG from two regional suppliers + generators
+  B: B on-site cyclotron + regional backup + generators
+  C: C reactor + cyclotron campus
+
+option  cyclotron  reactor  capex M  fixed M/a  var/dose  life a
+------  ---------  -------  -------  ---------  --------  ------
+A            none     none      2.0        0.6       320      15
+B             yes     none     14.0        2.2        45      20
+C             yes      yes    260.0       16.0        45      40
+Chapter 5 column C is the reactor INCREMENT over B (own capex, fixed)
+
+FDG doses per year (catchment) ... 4309.5
+rate (Chapter 5's) ............... 0.08
+option  annual cost M/a  per FDG dose
+------  ---------------  ------------
+A                 2.213         513.4
+B                 3.820         886.4
+C                41.624         886.4
+reactor increment annual cost .... 37.804 M/a
+C annual cost over B annual cost .. 10.90
+C per FDG dose at the PET share of Chapter 5 .. 886.4
+that PET share ................... 0.00
+
+Must-have screen (A-084): every listed product can be delivered
+largest total decay-factor cap used .. 5
+purchased C-11 road radius at that cap .. 0 km
+option  passes the screen
+------  -----------------
+A                      no
+B                     yes
+C                     yes
+
+Pareto dominance, row dominates column (1 = yes)
+3 criteria: patients lost, cost per FDG dose, products made
+   A  B  C
+-  -  -  -
+A  0  0  0
+B  0  0  0
+C  0  1  0
+same, with the whole annual cost added (4 criteria)
+   A  B  C
+-  -  -  -
+A  0  0  0
+B  0  0  0
+C  0  0  0
+values compared
+option  lost pat/a  cost/dose  products  annual M
+------  ----------  ---------  --------  --------
+A            30.27      513.4         0     2.213
+B             6.46      886.4         5     3.820
+C             6.46      886.4         8    41.624
+products on the provisional list .. 8
+
+cu per FDG dose added by a PET share s = 1 .. 8772.2
+cu per FDG dose added by s = 0.01 .. 87.7
+C dominates B on 3 criteria when s = 0 .. True
+same for s of one in a billion ... False

@@ -1,0 +1,15 @@
+% Chapter 39: deposited activity: shine from the ground and the milk chain.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \node[blkC, minimum width=26mm] (a) at (11,2) {هوا};
+  \node[blkB, minimum width=26mm] (g) at (11,0) {زمین و علف};
+  \node[blk, minimum width=22mm] (c) at (7,0) {گاو};
+  \node[blk, minimum width=22mm] (m) at (3.4,0) {شیر};
+  \node[blkWarn, minimum width=24mm] (p) at (0,1) {انسان};
+  \draw[flow] (a) -- (g) node[midway, right, note] {نشست};
+  \draw[flow] (g) -- (c); \draw[flow] (c) -- (m); \draw[flow] (m) -- (p) node[pos=0.5, above right=1pt, note] {خوردن};
+  \draw[flowinfo] (a) -- (p) node[pos=0.4, above, note] {تنفس، تابش ابر};
+  \draw[flowinfo] (g.south) .. controls (9,-1.6) and (1,-1.6) .. (p.south) node[midway, below, note] {تابش زمین};
+\end{tikzpicture}}
+\end{document}

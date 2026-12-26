@@ -1,0 +1,24 @@
+Reduced 2x2 matrix of the water-reflected slab at k = 1
+(fresh LEU, transverse leakage, water 24.3 cm); entries D x kappa,
+dimensionless
+a cm       m11       m12      m21      m22          det
+----  --------  --------  -------  -------  -----------
+5.50  -0.12791  -1.20376  0.07396  0.77245  -9.7793e-03
+6.00  -0.11408  -1.20441  0.07174  0.77281  -1.7615e-03
+6.50  -0.09994  -1.20475  0.06932  0.77300  +6.2640e-03
+secant between 6.0 and 6.5 cm .... 6.110 cm
+root (bisection to 1e-12) ........ 6.1097 cm
+
+Amplitudes, phi1(0) = 1 (A, C core; F, G reflector)
+case                      k        A         C        F         G
+------------------  -------  -------  --------  -------  --------
+critical a = 6.110  1.00000  1.00328  -0.09246  0.71423  -3.18209
+a = 15.0 cm         1.26593  1.00001  -0.05433  0.51399  -2.28751
+a = 15: mu ....................... 0.06443 cm^-1
+a = 15: nu ....................... 0.65544 cm^-1
+a = 15: s_mu ..................... 0.18857
+a = 15: s_nu ..................... -3.28802
+a = 15: phi1 at the interface .... 0.5140
+a = 15: phi2 at the interface .... 0.2858
+a = 15: transient part of phi2(a) .. +0.1786
+a = 15: phi2(0) .................. 0.1886

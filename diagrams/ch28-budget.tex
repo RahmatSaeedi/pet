@@ -1,0 +1,21 @@
+% Chapter 28: percent change of the thick-target yield of four targets when
+% one input is swapped: model cross section (TENDL-2019) for the IAEA
+% recommended one; uncorrected Bethe for this chapter's stopping power; the
+% copper ratio for the neighbour interpolation. Base: this chapter's yield.
+% Data: diagrams/data/ch28-budget.csv (companion/ch28/p_figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=4.5mm, xmin=-0.6, xmax=3.6, ymin=-10, ymax=16,
+      xtick={0,1,2,3},
+      xticklabels={{آب، $^{18}\mathrm{O}$},{$^{64}\mathrm{Ni}$},{$^{68}\mathrm{Zn}$},{$^{89}\mathrm{Y}$}},
+      ylabel={تغییر بازده (درصد)}, ytick={-10,-5,0,5,10,15},
+      axis x line*=bottom]
+    \addplot[fill=c2!70, draw=c2] table[x=i, y=tendl, col sep=comma] {data/ch28-budget.csv};
+    \addplot[fill=c1!70, draw=c1] table[x=i, y=bethe, col sep=comma] {data/ch28-budget.csv};
+    \addplot[fill=c3!70, draw=c3] table[x=i, y=copper, col sep=comma] {data/ch28-budget.csv};
+    \draw[cInk, line width=0.5pt] (axis cs:-0.6,0) -- (axis cs:3.6,0);
+    \legend{{داده مدلی},{بته بی‌تصحیح},{نسبت مس}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

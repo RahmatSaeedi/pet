@@ -1,0 +1,50 @@
+exceedance probability P = 1 - exp(-t/T), and the naive t/T
+T [a]  t [a]   P exact       t/T  (t/T-P)/P
+-----  -----  --------  --------  ---------
+100        1  0.009950  0.010000     0.0050
+100       60  0.451188  0.600000     0.3298
+100      100  0.632121  1.000000     0.5820
+475        1  0.002103  0.002105     0.0011
+475       60  0.118664  0.126316     0.0645
+475      475  0.632121  1.000000     0.5820
+2475       1  0.000404  0.000404     0.0002
+2475      60  0.023951  0.024242     0.0122
+2475    2475  0.632121  1.000000     0.5820
+10000      1  0.000100  0.000100     0.0001
+10000     60  0.005982  0.006000     0.0030
+10000  10000  0.632121  1.000000     0.5820
+
+T = 10000 a observed over exactly 10000 a (lambda t = 1):
+  P(N = 0) = 0.36788
+  P(N = 1) = 0.36788
+  P(N = 2) = 0.18394
+  P(N = 3) = 0.06131
+  P(N >= 1) = 0.63212
+  P(N >= 2) = 0.26424
+median waiting time to the first event = T ln 2 = 6931.5 a
+P(first event within 0.1 T) = 0.09516
+
+facility life 60 a: return period that gives a target P over the life
+P over life  T for life [a]  T for 1 a [a]
+-----------  --------------  -------------
+0.500                  86.6            1.4
+0.100                 569.5            9.5
+0.050                1169.7           19.5
+0.010                5969.9           99.5
+0.001               59970.0          999.5
+
+two independent hazards, annual rates a and b: P_life and the sum
+  P(either in life)       = 0.029790
+  P_a + P_b (naive)       = 0.029933
+  1-(1-Pa)(1-Pb)          = 0.029790
+
+short name, yearly frequency, probability in one year and in sixty years
+T [a]  freq [1/a]   P in 1 a  P in 60 a
+-----  ----------  ---------  ---------
+100     1.000e-02  9.950e-03  4.512e-01
+475     2.105e-03  2.103e-03  1.187e-01
+1000    1.000e-03  9.995e-04  5.824e-02
+2475    4.040e-04  4.040e-04  2.395e-02
+10000   1.000e-04  1.000e-04  5.982e-03
+100-year level: median wait 69.3 a; two or more in 100 a with probability
+  0.264

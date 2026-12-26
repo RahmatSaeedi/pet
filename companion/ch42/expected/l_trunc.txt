@@ -1,0 +1,32 @@
+fault source: b = 0.85, beta = 1.9572, c = 1.5 ln10 = 3.4539
+beta < c, so the UNTRUNCATED mean moment diverges: integrand ~ exp(1.497 m)
+
+P(M > x) for the fault law, untruncated against truncated at Mmax = 7.3
+x    untruncated  truncated   ratio
+---  -----------  ---------  ------
+5.5      0.14125    0.13766  0.9746
+6.0      0.05309    0.04912  0.9253
+6.5      0.01995    0.01585  0.7944
+7.0      0.00750    0.00334  0.4460
+7.2      0.00507    0.00090  0.1785
+
+mean moment per event E[M0] and the share carried by the top magnitudes
+E[M0] closed form        = 6.0492e+17 N m  (17.782 in log10)
+E[M0] trapezoid, 4000 st. = 6.0492e+17 N m  rel diff +9.15e-08
+magnitude of the mean-moment event: M = 5.79
+  share of moment from events with M > 6.0: 0.870
+  share of moment from events with M > 6.5: 0.709
+  share of moment from events with M > 7.0: 0.367
+
+moment rate = nu E[M0] = 9.074e+16 N m/a
+fault 80 km x 15 km, rigidity 3.0e+10 Pa
+implied slip rate = Mdot/(mu A) = 2.52 mm/a
+
+sensitivity of the moment rate to Mmax (nu, b, m0 fixed)
+Mmax  E[M0] [N m]  Mdot [N m/a]  slip [mm/a]
+----  -----------  ------------  -----------
+6.8     2.833e+17     4.249e+16         1.18
+7.0     3.840e+17     5.760e+16         1.60
+7.3     6.049e+17     9.074e+16         2.52
+7.6     9.513e+17     1.427e+17         3.96
+7.9     1.494e+18     2.241e+17         6.23

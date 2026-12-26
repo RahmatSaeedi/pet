@@ -1,0 +1,15 @@
+Mo-99 reactor capacity, 6-day Ci per week (NEA No. 7743)
+
+reactor   capacity  share %
+--------  --------  -------
+BR2           8600     32.8
+SAFARI-1      6200     23.7
+LVR-15        3200     12.2
+MARIA         3000     11.5
+HFR           3000     11.5
+OPAL          2200      8.4
+total listed capacity ............ 26200 6-day Ci/wk
+Herfindahl index (shares) ........ 0.212
+equivalent number of equal suppliers .. 4.7
+demand x (1 + ORC) ............... 13500 6-day Ci/wk
+n-1 margin (capacity - largest) / need .. 1.30

@@ -1,0 +1,9 @@
+WE 46-2: tank wall 0.4 m, water 3 m at 45 C, air 15 C
+tau1 (d) ......................... 0.223
+flux (W/m2) ...................... 127.5
+thermal stress (MPa) ............. 2.625
+moment (kN m/m) .................. 44.13
+water stress (MPa) ............... 1.655
+program outer face (MPa) ......... 2.625
+free top edge, horizontal, one direction held (MPa) .. 2.100
+free top edge, vertical stress (MPa) .. 0.0

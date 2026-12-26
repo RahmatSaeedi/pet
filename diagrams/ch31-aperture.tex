@@ -1,0 +1,21 @@
+% Chapter 31: the round aperture cut by the image of an edge, for u = -0.5, 0, 0.5. F from eq-ch31-esf (checked in l_e_image, test_ch31_model).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \foreach \u/\f/\c in {-0.5/0.196/0, 0/0.500/4.2, 0.5/0.804/8.4} {
+    \fill[cInkB!55] (\c,0) circle (1.4);
+    \begin{scope}
+      \clip (\c-1.5,-1.5) rectangle (\c+1.4*\u,1.5);
+      \fill[c1!25] (\c,0) circle (1.4);
+    \end{scope}
+    \draw[cInk, line width=0.8pt] (\c,0) circle (1.4);
+    \draw[draw=c2, line width=1.2pt] (\c+1.4*\u,-1.75) -- (\c+1.4*\u,1.75);
+    \node[note, anchor=south] at (\c+1.4*\u,1.8) {$u=\u$};
+    \node[note, anchor=north] at (\c,-1.85) {$F=\f$};
+  }
+  \draw[dimline] (-1.4,-2.75) -- (1.4,-2.75);
+  \node[note, anchor=north] at (-1.4,-2.8) {$-1$};
+  \node[note, anchor=north] at (1.4,-2.8) {$+1$};
+  \draw[dimline, draw=none] (0,0) -- (0,0);
+\end{tikzpicture}}
+\end{document}

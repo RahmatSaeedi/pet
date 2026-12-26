@@ -1,0 +1,16 @@
+% Chapter 50: the pit and its circuit
+% Numbers and data: companion/ch50/l_d.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10] (0,0) rectangle (12,3); \fill[cMuted!30] (0,-2.6) rectangle (12,0);
+  \fill[c5!18] (4.6,0) arc (180:360:1.4 and 1.4) -- cycle; \draw[cInk, line width=0.9pt] (4.6,0) arc (180:360:1.4 and 1.4);
+  \draw[c3, line width=2.4pt] (0,0) -- (4.6,0); \draw[c3, line width=2.4pt] (7.4,0) -- (12,0);
+  \node[note, text=cInk] at (6,-0.55) {$\mathrm{Al^{3+}}$، $\mathrm{H^+}$}; \node[note, text=cInk] at (6,-1.8) {آند: فلز حل می‌شود};
+  \draw[flow, draw=c5] (6,-0.25) -- (6,1.0); \node[note, anchor=south] at (6,1.05) {یون مثبت بیرون می‌رود};
+  \draw[flow, draw=c1] (3.6,1.5) to[bend left=15] (5.2,0.15); \node[note, anchor=south] at (3.0,1.5) {یون منفی به درون می‌آید};
+  \draw[flow, draw=c1] (10.2,1.6) -- (10.2,0.15); \node[note, anchor=south] at (10.2,1.6) {اکسیژن حل‌شده}; \node[note, anchor=west] at (10.35,0.5) {کاتد};
+  \draw[flowinfo] (7.5,-1.1) -- (10.2,-1.1) -- (10.2,-0.15); \node[note, anchor=north] at (9.2,-1.15) {الکترون از راه فلز};
+  \node[note, anchor=west] at (0.15,2.65) {آب استخر}; \node[note, anchor=west] at (0.15,-2.3) {آلومینیم}; \node[note, anchor=west] at (0.15,-0.35) {لایه اکسید};
+\end{tikzpicture}}
+\end{document}

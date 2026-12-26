@@ -1,0 +1,21 @@
+% "From the source to the person": five stations of Part V, right to left.
+% Shared body of ch33-way.tex; the other chapters of the Part can reuse it.
+% Before \input, define one switch per station, "on" (lit) or "off":
+%   \WA source   \WB way in air   \WC shield   \WD person   \WE dosimeter
+\def\wayon{on}
+\tikzset{
+  way/.style    = {draw=cInkB, line width=0.6pt, rounded corners=2pt, minimum width=21mm,
+                   minimum height=14mm, text width=19mm, align=center, inner sep=1mm,
+                   font=\footnotesize, text=cInk},
+  wayoff/.style = {way, draw=cRule, fill=white, text=cMuted}}
+\newcommand{\WayBox}[5]{% x, switch, colour, name, text
+  \ifx#2\wayon \node[way, fill=#3!16, draw=#3, line width=0.9pt] (#4) at (#1,0) {#5};%
+  \else \node[wayoff] (#4) at (#1,0) {#5};\fi}
+\babelsublr{\begin{tikzpicture}
+  \WayBox{11.2}{\WA}{c2}{wa}{چشمه}
+  \WayBox{8.4}{\WB}{c1}{wb}{راه در هوا}
+  \WayBox{5.6}{\WC}{c4}{wc}{حفاظ}
+  \WayBox{2.8}{\WD}{c3}{wd}{انسان}
+  \WayBox{0}{\WE}{cInkB}{we}{دزیمتر}
+  \foreach \u/\v in {wa/wb, wb/wc, wc/wd, wd/we} \draw[flow, draw=c5] (\u) -- (\v);
+\end{tikzpicture}}

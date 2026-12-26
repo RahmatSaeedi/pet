@@ -1,0 +1,27 @@
+F-18 half-life (book data) ....... 109.770 min
+patients per day ................. 18
+first / last injection (min of day) .. 480.0 / 862.5
+delivery lead before a block ..... 30 min
+syringe at injection ............. 250 MBq
+overfill factor .................. 1.15
+
+n deliv  ordered GBq  used share  max vial  peak bldg  peak pat
+-------  -----------  ----------  --------  ---------  --------
+1             27.089       0.166    27.089     27.089     0.960
+2             11.798       0.381     5.899      7.249     0.960
+3              9.186       0.490     3.062      4.440     0.960
+6              7.258       0.620     1.210      2.607     0.960
+
+two deliveries: vial 1 arrives at clock min .. 450.0
+two deliveries: vial 2 arrives at clock min .. 652.5
+peak in building ................. 7.249 GBq
+  at clock minute ................ 652.5
+  vial part ...................... 6.376 GBq
+  patient part ................... 0.873 GBq
+patient peak at clock minute ..... 570.0
+patients in the building then .... 5
+last vial remainder (reserve) .... 259.5 MBq
+Chapter 32 air-kerma constant F-18 .. 0.1345 uGy m2/(MBq h)
+one syringe, 1 m, no body ........ 33.63 uGy/h
+largest vial, 1 m, no shield ..... 794 uGy/h
+Chapter 34 bare finger dose per syringe .. 700.6 uGy

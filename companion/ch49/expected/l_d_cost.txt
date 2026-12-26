@@ -1,0 +1,26 @@
+Chapter 49, lesson d4: the price of the two Merkel assumptions
+fill, Ntu = hD a V / G ........... 0.730288
+hot water given .................. 37.2095 degC
+
+Merkel (marched) cold water ...... 30.0000 degC
+
+Le_f   cold C  minus Merkel  E kg/s  T air out    w out
+----  -------  ------------  ------  ---------  -------
+0.90  30.2517        0.2517  3.8238     32.968  0.02399
+1.00  30.2391        0.2391  3.8188     33.052  0.02398
+1.10  30.2268        0.2268  3.8141     33.134  0.02396
+
+marching, 20 steps: cold water ... 30.23905 degC
+marching, 50 steps: cold water ... 30.23905 degC
+marching, 200 steps: cold water .. 30.23905 degC
+cold water, range held at R (hot follows) .. 30.4325 degC
+  minus the hot-water-held answer .. 0.1934 K
+difference 50 - 20 steps ......... 2.72e-09 K
+difference 200 - 50 steps ........ 7.53e-11 K
+heat gained by air (base) ........ 10.1510 MW
+heat lost by water (base) ........ 10.1510 MW
+water minus air, relative ........ 2.49e-10
+h_fg basis: mean secondary water .. 33.6047 degC
+E if all heat were latent ........ 4.1206 kg/s
+E from marched humidity (base) ... 3.8188 kg/s
+Merkel: E from its own w_out ..... 3.7704 kg/s

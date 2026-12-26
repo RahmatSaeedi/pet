@@ -1,0 +1,19 @@
+% Chapter 37: fast benchmark loss of flow (tau 1 s, 12 MW), 20 s: core flow and
+% mean plate temperature. Data: data/ch37-fast.csv (figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=top, height=46mm, xmin=0, xmax=20, ymin=-0.12, ymax=1.05,
+      xticklabels={}, ylabel={دبی نسبت به آغاز}]
+    \addplot[s1] table[x=t, y=flow, col sep=comma] {data/ch37-fast.csv};
+    \draw[sLimit] (axis cs:0,0) -- (axis cs:20,0);
+    \node[note, anchor=south west] at (axis cs:8.7,0.06) {صفر در $8.6\ \mathrm{s}$، سپس رو به بالا};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.south)}, anchor=north, yshift=-6mm, height=52mm, xmin=0, xmax=20,
+      ymin=36, ymax=80, xlabel={زمان ($\mathrm{s}$)}, ylabel={دمای میانگین صفحه‌ها ($^\circ\mathrm{C}$)}]
+    \addplot[s2] table[x=t, y=mean, col sep=comma] {data/ch37-fast.csv};
+    \node[note, anchor=south west] at (axis cs:0.6,60.5) {قله نخست: $61.0$};
+    \node[note, anchor=south] at (axis cs:12.4,73) {قله دوم: $72.3$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

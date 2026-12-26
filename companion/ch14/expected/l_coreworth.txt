@@ -1,0 +1,69 @@
+Worth in the core against share of the neutrons (Ch 10's model)
+xenon share at equilibrium, BOL .. 2131 pcm
+fuel  nuSf2/Sa2  k core  nuSf2/(k Sa2)  worth pcm  ratio W
+----  ---------  ------  -------------  ---------  -------
+bu0       1.843  1.1806           1.56       3210    1.506
+bu5       1.733  1.1150           1.55       3198    1.501
+bu10      1.717  1.1005           1.56       3207    1.505
+bu29      1.646  1.0366           1.59       3254    1.527
+bu48      1.555  0.9587           1.62       3304    1.551
+W used in the chapter ............ 1.5
+
+Equilibrium xenon worth printed for the same core or cell (pcm)
+source                          k without   k with  worth
+------------------------------  ---------  -------  -----
+CEA, start of cycle               1.07580  1.03940   3255
+CEA, end of cycle                 1.05468  1.01913   3307
+OSGAE, fresh cell                 1.65700  1.59300   2425
+EIR, xenon at the maximum flux    1.04981  1.00989   3765
+
+ANL's printed xenon atoms, end of cycle, against this chapter
+atoms in the core, ANL ........... 2.014e+20
+atoms in the core, here .......... 1.922e+20
+  ratio .......................... 1.048
+absorptions per atom, ANL ........ 8.57e-05 1/s
+absorptions per atom, here ....... 8.44e-05 1/s
+
+Xenon in the core: worth = W x share
+state  share  worth eq  t_peak h  Xmax/X0  worth peak  extra
+-----  -----  --------  --------  -------  ----------  -----
+BOL     2131      3197      8.40    1.907        6097   2900
+EOL     2153      3230      8.50    1.964        6344   3114
+share, worth and extra in pcm
+
+Hours after the stop in which the extra xenon exceeds the excess
+state  excess pcm  from h   to h  span h
+-----  ----------  ------  -----  ------
+BOL          2083    3.43  15.53   12.11
+BOL          1500    2.15  18.57   16.42
+BOL          1000    1.31  21.09   19.78
+BOL           500    0.61  23.68   23.08
+BOL           142    0.17  25.64   25.47
+EOL          2083    3.10  16.57   13.47
+EOL          1500    1.98  19.44   17.45
+EOL          1000    1.22  21.87   20.65
+EOL           500    0.57  24.39   23.82
+EOL           142    0.16  26.30   26.14
+
+End of the dead time at the end of the cycle, by the k of each centre
+centre      k EOL  excess pcm  to h
+---------  ------  ----------  ----
+INTERATOM  1.0091         902  22.4
+ANL        1.0014         140  26.3
+EIR        1.0000           0  27.1
+OSGAE      1.0120        1186  21.0
+CEA        1.0191        1874  17.6
+CNEA       1.0130        1283  20.5
+JAERI      1.0412        3957   0.0
+one-point model; 0.0 = the added xenon never exceeds the excess
+
+The weekend of the opening page (EOL flux, rods out, no cooling)
+excess at the stop ............... 239 pcm
+extra samarium after long time ... 347 pcm
+moment         t h   X/X0  d rho Xe  d rho Sm    rho       k
+-------------  ---  -----  --------  --------  -----  ------
+Friday 18:00     0  1.000        -0        -0    239  1.0024
+Saturday 8:00   14  1.793     -2560       -58  -2379  0.9768
+Monday 8:00     62  0.103      2896      -192   2942  1.0303
+xenon alone blocks from, to ...... 0.26, 25.77 h
+one week: U-235 used, share ...... 81.5 g, 0.87 %

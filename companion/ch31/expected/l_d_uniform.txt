@@ -1,0 +1,32 @@
+mass ratio A = M/m_n of Si ....... 27.844
+mean cosine mu_L = 2/(3A) ........ 0.02394
+Sigma_s (1/cm) ................... 0.10827
+Sigma_a at 2200 m/s (1/cm) ....... 0.008543
+Sigma_tr = Sigma_s (1 - mu_L) .... 0.10567
+vbar / v0 at inlet temperature ... 1.1617
+D for n v0 balance = (vbar/v0)/(3 Sigma_tr) (cm) .. 3.6643
+L = sqrt(D/Sigma_a) (cm) ......... 20.710
+
+diameter cm     R/L  I0(R/L)  axis/surface  dip %
+-----------  ------  -------  ------------  -----
+10.0         0.2414   1.0146        0.9856   1.44
+15.0         0.3621   1.0331        0.9680   3.20
+20.0         0.4829   1.0591        0.9442   5.58
+dip = 1 - axis/surface (base: surface flux); surface flux fixed
+
+extrapolated height H_e (cm) = 60 + 2 x 8 .. 76.0
+ingot length cm  end/centre  drop %  half-range %
+---------------  ----------  ------  ------------
+10.0                 0.9787    2.13          1.08
+15.0                 0.9523    4.77          2.44
+20.0                 0.9158    8.42          4.40
+30.0                 0.8138   18.62         10.26
+40.0                 0.6773   32.27         19.24
+drop = 1 - end/centre (base: centre); half-range = (max-min)/(max+min)
+mean flux over the 40 cm ingot (base: mid-place flux) .. 0.8899
+axis and end together, 15 cm x 40 cm (base: surface at mid-length) .. 0.6556
+longest ingot with end/centre >= 0.95 (cm) .. 15.36
+longest ingot with end/centre >= 0.90 (cm) .. 21.82
+
+flipping the ingot end for end (offset z0 = 6 cm): ends, centre
+  0.65656 0.96940 0.65656; end/centre 0.67728 = cos(pi 20/H_e) = 0.67728

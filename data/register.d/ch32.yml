@@ -1,0 +1,42 @@
+# Chapter 32 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group ch32 (tag c): teaching values of Chapter 32 (radiation
+# source terms), ledger ids A-620 ... A-639.
+# Nothing here is an operating setting, a limit, a procedure or a design: each
+# value is an illustrative number that makes a source-term calculation
+# possible. Fluxes, activities and beam data are NOT stored here; they are read
+# by name from the owner chapters' hand-overs (Ch 25, 26, 28, 31) and outputs
+# (Ch 14, 22, 23, 24). Ledger ids in use: A-620 ... A-634 (A-635 ... A-639 unused).
+# Open items: U-310 ... U-318 (see chapters/32/_32-u-homayoun.qmd).
+
+ch32:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۳۲ (چشمه‌های پرتو در پردیس)"
+  n16_holdup:
+    {value: {holdup_s: [0.0, 10.0, 30.0, 60.0, 120.0], pipe_run_s: 3.0}, unit: s, tag: c, name_fa: "زمان‌های ماندن آب خروجی قلب پیش از رسیدن به نخستین قطعه حفاظت‌شده و زمان آموزشی خط لوله", ledger: A-620, note: "a list of delays used to read the decay of N-16; no delay volume or layout is implied"}
+  ar41_tube:
+    {value: {aperture_index: 0, wall_albedo_ignored: true, tube_air_at_inlet_flux_key: "position.reflector_pitch_4.phi2"}, unit: "-", tag: c, name_fa: "لوله باریکه هوایی آموزشی: هندسه از فصل ۳۱ (طول و قطر دهانه نخست)، شار ورودی از جدول تحویل فصل ۲۶", ledger: A-621, note: "disc-source on-axis flux, no wall return; the direction of the error is not known (wall return and inlet angular distribution), as the text says"}
+  vault:
+    {value: {interior_m: [6.0, 5.0, 3.0], concrete_density: 2.30, air_exchange: "none (production only)"}, unit: "m, g/cm3", tag: c, name_fa: "اتاقک آموزشی سیکلوترون: ابعاد درونی و چگالی بتن دیوار", ledger: A-622, note: "illustrative room, not a design; the slow-neutron albedo is no longer assumed: it is computed from Chapter 33's constants of the NIST concrete (until 2026-12-23 it was a teaching value 0.90)"}
+  cyclotron_beam:
+    {value: {beam_uA: 50.0, n_beams: 2, hours_per_day: 2.0, days_per_week: 5}, unit: "uA, h", tag: c, name_fa: "برنامه آموزشی کار سیکلوترون برای آهنگ نوترون و فعال‌سازی (جریان هر باریکه از فصل ۲۸)", ledger: A-623, note: "current equals the register value used in Ch 28 yields"}
+  hotcell_week:
+    {value: {fdg_batches_per_day: 1, fdg_batch_GBq_EOB: 31.4, fdg_eob_to_cell_min: 80.0, fdg_cell_hours: 3.0, lu_batch_day: 2, cu_batch_day: 3, i131_batch_day: 4, weeks_basis: "Ch 5 per-cycle demand over cycle length in weeks"}, unit: "GBq, min, h", tag: c, name_fa: "هفته آموزشی سلول داغ: روز و ساعت ورود هر فراورده؛ فعالیت‌ها از جدول تحویل فصل ۲۶", ledger: A-624, note: "schedule only to make an inventory curve; not an operating schedule"}
+  patient:
+    {value: {uptake_min: 60.0, scan_min: 20.0, void_fraction_at_uptake: 0.15, torso_radius_cm: 12.0, torso_density: 1.0}, unit: "min, -, cm", tag: c, name_fa: "بیمار به‌عنوان چشمه: زمان جذب، مدت پویش، کسر ادرارِ دفع‌شده در پایان جذب، شعاع استوانه معادل تنه", ledger: A-625, note: "void fraction is a teaching value, not a clinical figure; torso is a water cylinder"}
+  comparator_tg108:
+    {value: 0.092, unit: "uSv m2 / (MBq h)", tag: b, name_fa: "ثابت آهنگ دز بیمار F-18 به نقل از AAPM TG-108", ledger: A-626, source: "AAPM Task Group 108 (2006), PET and PET/CT Shielding Requirements, as quoted by name in Soliman et al., Int. J. Med. Phys. Clin. Eng. Radiat. Oncol. 7 (2018) 403 and Alfuraih et al., Dose-Response 19 (2021), both read", note: "the report itself refuses automated access and was not opened (U-310)"}
+  pipe_line:
+    {value: {diameter_cm: 30.0, run_m: 40.0, observer_distance_m: 1.0}, unit: "cm, m", tag: c, name_fa: "خط لوله آموزشی آب خروجی از قلب: قطر، طول مستقیم و فاصله ناظر از محور", ledger: A-628, note: "illustrative; the book states no real pipe size, run or position; used only to turn an activity concentration into activity per metre and a line-source kerma"}
+  hall_air:
+    {value: {volume_m3: 2000.0, air_changes_per_h: [0.0, 0.5, 1.0, 2.0, 4.0]}, unit: "m3, 1/h", tag: c, name_fa: "هوای تالار آموزشی که لوله باریکه در آن باز می‌شود: حجم و تعویض هوا در ساعت", ledger: A-629, note: "illustrative; the book states no hall volume or ventilation rate; used only to turn a production rate into a concentration; not a design or a requirement"}
+  grid:
+    {value: {pfns_points: 394, n_np_integration: "trapezoid on the union of the ENDF and PFNS grids"}, unit: "-", tag: c, name_fa: "گزینه‌های عددی انتگرال میانگین‌گیری سطح مقطع بر طیف شکافت", ledger: A-627, note: "numerical choice, no physical content"}
+  bolt:
+    {value: {mass_g: 10.0, w_Co: 0.0001, w_Mn: 0.01, w_Fe: 0.98, cooling_d: 365.25, position: graphite_row}, unit: "g, -, d", tag: c, name_fa: "پیچ فولادی آموزشی: جرم، کسر جرمی کبالت، منگنز و آهن، و زمان پس از بیرون آمدن از ردیف گرافیت", ledger: A-630, note: "illustrative plain steel irradiated for one cycle (Ch 31) at the graphite row of Chapter 26; no real component"}
+  bolt_fast_flux:
+    {value: {central: 1.0e+13, band: [5.0e+12, 3.0e+13]}, unit: "n/(cm2 s)", tag: c, name_fa: "شار تند معادل طیف شکافت در ردیف گرافیت، برای ساخته شدن منگنز ۵۴ در پیچ: مقدار آموزشی و بازه", ledger: A-633, note: "declared teaching value: the book computes no fast flux for the graphite row (Ch 26 publishes thermal values only); the band is one order of magnitude wide on purpose"}
+  cs134:
+    {value: {f_low: 5.4, f_high: 16.2}, unit: "-", tag: c, name_fa: "نسبت شار حرارتی به اپی‌ترمال در سوخت، برای برآورد سزیم ۱۳۴: مقدار فصل ۲۶ و سه برابر آن", ledger: A-634, note: "lower value = Chapter 26 key position.in-core_fuel_avg.f; three times it stands for resonance self-shielding and a softer spectrum; teaching band, not a measurement"}
+  chart_times:
+    {value: {label: ["1 s", "1 min", "1 h", "1 d", "30 d", "1 a", "10 a", "30 a"], seconds: [1.0, 60.0, 3600.0, 86400.0, 2592000.0, 31557600.0, 315576000.0, 946728000.0]}, unit: s, tag: c, name_fa: "زمان‌های خواندن نمودار شدت بر حسب زمان", ledger: A-631, note: "reading times only"}
+  patient_mc:
+    {value: {length_cm: 155.0, n_hist: 4000000, seed: 32, ring_radius_cm: 100.0, ring_half_height_cm: 10.0, cos_window: 0.1}, unit: "cm, -", tag: c, name_fa: "مونت‌کارلوی بیمار استوانه‌ای: طول، تعداد تاریخچه، دانه و محل شمارش", ledger: A-632, note: "water cylinder of radius A-625 with a mass near 70 kg; uniform activity"}

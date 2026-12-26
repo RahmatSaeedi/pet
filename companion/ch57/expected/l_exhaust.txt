@@ -1,0 +1,14 @@
+Exhaust of the cell: containment air against heat (A-1130)
+air change from Chapter 51 ....... 60.0 1/h
+containment flow ................. 43.2 m3/h
+in-cell equipment heat ........... 350 W
+flow to hold a rise of 5 K ....... 209.0 m3/h
+equivalent air change ............ 290 1/h
+ratio heat flow / containment flow .. 4.84
+rise at the containment flow ..... 24.2 K
+
+photon power of the sources (Chapter 32, peak) .. 3.252e-03 W
+photon power as a share of the equipment heat .. 9.29e-04 %
+1/e time of a release at the air change .. 60.0 s
+time to fall by 10^3 (well mixed) .. 414 s
+time to fall by 10^3 at the heat flow .. 86 s

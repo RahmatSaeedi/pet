@@ -1,0 +1,25 @@
+efficiency E = 1 - P and decontamination factor 1/P:
+  E   0.900000: P  1.000e-01, DF         10.0
+  E   0.990000: P  1.000e-02, DF        100.0
+  E   0.995000: P  5.000e-03, DF        200.0
+  E   0.999000: P  1.000e-03, DF       1000.0
+  E   0.999500: P  5.000e-04, DF       2000.0
+  E   0.999950: P  5.000e-05, DF      20000.0
+  E   0.999999: P  1.000e-06, DF    1000000.0
+
+the same model filter read at four test sizes (um): P and DF
+  d 0.2069: P 1.689e-04, DF 5.920e+03, E 0.999831090
+  d 0.3000: P 5.746e-05, DF 1.740e+04, E 0.999942537
+  d 0.5000: P 1.452e-07, DF 6.886e+06, E 0.999999855
+ratio DF(0.3 um) / DF(worst size) .. 2.94
+worst-size P at double velocity .. 1.349e-03
+ratio of worst-size P, double over base velocity .. 7.989
+DF stage with bypass b = 1e-3 (the rating of the pair) .. 500.3
+the same stage tested at the worst size .. 855.6
+
+questions a rating must answer (counted, not valued):
+  1. which particle size
+  2. which face velocity
+  3. which aerosol (solid, liquid)
+  4. efficiency or penetration, and to how many digits
+  5. frame leakage included or not

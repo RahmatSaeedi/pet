@@ -1,0 +1,36 @@
+Lesson h: spent resin, its activity at changeout, and the hydrogen it makes
+changeout interval (Chapter 55's equation) .. 504.0 d
+changeouts per year .............. 0.7247
+resin mass per changeout (A-992 density) .. 14.00 kg
+resin mass per year .............. 10.15 kg/a
+resin volume per year ............ 14.49 L/a
+
+activity on the bed at changeout, and the energy per decay (book decay data)
+nuclide   A MBq     E_e MeV   E_gamma MeV
+Co-60     49.779    0.0957      2.5037
+Mn-54     49.135    0.0000      0.8346
+Zn-65     23.145    0.0000      0.5591
+total at changeout ............... 122.059 MBq
+Chapter 55 prints ................ 122.06 MBq
+Co-60 share ...................... 0.4078
+Co-60 per gram of resin .......... 3555.7 Bq/g
+
+energy absorbed in the resin per second at changeout
+absorbed gamma fraction (A-992, classroom) .. 0.10
+absorbed power ................... 3.624 uW
+absorbed dose rate in the resin .. 931.920 uGy/h
+dose accumulated by the resin over the interval .. 6.03 Gy
+
+G(H2) (A-992, recalled) .......... 0.45 molecules/100 eV
+hydrogen per absorbed Gy per kg .. 4.6639e-08 mol/J
+hydrogen per Gy per kg, as a volume at 20 C .. 0.0011 mL/(Gy kg)
+hydrogen at the changeout power, per year .. 5.334e-06 mol/a
+= volume at 20 C ................. 0.1283 mL/a
+hydrogen made over one interval .. 0.0947 mL
+
+a closed 200 L drum, free gas 100 L: when would 4 vol % be reached?
+hydrogen volume for 4 % in 100 L (classroom ratio) .. 4.167 L
+time at the changeout power ...... 1.1861e+07 d
+time as years .................... 32473 a
+activity multiple for 4 % in one year .. 32473
+= Co-60 on the bed would then be .. 1616 GBq

@@ -1,0 +1,21 @@
+Constant power: the average fresh standard element
+U-235 atoms N25(0) ............... 9.9923e+23
+fissions per second F_e .......... 1.2940e+16 1/s
+alpha (spectrum-weighted) ........ 0.2005
+U-235 destroyed per second ....... 1.5534e+16 1/s
+time to 5 % (all power from U-235) .. 37.23 d
+time to 5 % (chain model, Pu shares) .. 37.50 d
+flux needed / ANL BOL flux (fresh) .. 0.7871
+r_a at that flux ................. 1.5546e-08 1/s
+same element at 24.2 % (U-235 only) .. 1.0384
+
+Chain model: flux amplitude needed at constant power
+day    B %     amp  amp/amp0  1/(1-B)
+---  -----  ------  --------  -------
+0    0.000  0.7839    1.0000   1.0000
+10   1.336  0.7936    1.0124   1.0135
+20   2.670  0.8032    1.0247   1.0274
+30   4.002  0.8130    1.0372   1.0417
+40   5.332  0.8231    1.0500   1.0563
+50   6.660  0.8334    1.0632   1.0714
+60   7.985  0.8439    1.0767   1.0868

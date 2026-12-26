@@ -1,0 +1,19 @@
+% Chapter 15: the three benchmark states on the 1/k axis. Lengths add up.
+% Numbers: companion/ch15/expected/l_ledger.txt (TECDOC-233 F-1 Table 10).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=0.74mm, y=1mm, font=\small]
+  % 1/k from 0.84 to 1.01 : x = (1/k - 0.84)*1000
+  \draw[cInk, line width=0.8pt] (0,0) -- (172,0);
+  \foreach \v/\l in {10/0.85, 60/0.90, 110/0.95, 160/1.00} {\draw[cInkB] (\v,-1.2) -- (\v,1.2); \node[note, anchor=north] at (\v,-2) {$\l$};}
+  \node[anchor=west, text=cInkB] at (174,0) {$1/k$};
+  \draw[sLimit] (160,1) -- (160,28); \node[note, text=cInk, anchor=north, align=center] at (160,-7) {بحرانی};
+  \foreach \v/\c in {15.94/c1, 139.17/c2, 158.58/c3} {\fill[\c] (\v,0) circle (1.5mm); \draw[\c, line width=0.6pt, densely dotted] (\v,0) -- (\v,30);}
+  \node[anchor=south, align=center] at (15.94,31) {قلب تازه\\ $k=1.168$};
+  \node[anchor=south, align=center] at (126,31) {آغاز چرخه\\ $k=1.021$};
+  \node[anchor=south, align=center] at (167,31) {پایان چرخه\\ $k=1.001$};
+  \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, c2, line width=1.1pt] (15.94,13) -- (139.17,13) node[midway, above, text=cInk] {گام اول: $12\,323\ \mathrm{pcm}$};
+  \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, c3, line width=1.1pt] (139.17,13) -- (158.58,13) node[midway, above, text=cInk, font=\footnotesize] {$1941$};
+  \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, cInk, line width=1.1pt] (15.94,24) -- (158.58,24) node[midway, above, text=cInk] {یک‌باره: $14\,264\ \mathrm{pcm}$};
+\end{tikzpicture}}
+\end{document}

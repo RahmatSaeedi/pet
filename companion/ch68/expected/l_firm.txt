@@ -1,0 +1,60 @@
+share of the pool-wall depth that is left after the waiting time
+base ............................. 0.8306
+one input at a time ('-' = no concrete above the reference even today)
+input                         x0.5  x0.75   x0.9   x1.1  x1.25   x1.5
+---------------------------  -----  -----  -----  -----  -----  -----
+water distance               0.884  0.862  0.845  0.813  0.780  0.687
+water length                 0.000  0.756  0.811  0.844  0.857  0.870
+flux, slow/fast, ref, years  0.819  0.826  0.829  0.832  0.834  0.837
+cobalt trace                 0.841  0.836  0.833  0.829  0.826  0.822
+europium trace               0.803  0.820  0.827  0.834  0.838  0.843
+the 1/e length in concrete does not enter the share at all
+
+change  no concrete  over half    zero     q05     q50     q95
+------  -----------  ---------  ------  ------  ------  ------
+0.10         0.0000     1.0000  0.0000  0.8036  0.8306  0.8489
+0.25         0.0000     1.0000  0.0000  0.7209  0.8297  0.8674
+0.50         0.0505     0.9231  0.0336  0.2951  0.8315  0.8870
+all together, 20000 draws, seed 68; shares of cases with concrete today
+the same with the water distance and the water length known
+change  over half     min     max
+------  ---------  ------  ------
+0.10       1.0000  0.8209  0.8390
+0.25       1.0000  0.8049  0.8492
+0.50       1.0000  0.7634  0.8628
+
+wide ranges, log-uniform: Co 1.1 to 31 ppm, Eu 0.11 to 1.2 ppm (Chapter 59),
+ratio slow/fast 0.05 to 5; first alone, then together
+moved             over half    q05    q95  cm q05  cm q95
+----------------  ---------  -----  -----  ------  ------
+cobalt, europium     1.0000  0.720  0.846   100.0   121.0
+slow/fast ratio      1.0000  0.772  0.850    88.8   134.5
+all three            1.0000  0.672  0.848    78.1   129.7
+
+sum of ratios at the face where exactly half is left .. 39.5
+  = base divided by .............. 1311.1
+  = more water, cm ............... 71.9 cm
+
+form: the published profile with a hump instead of one exponential
+1/e length between 24 and 55 cm, Eu-152 .. 10.83 cm
+tail drawn back to the face over the face value .. 8.02
+depth today ...................... 140.1 cm
+depth after waiting .............. 120.2 cm
+share left ....................... 0.8579
+
+cyclotron wall of Chapter 59: cm left after waiting, flux times 1, 2, 3.9
+  x 1: today, left, year of zero .. 11.3 / 0.0 / 10.7
+  x 2: today, left, year of zero .. 21.7 / 0.0 / 22.0
+  x 3.9: today, left, year of zero .. 31.7 / 3.4 / 34.1
+
+money: bill of a wall of stone (interest alone) against decay alone
+moved: rate, guard, waiting time, share of today's work that is left
+work     change  stone < today  stone < decay
+-------  ------  -------------  -------------
+smooth     0.10         1.0000         1.0000
+smooth     0.25         1.0000         0.9950
+smooth     0.50         1.0000         0.8520
+classes    0.10         1.0000         1.0000
+classes    0.25         1.0000         1.0000
+classes    0.50         1.0000         0.9884
+stone < today whenever the guard costs less per year than the rate

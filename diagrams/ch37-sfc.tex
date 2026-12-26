@@ -1,0 +1,18 @@
+% Chapter 37: two trains with a shared electrical bus and a shared signal.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{c/.style={minimum width=19mm, minimum height=10mm, text width=17mm, align=center}}
+  \node[blkWarn, c] (s) at (10,0) {فرمان مشترک};
+  \node[blkWarn, c] (bus) at (10,-1.8) {تابلو برق مشترک};
+  \node[blkA, c] (pa) at (6,0.9) {پمپ ۱}; \node[blkA, c] (va) at (3,0.9) {شیر ۱}; \node[blkA, c] (ha) at (0,0.9) {مبدل ۱};
+  \node[blkB, c] (pb) at (6,-2.7) {پمپ ۲}; \node[blkB, c] (vb) at (3,-2.7) {شیر ۲}; \node[blkB, c] (hb) at (0,-2.7) {مبدل ۲};
+  \draw[flow] (s) -- (bus);
+  \draw[flow] (bus.west) -- ++(-1.1,0) |- (pa.east);
+  \draw[flow] (bus.west) -- ++(-1.1,0) |- (pb.east);
+  \draw[flow] (pa) -- (va); \draw[flow] (va) -- (ha); \draw[flow] (pb) -- (vb); \draw[flow] (vb) -- (hb);
+  \node[note] at (3,-0.9) {دو ردیف: یکی کافی است};
+  \draw[boundary] (8.7,-2.6) rectangle (11.3,0.75);
+  \node[note] at (10,-3.1) {خرابی هر یک از این دو،\\هر دو ردیف را از کار می‌اندازد};
+\end{tikzpicture}}
+\end{document}

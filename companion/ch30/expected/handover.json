@@ -1,0 +1,316 @@
+{
+ "ch30": {
+  "assay.dc.u_c_rel": {
+   "value": 0.017357767407138798,
+   "unit": "-",
+   "note": "relative combined standard uncertainty, dose-calibrator assay of F-18; relative contributions c_i u_i of the seven inputs (base: the assay result itself): repeat 0.134 % (random); bkg 0.1 % (random); ref 1 % (systematic); set 1.2 % (systematic); geo 0.6 % (systematic); lin 0.4 % (systematic); time 0.158 % (systematic); readings n = 5, decay-correction timing 15 s on the F-18 half-life; independent inputs combined in quadrature; computed (tag m); every input is a teaching value (tag c) except the decay constant and, for HPGe, the emission probability (tag a): this is the arithmetic of assumed uncertainties, not the uncertainty of a real instrument",
+   "tag": "m",
+   "source": "Chapter 30 model (calib.dc_budget, handover.py); inputs: register ch30.assay_inputs",
+   "retrieved": "2026-12-03"
+  },
+  "assay.dc.U_rel": {
+   "value": 0.034715534814277596,
+   "unit": "-",
+   "note": "relative expanded uncertainty U = k u_c with k = 2 (coverage factor of the book's combine(), U/u_c computed from the two keys), dose-calibrator assay of F-18; base: the assay result itself; relative contributions c_i u_i of the seven inputs (base: the assay result itself): repeat 0.134 % (random); bkg 0.1 % (random); ref 1 % (systematic); set 1.2 % (systematic); geo 0.6 % (systematic); lin 0.4 % (systematic); time 0.158 % (systematic); readings n = 5, decay-correction timing 15 s on the F-18 half-life; independent inputs combined in quadrature; computed (tag m); every input is a teaching value (tag c) except the decay constant and, for HPGe, the emission probability (tag a): this is the arithmetic of assumed uncertainties, not the uncertainty of a real instrument",
+   "tag": "m",
+   "source": "Chapter 30 model (calib.dc_budget, handover.py); inputs: register ch30.assay_inputs",
+   "retrieved": "2026-12-03"
+  },
+  "assay.dc.random_rel": {
+   "value": 0.001673320053068151,
+   "unit": "-",
+   "note": "random subtotal (Chapter 17 rule) of dose-calibrator assay of F-18, in quadrature over: repeat, bkg; base: the assay result itself; computed (tag m); inputs tag c",
+   "tag": "m",
+   "source": "Chapter 30 model (calib.dc_budget, handover.py); inputs: register ch30.assay_inputs",
+   "retrieved": "2026-12-03"
+  },
+  "assay.dc.systematic_rel": {
+   "value": 0.01727692360810599,
+   "unit": "-",
+   "note": "systematic-of-unknown-sign subtotal of dose-calibrator assay of F-18, in quadrature over: ref, set, geo, lin, time; base: the assay result itself; computed (tag m); inputs tag c (and tag a for the decay constant and, for HPGe, the emission probability)",
+   "tag": "m",
+   "source": "Chapter 30 model (calib.dc_budget, handover.py); inputs: register ch30.assay_inputs",
+   "retrieved": "2026-12-03"
+  },
+  "assay.hpge.u_c_rel": {
+   "value": 0.013758309785670754,
+   "unit": "-",
+   "note": "relative combined standard uncertainty, HPGe assay of the Lu-177 208.37 keV line; 208.366 keV line of Lu-177, I = 10.41 % (u = 0.384 % of I), live time 1800 s, N = 1409678 counts; relative contributions c_i u_i of the inputs (base: the assay result itself): count 0.0842 % (random); eps 0.669 % (systematic); I 0.384 % (systematic); geo 1 % (systematic); sum 0.5 % (systematic); dead 0.2 % (systematic); time 0.00241 % (systematic); the efficiency term is the degree-4 fit with its own covariance, one number here; computed (tag m); every input is a teaching value (tag c) except the decay constant and, for HPGe, the emission probability (tag a): this is the arithmetic of assumed uncertainties, not the uncertainty of a real instrument",
+   "tag": "m",
+   "source": "Chapter 30 model (calib.hpge_budget, handover.py); inputs: register ch30.hpge_assay_inputs, ch30.calibration_set, ch30.hpge; ENSDF emission probability",
+   "retrieved": "2026-12-03"
+  },
+  "assay.hpge.U_rel": {
+   "value": 0.027516619571341508,
+   "unit": "-",
+   "note": "relative expanded uncertainty U = k u_c with k = 2 (coverage factor of the book's combine(), U/u_c computed from the two keys), HPGe assay of the Lu-177 208.37 keV line; base: the assay result itself; 208.366 keV line of Lu-177, I = 10.41 % (u = 0.384 % of I), live time 1800 s, N = 1409678 counts; relative contributions c_i u_i of the inputs (base: the assay result itself): count 0.0842 % (random); eps 0.669 % (systematic); I 0.384 % (systematic); geo 1 % (systematic); sum 0.5 % (systematic); dead 0.2 % (systematic); time 0.00241 % (systematic); the efficiency term is the degree-4 fit with its own covariance, one number here; computed (tag m); every input is a teaching value (tag c) except the decay constant and, for HPGe, the emission probability (tag a): this is the arithmetic of assumed uncertainties, not the uncertainty of a real instrument",
+   "tag": "m",
+   "source": "Chapter 30 model (calib.hpge_budget, handover.py); inputs: register ch30.hpge_assay_inputs, ch30.calibration_set, ch30.hpge; ENSDF emission probability",
+   "retrieved": "2026-12-03"
+  },
+  "assay.hpge.random_rel": {
+   "value": 0.0008422628855384874,
+   "unit": "-",
+   "note": "random subtotal (Chapter 17 rule) of HPGe assay of the Lu-177 208.37 keV line, in quadrature over: count; base: the assay result itself; computed (tag m); inputs tag c",
+   "tag": "m",
+   "source": "Chapter 30 model (calib.hpge_budget, handover.py); inputs: register ch30.hpge_assay_inputs, ch30.calibration_set, ch30.hpge; ENSDF emission probability",
+   "retrieved": "2026-12-03"
+  },
+  "assay.hpge.systematic_rel": {
+   "value": 0.013732504556348344,
+   "unit": "-",
+   "note": "systematic-of-unknown-sign subtotal of HPGe assay of the Lu-177 208.37 keV line, in quadrature over: eps, I, geo, sum, dead, time; base: the assay result itself; computed (tag m); inputs tag c (and tag a for the decay constant and, for HPGe, the emission probability)",
+   "tag": "m",
+   "source": "Chapter 30 model (calib.hpge_budget, handover.py); inputs: register ch30.hpge_assay_inputs, ch30.calibration_set, ch30.hpge; ENSDF emission probability",
+   "retrieved": "2026-12-03"
+  },
+  "assay.hpge.net_counts": {
+   "value": 1409678.0,
+   "unit": "counts",
+   "note": "net peak area N = G - (B1 + B2)/2 of a SYNTHETIC count record of the Lu-177 208.366 keV line, not a measurement: gross G = 1409711, side windows B1 = 33 and B2 = 33, live time 1800 s, expected background in the window 33.3, true efficiency 0.015063 (teaching curve, tag c) x I = 10.4 % x source 5e+05 Bq (tag c), Poisson draw with a fixed seed; u(N) = 1187.3 is the random term of the budget; computed (tag m)",
+   "tag": "m",
+   "source": "Chapter 30 model (l_h_hpge.count_record); inputs: register ch30.hpge, ch30.hpge_assay_inputs, ch30.background",
+   "retrieved": "2026-12-03"
+  },
+  "limit.Mo-99.A_D_Bq": {
+   "value": 27.100984010978188,
+   "unit": "Bq",
+   "note": "A_D = L_D / (eps I t): Currie detection limit L_D = 15.131 counts (L_C = 6.212; k_alpha = 1.645, k_beta = 1.645; expected background 9.51 counts in a 2.5 FWHM window of 1.488 keV; sideband ratio 0.5) on the 739.5 keV line, I = 12.2 %, live time 1800 s, peak efficiency 0.0025424 (fit x lead transmission 0.5152 for 6 mm Pb); LOOSENESS: published with area fraction 1 inside the window (window-complete definition), a LOWER bound on the limit: the Gaussian area inside 2.5 FWHM is 0.99676, and with it A_D would be 27.19 Bq (+0.33 % on the published value, l_e_window.py); the efficiency fit uncertainty 0.54 % is not propagated into the limit; computed (tag m); inputs: counting time, window, background continuum, efficiency curve, k values and product activity tag c (teaching values), emission probability and half-lives tag a; a teaching result, not an acceptance limit",
+   "tag": "m",
+   "source": "Chapter 30 model (handover.limits, Currie L_D; l_e_mda.py); inputs: register ch30.limits_inputs, ch30.limits_products, ch30.background, ch30.hpge; ENSDF line data",
+   "retrieved": "2026-12-03"
+  },
+  "limit.Mo-99.ratio_to_product": {
+   "value": 2.7100984010978186e-08,
+   "unit": "-",
+   "note": "A_D / product activity in the counted portion (1000 MBq of Tc-99m): ratio of ACTIVITIES, not share of total; base: the Tc-99m activity in the counted portion, a teaching value (tag c); inherits the looseness of A_D (the window-complete definition, a lower bound: +0.33 % with the area fraction); computed (tag m); inputs: counting time, window, background continuum, efficiency curve, k values and product activity tag c (teaching values), emission probability and half-lives tag a; a teaching result, not an acceptance limit",
+   "tag": "m",
+   "source": "Chapter 30 model (handover.limits, Currie L_D; l_e_mda.py); inputs: register ch30.limits_inputs, ch30.limits_products, ch30.background, ch30.hpge; ENSDF line data",
+   "retrieved": "2026-12-03"
+  },
+  "limit.Ge-68.A_D_Bq": {
+   "value": 39.03740754823075,
+   "unit": "Bq",
+   "note": "A_D = L_D / (eps I t): Currie detection limit L_D = 16.036 counts (L_C = 6.665; k_alpha = 1.645, k_beta = 1.645; expected background 10.94 counts in a 2.5 FWHM window of 1.664 keV; sideband ratio 0.5) on the 1077.34 keV line, I = 3.22 %, live time 3600 s, peak efficiency 0.0035436; LOOSENESS: published with area fraction 1 inside the window (window-complete definition), a LOWER bound on the limit: the Gaussian area inside 2.5 FWHM is 0.99676, and with it A_D would be 39.16 Bq (+0.33 % on the published value, l_e_window.py); the efficiency fit uncertainty 0.61 % is not propagated into the limit; the line belongs to the daughter Ga-68, so A_D is in Bq of Ga-68 decays and equals the Ge-68 activity only at secular equilibrium; the product's own Ga-68 uses the same line: after the register wait of 8 h it is still 2.09e+05 x A_D, and it falls to A_D only 27.9 h after elution (l_e_mda.py); computed (tag m); inputs: counting time, window, background continuum, efficiency curve, k values and product activity tag c (teaching values), emission probability and half-lives tag a; a teaching result, not an acceptance limit",
+   "tag": "m",
+   "source": "Chapter 30 model (handover.limits, Currie L_D; l_e_mda.py); inputs: register ch30.limits_inputs, ch30.limits_products, ch30.background, ch30.hpge; ENSDF line data",
+   "retrieved": "2026-12-03"
+  },
+  "limit.Ge-68.ratio_to_product": {
+   "value": 3.5168835629036716e-08,
+   "unit": "-",
+   "note": "A_D / product activity in the counted portion (1110 MBq of Ga-68 at elution): ratio of ACTIVITIES, not share of total; base: the Ga-68 activity in the counted portion, a teaching value (tag c); inherits the looseness of A_D (the window-complete definition, a lower bound: +0.33 % with the area fraction); the line belongs to the daughter Ga-68, so A_D is in Bq of Ga-68 decays and equals the Ge-68 activity only at secular equilibrium; the product's own Ga-68 uses the same line: after the register wait of 8 h it is still 2.09e+05 x A_D, and it falls to A_D only 27.9 h after elution (l_e_mda.py); computed (tag m); inputs: counting time, window, background continuum, efficiency curve, k values and product activity tag c (teaching values), emission probability and half-lives tag a; a teaching result, not an acceptance limit",
+   "tag": "m",
+   "source": "Chapter 30 model (handover.limits, Currie L_D; l_e_mda.py); inputs: register ch30.limits_inputs, ch30.limits_products, ch30.background, ch30.hpge; ENSDF line data",
+   "retrieved": "2026-12-03"
+  },
+  "limit.Lu-177m.A_D_Bq": {
+   "value": 3.10931001425494,
+   "unit": "Bq",
+   "note": "A_D = L_D / (eps I t): Currie detection limit L_D = 29.290 counts (L_C = 13.292; k_alpha = 1.645, k_beta = 1.645; expected background 43.53 counts in a 2.5 FWHM window of 1.273 keV; sideband ratio 0.5) on the 378.5 keV line, I = 29.4 %, live time 3600 s, peak efficiency 0.0089002; LOOSENESS: published with area fraction 1 inside the window (window-complete definition), a LOWER bound on the limit: the Gaussian area inside 2.5 FWHM is 0.99676, and with it A_D would be 3.119 Bq (+0.33 % on the published value, l_e_window.py); the efficiency fit uncertainty 0.5 % is not propagated into the limit; computed (tag m); inputs: counting time, window, background continuum, efficiency curve, k values and product activity tag c (teaching values), emission probability and half-lives tag a; a teaching result, not an acceptance limit",
+   "tag": "m",
+   "source": "Chapter 30 model (handover.limits, Currie L_D; l_e_mda.py); inputs: register ch30.limits_inputs, ch30.limits_products, ch30.background, ch30.hpge; ENSDF line data",
+   "retrieved": "2026-12-03"
+  },
+  "limit.Lu-177m.ratio_to_product": {
+   "value": 3.10931001425494e-06,
+   "unit": "-",
+   "note": "A_D / product activity in the counted portion (1 MBq of Lu-177): ratio of ACTIVITIES, not share of total; base: the Lu-177 activity in the counted portion, a teaching value (tag c); inherits the looseness of A_D (the window-complete definition, a lower bound: +0.33 % with the area fraction); computed (tag m); inputs: counting time, window, background continuum, efficiency curve, k values and product activity tag c (teaching values), emission probability and half-lives tag a; a teaching result, not an acceptance limit",
+   "tag": "m",
+   "source": "Chapter 30 model (handover.limits, Currie L_D; l_e_mda.py); inputs: register ch30.limits_inputs, ch30.limits_products, ch30.background, ch30.hpge; ENSDF line data",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Mo-99.ratio.t0h": {
+   "value": 0.0001,
+   "unit": "-",
+   "note": "A(Mo-99)/A(Tc-99m) at the reference time (elution): this is the teaching starting ratio x0 itself, an assumption of the book reappearing unchanged (tag c), not a computed result; register ch30.mo99_eluate (x_e); base: the Tc-99m activity at that time",
+   "tag": "c",
+   "source": "register ch30.mo99_eluate (x_e)",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Mo-99.share.t0h": {
+   "value": 9.999000099990002e-05,
+   "unit": "-",
+   "note": "A(Mo-99)/(A(Mo-99)+A(Tc-99m)) at 0 h after elution: share of total activity, x/(1+x) of the ratio at the same time; A(Mo-99)/A(Tc-99m) at 0 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.8764, half-lives 65.924 h (Mo-99) and 6.0072 h (Tc-99m), evaluated (tag a); starting ratio x0 = 0.0001 at elution is a teaching value (tag c, register ch30.mo99_eluate (x_e), not a label value and not a limit); growth factor ratio(t)/x0 = 1; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register ch30.mo99_eluate (x_e), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Mo-99.ratio.t6h": {
+   "value": 0.00018760075856114733,
+   "unit": "-",
+   "note": "A(Mo-99)/A(Tc-99m) at 6 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.8764, half-lives 65.924 h (Mo-99) and 6.0072 h (Tc-99m), evaluated (tag a); starting ratio x0 = 0.0001 at elution is a teaching value (tag c, register ch30.mo99_eluate (x_e), not a label value and not a limit); growth factor ratio(t)/x0 = 1.876; computed (tag m): its LEVEL rests on the assumed x0 (tag c), only the growth factor is physics",
+   "tag": "m",
+   "source": "Chapter 30 model (model.mo_tc_ratio, Chapter 4 regrowth formula); inputs: register ch30.mo99_eluate (x_e), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Mo-99.share.t6h": {
+   "value": 0.0001875655711177257,
+   "unit": "-",
+   "note": "A(Mo-99)/(A(Mo-99)+A(Tc-99m)) at 6 h after elution: share of total activity, x/(1+x) of the ratio at the same time; A(Mo-99)/A(Tc-99m) at 6 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.8764, half-lives 65.924 h (Mo-99) and 6.0072 h (Tc-99m), evaluated (tag a); starting ratio x0 = 0.0001 at elution is a teaching value (tag c, register ch30.mo99_eluate (x_e), not a label value and not a limit); growth factor ratio(t)/x0 = 1.876; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register ch30.mo99_eluate (x_e), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Mo-99.ratio.t12h": {
+   "value": 0.0003519144030700234,
+   "unit": "-",
+   "note": "A(Mo-99)/A(Tc-99m) at 12 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.8764, half-lives 65.924 h (Mo-99) and 6.0072 h (Tc-99m), evaluated (tag a); starting ratio x0 = 0.0001 at elution is a teaching value (tag c, register ch30.mo99_eluate (x_e), not a label value and not a limit); growth factor ratio(t)/x0 = 3.519; computed (tag m): its LEVEL rests on the assumed x0 (tag c), only the growth factor is physics",
+   "tag": "m",
+   "source": "Chapter 30 model (model.mo_tc_ratio, Chapter 4 regrowth formula); inputs: register ch30.mo99_eluate (x_e), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Mo-99.share.t12h": {
+   "value": 0.0003517906028900018,
+   "unit": "-",
+   "note": "A(Mo-99)/(A(Mo-99)+A(Tc-99m)) at 12 h after elution: share of total activity, x/(1+x) of the ratio at the same time; A(Mo-99)/A(Tc-99m) at 12 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.8764, half-lives 65.924 h (Mo-99) and 6.0072 h (Tc-99m), evaluated (tag a); starting ratio x0 = 0.0001 at elution is a teaching value (tag c, register ch30.mo99_eluate (x_e), not a label value and not a limit); growth factor ratio(t)/x0 = 3.519; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register ch30.mo99_eluate (x_e), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Mo-99.ratio.t24h": {
+   "value": 0.0012376800215846764,
+   "unit": "-",
+   "note": "A(Mo-99)/A(Tc-99m) at 24 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.8764, half-lives 65.924 h (Mo-99) and 6.0072 h (Tc-99m), evaluated (tag a); starting ratio x0 = 0.0001 at elution is a teaching value (tag c, register ch30.mo99_eluate (x_e), not a label value and not a limit); growth factor ratio(t)/x0 = 12.38; computed (tag m): its LEVEL rests on the assumed x0 (tag c), only the growth factor is physics",
+   "tag": "m",
+   "source": "Chapter 30 model (model.mo_tc_ratio, Chapter 4 regrowth formula); inputs: register ch30.mo99_eluate (x_e), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Mo-99.share.t24h": {
+   "value": 0.0012361500633475903,
+   "unit": "-",
+   "note": "A(Mo-99)/(A(Mo-99)+A(Tc-99m)) at 24 h after elution: share of total activity, x/(1+x) of the ratio at the same time; A(Mo-99)/A(Tc-99m) at 24 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.8764, half-lives 65.924 h (Mo-99) and 6.0072 h (Tc-99m), evaluated (tag a); starting ratio x0 = 0.0001 at elution is a teaching value (tag c, register ch30.mo99_eluate (x_e), not a label value and not a limit); growth factor ratio(t)/x0 = 12.38; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register ch30.mo99_eluate (x_e), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Ge-68.ratio.t0h": {
+   "value": 0.0002,
+   "unit": "-",
+   "note": "A(Ge-68)/A(Ga-68) at the reference time (elution): this is the teaching starting ratio x0 itself, an assumption of the book reappearing unchanged (tag c), not a computed result; register gen_ge68.breakthrough_teaching (Chapter 4); base: the Ga-68 activity at that time",
+   "tag": "c",
+   "source": "register gen_ge68.breakthrough_teaching (Chapter 4)",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Ge-68.share.t0h": {
+   "value": 0.00019996000799840034,
+   "unit": "-",
+   "note": "A(Ge-68)/(A(Ge-68)+A(Ga-68)) at 0 h after elution: share of total activity, x/(1+x) of the ratio at the same time; A(Ge-68)/A(Ga-68) at 0 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 1, half-lives 6502.8 h (Ge-68) and 1.1285 h (Ga-68), evaluated (tag a); starting ratio x0 = 0.0002 at elution is a teaching value (tag c, register gen_ge68.breakthrough_teaching (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 1; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register gen_ge68.breakthrough_teaching (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Ge-68.ratio.t1h": {
+   "value": 0.00036954077150580153,
+   "unit": "-",
+   "note": "A(Ge-68)/A(Ga-68) at 1 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 1, half-lives 6502.8 h (Ge-68) and 1.1285 h (Ga-68), evaluated (tag a); starting ratio x0 = 0.0002 at elution is a teaching value (tag c, register gen_ge68.breakthrough_teaching (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 1.848; computed (tag m): its LEVEL rests on the assumed x0 (tag c), only the growth factor is physics",
+   "tag": "m",
+   "source": "Chapter 30 model (model.mo_tc_ratio, Chapter 4 regrowth formula); inputs: register gen_ge68.breakthrough_teaching (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Ge-68.share.t1h": {
+   "value": 0.00036940426156998344,
+   "unit": "-",
+   "note": "A(Ge-68)/(A(Ge-68)+A(Ga-68)) at 1 h after elution: share of total activity, x/(1+x) of the ratio at the same time; A(Ge-68)/A(Ga-68) at 1 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 1, half-lives 6502.8 h (Ge-68) and 1.1285 h (Ga-68), evaluated (tag a); starting ratio x0 = 0.0002 at elution is a teaching value (tag c, register gen_ge68.breakthrough_teaching (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 1.848; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register gen_ge68.breakthrough_teaching (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Ge-68.ratio.t2h": {
+   "value": 0.0006827037539272042,
+   "unit": "-",
+   "note": "A(Ge-68)/A(Ga-68) at 2 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 1, half-lives 6502.8 h (Ge-68) and 1.1285 h (Ga-68), evaluated (tag a); starting ratio x0 = 0.0002 at elution is a teaching value (tag c, register gen_ge68.breakthrough_teaching (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 3.414; computed (tag m): its LEVEL rests on the assumed x0 (tag c), only the growth factor is physics",
+   "tag": "m",
+   "source": "Chapter 30 model (model.mo_tc_ratio, Chapter 4 regrowth formula); inputs: register gen_ge68.breakthrough_teaching (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Ge-68.share.t2h": {
+   "value": 0.0006822379874920717,
+   "unit": "-",
+   "note": "A(Ge-68)/(A(Ge-68)+A(Ga-68)) at 2 h after elution: share of total activity, x/(1+x) of the ratio at the same time; A(Ge-68)/A(Ga-68) at 2 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 1, half-lives 6502.8 h (Ge-68) and 1.1285 h (Ga-68), evaluated (tag a); starting ratio x0 = 0.0002 at elution is a teaching value (tag c, register gen_ge68.breakthrough_teaching (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 3.414; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register gen_ge68.breakthrough_teaching (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Ge-68.ratio.t4h": {
+   "value": 0.002327709249588664,
+   "unit": "-",
+   "note": "A(Ge-68)/A(Ga-68) at 4 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 1, half-lives 6502.8 h (Ge-68) and 1.1285 h (Ga-68), evaluated (tag a); starting ratio x0 = 0.0002 at elution is a teaching value (tag c, register gen_ge68.breakthrough_teaching (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 11.64; computed (tag m): its LEVEL rests on the assumed x0 (tag c), only the growth factor is physics",
+   "tag": "m",
+   "source": "Chapter 30 model (model.mo_tc_ratio, Chapter 4 regrowth formula); inputs: register gen_ge68.breakthrough_teaching (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Ge-68.share.t4h": {
+   "value": 0.002322303602013903,
+   "unit": "-",
+   "note": "A(Ge-68)/(A(Ge-68)+A(Ga-68)) at 4 h after elution: share of total activity, x/(1+x) of the ratio at the same time; A(Ge-68)/A(Ga-68) at 4 h after elution; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 1, half-lives 6502.8 h (Ge-68) and 1.1285 h (Ga-68), evaluated (tag a); starting ratio x0 = 0.0002 at elution is a teaching value (tag c, register gen_ge68.breakthrough_teaching (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 11.64; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register gen_ge68.breakthrough_teaching (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Lu-177m.ratio.t0d": {
+   "value": 0.0002,
+   "unit": "-",
+   "note": "A(Lu-177m)/A(Lu-177) at the reference time (EOB): this is the teaching starting ratio x0 itself, an assumption of the book reappearing unchanged (tag c), not a computed result; register chains04.lu177m_ratio_eob (Chapter 4); base: the Lu-177 activity at that time",
+   "tag": "c",
+   "source": "register chains04.lu177m_ratio_eob (Chapter 4)",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Lu-177m.share.t0d": {
+   "value": 0.00019996000799840034,
+   "unit": "-",
+   "note": "A(Lu-177m)/(A(Lu-177m)+A(Lu-177)) at 0 d after EOB: share of total activity, x/(1+x) of the ratio at the same time; A(Lu-177m)/A(Lu-177) at 0 d after EOB; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.227, half-lives 160.4 d (Lu-177m) and 6.6443 d (Lu-177), evaluated (tag a); starting ratio x0 = 0.0002 at EOB is a teaching value (tag c, register chains04.lu177m_ratio_eob (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 1; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register chains04.lu177m_ratio_eob (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Lu-177m.ratio.t7d": {
+   "value": 0.0004027332098126136,
+   "unit": "-",
+   "note": "A(Lu-177m)/A(Lu-177) at 7 d after EOB; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.227, half-lives 160.4 d (Lu-177m) and 6.6443 d (Lu-177), evaluated (tag a); starting ratio x0 = 0.0002 at EOB is a teaching value (tag c, register chains04.lu177m_ratio_eob (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 2.014; computed (tag m): its LEVEL rests on the assumed x0 (tag c), only the growth factor is physics",
+   "tag": "m",
+   "source": "Chapter 30 model (model.mo_tc_ratio, Chapter 4 regrowth formula); inputs: register chains04.lu177m_ratio_eob (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Lu-177m.share.t7d": {
+   "value": 0.00040257108106895695,
+   "unit": "-",
+   "note": "A(Lu-177m)/(A(Lu-177m)+A(Lu-177)) at 7 d after EOB: share of total activity, x/(1+x) of the ratio at the same time; A(Lu-177m)/A(Lu-177) at 7 d after EOB; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.227, half-lives 160.4 d (Lu-177m) and 6.6443 d (Lu-177), evaluated (tag a); starting ratio x0 = 0.0002 at EOB is a teaching value (tag c, register chains04.lu177m_ratio_eob (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 2.014; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register chains04.lu177m_ratio_eob (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Lu-177m.ratio.t14d": {
+   "value": 0.0008109307254291883,
+   "unit": "-",
+   "note": "A(Lu-177m)/A(Lu-177) at 14 d after EOB; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.227, half-lives 160.4 d (Lu-177m) and 6.6443 d (Lu-177), evaluated (tag a); starting ratio x0 = 0.0002 at EOB is a teaching value (tag c, register chains04.lu177m_ratio_eob (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 4.055; computed (tag m): its LEVEL rests on the assumed x0 (tag c), only the growth factor is physics",
+   "tag": "m",
+   "source": "Chapter 30 model (model.mo_tc_ratio, Chapter 4 regrowth formula); inputs: register chains04.lu177m_ratio_eob (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Lu-177m.share.t14d": {
+   "value": 0.0008102736496306971,
+   "unit": "-",
+   "note": "A(Lu-177m)/(A(Lu-177m)+A(Lu-177)) at 14 d after EOB: share of total activity, x/(1+x) of the ratio at the same time; A(Lu-177m)/A(Lu-177) at 14 d after EOB; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.227, half-lives 160.4 d (Lu-177m) and 6.6443 d (Lu-177), evaluated (tag a); starting ratio x0 = 0.0002 at EOB is a teaching value (tag c, register chains04.lu177m_ratio_eob (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 4.055; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register chains04.lu177m_ratio_eob (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Lu-177m.ratio.t21d": {
+   "value": 0.0016327042204305363,
+   "unit": "-",
+   "note": "A(Lu-177m)/A(Lu-177) at 21 d after EOB; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.227, half-lives 160.4 d (Lu-177m) and 6.6443 d (Lu-177), evaluated (tag a); starting ratio x0 = 0.0002 at EOB is a teaching value (tag c, register chains04.lu177m_ratio_eob (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 8.164; computed (tag m): its LEVEL rests on the assumed x0 (tag c), only the growth factor is physics",
+   "tag": "m",
+   "source": "Chapter 30 model (model.mo_tc_ratio, Chapter 4 regrowth formula); inputs: register chains04.lu177m_ratio_eob (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  },
+  "impurity.Lu-177m.share.t21d": {
+   "value": 0.0016300428426019376,
+   "unit": "-",
+   "note": "A(Lu-177m)/(A(Lu-177m)+A(Lu-177)) at 21 d after EOB: share of total activity, x/(1+x) of the ratio at the same time; A(Lu-177m)/A(Lu-177) at 21 d after EOB; Chapter 4 regrowth formula with parent-to-daughter feed fraction b = 0.227, half-lives 160.4 d (Lu-177m) and 6.6443 d (Lu-177), evaluated (tag a); starting ratio x0 = 0.0002 at EOB is a teaching value (tag c, register chains04.lu177m_ratio_eob (Chapter 4), not a label value and not a limit); growth factor ratio(t)/x0 = 8.164; computed (tag m), rests on the assumed x0 (tag c)",
+   "tag": "m",
+   "source": "Chapter 30 model (model.share_from_ratio on mo_tc_ratio); inputs: register chains04.lu177m_ratio_eob (Chapter 4), evaluated half-lives",
+   "retrieved": "2026-12-03"
+  }
+ }
+}

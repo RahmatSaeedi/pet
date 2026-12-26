@@ -1,0 +1,26 @@
+Common factors of the two foils
+target nuclei N_t (each foil) .... 2.61336e+16
+F_s, F_d, F_c .................... 1.78510e-03, 0.978788, 0.997325
+denominator eps I_g N_t F_s F_d F_c t_l .. 3.84063e+14 s
+
+foil  counts C        r 1/s  u_cnt %   r true 1/s
+----  --------  -----------  -------  -----------
+bare   4592851  1.19586e-08   0.0467  1.19563e-08
+Cd     3415193  8.89227e-09   0.0541  8.89815e-09
+
+Hogdahl convention, F_Cd = 1, thin foils (G = 1)
+Cd ratio R_Cd .................... 1.34483
+thermal fraction of the bare rate 1 - 1/R_Cd .. 0.2564
+phi_epi = r_Cd / I0 .............. 5.7370e+12 1/(cm2 s)
+phi_th = (r_bare - r_Cd) / sigma0 .. 3.1083e+13 1/(cm2 s)
+f = phi_th / phi_epi ............. 5.418
+wrong: r_bare / sigma0 ........... 1.2122e+14 1/(cm2 s)
+
+Counting (Poisson) part of the uncertainty only
+u_rel R_Cd ....................... 0.071 %
+u_rel phi_epi .................... 0.054 %
+u_rel phi_th ..................... 0.240 %
+
+true phi_th, phi_epi of the record .. 3.1000e+13, 5.7407e+12
+ratio measured/true phi_th ....... 1.0027
+ratio measured/true phi_epi ...... 0.9993

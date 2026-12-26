@@ -1,0 +1,22 @@
+% Chapter 25, central figure of lesson f-sa: activity and specific activity of
+% the same 60 % target against the irradiation time, each divided by its own
+% maximum. Two maxima on two days: 12.5 d and 17.2 d.
+% Data: diagrams/data/ch25-sa2.csv, ch25-sa-pts.csv (companion/ch25/l_e_sa.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=28, ymin=0, ymax=1.27, xtick={0,7,12.48,17.18,21,28},
+      xticklabels={0,7,12.5,17.2,21,28},
+      xlabel={زمان تابش $T$ (روز)}, ylabel={مقدار تقسیم بر بیشینه خودش}]
+    \addplot[s1] table[x=t_d, y=activity, col sep=comma] {data/ch25-sa2.csv};
+    \addplot[s2] table[x=t_d, y=sa, col sep=comma] {data/ch25-sa2.csv};
+    \draw[cInkB, densely dotted] (axis cs:12.48,0) -- (axis cs:12.48,1);
+    \draw[cInkB, densely dotted] (axis cs:17.18,0) -- (axis cs:17.18,1);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] table[x=t_d, y=y, col sep=comma] {data/ch25-sa-pts.csv};
+    \node[note, anchor=south east] at (axis cs:13.4,1.09) {بیشینه فعالیت};
+    \node[note, anchor=south west] at (axis cs:15.4,1.09) {بیشینه فعالیت ویژه};
+    \node[note, anchor=north west] at (axis cs:21.4,0.76) {فعالیت $A$};
+    \node[note, anchor=south east] at (axis cs:28,0.98) {فعالیت ویژه $\mathrm{SA}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

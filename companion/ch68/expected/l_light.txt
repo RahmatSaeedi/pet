@@ -1,0 +1,42 @@
+Lesson d-light: Al-6061 box, graphite and beryllium
+T a  Al Co-60      S_Al   gr C-14      S_gr    Be H-3      S_Be
+---  --------  --------  --------  --------  --------  --------
+0    2.99e+07  2.99e+07  5.47e+05  5.47e+04  5.52e+10  5.52e+08
+5    1.55e+07  1.55e+07  5.47e+05  5.47e+04  4.17e+10  4.17e+08
+10   8.02e+06  8.02e+06  5.47e+05  5.47e+04  3.14e+10  3.14e+08
+30   5.78e+05  5.78e+05  5.45e+05  5.45e+04  1.02e+10  1.02e+08
+50   4.17e+04  4.17e+04  5.44e+05  5.44e+04  3.31e+09  3.31e+07
+100  5.81e+01  5.81e+01  5.41e+05  5.41e+04  1.99e+08  1.99e+06
+
+Chapter 24 H-3 per cm3 after 10 a (reflector) .. 5.726e+19 1/cm3
+Chapter 24 H-3 per cm3 after 5 a .. 2.710e+19 1/cm3
+Be density (Ch 24) ............... 1.85 g/cm3
+Be piece volume at 370 kg ........ 2.000e+05 cm3
+tritium in the Be set, shutdown .. 2.042e+04 TBq
+H-3 per cm3 extended to 40 a (constant production) .. 1.324e+20 1/cm3
+  the 10 a row is low by this factor .. 2.31
+
+C-13 atoms per g of graphite ..... 5.315e+20
+atoms x cross section, C-13 (b) .. 7.281e+17
+atoms x cross section, N-14 (b) .. 1.568e+18
+N-14 atoms per g of graphite (20 wppm) .. 8.567e+17
+graphite N-14(n,p) rate per atom .. 1.098e-10 1/s
+fraction of N-14 converted in the life .. 0.1180
+
+N wppm  C-14 Bq/g  / base          S  class
+------  ---------  ------  ---------  -----
+0.0     1.805e+05   0.330  1.805e+04      D
+2.0     2.172e+05   0.397  2.172e+04      D
+5.0     2.722e+05   0.497  2.722e+04      D
+10.0    3.639e+05   0.665  3.639e+04      D
+20.0    5.472e+05   1.000  5.472e+04      D
+80.0    1.647e+06   3.010  1.647e+05      D
+
+Co wppm in Al  Co-60 Bq/g  a to S=1e4
+-------------  ----------  ----------
+1               2.988e+06        43.3
+10              2.988e+07        60.9
+100             2.988e+08        78.4
+
+C-14 alone: S at shutdown ........ 5.472e+04
+C-14 alone: time to S = class D/C boundary .. 13977 a

@@ -1,0 +1,22 @@
+Poisson mu = 4, capacity C = 6: p_k = p_(k-1) mu / k
+  k        0       1       2       3       4       5       6
+  p_k 0.0183  0.0733  0.1465  0.1954  0.1954  0.1563  0.1042
+P(K <= C) ........................ 0.8893
+P(K > C) ......................... 0.1107
+
+Year 6 (P50 of WE 1-5 / 250 d): mu = 18.41, C = 18
+P(K > C) ......................... 0.476
+mean excess per day E[max(K-C,0)] .. 1.91
+mean idle slots per day E[max(C-K,0)] .. 1.50
+net growth of waiting list per day .. 0.41
+net growth per year (250 d) ...... 103
+share of days with empty places, P(K < C) .. 0.431
+mean empty places on such a day .. 3.5
+P(K > C) for mu = C = 18 ......... 0.438
+P(K > C) for mu = 15, C = 18 ..... 0.181
+  mean excess per day ............ 0.52
+
+Pooling: two separate lists (mu = C = 9 each) vs one (mu = C = 18)
+separate: P(K > C) per list ...... 0.413
+separate: excess per day, both ... 2.37
+pooled: excess per day ........... 1.68

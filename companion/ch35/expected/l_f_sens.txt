@@ -1,0 +1,32 @@
+base t* (mm) ..................... 1.1231
+base transmission ................ 0.3253
+base protection cost ............. 2630.2
+base dose cost ................... 2341.9
+c/mu (closed form for the dose cost) .. 2341.9
+
+change    t* (mm)  shift (mm)   B(t*)  total cost
+--------  -------  ----------  ------  ----------
+alpha x2   1.8163     +0.6931  0.1626      6595.3
+alpha /2   0.4300     -0.6931  0.6505      3348.8
+S0 x2      1.8163     +0.6931  0.1626      6595.3
+S0 /2      0.4300     -0.6931  0.6505      3348.8
+c x2       0.4300     -0.6931  0.6505      6697.7
+c /2       1.8163     +0.6931  0.1626      3297.7
+mu x1.5    1.0191     -0.1041  0.2168      3947.7
+mu /1.5    1.0765     -0.0466  0.4879      6033.8
+
+shift per e-fold of alpha (1/mu, mm) .. 1.0000
+alpha factor for one extra mm .... 2.7183
+
+alpha S0 / c (mm) ................ 3.0745
+mu of the peak of t*(mu): e / (alpha S0 / c) (1/mm) .. 0.8841
+t* at the peak = 1/mu (mm) ....... 1.1310
+mu below which no wall pays: c / (alpha S0) (1/mm) .. 0.3253
+slope dt*/dmu at the base = (1 - mu t*)/mu^2 (mm per 1/mm) .. -0.1231
+
+mu (1/mm)  t* (mm)   B(t*)  optimal cost  base wall, extra cost (%)
+---------  -------  ------  ------------  -------------------------
+0.6000      1.0205  0.5421        6293.0                       0.12
+1.0000      1.1231  0.3253        4972.1                       0.00
+0.8841      1.1310  0.3679        5297.5                       0.00
+1.5000      1.0191  0.2168        3947.7                       0.46

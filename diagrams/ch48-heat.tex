@@ -1,0 +1,11 @@
+% Chapter 48: decay energy against the heat the pool takes to 100 C
+% Numbers and data: companion/ch48/l_a.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, xmin=1, xmax=1000, ymin=0, ymax=130, xtick={1,10,100,1000}, xticklabels={$1$,$10$,$100$,$1000$}, xlabel={روز پس از خاموشی}, ylabel={گرمای جمع‌شده (گیگاژول)}]
+    \addplot[s1, unbounded coords=discard, x filter/.code={\ifdim\pgfmathresult pt<0pt\def\pgfmathresult{nan}\fi}] table[x=d, y=one, col sep=comma] {data/ch48-heat.csv}; \addplot[s2, unbounded coords=discard, x filter/.code={\ifdim\pgfmathresult pt<0pt\def\pgfmathresult{nan}\fi}, restrict y to domain=0:130] table[x=d, y=ten, col sep=comma] {data/ch48-heat.csv}; \addplot[sLimit] coordinates {(1,51.5) (1000,51.5)};
+    \node[note, anchor=south west] at (axis cs:1.1,51.5) {گرمای لازم تا $100$ درجه: $51.5$}; \node[note, text=cInk, anchor=north west] at (axis cs:120,46) {پس از یک چرخه}; \node[note, text=cInk, anchor=south east] at (axis cs:85,88) {پس از ده چرخه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+Filter efficiency and decontamination factor DF = 1/(1-eta)
+group         eta    DF
+---------  ------  ----
+noble      0.0000     1
+halogen    0.9500    20
+alkali     0.9990  1000
+tellurium  0.9990  1000
+other      0.9990  1000
+
+I-131 released by the vented path against the iodine filter efficiency
+eta      I-131 Bq
+-----  ----------
+0      7.1610e+10
+0.9    7.1610e+09
+0.95   3.5805e+09
+0.99   7.1610e+08
+0.999  7.1610e+07
+efficiency 0.95 -> 0.90 doubles the release: 2.000

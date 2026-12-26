@@ -1,0 +1,26 @@
+axial shape (1 cm layers, quadratic smoothing over 11) and the wall temperature it gives
+s: distance from the middle along the flow (down); T_w = 38 + F (9.626 x share above + q f/h), q = 22.93 W/cm2, h = 17011; the three end layers are left out
+
+== water trap, rods out
+column                                      peak   at s  upper half   hottest wall for F = 1.876 and 2.10: T_w, share above, s
+core                                1.272 +-0.001   -0.5       0.501      80.5 0.637   6.5   85.6 0.637   6.5
+edge strip above the trap           1.293 +-0.007   -0.5       0.502      81.0 0.660   7.5   86.1 0.660   7.5
+central 8 plates above the trap     1.280 +-0.007   -1.5       0.501      80.5 0.658   7.5   85.6 0.658   7.5
+element above the trap              1.275 +-0.000   -0.5       0.500      80.6 0.637   6.5   85.6 0.637   6.5
+control element                     1.278 +-0.002   -0.5       0.501      80.5 0.637   6.5   85.6 0.637   6.5
+
+== water trap, four blades half in
+column                                      peak   at s  upper half   hottest wall for F = 1.876 and 2.10: T_w, share above, s
+core                                1.453 +-0.001    9.5       0.366      86.0 0.682  13.5   91.8 0.682  13.5
+edge strip above the trap           1.415 +-0.006    7.5       0.394      85.2 0.703  13.5   90.9 0.703  13.5
+central 8 plates above the trap     1.384 +-0.001    7.5       0.395      84.8 0.722  14.5   90.4 0.722  14.5
+element above the trap              1.456 +-0.002    9.5       0.366      86.1 0.659  12.5   91.8 0.659  12.5
+control element                     1.628 +-0.003    9.5       0.296      89.6 0.616  12.5   95.8 0.616  12.5
+
+== aluminium block, rods out
+column                                      peak   at s  upper half   hottest wall for F = 1.876 and 2.10: T_w, share above, s
+core                                1.264 +-0.001    0.5       0.500      80.4 0.635   6.5   85.4 0.635   6.5
+edge strip above the trap           1.256 +-0.003    1.5       0.502      79.8 0.655   7.5   84.8 0.655   7.5
+central 8 plates above the trap     1.264 +-0.001    0.5       0.501      80.1 0.656   7.5   85.1 0.656   7.5
+element above the trap              1.263 +-0.006   -0.5       0.501      80.2 0.656   7.5   85.3 0.656   7.5
+control element                     1.265 +-0.002   -0.5       0.499      80.5 0.655   7.5   85.6 0.655   7.5

@@ -1,0 +1,43 @@
+Lesson j1: laminated barriers and floors
+target B (wall of WE 34-1) ....... 0.04652
+existing concrete (cm) ........... 10.0
+lead alone, slab MC (mm) ......... 21.06
+B of the concrete alone (slab MC) .. 0.3814
+product rule: lead after existing concrete (mm) .. 14.80
+
+lead mm   B(concrete->lead)   B(lead->concrete)
+    0.0             0.3800             0.3800
+    2.5             0.1814             0.2655
+    5.0             0.1133             0.1859
+    7.5             0.0735             0.1280
+   10.0             0.0483             0.0881
+   12.5             0.0319             0.0601
+   15.0             0.0212             0.0404
+   17.5             0.0140             0.0279
+   20.0             0.0095             0.0188
+
+lead needed, concrete on the source side (mm) .. 10.23
+lead needed, lead on the source side (mm) .. 14.11
+product-rule excess vs concrete-first (mm) .. 4.57
+product-rule excess vs lead-first (mm) .. 0.69
+
+Floors (A-673 geometry): distance, B, existing slab B, lead on top
+above  d=4.20 m  T=1.00  B= 0.1313  slab B= 0.0918
+       slab alone: dose under the teaching goal
+below  d=2.80 m  T=0.25  B= 0.2334  slab B= 0.0918
+       slab alone: dose under the teaching goal
+same floors if the goal were 10x tighter (P_B/10):
+above  B= 0.0131 lead on the slab, product rule: 13.75 mm
+below  B= 0.0233 lead on the slab, product rule:  9.94 mm
+
+Plane-beam slab versus Chapter 33 point-source buildup (concrete, 0.5 MeV)
+mu used for depth, Ch 33, no coherent (1/cm) .. 0.202175
+this chapter's mu, total with coherent (1/cm) .. 0.203115
+(Chapter 33 table is at 0.5 MeV; slab MC here at 0.511 MeV)
+histories per depth: n = 100000; se = relative std. error of B_slab
+mfp   B_point   B_slab   slab/point-1 (%)   se (%)
+  1     2.293    1.882      -17.9              0.2
+  2     4.166    2.835      -31.9              0.3
+  4     9.590    5.227      -45.5              0.4
+  7    22.006    9.784      -55.5              1.4
+ 10    41.288   16.611      -59.8              3.5

@@ -1,0 +1,170 @@
+{
+ "link.cost_as_built": {
+  "value": 291.57507503859404,
+  "unit": "weight m",
+  "note": "sum over pairs of link weight times distance for the as-built arrangement [5, 3, 0, 1, 4, 2] of six elements; weights from frequency and importance matrices (tag c, A-863)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "link.cost_best": {
+  "value": 173.6481356189939,
+  "unit": "weight m",
+  "note": "minimum of the same sum over all 720 arrangements of six elements on six slots (tag c, A-863); a comparison of layouts, not a design",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "anthro.stature_p5_mixed": {
+  "value": 1.476222429737906,
+  "unit": "m",
+  "note": "fifth percentile of an equal mixture of two normal stature distributions (women and men, mean and sd tag b, equal shares tag c, A-864)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "anthro.stature_p95_mixed": {
+  "value": 1.7932762096709811,
+  "unit": "m",
+  "note": "ninety-fifth percentile of the same mixture (mean and sd tag b, equal shares tag c, A-864)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "anthro.joint_accommodation_rho08": {
+  "value": 0.8495139420431198,
+  "unit": "1",
+  "note": "exact fraction inside the P5-P95 box on two body dimensions correlated at 0.8 (tag c, A-864 and A-865)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "sight.required_eye_height": {
+  "value": 1.1571428571428575,
+  "unit": "m",
+  "note": "eye height needed to see the lowest display row over a console edge, by similar triangles; geometry (tag c, A-866)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "alarm.wait_mm1_60_per_h": {
+  "value": 135.0,
+  "unit": "s",
+  "note": "mean queue wait of an M/M/1 alarm queue at 60 per hour with 45 s service (tag c, A-867); a queue model, not a console specification",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "alarm.p_late_at_6_per_h": {
+  "value": 0.005504914884639112,
+  "unit": "1",
+  "note": "probability that the response misses a 30 min window at 6 alarms per hour, response lognormal median 5 min and sigma 0.7 (tag c, A-867); same formula as Chapter 38 hep_time. Shortcut: the mean wait is added to the median; adding the wait draw by draw gives 0.0053",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "access.ramp_force_1_12": {
+  "value": 101.01984351328343,
+  "unit": "N",
+  "note": "push force on a 1:12 ramp for a loaded cart, m g (sin(theta) + mu cos(theta)) (tag c, A-869); the 1:12 ratio is a teaching value, not a code requirement",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "decon.df8_stainless": {
+  "value": 602.0033240120168,
+  "unit": "1",
+  "note": "decontamination factor after 8 wiping cycles, two-pool model, stainless finish (tag c, A-870)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "decon.df8_bare_concrete": {
+  "value": 1.6328170021072792,
+  "unit": "1",
+  "note": "same, bare concrete; most activity sits in the pore pool, where wiping is nearly ineffective (tag c, A-870)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "decay.F18_df_12h": {
+  "value": 94.29890883104225,
+  "unit": "1",
+  "note": "decay factor of F-18 after 12 h; the half-life is read from the nuclear data file (tag a), the 12 h is a teaching choice (tag c)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "select.first_place_score": {
+  "value": 3.95,
+  "unit": "1",
+  "note": "highest weighted score among six finishes; the margin to second place is 0.05 (scores and weights tag c, A-871); a ranking is not a choice",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "route.plug_mass_t": {
+  "value": 6.718759007314765,
+  "unit": "t",
+  "note": "mass of a 1.2 x 1.2 m removable plug of Chapter 34 zone a thickness at NIST concrete density; thickness is Chapter 34 tag m (itself resting on a placeholder attenuation length, Chapter 34 U-333, so digits beyond the third carry no meaning), density NIST, section tag c, A-872",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "route.min_corridor_m": {
+  "value": 1.8384776310850235,
+  "unit": "m",
+  "note": "smallest right-angle corridor width through which the yoke half (teaching size, A-872) and the plug both pass, with 0.10 m clearance on every side",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "lift.leg_tension_60deg_kN": {
+  "value": 38.05374852385028,
+  "unit": "kN",
+  "note": "tension in one leg of a two-leg sling at 60 degrees from horizontal for the plug weight; geometry only (tag c, A-873)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "route.dose_per_pass_2m_uGy": {
+  "value": 0.489095627033318,
+  "unit": "uGy",
+  "note": "air kerma of one walking pass at 2 m offset past a 10 GBq F-18 point source at 1.2 m/s; constant from Chapter 32 gammaK.F-18 (tag m), activity and speed tag c, A-874",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "envelope.U_value": {
+  "value": 0.3799479035017468,
+  "unit": "W/(m2 K)",
+  "note": "series sum of layer resistances of four layers and two surface films (tag c, A-875)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "envelope.condensation_margin": {
+  "value": 6.666382858708868,
+  "unit": "K",
+  "note": "inner surface temperature minus the stated dew point of 14 C (tag c, A-875)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "life.carbonation_median_a": {
+  "value": 177.7777777777778,
+  "unit": "a",
+  "note": "median time for the carbonation front to reach the bar, (c/K)^2 with median cover and coefficient (tag c, A-876)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ },
+ "life.p_init_50a": {
+  "value": 0.05213324727632146,
+  "unit": "1",
+  "note": "probability that the front has reached the bar by 50 a, lognormal exact (tag c, A-876)",
+  "tag": "m",
+  "source": "Chapter 44 teaching models (register hf)",
+  "retrieved": "2026-12-24"
+ }
+}

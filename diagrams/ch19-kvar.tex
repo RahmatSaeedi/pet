@@ -1,0 +1,17 @@
+% Chapter 19: the Kirchhoff transform as the area under kappa(T) between the
+% face and the centre temperature. The slope is exaggerated: drawn with
+% kappa = 50 (1 - 0.004 (T - 50)), the text uses -0.0005 1/K.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=40, xmax=150, ymin=0, ymax=62, width=105mm, height=58mm,
+      xtick={50,78,118}, xticklabels={$T_r$,$T_i$,$T_0$}, ytick={50}, yticklabels={$\kappa_0$},
+      xlabel={دما}, ylabel={رسانندگی گرمایی $\kappa(T)$}, ymajorgrids=false]
+    \addplot[draw=none, fill=c1!20, domain=78:118, samples=2] {50*(1-0.004*(x-50))} \closedcycle;
+    \addplot[s1, domain=42:146, samples=2] {50*(1-0.004*(x-50))};
+    \draw[cRule] (axis cs:40,50) -- (axis cs:50,50) -- (axis cs:50,0);
+    \draw[c1] (axis cs:78,0) -- (axis cs:78,44.4) (axis cs:118,0) -- (axis cs:118,36.4);
+    \node[note, text=cInk, align=center] at (axis cs:98,20) {مساحت $=\dfrac{q'''a^2}{2}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

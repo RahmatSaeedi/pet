@@ -1,0 +1,20 @@
+Availability of one cell from its parts, and what entry adds (A-1136)
+part         MTBF h  MTTR h    avail  entry share
+-----------  ------  ------  -------  -----------
+manipulator    3000      36  0.98814          0.3
+door_port      6000      24  0.99602          0.5
+ventilation    8000      12  0.99850          0.1
+glove_set      2000       4  0.99800          0.0
+
+series availability of the cell .. 0.98077
+unavailability ................... 0.01923
+expected lost hours per 2000 scheduled .. 38.5 h
+F-18 residual: entry wait, calendar; programme .. 13.2; 3.1 h
+F-18 residual: availability with entry .. 0.98017
+F-18 residual: lost hours per 2000 .. 39.7 h
+I-131 residual: entry wait, calendar; programme .. 1122.2; 267.2 h
+I-131 residual: availability with entry .. 0.93170
+I-131 residual: lost hours per 2000 .. 136.6 h
+independent spare, two cells, one needed .. 0.999630
+independent spare, three cells, two needed .. 0.99890
+two cells, both needed ........... 0.96191

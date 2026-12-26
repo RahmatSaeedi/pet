@@ -1,0 +1,24 @@
+% Chapter 1: central demand path (logistic adoption times population growth)
+% with the growing need and the capacity of two and three scanners.
+% Data: diagrams/data/ch01-logistic.csv (companion/ch01/lessons.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=126mm, height=70mm, xmin=1, xmax=10.2, ymin=0, ymax=7600,
+      xlabel={سال بهره‌برداری}, ylabel={اسکن در سال},
+      xtick={1,...,10}, ytick={0,2000,4000,6000}]
+    \addplot[s2] table[x=year, y=need, col sep=comma] {data/ch01-logistic.csv};
+    \addplot[s5] table[x=year, y=cap2, col sep=comma] {data/ch01-logistic.csv};
+    \addplot[s5] table[x=year, y=cap3, col sep=comma] {data/ch01-logistic.csv};
+    \addplot[s1, line width=1.6pt] table[x=year, y=n, col sep=comma] {data/ch01-logistic.csv};
+    \node[anchor=north west, text=c5, font=\footnotesize] at (axis cs:1.1,4480) {ظرفیت دو اسکنر: $4500$};
+    \node[anchor=south west, text=c5, font=\footnotesize] at (axis cs:1.1,6750) {ظرفیت سه اسکنر: $6750$};
+    \node[anchor=south west, text=c2!80!black, font=\footnotesize] at (axis cs:1.1,5180) {نیاز، با رشد جمعیت};
+    \node[anchor=north west, text=c1, font=\footnotesize\bfseries] at (axis cs:3.55,3150) {تقاضا};
+    \fill[cInk] (axis cs:1,1755) circle (1mm); \node[anchor=north west, text=cInk, font=\footnotesize] at (axis cs:1.1,1600) {سال اول: $1755$};
+    \fill[cInk] (axis cs:6.13,4500) circle (1.1mm);
+    \draw[cMuted, dashed] (axis cs:6.13,4400) -- (axis cs:6.13,1500);
+    \node[anchor=north, text=cInk, font=\footnotesize] at (axis cs:6.13,1500) {اسکنر سوم از این‌جا لازم است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

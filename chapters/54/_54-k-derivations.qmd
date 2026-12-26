@@ -1,0 +1,90 @@
+## اشتقاق‌ها، گام به گام {#sec-ch54-k-derivations}
+
+درس‌ها چند نتیجه را بی‌اثبات به کار بردند. این‌جا آن‌ها را از ابتدا می‌سازیم. برای پیش رفتن در فصل لازم نیستند.
+
+[]{#sec-ch54-k-grow}
+
+**نماهای ستون آتش از یکاها.** بر گاز داغ نیروی شناوری وارد می‌شود. این نیرو، بخش بر جرم گاز، شتاب $g'=g\,\Delta T/T_0$ را می‌دهد. توان آتش از یک راه بر جریان اثر دارد: چه مقدار از این «شتاب ضرب در حجم» را در هر ثانیه می‌سازد. آن را چنین می‌نویسیم:
+
+$$
+B=\frac{g\,\dot Q_\mathrm c}{\rho_\mathrm a c_p T_0}
+$$
+
+یکای $B$ را بشمارید: $\mathrm{m^4/s^3}$. یکای $g'$ برابر $\mathrm{m/s^2}$ و یکای ارتفاع $z$ متر است. می‌خواهیم $g'\propto B^a z^b$. از ثانیه: $-3a=-2$، پس $a=\tfrac23$. از متر: $4a+b=1$، پس $b=-\tfrac53$. نتیجه یکتاست:
+
+$$
+\frac{g\,\Delta T}{T_0}\propto B^{2/3}\,z^{-5/3}
+$$ {#eq-ch54-dimT}
+
+جریان جرمی هم با همین روش به دست می‌آید. حجم در ثانیه یکای $\mathrm{m^3/s}$ دارد: $-3a=-1$ و $4a+b=3$، پس $B^{1/3}z^{5/3}$. این همان نماهای @eq-ch54-plumeflow است. برای هوای $20$ درجه، ضریب اندازه‌گیری‌شده $0.196$ در شکل بی‌یکای این رابطه [@peacock2015] به $0.071$ در یکاهای کیلووات، متر و کیلوگرم بر ثانیه می‌رسد. فرض روش این است که چشمه آتش کوچک باشد. درست بالای شعله چنین نیست.
+
+[]{#sec-ch54-k-vent}
+
+**هوایی که از در می‌گذرد.** پهنای در $W$ و صفحه خنثی در ارتفاع $z_\mathrm n$ است. به فاصله $y$ زیر آن، $\Delta p=(\rho_\mathrm a-\rho_\mathrm g)gy$ است و سرعت هوا $\sqrt{2\Delta p/\rho_\mathrm a}$. جرمی که از نوار $dy$ می‌گذرد:
+
+$$
+d\dot m=C_\mathrm d\,W\,\rho_\mathrm a\sqrt{\frac{2(\rho_\mathrm a-\rho_\mathrm g)g\,y}{\rho_\mathrm a}}\;dy
+$$
+
+$\int_0^{z_\mathrm n}\sqrt y\,dy=\tfrac23z_\mathrm n^{3/2}$ است، پس
+
+$$
+\dot m_\mathrm i=\tfrac23C_\mathrm dW\sqrt{2g(\rho_\mathrm a-\rho_\mathrm g)\rho_\mathrm a}\;z_\mathrm n^{3/2},\qquad
+\dot m_\mathrm o=\tfrac23C_\mathrm dW\sqrt{2g(\rho_\mathrm a-\rho_\mathrm g)\rho_\mathrm g}\;(H-z_\mathrm n)^{3/2}
+$$
+
+زیرنویس $\mathrm i$ ورودی و $\mathrm o$ خروجی است. برابر بگذارید: $\rho_\mathrm a^{1/2}z_\mathrm n^{3/2}=\rho_\mathrm g^{1/2}(H-z_\mathrm n)^{3/2}$. هر دو سو به توان $\tfrac23$ برسد و @eq-ch54-neutral به دست می‌آید. با $\rho_\mathrm g/\rho_\mathrm a=293/900$، $z_\mathrm n=0.408H$ و ضریب $0.530$ می‌شود.
+
+[]{#sec-ch54-k-diff}
+
+**گرما در دیوار ضخیم.** گرمای ورودی به ورقی به ضخامت $dx$، از هر مترمربع، $q(x)$ و خروجی $q(x+dx)$ است. اختلاف آن دو ورق را گرم می‌کند:
+
+$$
+\rho c\,dx\,\frac{\partial T}{\partial t}=q(x)-q(x+dx)
+$$
+
+قانون فوریه می‌گوید $q=-k\,\partial T/\partial x$. جایگزین کنید و بر $\rho c\,dx$ بخش کنید: $\partial T/\partial t=a_\mathrm w\,\partial^2T/\partial x^2$ با $a_\mathrm w=k/(\rho c)$. چون مسئله هیچ طولی از خود ندارد، دما فقط می‌تواند به $\eta=x/(2\sqrt{a_\mathrm wt})$ بستگی داشته باشد. اگر $\theta=(T-T_0)/(T_\mathrm s-T_0)$ را تابع $\eta$ بگیریم، مشتق‌ها چنین‌اند:
+
+$$
+\frac{\partial\theta}{\partial t}=-\frac{\eta}{2t}\,\theta',\qquad \frac{\partial^2\theta}{\partial x^2}=\frac{\theta''}{4a_\mathrm wt}
+$$
+
+پس $\theta''=-2\eta\,\theta'$. یک بار انتگرال: $\theta'\propto e^{-\eta^2}$. بار دوم، با $\theta(0)=1$ و $\theta(\infty)=0$:
+
+$$
+\theta=1-\frac{2}{\sqrt\pi}\int_0^\eta e^{-s^2}ds=\mathrm{erfc}(\eta)
+$$
+
+این همان @eq-ch54-erfc است. شرط آن: پشت دیوار هنوز گرم نشده باشد.
+
+[]{#sec-ch54-k-lag}
+
+**شاخص زمان پاسخ.** قطعه‌ای به جرم $m$، گرمای ویژه $c$ و سطح $A_\mathrm e$ در گاز است. گرمای رسیده $hA_\mathrm e(T_\mathrm g-T_\mathrm e)$ آن را گرم می‌کند:
+
+$$
+mc\,\frac{dT_\mathrm e}{dt}=hA_\mathrm e\,(T_\mathrm g-T_\mathrm e)
+$$
+
+ثابت زمانی $mc/(hA_\mathrm e)$ است. برای قطعه کوچک در جریان، ضریب انتقال گرما $h$ تقریباً با $\sqrt u$ زیاد می‌شود. پس $mc\sqrt u/(hA_\mathrm e)$ به سرعت بستگی ندارد و خاصیت خود قطعه است. همین را $\mathrm{RTI}$ نامیده‌اند و @eq-ch54-lag به دست می‌آید. اتلاف گرما به لوله و تابش در آن نیست.
+
+[]{#sec-ch54-k-layer}
+
+**زمان پایین آمدن لایه.** @eq-ch54-plumeflow را در @eq-ch54-layer بگذارید و برای کوتاهی $b=0.071(0.7\alpha)^{1/3}/(\rho_\mathrm aA)$ بنامید. آن‌گاه $dz/dt=-b\,t^{2/3}z^{5/3}$. متغیرها را جدا کنید:
+
+$$
+\int_z^H z'^{-5/3}\,dz'=b\int_0^t t'^{2/3}\,dt'
+\;\Rightarrow\;
+\tfrac32\left(z^{-2/3}-H^{-2/3}\right)=\tfrac35\,b\,t^{5/3}
+$$
+
+برای ارتفاع معین، $t^{5/3}\propto1/b\propto A\alpha^{-1/3}$ و از آن $t\propto A^{3/5}\alpha^{-1/5}$.
+
+[]{#sec-ch54-k-press}
+
+**جریان انبساط.** اتاقی به حجم $V$ با فشار تقریباً ثابت $p$ در نظر بگیرید. انرژی درونی گاز آن $pV/(\gamma-1)$ است، پس عوض نمی‌شود، هر قدر هم دما در نقاط گوناگون فرق کند. قانون اول برای اتاق باز: گرمای ورودی برابر آنتالپی خالصی است که گاز می‌برد. آنتالپی هر مترمکعب گاز کامل، $\rho c_pT=\gamma p/(\gamma-1)$ است و دما از آن حذف شده. پس
+
+$$
+\chi\dot Q=\frac{\gamma\,p}{\gamma-1}\left(\dot V_\mathrm o-\dot V_\mathrm i\right)
+$$
+
+یعنی @eq-ch54-exp حجم خروجی **منهای** حجم ورودی است، هر کدام در دمای خودش. در اتاق با بادزن، $\dot V_\mathrm o=0.17$ و $\dot V_\mathrm e=0.085$ است و هوای ورودی از درزها باید $0.085$ باشد.

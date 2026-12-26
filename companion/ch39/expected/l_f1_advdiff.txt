@@ -1,0 +1,11 @@
+Vertical diffusion with reflecting ground (finite volume, CN)
+K_z .............................. 10 m2/s
+sigma_z = sqrt(2 K tau) .......... 20.0000 m
+
+cells   dz m    ground num  ground exact    rel err        mass  err ratio
+-----  -----  ------------  ------------  ---------  ----------  ---------
+200    2.000  1.296297e-02  1.297198e-02  -6.95e-04  1.00000000        nan
+400    1.000  1.295454e-02  1.295682e-02  -1.76e-04  1.00000000       3.95
+800    0.500  1.295245e-02  1.295302e-02  -4.41e-05  1.00000000       3.99
+1600   0.250  1.295193e-02  1.295208e-02  -1.10e-05  1.00000000          4
+dt is refined with dz (nt = 2 nz + 40): error ratio ~4 means O(h^2)

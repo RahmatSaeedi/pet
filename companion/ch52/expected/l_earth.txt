@@ -1,0 +1,16 @@
+hemisphere of radius 1 m ......... 15.92 ohm
+rod resistance (L 3 m, a 8 mm) ... 33.49 ohm
+rod resistance, soil 400 ohm m ... 133.97 ohm
+TT earth-fault current ........... 5.98 A
+voltage on the frame ............. 200.1 V
+
+station earth resistance ......... 1.00 ohm
+equivalent hemisphere radius ..... 15.92 m
+ground potential rise at 300 A ... 300 V
+touch voltage, 20 m from centre .. 61.3 V
+step voltage across 1 m at 20 m .. 11.37 V
+touch / GPR ...................... 0.2042
+
+inductive voltage, 10 m of conductor .. 100 kV
+resistive rise at the station earth .. 100 kV
+resistive rise at one rod ........ 3349 kV

@@ -1,0 +1,11 @@
+% Chapter 50: the inverse chain
+% Numbers and data: companion/ch50/l_g.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={text width=27mm, minimum width=29mm, minimum height=17mm, font=\footnotesize}}
+  \node[blkA, b] (a) at (12.6,0) {کبالت ۶۰ در آب:\\$1000\ \mathrm{Bq/m^3}$\\(فرض)}; \node[blk, b] (c) at (8.4,0) {ساخت:\\$3.0\times10^8$\\اتم در ثانیه}; \node[blk, b] (d) at (4.2,0) {کبالت ۵۹ لازم:\\$0.031$ گرم\\در روز}; \node[blkWarn, b] (e) at (0,0) {فولاد خورده‌شده:\\$31$ گرم در روز};
+  \foreach \u/\v in {a/c,c/d,d/e} \draw[flow] (\u) -- (\v);
+  \node[note, anchor=north] at (10.5,-1.0) {ترازنامه}; \node[note, anchor=north] at (6.3,-1.0) {شار مؤثر و رزین}; \node[note, anchor=north] at (2.1,-1.0) {یک‌هزارم کبالت};
+\end{tikzpicture}}
+\end{document}

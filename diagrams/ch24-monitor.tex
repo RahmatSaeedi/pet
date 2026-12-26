@@ -1,0 +1,18 @@
+% Chapter 24: the fast spectrum of the teaching core model and the reactions of an
+% Al-27(n,alpha) foil, both per unit lethargy and each normalised to its own maximum.
+% Data: diagrams/data/ch24-monitor.csv (lessons_j.py, ENDF/B-VIII.0 cross section).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, xmode=log, xmin=0.0224, xmax=20, ymin=0, ymax=1.3, ytick={0,0.5,1}, xtick={0.1,1,10}, xticklabels={$0.1$,$1$,$10$},
+      xlabel={انرژی نوترون (MeV)}, ylabel={در واحد لتارژی (نسبی)}]
+    \addplot[s1, const plot] table[x=E_MeV, y=flux, col sep=comma] {data/ch24-monitor.csv};
+    \addplot[s2, const plot, fill=c2!18, draw=c2] table[x=E_MeV, y=react, col sep=comma] {data/ch24-monitor.csv} \closedcycle;
+    \draw[cInkB, dash pattern=on 5pt off 2pt, line width=0.8pt] (axis cs:3.25,0) -- (axis cs:3.25,1.2);
+    \node[note, anchor=south] at (axis cs:3.25,1.2) {$3.25\ \mathrm{MeV}$};
+    \node[note, text=c1, anchor=south east] at (axis cs:0.75,0.75) {نوترون‌های سریع قلب};
+    \node[note, text=c2!80!black, anchor=west, align=right] at (axis cs:11.5,0.78) {پایش‌گر شار};
+    \node[note, anchor=north] at (axis cs:0.45,0.28) {پایش‌گر به این نوترون‌ها حساس نیست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

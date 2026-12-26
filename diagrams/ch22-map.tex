@@ -1,0 +1,45 @@
+% Chapter 22: concept map in reading order, right to left: heat (lessons
+% b, c), flow (e, f, g), the transient (h), the pool (i). Dashed boxes are
+% the supplementary lessons; the main line is complete without them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, node distance=3.2mm]
+  \tikzset{c/.style={minimum width=33mm, minimum height=7mm, text width=31mm, align=center},
+           sup/.style={dash pattern=on 3pt off 2pt},
+           hd/.style={font=\small\bfseries, text=cInk, align=center}}
+  \node[hd] at (12.6,1.05) {۱. گرما};
+  \node[hd] at (8.4,1.05) {۲. جریان};
+  \node[hd] at (4.2,1.05) {۳. گذرا};
+  \node[hd] at (0,1.05) {۴. استخر};
+  \node[blkA, c] (a1) at (12.6,0) {گرما از کجا می‌آید؟};
+  \node[blkA, c, below=of a1] (a2) {یک شکافت، یک تپ};
+  \node[blkA, c, below=of a2] (a3) {تاریخچه توان: برهم‌نهی};
+  \node[blkA, c, below=of a3] (a4) {روش جمع‌زنی};
+  \node[blkA, c, below=of a4] (a5) {قانون وی–ویگنر};
+  \node[blkA, c, sup, below=of a5] (a6) {جمله‌های نمایی};
+  \node[blkA, c, sup, below=of a6] (a7) {اورانیم ۲۳۹ و نپتونیم ۲۳۹};
+  \node[blkA, c, sup, below=of a7] (a8) {چرخه‌های پیاپی};
+  \node[blkA, c, below=of a8] (a9) {شکافت پس از درج میله‌ها};
+  \node[blkB, c] (b1) at (8.4,0) {کاهش جریان پمپ};
+  \node[blkB, c, below=of b1] (b2) {نسبت توان به دبی};
+  \node[blkB, c, below=of b2] (b3) {شناوری در کانال گرم};
+  \node[blkB, c, below=of b3] (b4) {وارونگی جریان};
+  \node[blkB, c, sup, below=of b4] (b5) {جریان کم، رژیم آرام};
+  \node[blkB, c, below=of b5] (b6) {حلقه گردش طبیعی};
+  \node[blkB, c, below=of b6] (b7) {گردش طبیعی در قلب};
+  \node[blkB, c, sup, below=of b7] (b8) {مرزهای فیزیکی};
+  \node[blkD, c] (d1) at (4.2,0) {ساختن مدل گذرا};
+  \node[blkD, c, below=of d1] (d2) {مرحله‌های گذرای کند};
+  \node[blkC, c] (e1) at (0,0) {گرم شدن استخر};
+  \node[blkC, c, sup, below=of e1] (e2) {سوخت مصرف‌شده و هدف‌ها};
+  \foreach \u/\v in {a1/a2, a2/a3, a3/a4, a4/a5, a5/a6, a6/a7, a7/a8, a8/a9,
+                     b1/b2, b2/b3, b3/b4, b4/b5, b5/b6, b6/b7, b7/b8,
+                     d1/d2, e1/e2}
+    \draw[flow] (\u) -- (\v);
+  \draw[flowinfo] (a9.west) -- ++(-0.45,0) |- (b1.east);
+  \draw[flowinfo] (b8.west) -- ++(-0.45,0) |- (d1.east);
+  \draw[flowinfo] (d2.west) -- ++(-0.45,0) |- (e1.east);
+  \node[note, anchor=north west, text width=70mm, align=right] at (-1.65,-5.2)
+    {کادر خط‌چین: درس تکمیلی. مسیر اصلی بی آن‌ها کامل است.};
+\end{tikzpicture}}
+\end{document}

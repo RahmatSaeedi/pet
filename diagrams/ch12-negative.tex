@@ -1,0 +1,23 @@
+% Chapter 12: relative power after negative steps of -1, -3 and -10 $ from
+% critical (ANL groups, no source, no feedback). After the prompt drop all
+% curves bend to the same slope: the asymptotic period -1/omega_1 near 79 s
+% set by the longest-lived group. Dashed: the asymptotic line of -10 $.
+% Data: diagrams/data/ch12-negative.csv (companion/ch12/l_negative.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, log basis y=10, xmin=0, xmax=600, ymin=1e-6, ymax=1.5,
+      xlabel={زمان پس از پله (s)}, ylabel={توان نسبی $n/n_0$},
+      xtick={0,100,200,300,400,500,600}, ytick={1e-6,1e-5,1e-4,1e-3,1e-2,1e-1,1}]
+    \addplot[s1] table[x=t, y=m1, col sep=comma] {data/ch12-negative.csv};
+    \addplot[s2] table[x=t, y=m3, col sep=comma] {data/ch12-negative.csv};
+    \addplot[s5] table[x=t, y=m10, col sep=comma] {data/ch12-negative.csv};
+    \addplot[sLimit] table[x=t, y=asym, col sep=comma] {data/ch12-negative.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:605,3.6e-5) {$-1\ \$$};
+    \node[note, text=cInk, anchor=west] at (axis cs:605,8e-6) {$-3\ \$$};
+    \node[note, text=cInk, anchor=west] at (axis cs:605,2e-6) {$-10\ \$$};
+    \node[note, anchor=west] at (axis cs:40,1.2e-5) {شیب همه در درازمدت:\\ دوره نزدیک $80\ \mathrm{s}$};
+    \node[note, anchor=south west] at (axis cs:300,6e-3) {خط‌چین سیاه: خط مجانب پله $-10\ \$$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

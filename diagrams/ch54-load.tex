@@ -1,0 +1,12 @@
+% Chapter 54: mass and energy of the fuels of the sample room
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=118mm, height=66mm, xbar, bar width=7pt, ymajorgrids=false, xmin=0, xmax=62, ymin=0.4, ymax=4.6, xlabel={سهم از کل (درصد)}, ytick={4,3,2,1}, yticklabels={چوب,کاغذ,پلی‌اتیلن,اتانول}, nodes near coords={$\pgfmathprintnumber{\pgfplotspointmeta}$}, every node near coord/.append style={font=\footnotesize, text=cInk, anchor=west}]
+    \addplot[draw=c1, fill=c1!40, bar shift=4.5pt] coordinates {(57,4) (27,3) (14,2) (3,1)};
+    \addplot[draw=c2, fill=c2!75, bar shift=-4.5pt] coordinates {(46,4) (22,3) (28,2) (4,1)};
+  \end{axis}
+  \fill[c1!40, draw=c1] (6.2,1.6) rectangle (6.55,1.85); \node[note, text=cInk, anchor=west] at (6.6,1.72) {جرم};
+  \fill[c2!75, draw=c2] (6.2,1.1) rectangle (6.55,1.35); \node[note, text=cInk, anchor=west] at (6.6,1.22) {انرژی};
+\end{tikzpicture}}
+\end{document}

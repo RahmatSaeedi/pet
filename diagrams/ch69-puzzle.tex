@@ -1,0 +1,19 @@
+% Chapter 69: opening: ten envelopes and ten tasks
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[note, text=cInk] at (10,3.5) {ده پاکت پول؛ هر کدام $80\,\%$};
+  \foreach \i in {0,...,4}{\foreach \j in {0,1}{
+    \draw[draw=c1, fill=c1!14, line width=0.7pt] ({7.9+0.95*\i},{1.9-1.1*\j}) rectangle ++(0.75,0.5);
+    \draw[c1, line width=0.6pt] ({7.9+0.95*\i},{2.4-1.1*\j}) -- ++(0.375,-0.25) -- ++(0.375,0.25);}}
+  \node[blkA, minimum width=40mm] (m) at (10.15,-0.9) {جمع پول};
+  \draw[flow, draw=c1] (10.15,0.65) -- (m);
+  \node[note, text=cInk, below=1mm of m] {پول جابه‌جا می‌شود};
+  \node[note, text=cInk] at (2.6,3.5) {ده کار موازی؛ هر کدام $80\,\%$};
+  \foreach \i/\w in {0/3.6,1/4.1,2/3.2,3/4.4,4/3.9,5/3.0,6/4.2,7/3.5,8/4.0,9/3.7}{
+    \draw[draw=c2, fill=c2!16, line width=0.6pt] (0.2,{2.75-0.36*\i}) rectangle ++(\w,0.24);}
+  \draw[c5, line width=1pt] (4.7,3.1) -- (4.7,-0.95);
+  \node[note, text=cInk, anchor=north] at (4.4,-1.0) {روز افتتاح};
+  \draw[flow, draw=cInkB] (0.2,-0.75) -- (3.2,-0.75) node[midway, below, note] {زمان};
+\end{tikzpicture}}
+\end{document}

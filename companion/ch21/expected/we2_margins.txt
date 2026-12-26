@@ -1,0 +1,16 @@
+WE 21-2: ONB, OFI and CHF margins of the hot channel (ratios)
+ONB power ratio by bisection on the smallest T_ONB - T_w:
+step      lo      hi     mid    gap K
+----  ------  ------  ------  -------
+1     1.0000  4.0000  2.5000   -7.992
+2     1.0000  2.5000  1.7500  +16.219
+3     1.7500  2.5000  2.1250   +3.921
+4     2.1250  2.5000  2.3125   -2.056
+5     2.1250  2.3125  2.2188   +0.917
+6     2.2188  2.3125  2.2656   -0.573
+converged ONB ratio .............. 2.248
+OFI: R(eta 32.5, D_he) ........... 0.7968
+OFI ratio R (T_sat,out - T_in)/dT .. 3.663
+CHF Mirshak / peak q'' ........... 4.093 / 0.5778 = 7.083
+CHF Sudo-Kaminaga / peak q'' ..... 1.879 / 0.5778 = 3.252
+power at ONB, OFI (MW) ........... 22.48  36.63

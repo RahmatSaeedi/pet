@@ -1,0 +1,58 @@
+Friction of a flat channel against the round tube, network velocity
+Re on D_h ........................ 20935
+Blasius on D_h ................... 0.02630
+Colebrook on D_le, ratio to Blasius .. 0.02800  1.0646
+Dean 1978, Re on g, ratio ........ 0.02863  1.0885
+Dean 1978, Re on D_h/2, ratio .... 0.02887  1.0975
+mean water, mean wall temperature (C) .. 42.81  56.29
+mu water / mu wall, Petukhov factor (7 - ratio)/6 .. 1.2566  0.9572
+
+Core loss with the friction multiplied (kPa), velocity of the inner channel
+  base: dp, change, v ............ 25.628  +0.00  3.0641
+  shape, +6 %: dp, change, v ..... 26.725  +1.10  3.0606
+  shape, Dean: dp, change, v ..... 27.131  +1.50  3.0593
+  shape, +10 %: dp, change, v .... 27.327  +1.70  3.0587
+  warm wall: dp, change, v ....... 24.900  -0.73  3.0665
+  shape +6 % and warm wall: dp, change, v .. 25.952  +0.32  3.0630
+  shape +10 % and warm wall: dp, change, v .. 26.528  +0.90  3.0612
+  contractions 0.5 (1 - s)^(3/4): dp, change, v .. 26.551  +0.92  3.0673
+K_in from the fit, 0.5 (1 - sigma)^(3/4) .. 0.1389  0.2308
+K_in from the fit, very small opening .. 0.3449
+
+Weisbach's table against the fit 0.63 + 0.37 sigma^3
+largest difference ............... 0.0077
+
+Channel narrow over a part of its length: our estimate
+F = f L / D_h, K = K_in + K_out .. 3.810  0.2661
+flow: dQ/Q = -s (part/L) dg/g, s .. 1.588
+   4.0 cm: flow lost, water there (parts of dg/g) .. 0.10  +0.90
+   7.0 cm: flow lost, water there (parts of dg/g) .. 0.18  +0.82
+  13.3 cm: flow lost, water there (parts of dg/g) .. 0.34  +0.66
+  40.0 cm: flow lost, water there (parts of dg/g) .. 1.02  -0.02
+  62.5 cm: flow lost, water there (parts of dg/g) .. 1.59  -0.59
+no change of velocity at (cm) .... 39.4
+
+Bahram's channel in kelvin
+mean channel (Ch 19), narrow channel (K) .. 9.63  10.38
+
+One unknown by hand: Q1 = q1 (dp/dp0)^(1/n), Q2 = q2 (dp/dp0)^(1/2)
+dp0 (kPa), q1, q2 (m3/h) ......... 25.63  38.26  5.123
+friction share, exponent n ....... 0.692  1.827
+  20.00 kPa: Q1, Q2, sum ......... 33.41  4.53  37.94
+  30.00 kPa: Q1, Q2, sum ......... 41.70  5.54  47.25
+  25.00 kPa: Q1, Q2, sum ......... 37.75  5.06  42.81
+  22.50 kPa: Q1, Q2, sum ......... 35.64  4.80  40.44
+  21.25 kPa: Q1, Q2, sum ......... 34.54  4.67  39.21
+  22.06 kPa: Q1, Q2, sum ......... 35.25  4.75  40.01
+
+ANL rows: K_in + K_out that reproduces each printed loss
+per row, mean .................... 0.578  0.590  0.599  0.585  0.588
+  v 2.97: with the mean, printed (bar) .. 0.1934  0.193
+  v 3.24: with the mean, printed (bar) .. 0.2259  0.226
+  v 3.59: with the mean, printed (bar) .. 0.2713  0.272
+  v 3.8: with the mean, printed (bar) .. 0.3003  0.300
+ours: 0.5 + (1 - sigma)^2 ........ 0.638
+
+Miller velocity when nothing holds the layers together (m/s)
+stiffness share of the claddings alone, of all layers .. 0.0536  0.1183
+claddings alone: clamped, simple edges .. 3.83  1.56

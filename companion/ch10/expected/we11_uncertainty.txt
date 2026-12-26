@@ -1,0 +1,15 @@
+Benchmark trap; ratio = trap-centre phi2 / fuel-average phi2
+case                              k   ratio
+--------------------------  -------  ------
+EIR water (base)            1.18055  6.7563
+ANL thermal D, Sa of water  1.17338  6.9370
+change of the ratio (ANL/EIR - 1) .. +0.0267
+
+Monte Carlo, 400 samples, 5 % (1 sd) on D1, D2, Sa2, S12 of water
+(mesh 0.2 cm for speed; base case on that mesh shown)
+quantity  base h=0.2     mean       sd       P5      P95
+--------  ----------  -------  -------  -------  -------
+k            1.18046  1.17993  0.00626  1.16999  1.19039
+ratio        6.75640  6.75871  0.29139  6.27632  7.23085
+relative sd of the ratio ......... 0.0431
+relative sd of k ................. 0.00531

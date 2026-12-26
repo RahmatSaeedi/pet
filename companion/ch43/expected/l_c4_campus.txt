@@ -1,0 +1,11 @@
+wall face distance (A-846) ....... 1.5 m
+
+source               D1 mSv/a  t_ctrl cm  t_sup cm  t_pub cm
+-------------------  --------  ---------  --------  --------
+uptake room             13.44        0.0      20.2      28.7
+scan room                9.75        0.0      17.8      26.5
+waste store (1.5 m)    189.08       26.3      38.0      >=45
+(t: concrete needed so the dose at the wall face is at the trigger)
+
+bare dose at the wall face, uptake room .. 5.971 mSv/a
+waste store D1 / uptake room D1 .. 14.07

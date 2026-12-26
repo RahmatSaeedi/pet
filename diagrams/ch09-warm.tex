@@ -1,0 +1,24 @@
+% Chapter 9: the same water axis for the endless lattice and for the core with
+% edges (ANL buckling), four-factor model. Less water density moves both points
+% to the left: k_inf hardly changes, k of the core falls.
+% Data: data/ch09-moderation.csv, -marks.csv (we4_moderation.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=16, ymin=0.5, ymax=1.9, height=72mm,
+      xlabel={حجم آب به حجم مغز، $V_W/V_F$}, ylabel={ضریب تکثیر}, xtick={0,2,4,6,8,10,12,14,16}, ytick={0.6,0.8,1.0,1.2,1.4,1.6,1.8}]
+    \addplot[s1] table[x=ratio, y=k, col sep=comma, restrict x to domain=0:16] {data/ch09-moderation.csv};
+    \addplot[s2] table[x=ratio, y=keff, col sep=comma, restrict x to domain=0:16] {data/ch09-moderation.csv};
+    \draw[sLimit] (axis cs:4.776,0.5) -- (axis cs:4.776,1.9);
+    \fill[cInk] (axis cs:4.776,1.7264) circle (0.9mm); \fill[cInk] (axis cs:4.776,1.2362) circle (0.9mm);
+    \draw[cInk, line width=1.2pt, -{Stealth[length=2mm]}] (axis cs:4.6,1.782) -- (axis cs:3.4,1.787);
+    \draw[cInk, line width=1.2pt, -{Stealth[length=2mm]}] (axis cs:4.6,1.165) -- (axis cs:3.5,1.00);
+    \fill[c5] (axis cs:9.77,1.3297) circle (0.8mm);
+    \node[note, anchor=north, text=cInk] at (axis cs:9.77,1.315) {بیشینه $k$ قلب};
+    \node[note, anchor=west, text=cInk] at (axis cs:9.6,1.71) {شبکه بی‌پایان، $k_\infty$};
+    \node[note, anchor=west, text=cInk] at (axis cs:12.4,1.40) {قلب، با نشت};
+    \node[note, anchor=west, text=cInk] at (axis cs:4.95,0.62) {محک};
+    \node[note, anchor=west, text=cInk] at (axis cs:4.95,0.98) {پیکان‌ها: چگالی آب کمتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

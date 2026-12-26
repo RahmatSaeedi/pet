@@ -1,0 +1,354 @@
+{
+ "photons.born_in_core": {
+  "value": 16.349871547504993,
+  "unit": "MeV per fission",
+  "note": "prompt and delayed fission photons, captures in U, Al and H inside the core, Al-28 decay; no bremsstrahlung",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "photons.share_of_power": {
+  "value": 0.08219299205812414,
+  "unit": "-",
+  "note": "photon energy born in the core over the energy deposited per fission, equilibrium",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "core.photon_source": {
+  "value": 8.78552638107254,
+  "unit": "W/cm3",
+  "note": "core average, 93555 cm3",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "trap.photon_heating.small_piece.water": {
+  "value": 3.135127746202548,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; a small piece in the water of the trap, no capsule around it",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "trap.photon_heating.small_piece.Al": {
+  "value": 2.8162300129584876,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; a small piece in the water of the trap, no capsule around it",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "trap.photon_heating.small_piece.Cu": {
+  "value": 3.950177088072269,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; a small piece in the water of the trap, no capsule around it",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "trap.photon_heating.small_piece.MoO3": {
+  "value": 5.299486565133266,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; a small piece in the water of the trap, no capsule around it",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "trap.photon_heating.small_piece.TeO2": {
+  "value": 6.850370600445484,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; a small piece in the water of the trap, no capsule around it",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "trap.photon_heating.small_piece.Lu2O3": {
+  "value": 10.278874582184393,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; a small piece in the water of the trap, no capsule around it",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "trap.neutron_heating.water": {
+  "value": 2.5670791917299436,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; elastic scattering of fast neutrons, neutron Monte Carlo of Chapter 23",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "trap.factor_mean_to_centre": {
+  "value": 1.7831719015936873,
+  "unit": "-",
+  "note": "thermal flux: centre of the trap at the middle of the height over the mean of the trap",
+  "tag": "m",
+  "source": "Chapter 17 (centre over mean of the section) and IAEA-TECDOC-233 (axial mean over midplane)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.heating": {
+  "value": 3.698261807364245,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; photons inside the capsule, fast neutrons and reactions in the body; 1 sd 25 % (c)",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.linear_power": {
+  "value": 1727.4284883549947,
+  "unit": "W/m",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; target only, without the wall",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.MoO3.heating": {
+  "value": 4.032639858230837,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; photons inside the capsule, fast neutrons and reactions in the body; 1 sd 25 % (c)",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.MoO3.linear_power": {
+  "value": 1497.313342286183,
+  "unit": "W/m",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; target only, without the wall",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.Lu2O3.heating": {
+  "value": 21.5799075184726,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; photons inside the capsule, fast neutrons and reactions in the body; 1 sd 25 % (c)",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.Lu2O3.linear_power": {
+  "value": 61.30862663761939,
+  "unit": "W/m",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; target only, without the wall",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.Cu.heating": {
+  "value": 4.420124774144959,
+  "unit": "W/g",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; photons inside the capsule, fast neutrons and reactions in the body; 1 sd 25 % (c)",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.Cu.linear_power": {
+  "value": 279.94642741102564,
+  "unit": "W/m",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; target only, without the wall",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.He.T_centre": {
+  "value": 163.84387662395355,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um as assembled, water 2 m/s and 40 C; a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.He.T_surface": {
+  "value": 59.64276118004892,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um as assembled, water 2 m/s and 40 C; a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.He.T_wall_inner": {
+  "value": 44.44306748246055,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um as assembled, water 2 m/s and 40 C; a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.He.T_wall_outer": {
+  "value": 44.1687981542627,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um as assembled, water 2 m/s and 40 C; a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.He.u_T_centre": {
+  "value": 42.2985545966452,
+  "unit": "K",
+  "note": "one standard deviation from the teaching uncertainties A-448; no model error in it",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.He.h_gap": {
+  "value": 3014.6307356518087,
+  "unit": "W/(m2 K)",
+  "note": "gas and radiation, on the target surface",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.He.T_centre_gap_expanded": {
+  "value": 163.2432269669195,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um when assembled at 20 C and narrowed by the thermal expansion of target and wall to 48.0 um (fixed-point iteration); a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.He.gap_width_hot": {
+  "value": 48.00040991786635,
+  "unit": "um",
+  "note": "gas gap after the thermal expansion of target and wall, steady at power",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.Ar.T_centre": {
+  "value": 278.79605557594664,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um as assembled, water 2 m/s and 40 C; a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.Ar.T_surface": {
+  "value": 153.22204270758795,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um as assembled, water 2 m/s and 40 C; a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.Ar.T_wall_inner": {
+  "value": 44.44306748246055,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um as assembled, water 2 m/s and 40 C; a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.Ar.T_wall_outer": {
+  "value": 44.1687981542627,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um as assembled, water 2 m/s and 40 C; a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.Ar.u_T_centre": {
+  "value": 83.88891810020701,
+  "unit": "K",
+  "note": "one standard deviation from the teaching uncertainties A-448; no model error in it",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.Ar.h_gap": {
+  "value": 421.2345602485366,
+  "unit": "W/(m2 K)",
+  "note": "gas and radiation, on the target surface",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.Ar.T_centre_gap_expanded": {
+  "value": 262.1707461596522,
+  "unit": "C",
+  "note": "centre of the flux trap, middle of the core height, 10 MW; steady, gap 50 um when assembled at 20 C and narrowed by the thermal expansion of target and wall to 42.6 um (fixed-point iteration); a computed temperature, not a limit",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.Ar.gap_width_hot": {
+  "value": 42.63940012033614,
+  "unit": "um",
+  "note": "gas gap after the thermal expansion of target and wall, steady at power",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.centre_difference_Ar_He.gap_as_assembled": {
+  "value": 114.95217895199309,
+  "unit": "K",
+  "note": "argon capsule centre minus helium capsule centre, both gaps 50 um as assembled",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.centre_difference_Ar_He.gap_expanded": {
+  "value": 98.92751919273269,
+  "unit": "K",
+  "note": "argon capsule centre minus helium capsule centre, both gaps narrowed by thermal expansion",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.time_constant": {
+  "value": 11.141263267217036,
+  "unit": "s",
+  "note": "target and wall as one lump, helium",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "capsule.TeO2.adiabatic_rate": {
+  "value": 7.885419631906706,
+  "unit": "K/s",
+  "note": "target alone, full heating, no heat removed",
+  "tag": "m",
+  "source": "ENDF/B-VIII.0 fission energies and prompt spectrum, NIST photon coefficients (a); benchmark power and geometry, IAEA-TECDOC-233 (b); power map of Chapter 15, flux of Chapter 18, photon Monte Carlo of Chapter 23 (m); capsule shape, conductivities, accommodation, water velocity: teaching values A-440 ... A-448 (c)",
+  "retrieved": "2026-12-11"
+ },
+ "shutdown.photon_heating.after_1_s": {
+  "value": 0.3438182942740339,
+  "unit": "-",
+  "note": "photon heating after shutdown over that at power, 30 d at constant power before",
+  "tag": "m",
+  "source": "Chapter 22 summation, ENDF/B-VIII.0 (m); photon share of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "shutdown.photon_heating.after_10_s": {
+  "value": 0.28027594475920525,
+  "unit": "-",
+  "note": "photon heating after shutdown over that at power, 30 d at constant power before",
+  "tag": "m",
+  "source": "Chapter 22 summation, ENDF/B-VIII.0 (m); photon share of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "shutdown.photon_heating.after_60_s": {
+  "value": 0.21168468762788836,
+  "unit": "-",
+  "note": "photon heating after shutdown over that at power, 30 d at constant power before",
+  "tag": "m",
+  "source": "Chapter 22 summation, ENDF/B-VIII.0 (m); photon share of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "shutdown.photon_heating.after_600_s": {
+  "value": 0.1311484539404893,
+  "unit": "-",
+  "note": "photon heating after shutdown over that at power, 30 d at constant power before",
+  "tag": "m",
+  "source": "Chapter 22 summation, ENDF/B-VIII.0 (m); photon share of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ },
+ "shutdown.photon_heating.after_3600_s": {
+  "value": 0.07634933468835996,
+  "unit": "-",
+  "note": "photon heating after shutdown over that at power, 30 d at constant power before",
+  "tag": "m",
+  "source": "Chapter 22 summation, ENDF/B-VIII.0 (m); photon share of Chapter 23 (m)",
+  "retrieved": "2026-12-11"
+ }
+}

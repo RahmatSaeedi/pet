@@ -1,0 +1,57 @@
+channel unavailability q (mean) .. 3.5232e-03
+beta (Chapter 5, tag c) .......... 0.10
+beta spurious (A-1042, tag c) .... 0.10
+
+missed-trip probability: independent, and with beta
+koon     independent     with beta   beta*q floor
+------  ------------  ------------  -------------
+1oo1       3.523e-03     3.523e-03      3.523e-04
+1oo2       1.241e-05     3.624e-04      3.523e-04
+2oo2       7.034e-03     6.684e-03      3.523e-04
+2oo3       3.715e-05     3.824e-04      3.523e-04
+1oo3       4.373e-08     3.524e-04      3.523e-04
+2oo4       1.745e-07     3.524e-04      3.523e-04
+3oo4       7.413e-05     4.124e-04      3.523e-04
+
+spurious-trip rate, 1/a, independent: exact, leading order; with beta_S
+koon          exact      leading  with beta_S
+------  -----------  -----------  -----------
+1oo1      8.765e-02    8.766e-02    8.765e-02
+1oo2      1.753e-01    1.753e-01    1.665e-01
+2oo2      1.402e-05    1.403e-05    8.777e-03
+2oo3      4.207e-05    4.208e-05    8.800e-03
+1oo3      2.629e-01    2.630e-01    2.454e-01
+2oo4      8.413e-05    8.415e-05    8.834e-03
+3oo4      6.730e-09    6.732e-09    8.766e-03
+
+the trade: ratio to the 1oo1 channel
+koon     missed / 1oo1   spurious / 1oo1
+------  --------------  ----------------
+1oo1                 1            0.9999
+1oo2            0.1029               1.9
+2oo2             1.897            0.1001
+2oo3            0.1085            0.1004
+1oo3               0.1             2.799
+2oo4               0.1            0.1008
+3oo4            0.1171               0.1
+
+hand check 2oo3 independent: 3 q^2 (1-q) + q^3
+3 q^2 (1-q) + q^3 ................ 3.71513e-05
+model.missed_trip(q,3,2) ......... 3.71513e-05
+3 q^2 (leading) .................. 3.72388e-05
+
+degraded mode, 2oo3 with one channel out for test (independent only)
+counted as a command -> 1oo2 missed .. 1.2413e-05
+not counted -> 2oo2 missed ....... 7.0340e-03
+1oo2 spurious 1/a ................ 1.7529e-01
+2oo2 spurious 1/a ................ 1.4023e-05
+full 2oo3 missed ................. 3.7151e-05
+
+eight cases with an easy number, q = 0.1 per channel
+1 of 3 needed: no command ........ 0.001
+2 of 3 needed: no command ........ 0.028
+3 of 3 needed: no command ........ 0.271
+
+Chapter 38 key sd.fail_per_demand (tag m), the WHOLE shutdown function
+value (its own tag c inputs, beta 0.1) .. 1.3010e-04
+not comparable with the rows above: different inputs, rods included

@@ -1,0 +1,37 @@
+Proton orbit: radius and frequency (teaching field B0 = 1.2 T)
+T MeV    gamma    beta  r fixed B m  f_c MHz  f drop %
+-----  -------  ------  -----------  -------  --------
+0.1    1.00011  0.0146       0.0381   18.292     0.011
+1.0    1.00107  0.0461       0.1204   18.275     0.106
+5.0    1.00533  0.1028       0.2696   18.197     0.530
+10.0   1.01066  0.1448       0.3818   18.101     1.055
+18.0   1.01918  0.1931       0.5133   17.950     1.882
+
+f_c of a proton at 1 T ........... 15.2452 MHz
+f_c of H-minus at B0 ............. 18.2743 MHz
+RF frequency, harmonic 4 ......... 73.097 MHz
+R0 = c / omega0 .................. 2.6110 m
+
+H-minus, fixed field: RF phase lost per turn (h = 4), 40 kV/gap
+(each turn adds 2 x 40 keV whatever the phase; the slip of a
+ turn is the exact 2 pi h (gamma - 1) at the turn's energy)
+turn  T MeV  cum. slip deg  pi h dT n^2/mc2 deg
+----  -----  -------------  -------------------
+38     3.04           86.2                 88.5
+39     3.12           90.9                 93.3
+50     4.00          150.2                153.3
+100    8.00          607.1                613.2
+150   12.00         1370.6               1379.8
+225   18.00         3090.7               3104.5
+the cumulative slip passes 90 deg in turn .. 39
+  energy at the start of that turn .. 3.04 MeV
+  energy at the end of that turn .. 3.12 MeV
+program sum = (pi h dT/mc2) n (n - 1), n = 50 .. 150.24 deg
+program sum = (pi h dT/mc2) n (n - 1), n = 225 .. 3090.7 deg
+hand coefficient pi h dT/mc2 ..... 0.06132 deg per turn^2
+hand n at 90 deg: sqrt(mc2/(2 h dT)) .. 38.3
+hand T_lim = sqrt(mc2 dT/(2h)) ... 3.065 MeV
+with gain x cos(phase): turn reaching 90 deg .. 40
+  highest energy reached ......... 2.45 MeV
+turns to 18 MeV .................. 225
+slip per turn at 18 MeV .......... 27.60 deg

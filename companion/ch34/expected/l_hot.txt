@@ -1,0 +1,29 @@
+Finger at 2 cm from one 250 MBq syringe, 30 s
+kerma rate, no shield (mGy/h) .... 84.1
+W mm  transmission   uGy per syringe   mGy a year
+ 0.0      1.000              701           2627
+ 3.0      0.460              322           1209
+ 6.0      0.212              148            556
+
+Walking patient
+activity on the way there / back (MBq) .. 171.2 / 141.6
+rate at 1 m from the standing patient (uSv/h) .. 14.73
+equal standing time pi d / v (s) .. 3.93
+one pass, there / back (uSv) ..... 0.0161 / 0.0133
+share of the stretch +-1 m ....... 0.500
+share of the stretch +-5 m ....... 0.874
+patients a year .................. 4500
+a year of passes, person always there (uSv) .. 132
+lift, 0.8 m, 30 s (uSv) .......... 0.192
+lift / pass ...................... 11.9
+
+Waste store at 1.5 m, no wall
+mean life F-18 / Cu-64 (h) ....... 2.639 / 18.32
+one day of F-18, A0 tau (MBq h) .. 5279
+one week of Cu-64, A0 tau (MBq h) .. 9162
+Gamma Cu-64 (uGy m2/(MBq h)) ..... 0.02524
+F-18 a year (mSv) ................ 78.90
+Cu-64 a year (mSv) ............... 5.14
+sum (mSv) ........................ 84.03
+share of the dose of one F-18 deposit in the first 6 h .. 0.897
+share of the dose of one Cu-64 deposit in the first 24 h .. 0.730

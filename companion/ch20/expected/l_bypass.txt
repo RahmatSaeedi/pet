@@ -1,0 +1,12 @@
+Lesson f-paths: one leakage annulus and the orifices at the core dp
+core dp (kPa) .................... 25.628
+annulus width pi D (mm), gap (mm) .. 213.6  0.10
+pure laminar slot Q (m3/h) ....... 0.1312
+  velocity, Re ................... 1.705  540
+with entry/exit K 1.5 (m3/h) ..... 0.1216
+  velocity, Re ................... 1.581  501
+25 annuli (m3/h) ................. 3.040
+trap orifice K = 1/mu^2 .......... 2.5195
+trap orifice velocity (m/s) ...... 4.530
+trap orifice Q (m3/h) ............ 5.123
+8 holes Q (m3/h) ................. 14.755

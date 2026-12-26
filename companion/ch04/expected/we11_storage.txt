@@ -1,0 +1,20 @@
+Lu-177m/Lu-177 activity ratio at EOB .. 2.0e-04
+ratio growth rate ................ 0.10000 1/d
+days after EOB  A(Lu-177m)/A(Lu-177)  growth
+--------------  --------------------  ------
+0                           2.00e-04    1.00
+7                           4.03e-04    2.01
+14                          8.11e-04    4.06
+28                          3.29e-03   16.44
+60                          8.07e-02  403.45
+impurity activity = product at ... 85 d
+
+Storage to 1e-03 of the initial activity:
+waste item                    days  years  days at f/100
+----------------------------  ----  -----  -------------
+Lu-177, pure                    66   0.18            110
+Lu-177 + Lu-177m (EOB ratio)    68   0.19            742
+same, waste made at use day     78   0.21           1066
+Ge-68/Ga-68 column            2700   7.39           4500
+Mo-99/Tc-99m column             27   0.07             46
+Sr-82/Sr-85 column, day 60     595   1.63           1025

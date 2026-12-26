@@ -1,0 +1,19 @@
+% Shared and own errors of two foils, and what is left in the ratio and in the mean. Right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{bx/.style={minimum width=30mm, minimum height=12mm, inner sep=1.2mm, font=\footnotesize}}
+  \node[blkB, bx] (sh) at (12,0) {\textbf{خطای مشترک}\\ بازده، طلا، زمان تابش\\ $2.25\ \%$};
+  \node[blkA, bx] (o1) at (12,2.3) {\textbf{خطای خاص ورقه برهنه}\\ $0.54\ \%$};
+  \node[blkA, bx] (o2) at (12,-2.3) {\textbf{خطای خاص ورقه پوشیده}\\ $0.54\ \%$};
+  \node[blk, bx] (r1) at (7.4,1.4) {آهنگ ورقه برهنه\\ $2.31\ \%$};
+  \node[blk, bx] (r2) at (7.4,-1.4) {آهنگ ورقه پوشیده\\ $2.31\ \%$};
+  \node[blkC, bx, minimum width=38mm] (ra) at (2.2,1.4) {\textbf{نسبت دو آهنگ}\\ خطای مشترک حذف شد\\ $0.76\ \%$};
+  \node[blkWarn, bx, minimum width=38mm] (me) at (2.2,-1.4) {\textbf{میانگین ده ورقه}\\ خطای مشترک ماند\\ $2.25\ \%$};
+  \draw[flow, draw=c1] (o1.west) -- (r1.north east);
+  \draw[flow, draw=c1] (o2.west) -- (r2.south east);
+  \draw[flow, draw=c2] (sh.west) -- (r1.east); \draw[flow, draw=c2] (sh.west) -- (r2.east);
+  \draw[flow] (r1.west) -- (ra.east); \draw[flow] (r2.west) -- (ra.south east);
+  \draw[flow, draw=cInkB] (r2.west) -- (me.east);
+\end{tikzpicture}}
+\end{document}

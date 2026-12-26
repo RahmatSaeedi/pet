@@ -1,0 +1,17 @@
+readiness score, second case
+row     w   s    w*s
+---  ----  --  -----
+SF   0.18  92  16.56
+RP   0.16  60   9.60
+VH   0.12  85  10.20
+QC   0.12  88  10.56
+DO   0.10  90   9.00
+ST   0.12  90  10.80
+PR   0.10  90   9.00
+OI   0.10  90   9.00
+total ............................ 84.72
+gate passed ...................... False
+total with radiation protection at 80 .. 87.92
+lowest score this row could hide at this total .. 4.5
+total if radiation protection were 0 and the rest as they are .. 75.12
+total with open items at 100 instead .. 85.72

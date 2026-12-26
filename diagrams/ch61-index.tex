@@ -1,0 +1,12 @@
+% Chapter 61: where the two numbers of the label are measured
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (-0.75,-0.75) rectangle (0.75,0.75); \draw[cInkB, line width=0.8pt, rounded corners=2pt] (-0.75,-0.75) rectangle (0.75,0.75);
+  \fill[c5] (0,0) circle (2.2pt); \node[text=cInk, anchor=north] at (0,-0.85) {بسته};
+  \fill[c1] (0.75,0) circle (2.4pt); \draw[cInkB, line width=0.4pt] (0.75,0.1) -- (1.5,1.35) node[above, text=cInk] {روی سطح: $3.1$ میلی‌سیورت بر ساعت};
+  \fill[c1] (8.75,0) circle (2.4pt); \node[text=cInk, anchor=south] at (8.75,0.2) {یک متر از سطح: $0.020$ میلی‌سیورت بر ساعت};
+  \draw[dimline] (0.75,-0.45) -- (8.75,-0.45); \node[text=cInk, anchor=north] at (4.75,-0.5) {$1$ متر};
+  \draw[dimline] (0,-1.7) -- (8.75,-1.7); \node[text=cInk, anchor=north] at (4.4,-1.75) {$1.09$ متر از مرکز}; \draw[cRule, line width=0.4pt] (0,-1.45) -- (0,-1.8) (8.75,-0.2) -- (8.75,-1.8);
+\end{tikzpicture}}
+\end{document}

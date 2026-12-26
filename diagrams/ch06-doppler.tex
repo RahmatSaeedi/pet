@@ -1,0 +1,19 @@
+% Chapter 6: Doppler broadening of the U-238 6.67 eV capture line (psi
+% function). Data: data/ch06-doppler.csv (companion/ch06/lesson_doppler.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, clip=true, xmin=6.45, xmax=6.90, ymin=0, ymax=25000,
+      xlabel={انرژی نوترون (eV)}, ylabel={سطح مقطع گیراندازی (b)},
+      xtick={6.5,6.6,6.7,6.8,6.9}, ytick={0,5000,10000,15000,20000,25000},
+      yticklabels={0,5000,10000,15000,20000,25000}, scaled y ticks=false]
+    \addplot[s1] table[x=E, y=t0, col sep=comma] {data/ch06-doppler.csv};
+    \addplot[s2] table[x=E, y=t294, col sep=comma] {data/ch06-doppler.csv};
+    \addplot[s3] table[x=E, y=t1200, col sep=comma] {data/ch06-doppler.csv};
+    \legend{{$0\ \mathrm{K}$}, {$293.6\ \mathrm{K}$}, {$1200\ \mathrm{K}$}}
+    \node[note, anchor=west] at (axis cs:6.69,21000) {$0\ \mathrm{K}$};
+    \node[note, anchor=west] at (axis cs:6.73,6500) {$293.6\ \mathrm{K}$};
+    \node[note, anchor=east] at (axis cs:6.59,3200) {$1200\ \mathrm{K}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

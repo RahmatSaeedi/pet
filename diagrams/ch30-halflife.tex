@@ -1,0 +1,12 @@
+% Chapter 30: counts of a decaying Ga-68 sample per interval (log axis) and
+% the weighted-least-squares line. Data: diagrams/data/ch30-halflife.csv (l_f_fit.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, ymin=2000, ymax=12000, ytick={2500,5000,10000}, yticklabels={2500,5000,10000}, xlabel={زمان از ابتدا (s)}, ylabel={شمارش در هر بازه}]
+    \addplot[only marks, mark=*, mark size=1.6pt, color=c1] table[x=t, y=N, col sep=comma] {data/ch30-halflife.csv};
+    \addplot[s2, mark=none] table[x=t, y=fit, col sep=comma] {data/ch30-halflife.csv};
+    \legend{شمارش‌ها, برازش}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

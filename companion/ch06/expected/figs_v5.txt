@@ -1,0 +1,33 @@
+One sampled history each, 2 MeV to below 0.025 eV (seed 7)
+collisions, water ................ 19
+collisions, graphite ............. 121
+
+Outcome of 100 collisions at 2200 m/s (free-atom scattering)
+nuclide  scatter  capture  charged  fission
+-------  -------  -------  -------  -------
+U-235        2.0     14.2      0.0     83.8
+B-10         0.1      0.0     99.9      0.0
+Au-197       7.4     92.6      0.0      0.0
+U-238       77.2     22.8      0.0      0.0
+Al-27       85.9     14.1      0.0      0.0
+H-1         98.4      1.6      0.0      0.0
+O-16       100.0      0.0      0.0      0.0
+
+Path length of a neutron in water (20 C) from 2 MeV to 1 eV
+with the 1 eV cross sections everywhere .. 10.5 cm
+with H-1 and O-16 elastic data(E) .. 16.2 cm
+  of which above 0.1 MeV ......... 7.4 cm
+sigma_s of H-1 at 2 MeV (mean of two intervals) .. 2.92 b
+mean free path there ............. 4.1 cm
+first flight + slowing-down path .. 20.3 cm
+Monte Carlo, 200000 neutrons ..... 20.9 cm
+  its standard error ............. 0.02 cm
+
+Flux at the 6.67 eV peak of U-238, relative to the flux outside
+peak capture at 293.6 K .......... 7195 b
+cell background .................. 9.1 %
+meat background .................. 0.27 %
+
+In-core teaching spectrum behind 1 mm Cd (isotropic, first flight)
+flux below 0.5 eV that gets through .. 0.8 %
+flux 0.5 eV to 100 eV that gets through .. 89.4 %

@@ -1,0 +1,23 @@
+% Chapter 26: six objectives of a capsule; the third one is computed in this chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+
+  \tikzset{c/.style={minimum width=36mm, minimum height=12mm, text width=34mm, align=center}}
+  \begin{scope}
+    \fill[c1!8] (-1.9,-2.6) rectangle (1.9,2.6);
+    \filldraw[fill=cInkB!35, draw=cInkB] (-1.05,-2.0) rectangle (1.05,2.0);
+    \filldraw[fill=white, draw=cInkB] (-0.85,-1.8) rectangle (0.85,1.8);
+    \filldraw[fill=c2!35, draw=c2] (-0.72,-1.5) rectangle (0.72,1.1);
+    \node[note, text=cInk] at (0,-0.2) {هدف}; \node[note] at (0,1.45) {گاز}; \node[note] at (0,-2.3) {آب};
+  \end{scope}
+  \node[blk, c] (a) at (5.2,2.0) {۱. نگه داشتن ماده و گاز};
+  \node[blk, c] (b) at (5.2,0) {۲. راه دادن به گرما};
+  \node[blkA, c] (d) at (5.2,-2.0) {۳. جذب کم نوترون};
+  \node[blk, c] (e) at (-5.2,2.0) {۴. سازگاری شیمیایی};
+  \node[blk, c] (f) at (-5.2,0) {۵. تحمل فشار و انبساط};
+  \node[blk, c] (g) at (-5.2,-2.0) {۶. شناختن و برگرداندن};
+  \draw[flowinfo] (a.west) -- (0.98,1.6); \draw[flowinfo] (b.west) -- (1.05,0); \draw[flow, draw=c1] (d.west) -- (0.72,-1.2);
+  \draw[flowinfo] (e.east) -- (-1.05,1.6); \draw[flowinfo] (f.east) -- (-0.95,0); \draw[flowinfo] (g.east) -- (-1.05,-1.7);
+\end{tikzpicture}}
+\end{document}

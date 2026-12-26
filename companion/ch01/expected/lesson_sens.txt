@@ -1,0 +1,6 @@
+Relative sensitivity of A_EOB
+d lnA / dt (any stage) ........... 0.6315 % per min
++10 min, exact ................... 6.52 %
+d lnA / d eta at eta = 0.60 ...... -1.667
+yield 0.60 -> 0.63, exact ........ -4.76 %
+minutes worth 1 point of yield ... 2.64 min

@@ -1,0 +1,13 @@
+% Chapter 62: lesson g-icd: eight packages, seventeen interfaces.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{pk/.style={blk, minimum width=21mm, minimum height=8mm}}
+  \node[blkWarn, minimum width=22mm, minimum height=9mm] (building) at (6,0) {ساختمان: $7$};
+  \node[pk] (power) at (10.4,2.6) {برق: $5$}; \node[pk] (cooling) at (12.2,0) {آب خنک‌کن: $4$}; \node[pk] (machine) at (10.4,-2.6) {سیکلوترون: $5$};
+  \node[pk] (cell) at (3.6,-2.6) {سلول داغ: $5$}; \node[pk] (hvac) at (0,0) {هواساز: $3$}; \node[pk] (controls) at (6,-4.4) {کنترل: $4$}; \node[pk] (transport) at (6,1.9) {حمل: $1$};
+  \foreach \a/\b in {building/power,building/cooling,building/hvac,building/controls,building/machine,building/cell,building/transport} \draw[draw=c5, line width=0.9pt] (\a) -- (\b);
+  \draw[cInkB] (power) -- (cooling); \draw[cInkB] (power) to[out=165, in=65] (hvac); \draw[cInkB] (power) to[out=0, in=0, looseness=2.1] (controls); \draw[cInkB] (power) -- (machine);
+  \draw[cInkB] (cooling) -- (machine); \draw[cInkB] (cooling) to[bend left=10] (cell); \draw[cInkB] (controls) -- (machine); \draw[cInkB] (controls) -- (cell); \draw[cInkB] (machine) -- (cell); \draw[cInkB] (hvac) -- (cell);
+\end{tikzpicture}}
+\end{document}

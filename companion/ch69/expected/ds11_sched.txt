@@ -1,0 +1,8 @@
+The mean length of Chapter 62's network against its plan
+plan, deterministic (Ch 62) ...... 422.0 d
+mean, Ch 62 (n 20000) ............ 452.907 d
+mean, Ch 69 (n 200000) ........... 453.161 d
+   difference of the two means ... 0.254 d
+   se of Ch 62's mean ............ 0.2948 d
+   difference over that se ....... 0.862
+gap, mean over plan .............. 31.161 d

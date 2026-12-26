@@ -1,0 +1,19 @@
+Hydrogen in a room: steady fraction, loss of ventilation, a hole (A-1112)
+room volume ...................... 80000 L
+ventilation Qv ................... 5333.3 L/min
+release .......................... 1.00 L/min
+steady fraction .................. 1.875e-04
+round fraction of the lesson ..... 0.0100
+release that reaches it, steady .. 53.87 L/min
+loss of ventilation: minutes to the round fraction .. 804.0 min
+hours ............................ 13.40 h
+small-fraction form target V/Q ... 13.33 h
+difference exact vs small-fraction .. 0.503 %
+
+3 mm hole, 50 bar: H2 free-air flow .. 12637 L/min
+same hole, N2 .................... 3382 L/min
+H2 / N2 volumetric flow .......... 3.737
+sqrt(M_N2 / M_H2) ................ 3.728
+seconds to the round fraction, no vent .. 3.8 s
+hydrogen in the room at that time .. 1.00 %
+cylinder emptying time constant H2 .. 11.7 s

@@ -1,0 +1,13 @@
+classes 1-3 demand P ............. 383.9 kW
+classes 1-3 demand S ............. 440.9 kVA
+kVA needed from kW (pf 0.8, +10 %) .. 527.9 kVA
+kVA needed from vector sum (+10 %) .. 485.0 kVA
+chosen size ...................... 630 kVA
+chosen size, active power ........ 504 kW
+loading, active power ............ 76.2 %
+start kVA of largest motor ....... 407.9 kVA
+generator short-circuit power .... 4200 kVA
+voltage dip, no preload .......... 8.85 %
+dip if the next size down were used .. 10.90 %
+
+fuel for 24 h at classes 1-3 demand .. 2488 L

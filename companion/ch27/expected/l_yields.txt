@@ -1,0 +1,23 @@
+Lesson 3: cumulative yields per fission (ENDF/B-VIII.0, thermal)
+nuclide    U-235  unc %   Pu-239   Pu/U
+-------  -------  -----  -------  -----
+Mo-99    0.06109   1.40  0.06212  1.017
+I-131    0.02891   1.00  0.03856  1.334
+Cs-137   0.06188   0.50  0.06607  1.068
+Sr-90    0.05782   1.00  0.02104  0.364
+
+U-235 cumulative yield versus incident neutron energy
+nuclide  0.0253 eV  0.5 MeV   14 MeV  d0.5 %  d14 %
+-------  ---------  -------  -------  ------  -----
+Mo-99      0.06109  0.05943  0.05136    -2.7  -15.9
+I-131      0.02891  0.03220  0.04102   +11.4  +41.9
+Cs-137     0.06188  0.06221  0.04927    +0.5  -20.4
+Sr-90      0.05782  0.05465  0.04593    -5.5  -20.6
+d = change in % on the thermal-yield base
+
+ENDF/B-VIII.0 against JEFF-3.1.1 (cumulative, U-235)
+nuclide     ENDF     JEFF  JEFF vs ENDF %
+-------  -------  -------  --------------
+Mo-99    0.06109  0.06132           +0.38
+I-131    0.02891  0.02878           -0.43
+Cs-137   0.06188  0.06221           +0.52

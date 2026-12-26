@@ -1,0 +1,20 @@
+median (mSv/a) ................... 1.00
+geometric sd ..................... 2.20
+mean = median exp(s2/2) (mSv/a) .. 1.365
+mean / median .................... 1.365
+persons monitored ................ 12
+
+level (mSv)  P(one)  expected n  P(any of n)
+-----------  ------  ----------  -----------
+0.90         0.5532       6.638       0.9999
+3.00         0.0818       0.981       0.6407
+6.00         0.0115       0.138       0.1299
+20.00        0.0001       0.001       0.0009
+
+collective dose n x mean (person-mSv) .. 16.37
+share of collective dose above the constraint .. 0.2726
+
+somebody above the constraint in two years running (independent years)
+a person named beforehand ........ 0.0067
+the person singled out by the first year, next year .. 0.0818
+at least one of the group in both years .. 0.077

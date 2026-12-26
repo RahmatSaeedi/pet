@@ -1,0 +1,32 @@
+synthetic series: tau = c + sigma tan(phi) + noise (seed 47, n = 8)
+sigma kPa  tau kPa
+---------  -------
+50           29.92
+100          61.85
+150          74.46
+200         100.76
+300         157.64
+400         215.08
+500         268.72
+600         323.83
+
+fitted slope b = tan(phi) ........ 0.53592
+fitted intercept a = c ........... -0.044 kPa
+residual sd s (n-2 dof) .......... 5.331 kPa
+standard error of b .............. 0.01019
+standard error of a .............. 3.483 kPa
+t (0.975, n-2) ................... 2.4469
+phi_hat .......................... 28.188 deg
+95 % interval for phi ......... 27.066 to 29.286 deg
+95 % interval for c ........... -8.57 to 8.48 kPa
+through-origin slope ............. 0.53581
+phi through origin ............... 28.183 deg
+
+replicates n = 20000: coverage of the 95 % interval for tan(phi)
+coverage ......................... 0.9483
+standard error of the coverage ... 0.0016
+correlation of a and b (replicates) .. -0.8405
+correlation from theory -xm/sqrt(sxx/n+xm^2) .. -0.8410
+mean of phi_hat over replicates .. 28.001 deg
+sd of phi_hat over replicates .... 0.600 deg
+sd of c_hat over replicates ...... 4.604 kPa

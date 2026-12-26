@@ -1,0 +1,147 @@
+# =====================================================================
+#  Chapter 27 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Retrieved 2026-12-02. Research note: research/ch27-notes.md.
+#  * nuclides: half-lives of chain members and long-lived fission products
+#    that earlier chapters did not store. ENSDF via the IAEA LiveChart API
+#    (fields=ground_states, levels), https://nds.iaea.org/relnsd/v1/data .
+#  * fission_yields: the same ENDF/B-VIII.0 neutron fission-yield sublibrary
+#    file as Chapter 14 (nfy-092_U_235.endf, nfy-094_Pu_239.endf; MF8 MT454
+#    independent and MT459 cumulative; England and Rider ENDF-349), here for
+#    the chain members and the long-lived products of the Chapter 27 lessons.
+#    Thermal (0.0253 eV). Parsed again from the downloaded zip; Mo-99, I-131
+#    and Cs-137 reproduce Chapter 14's values digit for digit.
+#  * fission_yields_energy (NEW top-level key; the Appendix C generator must
+#    learn it): independent (ind) and cumulative (cum) yields at the three
+#    incident energies of the sublibrary (0.0253 eV, 0.5 MeV, 14 MeV;
+#    Pu-239 also 2 MeV) for Mo-99, I-131, Cs-137, Sr-90, U-235 / Pu-239 /
+#    U-238 (U-238 has fast energies only).
+#  * chains27 (NEW top-level key): beta-decay feeding fractions that the
+#    Chapter 27 chain model needs, from the ENDF/B-VIII.0 decay sublibrary
+#    as already stored in data/nuclear.d/ch22.yml (rows Zr-99, Nb-99m,
+#    Sb-131, Te-131m). They are branching fractions, not yields.
+#  Generated once by a scratch script from the downloaded files; do not edit.
+# =====================================================================
+meta:
+  sources:
+    ENDF8-NFY-ch27: "ENDF/B-VIII.0 neutron fission product yields sublibrary (England and Rider, ENDF-349), NNDC ENDF-B-VIII.0_nfy.zip, retrieved 2026-12-02"
+    LiveChart-ch27: "IAEA LiveChart API ground_states and levels (ENSDF), retrieved 2026-12-02"
+
+nuclides:
+  Zr-99:
+    half_life: {value: 2.1, unc: 0.1, unit: s, source: "ENSDF via LiveChart (E. Browne and J. K. Tuli, cut-off 1-Jul-2017)"}
+    decay: [{mode: "B-", br: 100}]
+  Nb-99:
+    half_life: {value: 15.0, unc: 0.2, unit: s, source: "ENSDF via LiveChart (E. Browne and J. K. Tuli, cut-off 1-Jul-2017)"}
+    decay: [{mode: "B-", br: 100}]
+  Nb-99m:
+    half_life: {value: 2.5, unc: 0.2, unit: min, source: "ENSDF via LiveChart (E. Browne and J. K. Tuli, cut-off 1-Jul-2017; 365.27 keV level (levels table))"}
+    decay: [{mode: "B-", br: 96.2}, {mode: "IT", br: 3.8}]
+  Sb-131:
+    half_life: {value: 23.03, unc: 0.04, unit: min, source: "ENSDF via LiveChart (Yu. Khazov et al., cut-off 17-Jul-2006)"}
+    decay: [{mode: "B-", br: 100}]
+  Xe-133:
+    half_life: {value: 5.2475, unc: 0.0005, unit: d, source: "ENSDF via LiveChart (Yu. Khazov, A. Rodionov and F.G. Kondev, cut-off 31-Oct-2010)"}
+    decay: [{mode: "B-", br: 100}]
+  I-133:
+    half_life: {value: 20.83, unc: 0.08, unit: h, source: "ENSDF via LiveChart (Yu. Khazov, A. Rodionov and F.G. Kondev, cut-off 31-Oct-2010)"}
+    decay: [{mode: "B-", br: 100}]
+  Sr-89:
+    half_life: {value: 50.563, unc: 0.025, unit: d, source: "ENSDF via LiveChart (B. Singh, cut-off 20-Oct-2012)"}
+    decay: [{mode: "B-", br: 100}]
+  Sr-90:
+    half_life: {value: 28.91, unc: 0.03, unit: a, source: "ENSDF via LiveChart (S.K. Basu and E.A. McCutchan, cut-off 1-Mar-2020)"}
+    decay: [{mode: "B-", br: 100}]
+  Pu-239:
+    half_life: {value: 24110, unc: 30, unit: a, source: "ENSDF via LiveChart (E. Browne and J. K. Tuli, cut-off 30-Jun-2013)"}
+    decay: [{mode: "A", br: 100}]
+  Ba-140:
+    half_life: {value: 12.751, unc: 0.004, unit: d, source: "ENSDF via LiveChart (N. Nica, cut-off 20-Nov-2018)"}
+    decay: [{mode: "B-", br: 100}]
+  Xe-133m:
+    half_life: {value: 2.19, unit: d, source: "ENDF/B-VIII.0 decay sublibrary, row Xe-133m of data/nuclear.d/ch22.yml (189216 s)"}
+    decay: [{mode: "IT", br: 100}]
+  Ce-144:
+    half_life: {value: 284.91, unit: d, source: "ENDF/B-VIII.0 decay sublibrary, row Ce-144 of data/nuclear.d/ch22.yml (2.46162e+07 s)"}
+    decay: [{mode: "B-", br: 100}]
+  Nd-147:
+    half_life: {value: 10.98, unit: d, source: "ENDF/B-VIII.0 decay sublibrary, row Nd-147 of data/nuclear.d/ch22.yml (948672 s)"}
+    decay: [{mode: "B-", br: 100}]
+  Pm-147:
+    half_life: {value: 958.2, unit: d, source: "ENDF/B-VIII.0 decay sublibrary, row Pm-147 of data/nuclear.d/ch22.yml (8.27882e+07 s)"}
+    decay: [{mode: "B-", br: 100}]
+
+fission_yields:
+  U-235:
+    Zr-99: {ind: 0.0358394, ind_unc: 0.00824306, cum: 0.0562937, cum_unc: 0.00619231}
+    Nb-99: {ind: 0.000299649, ind_unc: 3.29614e-05, cum: 0.0397053, cum_unc: 0.00238232}
+    Nb-99m: {ind: 0.00406579, ind_unc: 0.000325263, cum: 0.0209539, cum_unc: 0.000838157}
+    Sn-131: {ind: 0.004405, ind_unc: 0.0028192, cum: 0.0046405, cum_unc: 0.00296992}
+    Sb-131: {ind: 0.0165069, ind_unc: 0.000660274, cum: 0.0255646, cum_unc: 0.000715808}
+    Te-131: {ind: 0.000969901, ind_unc: 0.000106689, cum: 0.0254871, cum_unc: 0.000509741}
+    Te-131m: {ind: 0.00233331, ind_unc: 0.000186664, cum: 0.00412282, cum_unc: 0.000164913}
+    Xe-133: {ind: 6.65953e-06, ind_unc: 3.99572e-07, cum: 0.0669909, cum_unc: 0.0428742}
+    I-133: {ind: 0.000825122, ind_unc: 0.000528078, cum: 0.0669654, cum_unc: 0.0428578}
+    Sr-89: {ind: 0.000175198, ind_unc: 0.000112126, cum: 0.0473274, cum_unc: 0.000473274}
+    Sr-90: {ind: 0.000737128, ind_unc: 4.42277e-05, cum: 0.0578194, cum_unc: 0.000578194}
+    Ba-140: {ind: 0.0048836, ind_unc: 0.00112323, cum: 0.0621448, cum_unc: 0.000621448}
+    # next seven rows: same file, parsed again 2026-12-23 (second round of the rewrite)
+    Xe-133m: {ind: 1.88587e-05, ind_unc: 1.20695e-05, cum: 0.00194746, cum_unc: 0.00124638}
+    Ce-144: {ind: 0.000345456, ind_unc: 0.000221092, cum: 0.0549956, cum_unc: 0.000384969}
+    Nd-147: {ind: 6.71953e-07, ind_unc: 4.3005e-07, cum: 0.0224673, cum_unc: 0.000314542}
+    Pm-147: {ind: 2.48982e-11, ind_unc: 1.59349e-11, cum: 0.0224673, cum_unc: 0.000224673}
+    Mo-97: {ind: 2.48982e-08, ind_unc: 1.59349e-08, cum: 0.059968, cum_unc: 0.000419776}
+    Mo-98: {ind: 9.57932e-07, ind_unc: 6.13077e-07, cum: 0.0578989, cum_unc: 0.000405292}
+    Mo-100: {ind: 0.000729498, ind_unc: 0.00023344, cum: 0.0629233, cum_unc: 0.000440463}
+  Pu-239:
+    Zr-99: {ind: 0.0376316, ind_unc: 0.0120421, cum: 0.0521778, cum_unc: 0.0166969}
+    Nb-99: {ind: 0.000750131, ind_unc: 0.000120021, cum: 0.0372746, cum_unc: 0.0119279}
+    Nb-99m: {ind: 0.00881404, ind_unc: 0.00564099, cum: 0.0244674, cum_unc: 0.00782956}
+    Sn-131: {ind: 0.00303833, ind_unc: 0.00194453, cum: 0.0031171, cum_unc: 0.00199494}
+    Sb-131: {ind: 0.0189734, ind_unc: 0.00151787, cum: 0.0251329, cum_unc: 0.00150797}
+    Te-131: {ind: 0.00450551, ind_unc: 0.000495607, cum: 0.029761, cum_unc: 0.000833308}
+    Te-131m: {ind: 0.00869573, ind_unc: 0.000521744, cum: 0.010455, cum_unc: 0.000418202}
+    Xe-133: {ind: 9.44788e-05, ind_unc: 1.03927e-05, cum: 0.0701627, cum_unc: 0.0449041}
+    I-133: {ind: 0.00553741, ind_unc: 0.00354394, cum: 0.0697303, cum_unc: 0.0446274}
+    Sr-89: {ind: 0.000151038, ind_unc: 9.66644e-05, cum: 0.0172279, cum_unc: 0.000482381}
+    Sr-90: {ind: 0.000968998, ind_unc: 0.000436049, cum: 0.0210408, cum_unc: 0.000420816}
+    Ba-140: {ind: 0.0148015, ind_unc: 0.00340435, cum: 0.0535451, cum_unc: 0.000749632}
+
+fission_yields_energy:
+  units: "fraction per fission; incident neutron energy in eV as the key; ENDF/B-VIII.0 nfy (ind = independent, cum = cumulative)"
+  U-235:
+    Mo-99: {"0.0253": {ind: 0.00042814, cum: 0.0610873}, "5e05": {ind: 7.23994e-06, cum: 0.0594313}, "1.4e07": {ind: 0.000272719, cum: 0.051356}}
+    I-131: {"0.0253": {ind: 3.91572e-05, cum: 0.0289069}, "5e05": {ind: 1.08099e-05, cum: 0.0321952}, "1.4e07": {ind: 0.00120157, cum: 0.0410151}}
+    Cs-137: {"0.0253": {ind: 0.000599988, cum: 0.0618832}, "5e05": {ind: 0.00228352, cum: 0.0622142}, "1.4e07": {ind: 0.00947521, cum: 0.0492666}}
+    Sr-90: {"0.0253": {ind: 0.000737128, cum: 0.0578194}, "5e05": {ind: 0.000343157, cum: 0.05465}, "1.4e07": {ind: 0.00112372, cum: 0.0459265}}
+  Pu-239:
+    Mo-99: {"0.0253": {ind: 0.000375065, cum: 0.062117}, "5e05": {ind: 0.000131419, cum: 0.0623}, "2e06": {ind: 0.000132329, cum: 0.0609}, "1.4e07": {ind: 0.000799985, cum: 0.0565559}}
+    I-131: {"0.0253": {ind: 0.000229337, cum: 0.0385635}, "5e05": {ind: 0.00020102, cum: 0.038712}, "2e06": {ind: 0.000202696, cum: 0.0380652}, "1.4e07": {ind: 0.00246882, cum: 0.0358241}}
+    Cs-137: {"0.0253": {ind: 0.00597316, cum: 0.0660739}, "5e05": {ind: 0.0100701, cum: 0.0657265}, "2e06": {ind: 0.0101015, cum: 0.0641599}, "1.4e07": {ind: 0.017493, cum: 0.0501072}}
+    Sr-90: {"0.0253": {ind: 0.000968998, cum: 0.0210408}, "5e05": {ind: 0.000454416, cum: 0.0204446}, "2e06": {ind: 0.000468404, cum: 0.0219679}, "1.4e07": {ind: 0.00106695, cum: 0.0191796}}
+  U-238:
+    Mo-99: {"5e05": {ind: 4.57003e-07, cum: 0.0616825}, "1.4e07": {ind: 1.134e-05, cum: 0.057054}}
+    I-131: {"5e05": {ind: 7.89005e-12, cum: 0.0329082}, "1.4e07": {ind: 0.00011572, cum: 0.0399246}}
+    Cs-137: {"5e05": {ind: 0.000112121, cum: 0.0605254}, "1.4e07": {ind: 0.00421145, cum: 0.0514604}}
+    Sr-90: {"5e05": {ind: 1.12201e-05, cum: 0.0324695}, "1.4e07": {ind: 9.21404e-05, cum: 0.0318956}}
+
+chains27:
+  zr99_to_nb99: {value: 0.638864, unit: "", source: "ENDF/B-VIII.0 decay sublibrary, row Zr-99 of data/nuclear.d/ch22.yml (beta- to the Nb-99 ground state)"}
+  zr99_to_nb99m: {value: 0.361136, unit: "", source: "same row (beta- to the 365 keV isomer Nb-99m)"}
+  nb99m_to_mo99: {value: 0.98, unit: "", source: "ENDF/B-VIII.0 decay sublibrary, row Nb-99m (beta-; ENSDF 96.2 %)"}
+  nb99m_it: {value: 0.02, unit: "", source: "same row (isomeric transition to Nb-99 ground state; ENSDF 3.8 %)"}
+  sb131_to_te131: {value: 0.937672, unit: "", source: "ENDF/B-VIII.0 decay sublibrary, row Sb-131 (beta- to Te-131 ground state)"}
+  sb131_to_te131m: {value: 0.0623279, unit: "", source: "same row (beta- to Te-131m)"}
+  te131m_to_i131: {value: 0.741, unit: "", source: "ENDF/B-VIII.0 decay sublibrary, row Te-131m (beta-; ENSDF 74.1 %, nuclear-data.yml)"}
+  te131m_it: {value: 0.259, unit: "", source: "same row (isomeric transition to Te-131)"}
+  i133_to_xe133: {value: 0.971541, unit: "", source: "ENDF/B-VIII.0 decay sublibrary, row I-133 of data/nuclear.d/ch22.yml (beta- to the Xe-133 ground state)"}
+  i133_to_xe133m: {value: 0.028459, unit: "", source: "same row (beta- to the 2.19 d isomer Xe-133m)"}
+
+# mean mass number of the light and the heavy fragment group, thermal fission: our own
+# sums over the independent yields of the same two files (split at half of A - 2.6);
+# the IAEA LiveChart independent yields give the same values to 0.1 (checked 2026-12-23).
+fragment_means27:
+  U-235: {light: 94.92, heavy: 138.68}
+  Pu-239: {light: 98.99, heavy: 138.11}
+
+mass_excess:
+  Pu-239: {value: 48588.220, unc: 1.112}

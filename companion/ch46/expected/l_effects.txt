@@ -1,0 +1,45 @@
+Lesson f3: 40-year accumulation in the wall (1 MeV, concrete)
+life (s) ......................... 1.2623e+09
+
+face case   dose rate (Gy/s)   life dose (Gy)   / 1e8 Gy
+far           4.5550e-03       5.7498e+06     0.0575
+mid           4.5550e-01       5.7498e+08     5.7498
+near          4.5550e+01       5.7498e+10   574.9780
+
+mid case: dose absorbed in ONE year, and the adiabatic rise it implies
+dose in one year (Gy) ............ 1.4374e+07
+if none left (adiabatic) dT per year (K) .. 1.6335e+04
+volumetric heating q0 at the face (W/m3) .. 1047.65
+
+near: time to reach 1e8 Gy at the face (a) .. 0.070
+near: primary-only depth where life dose = 1e8 Gy (cm) .. 42.61
+same, in mean free paths ......... 6.354
+near: depth with B(concrete), air-kerma table (mfp) .. 9.339
+same depth (cm) .................. 62.63
+ratio to the primary-only depth .. 1.470
+
+sensitivity of the near case to the life, primary-only depth
+  life   20 a: face dose 2.8749e+10 Gy, depth  37.97 cm
+  life   40 a: face dose 5.7498e+10 Gy, depth  42.61 cm
+  life   80 a: face dose 1.1500e+11 Gy, depth  47.26 cm
+depth per decade of dose, ln(10)/mu (cm) .. 15.442
+depth per doubling of life, ln(2)/mu (cm) .. 4.648
+face flux whose life dose = 1e8 Gy (MeV/cm2/s) .. 1.7392e+10
+
+fast fluence scale: Chapter 24 materials24.concrete_field, tag b, E > 0.1 MeV
+fluence scale (n/cm2) ............ 1.000e+19
+fast fluence over life, flux 1e8 at 100 % time (n/cm2) .. 1.2623e+17
+fraction of the scale ............ 0.0126
+flux that would reach the scale in life (n/cm2/s) .. 7.922e+09
+
+against Chapter 24's own route to the same scale
+Chapter 24 seconds at power in 40 a (s) .. 1.0416e+09
+ratio to our 100 % time = at-power fraction .. 0.8252
+flux that would reach the scale in Chapter 24's time .. 9.601e+09
+ratio of the two fluxes .......... 1.2119
+1 / at-power fraction ............ 1.2119
+Chapter 24 core-edge fast flux (n/cm2/s) .. 9.4984e+13
+Chapter 24 relaxation length in water (cm) .. 10.02
+water depth at which that model gives our 1e8 (cm) .. 137.9
+fluence over life of our flux, at Chapter 24's time (n/cm2) .. 1.0416e+17
+same as a fraction of the scale .. 0.0104

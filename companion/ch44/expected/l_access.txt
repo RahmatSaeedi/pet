@@ -1,0 +1,31 @@
+ramp 1:n, mass 100 kg, rolling coefficient 0.02:
+   n    theta deg   F N    F/(m g)   length for 0.75 m rise   work J
+   6    9.462   180.63   0.1841        4.56 m        824.0
+   8    7.125   141.15   0.1439        6.05 m        853.5
+  12    4.764   101.02   0.1030        9.03 m        912.3
+  15    3.814    84.83   0.0865       11.27 m        956.5
+  20    2.862    68.58   0.0699       15.02 m       1030.1
+  24    2.386    60.44   0.0616       18.02 m       1088.9
+slope 1:n that a 60 N push can sustain .. 24.26
+for 90 N ......................... 13.89
+for 40 N ......................... 48.12
+1:12 force ....................... 101.02 N
+1:12 force / 60 N ................ 1.684
+energy to lift 100 kg by the rise, m g h .. 735.8 J
+
+clear door width needed = chair width + hand allowance 0.10 m
+clear width m   fraction of chairs passing
+   0.80        0.841345
+   0.90        0.999767
+   1.00        1.000000
+width for 99.9 % of chairs ....... 0.8836 m
+width for 99.99 % of chairs ...... 0.9088 m
+
+gurney 2.05 x 0.70 m around a right-angle corner (equal corridors a):
+   a m   L_max(w=0)   L_max(w=0.70)   passes?
+  1.20      3.394        1.994      no
+  1.50      4.243        2.843      yes
+  1.80      5.091        3.691      yes
+  2.10      5.940        4.540      yes
+  2.40      6.788        5.388      yes
+narrowest equal corridor for the gurney .. 1.220 m

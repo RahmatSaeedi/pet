@@ -1,0 +1,72 @@
+# =====================================================================
+#  Chapter 1 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+#  adds keys only). Tag c = teaching value with a ledger id A-000..A-019
+#  (A-001..A-016 are in data/homayoun-register.yml); tag b = sourced value.
+#  Research note with access dates: research/ch01-notes.md and
+#  research/pet-clinical-part1.md.
+# =====================================================================
+
+ch01_teaching:
+  title_fa: "مقدارهای آموزشی مثال‌ها و درس‌های فصل ۱"
+  planned_utilization:
+    {value: 0.85, unit: "", tag: c, name_fa: "بهره‌وری برنامه‌ریزی‌شده اسکنرها (هدف طراحی ظرفیت)", ledger: A-000, note: "planning capacity = 0.85 x slot capacity; teaching value; simulated day with 15 of 18 places on two scanners sharing one list: mean wait 8 min, last patient 12 min (endless-day formula for one scanner: ~45 min)"}
+  supply_class_t10_h:
+    {value: [1.5, 24.0], unit: "h (in-house below the first; regional below the second)", tag: c, name_fa: "مرزهای رده تأمین بر حسب زمان رسیدن به ده درصد فعالیت", ledger: A-017, note: "teaching classification only; IAEA HHS No. 11 allows F-18 up to 4 h travel"}
+  we3_injection_time:
+    {value: "14:00", unit: "", tag: c, name_fa: "زمان تزریق نمونه در بیمارستان ب (مثال ۱-۳)", ledger: A-018}
+  we3_wait_min:
+    {value: 60, unit: min, tag: c, name_fa: "انتظار پیش از تزریق پس از رسیدن (مثال ۱-۳)", ledger: A-018}
+  we3_real_day:
+    {value: [1850, 0.57, 48, 105], unit: "MBq at EOB, practical synthesis yield, QC min, transport min", tag: c, name_fa: "روز واقعی نمونه: فعالیت پایان بمباران، بازده عملی، مدت کنترل کیفیت و راه (مثال ۱-۳)", ledger: A-018}
+  we4_extra_patients:
+    {value: 2, unit: "patients a day", tag: c, name_fa: "بیماران اضافه بیمارستان ج (مثال ۱-۴)", ledger: A-018}
+  we7_c11:
+    {value: [0.45, 30, 1.5], unit: "decay-corrected yield, synthesis min, GBq needed at end of synthesis", tag: c, name_fa: "سنتز نمونه با 11C: بازده تصحیح‌شده، مدت و فعالیت لازم پایان سنتز (مثال ۱-۷)", ledger: A-018}
+  we8_label:
+    {value: [370, "11:00", "11:20", 14, "11:26", 300], unit: "MBq, label time, injection time, residual MBq, residual reading time, target MBq", tag: c, name_fa: "برچسب، زمان تزریق و فعالیت مانده سرنگ نمونه (مثال ۱-۸)", ledger: A-018}
+  tornado_ranges:
+    {value: {admin_MBq: [200, 300], wait_min: [30, 90], yield_ndc: [0.50, 0.70], transport_min: [70, 120], qc_min: [30, 60], transfer_eff: [0.90, 0.98], syringe_eff: [0.90, 0.98], synthesis_min: [25, 45]}, unit: "low, high", tag: c, name_fa: "بازه‌های حساسیت یک‌به‌یک (مثال ۱-۹)", ledger: A-019}
+  queue_cv2:
+    {value: [1.0, 0.25, 0.1], unit: "c_a^2 walk-in, c_a^2 booked, c_s^2", tag: c, name_fa: "مجذور ضریب تغییرات ورود و خدمت در مدل صف", ledger: A-019}
+  third_scanner:
+    {value: [0.25, 2], unit: "accepted probability that the demand of a year exceeds two full scanners; years from order to first patient", tag: c, name_fa: "قاعده سفارش اسکنر سوم: احتمال پذیرفته و فاصله سفارش تا نخستین بیمار", ledger: A-019, note: "teaching values for the decision that closes the Monte Carlo lesson (order, installation, acceptance test, training)"}
+  mc_samples:
+    {value: [20000, 1, 2], unit: "samples, seed, second seed", tag: c, name_fa: "تعداد نمونه و بذرهای مونت‌کارلو (مثال ۱-۵)", ledger: A-019}
+  synthetic_records:
+    {value: {records: 30, seed: 7, yield_mean: 0.60, yield_sd: 0.05, yield_clip: [0.35, 0.75], qc_base_min: 40, qc_gamma_shape: 2.0, qc_gamma_scale_min: 4.0, qc_shift_min: -6, qc_floor_min: 30}, unit: "", tag: c, name_fa: "پارامترهای سوابق ساختگی سری ساخت (مثال ۱-۱۱)", ledger: A-019, note: "SYNTHETIC data; QC time = base + gamma(shape, scale) + shift, at least floor"}
+
+  scenarios:
+    {value: {theranostics_boom: {prostate: [2.0, 1.5], net: [1.25, 1.0]}, dementia_therapy: {dementia: [5.0, 1.0]}, lafov_activity_factor: 0.5}, unit: "multipliers of (f, n) per indication; activity factor", tag: c, name_fa: "ضریب‌های سناریوهای نیاز و سناریوی میدان دید بلند", ledger: A-019}
+  lafov_acquisition_min:
+    {value: [1.6, 16.0], unit: "min, acquisition for equal lesion signal: 106 cm scanner, usual scanner", tag: b, name_fa: "مدت تصویرگیری برای سیگنال برابر ضایعه: اسکنر ۱۰۶ سانتی‌متری و اسکنر معمولی", source: "Alberts et al. 2021 (44 patients), abstract; accessed 2026-12-10"}
+tracer_menu:
+  title_fa: "فعالیت و زمان تصویربرداری ردیاب‌ها از برچسب‌ها و راهنماها (فقط برای مقایسه)"
+  fdg_uptake_range_min:
+    {value: [55, 75], unit: min, tag: b, name_fa: "بازه پذیرفتنی زمان جذب [18F]FDG", source: "EANM FDG guideline v2.0 (Boellaard et al. 2015): 60 min recommended, 55-75 acceptable"}
+  ga68_psma11_MBq:
+    {value: [111, 259], unit: MBq, tag: b, name_fa: "بازه فعالیت [68Ga]Ga-PSMA-11", source: "PSMA PET guideline 2.0 (Fendler et al. 2023) Table 4; ILLUCCIX PI 2.2; accessed 2026-11-19"}
+  f18_dcfpyl_MBq:
+    {value: [296, 370], unit: MBq, tag: b, name_fa: "بازه فعالیت [18F]DCFPyL", source: "PSMA PET guideline 2.0 (Fendler et al. 2023) Table 4; PYLARIFY PI; accessed 2026-11-19"}
+  ga68_dotatate_MBq_per_kg:
+    {value: [2, 200], unit: "MBq/kg, cap MBq", tag: b, name_fa: "فعالیت [68Ga]Ga-DOTATATE به ازای وزن و سقف آن", source: "NETSPOT PI (NDA 208547) 2.2; accessed 2026-11-19"}
+  cu64_dotatate_MBq:
+    {value: 148, unit: MBq, tag: b, name_fa: "فعالیت [64Cu]Cu-DOTATATE", source: "DETECTNET PI (NDA 213227); imaging 45-90 min after administration; accessed 2026-11-19"}
+  amyloid_MBq:
+    {value: [370, 185, 300], unit: "MBq (florbetapir, flutemetamol, florbetaben)", tag: b, name_fa: "فعالیت سه ردیاب آمیلوئید", source: "AMYVID, VIZAMYL, NEURACEQ US PIs; ARSAC NfG 2026 Table 5.2; accessed 2026-11-19"}
+  tau_flortaucipir:
+    {value: [370, 80], unit: "MBq, imaging start min", tag: b, name_fa: "فعالیت و زمان آغاز تصویربرداری ردیاب تاو (flortaucipir)", source: "TAUVID US PI (Lilly), Dosage and Administration; accessed 2026-11-19"}
+  fes_MBq:
+    {value: [111, 222, 80], unit: "MBq low, MBq recommended, imaging start min", tag: b, name_fa: "فعالیت و زمان تصویربرداری [18F]FES", source: "CERIANNA US PI (NDA 212155), Dosage and Administration; accessed 2026-11-19"}
+  rb82_MBq_per_kg:
+    {value: [10, 30, 2220], unit: "MBq/kg low, MBq/kg high, MBq maximum per rest or stress component", tag: b, name_fa: "فعالیت 82Rb برای هر بخش استراحت یا فشار", source: "CardioGen-82 US PI (NDA 019414) 2.2-2.3; accessed 2026-11-19"}
+
+epi_benchmarks:
+  title_fa: "مرتبه بزرگی همه‌گیرشناختی برای سنجش فرض‌های فصل ۱"
+  globocan2024_iran_asr_per_1e5:
+    {value: 146.9, unit: "new cancer cases per 1e5 per a (age-standardised, both sexes, all cancers)", tag: b, name_fa: "نرخ بروز استانداردشده سنی همه سرطان‌ها در ایران", source: "IARC GLOBOCAN 2024 fact sheet Iran (gco.iarc.who.int), accessed 2026-11-19"}
+  oecd_2024_range_per_1000:
+    {value: [0.3, 1.6, 31.1], unit: "PET exams per 1000 persons per a (Colombia, lowest reported; Finland; Denmark, highest reported; 2024)", tag: b, name_fa: "کمترین، نزدیک‌ترین به برآورد ما و بیشترین اسکن PET گزارش‌شده در آمار OECD", source: "OECD Data Explorer, DSD_HEALTH_PROC@DF_DIAG_EXAM, PET_SCAN, EXM_10P3PS, all providers, accessed 2026-12-10", note: "Germany also 1.6 (flag E, estimated); values with flag D (definition differs) not used"}
+  iaea_plim_example:
+    {value: [1000000, 0.022, 0.25, 5500], unit: "inhabitants, prevalence, PET fraction, scans", tag: b, name_fa: "مثال آژانس برای برآورد تقاضا از شیوع", source: "IAEA HHS No. 11 (2010) App. V.1 p. 124: Plim = PT x p x fa"}
+  iaea_uptake_places_per_scanner:
+    {value: [3, 4], unit: "patients hosted in injection/preparation rooms per PET/CT scanner", tag: b, name_fa: "ظرفیت اتاق‌های تزریق و آماده‌سازی برای هر اسکنر", source: "IAEA HHS No. 11 (2010) sec. 6.3.2, p. 53"}

@@ -1,0 +1,36 @@
+pipe diameter (teaching) ......... 30 cm
+flow from lesson d ............... 2.3775e+05 cm3/s
+flow speed in the pipe ........... 3.363 m/s
+decay length v/lam ............... 34.6 m
+activity per metre at the core exit .. 1.5680e+05 MBq/m
+same, per 1 s of flow ............ 5.2738e+05 MBq
+
+z m  delay s      MBq/m  fraction
+---  -------  ---------  --------
+0       0.00  1.568e+05    1.0000
+5       1.49  1.357e+05    0.8654
+10      2.97  1.174e+05    0.7490
+20      5.95  8.796e+04    0.5610
+40     11.89  4.934e+04    0.3147
+
+uniform infinite line, a_L(0), at 1 m .. 1.6617e+05 uGy/h
+same, in Gy/h .................... 0.1662
+kerma at 1 m from the axis, pipe run 0 to 40 m, no wall, no water
+opposite z m       uGy/h  / K_inf
+------------  ----------  -------
+0.0           7.6831e+04   0.4624
+10.0          1.1850e+05   0.7131
+20.0          9.0717e+04   0.5459
+40.0          2.7839e+04   0.1675
+position of the maximum, opposite z .. 3.57 m
+  kerma there .................... 1.3302e+05 uGy/h
+  / K_inf ........................ 0.8005
+point source with the activity of 1 m of pipe .. 5.2894e+04 uGy/h
+  its ratio to the line at z = 0 .. 0.688
+fraction of an infinite uniform line seen from 20 m .. 0.9682
+mu of water at 6.13 MeV .......... 0.02742 1/cm
+share uncollided, rays square to the pipe .. 0.722
+pipe filled evenly over line source, no water .. 1.0032
+share uncollided, all rays, at the maximum .. 0.606
+  same with half the nodes ....... 0.606
+kerma of the uncollided photons, maximum .. 8.090e+04 uGy/h

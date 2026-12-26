@@ -1,0 +1,7 @@
+Cyclotron MTBF 40 working days
+
+MTTR d  avail.  failures/a  days lost/a  patients/a
+------  ------  ----------  -----------  ----------
+0.5     0.9877         6.2          3.1          53
+1.2     0.9709         6.1          7.3         126
+3.0     0.9302         5.8         17.4         301

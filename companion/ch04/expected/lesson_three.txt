@@ -1,0 +1,21 @@
+Mo-99 -> Tc-99m -> Tc-99: atoms per initial Mo-99 atom
+N3 by the hand formula (l3 = 0) and by the exact chain
+t h       N1       N2  N3 hand  N3 exact  N3/N2
+---  -------  -------  -------  --------  -----
+6    0.93886  0.03852  0.02261   0.02261   0.59
+24   0.77698  0.06276  0.16026   0.16026   2.55
+72   0.46906  0.04119  0.48975   0.48974  11.89
+lambda_3 (Tc-99) ................. 3.746e-10 1/h
+
+Per 1 GBq of Tc-99m, 24 h after a complete elution:
+Tc-99m atoms, mass ............... 3.120e+13, 5.13 ng
+Tc-99 atoms, mass ................ 7.967e+13, 13.10 ng
+all Tc, mass ..................... 18.23 ng
+N3/N2 at 48 h after eta = 0.85 at 24 h .. 3.19
+N3/N2 before each daily wash, eta = 0.85:
+  2.55, 3.19, 3.32, 3.34, 3.35, 3.35, 3.35
+
+Tc-99m beta branch to Ru-99 (it never becomes Tc-99):
+branch ........................... 3.7e-05
+atoms lost that way in 72 h, per Mo-99 atom .. 1.6e-05
+N3 at 72 h without and with the branch .. 0.489751, 0.489735

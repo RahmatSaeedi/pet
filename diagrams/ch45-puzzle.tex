@@ -1,0 +1,17 @@
+% Chapter 45: the puzzle: two identical boxes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \fill[cFill] (-0.6,-0.5) rectangle (8.6,0);
+  \draw[line width=0.9pt, draw=cInk] (-0.6,0) -- (8.6,0);
+  \foreach \y in {1.7,3.4,5.1} \draw[line width=2.4pt, draw=cInkB] (0,\y) -- (5.2,\y);
+  \foreach \x in {0.15,5.05} \draw[line width=1.6pt, draw=cInkB] (\x,0) -- (\x,5.1);
+  \foreach \y/\n in {0/lo,5.14/up} {\draw[draw=c1, fill=c1!15, line width=0.8pt] (1.9,\y+0.02) rectangle (3.3,\y+1.12); \fill[cInk] (2.6,\y+0.57) circle (0.05);}
+  \foreach \x in {2.05,3.15} {\draw[line width=1.2pt, draw=c3] (\x,0.12) -- (\x,-0.3);
+     \draw[line width=1.2pt, draw=c5] (\x,5.26) -- (\x,5.18); \draw[line width=1.2pt, draw=c5] (\x+0.07,5.02) -- (\x+0.07,4.85);}
+  \draw[<->, line width=1.1pt, draw=c2] (1.2,-0.85) -- (4.0,-0.85);
+  \node[note, anchor=west] at (4.2,-0.85) {زمین: یک‌چهارم $g$};
+  \node[note, anchor=west] at (5.5,5.7) {جعبه بام:\\پیچ‌ها شکسته‌اند};
+  \node[note, anchor=west] at (5.5,0.6) {جعبه هم‌کف:\\پیچ‌ها سالم مانده‌اند};
+\end{tikzpicture}}
+\end{document}

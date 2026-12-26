@@ -1,0 +1,15 @@
+Example 1: a shorter line, a heavier capsule
+pass 1: f = 0.02000  u = 32.73 m/s  Re = 60927
+pass 2: f = 0.02014  u = 32.63 m/s  Re = 60726
+pass 3: f = 0.02016  u = 32.61 m/s  Re = 60702
+friction as pressure ............. 815 Pa
+net pressure ..................... 24185 Pa
+density .......................... 1.3476 kg/m3
+moving mass ...................... 56.5 g
+force ............................ 11.87 N
+tau .............................. 0.155 s
+L/u .............................. 1.227 s
+tau ln 2 ......................... 0.108 s
+time ............................. 1.334 s
+capsule twice as heavy ........... 1.391 s
+line twice as long ............... 3.700 s

@@ -1,0 +1,13 @@
+% Chapter 26: change of each rod by its neighbour. Data: data/ch26-pair-line.csv, data/ch26-pair.csv (l_depression.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=13, ymin=-32, ymax=0, xtick={0,2,4,6,8,10,12}, ytick={-30,-20,-10,0}, extra x ticks={3.05}, extra x tick labels={$L$},
+      extra x tick style={grid=major, grid style={cInkB, dash pattern=on 8pt off 3pt, line width=0.6pt}, tick label style={yshift=0mm, text=cInk}},
+      xlabel={فاصله مرکزها $d$ ($\mathrm{cm}$)}, ylabel={تغییر آهنگ هر هدف (درصد)}]
+    \addplot[s1] table[x=d, y=chain, col sep=comma] {data/ch26-pair-line.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c2] table[x=d, y=mc, col sep=comma] {data/ch26-pair.csv};
+    \node[note, anchor=north west] at (axis cs:5.2,-6.8) {خط: رابطه؛ نقطه: مونت‌کارلو};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

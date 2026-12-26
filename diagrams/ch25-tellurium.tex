@@ -1,0 +1,17 @@
+% Chapter 25: I-131 activity of 1 g TeO2 during a 5 d irradiation and after it:
+% the four-node network against a model in which every capture gives I-131 at
+% once. Data: diagrams/data/ch25-tellurium.csv (figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=12, ymin=0, ymax=17, xtick={0,1,2,3,4,5,6,8,10,12},
+      xlabel={زمان از آغاز تابش (روز)}, ylabel={فعالیت ید ۱۳۱ ($\mathrm{GBq}$)}]
+    \addplot[s4] table[x=t_d, y=instant, col sep=comma] {data/ch25-tellurium.csv};
+    \addplot[s1] table[x=t_d, y=network, col sep=comma] {data/ch25-tellurium.csv};
+    \draw[sLimit] (axis cs:5,0) -- (axis cs:5,17);
+    \node[note, anchor=south west] at (axis cs:5.1,0.5) {پایان تابش};
+    \node[note, anchor=south west] at (axis cs:5.1,16.2) {نقطه‌چین: هر گیراندازی بی‌درنگ ید بدهد};
+    \node[note, anchor=north west] at (axis cs:5.1,6.5) {خط پر: شبکه چهارعضوی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

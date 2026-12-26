@@ -1,0 +1,31 @@
+Key nuclides, 10 MW HRR core, 7 cycles (Bq)
+nuclide      group  half-life       A(0)     A(1 h)  E_gam MeV
+-------  ---------  ---------  ---------  ---------  ---------
+Kr-85        noble     10.8 a  3.342e+13  3.343e+13      0.002
+Kr-88        noble     2.84 h  1.036e+16  8.125e+15      1.954
+Xe-133       noble     5.24 d  2.079e+16  2.079e+16      0.047
+Xe-135       noble     9.14 h  2.047e+16  2.035e+16      0.248
+I-131      halogen     8.03 d  8.990e+15  8.983e+15      0.382
+I-132      halogen     2.29 h  1.359e+16  1.355e+16      2.263
+I-133      halogen     20.8 h  2.085e+16  2.052e+16      0.612
+I-134      halogen   52.5 min  2.417e+16  1.787e+16      2.604
+I-135      halogen     6.57 h  1.954e+16  1.759e+16      1.578
+Te-132   tellurium      3.2 d  1.349e+16  1.337e+16      0.234
+Cs-137      alkali     30.1 a  3.351e+14  3.351e+14      0.000
+Sr-90        other     28.8 a  3.115e+14  3.115e+14      0.000
+Ba-140       other     12.8 d  1.835e+16  1.831e+16      0.182
+Sr-89        other     50.5 d  1.234e+16  1.234e+16      0.000
+Ru-103       other     39.2 d  9.187e+15  9.181e+15      0.496
+
+all nuclides, shutdown ........... 1.766e+18 Bq
+all nuclides, 1 h ................ 6.499e+17 Bq
+ratio 1 h / shutdown ............. 0.3680
+
+group sums at 1 h and share of the 1 h total
+group      A(1 h) Bq   share
+---------  ---------  ------
+noble      6.266e+16  0.0964
+halogen    8.119e+16  0.1249
+alkali     1.997e+16  0.0307
+tellurium  3.552e+16  0.0546
+other      4.506e+17  0.6933

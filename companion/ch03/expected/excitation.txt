@@ -1,0 +1,47 @@
+Excitation functions, TENDL-2019 (1 MeV grid); thresholds from
+AME2020 masses (exact kinematics)
+
+reaction          T_th MeV  1st >0  peak MeV  peak mb
+----------------  --------  ------  --------  -------
+O-18(p,n)F-18        2.575       3         8    314.8
+Ni-64(p,n)Cu-64      2.496       3        10    772.2
+Zn-68(p,n)Ga-68      3.759       4        12    844.0
+Y-89(p,n)Zr-89       3.657       4        13    861.2
+Ni-64(p,2n)Cu-63    10.537      11        17    703.7
+Zn-68(p,2n)Ga-67    12.161      13        18    676.0
+Y-89(p,2n)Zr-88     13.084      14        20    769.0
+
+Energy-integrated cross section, mb MeV (beam 18 MeV)
+reaction          18->4  14->9  12->9  18->14
+----------------  -----  -----  -----  ------
+O-18(p,n)F-18      2237    680    514     158
+Ni-64(p,n)Cu-64    5927   2899   2139     577
+Zn-68(p,n)Ga-68    6720   3700   2340     958
+Y-89(p,n)Zr-89     7189   3854   2187    1936
+Ni-64(p,2n)Cu-63   3812   1111    197    2700
+Zn-68(p,2n)Ga-67   2683    334      0    2349
+Y-89(p,2n)Zr-88    1750     46      0    1704
+
+O-18(p,n)F-18: IAEA recommended table against the model table
+E MeV  IAEA mb  TENDL mb
+-----  -------  --------
+3           33        71
+4          199       185
+5          501       261
+6          299       286
+7          218       310
+8          232       315
+10         153       187
+12          97       106
+14          68        61
+18          40        24
+highest point of the IAEA table: 501 mb at 5.0 MeV
+O-18(p,2n)F-17: Q = -11.59 MeV, threshold 12.24 MeV
+
+Header Q-values printed in the TENDL-2019 tables vs AME2020
+reaction          TENDL Q  AME2020 Q  diff keV
+---------------  --------  ---------  --------
+O-18(p,n)F-18    -2.51903   -2.43828     -80.8
+Ni-64(p,n)Cu-64  -2.45673   -2.45696      +0.2
+Zn-68(p,n)Ga-68  -3.70345   -3.70345      -0.0
+Y-89(p,n)Zr-89   -3.61514   -3.61557      +0.4

@@ -1,0 +1,44 @@
+Wall for the I-131 batch: four ways to read one source term (A-1120)
+required transmission ............ 4.6143e-03
+strongest line ................... 0.364 MeV
+kerma-weighted mean energy of kept lines .. 0.4073 MeV
+reading                        Pb mm  vs lines %
+-----------------------------  -----  ----------
+every kept line (total mu)     28.20         0.0
+strongest line only            17.21       -39.0
+kerma-weighted mean energy     21.05       -25.3
+every kept line (no-coherent)  30.05         6.6
+
+kept lines with the largest transmitted share at the lines-wall:
+  0.637 MeV: unshielded share 0.120, share of the transmitted kerma 0.646
+  0.723 MeV: unshielded share 0.033, share of the transmitted kerma 0.302
+  0.364 MeV: unshielded share 0.781, share of the transmitted kerma 0.025
+transmitted share carried by 0.637 MeV and above .. 0.968
+mean free paths of the strongest line in the wall .. 8.81
+Chapter 33 lead B at 1 MeV (log-interpolated, other energy) .. 3.268
+extra lead if B applied to the strongest line .. 3.79 mm
+same, as a share of the narrow-beam wall .. 13.4 %
+
+local log-slope of the wall, -dlnT/dx = mu_eff .. 1.3043 /cm
+secant slope, ln(1/T_req)/x = mu_eq .. 1.9073 /cm
+tail slope mu_min ................ 1.1268 /cm
+strongest-line coefficient mu(364 keV) .. 3.1251 /cm
+buildup penalty, same B = 3.268      extra Pb mm  % of wall
+-----------------------------------  -----------  ---------
+ln(B)/mu(364 keV)  [first estimate]         3.79       13.4
+ln(B)/mu_eq (secant)                        6.21       22.0
+ln(B)/mu_eff (local slope)                  9.08       32.2
+B*T(x) = T_req, exact re-solve              9.28       32.9
+B at each line's own mfp, re-solved         6.46       22.9
+
+kerma behind each reading's wall, as a multiple of the target:
+  strongest line only ............ 4.69 x target
+  kerma-weighted mean energy ..... 2.63 x target
+  no-coherent mu ................. 0.79 x target
+
+change         wall change mm
+-------------  --------------
+target x2               -5.18
+target /2               +5.40
+distance x1.5           -6.03
+distance /1.5           +6.32

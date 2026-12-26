@@ -1,0 +1,22 @@
+% Chapter 10, lesson b-equations: balance of the two groups in 1 cm3 and 1 s.
+% Arrows into a box are sources, arrows out of it are losses. No data.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=46mm, minimum height=15mm] (f) at (0,2.6)
+     {گروه سریع\\ $10\ \mathrm{MeV}$ تا $0.625\ \mathrm{eV}$};
+  \node[blkB, minimum width=46mm, minimum height=15mm] (t) at (0,-1.1)
+     {گروه حرارتی\\ کمتر از $0.625\ \mathrm{eV}$};
+  % slowing down
+  \draw[flow, line width=1.5pt] (f.south) -- (t.north)
+     node[midway, anchor=west, xshift=1mm, align=right] {کندشدن\\ $\Sigma_{12}\phi_1$};
+  % leakage
+  \draw[flow] (f.west) -- ++(-2.2,0) node[above, pos=0.6] {نشت} node[below, pos=0.6] {$-D_1\nabla^2\phi_1$};
+  \draw[flow] (t.west) -- ++(-2.2,0) node[above, pos=0.6] {نشت} node[below, pos=0.6] {$-D_2\nabla^2\phi_2$};
+  % absorption, right
+  \node[blk, minimum width=40mm] (s) at (7.6,0.75) {شکافت با بخشی از جذب‌ها\\ $\nu\Sigma_{f1}\phi_1+\nu\Sigma_{f2}\phi_2$};
+  \draw[flow] ([yshift=-3mm]f.east) -| node[pos=0.25, below] {جذب، $\Sigma_{a1}\phi_1$} ([xshift=-9mm]s.north);
+  \draw[flow] (t.east) -| node[pos=0.25, below] {جذب، $\Sigma_{a2}\phi_2$} (s.south);
+  \draw[flow, draw=c3, line width=1.2pt] ([xshift=9mm]s.north) |- node[pos=0.75, above] {نوترون‌های شکافت، همه سریع، ضرب در $1/k$} ([yshift=3mm]f.east);
+\end{tikzpicture}}
+\end{document}

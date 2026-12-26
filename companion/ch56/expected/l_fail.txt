@@ -1,0 +1,10 @@
+Loss of the duty compressor: pair unavailability with a common-cause share
+one machine unavailability u ..... 0.050
+pair, independent u^2 ............ 0.00250
+pair with beta 0.10 .............. 0.00703
+ratio ............................ 2.810
+common-cause part  beta u ........ 0.00500
+independent part ((1-beta) u)^2 .. 0.00203
+hours per year, independent ...... 21.92
+hours per year, with beta ........ 61.58
+ride-through / cycle time ........ 2.486

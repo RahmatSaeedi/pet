@@ -1,0 +1,63 @@
+% Chapter 40: seven heads; supplementary lessons in dashed boxes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{lesson/.style={blk, minimum width=21mm, text width=20mm, minimum height=10mm, font=\footnotesize, inner sep=0.5mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=21mm, text width=20mm, inner sep=0.5mm, minimum height=13mm, font=\footnotesize\bfseries] (a) at (14.7,0) {چه کسی\\تصمیم می‌گیرد؟};
+  \node[lesson, draw=c1] (a0) at (14.7,-1.6) {دیوار و مجوز};
+  \draw[flow, draw=cInkB] (a) -- (a0);
+  \node[lesson, draw=c1] (a1) at (14.7,-2.85) {بازبین کیست؟};
+  \draw[cInkB, line width=0.5pt] (a0) -- (a1);
+  \node[lesson, draw=c1] (a2) at (14.7,-4.1) {سلسله‌مراتب سندها};
+  \draw[cInkB, line width=0.5pt] (a1) -- (a2);
+  \node[lesson, draw=c1] (a3) at (14.7,-5.35) {نقطه توقف};
+  \draw[cInkB, line width=0.5pt] (a2) -- (a3);
+  \node[blkB, minimum width=21mm, text width=20mm, inner sep=0.5mm, minimum height=13mm, font=\footnotesize\bfseries] (b) at (12.25,0) {کدام متن؟};
+  \node[lesson, draw=c2] (b0) at (12.25,-1.6) {الزام و راهنما};
+  \draw[flow, draw=cInkB] (b) -- (b0);
+  \node[lesson, draw=c2] (b1) at (12.25,-2.85) {ویرایش جاری};
+  \draw[cInkB, line width=0.5pt] (b0) -- (b1);
+  \node[lesson, draw=c2] (b2) at (12.25,-4.1) {ثبت الزامات};
+  \draw[cInkB, line width=0.5pt] (b1) -- (b2);
+  \node[blkC, minimum width=21mm, text width=20mm, inner sep=0.5mm, minimum height=13mm, font=\footnotesize\bfseries] (c) at (9.8,0) {از عدد\\تا ادعا};
+  \node[lesson, draw=c3] (c0) at (9.8,-1.6) {ادعا و برگ};
+  \draw[flow, draw=cInkB] (c) -- (c0);
+  \node[lesson, draw=c3] (c1) at (9.8,-2.85) {زنجیره};
+  \draw[cInkB, line width=0.5pt] (c0) -- (c1);
+  \node[lesson, draw=c3] (c2) at (9.8,-4.1) {دو شاهد، یک ریشه};
+  \draw[cInkB, line width=0.5pt] (c1) -- (c2);
+  \node[lesson, draw=c3] (c3) at (9.8,-5.35) {درجه‌بندی};
+  \draw[cInkB, line width=0.5pt] (c2) -- (c3);
+  \node[blkD, minimum width=21mm, text width=20mm, inner sep=0.5mm, minimum height=13mm, font=\footnotesize\bfseries] (d) at (7.35,0) {گزارش\\و مرز کار};
+  \node[lesson, draw=c4] (d0) at (7.35,-1.6) {بیست فصل};
+  \draw[flow, draw=cInkB] (d) -- (d0);
+  \node[lesson, draw=c4] (d1) at (7.35,-2.85) {حدود و شرایط};
+  \draw[cInkB, line width=0.5pt] (d0) -- (d1);
+  \node[blkWarn, minimum width=21mm, text width=20mm, inner sep=0.5mm, minimum height=13mm, font=\footnotesize\bfseries] (e) at (4.9,0) {بررسی\\و بازرسی};
+  \node[lesson, draw=c5] (e0) at (4.9,-1.6) {دورهای بررسی};
+  \draw[flow, draw=cInkB] (e) -- (e0);
+  \node[lesson, draw=c5] (e1) at (4.9,-2.85) {نمونه‌گیری};
+  \draw[cInkB, line width=0.5pt] (e0) -- (e1);
+  \node[extra, draw=c5] (e2) at (4.9,-4.1) {عدم انطباق};
+  \draw[cInkB, line width=0.5pt] (e1) -- (e2);
+  \node[blkA, minimum width=21mm, text width=20mm, inner sep=0.5mm, minimum height=13mm, font=\footnotesize\bfseries] (f) at (2.45,0) {وقتی چیزی\\عوض می‌شود};
+  \node[lesson, draw=c1] (f0) at (2.45,-1.6) {کنترل تغییر};
+  \draw[flow, draw=cInkB] (f) -- (f0);
+  \node[extra, draw=c1] (f1) at (2.45,-2.85) {بازنگری ده‌ساله};
+  \draw[cInkB, line width=0.5pt] (f0) -- (f1);
+  \node[extra, draw=c1] (f2) at (2.45,-4.1) {فاصله بازنگری};
+  \draw[cInkB, line width=0.5pt] (f1) -- (f2);
+  \node[blkB, minimum width=21mm, text width=20mm, inner sep=0.5mm, minimum height=13mm, font=\footnotesize\bfseries] (g) at (0.0,0) {عددهای\\خود کتاب};
+  \node[lesson, draw=c2] (g0) at (0.0,-1.6) {برچسب منشأ};
+  \draw[flow, draw=cInkB] (g) -- (g0);
+  \node[lesson, draw=c2] (g1) at (0.0,-2.85) {راه بستن};
+  \draw[cInkB, line width=0.5pt] (g0) -- (g1);
+  \draw[flow, draw=cInkB] (a) -- (b);
+  \draw[flow, draw=cInkB] (b) -- (c);
+  \draw[flow, draw=cInkB] (c) -- (d);
+  \draw[flow, draw=cInkB] (d) -- (e);
+  \draw[flow, draw=cInkB] (e) -- (f);
+  \draw[flow, draw=cInkB] (f) -- (g);
+  \node[note] at (1.5,-5.35) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

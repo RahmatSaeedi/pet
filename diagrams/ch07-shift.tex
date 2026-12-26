@@ -1,0 +1,18 @@
+% Chapter 7, lesson i-wielandt: change of the fission source per iteration,
+% 2400 cm bare slab, without a shift and with two Wielandt shifts.
+% Data: diagrams/data/ch07-shift.csv (companion/ch07/lesson_pictures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=450, ymin=5e-7, ymax=2,
+      xtick={0,100,200,300,400}, unbounded coords=jump,
+      xlabel={شماره نسل}, ylabel={تغییر چشمه شکافت در هر نسل}]
+    \addplot[s1] table[x=it, y=none, col sep=comma] {data/ch07-shift.csv};
+    \addplot[s3] table[x=it, y=s02, col sep=comma] {data/ch07-shift.csv};
+    \addplot[s2] table[x=it, y=s002, col sep=comma] {data/ch07-shift.csv};
+    \node[note, anchor=south west] at (axis cs:215,2e-4) {بدون جابه‌جایی: ۴۳۶ نسل};
+    \node[note, anchor=west] at (axis cs:62,2.5e-5) {$k_\mathrm{s}=k_1+0.2$: ۸۳ نسل};
+    \node[note, anchor=west] at (axis cs:90,2.2e-6) {$k_\mathrm{s}=k_1+0.02$: ۱۷ نسل}; \draw[cInkB, line width=0.4pt] (axis cs:90,2.2e-6) -- (axis cs:17,2.2e-6);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

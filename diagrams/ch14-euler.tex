@@ -1,0 +1,16 @@
+% Chapter 14: error of U-235 after 160 d at constant power against the step.
+% Data: diagrams/data/ch14-euler.csv (companion/ch14/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=2, xmin=0.9, xmax=18, ymin=0.03, ymax=6000,
+      xtick={1,2,4,8,16}, xticklabels={$1$,$2$,$4$,$8$,$16$},
+      ytick={0.1,1,10,100,1000}, yticklabels={$0.1$,$1$,$10$,$100$,$1000$},
+      xlabel={طول گام ($\mathrm d$)}, ylabel={خطا، اتم در هر میلیون}]
+    \addplot[s2, mark=square*, mark size=1.6pt, mark options={solid}] table[x=dt, y=plain, col sep=comma] {data/ch14-euler.csv};
+    \addplot[s1, mark=*, mark size=1.6pt] table[x=dt, y=corr, col sep=comma] {data/ch14-euler.csv};
+    \node[note, text=cInk, anchor=south east] at (axis cs:3.7,900) {بی‌اصلاح: گام دو برابر، خطا دو برابر};
+    \node[note, text=cInk, anchor=north west] at (axis cs:3.2,0.6) {با اصلاح: گام دو برابر، خطا چهار برابر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

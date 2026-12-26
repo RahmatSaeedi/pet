@@ -1,0 +1,13 @@
+all four rods, exact (ANL-tuned model) .. 19.89 $
+
+rod fails  its own worth $  three left $  subtraction $
+---------  ---------------  ------------  -------------
+cfe(2, 1)             3.48         12.75          16.41
+cfe(2, 4)             3.48         12.75          16.41
+cfe(4, 1)             3.48         12.75          16.41
+cfe(4, 4)             3.48         12.75          16.41
+
+largest single worth (the failure to test) .. 3.48 $
+three left / four (base: four) ... 0.641
+subtraction / exact three (base: exact three) .. 1.287
+subtraction over-states by (base: exact three) .. 28.7 %

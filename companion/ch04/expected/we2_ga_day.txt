@@ -1,0 +1,32 @@
+Ga-68 day: 7 patients, injections 08:00 to 12:30 every 45 min; 150 MBq each
+Chain: elution 5 + labelling 20 + QC 15 min; yield (dc) 0.90; to patient 0.95
+Elution efficiency 0.65; column in equilibrium at the start of the day
+drawn per dose at injection, a/eta_p .. 157.9 MBq
+first dose cost w0 (eq-ch04-dose-cost) .. 166.2 MBq
+growth of a dose cost per 45 min .. 1.585
+
+--- start of life: Ge-68 on the column 1850 MBq
+schedule           elutions  served  released MBq
+-----------------  --------  ------  ------------
+one elution 07:15         1       2           718
+two: 07:15, 10:15         2       4          1362
+best (search)             3       6          1835
+best schedule, batch by batch:
+elute  release  A_rel MBq  n      patients
+-----  -------  ---------  -  ------------
+07:15    07:55        718  2  08:00, 08:45
+08:45    09:25        532  2  09:30, 10:15
+11:00    11:40        584  2  11:45, 12:30
+
+--- after 9 months: Ge-68 on the column 918 MBq
+schedule           elutions  served  released MBq
+-----------------  --------  ------  ------------
+one elution 07:15         1       1           356
+two: 07:15, 10:15         2       2           676
+best (search)             3       3           947
+best schedule, batch by batch:
+elute  release  A_rel MBq  n  patients
+-----  -------  ---------  -  --------
+07:15    07:55        356  1     08:00
+09:30    10:10        298  1     10:15
+11:45    12:25        293  1     12:30

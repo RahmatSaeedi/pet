@@ -1,0 +1,18 @@
+% Chapter 14: xenon worth -rho_X (pcm) during a power manoeuvre (100 % ->
+% 50 % for 8 h -> 100 %) and during a start-up of a xenon-free core.
+% Data: diagrams/data/ch14-xe-power.csv (companion/ch14/we7_power.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=72, ymin=0, ymax=3000,
+      xtick={0,8,12,24,36,48,60,72},
+      xlabel={زمان ($\mathrm{h}$)}, ylabel={$-\rho_X$ ($\mathrm{pcm}$)}]
+    \addplot[s1] table[x=t, y=man, col sep=comma] {data/ch14-xe-power.csv};
+    \addplot[s2] table[x=t, y=start, col sep=comma] {data/ch14-xe-power.csv};
+    \legend{{هشت ساعت نصف توان، سپس توان کامل}, {راه‌اندازی قلب بی‌زنون}}
+    \draw[sLimit] (axis cs:0,2131.1) -- (axis cs:72,2131.1);
+    \node[note, anchor=south east] at (axis cs:71,2150) {تعادل در توان کامل};
+    \draw[sInk, densely dotted] (axis cs:8,0) -- (axis cs:8,3000);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

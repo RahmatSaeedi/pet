@@ -1,0 +1,24 @@
+Direct route, 10 mg Lu at 60 % Lu-176, trap; delivery = +60 h
+T d  A_del TBq  TBq/(T+1d)  Lu176 used %  SA GBq/mg  N177/NLu %  177m/177
+---  ---------  ----------  ------------  ---------  ----------  --------
+1        0.903       0.452           5.0      117.1        2.83  1.83e-04
+2        1.661       0.554           9.7      216.3        5.22  1.94e-04
+3        2.291       0.573          14.3      300.7        7.26  2.05e-04
+5        3.234       0.539          22.6      433.6       10.47  2.29e-04
+7        3.839       0.480          30.2      529.4       12.79  2.56e-04
+10       4.295       0.390          40.1      622.8       15.05  3.03e-04
+14       4.362       0.291          51.2      682.7       16.49  3.77e-04
+21       3.783       0.172          65.9      681.3       16.45  5.48e-04
+28       2.966       0.102          76.2      609.7       14.71  7.92e-04
+A_del = Lu-177 at delivery; Lu176 used = target atoms consumed;
+SA = GBq per mg of the lutetium LEFT at EOB; 177m/177 at delivery
+
+teaching limit on 177m/177 at delivery .. 3.0e-04
+longest T meeting it ............. 9.84 d
+A_del at that T .................. 4.281 TBq
+SA of the element at EOB, that T .. 619.0 GBq/mg
+Lu-176 consumed, that T .......... 39.6 %
+A_del at T = 3 d (rate optimum) .. 2.291 TBq
+ratio at delivery, T = 3 d ....... 2.05e-04
+A_del at T = t* (12.48 d) ........ 4.390 TBq
+ratio at delivery, T = t* ........ 3.47e-04

@@ -1,0 +1,27 @@
+water: Sigma_a0 = sum N g sigma_0 (2200 m/s, Westcott g)
+  H-1: N, g, sigma_0 ............. 6.6856e+22, 1.0010, 0.3326 b
+  O-16: N, g, sigma_0 ............ 3.3428e+22, 1.0010, 0.00019 b
+  Sigma_a0 of water .............. 0.02226 1/cm
+
+f = phi_0/phi_epi in an infinite medium (xi Sigma_s at 1 eV)
+medium            f
+-----------  ------
+H2O            62.1
+D2O          4468.1
+Be            150.6
+graphite      215.4
+HRR mixture     3.9
+
+Target data (Ch 6): sigma_0 (b), Westcott g, I_0 above 0.5 eV (b)
+target  sigma_0      g   I_0  Q0=I0/s0
+------  -------  -----  ----  --------
+Mo-98      0.13  1.001   6.7      51.5
+Co-59     37.18  1.000    74      1.99
+Lu-176     2020  1.758  1087     0.538
+
+Epithermal share of the capture rate in each medium
+target    H2O    D2O     Be  graphite  HRR mixt
+------  -----  -----  -----  --------  --------
+Mo-98   0.453  0.011  0.255     0.193     0.929
+Co-59   0.031  0.000  0.013     0.009     0.336
+Lu-176  0.005  0.000  0.002     0.001     0.072

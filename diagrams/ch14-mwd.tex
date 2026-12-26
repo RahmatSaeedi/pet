@@ -1,0 +1,20 @@
+% Chapter 14: of 100 U-235 atoms that absorb a neutron in this core, 83 fission
+% and 17 only capture (alpha = 0.2005: 1/1.2005 = 0.833).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=1mm, font=\small]
+  \foreach \i in {0,...,99} {
+    \pgfmathtruncatemacro{\r}{int(\i/10)}
+    \pgfmathtruncatemacro{\c}{mod(\i,10)}
+    \ifnum\i<83
+      \filldraw[fill=c2!55, draw=c2, line width=0.4pt] (\c*4.6,-\r*4.6) circle (1.7);
+    \else
+      \filldraw[fill=white, draw=c1, line width=1pt] (\c*4.6,-\r*4.6) circle (1.6);
+    \fi}
+  \node[note, anchor=south] at (20.7,3.2) {۱۰۰ اتم اورانیم ۲۳۵ که نوترون جذب کرده‌اند};
+  \draw[flow, draw=c2] (45,-14) -- (58,-14);
+  \node[blkB, anchor=west, text width=50mm] at (59,-14) {۸۳ اتم می‌شکافند:\\ انرژی و دو پاره شکافت};
+  \draw[flow, draw=c1] (45,-39) -- (58,-39);
+  \node[blkA, anchor=west, text width=50mm] at (59,-39) {۱۷ اتم نوترون را نگه می‌دارند:\\ اورانیم ۲۳۶، بی انرژی شکافت};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,24 @@
+The full pool with no heat removal: Chapter 36 route, one cycle and ten
+water mass ....................... 198.6 t
+heat 38 to 100 C ................. 51.5 GJ
+boil one metre: rho(100) x 24 m2 x h_fg .. 51.9 GJ
+1 cycle(s): days to 100 C ........ 121.3
+   decay energy to 3 a ........... 69.9 GJ
+   decay energy to 317 a ......... 90.8 GJ
+10 cycle(s): days to 100 C ....... 30.8
+   decay energy to 3 a ........... 195.8 GJ
+   decay energy to 317 a ......... 398.5 GJ
+one day after shutdown: decay power against the heat evaporation takes
+      38 C  evaporation    5.7 kW
+      50 C  evaporation   11.5 kW
+      60 C  evaporation   18.9 kW
+      80 C  evaporation   44.0 kW
+   1 cycle(s): 1 d  34.0 kW, 1 wk  14.5 kW
+   10 cycle(s): 1 d  42.4 kW, 1 wk  22.3 kW
+rack of spent elements (Chapter 22) .. 5.75 kW
+warmest water: evaporation ALONE (25 C, 50 % air) | the LUMPED 0.8 kW/K of
+      A-421 above 38 C
+   1 cycle             50.0 C after 10.5 d |  51.8 C after 11.3 d
+   10 cycles           56.9 C after 14.9 d |  58.2 C after 15.2 d
+   10 cycles + rack    62.1 C after 17.5 d |  63.6 C after 18.4 d
+(evaporation is INSIDE the lumped coefficient; the two are never added)

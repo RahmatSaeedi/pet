@@ -1,0 +1,12 @@
+reduced gravity g dT/T ........... 0.10036 m/s2
+velocity sqrt(g H dT/T) .......... 0.4480 m/s
+flow needed through an open 2 m2 door at that speed .. 0.8960 m3/s
+same, in m3/h .................... 3225.7 m3/h
+flow of the closed-door gap (lesson d-orifice) .. 216.0 m3/h
+ratio open-door requirement / closed-gap flow .. 14.93
+pressure that drives that speed through the door (Cd = 1) .. 0.1204 Pa
+two-way exchange per direction (Cd A / 3) sqrt(g' H) .. 0.1792 m3/s
+same, in m3/h .................... 645.1 m3/h
+ratio exchange (one direction) / closed-gap flow .. 2.987
+time for the exchange to replace the 120 m3 room volume once .. 669.6 s
+velocity scale for dT = 12 K ..... 0.8960 m/s

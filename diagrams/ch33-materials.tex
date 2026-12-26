@@ -1,0 +1,18 @@
+% Chapter 33: mu/rho against energy (no coherent scattering), data/ch33-materials.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0.1, xmax=10, ymin=0.015, ymax=7, xmode=log, ymode=log, clip=true, xtick={0.1,0.3,1,3,10}, xticklabels={$0.1$,$0.3$,$1$,$3$,$10$}, xlabel={انرژی فوتون ($\mathrm{MeV}$)}, ylabel={$\mu/\rho$ ($\mathrm{cm^2/g}$)}]
+    \addplot[s4] table[x=E, y=lead, col sep=comma] {data/ch33-materials.csv};
+    \addplot[s3] table[x=E, y=iron, col sep=comma] {data/ch33-materials.csv};
+    \addplot[s2] table[x=E, y=concrete, col sep=comma] {data/ch33-materials.csv};
+    \addplot[s1] table[x=E, y=water, col sep=comma] {data/ch33-materials.csv};
+    \node[note, anchor=west] at (axis cs:0.21,1.2) {سرب};
+    \node[note, anchor=west] at (axis cs:0.115,0.42) {آهن};
+    \node[note, anchor=west] at (axis cs:5.2,0.055) {سرب};
+    \node[note, anchor=north west] at (axis cs:4.0,0.0305) {آب};
+    \draw[sLimit] (axis cs:0.6,0.015) -- (axis cs:0.6,0.3) (axis cs:2.6,0.015) -- (axis cs:2.6,0.3);
+    \node[note, anchor=south] at (axis cs:1.25,0.3) {همه نزدیک هم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

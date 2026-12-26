@@ -1,0 +1,8 @@
+D. Random walk: steps l_tr = 3D, absorbed after l_a/l_tr steps
+medium    l_tr cm  l_a cm   steps  2 ltr la     6 L2
+--------  -------  ------  ------  --------  -------
+H2O         0.480    50.8   105.8      48.7     48.7
+Be          1.500   961.5   641.0    2884.6   2884.6
+graphite    2.520  4166.7  1653.4   21000.0  21000.0
+C 1.7       2.372  3921.6  1653.4   18602.1  18602.1
+water, real collisions St/Sa (II.3) .. 156.1

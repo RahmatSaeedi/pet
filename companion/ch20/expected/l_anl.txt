@@ -1,0 +1,15 @@
+Lesson d-chain: rebuilding ANL's reference channel (TECDOC-233)
+D_e = 2 tw/(1 + tw/W) (cm) ....... 0.4236
+Re ............................... 22622
+Darcy f (Blasius = 4 x Fanning) .. 0.02580
+flow per element 0.36 N U W tw (m3/h) .. 35.73
+x 28 elements (m3/h) ............. 1000.4
+assumed Ac/Ao = N tw / te ........ 0.6291
+dynamic pressure (Pa) ............ 4401.8
+  K entrance K 0.5 ............... 0.5000
+  K friction ..................... 3.8062
+  K exit (1 - sigma)^2 ........... 0.1376
+friction loss (bar) .............. 0.1675
+total channel loss (bar) ......... 0.1956
+published: friction ~0.17, total (bar) .. 0.193
+relative difference total ........ 0.0135

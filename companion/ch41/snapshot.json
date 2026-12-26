@@ -1,0 +1,583 @@
+{
+ "_date": "2026-12-03",
+ "handover": {
+  "chapters_with_handover": [
+   "ch19",
+   "ch20",
+   "ch21",
+   "ch25",
+   "ch26",
+   "ch27",
+   "ch28",
+   "ch29",
+   "ch30",
+   "ch31",
+   "ch32",
+   "ch33",
+   "ch34",
+   "ch35",
+   "ch36",
+   "ch37",
+   "ch38",
+   "ch39",
+   "ch40"
+  ],
+  "cross_chapter_equal_values": 0,
+  "keys_read_by_another_chapter": 200,
+  "leaf_keys": 654,
+  "names_published": 898,
+  "producer_chapters": 19,
+  "read_pairs": [
+   [
+    "ch14",
+    "ch10",
+    2
+   ],
+   [
+    "ch18",
+    "ch10",
+    8
+   ],
+   [
+    "ch25",
+    "ch10",
+    4
+   ],
+   [
+    "ch26",
+    "ch10",
+    5
+   ],
+   [
+    "ch26",
+    "ch25",
+    3
+   ],
+   [
+    "ch27",
+    "ch10",
+    1
+   ],
+   [
+    "ch27",
+    "ch25",
+    1
+   ],
+   [
+    "ch29",
+    "ch28",
+    3
+   ],
+   [
+    "ch31",
+    "ch25",
+    14
+   ],
+   [
+    "ch31",
+    "ch26",
+    41
+   ],
+   [
+    "ch31",
+    "ch27",
+    17
+   ],
+   [
+    "ch31",
+    "ch28",
+    30
+   ],
+   [
+    "ch31",
+    "ch29",
+    28
+   ],
+   [
+    "ch31",
+    "ch30",
+    16
+   ],
+   [
+    "ch32",
+    "ch25",
+    4
+   ],
+   [
+    "ch32",
+    "ch26",
+    6
+   ],
+   [
+    "ch32",
+    "ch27",
+    3
+   ],
+   [
+    "ch32",
+    "ch28",
+    5
+   ],
+   [
+    "ch34",
+    "ch32",
+    2
+   ],
+   [
+    "ch34",
+    "ch33",
+    3
+   ],
+   [
+    "ch35",
+    "ch29",
+    2
+   ],
+   [
+    "ch35",
+    "ch32",
+    10
+   ],
+   [
+    "ch35",
+    "ch33",
+    7
+   ],
+   [
+    "ch35",
+    "ch34",
+    8
+   ],
+   [
+    "ch36",
+    "ch32",
+    8
+   ],
+   [
+    "ch36",
+    "ch33",
+    2
+   ],
+   [
+    "ch36",
+    "ch35",
+    1
+   ],
+   [
+    "ch36",
+    "ch37",
+    1
+   ],
+   [
+    "ch39",
+    "ch32",
+    4
+   ],
+   [
+    "ch39",
+    "ch35",
+    1
+   ],
+   [
+    "ch40",
+    "ch32",
+    3
+   ],
+   [
+    "ch40",
+    "ch36",
+    4
+   ],
+   [
+    "ch40",
+    "ch37",
+    11
+   ],
+   [
+    "ch40",
+    "ch38",
+    6
+   ],
+   [
+    "ch40",
+    "ch39",
+    3
+   ],
+   [
+    "ch41",
+    "ch37",
+    6
+   ],
+   [
+    "ch41",
+    "ch38",
+    2
+   ],
+   [
+    "ch43",
+    "ch32",
+    2
+   ],
+   [
+    "ch43",
+    "ch34",
+    4
+   ]
+  ],
+  "tags": {
+   "a": 20,
+   "b": 8,
+   "c": 49,
+   "m": 577
+  }
+ },
+ "reviews": {
+  "bytes_by_kind": {
+   "campus": 247252,
+   "derivations": 402981,
+   "examples": 2478487,
+   "exercises": 181686,
+   "generated": 122381,
+   "goals": 327057,
+   "other": 146628,
+   "pitfalls_summary": 1120991,
+   "references": 59672,
+   "scope": 59125,
+   "theory": 11037413,
+   "tools": 160831
+  },
+  "chapters": {
+   "1": {
+    "files": [
+     "ch01-review-1.md",
+     "ch01-review-2.md"
+    ],
+    "must": 15
+   },
+   "10": {
+    "files": [
+     "ch10-review-1.md",
+     "ch10-review-2.md"
+    ],
+    "must": 13
+   },
+   "11": {
+    "files": [
+     "ch11-review-1.md",
+     "ch11-review-2.md"
+    ],
+    "must": 17
+   },
+   "12": {
+    "files": [
+     "ch12-review-2.md"
+    ],
+    "must": 12
+   },
+   "13": {
+    "files": [
+     "ch13-review-1.md",
+     "ch13-review-2.md"
+    ],
+    "must": 12
+   },
+   "14": {
+    "files": [
+     "ch14-review-1.md",
+     "ch14-review-2.md"
+    ],
+    "must": 17
+   },
+   "15": {
+    "files": [
+     "ch15-review-1.md",
+     "ch15-review-2.md"
+    ],
+    "must": 11
+   },
+   "16": {
+    "files": [
+     "ch16-review-1.md",
+     "ch16-review-2.md"
+    ],
+    "must": 24
+   },
+   "17": {
+    "files": [
+     "ch17-review-1.md",
+     "ch17-review-2.md"
+    ],
+    "must": 17
+   },
+   "18": {
+    "files": [
+     "ch18-review-1.md",
+     "ch18-review-2.md"
+    ],
+    "must": 16
+   },
+   "19": {
+    "files": [
+     "ch19-review-1.md",
+     "ch19-review-2.md"
+    ],
+    "must": 9
+   },
+   "2": {
+    "files": [
+     "ch02-review-1.md",
+     "ch02-review-2.md"
+    ],
+    "must": 13
+   },
+   "20": {
+    "files": [
+     "ch20-review-2.md"
+    ],
+    "must": 13
+   },
+   "21": {
+    "files": [
+     "ch21-review-1.md",
+     "ch21-review-2.md"
+    ],
+    "must": 12
+   },
+   "23": {
+    "files": [
+     "ch23-review-2.md"
+    ],
+    "must": 8
+   },
+   "25": {
+    "files": [
+     "ch25-review-2.md"
+    ],
+    "must": 5
+   },
+   "28": {
+    "files": [
+     "ch28-review-1.md"
+    ],
+    "must": 18
+   },
+   "3": {
+    "files": [
+     "ch03-review-1.md",
+     "ch03-review-2.md"
+    ],
+    "must": 27
+   },
+   "30": {
+    "files": [
+     "ch30-review-1.md"
+    ],
+    "must": 9
+   },
+   "4": {
+    "files": [
+     "ch04-review-1.md",
+     "ch04-review-2.md"
+    ],
+    "must": 19
+   },
+   "5": {
+    "files": [
+     "ch05-review-1.md",
+     "ch05-review-2.md"
+    ],
+    "must": 19
+   },
+   "6": {
+    "files": [
+     "ch06-review-1.md",
+     "ch06-review-2.md"
+    ],
+    "must": 18
+   },
+   "7": {
+    "files": [
+     "ch07-review-2.md"
+    ],
+    "must": 6
+   },
+   "8": {
+    "files": [
+     "ch08-review-1.md",
+     "ch08-review-2.md"
+    ],
+    "must": 16
+   },
+   "9": {
+    "files": [
+     "ch09-review-1.md",
+     "ch09-review-2.md"
+    ],
+    "must": 16
+   }
+  },
+  "files_parsed": 43,
+  "files_skipped": [
+   "ch07-review-1.md",
+   "ch12-review-1.md",
+   "ch20-review-1.md",
+   "ch22-review-1.md",
+   "ch22-review-2.md",
+   "ch23-review-1.md",
+   "ch24-review-1.md",
+   "ch24-review-2.md",
+   "ch25-review-1.md",
+   "ch26-review-1.md",
+   "ch26-review-2.md",
+   "ch27-review-1.md",
+   "ch27-review-2.md",
+   "ch28-review-2.md",
+   "ch29-review-1.md",
+   "ch29-review-2.md",
+   "ch30-review-2.md",
+   "ch31-review-1.md",
+   "ch31-review-2.md"
+  ],
+  "files_total": 62,
+  "kinds": {
+   "campus": 5,
+   "code_and_data": 1,
+   "derivations": 4,
+   "examples": 66,
+   "exercises": 6,
+   "generated": 4,
+   "goals": 2,
+   "other": 1,
+   "pitfalls_summary": 6,
+   "scope": 2,
+   "theory": 231,
+   "tools": 2
+  },
+  "unlocated": 32
+ },
+ "trace": {
+  "by_kind": {
+   "audit": {
+    "all_labels_resolve": 10,
+    "items": 10,
+    "mapped": 10,
+    "sections_per_item": 2.1,
+    "with_program_section": 3
+   },
+   "bullet": {
+    "all_labels_resolve": 310,
+    "items": 312,
+    "mapped": 312,
+    "sections_per_item": 3.4391025641025643,
+    "with_program_section": 287
+   },
+   "example": {
+    "all_labels_resolve": 189,
+    "items": 189,
+    "mapped": 189,
+    "sections_per_item": 1.0211640211640212,
+    "with_program_section": 188
+   },
+   "pattern": {
+    "all_labels_resolve": 497,
+    "items": 499,
+    "mapped": 499,
+    "sections_per_item": 1.1723446893787575,
+    "with_program_section": 23
+   }
+  },
+  "chapters": 40,
+  "cited_labels": 1715,
+  "cited_labels_not_found": 0,
+  "cited_labels_not_section": 9,
+  "items_total_1_to_40": 1010,
+  "items_total_book": 1800,
+  "labels_scanned": 3288,
+  "lessons": 935,
+  "lessons_by_chapter": {
+   "1": 20,
+   "10": 24,
+   "11": 25,
+   "12": 24,
+   "13": 25,
+   "14": 23,
+   "15": 21,
+   "16": 27,
+   "17": 23,
+   "18": 21,
+   "19": 25,
+   "2": 23,
+   "20": 24,
+   "21": 24,
+   "22": 23,
+   "23": 22,
+   "24": 25,
+   "25": 24,
+   "26": 24,
+   "27": 14,
+   "28": 19,
+   "29": 23,
+   "3": 26,
+   "30": 42,
+   "31": 21,
+   "32": 20,
+   "33": 20,
+   "34": 20,
+   "35": 26,
+   "36": 17,
+   "37": 26,
+   "38": 21,
+   "39": 26,
+   "4": 21,
+   "40": 27,
+   "5": 16,
+   "6": 26,
+   "7": 30,
+   "8": 23,
+   "9": 24
+  },
+  "lessons_uncited": 167,
+  "lessons_uncited_by_chapter": {
+   "1": 4,
+   "10": 1,
+   "11": 5,
+   "12": 5,
+   "13": 5,
+   "14": 1,
+   "15": 2,
+   "16": 1,
+   "17": 6,
+   "18": 5,
+   "19": 6,
+   "2": 4,
+   "20": 5,
+   "21": 7,
+   "22": 1,
+   "23": 2,
+   "24": 2,
+   "25": 6,
+   "26": 5,
+   "27": 0,
+   "28": 0,
+   "29": 5,
+   "3": 6,
+   "30": 22,
+   "31": 0,
+   "32": 0,
+   "33": 0,
+   "34": 0,
+   "35": 5,
+   "36": 4,
+   "37": 13,
+   "38": 2,
+   "39": 4,
+   "4": 2,
+   "40": 12,
+   "5": 1,
+   "6": 4,
+   "7": 4,
+   "8": 4,
+   "9": 6
+  }
+ }
+}

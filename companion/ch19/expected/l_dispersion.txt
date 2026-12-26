@@ -1,0 +1,37 @@
+matrix Al (teaching value) ....... 237.0 W/(m K)
+LEU meat (benchmark) ............. 50.0 W/(m K)
+HEU meat (benchmark) ............. 158.0 W/(m K)
+HEU / LEU ........................ 3.160
+Al in the LEU meat (Ch 6) ........ 1.7103 g/cm3
+its volume share at 2.699 g/cm3 .. 0.6337
+bounds and Maxwell for insulating particles (k_d = 0) and k_d = 20
+phi  parallel  Maxwell 20  series 20  Maxwell 0
+---  --------  ----------  ---------  ---------
+0.1     215.3       207.1      113.7      203.1
+0.2     193.6       179.6       74.8      172.4
+0.3     171.9       154.2       55.7      144.3
+0.4     150.2       130.7       44.4      118.5
+0.5     128.5       109.0       36.9       94.8
+0.6     106.8        88.7       31.6       72.9
+dispersed fraction that reproduces the benchmark values (Maxwell)
+k_d W/mK  phi HEU  phi LEU
+--------  -------  -------
+0           0.250    0.714
+10          0.267    0.761
+20          0.285    0.812
+particle share if the compound is UAl3 (Ch 24 phase data)
+uranium density of the LEU meat .. 4.40 g/cm3
+LEU: particle share .............. 0.869
+LEU: Al bound in the particles ... 1.513 g/cm3
+LEU: free Al share of the volume .. 0.073
+HEU (21 wt% U): particle share, no voids .. 0.135
+Maxwell forwards, k_d 20, LEU .... 40.5 W/(m K)
+Maxwell forwards, k_d 20, HEU .... 197.2 W/(m K)
+Maxwell at the particle share of the LEU meat, for other k_d
+  k_d 0 .......................... 21.6 W/(m K)
+  k_d 10 ......................... 31.1 W/(m K)
+  k_d 20 ......................... 40.5 W/(m K)
+  k_d 30 ......................... 49.9 W/(m K)
+Maxwell at share 0.39 (U3Si2, Ch 24), k_d 10 .. 127 W/(m K)
+  the same with 10.6 % pores, k_d 10 .. 99 W/(m K)
+  the same with 10.6 % pores, k_d 20 .. 104 W/(m K)

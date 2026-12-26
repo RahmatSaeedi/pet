@@ -1,0 +1,17 @@
+Chapter 71 checks (value is the difference between the two routes)
+key                       label  difference
+-----------  ------------------  ----------
+closed              consistency   5.551e-17
+flip                consistency   0.000e+00
+dir_norm     same model, exact   -4.525e-04
+dir_seed                 re-run   3.650e-04
+breakeven                re-run   3.638e-12
+tie                 consistency   0.000e+00
+lost                     re-run   0.000e+00
+ccf                      re-run   0.000e+00
+thr                 consistency   0.000e+00
+breadth             independent   2.500e-01
+share               consistency   2.274e-13
+row69                    re-run  -3.367e-03
+share_exact  same model, exact   -2.426e-06
+lead_mix            consistency  -2.744e-06

@@ -1,0 +1,12 @@
+% Chapter 62: lesson c-slip: length of the project against days bought from one activity.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=60mm, xmin=0, xmax=44, ymin=376, ymax=428, xlabel={روزهایی که ساخت سیکلوترون کوتاه‌تر می‌شود}, ylabel={طول پروژه (روز)}]
+    \addplot[s4, domain=0:40] {422-x}; \addplot[s1] coordinates {(0,422) (10,412) (40,412)};
+    \addplot[only marks, mark=*, mark size=2.2pt, c5] coordinates {(10,412)};
+    \node[note, text=cInk, anchor=south east] at (axis cs:43,412.6) {طول پروژه: نصب منتظر سلول داغ است};
+    \node[note, text=cInk, anchor=north east] at (axis cs:27,392) {اگر سلول داغ مانع نبود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

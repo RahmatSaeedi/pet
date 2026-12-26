@@ -1,0 +1,42 @@
+deterministic: x = K sqrt(t), t_init = (c/K)^2
+  c = 30 mm, K = 2.0 mm/sqrt(a): t_init =   225.0 a
+  c = 30 mm, K = 3.0 mm/sqrt(a): t_init =   100.0 a
+  c = 30 mm, K = 4.0 mm/sqrt(a): t_init =    56.2 a
+  c = 40 mm, K = 2.0 mm/sqrt(a): t_init =   400.0 a
+  c = 40 mm, K = 3.0 mm/sqrt(a): t_init =   177.8 a
+  c = 40 mm, K = 4.0 mm/sqrt(a): t_init =   100.0 a
+  c = 50 mm, K = 2.0 mm/sqrt(a): t_init =   625.0 a
+  c = 50 mm, K = 3.0 mm/sqrt(a): t_init =   277.8 a
+  c = 50 mm, K = 4.0 mm/sqrt(a): t_init =   156.2 a
+
+sigma of ln c .................... 0.1980
+sigma of ln K .................... 0.3365
+median of t_init ................. 177.78 a
+sigma of ln t_init ............... 0.7809
+mean of t_init (lognormal) ....... 241.1 a
+
+P(initiated by t): exact normal-of-log against Monte Carlo
+  years   exact     MC       se(MC)   (MC-exact)/se   N=400000
+     10  0.00011  0.00011  0.00002      -0.56
+     25  0.00600  0.00595  0.00012      -0.38
+     50  0.05213  0.05254  0.00035       1.16
+     75  0.13452  0.13495  0.00054       0.79
+    100  0.23061  0.23080  0.00067       0.29
+
+weakest-link scale effect: 1000 independent spots
+   25 a: per spot 0.00600 -> any spot 0.99756
+   50 a: per spot 0.05213 -> any spot 1.00000
+   75 a: per spot 0.13452 -> any spot 1.00000
+time at which a single spot has 1 % and 50 % probability:
+  p=0.01: t =    28.90 a
+  p=0.05: t =    49.21 a
+  p=0.50: t =   177.78 a
+time at which 1000 spots give a 50 % chance that one has initiated:
+  per-spot probability needed .... 0.000693
+  time ........................... 14.64 a
+
+sensitivity of the median t_init (median K 3.0, cover 40):
+  cover -10 % :  144.00 a  (-0.190)
+  cover +10 % :  215.11 a  (+0.210)
+  K -10 %     :  219.48 a  (+0.235)
+  K +10 %     :  146.92 a  (-0.174)

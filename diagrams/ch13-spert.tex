@@ -1,0 +1,21 @@
+% Chapter 13: SPERT I D-12/25 step tests (IDO-16883 Table C-I): peak power
+% against inverse period, log-log; the refitted power law, the published
+% fit 0.13 s0^1.72 (s0 = the report's alpha0) and the best Nordheim-Fuchs slope-2 line.
+% Data: diagrams/data/ch13-spert.csv and ch13-spert-fit.csv (we4_spert.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1, xmax=400, ymin=0.3,
+      ymax=4000, clip=true, xlabel={وارون دوره $s_0$ ($\mathrm{s^{-1}}$)},
+      ylabel={توان بیشینه ($\mathrm{MW}$)}]
+    \addplot[only marks, mark=*, mark size=1.6pt, color=cInk] table[x=a, y=p, col sep=comma] {data/ch13-spert.csv};
+    \addplot[s1] table[x=a, y=fit, col sep=comma] {data/ch13-spert-fit.csv};
+    \addplot[s2, densely dashed] table[x=a, y=pub, col sep=comma] {data/ch13-spert-fit.csv};
+    \addplot[s3, dotted] table[x=a, y=nf, col sep=comma] {data/ch13-spert-fit.csv};
+    \legend{{آزمایش‌ها}, {برازش دوباره}, {برازش گزارش}, {شیب ۲}}
+    \draw[sLimit] (axis cs:10,0.3) -- (axis cs:10,4000);
+    \draw[sLimit] (axis cs:300,0.3) -- (axis cs:300,4000);
+    \node[note, anchor=south west] at (axis cs:11,0.4) {بازه برازش};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

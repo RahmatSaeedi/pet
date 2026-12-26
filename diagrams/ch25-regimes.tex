@@ -1,0 +1,18 @@
+% Chapter 25: the universal product curve F(tau; rho), tau = a t, for four
+% values of rho = b/a. Data: diagrams/data/ch25-regimes.csv (l_c_regimes.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=6, ymin=0, ymax=1.05,
+      xlabel={زمان بی‌بعد $\tau=a\,t$}, ylabel={$F=N\,a/(p\,n_0)$}]
+    \addplot[s1] table[x=tau, y=r0, col sep=comma] {data/ch25-regimes.csv};
+    \addplot[s3] table[x=tau, y=r1, col sep=comma] {data/ch25-regimes.csv};
+    \addplot[s2] table[x=tau, y=r2, col sep=comma] {data/ch25-regimes.csv};
+    \addplot[s5] table[x=tau, y=r3, col sep=comma] {data/ch25-regimes.csv};
+    \node[note, anchor=south west] at (axis cs:4.2,0.99) {$\rho=0.001$: مس، ید، مولیبدن};
+    \node[note, anchor=south] at (axis cs:4.5,0.80) {$\rho=0.1$: لوتسیم در قلب};
+    \node[note, anchor=south west] at (axis cs:3.3,0.45) {$\rho=0.43$: لوتسیم در تله شار};
+    \node[note, anchor=south west] at (axis cs:0.85,0.03) {$\rho=2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

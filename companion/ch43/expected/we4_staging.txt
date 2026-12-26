@@ -1,0 +1,27 @@
+option     expected PV
+---------  -----------
+retrofit         6.554
+provision        5.726
+modular          5.298
+
+modular surcharge sweep (expected PV)
+surcharge  provision  modular
+---------  ---------  -------
+0.05           5.726    5.137
+0.10           5.726    5.218
+0.15           5.726    5.298
+0.20           5.726    5.379
+0.30           5.726    5.541
+0.40           5.726    5.703
+surcharge where modular = provision .. 0.4143
+
+discount rate sweep (expected PV, retrofit / provision / modular)
+rate  retrofit  provision  modular
+----  --------  ---------  -------
+0.03     9.089      7.948    7.266
+0.07     6.554      5.726    5.298
+0.12     4.662      4.152    3.864
+
+cheapest in low .................. modular 2.75
+cheapest in base ................. modular 4.64
+cheapest in high ................. modular 9.17

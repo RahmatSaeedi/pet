@@ -1,0 +1,54 @@
+What stands when the invented inputs change?
+
+SHAPE of the items (same coefficient of variation), money suffices
+shape       rho 0    0.3    0.6    1.0
+----------  -----  -----  -----  -----
+lognormal   0.982  0.884  0.835  0.799
+gamma       0.990  0.898  0.842  0.799
+Weibull     0.996  0.919  0.855  0.799
+normal      0.996  0.917  0.853  0.799
+triangular  0.997  0.926  0.860  0.799
+
+TURNING POINT: where the total is exactly as safe as each item
+rho  budget level p (log-sd 0.35)  log-sd (level 0.80)
+---  ----------------------------  -------------------
+0.0                         0.592                 1.24
+0.3                         0.613                 1.04
+0.6                         0.625                 0.94
+
+BUDGET LEVEL: total money suffices, independent / rho 0.6
+level  rho 0  rho 0.6
+-----  -----  -------
+0.50   0.315    0.465
+0.60   0.616    0.591
+0.70   0.869    0.714
+0.80   0.982    0.832
+0.90   1.000    0.935
+0.95   1.000    0.975
+
+ALL INPUTS moved at once (600 settings, 20000 histories each)
+a money safer than one item   b dates less safe than one item
+c common cause lowers money   d common cause raises dates
+change         a      b      c      d
+---------  -----  -----  -----  -----
++-10 %     1.000  1.000  1.000  1.000
++-25 %     1.000  1.000  1.000  1.000
++-50 %     1.000  1.000  1.000  1.000
+wide       0.983  1.000  1.000  1.000
+wide, low  0.625  1.000  0.723  1.000
+wide: 4-20 items, log-sd 0.1-0.8 each, unequal sizes, level 0.70-0.95,
+      correlation 0.1 against 0.6;  wide, low: the same with level 0.50-0.95
+b and d are theorems for this kind of common cause: they cannot fail here
+
+ANOTHER KIND OF COMMON CAUSE: in a share q of histories all items are
+'factor' times larger; budgets again safe at 0.80 each
+q     factor  money  dates
+----  ------  -----  -----
+0.00     1.0  0.982  0.107
+0.10     1.5  0.912  0.158
+0.25     1.5  0.848  0.237
+0.25     2.0  0.763  0.436
+
+One cause that pushes two items in OPPOSITE directions
+money ............................ 0.979
+dates (0.8 x 0.8 = 0.64) ......... 0.600

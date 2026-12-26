@@ -1,0 +1,19 @@
+% Chapter 27: dated steps of the move from highly to low enriched uranium (published sources); newest on the left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  % 1978 ... 2026 drawn right to left; 1 year = 2.7 mm before 2009, scale broken after
+  \draw[line width=1.2pt, draw=cInkB, -{Stealth[length=2.4mm]}] (15.4,0) -- (-0.7,0);
+  \foreach \x/\y/\t/\s in {15/1978/{آغاز برنامه کاهش غنا\\ در رآکتورهای پژوهشی}/1,
+      12.7/2010/{بیش از ۹۵ درصد مولیبدن\\ از هدف‌های بسیار غنی}/-1,
+      10.4/2013/{قانون ایالات متحده:\\ پایان صدور، هفت سال بعد}/1,
+      8.1/2017/{یک تولیدکننده بزرگ\\ هدف کم‌غنا به کار برد}/-1,
+      5.8/2018/{دو هدف دیگر:\\ آفریقای جنوبی و لهستان}/1,
+      3.5/2022/{گواهی دو وزیر درباره عرضه؛\\ ممنوعیت صدور برقرار شد}/-1,
+      1.2/2023/{هدف‌های بلژیک هم\\ کم‌غنا شد}/1}
+   {\fill[c1] (\x,0) circle[radius=2.6pt];
+    \draw[cInkB, line width=0.4pt] (\x,0) -- (\x,\s*0.85);
+    \node[note, text width=37mm, anchor=center] at (\x,\s*1.45) {\t};
+    \node[fill=white, inner sep=1.4pt, text=cInk] at (\x,-\s*0.36) {$\y$};}
+\end{tikzpicture}}
+\end{document}

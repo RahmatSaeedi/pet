@@ -1,0 +1,20 @@
+probe flow ....................... 471.7 cm3/s
+leak of 1e-5 of the filter flow .. 8.95 cm3/s
+penetration the probe reads ...... 0.0199
+over its neighbour ............... 19.9
+vault argon-41 ................... 9.542e+03 Bq/m3
+  released ....................... 4.771e+03 Bq/s
+  over the hall value ............ 0.474
+hall, 2 changes: 1/(lambda+n) .... 25.2 min
+nitrogen tank 1/(1+lambda t), 30 s .. 0.255
+F-18: one mixed tank, mean time 60 min .. 0.725
+C-11: one mixed tank, mean time 60 min .. 0.329
+puff: time for 99 % at tau 60 s .. 4.61 min
+sink airlock: gaps at 10 and 15 Pa together .. 0.1090 m3/s
+laboratory store at 5.43 Pa ...... 4.59 litre
+  at its own fan flow, 0.12 m3/s .. 38.2 ms
+cells at 10 Pa with one gap of 1 mm2 .. 207 s
+time for 10 % at P 1e-06 ......... 2.137e+01 s
+time for 10 % at P 1e-08 ......... 3.914e+03 s
+time for 10 % at P 1e-09 ......... 2.007e+05 s
+upper 95 % on net counts, 9 against 6 .. 9.37

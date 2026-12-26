@@ -1,0 +1,29 @@
+exchange each way, no net flow ... 0.1792 m3/s
+net flow that just stops it, (2/3) Cd A sqrt(2 g'H) .. 0.5069 m3/s
+the same as a mean speed ......... 0.2534 m/s
+net flow of the network through the open door .. 0.1806 m3/s
+neutral level with that net flow .. 1.338 m
+warm air still leaving the laboratory .. 0.0966 m3/s
+  in ten seconds ................. 0.97 m3
+door open: laboratory above outside .. 0.237 Pa
+door open: laboratory air through its outer gap .. 7.54 L/s
+one closed-door gap of 0.02 m2 at 10 Pa .. 0.0490 m3/s
+stopping flow over that gap flow .. 10.35
+hatch of 0.1 m2 at 10 Pa ......... 0.245 m3/s
+--- airlock of 6 m3, one door after the other
+   10 s: concentration 0.2582, passed 0.400 m3, one door 1.792, ratio 0.223
+   60 s: concentration 0.8334, passed 4.167 m3, one door 10.752, ratio 0.388
+--- corridor pressure with the laboratory at -5 Pa
+  x  0.0: to lab 0.1039, to outside 0.0000, balance +0.0961
+  x  2.0: to lab 0.1230, to outside 0.0548, balance +0.0223
+  x  3.0: to lab 0.1315, to outside 0.0671, balance +0.0015
+  x  3.1: to lab 0.1323, to outside 0.0682, balance -0.0005
+laboratory at -5.31: from corridor .. 0.1346
+  from outside ................... 0.0357
+  to the cell .................... 0.0503
+  outer gap of the cell   half: cell  -11.55 Pa
+  outer gap of the cell closed: cell  -13.34 Pa
+  outer gap of the cell double: cell   -7.87 Pa
+air into the laboratory .......... 0.1702 m3/s
+time constant of the laboratory .. 705 s
+example 2: first corridor value, laboratory at -5 .. 6.07 Pa

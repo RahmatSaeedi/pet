@@ -1,0 +1,15 @@
+nu-bar U-235 thermal ............. 2.4298
+nu-bar U-238 at 2 MeV (ENDF/B-VIII.0) .. 2.6194
+
+Share of all fissions (core-average BOL fluxes)
+fuel     U5 fast  U5 epi   U5 th      U8  phi1/phiM
+-------  -------  ------  ------  ------  ---------
+HEU 93%   0.0067  0.0584  0.9349  0.0001      1.782
+MEU 45%   0.0078  0.0663  0.9246  0.0012      2.046
+LEU 20%   0.0099  0.0805  0.9048  0.0048      2.525
+
+fuel     U-238 epi capture share  epsilon
+-------  -----------------------  -------
+HEU 93%                   0.0038  1.00007
+MEU 45%                   0.0281  1.00136
+LEU 20%                   0.0592  1.00574

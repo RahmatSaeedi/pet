@@ -1,0 +1,17 @@
+Receiver: ride-through, cycling and size
+storage volume (receiver + pipe) .. 1.40 m3
+pressure window (loaded to unloaded) .. 1.00 bar
+shortest cycle at half load ...... 1181.2 s
+starts per hour at half load ..... 3.05
+receiver for 10 starts/h ......... 0.3048 m3
+essential demand in the trip ..... 70.59 L/min
+ride-through to the actuator minimum .. 2936.2 s
+ride-through, all consumers on ... 1614.9 s
+
+Q/Qc  cycle s
+----  -------
+0.10   3281.1
+0.25   1574.9
+0.50   1181.2
+0.75   1574.9
+0.90   3281.1

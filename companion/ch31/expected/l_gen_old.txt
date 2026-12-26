@@ -1,0 +1,23 @@
+Generated early-lesson tables (D-013)
+Mn-56: lambda 7.4660e-05 /s, half-life 9284 s
+       60  0.00447  7.449e-05  60  0.9978
+      300  0.02215  7.383e-05  600  0.9779
+     1800  0.12575  6.986e-05  3600  0.8769
+     9284  0.50000  5.386e-05  9284  0.7213
+    27852  0.87500  3.142e-05  -  -
+
+Currie, k 1.645, rho 0.50, base B 400
+B     100  Lc 20.15  Ld 43.00  Ld/B 0.430
+B     400  Lc 40.29  Ld 83.29  Ld/B 0.208
+B    1600  Lc 80.59  Ld 163.88  Ld/B 0.102
+
+ell   10  ratio 0.9787  loss 2.13
+ell   15  ratio 0.9523  loss 4.77
+ell   20  ratio 0.9158  loss 8.42
+ell   30  ratio 0.8138  loss 18.62
+ell   40  ratio 0.6773  loss 32.27
+
+axis/surface 0.99  R/L 0.201  diameter 8.3 cm
+axis/surface 0.97  R/L 0.350  diameter 14.5 cm
+axis/surface 0.95  R/L 0.456  diameter 18.9 cm
+axis/surface 0.90  R/L 0.658  diameter 27.2 cm

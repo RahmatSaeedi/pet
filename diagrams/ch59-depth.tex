@@ -1,0 +1,11 @@
+% Chapter 59: slow-neutron flux in the wall: one exponential and the two-group slab (data/ch59-depth.csv)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=74mm, xmin=0, xmax=60, ymin=0, ymax=1.08, xlabel={عمق در بتن (سانتی‌متر)}, ylabel={شار نوترون کند، نسبت به شار نوترون کند اتاق}]
+    \addplot[s1] table[x=x, y=two, col sep=comma] {data/ch59-depth.csv}; \addplot[s3] table[x=x, y=fast, col sep=comma] {data/ch59-depth.csv}; \addplot[s2] table[x=x, y=exp, col sep=comma] {data/ch59-depth.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.2,0.86) {با نوترون‌های کند اتاق}; \node[note, text=cInk, anchor=west] at (axis cs:25,0.235) {یک نمایی، $15\ \mathrm{cm}$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.9,0.26) {فقط نوترون سریع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

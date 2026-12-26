@@ -1,0 +1,14 @@
+% Chapter 42: lesson c-frame: rate of exceedance counted from the record. Data: ch42-emp.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=66mm, ymode=log, xmin=3, xmax=9, ymin=1e-4, ymax=1.5, xlabel={تراز آب (متر)}, ylabel={بسامد فراگذشت (در سال)}]
+    \addplot[only marks, mark=*, mark size=1.7pt, c1] table[x=x, y=rate, col sep=comma] {data/ch42-emp.csv};
+    \draw[sLimit] (axis cs:3,0.0333) -- (axis cs:9,0.0333);
+    \draw[sLimit, c5] (axis cs:3,1.12e-4) -- (axis cs:9,1.12e-4);
+    \node[note, text=cInk, anchor=south east] at (axis cs:9,0.036) {یک بار در سی سال: پایان داده};
+    \node[note, text=cInk, anchor=south east] at (axis cs:9,1.2e-4) {یک بار در ده هزار سال: پرسش ما};
+    \draw[dimline] (axis cs:7.6,0.031) -- node[note, right=1mm] {بدون داده} (axis cs:7.6,3.2e-4);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

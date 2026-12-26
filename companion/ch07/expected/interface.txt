@@ -1,0 +1,15 @@
+Water (0-10 cm, uniform source) | graphite 1.7 (10-70 cm)
+phi, last water cell ............. 3.86359e+07
+phi, first graphite cell ......... 3.85610e+07
+J through the interface face ..... 6.82524e+05 1/(cm2 s)
+J from water-side slope .......... 6.76552e+05
+J from graphite-side slope ....... 6.82032e+05
+slope ratio water/graphite ....... 4.901
+D ratio graphite/water ........... 4.941
+
+Analytic (hand calculation)
+L water, L graphite .............. 2.850, 55.68 cm
+J/phi of the graphite slab ....... 0.01769
+interface flux ................... 3.85826e+07 1/(cm2 s)
+interface current ................ 6.82527e+05 1/(cm2 s)
+interface flux / (S/Sa water) .... 0.7601

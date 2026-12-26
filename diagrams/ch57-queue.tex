@@ -1,0 +1,11 @@
+% Chapter 57: mean wait against weekly load with one, two and three cells
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=0, xmax=75, ymin=0, ymax=6, restrict y to domain=0:6.6, xlabel={کار هفته (سلول‌ساعت)}, ylabel={میانگین انتظار یک دسته (ساعت)}]
+    \addplot[s2] table[x=load, y=one, col sep=comma] {data/ch57-queue.csv}; \addplot[s1] table[x=load, y=two, col sep=comma] {data/ch57-queue.csv}; \addplot[s3] table[x=load, y=three, col sep=comma] {data/ch57-queue.csv};
+    \draw[densely dotted, cInk] (axis cs:40.5,0) -- (axis cs:40.5,6);
+    \node[text=cInk, anchor=west] at (axis cs:3,4.6) {یک سلول}; \node[text=cInk, anchor=east] at (axis cs:53,5.0) {دو سلول}; \node[text=cInk, anchor=west] at (axis cs:66,2.2) {سه سلول}; \node[text=cInk, anchor=south] at (axis cs:40.5,6) {هفته ما};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

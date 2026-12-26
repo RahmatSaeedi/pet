@@ -1,0 +1,15 @@
+% Chapter 36: failure of all four levels against the probability g that a shared cause exists. Data: ch36-levels.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1e-7, xmax=0.2, ymin=5e-8, ymax=5e-2,
+      xlabel={احتمال وجود علت مشترک، $g$}, ylabel={احتمال خرابی هر چهار سطح}]
+    \addplot[s1] table[x=beta, y=P, col sep=comma] {data/ch36-levels.csv};
+    \addplot[s2] table[x=beta, y=P2, col sep=comma] {data/ch36-levels.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:1.2e-7,1.2e-6) {چهار سطح};
+    \node[note, text=cInk, anchor=north west] at (axis cs:4e-6,4.4e-7) {با یک‌دهم احتمال خرابی در سطح دوم};
+    \draw[cInkB, densely dotted] (axis cs:1e-2,5e-8) -- (axis cs:1e-2,1e-3);
+    \node[note, anchor=south west] at (axis cs:1.15e-2,7e-8) {یک درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

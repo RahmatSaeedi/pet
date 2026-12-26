@@ -1,0 +1,24 @@
+ring diameter (all scanners) ..... 88.6 cm
+line source length ............... 70 cm
+
+AFOV cm  f(centre)  mean numeric  mean closed  x 26.1 cm
+-------  ---------  ------------  -----------  ---------
+26.1         0.283        0.0538       0.0538       1.00
+32.0         0.340        0.0800       0.0800       1.49
+106.0        0.767        0.6074       0.6074      11.30
+148.2        0.858        0.7784       0.7784      14.48
+194.0        0.910        0.8696       0.8696      16.17
+
+Published NEMA sensitivities (cps/kBq) and their ratios:
+Vision (26.1 cm) ................. 16.4
+Quadra MRD 322 (106 cm) .......... 176
+uEXPLORER (194 cm) ............... 174
+Quadra / Vision, measured ........ 10.73
+uEXPLORER / Vision, measured ..... 10.61
+
+eps backed out, Vision ........... 0.562
+eps backed out, Quadra MRD 322 ... 0.547
+LSO mu at 511 keV ................ 0.8697 1/cm
+interaction in 20 mm LSO ......... 0.824
+eps / interaction (rest of eps) .. 0.681
+point at centre, Vision: s ....... 86.2 cps/kBq

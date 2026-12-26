@@ -1,0 +1,36 @@
+h-budget: the store after ten years
+stream        in MBq/a  mean life a  ceiling MBq  after 10 a MBq
+-----------  ---------  -----------  -----------  --------------
+bin F-18     9.473e+04    0.0003011        28.52           28.52
+bin Co-58       0.9473       0.2799       0.2652          0.2652
+generators       607.3         1.07          650           649.9
+foil Co-58       738.9       0.2799        206.8           206.8
+foil Co-57       127.2        1.073        136.5           136.5
+resin Co-60      36.08        7.605        274.3           200.7
+resin Mn-54      35.61        1.233        43.91            43.9
+resin Zn-65      16.77       0.9635        16.16           16.16
+bin: in a year, in the store ..... 9.474e+04 MBq/a, 28.79 MBq, 2.2 %
+generators: in a year, in the store .. 607.3 MBq/a, 649.9 MBq, 50.7 %
+foil: in a year, in the store .... 866.1 MBq/a, 343.3 MBq, 26.8 %
+resin: in a year, in the store ... 88.46 MBq/a, 260.7 MBq, 20.3 %
+without the reactor .............. 1022 MBq
+with the resin ................... 1283 MBq
+generators' share without the reactor .. 0.636
+Ga-68 beside its mother adds ..... 650 MBq
+inflow F-18 / generators ......... 156
+stock generators / F-18 .......... 22.8
+
+Generators and foils come one at a time: MBq just after an arrival, mean of
+      the gap, just before the next
+months between generators ........ 9.0 13 in ten years
+generators ....................... 904 650, 449
+foils ............................ 970 343, 104
+campus, both just arrived ........ 1903 MBq; both just before the next 581
+generators retired after 12 months: a year, mean stock .. 1453 1555 MBq
+bare point at 1 m, uGy/h
+  generators (Ga-68), F-18 of the bin, a week's fresh bags .. 84 3.8, 255
+pressed drums a working week ..... 1.235 100 places last 81 weeks
+x of the resin's Co-60 in one bed .. 0.181 share 0.915
+resin inflow MBq/a and stock: Co-60 36, 201, Mn-54 36, 44, Zn-65 17, 16
+resin, Chapter 50 load: after ten years .. 310 MBq
+Co-60 after 10 a / ceiling ....... 0.732

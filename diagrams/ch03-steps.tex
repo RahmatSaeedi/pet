@@ -1,0 +1,19 @@
+% Chapter 3: thresholds (lab, MeV) of knocking out one to four neutrons, against
+% the beam of the campus. Data: diagrams/data/ch03-steps.csv (story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=62mm, xmin=0, xmax=36, ymin=0.3, ymax=4.75,
+      xlabel={انرژی پروتون (MeV)}, ytick={1,2,3,4}, y dir=reverse,
+      yticklabels={{$^{64}\mathrm{Ni}(p,n)^{64}\mathrm{Cu}$},{$^{64}\mathrm{Ni}(p,2n)^{63}\mathrm{Cu}$},{$^{64}\mathrm{Ni}(p,3n)^{62}\mathrm{Cu}$},{$^{85}\mathrm{Rb}(p,4n)^{82}\mathrm{Sr}$}},
+      ymajorgrids=false, xtick={0,5,...,35}]
+    \addplot[xbar, bar width=4.4mm, fill=cRule!60, draw=cRule, bar shift=0pt] coordinates {(2.496,1) (10.537,2) (21.575,3) (31.53,4)};
+    \draw[c2, dashed, line width=1.2pt] (axis cs:18,0.3) -- (axis cs:18,4.75);
+    \node[anchor=south west, text=c2, font=\footnotesize\bfseries] at (axis cs:18.1,0.95) {باریکه پردیس};
+    \node[anchor=west, font=\footnotesize] at (axis cs:2.6,1) {$2.5$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:10.6,2) {$10.5$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:21.7,3) {$21.6$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:31.6,4) {$31.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

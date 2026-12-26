@@ -1,0 +1,20 @@
+% Chapter 19: temperature through half of the plate (meat and clad) at the mean
+% flux and at 2.52 times the mean flux. Data: data/ch19-profile.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=0.72, ymin=40, ymax=84, width=112mm, height=66mm,
+      xtick={0,0.255,0.635}, xticklabels={$0$,$0.255$,$0.635$},
+      xlabel={فاصله از صفحه میانی مغز ($\mathrm{mm}$)}, ylabel={دما (${}^\circ\mathrm{C}$)}]
+    \addplot[s1] table[x=x_mm, y=T_mean, col sep=comma] {data/ch19-profile.csv};
+    \addplot[s2] table[x=x_mm, y=T_hot, col sep=comma] {data/ch19-profile.csv};
+    \draw[cRule] (axis cs:0.255,40) -- (axis cs:0.255,84) (axis cs:0.635,40) -- (axis cs:0.635,84);
+    \draw[cInkB, line width=0.7pt, densely dotted] (axis cs:0,42.81) -- (axis cs:0.72,42.81);
+    \node[note, text=cInk, anchor=south] at (axis cs:0.1275,43) {آب: $42.8$};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.445,57) {شار گرمای میانگین};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.445,78) {$2.52$ برابر شار گرمای میانگین};
+    \node[note, anchor=south] at (axis cs:0.1275,66) {مغز};
+    \node[note, anchor=south] at (axis cs:0.445,66) {غلاف};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

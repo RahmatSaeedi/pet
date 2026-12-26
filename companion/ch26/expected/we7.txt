@@ -1,0 +1,15 @@
+WE 26-7: cobalt monitor wire, thermal self-shielding, Maxwellian 38 C
+N(Co) ............................ 9.0945e+22 1/cm3
+Sigma_a (2200 m/s) ............... 3.3814 1/cm
+R mm       x  1/(1+x)    G_th  loss %
+----  ------  -------  ------  ------
+0.05  0.0338   0.9673  0.9765    2.35
+0.1   0.0676   0.9367  0.9548    4.52
+0.25  0.1691   0.8554  0.8963   10.37
+0.5   0.3381   0.7473  0.8149   18.51
+1.0   0.6763   0.5966  0.6896   31.04
+2.0   1.3525   0.4251  0.5234   47.66
+radius for a 1 % thermal loss ........ 0.021 mm
+radius for a 5 % thermal loss ........ 0.112 mm
+radius for a 10 % thermal loss ........ 0.240 mm
+loss = 1 - G_th on the thin-wire base (rate without self-shielding)

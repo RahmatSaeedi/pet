@@ -1,0 +1,21 @@
+Mean over the bare body / value at the centre
+slab cos: mean, peak/mean ........ 0.6366, 1.5708
+disc J0: mean, peak/mean ......... 0.4318, 2.3161
+sphere sin(u)/u: mean, peak/mean .. 0.3040, 3.2899
+
+HRR-size cylinder R, H ........... 22.72 cm, 60 cm
+d cm  Q radial  Q axial  Q total
+----  --------  -------  -------
+0.0     2.3161   1.5708   3.6382
+2.0     1.9931   1.4797   2.9493
+4.0     1.7830   1.4100   2.5140
+8.0     1.5305   1.3111   2.0066
+12.0    1.3874   1.2453   1.7277
+
+ANL benchmark, thermal flux at BOL (1/(cm2 s))
+core average ..................... 4.4719e+13
+bare-shape peak, Q(d=8) x average .. 8.9735e+13
+trap centre, midplane ............ 3.3896e+14
+trap centre / core average ....... 7.580
+ANL axial avg/midplane (chopped cos) .. 0.7627
+convention check sin(y)/y, d = 8 cm .. 0.7627

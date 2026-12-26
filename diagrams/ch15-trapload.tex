@@ -1,0 +1,21 @@
+% Chapter 15: flux in the trap and reactivity cost against the absorption added
+% by targets. Points: full solutions; lines: the saturation formula.
+% Data: diagrams/data/ch15-trapload.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[name=p, bookplot, width=108mm, height=50mm, xmin=0, xmax=0.052, ymin=0, ymax=1.1, xtick={0,0.01,0.02,0.03,0.04,0.05}, xticklabels={}, ytick={0,0.5,1},
+      scaled x ticks=false, ylabel={شار نسبی در تله شار}]
+    \addplot[s1, domain=0:0.052, samples=60] {1/(1+x/0.0498)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] table[x=load, y=flux, col sep=comma] {data/ch15-trapload.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(p.south west)}, anchor=north west, yshift=-6mm, width=108mm, height=58mm, xmin=0, xmax=0.052, ymin=0, ymax=3200, xtick={0,0.01,0.02,0.03,0.04,0.05},
+      xticklabels={$0$,$0.01$,$0.02$,$0.03$,$0.04$,$0.05$}, scaled x ticks=false, ytick={0,1000,2000,3000}, yticklabels={$0$,$1000$,$2000$,$3000$}, scaled y ticks=false,
+      xlabel={جذب افزوده هدف‌ها $\Delta\Sigma_{a2}$ ($\mathrm{cm^{-1}}$)}, ylabel={کاهش واکنش‌پذیری ($\mathrm{pcm}$)}]
+    \addplot[sLimit, domain=0:0.035] {91000*x};
+    \addplot[s2, domain=0:0.052, samples=60] {100100*x/(1+x/0.0498)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] table[x=load, y=cost, col sep=comma] {data/ch15-trapload.csv};
+    \node[anchor=east] at (axis cs:0.0305,2950) {خط راست از نقطه اول}; \node[anchor=north west, align=center] at (axis cs:0.0365,1900) {نقطه‌ها: حل کامل\\ خم: رابطه اشباع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

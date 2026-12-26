@@ -1,0 +1,22 @@
+% Chapter 24: map of the chapter. Eight groups of the main route, right to left and
+% then down; the five supplementary lessons in a dashed box.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{g/.style={draw=c1, fill=c1!7, line width=0.7pt, rounded corners=2pt, text width=29mm, align=center,
+                     minimum height=25mm, inner sep=1.2mm, text=cInk, font=\footnotesize}}
+  \node[g] (a) at (10.8,0) {\textbf{۱. فلز چه کار می‌کند؟}\\[2pt] فهرست کارهای غلاف\\تنش و کرنش\\نقص‌های بلور};
+  \node[g] (b) at (7.2,0) {\textbf{۲. نوترون چند اتم را جابه‌جا می‌کند؟}\\[2pt] ضربه، آبشار\\آهنگ، معنای عدد};
+  \node[g] (c) at (3.6,0) {\textbf{۳. اتم تبدیل‌شده چه می‌کند؟}\\[2pt] آلیاژ\\آلومینیم به سیلیسیم};
+  \node[g] (d) at (0,0) {\textbf{۴. خوردگی چقدر است؟}\\[2pt] اکسید و حجم آن\\رشد، دو رابطه، دما};
+  \node[g] (e) at (10.8,-3.4) {\textbf{۵. درون سوخت چه می‌گذرد؟}\\[2pt] شکافت و گاز\\تورم، تاول};
+  \node[g] (f) at (7.2,-3.4) {\textbf{۶. بریلیم و تاریخچه خاموشی}\\[2pt] زنجیره تا هلیم ۳\\سم نوترونی در خاموشی، خمیدگی};
+  \node[g] (h) at (3.6,-3.4) {\textbf{۷. هلیم فولاد از کجاست؟}\\[2pt] فولاد زنگ‌نزن\\نیکل در دو گام};
+  \node[g] (i) at (0,-3.4) {\textbf{۸. از کجا می‌فهمیم؟}\\[2pt] مرز انرژی\\تاریخچه تابش};
+  \foreach \u/\v in {a/b, b/c, c/d, e/f, f/h, h/i} \draw[flow] (\u) -- (\v);
+  \draw[flow] (d.south) -- ++(0,-0.42) -| (e.north);
+  \node[draw=cInkB, dash pattern=on 5pt off 3pt, line width=0.6pt, rounded corners=2pt, text width=132mm, align=center,
+        inner sep=2mm, text=cInk, font=\footnotesize] (s) at (5.4,-5.95) {\textbf{درس‌های تکمیلی:} جابه‌جایی‌هایی که بازترکیب نمی‌شوند، پسخوراند دمای سطح مشترک فلز و اکسید، سوخت‌های پرچگالی، بتن استخر، پایش‌گر شار};
+  \draw[flowinfo] (i.south) -- (i.south |- s.north);
+\end{tikzpicture}}
+\end{document}

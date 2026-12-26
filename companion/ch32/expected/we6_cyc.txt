@@ -1,0 +1,11 @@
+protons per second ............... 3.1208e+14 1/s
+neutrons per second, two targets .. 8.2005e+11 1/s
+wall area, 6 x 5 x 3 m ........... 1.2600e+06 cm2
+H %   kappa  albedo      p     c  phi_th n/cm2/s
+---  ------  ------  -----  ----  --------------
+2.2  0.2120   0.774  0.302  5.36       3.492e+06
+1.0  0.1273   0.761  0.374  6.27       4.079e+06
+0.5  0.0920   0.748  0.426  6.77       4.405e+06
+measured c 1.33 to 2.80: flux from .. 8.66e+05 n/(cm2 s)
+  to ............................. 1.82e+06 n/(cm2 s)
+uncollided 1 m from one target ... 3.263e+06 n/(cm2 s)

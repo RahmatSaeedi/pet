@@ -1,0 +1,17 @@
+Choked flow through a small hole (A-1108)
+hole area ........................ 0.1963 mm2
+critical pressure ratio N2 ....... 0.5283
+critical pressure ratio He ....... 0.4871
+downstream limit for choking ..... 26.41 bar
+mass flux at throat .............. 11606.9 kg/(m2 s)
+mass flow ........................ 1.82321 g/s
+free-air flow .................... 93.933 L/min
+fill time if choked all the way .. 0.67 s
+chamber pressure at which choking ends .. 26.41 bar
+chamber pressure wanted .......... 17.0 bar
+helium / nitrogen mass flux ...... 0.4009
+helium / nitrogen VOLUME flux .... 2.8059
+
+3 mm hole at 50 bar: free-air flow .. 3382 L/min
+same hole, flow as m3/s .......... 0.0564 m3/s
+scaling with area (d=0.5 to 3 mm) .. 36

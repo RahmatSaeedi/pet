@@ -1,0 +1,14 @@
+% Chapter 52: Capacity needed against duration at 79.4 A.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=8, ymin=0, ymax=700, legend cell align=right,
+      xlabel={مدت تخلیه (ساعت)}, ylabel={ظرفیت ده‌ساعته لازم (آمپرساعت)}]
+    \addplot[s1] table[x=t, y=peukert, col sep=comma] {data/ch52-peukert.csv};
+    \addplot[s5] table[x=t, y=linear, col sep=comma] {data/ch52-peukert.csv};
+    \legend{با قانون پوکرت, ضرب ساده جریان در زمان}
+    \draw[dimline] (axis cs:2,158.7) -- (axis cs:2,207.6); \node[note, anchor=south east] at (axis cs:2.6,235) {دو ساعت: $208$ و $159$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

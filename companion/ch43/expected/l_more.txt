@@ -1,0 +1,57 @@
+share of each flow in the total affinity (weight x trips)
+flow         w x trips  share %  share % if all w = 1  J_A - J_B
+-----------  ---------  -------  --------------------  ---------
+people           365.0     63.0                  71.4      405.0
+patients          54.0      9.3                   3.5       54.0
+material          30.4      5.2                   7.4       -1.6
+product           95.7     16.5                   7.4       17.6
+waste             10.2      1.8                   3.3       -6.6
+maintenance       24.5      4.2                   6.8        6.3
+total affinity / J_A - J_B ....... 579.8 / 474.7
+
+price of the zoning rule and excess cost of the old optimum when weights
+    change
+one weight x 0.5 or x 2: zoning, lowest / highest % .. 0.00 / 2.33
+all weights within 10 %, 1000 draws: zoning median / highest %; old optimum
+    highest % .. 0.22 / 0.63; 0.45
+all weights within 25 %, 1000 draws: zoning median / highest %; old optimum
+    highest % .. 0.31 / 1.39; 1.36
+all weights within 50 %, 1000 draws: zoning median / highest %; old optimum
+    highest % .. 0.52 / 4.56; 6.01
+
+lighter weight for the two product trips that start at the reactor line (R-P,
+    P-L)
+weight 0.04: lowest J, layout, old optimum above it % .. 819.4  MAT/RPF/WCL
+    0.87
+weight 0.8: lowest J, layout, old optimum above it % .. 826.3  MAT/RPF/WCL
+    0.59
+
+swap search from every one of the 362880 starts
+reach the lowest cost ............ 0.4881
+local minima ..................... 30
+mean / highest final cost above the lowest % .. 2.18 / 8.83
+the highest local minimum ........ PTF/RAL/WMC  915.7; its best swap gives
+    921.7
+five starts, at least one reaches it .. 0.965
+
+late option, middle scenario, million
+as modelled / no closure ......... 5.978 / 4.627
+same year as the need / and no closure / and new-work price .. 6.367 / 4.922 /
+    4.426
+prepared ......................... 4.709
+expected value, no closure: with lag / without / prepared .. 5.084 / 5.622 /
+    5.437
+expected value, closure, same year .. 7.272
+fourth scanner: year and p* by scenario .. low 24 0.444  base 14 0.226  high 9
+    0.161
+weighted present saving, thousand: all / within 20 years .. 611.1 / 531.7
+
+activity at departure, GBq; before 20 min loading .. 16.54 / 18.77
+ten minutes later, % more ........ 6.5
+patients the departure activity could serve at once .. 66.2
+one dose at arrival, MBq at departure .. 322  441  687
+gross/net, footprint/gross, land/net .. 1.575 0.868 4.78
+land if every unit had two floors, m2 .. 24255
+mean factor weighted by net area .. 0.641
+twenty years, middle: population x, rate x .. 1.27 1.64
+one point more growth of the rate, year 20, % .. 21.4

@@ -1,0 +1,41 @@
+% Chapter 14: the two fission-product chains that hold the saturating
+% poisons. Flow right to left: fission -> short-lived precursors -> parent
+% (I-135, Pm-149) -> poison (Xe-135, Sm-149) -> loss by decay (Xe only) or by
+% neutron capture (burnout, dashed). Half-lives: ENSDF via LiveChart
+% (data/nuclear.d/ch13.yml, ch14.yml); yields ENDF/B-VIII.0 (ch14.yml).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{nu/.style={minimum width=19mm, minimum height=10mm, inner sep=2pt, align=center},
+           al/.style={font=\scriptsize, text=cInk, inner sep=1.5pt},
+           fp/.style={blkC, nu}, po/.style={blkWarn, nu}, st/.style={blk, nu},
+           fi/.style={blkA, nu, minimum width=16mm}}
+  % ---- row 1: A = 135
+  \node[fi] (f1) at (13.2,0) {شکافت};
+  \node[fp] (te) at (10.2,0) {$^{135}\mathrm{Te}$\\[-1pt]{\scriptsize $19\ \mathrm{s}$}};
+  \node[fp] (io) at (7.0,0) {$^{135}\mathrm{I}$\\[-1pt]{\scriptsize $6.58\ \mathrm{h}$}};
+  \node[po] (xe) at (3.8,0) {$^{135}\mathrm{Xe}$\\[-1pt]{\scriptsize $9.14\ \mathrm{h}$}};
+  \node[st] (cs) at (0.6,0.9) {$^{135}\mathrm{Cs}$\\[-1pt]{\scriptsize بلندعمر}};
+  \node[st] (x6) at (0.6,-0.9) {$^{136}\mathrm{Xe}$\\[-1pt]{\scriptsize پایدار}};
+  \draw[flow] (f1) -- (te) node[midway, above, al] {$33.4$};
+  \draw[flow] (te) -- (io) node[midway, above, al] {$\beta^-$};
+  \draw[flow] (io) -- (xe) node[midway, above, al] {$\beta^-,\ \lambda_I$};
+  \draw[flow] (xe.west) -- (cs.east) node[midway, above right, al] {$\lambda_X$};
+  \draw[flow, densely dashed, draw=c5] (xe.west) -- (x6.east) node[midway, below right, al] {$\sigma_X\phi$};
+  \draw[flow] (f1.south) to[out=-150, in=-30] node[pos=0.45, below, al] {$29.3$ {\scriptsize(مستقیم)}} (io.south);
+  \node[al, anchor=north, draw=cRule, inner sep=2pt] at (7.0,-0.85) {ید، روی هم: $62.8$};
+  \draw[flow] (f1.north) to[out=150, in=30] node[pos=0.5, above, al] {$2.6$ {\scriptsize(مستقیم و از $^{135m}\mathrm{Xe}$)}} (xe.north);
+  % ---- row 2: A = 149
+  \node[fi] (f2) at (13.2,-3.3) {شکافت};
+  \node[fp] (nd) at (10.2,-3.3) {$^{149}\mathrm{Nd}$\\[-1pt]{\scriptsize $1.726\ \mathrm{h}$}};
+  \node[fp] (pm) at (7.0,-3.3) {$^{149}\mathrm{Pm}$\\[-1pt]{\scriptsize $53.08\ \mathrm{h}$}};
+  \node[po] (sm) at (3.8,-3.3) {$^{149}\mathrm{Sm}$\\[-1pt]{\scriptsize پایدار}};
+  \node[st] (s0) at (0.6,-3.3) {$^{150}\mathrm{Sm}$\\[-1pt]{\scriptsize پایدار}};
+  \draw[flow] (f2) -- (nd) node[midway, above, al] {$10.8$};
+  \draw[flow] (nd) -- (pm) node[midway, above, al] {$\beta^-$};
+  \draw[flow] (pm) -- (sm) node[midway, above, al] {$\beta^-,\ \lambda_P$};
+  \draw[flow, densely dashed, draw=c5] (sm) -- (s0) node[midway, above, al] {$\sigma_S\phi$};
+  \draw[flow, densely dashed, draw=c5] (pm.south) -- ++(0,-0.9) node[below, al] {$\sigma_P\phi$ {\scriptsize(یک درصد)}};
+  \node[note, anchor=north] at (6.9,-5.3) {خط‌چین: از دست رفتن با جذب نوترون؛ خط پر: ساخته شدن از شکافت، یا واپاشی};
+\end{tikzpicture}}
+\end{document}

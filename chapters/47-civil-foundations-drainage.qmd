@@ -1,0 +1,120 @@
+# عمران، پی و زهکشی {#sec-ch47}
+
+<!--
+  Chapter 47 (rewritten 2026-12-24). Plan and log: outline/plans/ch47-rewrite.md.
+  Companion: companion/ch47/. Ids of this chapter (ledger only, never in
+  reader text): A-909, A-910, A-920...A-932 used by the chapter, A-933...A-939 by DS-VIII,
+  U-460...U-467 and U-469 used by the chapter, U-468 and U-956...U-963 by DS-VIII.
+  The design studio items x1-x3 (coverage) are written in _47-zz-ds8.qmd.
+-->
+
+{{< include /chapters/47/_47-a-goals.qmd >}}
+
+## نظریه {#sec-ch47-theory}
+
+{{< include /chapters/47/_47-b-map.qmd >}}
+
+### زمین پیش از ساختمان {#sec-ch47-c-ground}
+
+{{< include /chapters/47/_47-c-bucket.qmd >}}
+
+{{< include /chapters/47/_47-c-profile.qmd >}}
+
+{{< include /chapters/47/_47-d-eff.qmd >}}
+
+{{< include /chapters/47/_47-d-mc.qmd >}}
+
+{{< include /chapters/47/_47-c-tests.qmd >}}
+
+{{< include /chapters/47/_47-c-char.qmd >}}
+
+### بار می‌رسد {#sec-ch47-e-load}
+
+{{< include /chapters/47/_47-e-terz.qmd >}}
+
+{{< include /chapters/47/_47-e-nq.qmd >}}
+
+{{< include /chapters/47/_47-e-ngamma.qmd >}}
+
+{{< include /chapters/47/_47-d-dist.qmd >}}
+
+### رس و زمان {#sec-ch47-f-clay}
+
+{{< include /chapters/47/_47-f-cons.qmd >}}
+
+{{< include /chapters/47/_47-f-time.qmd >}}
+
+{{< include /chapters/47/_47-f-imm.qmd >}}
+
+{{< include /chapters/47/_47-f-diff.qmd >}}
+
+### آب در زمین {#sec-ch47-g-water}
+
+{{< include /chapters/47/_47-g-seep.qmd >}}
+
+{{< include /chapters/47/_47-g-uplift.qmd >}}
+
+{{< include /chapters/47/_47-g-dewat.qmd >}}
+
+{{< include /chapters/47/_47-g-path.qmd >}}
+
+### باران {#sec-ch47-h-storm}
+
+{{< include /chapters/47/_47-h-rain.qmd >}}
+
+{{< include /chapters/47/_47-h-pipe.qmd >}}
+
+{{< include /chapters/47/_47-g-night.qmd >}}
+
+{{< include /chapters/47/_47-g-fill.qmd >}}
+
+{{< include /chapters/47/_47-h-store.qmd >}}
+
+### آب آلوده {#sec-ch47-j-dirty}
+
+{{< include /chapters/47/_47-h-seg.qmd >}}
+
+{{< include /chapters/47/_47-h-hold.qmd >}}
+
+{{< include /chapters/47/_47-j-fire.qmd >}}
+
+{{< include /chapters/47/_47-j-gate.qmd >}}
+
+### بار چرخ {#sec-ch47-i-traffic}
+
+{{< include /chapters/47/_47-i-wheel.qmd >}}
+
+{{< include /chapters/47/_47-i-slab.qmd >}}
+
+{{< include /chapters/47/_47-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch47-examples}
+
+[]{#sec-ch47-m-examples}
+
+{{< include /chapters/47/_47-m-we1.qmd >}}
+
+{{< include /chapters/47/_47-n-we2.qmd >}}
+
+{{< include /chapters/47/_47-o-we3.qmd >}}
+
+{{< include /chapters/47/_47-p-we4.qmd >}}
+
+{{< include /chapters/47/_47-u-homayoun.qmd >}}
+
+{{< include /chapters/47/_47-w-pitfalls.qmd >}}
+
+{{< include /chapters/47/_47-w2-summary.qmd >}}
+
+{{< include /chapters/47/_47-x-exercises.qmd >}}
+
+{{< include /chapters/47/_47-v1-data.qmd >}}
+
+{{< include /chapters/47/_47-v-tools.qmd >}}
+
+{{< include /chapters/47/_47-y-references.qmd >}}
+
+{{< include /chapters/47/_47-z-scope.qmd >}}
+
+{{< include /chapters/47/_47-zz-ds8.qmd >}}
+

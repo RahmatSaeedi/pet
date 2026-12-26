@@ -1,0 +1,21 @@
+% Chapter 14: a black absorber layer burns from its two faces inward.
+% Teaching layer 6e19 atoms/cm2, burn-through time 31 d; remaining fraction
+% 1 - t/t_b while black. Schematic.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=1mm, font=\small,
+    neu/.style={-{Stealth[length=2mm]}, line width=0.8pt, draw=c1},
+    trans/.style={-{Stealth[length=2mm]}, line width=0.8pt, draw=c1, densely dashed}]
+  \foreach \ox/\hw/\tt/\sub in {0/9/{روز ۰}/{همه اتم‌ها هستند}, 46/4.7/{روز ۱۵}/{نیمی مانده، هنوز سیاه}, 92/0.9/{روز ۲۸}/{نازک؛ دیگر سیاه نیست}} {
+    \begin{scope}[shift={(\ox,0)}]
+      \filldraw[fill=white, draw=cMuted, dashed] (-9,-16) rectangle (9,16);
+      \filldraw[fill=cInk!72, draw=cInk] (-\hw,-16) rectangle (\hw,16);
+      \foreach \y in {-11,-4,3,10} {
+        \draw[neu] (-18,\y) -- (-\hw-0.4,\y); \draw[neu] (18,\y+2) -- (\hw+0.4,\y+2);}
+      \node[font=\small\bfseries, anchor=south] at (0,17.5) {\tt};
+      \node[note, anchor=north] at (0,-17.5) {\sub};
+    \end{scope}}
+  \draw[trans] (93.2,-4) -- (110,-7.5); \draw[trans] (90.8,5) -- (74,7.6);
+  \node[note, anchor=north] at (46,-25) {پیکان: نوترون. بخش خاکستری تیره: اتم‌های مصرف‌نشده گادولینیم ۱۵۷. خط‌چین: مرز لایه در روز ۰};
+\end{tikzpicture}}
+\end{document}

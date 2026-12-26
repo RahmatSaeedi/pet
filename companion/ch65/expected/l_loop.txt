@@ -1,0 +1,59 @@
+retest loop: expected duration of each functional test (A-1286)
+sys   d     q  attempts  E[dur]     sd
+---  --  ----  --------  ------  -----
+EL   10  0.05     1.053   10.79   3.53
+HV   14  0.30     1.429   23.00  16.43
+CW    8  0.15     1.176   10.12   5.47
+CA    5  0.05     1.053    5.39   1.77
+GS    6  0.10     1.111    7.00   3.16
+RM    7  0.20     1.250    9.62   5.87
+FD    6  0.10     1.111    7.00   3.16
+TT    9  0.25     1.333   13.50   9.00
+DR    8  0.20     1.250   11.00   6.71
+HC   12  0.25     1.333   18.00  12.00
+WS    7  0.10     1.111    8.17   3.69
+IT   12  0.30     1.429   19.71  14.08
+
+length with planned durations .... 116.0 d
+length with expected durations ... 136.34 d
+added by the expected retests .... 20.34 d
+
+Monte Carlo: attempts capped at 4, same seed every run
+histories n ...................... 20000
+mean length ...................... 139.07 d
+standard error of the mean ....... 0.15 d
+sd of length ..................... 21.21 d
+P(length <= planned) ............. 0.2185
+P(length <= expected-duration CPM) .. 0.5687
+percentile 50 .................... 135.0 d
+percentile 80 .................... 156.0 d
+percentile 90 .................... 170.0 d
+
+probability of being critical (planned: * on the planned path)
+plan  activity  P(crit)      se
+----  --------  -------  ------
+*        itest   1.0000  0.0000
+*         irev   1.0000  0.0000
+*      test_IT   0.8356  0.0026
+*       rev_IT   0.8356  0.0026
+*      test_DR   0.8309  0.0027
+*       rev_DR   0.8309  0.0027
+       test_HV   0.5208  0.0035
+        rev_HV   0.5208  0.0035
+       wait_HV   0.5184  0.0035
+*      wait_DR   0.4449  0.0035
+       test_RM   0.3860  0.0034
+        rev_RM   0.3860  0.0034
+       test_HC   0.1651  0.0026
+        rev_HC   0.1651  0.0026
+       test_WS   0.1651  0.0026
+        rev_WS   0.1651  0.0026
+
+what sets the merge bias: every failure probability times a factor
+factor  CPM expected  MC mean   bias    se  P(<= plan)
+------  ------------  -------  -----  ----  ----------
+0.0           116.00   116.00   0.00  0.00       1.000
+0.5           123.38   125.60   2.22  0.18       0.504
+1.0           136.34   139.15   2.81  0.31       0.216
+2.0           187.50   178.53  -8.97  0.47       0.020
+histories per row ................ 5000

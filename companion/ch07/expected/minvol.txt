@@ -1,0 +1,16 @@
+Same buckling B^2 = 1 (volumes scale as B^-3)
+least-volume cylinder H/R ........ 1.8475
+sphere volume .................... 129.88
+cube volume ...................... 161.11
+least-volume cylinder volume ..... 148.29
+cylinder / sphere ................ 1.1418
+cube / sphere .................... 1.2405
+
+H/R     V / V_min
+------  ---------
+1.0000    1.31195
+1.5000    1.03058
+1.8200    1.00015
+1.8475    1.00000
+2.5000    1.05802
+4.0000    1.37203

@@ -1,0 +1,41 @@
+% Chapter 3: the same endoergic collision seen in two frames, at the
+% threshold energy. Lab frame: target at rest; after the collision the
+% products must still carry the centre-of-mass momentum. CM frame: total
+% momentum zero; at threshold the products are at rest. Schematic.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{tgt/.style={circle, draw=c1, fill=c1!12, minimum size=13mm, line width=0.7pt},
+           prj/.style={circle, draw=c2, fill=c2!15, minimum size=6mm, line width=0.7pt},
+           prod/.style={circle, draw=c3, fill=c3!14, minimum size=13mm, line width=0.7pt},
+           ej/.style={circle, draw=c4, fill=c4!12, minimum size=6mm, line width=0.7pt},
+           vel/.style={-{Stealth[length=2.4mm]}, line width=1.1pt, draw=cInk}}
+  % column headers (right: before, left: after)
+  \node[font=\small\bfseries, text=cInk] at (10,2.2) {پیش از برخورد};
+  \node[font=\small\bfseries, text=cInk] at (2.5,2.2) {پس از برخورد، درست در آستانه};
+  \node[font=\small\bfseries, text=cInk, anchor=west] at (13.2,0) {آزمایشگاه};
+  \node[font=\small\bfseries, text=cInk, anchor=west] at (13.2,-3.2) {مرکز جرم};
+  \draw[cRule] (6.2,2.5) -- (6.2,-4.8);
+  \draw[cRule] (-0.5,-1.6) -- (13,-1.6);
+  % lab, before
+  \node[tgt] (X1) at (8.2,0) {$X$};
+  \node[prj] (a1) at (11.6,0) {$a$};
+  \draw[vel] (a1.west) -- ++(-1.3,0) node[midway, above] {$v_a$};
+  \node[note, below=1mm of X1] {ساکن};
+  % lab, after
+  \node[prod] (Y1) at (2.6,0) {$Y$};
+  \node[ej, right=0mm of Y1] (b1) {$b$};
+  \draw[vel] (Y1.west) -- ++(-1.3,0) node[midway, above] {$V$};
+  \node[note, below=1mm of Y1, xshift=3mm] {با هم، با سرعت مرکز جرم};
+  % CM, before
+  \node[tgt] (X2) at (8.6,-3.2) {$X$};
+  \node[prj] (a2) at (11.6,-3.2) {$a$};
+  \draw[vel] (a2.west) -- ++(-1.0,0) node[midway, above] {$p$};
+  \draw[vel] (X2.east) -- ++(0.8,0) node[midway, above] {$-p$};
+  \node[note, below=1mm of X2, xshift=5mm] {تکانه کل صفر};
+  % CM, after
+  \node[prod] (Y2) at (2.6,-3.2) {$Y$};
+  \node[ej, right=0mm of Y2] (b2) {$b$};
+  \node[note, below=1mm of Y2, xshift=3mm] {هر دو ساکن: همه انرژی جنبشی صرف $|Q|$ شده است};
+\end{tikzpicture}}
+\end{document}

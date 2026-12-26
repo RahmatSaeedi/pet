@@ -1,0 +1,51 @@
+Merge bias: mean of the longest path against longest of the means
+family     planned path  CPM of means  MC mean     se  merge bias
+---------  ------------  ------------  -------  -----  ----------
+lognormal        435.40        435.40   453.16  0.093       17.77
+tri              477.92        477.92   486.73  0.052        8.81
+pert             449.96        449.96   456.31  0.042        6.36
+
+tasks on the planned critical path .. 11
+planned length ................... 422.0 d
+Columns 2 and 3 are EQUAL to the last printed digit in all three rows.
+That is a result, not a coincidence: re-running CPM with every task at
+its family mean leaves the SAME path critical, so the planned critical
+path is still the critical path of the means.  Exact differences:
+   lognormal: CPM of means minus planned path .. 0.00e+00 d
+   tri: CPM of means minus planned path .. 0.00e+00 d
+   pert: CPM of means minus planned path .. 0.00e+00 d
+The 422 d plan to the simulated mean, split into its TWO causes:
+lognormal: plan 422.0 -> means 435.40 -> MC 453.16 d
+   task skew (each task's mean over its plan) .. 13.40 d
+   merge bias (max of paths over path of maxes) .. 17.77 d
+   total over plan ............... 7.38 %
+   merge bias share of the total gap .. 0.570
+tri: plan 422.0 -> means 477.92 -> MC 486.73 d
+   task skew (each task's mean over its plan) .. 55.92 d
+   merge bias (max of paths over path of maxes) .. 8.81 d
+   total over plan ............... 15.34 %
+   merge bias share of the total gap .. 0.136
+pert: plan 422.0 -> means 449.96 -> MC 456.31 d
+   task skew (each task's mean over its plan) .. 27.96 d
+   merge bias (max of paths over path of maxes) .. 6.36 d
+   total over plan ............... 8.13 %
+   merge bias share of the total gap .. 0.185
+
+Where the bias comes from in one picture: two parallel 180 d items, s = 0.25
+mean of one item (exact) ......... 185.714 d
+mean of the later of two (exact, Chapter 62) .. 211.772 d
+merge bias of two parallel items .. 26.059 d
+Monte Carlo mean of the later .... 211.959 d
+   standard error ................ 0.100 d
+   difference in standard errors .. 1.87
+   history count ................. 200000
+
+The merge as a function of the number of equal parallel paths k (s = 0.25)
+k   mean of longest     se  bias over one
+--  ---------------  -----  -------------
+1            185.66  0.105          -0.05
+2            211.82  0.100          26.11
+3            226.44  0.097          40.72
+5            244.19  0.095          58.48
+10           267.54  0.091          81.83
+20           289.71  0.088         104.00

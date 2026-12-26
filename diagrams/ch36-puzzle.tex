@@ -1,0 +1,18 @@
+% Chapter 36: the opening puzzle: pool, core, no pump, no power.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \fill[c1!14] (0,0) rectangle (4.8,5.0);
+  \draw[cInkB, line width=1.2pt] (0,5.5) -- (0,0) -- (4.8,0) -- (4.8,5.5);
+  \draw[c1, line width=0.8pt] (0,5.0) -- (4.8,5.0);
+  \fill[c5!18] (1.9,0.45) rectangle (2.9,0.95); \draw[c5, line width=0.8pt] (1.9,0.45) rectangle (2.9,0.95);
+  \node[note, text=cInk] at (2.4,0.7) {قلب};
+  \draw[dimline] (3.7,1.0) -- (3.7,5.0) node[midway, right=1pt, font=\footnotesize, text=cInkB] {$8.5\ \mathrm{m}$};
+  \node[note, text=cInk] at (1.45,3.1) {$199$ تن آب\\در $38$ درجه};
+  \draw[flow, draw=c5] (2.4,1.1) -- (2.4,2.0);
+  \node[blkWarn, minimum width=42mm] (p) at (8.6,4.5) {پمپ خاموش است};
+  \node[blkWarn, minimum width=42mm] (e) at (8.6,3.1) {برق نیست};
+  \node[blkWarn, minimum width=42mm] (h) at (8.6,1.7) {کسی در ساختمان نیست};
+  \node[blk, minimum width=42mm] (r) at (8.6,0.3) {میله‌ها در قلب‌اند};
+\end{tikzpicture}}
+\end{document}

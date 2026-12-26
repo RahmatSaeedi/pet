@@ -1,0 +1,18 @@
+% Chapter 15: wall temperature in three parts, core average and hot spot.
+% Numbers: companion/ch15/expected/l_margin.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1.35mm, y=1mm, font=\small]
+  \foreach \v in {0,20,40,60,80} {\draw[cGridline] (\v,-3) -- (\v,36); \node[note, anchor=north] at (\v,-4) {$\v$};}
+  \node[note, anchor=north] at (40,-10) {دما (درجه سلسیوس)};
+  \foreach \y/\b/\c in {22/42.3/55.3, 4/45.3/78.0} {
+    \filldraw[fill=c1!30, draw=c1] (0,\y) rectangle (38,\y+9);
+    \filldraw[fill=c3!40, draw=c3] (38,\y) rectangle (\b,\y+9);
+    \filldraw[fill=c2!45, draw=c2] (\b,\y) rectangle (\c,\y+9);}
+  \node[anchor=east] at (-2,26.5) {میانگین قلب}; \node[anchor=east] at (-2,8.5) {نقطه داغ};
+  \node at (19,26.5) {آب ورودی: $38$}; \node at (19,8.5) {$38$};
+  \node at (48.8,26.5) {$13.0$}; \node at (61.5,8.5) {$32.7$}; \node[font=\footnotesize] at (41.7,8.5) {$7.3$}; \node[font=\footnotesize] at (40.15,26.5) {$4.3$};
+  \node[anchor=west] at (57,26.5) {$55.3$}; \node[anchor=west] at (79.5,8.5) {$78.0$};
+  \draw[flowinfo] (40,38.5) -- (40.1,31.5); \node[anchor=south] at (36,38.5) {گرم شدن آب}; \draw[flowinfo] (54,38.5) -- (49,31.5); \node[anchor=south west] at (50,38.5) {افت دمای لایه مرزی};
+\end{tikzpicture}}
+\end{document}

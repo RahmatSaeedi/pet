@@ -1,0 +1,20 @@
+% Chapter 2: the same simulated slice at full, half and quarter counts, with the
+% horizontal profile through the 20-mm lesion (smoothing 6 mm).
+% Data: diagrams/data/ch02-img-full/half/quarter.png, ch02-line-*.csv (imaging.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \k/\n/\c/\s in {0/full/{یک میلیون هم‌زمانی}/s1, 1/half/{نیم میلیون}/s1, 2/quarter/{ربع میلیون}/s1} {
+    \node[inner sep=0, draw=cRule] at ({10.4-5.2*\k},0) {\includegraphics[width=4.9cm]{data/ch02-img-\n.png}};
+    \draw[c5, line width=0.6pt] ({10.4-5.2*\k-2.45},-0.247) -- ({10.4-5.2*\k-2.15},-0.247);
+    \draw[c5, line width=0.6pt] ({10.4-5.2*\k+2.15},-0.247) -- ({10.4-5.2*\k+2.45},-0.247);
+    \node[text=cInk] at ({10.4-5.2*\k},2.05) {\c};
+    \begin{axis}[at={({(10.4-5.2*\k-2.45)*1cm},-4.4cm)}, scale only axis, width=49mm, height=24mm,
+        xmin=-182, xmax=182, ymin=-0.6, ymax=5, axis lines=left, axis line style={cRule}, xtick={-100,0,100}, ytick={0,1,4},
+        ymajorgrids, grid style={cGridline}, tick label style={font=\footnotesize, text=cMuted}, tick style={draw=none}, clip=true]
+      \addplot[c1, line width=0.9pt] table[x=x, y=v, col sep=comma] {data/ch02-line-\n.csv};
+    \end{axis}
+  }
+  \node[text=cInkB, font=\footnotesize] at (5.2,-5.15) {فاصله از وسط ($\mathrm{mm}$)؛ برش در امتداد نشانه‌های قرمز};
+\end{tikzpicture}}
+\end{document}

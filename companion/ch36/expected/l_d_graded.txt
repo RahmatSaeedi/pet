@@ -1,0 +1,15 @@
+rung  P (MW)    F (1/s)  I-131 (Bq)  decay (kW)
+----  ------  ---------  ----------  ----------
+low      0.1  3.100e+15   8.681e+13        6.11
+HRR       10  3.100e+17   8.681e+15         611
+ref     3000  9.300e+19   2.604e+18   1.833e+05
+
+reference / HRR, power ........... 300.0
+reference / HRR, I-131 inventory .. 300.0
+HRR / low, power ................. 100.0
+log10 of reference / HRR ......... 2.477
+log10 of HRR / low ............... 2.000
+
+same ratio read two ways (base named):
+HRR power as % of reference (base: reference) .. 0.33 %
+reference power over HRR power (base: HRR) .. 300 x

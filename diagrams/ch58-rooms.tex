@@ -1,0 +1,14 @@
+% Chapter 58: order of pressures of four rooms and a sink airlock
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{rm/.style={blk, minimum width=33mm, minimum height=12mm, font=\small}}
+  \node[rm, draw=c3, fill=c3!12] (d) at (4.6,3.2) {اتاق تقسیم\\ $10\ \mathrm{Pa}$};
+  \node[rm] (k) at (4.6,0) {راهرو\\ $5\ \mathrm{Pa}$};
+  \node[rm, draw=c5, fill=c5!8] (s) at (9.6,1.6) {اتاق سنتز\\ $0\ \mathrm{Pa}$};
+  \node[rm, draw=c4, fill=c4!10] (q) at (0,0) {قفل هوایی چاهکی\\ $0\ \mathrm{Pa}$};
+  \node[rm, draw=c5, fill=c5!8] (m) at (0,3.2) {میکروب‌شناسی\\ $5\ \mathrm{Pa}$};
+  \draw[flow] (d) -- (k); \draw[flow] (d) -- (s); \draw[flow] (k) -- (s); \draw[flow] (k) -- (q); \draw[flow] (m) -- (q);
+\end{tikzpicture}}
+\end{document}

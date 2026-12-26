@@ -1,0 +1,12 @@
+% Chapter 66: alert level against arrival in time and life used
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=68mm, xmin=3, xmax=8, ymin=0, ymax=1.05, xtick={3,4,5,6,7,8}, xlabel={سطح هشدار}, ylabel={سهم (بین صفر و یک)}]
+    \addplot[s2, mark=square*, mark options={solid}] coordinates {(3,1.000) (4,1.000) (5,0.999) (6,0.994) (7,0.967) (8,0.874)};
+    \addplot[s1, mark=*] coordinates {(3,0.984) (4,0.960) (5,0.910) (6,0.816) (7,0.669) (8,0.480)};
+    \addplot[s3, mark=triangle*, mark options={solid}] coordinates {(3,0.32) (4,0.41) (5,0.51) (6,0.61) (7,0.71) (8,0.80)};
+    \legend{هشدار پیش از خرابی,قطعه پیش از خرابی,سهم استفاده‌شده از عمر}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

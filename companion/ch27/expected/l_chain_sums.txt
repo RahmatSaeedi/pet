@@ -1,0 +1,20 @@
+Lesson 2: cumulative yield = sum of the yields above it
+A = 99 (U-235, thermal, ENDF/B-VIII.0)
+term                    yield
+------------------  ---------
+Y_ind Mo-99         0.0004281
+Y_ind Nb-99         0.0002996
+Y_ind Nb-99m        0.0040658
+Y_cum Zr-99         0.0562937
+sum                 0.0610873
+Y_cum Mo-99 (file)  0.0610873
+
+A = 131
+term                    yield
+------------------  ---------
+Y_ind I-131         0.0000392
+Y_ind Te-131        0.0009699
+Y_ind Te-131m       0.0023333
+Y_cum Sb-131        0.0255646
+sum                 0.0289070
+Y_cum I-131 (file)  0.0289069

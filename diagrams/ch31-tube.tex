@@ -1,0 +1,21 @@
+% Chapter 31: a beam tube from the graphite row to the image plane: only a small solid angle is used.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \fill[c5!10] (0,-1.7) rectangle (1.4,1.7); \draw[cInkB] (0,-1.7) rectangle (1.4,1.7);
+  \node[note] at (0.7,0) {قلب};
+  \fill[cFill] (1.4,-1.7) rectangle (2.8,1.7); \draw[cInkB] (1.4,-1.7) rectangle (2.8,1.7);
+  \node[note, anchor=south] at (2.1,1.72) {ردیف گرافیت};
+  \fill[c1!8] (2.8,1.7) rectangle (9.2,0.75); \fill[c1!8] (2.8,-1.7) rectangle (9.2,-0.75);
+  \draw[cInkB] (2.8,0.75) -- (9.2,0.75) (2.8,-0.75) -- (9.2,-0.75) (2.8,1.7) -- (9.2,1.7) (2.8,-1.7) -- (9.2,-1.7);
+  \node[note] at (6,1.22) {آب و دیواره};
+  \draw[cInkB, line width=2pt] (2.8,0.75) -- (2.8,0.22) (2.8,-0.22) -- (2.8,-0.75);
+  \foreach \a in {60,35,15,-15,-35,-60} \draw[draw=c5, -{Stealth[length=1.6mm]}, line width=0.5pt] (2.8,0) -- ++(\a:0.95);
+  \draw[draw=c1, line width=0.8pt] (2.8,0.22) -- (11.2,0.75) (2.8,-0.22) -- (11.2,-0.75);
+  \draw[flow, draw=c1] (4.6,0) -- (10.9,0);
+  \draw[cInkB, line width=1.6pt] (11.2,-1.1) -- (11.2,1.1);
+  \node[note, anchor=south] at (11.2,1.15) {صفحه تصویر};
+  \draw[dimline] (2.8,-2.1) -- node[note, below] {$L=600$ سانتی‌متر} (11.2,-2.1);
+  \node[note, anchor=north] at (2.1,-1.75) {دهانه $D$};
+\end{tikzpicture}}
+\end{document}

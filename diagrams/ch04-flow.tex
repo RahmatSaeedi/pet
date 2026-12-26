@@ -1,0 +1,22 @@
+% Chapter 4: where the Rb-82 atoms born on the column end, for four washing rates
+% (30 s transit). Data: diagrams/data/ch04-flow-share.csv (companion/ch04/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=60mm, ybar stacked, bar width=15mm,
+      xmin=-0.6, xmax=3.6, ymin=0, ymax=1, clip=false,
+      xlabel={ثابت برداشت $k_\mathrm{e}$ (در دقیقه)}, ylabel={کسری از روبیدیم تولیدشده},
+      xtick={0,1,2,3}, xticklabels={$0.5$,$1$,$2$,$5$}, ytick={0,0.25,0.5,0.75,1},
+      legend style={at={(0.5,-0.27)}, anchor=north, legend columns=-1, draw=none},
+      after end axis/.code={% the stacked bars are drawn late and would cover nodes placed in the axis
+        \node[text=cInk, font=\footnotesize] at (axis cs:0,0.18) {$0.36$};
+        \node[text=cInk, font=\footnotesize] at (axis cs:1,0.245) {$0.49$};
+        \node[text=cInk, font=\footnotesize] at (axis cs:2,0.30) {$0.60$};
+        \node[text=cInk, font=\footnotesize] at (axis cs:3,0.34) {$0.68$};}]
+    \addplot[draw=c3, fill=c3!45] table[x=i, y=patient, col sep=comma] {data/ch04-flow-share.csv};
+    \addplot[draw=c2, fill=c2!35] table[x=i, y=tube, col sep=comma] {data/ch04-flow-share.csv};
+    \addplot[draw=cInkB, fill=cFill] table[x=i, y=column, col sep=comma] {data/ch04-flow-share.csv};
+    \legend{به بیمار می‌رسد, در لوله واپاشی می‌کند, روی ستون واپاشی می‌کند}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

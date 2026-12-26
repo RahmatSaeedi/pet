@@ -1,0 +1,8 @@
+teaching targets: trap/MW x, RxL, days .. 1.1, 2.2, 30.0
+step                        mean bu  trap rel    RxL  days  1 rod out  met
+--------------------------  -------  --------  -----  ----  ---------  ---
+0 benchmark                    24.2     1.000  1.876  33.0    -0.0399  nyy
+1 compact                      21.0     1.199  1.789  -8.2    -0.0954  yyn
+2 compact, fresher             17.0     1.183  2.047  17.8    -0.0762  yyn
+3 fresher, graphite around     17.0     1.212  2.099  35.5    -0.0668  yyy
+met: y/n for trap flux, peaking, cycle days (teaching targets)

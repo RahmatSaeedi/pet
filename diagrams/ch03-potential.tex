@@ -1,0 +1,40 @@
+% Chapter 3: potential energy of a proton near a Ni-64 nucleus (schematic).
+% Outside the touching radius R = r0 (1 + 64^(1/3)) = 6.0 fm (r0 = 1.2 fm)
+% the Coulomb energy V = 1.44 Z / r MeV (Z = 28, r in fm), peak V_C = 6.72
+% MeV (companion/ch03/expected/we4_coulomb.txt). Inside: an attractive well
+% drawn schematically (its depth, tens of MeV, is not to scale).
+% A proton of E = 3 MeV (CM) has its outer turning point at
+% b = 1.44 * 28 / 3 = 13.4 fm.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=120mm, height=78mm, xmin=0, xmax=40,
+      ymin=-9, ymax=9, axis lines=middle,
+      xlabel={فاصله مرکزها $r$ (fm)}, ylabel={انرژی پتانسیل (MeV)},
+      xlabel style={at={(axis description cs:0.5,-0.04)}, anchor=north, font=\footnotesize, text=cInkB},
+      ylabel style={at={(axis description cs:-0.08,0.5)}, rotate=90, anchor=south, font=\footnotesize, text=cInkB},
+      xtick={13.44,20,30,40}, xticklabels={$r_b$, 20, 30, 40},
+      ytick={3,6.72}, yticklabels={3,$V_\mathrm{C}$},
+      ymajorgrids=false]
+    % Coulomb tail outside R
+    \addplot[s1, domain=6:40, samples=120] {1.44*28/x};
+    % nuclear well (schematic)
+    \addplot[s1, forget plot] coordinates {(6,6.72) (6,-8.2) (0,-8.2)};
+    \draw[-{Stealth[length=2mm]}, cInkB] (axis cs:3,-8.2) -- (axis cs:3,-9.0);
+    \node[note, anchor=north east] at (axis cs:5.9,-0.1) {$R$};
+    \node[note, anchor=west] (w) at (axis cs:12,-5.5) {چاه پتانسیل هسته (ژرفا ده‌ها MeV؛ نه به مقیاس)};
+    \draw[flowinfo] (w.west) -- (axis cs:4,-7.6);
+    % energy of the incoming proton
+    \addplot[s2, domain=13.44:40] {3};
+    \addplot[sLimit, domain=6:13.44, forget plot] {3};
+    \addplot[s2, forget plot, domain=0:6] {3};
+    \legend{{کولنی: $V=1.44\,Z/r$}, {انرژی پروتون $E$}}
+    \draw[dimline] (axis cs:6,-1.5) -- (axis cs:13.44,-1.5);
+    \draw[cRule, dotted, line width=0.8pt] (axis cs:13.44,3) -- (axis cs:13.44,-1.9);
+    \node[note, anchor=north] at (axis cs:10.2,-1.6) {ناحیه ممنوع};
+    \node[note, anchor=north] at (axis cs:9.7,2.6) {تونل‌زنی};
+    \node[note, anchor=south west] at (axis cs:20,3.1) {ناحیه مجاز: پروتون نزدیک می‌شود};
+    \node[note, anchor=south west] at (axis cs:7,7.0) {سد کولنی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

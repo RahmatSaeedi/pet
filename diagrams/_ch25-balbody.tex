@@ -1,0 +1,40 @@
+% Chapter 25: the balance of the product, drawn once and lit part by part.
+% Shared body of ch25-balance*.tex. Before \input, define one switch per part,
+% "on" (lit) or "off" (drawn grey):
+%   \BA production p n      \BB decay lambda N      \BC target consumption b n
+%   \BD burn-out sigma phi N \BE parent made in the pile \BF isomer branch
+% Flow runs right to left: target on the right, product in the middle, the
+% vial on the left.
+\def\balon{on}
+\newcommand{\BalCol}[2]{\ifx#1\balon #2\else cRule\fi}
+\newcommand{\BalTxt}[1]{\ifx#1\balon cInk\else cMuted\fi}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{bx/.style={draw=#1, line width=0.9pt, rounded corners=2pt, fill=#1!10,
+              minimum width=27mm, minimum height=13mm, align=center, text width=25mm},
+           ar/.style={-{Stealth[length=2.4mm]}, line width=1.3pt, draw=#1},
+           lb/.style={font=\footnotesize, align=center}}
+  % title
+  \node[font=\normalsize] at (5.6,3.55) {تغییر شمار اتم‌های فراورده در ثانیه $=$ تولید $-$ اتلاف؛ \ فعالیت: $A=\lambda N$};
+  % boxes
+  \node[bx=\BalCol{\BC}{c3}, text=\BalTxt{\BC}] (T) at (11,0) {هدف\\[1pt] $n(t)$ اتم};
+  \node[bx=cInkB] (P) at (4.6,0) {فراورده\\[1pt] $N(t)$ اتم};
+  \node[bx=cInkB, minimum width=20mm, text width=18mm] (V) at (0,0) {ویال سارا};
+  \node[bx=\BalCol{\BE}{c4}, text=\BalTxt{\BE}, dashed] (Y) at (7.8,-2.6) {پیش‌ساز درون رآکتور\\[1pt] ایتربیم ۱۷۷};
+  \node[bx=\BalCol{\BF}{c4}, text=\BalTxt{\BF}] (M) at (8.4,2.2) {ایزومر\\[1pt] $^{177\mathrm{m}}\mathrm{Lu}$};
+  \node[bx=\BalCol{\BD}{c5}, text=\BalTxt{\BD}, minimum width=22mm, text width=20mm] (B) at (2.2,2.2) {لوتسیم ۱۷۸};
+  \node[bx=\BalCol{\BB}{c2}, text=\BalTxt{\BB}, minimum width=22mm, text width=20mm] (H) at (2.2,-2.6) {هافنیم ۱۷۷ پایدار};
+  % production
+  \draw[ar=\BalCol{\BA}{c1}] (T.west) -- node[lb, above, pos=0.7, text=\BalTxt{\BA}] {گیراندازی\\ $p\,n$} (P.east);
+  % isomer branch
+  \draw[ar=\BalCol{\BF}{c4}] (8.4,0) -- node[lb, right, text=\BalTxt{\BF}] {$\beta_\mathrm{m}$} (M.south);
+  % parent route
+  \draw[ar=\BalCol{\BE}{c4}, dashed] (10.2,-0.65) |- (Y.east);
+  \draw[ar=\BalCol{\BE}{c4}, dashed] (Y.west) -| node[lb, pos=0.25, below, text=\BalTxt{\BE}] {واپاشی $\lambda_\mathrm{p}$} (P.south);
+  % losses of the product
+  \draw[ar=\BalCol{\BD}{c5}] (P.north) |- node[lb, pos=0.3, right, text=\BalTxt{\BD}] {سوختن\\ $\sigma_\mathrm{b}\phi\,N$} (B.east);
+  \draw[ar=\BalCol{\BB}{c2}] (P.south west) ++(0.3,0) |- node[lb, pos=0.25, left, text=\BalTxt{\BB}] {واپاشی\\ $\lambda N$} (H.east);
+  % target consumption: the level of the target falls
+  \node[lb, text=\BalTxt{\BC}, anchor=north] at (11.5,-0.8) {مصرف هدف\\ $dn/dt=-b\,n$};
+  % delivery
+  \draw[ar=cInkB] (P.west) -- node[lb, above] {تحویل} (V.east);
+\end{tikzpicture}}

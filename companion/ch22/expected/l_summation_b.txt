@@ -1,0 +1,12 @@
+Largest contributors after the Ch 14 cycle (40.14 FPD)
+t = 10 s: P/P0 0.04319, gamma share 0.530
+  I-134 0.029, Cs-138 0.028, La-144 0.024, Rb-91 0.024, Cs-140 0.023
+t = 1 h: P/P0 0.01111, gamma share 0.569
+  I-134 0.082, La-140 0.068, La-142 0.057, I-132 0.054, I-135 0.049
+t = 1 d: P/P0 0.00321, gamma share 0.594
+  La-140 0.235, I-132 0.154, I-133 0.049, Nb-97 0.042, Mo-99 0.040
+t = 30 d: P/P0 0.00053, gamma share 0.569
+  La-140 0.331, Zr-95 0.130, Nb-95 0.096, Y-91 0.086, Sr-89 0.070
+La-140 energy per decay .......... 2.844 MeV
+Ba-140 half-life ................. 12.75 d
+U-235 yield of chain 140 up to Ba-140 .. 0.0622

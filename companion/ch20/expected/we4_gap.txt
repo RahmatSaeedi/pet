@@ -1,0 +1,24 @@
+WE 20-4: one inner channel 0.10 mm narrower (channel average)
+nominal / hot gap (mm) ........... 2.230 / 2.130
+relative gap change .............. -0.0448
+D_h nominal / hot (mm) ........... 4.3153 / 4.1278
+channel loss (kPa), element flow fixed .. 18.9665
+channel loss (kPa), element re-solved .. 18.9961
+element flow change .............. -2.22e-03
+v nominal (m/s) .................. 3.0641
+v hot, same channel loss (m/s) ... 2.9752
+v hot, element re-solved (m/s) ... 2.9778
+v nominal, element re-solved (m/s) .. 3.0668
+velocity ratio v_h/v_n ........... 0.9710
+friction-only estimate (D_h)^(5/7) .. 0.9688
+exponent m = (1+b)/(2-b), b = 1/4 .. 0.7143
+flow ratio Q_h/Q_n ............... 0.9274
+coolant-rise factor 1/(Q_h/Q_n) .. 1.0782
+
+Published examples, same model (channel-average gap smaller by)
+  Woodruff 6 %: v ratio, rise factor .. 0.9610  1.1070
+  PLTEMP 0.010/0.124: v ratio, rise factor .. 0.9473  1.1482
+  Woodruff example 10 %: v ratio, rise factor .. 0.9344  1.1892
+Woodruff fb for 10 % (xi 0.2), formula .. 1.1920
+PLTEMP spacing ratio t_nc/t_hc (published 1.09) .. 1.0877
+PLTEMP F_bulk = ratio^(3/(2-xi)), xi 0.25 .. 1.1550

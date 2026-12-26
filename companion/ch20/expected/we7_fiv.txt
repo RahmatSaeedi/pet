@@ -1,0 +1,36 @@
+Lesson h-oscillator / WE 20-7: HRR plate frequencies and excitation
+D (N m), plate mass (kg/m2) ...... 13.1984  5.1671
+beam roots 1, 2 .................. 4.730041  7.853205
+first frequency in air (Hz) ...... 1286.9
+second frequency in air (Hz) ..... 3547.4
+first frequency in air, sandwich D (Hz) .. 1244.5
+shape: mean phi (mean phi^2 = 1), squared .. 0.8309  0.6903
+
+Added mass of one channel, half-wave along the plate (kg/m2)
+  62.5 cm: formula, /plate mass, with cross-flow .. 12146  2350.6  12161
+  20.0 cm: formula, /plate mass, with cross-flow .. 1244  240.7  1259
+  10.0 cm: formula, /plate mass, with cross-flow .. 311  60.2  325
+   8.0 cm: formula, /plate mass, with cross-flow .. 199  38.5  212
+longest wave by hand, f_air / sqrt(1 + m_a/m) (Hz) .. 26.5
+
+Series of frequencies (Hz), n half-waves over 62.5 cm
+n    air  one channel   both  opposite
+--  ----  -----------  -----  --------
+1   1290         26.6   18.8      13.3
+2   1301         53.5   37.8      26.8
+3   1320         81.0   57.4      40.6
+5   1382        139.7   99.0      70.1
+10  1726        333.2  237.8     169.0
+12  1955        443.4  317.7     226.1
+13  2091        508.3  364.9     260.0
+15  2407        660.8  476.3     340.2
+channel velocity (m/s) ........... 3.0641
+shedding St v/a (Hz), St ......... 482.5  0.20
+nearest lines below, one / both / opposite (Hz) .. 443  476  439
+nearest lines above, one / both / opposite (Hz) .. 508  542  497
+peak amplification 1/(2 zeta), zeta .. 25.0  0.02
+illustrative 5 % rms of rho v^2/2 (Pa) .. 232.7
+its static w_max (um) ............ 0.8978
+
+Ho 2004: model f in air (Hz), measured .. 1088  684
+Ho 2004: measured (f_air/f_water)^2 .. 46.8

@@ -1,0 +1,18 @@
+% Chapter 69: lesson f-merge: square inside the triangle
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, scale=0.72]
+  \fill[c1!12] (0,0) -- (8,0) -- (0,8) -- cycle;
+  \fill[c3!30] (0,0) rectangle (4,4);
+  \fill[c2!45] (4,0) -- (8,0) -- (4,4) -- cycle;
+  \fill[c2!45] (0,4) -- (4,4) -- (0,8) -- cycle;
+  \draw[c1, line width=1.1pt] (8.4,-0.4) -- (-0.4,8.4);
+  \draw[c3, line width=1.1pt] (0,4) -- (4,4) -- (4,0);
+  \draw[flow, draw=cInkB] (0,0) -- (9.2,0); \node[note, anchor=north east] at (7.6,-0.1) {قلم یا کار اول};
+  \draw[flow, draw=cInkB] (0,0) -- (0,8.8); \node[note, anchor=west] at (0.15,8.75) {قلم یا کار دوم};
+  \node[font=\footnotesize, anchor=north] at (4,0) {$10$}; \node[font=\footnotesize, anchor=east] at (0,4) {$10$};
+  \node[note, text=cInk] at (2,2) {هیچ‌کدام از حد\\خودش بیشتر نیست};
+  \node[note, text=cInk] at (5.3,1.0) {جبران}; \node[note, text=cInk] at (1.15,5.3) {جبران};
+  \node[note, text=cInk, anchor=west] at (4.6,4.3) {بیرون از خط: جمع کافی نیست};
+\end{tikzpicture}}
+\end{document}

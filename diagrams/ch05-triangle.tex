@@ -1,0 +1,13 @@
+% Chapter 5: three pairwise judgments that do not close: 2 x 3 = 6, but the
+% third answer was 4 (companion/ch05/lessons.py, pairs).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \node[blkA, minimum width=26mm] (r) at (5.2,3.2) {قابلیت اطمینان};
+  \node[blkB, minimum width=26mm] (c) at (9.6,0) {هزینه};
+  \node[blkC, minimum width=26mm] (b) at (0.8,0) {تنوع محصول};
+  \draw[flow] (r) -- node[anchor=south west, align=center, font=\small\bfseries] {۲ برابر هزینه} (c);
+  \draw[flow] (c) -- node[below=1mm, font=\small\bfseries] {۳ برابر تنوع} (b);
+  \draw[flow, draw=c5] (r) -- node[anchor=south east, align=center] {{\small\bfseries ۴ برابر تنوع؟}\\ از دو جواب دیگر: $2\times3=6$} (b);
+\end{tikzpicture}}
+\end{document}

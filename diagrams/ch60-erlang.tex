@@ -1,0 +1,12 @@
+% Chapter 60: random arrivals (B and C) and the timetable, against the number of rooms
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=74mm, xmin=3.7, xmax=10.9, ymin=-5.2, ymax=0.2, xtick={4,...,10}, ytick={-5,-4,-3,-2,-1,0}, yticklabels={$10^{-5}$,$10^{-4}$,$0.001$,$0.01$,$0.1$,$1$}, xlabel={شمار اتاق}, ylabel={سهم کسانی که اتاق خالی نمی‌یابند}, unbounded coords=jump]
+    \addplot[s2, mark=*, mark size=1.4pt, mark options={solid}] table[x=c, y=cc, col sep=comma] {data/ch60-erlang.csv};
+    \addplot[s1, mark=*, mark size=1.4pt] table[x=c, y=b, col sep=comma] {data/ch60-erlang.csv};
+    \addplot[s3, mark=*, mark size=1.4pt, mark options={solid}] table[x=c, y=tt, col sep=comma] {data/ch60-erlang.csv};
+    \node[text=cInk, anchor=west] at (axis cs:7.15,-0.55) {بی‌برنامه، می‌مانند ($C$)}; \node[text=cInk, anchor=east] at (axis cs:7.6,-2.0) {بی‌برنامه، می‌روند ($B$)}; \node[text=cInk, anchor=west] at (axis cs:5.95,-3.6) {با برنامه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

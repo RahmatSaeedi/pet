@@ -1,0 +1,19 @@
+% Chapter 1: two roads meet at the injection. Top: the patient, right to left.
+% Bottom: the tracer, right to left, then up to the injection.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \tikzset{st/.style={minimum width=16.5mm, minimum height=10mm, text width=15mm, inner sep=1pt, font=\footnotesize}}
+  \foreach \i/\n/\t in {0/ref/{ارجاع}, 1/jus/{بررسی\\پزشک}, 2/sch/{نوبت}, 3/prep/{آماده‌سازی}, 5/upt/{جذب}, 6/scan/{اسکن}, 7/rep/{گزارش}}
+    \node[blk, st] (\n) at (14-2*\i,0) {\t};
+  \node[blkA, st, line width=1.3pt, minimum height=13mm, font=\small\bfseries] (inj) at (6,0) {تزریق};
+  \foreach \a/\b in {ref/jus, jus/sch, sch/prep, prep/inj, inj/upt, upt/scan, scan/rep} \draw[flow] (\a) -- (\b);
+  \foreach \i/\n/\t in {0/eob/{پایان\\بمباران}, 1/syn/{سنتز}, 2/qc/{کنترل\\کیفیت}, 3/tr/{ارسال\\و حمل}, 4/wait/{انتظار}}
+    \node[blkB, st] (\n) at (14-2*\i,-2.3) {\t};
+  \foreach \a/\b in {eob/syn, syn/qc, qc/tr, tr/wait} \draw[flow, draw=c2] (\a) -- (\b);
+  \draw[flow, draw=c2, line width=1.3pt] (wait) -- (inj);
+  \node[text=cInk, font=\small\bfseries, anchor=west] at (15.1,0) {راه بیمار};
+  \node[text=c2!80!black, font=\small\bfseries, anchor=west] at (15.1,-2.3) {راه ردیاب};
+  \node[text=cInkB, align=center] at (2.6,-2.3) {دو راه باید در یک لحظه\\به هم برسند.};
+\end{tikzpicture}}
+\end{document}

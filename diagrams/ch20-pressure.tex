@@ -1,0 +1,19 @@
+% Chapter 20: static pressure and saturation temperature along the inner channel, downward flow. Data: diagrams/data/ch20-pressure.csv (lessons_hij.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=625, ymin=1.53, ymax=1.735,
+      xlabel={فاصله از بالای صفحه‌ها $z$ ($\mathrm{mm}$)}, ylabel={فشار مطلق ($\mathrm{bar}$)},
+      xtick={0,125,250,375,500,625}, ytick={1.55,1.6,1.65,1.7},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=2}]
+    \draw[sLimit] (axis cs:0,1.70) -- (axis cs:625,1.70);
+    \addplot[s1] table[x=z, y=p, col sep=comma] {data/ch20-pressure.csv};
+    \addplot[s2, domain=0:625, samples=2] {1.6665+9721.4e-8*x};
+    \fill[cInk] (axis cs:0,1.6665) circle (1.7pt) (axis cs:312.5,1.6083) circle (1.7pt) (axis cs:625,1.55) circle (1.7pt);
+    \node[note, anchor=south east] at (axis cs:300,1.70) {جعبه بالایی: $1.70$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:318,1.609) {$1.608\ \mathrm{bar}$، اشباع در $113.5^\circ\mathrm{C}$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:478,1.545) {$1.550\ \mathrm{bar}$، اشباع در $112.4^\circ\mathrm{C}$};
+    \node[note, text=cInk, anchor=south, rotate=0] at (axis cs:420,1.665) {فقط وزن آب، بدون اصطکاک};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

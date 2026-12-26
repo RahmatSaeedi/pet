@@ -1,0 +1,17 @@
+% Chapter 38: mean unavailability against test interval. Data: ch38-optimum.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=100, xmax=16000, ymin=2e-5, ymax=1e-2,
+      xlabel={فاصله آزمون $T$ (ساعت)}, ylabel={عدم دسترس‌پذیری میانگین}, restrict x to domain=4.6:9.7]
+    \addplot[s3] table[x=T, y=hidden, col sep=comma] {data/ch38-optimum.csv};
+    \addplot[s2] table[x=T, y=test, col sep=comma] {data/ch38-optimum.csv};
+    \addplot[sInk] table[x=T, y=total, col sep=comma] {data/ch38-optimum.csv};
+    \draw[sLimit] (axis cs:1414,2e-5) -- (axis cs:1414,7.07e-4);
+    \node[note, text=cInk, anchor=north west] at (axis cs:330,8.5e-5) {خرابی پنهان};
+    \node[note, text=cInk, anchor=north east] at (axis cs:5600,8.0e-5) {زمان آزمون};
+    \node[note, text=cInk, anchor=south] at (axis cs:1414,9.5e-4) {جمع، کمینه پهن};
+    \node[note, text=cInk, anchor=west] at (axis cs:1500,3e-5) {$1414$ ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

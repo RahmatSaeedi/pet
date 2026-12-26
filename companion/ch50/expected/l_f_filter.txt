@@ -1,0 +1,27 @@
+Lesson f: depth filtration, beta ratio and efficiency (A-990)
+filter coefficient lambda_f ...... 3.00 1/cm
+depth of the bed ................. 1.00 cm
+fraction passing exp(-lambda L) .. 0.04979
+beta = N_in / N_out .............. 20.086
+efficiency 1 - 1/beta ............ 0.95021
+
+depth of bed needed for a given beta (same lambda_f)
+  beta       2: depth  0.231 cm  efficiency 0.50000
+  beta      20: depth  0.999 cm  efficiency 0.95000
+  beta      75: depth  1.439 cm  efficiency 0.98667
+  beta     200: depth  1.766 cm  efficiency 0.99500
+  beta    1000: depth  2.303 cm  efficiency 0.99900
+
+the pool, Chapter 55's flow, this filter (efficiency per pass as above)
+  register  V  200.0 m3: k 0.02376 1/h  e-fold  42.10 h  10x  96.93 h
+  geometry  V  240.0 m3: k 0.01980 1/h  e-fold  50.51 h  10x 116.32 h
+
+the particles to catch (corrosion at A-985, boehmite, unretained share)
+Al reacted ....................... 0.0124 mol/d
+molar mass AlOOH ................. 59.988 g/mol
+oxide formed ..................... 0.7459 g/d
+retained fraction (Chapter 24) ... 0.70
+oxide released to the water ...... 0.2238 g/d
+  steady suspended oxide, register .. 1.962 mg/m3
+  steady suspended oxide, geometry .. 1.962 mg/m3
+(equal for both volumes: C = S/(eta Q); a settling sink would lower it)

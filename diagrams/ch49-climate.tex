@@ -1,0 +1,13 @@
+% Chapter 49: cold water of the fixed tower against wet-bulb
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=8, xmax=31, ymin=8, ymax=42, xlabel={دمای تر هوای بیرون (درجه)}, ylabel={دما (درجه)}]
+    \addplot[s1] table[x=Twb, y=Tc, col sep=comma] {data/ch49-climate.csv}; \addplot[sLimit, domain=8:31] {x};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(22,30)}; \draw[s5] (axis cs:8,38) -- (axis cs:31,38);
+    \node[note, text=cInk, anchor=south west] at (axis cs:8.5,38.2) {آب خنک مدار اول، $38$ درجه}; \node[note, text=cInk, anchor=south east] at (axis cs:21.5,30) {نقطه طراحی}; \node[note, text=cInk, anchor=north west] at (axis cs:15,14.3) {خود دمای تر}; \node[note, text=cInk, anchor=south east] at (axis cs:14.5,25.8) {آب سرد برج};
+    \draw[dimline] (axis cs:10,10.3) -- (axis cs:10,23.2); \node[note, anchor=west] at (axis cs:10.2,18.5) {$13.4$}; \draw[dimline] (axis cs:28,28.2) -- (axis cs:28,33.6); \node[note, anchor=west] at (axis cs:28.2,30.6) {$5.8$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 45: hand time steps against the cosine
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, xlabel={زمان ($\mathrm{s}$)}, ylabel={جابه‌جایی ($\mathrm{cm}$)}, xmin=0, xmax=0.68, ymin=-15, ymax=12, xtick={0,0.1,0.2,0.3,0.4,0.5,0.6}]
+\addplot[s1, domain=0:0.68, samples=120] {10*cos(deg(10*x))};
+\addlegendentry{حل دقیق}
+\addplot[only marks, mark=*, mark size=1.8pt, color=c2] coordinates {(0,10)(0.05,8.75)(0.10,5.313)(0.15,0.547)(0.20,-4.355)(0.25,-8.169)(0.30,-9.940)(0.35,-9.226)(0.40,-6.206)(0.45,-1.634)(0.50,3.346)(0.55,7.490)(0.60,9.761)(0.65,9.592)};
+\addlegendentry{گام‌های مدادی}
+\draw[<->, draw=cInkB] (axis cs:0,-13.6) -- (axis cs:0.628,-13.6) node[midway, above, note] {یک دوره تناوب، $0.63\ \mathrm{s}$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,25 @@
+% Chapter 16, lesson c-endf: one printed line of the H-1 capture section
+% (ENDF/B-VIII.0, MAT 125, MF3, MT102) with its fields.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1.92mm, y=10mm]
+  \tikzset{cell/.style={draw=cRule, line width=0.5pt}}
+  \foreach \i/\t/\c in {0/1.000000-5/c1, 1/1.672869+1/c2, 2/2.000000-5/c1, 3/1.182897+1/c2, 4/5.000000-5/c1, 5/7.481299+0/c2} {
+    \filldraw[cell, fill=\c!13] (11*\i,0) rectangle ++(11,0.8);
+    \node[font=\footnotesize\ttfamily, text=cInk] at (11*\i+5.5,0.4) {\foreignlanguage{english}{\t}};}
+  \filldraw[cell, fill=c4!16] (66,0) rectangle ++(4,0.8);
+  \filldraw[cell, fill=c3!18] (70,0) rectangle ++(2,0.8);
+  \filldraw[cell, fill=c5!14] (72,0) rectangle ++(3,0.8);
+  \node[font=\footnotesize\ttfamily, text=cInk] at (68,0.4) {\foreignlanguage{english}{125}};
+  \node[font=\footnotesize\ttfamily, text=cInk] at (71,0.4) {\foreignlanguage{english}{3}};
+  \node[font=\footnotesize\ttfamily, text=cInk] at (73.5,0.4) {\foreignlanguage{english}{102}};
+  \draw[dimline] (0,1.02) -- (22,1.02); \node[note, text=cInk] at (11,1.42) {زوج اول: $E$ و $\sigma$};
+  \draw[dimline] (22,1.02) -- (44,1.02); \node[note, text=cInk] at (33,1.42) {زوج دوم};
+  \draw[dimline] (44,1.02) -- (66,1.02); \node[note, text=cInk] at (55,1.42) {زوج سوم};
+  \draw[cInkB, line width=0.5pt] (68,0) -- (64.5,-0.55); \node[note, text=cInk, anchor=north] at (62.5,-0.5) {ماده};
+  \draw[cInkB, line width=0.5pt] (71,0) -- (70.5,-0.55); \node[note, text=cInk, anchor=north] at (70,-0.5) {پرونده};
+  \draw[cInkB, line width=0.5pt] (73.5,0) -- (76.5,-0.55); \node[note, text=cInk, anchor=north] at (77.6,-0.5) {بخش};
+  \node[note, text=cInk, anchor=north] at (16.5,-0.12) {$16.72869$ بارن در $10^{-5}$ الکترون‌ولت};
+  \draw[cInkB, line width=0.5pt] (16.5,0) -- (16.5,-0.12);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% Chapter 13 map: eight stations of the feedback loop, right to left, two
+% rows; the two optional lessons on dashed lines.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{st/.style={draw=#1, fill=#1!9, rounded corners=2pt, line width=0.8pt, minimum width=33mm, minimum height=19mm, align=center, inner sep=1.5mm},
+           dp/.style={draw=cInkB, densely dashed, fill=white, rounded corners=2pt, line width=0.6pt, minimum width=33mm, align=center, inner sep=1.2mm, font=\footnotesize, text=cInk}}
+  \node[st=c4] (a) at (12,0) {\textbf{پسخوراند}\\[0.5mm] \footnotesize حلقه توان و دما؛\\ \footnotesize تعریف ضریب‌ها};
+  \node[st=c4] (b) at (8,0) {\textbf{سه اثر فیزیکی}\\[0.5mm] \footnotesize دوپلر، طیف نوترون،\\ \footnotesize چگالی آب و نشت};
+  \node[st=c3] (c) at (4,0) {\textbf{گرما}\\[0.5mm] \footnotesize دمای سوخت و آب؛\\ \footnotesize ضریب توان};
+  \node[st=c2] (d) at (0,0) {\textbf{حلقه بسته}\\[0.5mm] \footnotesize قضیه حالت نهایی؛\\ \footnotesize سه مرحله پاسخ};
+  \node[st=c1] (e) at (0,-3.2) {\textbf{تابع تبدیل}\\[0.5mm] \footnotesize تبدیل لاپلاس و\\ \footnotesize پاسخ بسامدی};
+  \node[st=c1] (f) at (4,-3.2) {\textbf{پایداری}\\[0.5mm] \footnotesize قطب‌ها و\\ \footnotesize حاشیه پایداری};
+  \node[st=c5] (g) at (8,-3.2) {\textbf{بالای یک دلار}\\[0.5mm] \footnotesize گذرای خودمحدود؛\\ \footnotesize نوردهایم–فوکس};
+  \node[st=c5] (h) at (12,-3.2) {\textbf{اندازه‌گیری و زنون}\\[0.5mm] \footnotesize BORAX و SPERT؛\\ \footnotesize نوسان فضایی زنون};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g); \draw[flow] (g) -- (h);
+  \node[dp] (d1) at (0,1.7) {حل عددی حلقه};
+  \node[dp] (g1) at (8,-4.9) {مرزهای الگوی\\ نوردهایم–فوکس};
+  \draw[cInkB, densely dashed] (d) -- (d1); \draw[cInkB, densely dashed] (g) -- (g1);
+  \node[note, anchor=east] at (13.6,-4.9) {خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

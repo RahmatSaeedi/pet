@@ -1,0 +1,345 @@
+## اشتقاق‌های کلیدی {#sec-ch17-derivations}
+
+ایده هر استدلال در درس خودش آمده است. این‌جا جبر کامل را می‌نویسیم. هر بند را می‌شود جداگانه خواند. مداد بردارید و گام‌ها را خودتان هم بنویسید؛ با خواندن تنها یاد گرفته نمی‌شوند. در همه بندها $E[\cdot]$ امید ریاضی است، یعنی میانگین روی همه حالت‌های ممکن.
+
+### حساسیت فعالیت به آهنگ گیراندازی {#sec-ch17-k-lu}
+
+**پرسش.** @eq-ch17-lu-sens از کجا می‌آید؟
+
+لگاریتم فعالیت جمع چهار جمله است و $\omega$ فقط در سه تا از آن‌ها هست:
+
+$$
+\ln A=\ln(N_0\lambda_L)+\ln\omega-\ln(\lambda_L-\omega)+\ln\bigl(e^{-\omega t}-e^{-\lambda_Lt}\bigr)
+$$
+
+حساسیت، مشتق این عبارت نسبت به $\ln\omega$ است. برای هر تابع، $df/d\ln\omega=\omega\,df/d\omega$. جمله‌ها به ترتیب $1$، $\omega/(\lambda_L-\omega)$ و $-\omega t\,e^{-\omega t}/(e^{-\omega t}-e^{-\lambda_Lt})$ می‌دهند. جمع آن‌ها همان @eq-ch17-lu-sens است.
+
+**حد تابش کوتاه.** با $\omega t$ و $\lambda_Lt$ کوچک، پرانتز تقریباً $(\lambda_L-\omega)t$ است. جمله سوم $-\omega/(\lambda_L-\omega)$ می‌شود و جمله دوم را حذف می‌کند. $S_\omega=1$ می‌ماند.
+
+**فرض.** $^{177}\mathrm{Lu}$ نوترون جذب نمی‌کند و شار در زمان ثابت است.
+
+**بدون فرض اول.** در @eq-ch17-lu-burn به جای $\lambda_L$، در مخرج و در نما، $\Lambda=\lambda_L+\sigma_b\phi$ آمده است. پس رابطه حساسیت به $\omega$ همان @eq-ch17-lu-sens است، با $\Lambda$ به جای $\lambda_L$، و $0.814$ می‌دهد. برای $\sigma_b$ از همان لگاریتم نسبت به $\Lambda$ مشتق بگیرید و در $\sigma_b\phi$ ضرب کنید:
+
+$$
+S_b=\sigma_b\phi\left[-\frac{1}{\Lambda-\omega}+\frac{t\,e^{-\Lambda t}}{e^{-\omega t}-e^{-\Lambda t}}\right]
+$$
+
+با عددهای @sec-ch17-i-trap، کروشه $(-1.266+0.988)\times10^{6}$ ثانیه است و $S_b=1.525\times10^{-7}\times(-0.278\times10^{6})=-0.042$. شار هم در $\omega$ هست و هم در $\sigma_b\phi$، پس حساسیت به شار جمع این دو است: $0.814-0.042=0.771$ (با رقم‌های گردنشده).
+
+### چرا ضریب همبستگی از یک بزرگ‌تر نمی‌شود؟ {#sec-ch17-k-cov}
+
+**پرسش.** چرا واریانس هیچ ترکیبی منفی نیست، و این برای $r$ چه نتیجه‌ای دارد؟
+
+برای $y=\sum_ia_ix_i$ با میانگین صفر، مربع جمع را باز کنید و میانگین هر جمله را جدا بگیرید:
+
+$$
+E[y^2]=E\Bigl[\sum_i\sum_ja_ia_jx_ix_j\Bigr]=\sum_i\sum_ja_ia_jC_{ij}=\mathbf a^T\mathbf C\,\mathbf a
+$$
+
+سمت چپ میانگین یک مربع است و منفی نمی‌شود. پس هر ماتریس کوواریانس درست، نیمه‌معین مثبت است.
+
+حالا فقط دو ورودی بگیرید، با $\mathbf a=(1,\,t)$. عبارت $C_{11}+2tC_{12}+t^2C_{22}$ برای هر $t$ نامنفی است. سهمی‌ای که هرگز زیر صفر نمی‌رود دو ریشه متفاوت ندارد، پس $4C_{12}^2-4C_{11}C_{22}\le0$. بر $C_{11}C_{22}$ تقسیم کنید: $r_{12}^2\le1$.
+
+### قاعده ساندویچ تا مرتبه دوم {#sec-ch17-k-sandwich}
+
+**پرسش.** واریانس پاسخ چقدر است، و اولین تصحیح ناخطی چه شکلی دارد؟
+
+پاسخ را نسبت به ورودی‌های نسبی $x_i$ تا مرتبه دوم بنویسید:
+
+$$
+y=\frac{\delta R}{R_0}=\sum_iS_ix_i+\tfrac12\sum_i\sum_jH_{ij}x_ix_j
+$$
+
+$S_i$ حساسیت‌اند و $H_{ij}$ مشتق‌های دوم نسبی. **چهار فرض** داریم: ورودی‌ها میانگین صفر دارند؛ کوواریانس آن‌ها $\mathbf C$ معلوم است؛ ضریب‌ها در نقطه کار ثابت‌اند؛ جمله‌های مرتبه سوم ناچیزند.
+
+**مرتبه اول.** $E[y]=0$ است، چون هر $E[x_i]=0$. واریانس:
+
+$$
+E[y^2]=\sum_i\sum_jS_iS_jE[x_ix_j]=\mathbf S^T\mathbf C\,\mathbf S
+$$
+
+این @eq-ch17-sandwich است. برای دو پاسخ با بردارهای $\mathbf S_a$ و $\mathbf S_b$ همان گام‌ها $E[y_ay_b]=\mathbf S_a^T\mathbf C\,\mathbf S_b$ را می‌دهند، یعنی درایه‌های @eq-ch17-resp-cov.
+
+**مرتبه دوم.** میانگین دیگر صفر نیست: $E[y]=\frac12\sum_{ij}H_{ij}C_{ij}$. اگر پاسخ خمیده باشد، میانگین آن جابه‌جا می‌شود. برای واریانس، ورودی‌ها را گاوسی بگیرید. میانگین حاصل‌ضرب سه ورودی صفر است. میانگین حاصل‌ضرب چهار ورودی جمع سه جفت‌بندی است: $C_{ij}C_{kl}+C_{ik}C_{jl}+C_{il}C_{jk}$. جفت‌بندی اول همان مربع میانگین است و کم می‌شود. دو تای دیگر برابرند:
+
+$$
+\mathrm{Var}(y)=\mathbf S^T\mathbf C\,\mathbf S+\tfrac12\sum_{ijkl}H_{ij}C_{jk}H_{kl}C_{li}
+$$
+
+**وارسی.** با یک ورودی $S^2u^2+\frac12H^2u^4$ می‌شود، همان رابطه @sec-ch17-f-compare.
+
+### جهت‌های اصلی {#sec-ch17-k-eigen}
+
+**پرسش.** چرا جهت‌های اصلی بر هم عمودند، و احتمال بودن درون هر بیضی چند درصد است؟
+
+دو بردار ویژه با مقدارهای متفاوت $\kappa_1$ و $\kappa_2$ بگیرید. عدد $\mathbf q_2^T\mathbf C\mathbf q_1$ را از دو راه حساب کنید. اگر اول $\mathbf C$ را در $\mathbf q_1$ ضرب کنید، $\kappa_1\mathbf q_2^T\mathbf q_1$ به دست می‌آید. چون $\mathbf C$ متقارن است، می‌شود اول آن را در $\mathbf q_2$ ضرب کرد: $\kappa_2\mathbf q_2^T\mathbf q_1$. تفاضل این دو صفر است:
+
+$$
+(\kappa_1-\kappa_2)\,\mathbf q_2^T\mathbf q_1=0\quad\Rightarrow\quad\mathbf q_2^T\mathbf q_1=0
+$$
+
+بردارهای ویژه با طول یک را در ستون‌های $\mathbf Q$ بگذارید. پس $\mathbf Q^T\mathbf Q=\mathbf I$ و $\mathbf C=\mathbf Q\mathbf K\mathbf Q^T$، با $\mathbf K$ قطری. با $\mathbf b=\mathbf Q^T\mathbf S$:
+
+$$
+\mathbf S^T\mathbf C\,\mathbf S=\mathbf b^T\mathbf K\,\mathbf b=\sum_k\kappa_kb_k^2
+$$
+
+هر جهت سهم جداگانه‌ای در واریانس دارد و هیچ جمله متقاطعی نمی‌ماند (@eq-ch17-var-eigen).
+
+**احتمال درون بیضی.** اگر هر جهت اصلی را بر انحراف معیار خودش تقسیم کنید، بیضی دایره می‌شود و دو متغیر مستقل گاوسی استاندارد می‌مانند. احتمال فاصله کمتر از $c$ از مرکز، با حلقه‌هایی به مساحت $2\pi r\,dr$:
+
+$$
+P=\int_0^c\frac{1}{2\pi}e^{-r^2/2}\,2\pi r\,dr=1-e^{-c^2/2}
+$$
+
+این احتمال برای $c=1$ برابر $39$ درصد و برای $c=2$ برابر $86$ درصد است.
+
+### کوواریانس از خطای مشترک و از فشرده‌سازی گروه‌ها ([group collapsing]{.ltr}) {#sec-ch17-k-shared}
+
+**پرسش.** چرا یک خطای مشترک، همبستگی می‌سازد، و همبستگی گروه‌های ریز چگونه به گروه درشت می‌رسد؟
+
+**خطای مشترک.** $x_1=e_1+e_c$ و $x_2=e_2+e_c$ با سه خطای مستقل. حاصل‌ضرب را باز کنید: $e_1e_2+e_1e_c+e_2e_c+e_c^2$. میانگین سه جمله اول صفر است و فقط $E[e_c^2]=u_c^2$ می‌ماند. این همان @eq-ch17-shared-cov است. اگر آن را بر دو انحراف معیار تقسیم کنید، @eq-ch17-shared-r به دست می‌آید. اگر خطای مشترک با ضریب‌های $g_1$ و $g_2$ وارد شود، میانگین $g_1g_2u_c^2$ می‌ماند و به @eq-ch17-shared-general می‌رسیم.
+
+**فشرده‌سازی گروه‌ها.** سطح مقطع گروه درشت میانگین وزنی گروه‌های ریز است: $\sigma_G=\sum_g\phi_g\sigma_g/\sum_g\phi_g$. اگر شکل شار ثابت بماند، تغییر نسبی آن چنین است:
+
+$$
+\frac{\delta\sigma_G}{\sigma_G}=\sum_gw_g\frac{\delta\sigma_g}{\sigma_g},\qquad w_g=\frac{\phi_g\sigma_g}{\sum_{g'}\phi_{g'}\sigma_{g'}}
+$$
+
+$w_g$ سهم گروه ریز $g$ از آهنگ واکنش است. پس $\sigma_G$ یک پاسخ خطی با حساسیت‌های $w_g$ است و قاعده ساندویچ واریانسش را $\mathbf w^T\mathbf C_f\mathbf w$ می‌دهد (@eq-ch17-collapse). اگر چند ثابت گروه درشت از مؤلفه‌های مشترک ساخته شوند، با چند پاسخ روبه‌رو هستیم. شکل همین قاعده برای چند پاسخ @eq-ch17-cov-components است.
+
+**فرض پنهان.** شکل شار را ثابت گرفتیم. اگر ورودی شکل طیف را هم عوض کند، جمله دیگری هم لازم است (حساسیت ضمنی، @sec-ch17-d-files).
+
+### حساسیت $k$ {#sec-ch17-k-ksens}
+
+**پرسش.** @eq-ch17-k-sens را گام به گام بسازید.
+
+معادله پایه $\mathbf A\boldsymbol\phi=\lambda\mathbf F\boldsymbol\phi$ و معادله الحاقی $\boldsymbol\phi^{\dagger T}(\mathbf A-\lambda\mathbf F)=0$ است. ورودی $p$ را به $p(1+\varepsilon)$ ببرید. همه چیز کمی عوض می‌شود:
+
+$$
+(\mathbf A+\delta\mathbf A)(\boldsymbol\phi+\delta\boldsymbol\phi)=(\lambda+\delta\lambda)(\mathbf F+\delta\mathbf F)(\boldsymbol\phi+\delta\boldsymbol\phi)
+$$
+
+ضرب کنید، معادله پایه را کم کنید و حاصل‌ضرب هر دو تغییر کوچک را کنار بگذارید:
+
+$$
+(\mathbf A-\lambda\mathbf F)\,\delta\boldsymbol\phi+\bigl(\delta\mathbf A-\lambda\,\delta\mathbf F\bigr)\boldsymbol\phi-\delta\lambda\,\mathbf F\boldsymbol\phi=0
+$$
+
+از چپ در $\boldsymbol\phi^{\dagger T}$ ضرب کنید. جمله اول به خاطر معادله الحاقی صفر است:
+
+$$
+\delta\lambda=\frac{\boldsymbol\phi^{\dagger T}(\delta\mathbf A-\lambda\,\delta\mathbf F)\boldsymbol\phi}{\boldsymbol\phi^{\dagger T}\mathbf F\boldsymbol\phi}
+$$
+
+چون $k=1/\lambda$ است، $\delta k/k=-\delta\lambda/\lambda=-k\,\delta\lambda$. و $\delta\mathbf A=\varepsilon\,p\,\partial\mathbf A/\partial p$. با تقسیم بر $\varepsilon$ به @eq-ch17-k-sens می‌رسیم.
+
+**وارسی.** اگر همه $\mathbf F$ به نسبت $\varepsilon$ زیاد شود، $p\,\partial\mathbf F/\partial p=\mathbf F$ و $\partial\mathbf A/\partial p=0$ است. رابطه $S=k\lambda=1$ را می‌دهد، همان‌طور که باید.
+
+**چرا یک حل برای همه ورودی‌ها؟** $\boldsymbol\phi$ و $\boldsymbol\phi^\dagger$ به این‌که کدام ورودی عوض شده بستگی ندارند. فقط $\partial\mathbf A/\partial p$ و $\partial\mathbf F/\partial p$ عوض می‌شوند و آن‌ها را با دست می‌نویسیم.
+
+### حساسیت پاسخ با چشمه ثابت {#sec-ch17-k-fixed}
+
+**پرسش.** سه جمله @eq-ch17-fixed-sens از کجا می‌آیند؟
+
+$R=\mathbf c^T\boldsymbol\phi$ و $\mathbf A\boldsymbol\phi=\mathbf q$ است. هر سه کمیت $\mathbf c$، $\mathbf A$ و $\mathbf q$ می‌توانند عوض شوند:
+
+$$
+\delta R=\delta\mathbf c^T\boldsymbol\phi+\mathbf c^T\delta\boldsymbol\phi,\qquad
+\mathbf A\,\delta\boldsymbol\phi=\delta\mathbf q-\delta\mathbf A\,\boldsymbol\phi
+$$
+
+در جمله دوم به جای $\mathbf c^T$ بنویسید $\boldsymbol\phi^{\dagger T}\mathbf A$ و بعد معادله دوم را بگذارید:
+
+$$
+\delta R=\delta\mathbf c^T\boldsymbol\phi+\boldsymbol\phi^{\dagger T}(\delta\mathbf q-\delta\mathbf A\,\boldsymbol\phi)
+$$
+
+بر $R$ و $\varepsilon$ تقسیم کنید.
+
+**وارسی با مسئله دوخانه‌ای.** ضریب تبادل $\zeta=0.20$ را یک درصد زیاد کنید. هر چهار درایه ماتریس عوض می‌شوند:
+
+$$
+\delta\mathbf A=0.002\begin{pmatrix}1&-1\\-1&1\end{pmatrix},\qquad
+\boldsymbol\phi^{\dagger T}\delta\mathbf A\,\boldsymbol\phi=0.002\,(\phi_1^\dagger-\phi_2^\dagger)(\phi_1-\phi_2)
+$$
+
+عددها را بگذارید و بر $\varepsilon R$ تقسیم کنید:
+
+$$
+0.002\times(-0.02857)\times1.4286=-8.16\times10^{-5},\qquad
+S=\frac{+8.16\times10^{-5}}{0.01\times0.05714}=+0.143
+$$
+
+### اهمیت تعمیم‌یافته {#sec-ch17-k-gpt}
+
+**پرسش.** چرا معادله @eq-ch17-gamma جواب دارد، کدام جواب را برمی‌داریم، و @eq-ch17-gpt-sens چگونه از آن می‌آید؟
+
+بنویسید $\mathbf M=\mathbf A-\lambda\mathbf F$. سه چیز درباره آن می‌دانیم: $\mathbf M\boldsymbol\phi=0$، $\boldsymbol\phi^{\dagger T}\mathbf M=0$، و جز این دو بردار (و مضرب‌هایشان)، هیچ بردار ناصفر دیگری در ضرب از راست یا از چپ جواب صفر نمی‌دهد.
+
+**حل‌پذیری.** اگر $\mathbf M^T\boldsymbol\Gamma=\mathbf s$ جواب داشته باشد، از چپ در $\boldsymbol\phi^T$ ضرب کنید: سمت چپ $(\mathbf M\boldsymbol\phi)^T\boldsymbol\Gamma=0$ است. پس $\boldsymbol\phi^T\mathbf s=0$ لازم است. برای پاسخ نسبتی این همیشه برقرار است، چون $\mathbf s^T\boldsymbol\phi=1-1$. چون ماتریس فقط یک جهت صفر دارد، همین شرط کافی هم هست.
+
+**یکتایی.** اگر $\boldsymbol\Gamma$ جواب باشد، $\boldsymbol\Gamma+c\,\boldsymbol\phi^\dagger$ هم هست، چون $\mathbf M^T\boldsymbol\phi^\dagger=0$. عدد $c$ را با شرط $\boldsymbol\Gamma^T\mathbf F\boldsymbol\phi=0$ تعیین می‌کنیم. این ممکن است، چون $\boldsymbol\phi^{\dagger T}\mathbf F\boldsymbol\phi$ صفر نیست.
+
+**حذف تغییر شار.** از بند قبل می‌دانیم $\mathbf M\,\delta\boldsymbol\phi=-(\delta\mathbf A-\lambda\delta\mathbf F)\boldsymbol\phi+\delta\lambda\,\mathbf F\boldsymbol\phi$. پس:
+
+$$
+\begin{aligned}
+\mathbf s^T\delta\boldsymbol\phi&=\boldsymbol\Gamma^T\mathbf M\,\delta\boldsymbol\phi\\
+&=-\boldsymbol\Gamma^T(\delta\mathbf A-\lambda\,\delta\mathbf F)\boldsymbol\phi+\delta\lambda\,\boldsymbol\Gamma^T\mathbf F\boldsymbol\phi
+\end{aligned}
+$$
+
+جمله آخر به خاطر شرط دوم صفر است. آن‌چه می‌ماند به‌اضافه بخش مستقیم @eq-ch17-gpt-source همان @eq-ch17-gpt-sens است.
+
+**نکته.** مقدار $\delta\boldsymbol\phi$ خودش یکتا نیست (هر مضربی از $\boldsymbol\phi$ را می‌شود به آن اضافه کرد). ولی $\mathbf s^T\delta\boldsymbol\phi$ یکتاست، چون $\mathbf s^T\boldsymbol\phi=0$ است. پاسخ نسبتی از اول طوری ساخته شده که اندازه شار در آن اثری ندارد.
+
+**وارسی.** همه $\nu\Sigma_f$ را با هم زیاد کنید: $\delta\mathbf A=0$ و $\delta\mathbf F=\varepsilon\mathbf F$، پس بخش غیرمستقیم $\lambda\boldsymbol\Gamma^T\mathbf F\boldsymbol\phi=0$ است و فقط بخش مستقیم، $-1$، می‌ماند.
+
+### حساسیت ارزش یک هدف {#sec-ch17-k-worth}
+
+**پرسش.** @eq-ch17-worth-sens و رابطه عدم قطعیت تفاوت با همبستگی از کجا می‌آیند؟
+
+ورودی $p$ به اندازه نسبی $\varepsilon$ زیاد شود. $k_0\to k_0(1+S_0\varepsilon)$ و $k_1\to k_1(1+S_1\varepsilon)$. با تقریب $1/(1+a)\approx1-a$:
+
+$$
+\delta(\Delta\rho)=\delta\Bigl(\frac1{k_0}-\frac1{k_1}\Bigr)=\varepsilon\Bigl(\frac{S_1}{k_1}-\frac{S_0}{k_0}\Bigr)
+$$
+
+بر $\varepsilon\,\Delta\rho$ تقسیم کنید.
+
+**همبستگی لازم.** اگر دو واکنش‌پذیری عدم قطعیت تقریباً برابر $\sigma_\rho$ و همبستگی $r$ داشته باشند، $\sigma_{\Delta\rho}^2=2\sigma_\rho^2(1-r)$ است. پس:
+
+$$
+1-r=\frac{\sigma_{\Delta\rho}^2}{2\sigma_\rho^2}=\frac{1.13^2}{2\times846^2}=9\times10^{-7}
+$$
+
+همبستگی خطای دو $k$ در مدل ما برابر $0.9999991$ است: شش رقم اول اعشار آن ۹ است.
+
+### آماره‌های نمونه و توزیع لگ‌نرمال {#sec-ch17-k-sampling}
+
+**پرسش.** چرا خطای نسبی انحراف معیار نمونه $1/\sqrt{2(N-1)}$ است؟
+
+برای $z$ گاوسی استاندارد، $E[z^2]=1$ و $E[z^4]=3$ است، پس واریانس $z^2$ برابر $3-1=2$ می‌شود. توزیع کای‌دو با $\nu$ درجه آزادی جمع $\nu$ چنین مربعی است: میانگین $\nu$ و واریانس $2\nu$. چون $(N-1)s^2/\sigma^2$ این توزیع را با $\nu=N-1$ دارد:
+
+$$
+\mathrm{Var}(s^2)=\frac{\sigma^4}{(N-1)^2}\times2(N-1)=\frac{2\sigma^4}{N-1}
+$$
+
+$s$ ریشه $s^2$ است و برای تغییر کوچک $\delta s=\delta(s^2)/(2\sigma)$. پس $\sigma_s=\sigma/\sqrt{2(N-1)}$.
+
+**لگ‌نرمال.** برای $Y$ گاوسی با میانگین $\mu$ و انحراف معیار $s$، میانگین $e^{aY}$ را با کامل کردن مربع در نما حساب کنید:
+
+$$
+E[e^{aY}]=\int\frac{1}{s\sqrt{2\pi}}\,e^{ay-(y-\mu)^2/(2s^2)}\,dy=e^{a\mu+a^2s^2/2}
+$$
+
+شرط میانگین یک ($a=1$) می‌دهد $\mu=-s^2/2$. با این انتخاب، میانگین مربع ($a=2$) برابر $e^{2\mu+2s^2}=e^{s^2}$ است. واریانس نسبی باید $u^2$ باشد، یعنی $e^{s^2}-1=u^2$. این @eq-ch17-lognormal است.
+
+### واریانس کاربرد پس از یک آزمایش {#sec-ch17-k-post}
+
+**پرسش.** @eq-ch17-post-one را با اندازه‌گیری ناکامل بسازید.
+
+آن‌چه می‌بینیم جمع خطای داده‌های هسته‌ای در محاسبه آزمایش و خطای اندازه‌گیری است: $m=x_E+\varepsilon$ با واریانس $u_E^2+v$. کوواریانس آن با $x_A$ همان $\mathrm{cov}_{AE}$ است، چون $\varepsilon$ از داده‌ها مستقل است. پیش‌بینی $bm$ را می‌آزماییم:
+
+$$
+E[(x_A-bm)^2]=u_A^2-2b\,\mathrm{cov}_{AE}+b^2(u_E^2+v)
+$$
+
+مشتق نسبت به $b$ را برابر صفر بگذارید: $b=\mathrm{cov}_{AE}/(u_E^2+v)$. جای‌گذاری کنید و $\mathrm{cov}_{AE}=r_{AE}u_Au_E$ بنویسید؛ @eq-ch17-post-one به دست می‌آید.
+
+**حدها.** اگر $r=0$ یا $v\to\infty$ باشد، هیچ بهبودی به دست نمی‌آید. اگر $v=0$ باشد، در بهترین حالت به $u_A\sqrt{1-r^2}$ می‌رسیم، نه به صفر. آزمایشی که معرف کامل کاربرد نیست، حتی با اندازه‌گیری بی‌خطا بخشی از عدم قطعیت را باقی می‌گذارد.
+
+### کمترین مربعات تعمیم‌یافته {#sec-ch17-k-gls}
+
+**پرسش.** جواب @eq-ch17-gls، کوواریانس @eq-ch17-gls-cov و میانگین $\chi^2$ را اثبات کنید.
+
+**کمینه.** گرادیان $\chi^2(\mathbf x)$ را صفر بگذارید:
+
+$$
+\bigl(\mathbf C^{-1}+\mathbf S^T\mathbf V^{-1}\mathbf S\bigr)\hat{\mathbf x}=\mathbf S^T\mathbf V^{-1}\mathbf d
+$$
+
+نشان می‌دهیم $\hat{\mathbf x}=\mathbf C\mathbf S^T\mathbf W^{-1}\mathbf d$ در این معادله صدق می‌کند. پرانتز را در $\mathbf C\mathbf S^T$ ضرب کنید:
+
+$$
+\mathbf S^T+\mathbf S^T\mathbf V^{-1}\mathbf S\mathbf C\mathbf S^T=\mathbf S^T\mathbf V^{-1}\bigl(\mathbf V+\mathbf S\mathbf C\mathbf S^T\bigr)=\mathbf S^T\mathbf V^{-1}\mathbf W
+$$
+
+ضرب در $\mathbf W^{-1}\mathbf d$ سمت راست معادله را می‌دهد. فایده این شکل در اندازه ماتریس است: معادله اول یک ماتریس به اندازه تعداد ورودی‌ها را وارون می‌کند و شکل نهایی یک ماتریس به اندازه تعداد آزمایش‌ها.
+
+**کوواریانس تازه.** مقدار واقعی ورودی‌ها $\mathbf x$ و خطای اندازه‌گیری $\boldsymbol\varepsilon$ باشد: $\mathbf d=\mathbf S\mathbf x+\boldsymbol\varepsilon$. خطای جواب $\hat{\mathbf x}-\mathbf x=-(\mathbf I-\mathbf G\mathbf S)\mathbf x+\mathbf G\boldsymbol\varepsilon$ است. کوواریانس آن:
+
+$$
+\begin{aligned}
+\mathbf C'&=(\mathbf I-\mathbf G\mathbf S)\mathbf C(\mathbf I-\mathbf G\mathbf S)^T+\mathbf G\mathbf V\mathbf G^T\\
+&=\mathbf C-\mathbf G\mathbf S\mathbf C-\mathbf C\mathbf S^T\mathbf G^T+\mathbf G\mathbf W\mathbf G^T
+\end{aligned}
+$$
+
+چون $\mathbf G\mathbf W=\mathbf C\mathbf S^T$ است، جمله آخر جمله سوم را حذف می‌کند. $\mathbf C'=\mathbf C-\mathbf G\mathbf S\mathbf C$ می‌ماند. $\mathbf d$ در آن نیست.
+
+**آزمون سازگاری.** اگر کوواریانس‌ها درست باشند، $E[\mathbf d\mathbf d^T]=\mathbf W$ است. عدد $\mathbf d^T\mathbf W^{-1}\mathbf d$ با جمع درایه‌های قطر ماتریس $\mathbf W^{-1}\mathbf d\mathbf d^T$ برابر است. میانگین بگیرید: جمع درایه‌های قطر $\mathbf W^{-1}\mathbf W=\mathbf I$، یعنی $n_E$.
+
+### ضریب تحمل و پوشش بزرگ‌ترین نمونه {#sec-ch17-k-order}
+
+**پرسش.** چرا توزیع $t$ غیرمرکزی در @eq-ch17-tol-normal ظاهر می‌شود؟
+
+اول دو توزیع را تعریف می‌کنیم. $z$ یک عدد گاوسی استاندارد است و $\chi^2$ عددی مستقل از آن، با توزیع کای‌دو و $\nu$ درجه آزادی (@sec-ch17-f-sampling).
+
+- **توزیع $t$ استیودنت** ([Student t distribution]{.ltr}) توزیع کسر $z/\sqrt{\chi^2/\nu}$ است. دنباله‌های آن از دنباله‌های توزیع گاوسی بلندترند، چون مخرج هم از نمونه به دست می‌آید و خودش خطا دارد. وقتی $\sigma$ معلوم نیست، بازه اطمینان میانگین از همین توزیع به دست می‌آید.
+- **توزیع $t$ غیرمرکزی** توزیع کسر $(z+\delta)/\sqrt{\chi^2/\nu}$ است. عدد ثابت $\delta$ **پارامتر غیرمرکزی** ([noncentrality parameter]{.ltr}) نام دارد.
+
+حالا رابطه را بسازیم. می‌خواهیم حد بالا، $\bar y+k_\mathrm{tol}s$، با احتمال $\beta$ بیشتر از چندک واقعی $\mu+z_\gamma\sigma$ باشد. از دو طرف $\mu$ کم کنید و بر $\sigma/\sqrt N$ تقسیم کنید. $(\bar y-\mu)\sqrt N/\sigma$ یک عدد گاوسی استاندارد است؛ آن را $-z$ بنامید. توزیع گاوسی متقارن است، پس $z$ و $-z$ یک توزیع دارند:
+
+$$
+P\Bigl(z+z_\gamma\sqrt N\le k_\mathrm{tol}\sqrt N\,\frac{s}{\sigma}\Bigr)=\beta
+\quad\Leftrightarrow\quad
+P\Bigl(\frac{z+\delta}{s/\sigma}\le k_\mathrm{tol}\sqrt N\Bigr)=\beta
+$$
+
+در این رابطه $\delta=z_\gamma\sqrt N$ است. مخرج، $s/\sigma$، برابر $\sqrt{\chi^2/(N-1)}$ است و از صورت مستقل است. این همان تعریف توزیع $t$ غیرمرکزی با $\nu=N-1$ است. پس $k_\mathrm{tol}\sqrt N$ چندک $\beta$ آن است.
+
+**پوشش.** پوشش $c$ بزرگ‌ترین نمونه تابع توزیع تجمعی $c^N$ دارد. چندک پنج درصد آن $0.05^{1/N}$ است. برای $N=59$ این چندک $0.9505$ است: در ۹۵ درصد مطالعه‌ها پوشش از $95.05$ درصد بیشتر است.
+
+### فرمول ویلکس، دو راه {#sec-ch17-k-wilks}
+
+**پرسش.** فرمول‌های ویلکس را یک بار با شمردن حالت‌ها و یک بار با انتگرال بسازید.
+
+**با شمردن.** حد مرتبه $m$ شکست می‌خورد اگر کمتر از $m$ نمونه بالای $y_\gamma$ باشد. هر نمونه مستقل از بقیه با احتمال $1-\gamma$ بالای آن است. احتمال دقیقاً $j$ نمونه توزیع دوجمله‌ای $\binom Nj(1-\gamma)^j\gamma^{N-j}$ است. جمع از $j=0$ تا $m-1$ احتمال شکست است و اگر آن را از یک کم کنیم، @eq-ch17-wilks-m به دست می‌آید.
+
+**با انتگرال، برای حد دوطرفه.** نمونه‌ها را با تبدیل انتگرال احتمال یکنواخت کنید. بازه میان کوچک‌ترین و بزرگ‌ترین نمونه کسر $w$ از جامعه را می‌پوشاند. کوچک‌ترین نمونه را در $a$ و بزرگ‌ترین را در $a+w$ بگذارید. $N(N-1)$ راه برای انتخاب این دو نمونه هست و $N-2$ نمونه دیگر باید میان آن‌ها باشند، هر کدام با احتمال $w$. برای همه مقدارهای ممکن $a$، از صفر تا $1-w$، انتگرال بگیرید:
+
+$$
+f(w)=N(N-1)\,w^{N-2}\,(1-w)
+$$
+
+احتمال پوشش کمتر از $\gamma$:
+
+$$
+\int_0^\gamma f(w)\,dw=N\gamma^{N-1}-(N-1)\gamma^N
+$$
+
+آن را از یک کم کنید؛ @eq-ch17-wilks-two به دست می‌آید. در درس، با تقسیم پاره‌خط به تکه‌ها به همین نتیجه رسیدیم.
+
+**وارسی با شبیه‌سازی.** مطالعه ۵۹ نمونه‌ای را ۲۰ هزار بار شبیه‌سازی کردیم (@sec-ch17-h-bepu). در $95.02$ درصد آن‌ها حد در طرف درست چندک بود. فرمول $95.15$ درصد می‌دهد و خطای آماری شبیه‌سازی $0.15$ درصد است.
+
+### بودجه با منبع‌های مشترک و مستقل {#sec-ch17-k-budget}
+
+**پرسش.** اگر رواداری هم بخش مشترک داشته باشد و هم بخش مستقل، سهم آن در $k$ چقدر است؟
+
+خطای نسبی جرم مجموعه $i$ را $e_c+e_i$ بنویسید: $e_c$ برای همه یکی و $e_i$ مستقل. اگر همه $n$ مجموعه اهمیت برابر داشته باشند، $k$ به میانگین جرم‌ها حساس است: $e_c+\frac1n\sum e_i$. واریانس میانگین:
+
+$$
+u_{\bar m}^2=u_c^2+\frac{u_o^2}{n}
+$$
+
+واریانس بخش مشترک همان می‌ماند و واریانس بخش مستقل بر $n$ تقسیم می‌شود. برای $n=21$ و خطای نیم‌درصدی: اگر خطا کاملاً مشترک باشد، $u_{\bar m}=0.5$ درصد است و اگر کاملاً مستقل باشد، $0.11$ درصد.
+
+اگر اهمیت‌ها برابر نباشند و $w_i$ وزن هر مجموعه با جمع یک باشد، به جای $1/n$ عدد $\sum w_i^2$ می‌نشیند. این عدد همیشه از $1/n$ بزرگ‌تر یا با آن برابر است. پس با وزن نابرابر، میانگین‌گیری کمتر کمک می‌کند.
+
+جمع مربعی دسته‌های @eq-ch17-budget-cat حالتی از قاعده ساندویچ با ماتریس قطری است. اگر دو دسته همبسته باشند، مثلاً دمای آب و فاصله دو صفحه، جمله متقاطع $2rS_1u_1S_2u_2$ را باید اضافه کرد.
+
+### سه اثبات که در خود درس آمده‌اند {.unnumbered}
+
+انحراف معیار توزیع یکنواخت، $a/\sqrt3$، در @sec-ch17-i-flux حساب شده است، اثبات $N-1$ در @sec-ch17-f-sampling و اثر خمیدگی پاسخ در @sec-ch17-f-compare آمده است.

@@ -1,0 +1,21 @@
+% Chapter 10, lesson c-numeric: error of k in the source iteration against
+% the iteration number for three cores; the slope is the dominance ratio.
+% Data: diagrams/data/ch10-iteration.csv (companion/ch10/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=30, ymin=1e-10, ymax=1,
+      unbounded coords=jump, xtick={0,5,...,30},
+      ytick={1e-10,1e-8,1e-6,1e-4,1e-2,1},
+      xlabel={شماره تکرار $n$}, ylabel={$\lvert k_n-k\rvert$}]
+    \addplot[s4, restrict x to domain=0:29] table[x=n, y=large, col sep=comma] {data/ch10-iteration.csv};
+    \addplot[s3] table[x=n, y=trap, col sep=comma] {data/ch10-iteration.csv};
+    \addplot[sInk] table[x=n, y=bare, col sep=comma] {data/ch10-iteration.csv};
+    \node[note, anchor=south west] at (axis cs:15.5,5e-4) {قلب بزرگ‌تر، $R=45\ \mathrm{cm}$؛ نسبت غلبه $0.66$};
+    \node[note, anchor=west] at (axis cs:20.6,3.5e-7) {با بازتابنده و تله شار؛ $0.47$};
+    \draw[cInkB, line width=0.4pt] (axis cs:20.5,2.2e-7) -- (axis cs:18.0,9e-8);
+    \node[note, anchor=east] at (axis cs:10.4,3e-8) {قلب برهنه؛ $0.38$};
+    \draw[cInkB, line width=0.4pt] (axis cs:10.5,3e-8) -- (axis cs:16.0,5e-8);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

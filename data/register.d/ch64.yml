@@ -1,0 +1,77 @@
+# Chapter 64 overlay of the Homayoun register (adds keys only). Group build64 (tag c throughout):
+# TEACHING values of Chapter 64 (construction management and quality records, taught as the statistics of
+# BUILT WORK: welds, concrete, installed dimensions, and of the records that prove what was built).
+# Ledger ids A-1260 ... A-1279 (primary block, all used since 2026-12-24).
+#
+# PROVENANCE, stated once and plainly: NO code, standard, guide or regulation was read while this chapter
+# was written. Every statement about what a code asks for is RECALLED, so it is (c) (D-937), and it is
+# worded as the shape of a method, never as a number. NO acceptance criterion, NO strength limit, NO flaw
+# size limit, NO sampling plan of any code is stored here or anywhere in the chapter. Defect rates, flaw
+# sizes, probability-of-detection parameters, strength scatter and record-completeness probabilities below
+# are INVENTED round numbers; they are not measurements and not taken from any project, study or table.
+# Nothing below is a design value, an operating limit, a setpoint or an adequacy claim.
+#
+# Open items of this chapter (U-630 ... U-639, whole block):
+#   U-630  no code or standard was opened (ACI CODE-349-23, ASME BPVC Section III, IAEA GSR Part 2, ISO 9001
+#          and the inspection codes are NAMED from research/source-register.md only); no acceptance
+#          criterion is printed
+#   U-631  probability-of-detection parameters (median size, spread) are invented; no POD study or handbook
+#          (MIL-HDBK-1823A or an equivalent) was opened
+#   U-632  concrete strength scatter, the characteristic-strength figure and the sample sizes are invented;
+#          no production-data study and no tolerance-factor table was opened (k is computed by this book)
+#   U-633  weld, record and nonconformance rates are invented; no project statistics were read
+#   U-634  weld repair parameters (re-defect probability, metal per repair, neighbours disturbed) are invented
+#   U-635  record-completeness probabilities and their correlation are invented; no audit result was read
+#   U-636  the practice of the national regulator (inspection regime, witness and hold points imposed) was
+#          not opened; oversight is taught as a sampling problem only
+#   U-637  money consequences are NOT computed here: rework is stated in quantities (units, re-tests,
+#          kilograms of weld metal) and labour-hours (earned value, WE 64-1); cost estimate classes and
+#          schedule risk (the distribution of the finish date) belong to Chapter 69
+#   U-638  qualification of construction contractors, as distinct from the procurement of items, was taught
+#          from a test model only; Chapter 62 (written in parallel, text not read) owns procurement
+#   U-639  the flaw-size family (lognormal), the log-linear signal model and the shared detectability factor
+#          are modelling choices, not tested against any flaw data
+
+build64:
+  title_fa:
+    "مقدارهای آموزشی فصل ۶۴ (مدیریت ساخت و سوابق کیفیت)"
+  qual:
+    {value: {p_fail_competent: 0.02, p_fail_poor: 0.12, prior_competent: 0.60, n_coupons: [3, 6, 10]}, unit: "-, -, -, count", tag: c, name_fa: "آزمون صلاحیت جوشکار یا گروه: احتمال ردشدن هر نمونه آزمون برای ماهر و ناماهر، سهم ماهرها در جمعیت داوطلب و شمار نمونه‌های آزمون", ledger: A-1260, note: "invented; the test passes a candidate only when every coupon passes; no real welder statistics (U-633, U-638)"}
+  workpackage:
+    {value: {package_units: 120, hold_interval: [120, 60, 30, 15], p_catch_at_hold: 0.70}, unit: "units, units, -", tag: c, name_fa: "بسته کار با ۱۲۰ واحد (جوش یا متر مکعب یا نقطه)، فاصله نقطه‌های توقف و احتمال گرفتن خطای سیستماتیک در هر نقطه توقف", ledger: A-1261, note: "invented; a systematic error starts at a uniformly random unit of an interval and each hold point catches it independently with the stated probability"}
+  holds:
+    {value: {p_stage: [0.60, 0.50, 0.70], q_common: 0.10, factor_common: 0.25, p_before_cover: 0.60, p_after_cover: 0.05}, unit: "-", tag: c, name_fa: "نقطه‌های توقف پشت‌سرهم: احتمال گرفتن خطا در هر مرحله، احتمال شرط مشترک، ضریبی که شرط مشترک بر احتمال هر مرحله می‌زند، و احتمال گرفتن پیش از پوشاندن و پس از آن", ledger: A-1262, note: "invented; the common condition (same drawing, same inspector fatigue, same instrument) cuts every stage's catch probability to the stated fraction (U-633)"}
+  pod:
+    {value: {a50_mm: 2.0, s_ln: 0.35, size_median_mm: 1.0, size_s_ln: 0.60, a_crit_mm: 4.0}, unit: "mm, -, mm, -, mm", tag: c, name_fa: "منحنی احتمال آشکارسازی لگ‌نرمال: اندازه ۵۰ درصد و گستره لگاریتمی، و توزیع اندازه عیب لگ‌نرمال با میانه و گستره لگاریتمی، و اندازه بحرانی آموزشی", ledger: A-1263, note: "invented; flaw size lognormal, POD lognormal in size; the critical size is a classroom value, not a flaw acceptance limit (U-631, U-639)"}
+  pod2:
+    {value: {a50_2_mm: 2.5, s_ln_2: 0.40, s_hidden: 0.25, s_hidden_2: 0.25}, unit: "mm, -, -, -", tag: c, name_fa: "روش دوم با فیزیک دیگر: اندازه ۵۰ درصد و گستره لگاریتمی کل، و سهم عامل نهان هر عیب (جهت‌گیری، تنگی) در هر روش", ledger: A-1264, note: "invented; the hidden factor is shared by two looks of one method and independent between two methods (U-639)"}
+  sampling:
+    {value: {N_installed: 120, n_measured: [20], conf: 0.95, bounds: [0.05, 0.10, 0.15]}, unit: "count, count, -, -", tag: c, name_fa: "جمعیت ساخته‌شده: ۱۲۰ مورد نصب‌شده، شمار اندازه‌گیری‌ها، اطمینان و کران‌های کسر خارج از رواداری که می‌خواهیم نشان دهیم", ledger: A-1265, note: "invented; independent items, every measured item either in or out of tolerance"}
+  measurement:
+    {value: {T_mm: 3.0, sigma_process_mm: 1.5, sigma_meas_mm: [0.1, 0.3, 0.6, 1.0]}, unit: "mm", tag: c, name_fa: "بعد نصب‌شده: نیم‌پهنای رواداری، پراکندگی فرایند نصب و پراکندگی اندازه‌گیری", ledger: A-1266, note: "invented; the process is centred on nominal, the measurement error is unbiased normal (U-633)"}
+  concrete:
+    {value: {f_ck_MPa: 30.0, sigma_MPa: [3.0, 4.0, 5.0, 6.0, 8.0], n_results: [3, 6, 15, 30], p_frac: 0.05, conf: 0.95, power: 0.90, sigma_assumed_MPa: 4.0, sigma_true_MPa: 6.0}, unit: "MPa, MPa, count, -, -, -, MPa, MPa", tag: c, name_fa: "بتن: مقاومت مشخصه آموزشی، پراکندگی‌ها، شمار نتیجه‌های هر نمونه‌گیری، کسر چندک، اطمینان و توان، و دو پراکندگی (فرضی و واقعی) برای نشان دادن خطای کم‌برآوردی", ledger: A-1267, note: "invented; 30 MPa is a classroom number, not a grade of any code; normal strength, independent results (U-632)"}
+  traceability:
+    {value: {L_links: 8, e_link: 0.004, n_lots: 250, e_cert: 0.01, e_mark: 0.02, q_common: 0.20, p_miss_common: 0.50}, unit: "count, -, count, -, -, -, -", tag: c, name_fa: "زنجیره ردیابی ماده: شمار حلقه‌های انتقال، احتمال اشتباه هر حلقه، شمار دسته‌ها، و احتمال خطا در گواهی و در نشانه‌گذاری، و احتمال شرط مشترک و احتمال خطای هر دو سازوکار در حضور آن", ledger: A-1268, note: "invented; link errors independent"}
+  records:
+    {value: {N_components: 400, m_types: 6, q_record: 0.985, rho: [0.0, 0.05, 0.20, 0.50], audit_n: [10, 20, 40]}, unit: "count, count, -, -, count", tag: c, name_fa: "سوابق: شمار اجزا، شمار نوع سابقه لازم برای هر جزء، احتمال حضور هر سابقه، همبستگی درون‌دسته‌ای و شمار پرونده‌های ممیزی", ledger: A-1269, note: "invented; a record is present with the same probability whatever the type (U-635)"}
+  ncr:
+    {value: {p0: 0.04, n_sub: 100, k_periods: 24, shift_at: 15, p1: 0.09, seed: 64, rho_over: 0.02}, unit: "-, count, count, period, -, -, -", tag: c, name_fa: "روند عدم‌انطباق: نرخ پایه، شمار اقلام بازرسی‌شده در هر دوره، شمار دوره‌ها، دوره جهش، نرخ پس از جهش، دانه تصادفی و همبستگی درون‌دوره‌ای", ledger: A-1270, note: "invented; the series printed in the chapter is generated with the stated seed, not observed (U-633)"}
+  rework:
+    {value: {N_lot: 200, p_def: 0.06, s_redefect: 0.15, adj_per_repair: 2, w_removed_kg: 0.35, POD_screen: 0.85, sample_n: 32}, unit: "count, -, -, count, kg, -, count", tag: c, name_fa: "بازکاری: اندازه دسته، کسر معیوب، احتمال رد شدن دوباره تعمیر، شمار همسایه‌هایی که هر تعمیر به هم می‌زند، فلز جوش بریده‌شده در هر تعمیر، احتمال آشکارسازی غربالگری و شمار نمونه", ledger: A-1271, note: "invented; quantities only, never money or days (U-634, U-637)"}
+  turnover:
+    {value: {systems: [cooling water, ventilation, electrical, shielding concrete, hot cell, waste], components: [60, 45, 120, 30, 25, 18], q_types: [0.99, 0.97, 0.95, 0.98, 0.90, 0.96]}, unit: "count, -", tag: c, name_fa: "بسته تحویل: شش سامانه با شمار اجزا و احتمال حضور هر یک از شش نوع سابقه", ledger: A-1272, note: "invented; the six record types are the same for every system"}
+  oversight:
+    {value: {N_records: 800, bad_fraction: [0.01, 0.02, 0.05, 0.10], n_review: [20, 40, 80], p_record_false: 0.03, f_witness: 0.05, pod_remeasure: 0.90}, unit: "count, -, count, -, -, -", tag: c, name_fa: "نظارت: شمار سوابق، کسر ناسالم، شمار سوابق بازبینی‌شده، احتمال اینکه سابقه یک عیب خودش نادرست باشد، کسر اندازه‌گیری دوباره در حضور ناظر و احتمال آشکارسازی آن", ledger: A-1273, note: "invented; a paper review finds only recorded or missing items, a re-measurement finds a flawed item whatever its record says (U-636)"}
+  mc:
+    {value: {seed: 64, n_mc: 200000, n_mc_small: 20000}, unit: "-, count, count", tag: c, name_fa: "دانه و شمار نمونه‌های مونت‌کارلوی بررسی‌های فصل", ledger: A-1274, note: "teaching setting; every Monte Carlo row prints its n and the standard error of the estimator it compares (D-938)"}
+  we_inputs:
+    {value: {weld_progress: [[40, 36, 0], [60, 52, 4], [80, 70, 9]], hours_per_weld_planned: 6.0, hours_per_repair_attempt: 5.0, hours_per_retest: 0.5, hours_booked_cumulative: [230.0, 345.0, 470.0], strength_results_MPa: [38.2, 41.0, 36.5, 43.1, 39.8, 40.4]}, unit: "count, h, MPa", tag: c, name_fa: "ورودی‌های مثال‌های حل‌شده: سه دوره پیشرفت فیزیکی (برنامه، ساخته‌شده، ردشده) و شش نتیجه آزمون مقاومت یک نمونه‌گیری", ledger: A-1275, note: "invented"}
+  opening:
+    {value: {N: 120, n_east: 20, k_east: 0, n_west: 60, k_west: 2, extra: 20, conf: 0.95, vary: [0.10, 0.25, 0.50], vary_n: 20000, vary_seed: 6401, see: [1.0, 0.9, 0.8, 0.7], prior_mean: [0.01, 0.02, 0.05, 0.10], prior_rho: [0.001, 0.02, 0.05, 0.20]}, unit: "count, -", tag: c, name_fa: "معمای فصل: دو دیوار با ۱۲۰ قطعه، قطعه‌های اندازه‌گیری‌شده و معیوب‌های یافته در هر دیوار، بیست اندازه‌گیری دیگر، و دامنه تغییر ورودی‌ها", ledger: A-1276, note: "invented; the pieces measured are chosen at random; the shares of cases are shares of cases the program made, not chances"}
+  mixes:
+    {value: {strong: [40.0, 8.0], weak: [37.0, 3.0], limit_MPa: 30.0, vary_seed: 6402}, unit: "MPa", tag: c, name_fa: "دو بتن آموزشی: میانگین و انحراف معیار مقاومت هر کدام، و مقاومت مقایسه", ledger: A-1277, note: "invented; 30 MPa is a classroom number, not a grade of any code; normal strengths"}
+  panels:
+    {value: {panels: 12, per_panel: 10, bad_panels: 1, sample: 20, day_bad: 0.10, bad_in_bad_day: 0.50}, unit: "count, -", tag: c, name_fa: "معیوب‌های گروهی: ۱۲ شبکه ده‌تایی که همه قطعه‌های یکی معیوب است؛ و دیوارهایی که با شابلون نادرست ساخته شده‌اند", ledger: A-1278, note: "invented; one jig per panel"}
+  direction:
+    {value: {share_bad: 0.10, see_good: 0.95, see_bad: 0.10, rho_scan: [0.0, 0.10, 0.25, 0.51, 0.75, 0.90, 1.0], vary_seed: 6403, vary_n: 400, common_scan: [0.0, 0.10, 0.25, 0.50, 1.0], sound_mm: 0.5, a50_low_mm: 1.0}, unit: "-", tag: c, name_fa: "جهت عیب جوش: سهم عیب‌های بدجهت و احتمال دیدن هر نوع؛ و دامنه سهم ویژگی خود عیب از واریانس لگاریتم سیگنال؛ بخش مشترک دو روش؛ و سیگنال جوش سالم", ledger: A-1279, note: "invented; the share of the hidden factor sets how much a repeat of the same method adds; common_scan: share of the first method's badly directed flaws that is badly directed for the second as well; sound_mm: a sound weld gives the signal of a flaw of this size"}

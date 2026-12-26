@@ -1,0 +1,50 @@
+(a) Water beside the core, trap row (middle of the graphite = 1)
+cm from fuel   flux  importance  product
+------------  -----  ----------  -------
+0.50          1.428       0.901    1.287
+1.00          1.640       0.760    1.246
+1.50          1.752       0.646    1.132
+2.50          1.839       0.462    0.850
+4.05          1.709       0.276    0.471
+5.00          1.557       0.199    0.311
+7.00          1.191       0.102    0.121
+12.15         0.477       0.018    0.009
+flux maximum, cm from the fuel ... 2.4 cm
+fall by the factor e between P4 and P5:
+thermal flux ..................... 6.3 cm
+thermal importance ............... 3.0 cm
+product .......................... 2.0 cm
+
+(b) Across the graphite block (P1 = 1)
+cm from fuel   flux  importance
+------------  -----  ----------
+0.50          0.179       1.024
+2.00          0.192       0.931
+3.85          0.206       0.827
+6.00          0.221       0.721
+7.20          0.228       0.669
+
+(c) Fate of 100 thermal neutrons that start at a site
+site  fuel  water  graphite  ends
+----  ----  -----  --------  ----
+P1      54     45         0     1
+P2      28     71         0     1
+P3      60     33         1     7
+P4      18     81         0     1
+P5       1     95         0     2
+
+(d) Thermal importance: where it is largest, and over the fast one
+largest phi2+ / phi2+(P1) ........ 1.80
+at x, y from the trap centre ..... 7.8, 2.9 cm
+largest product: distance from P1 .. 1.7 cm
+largest product / product at P1 .. 1.01
+smallest phi2+/phi1+ in fuel ..... 1.28
+phi2+/phi1+, trap mean, flux-weighted .... 1.04
+phi2+/phi1+ in the water beside the core:
+cm from fuel  ratio
+------------  -----
+0.50           1.23
+1.00           1.11
+1.50           1.01
+2.00           0.93
+4.05           0.65

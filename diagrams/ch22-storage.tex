@@ -1,0 +1,17 @@
+% Chapter 22: decay heat of one mean standard element after discharge:
+% ten cycles in the core and the last cycle alone. Data:
+% diagrams/data/ch22-storage.csv (figdata_v5.py, same sum as l_storage_a).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=0.04, xmax=3650, ymin=0.3, ymax=2e4,
+      xlabel={زمان پس از بیرون آمدن ($\mathrm{d}$)},
+      ylabel={گرمای یک مجموعه ($\mathrm{W}$)}]
+    \addplot[s1] table[x=t_d, y=full, col sep=comma] {data/ch22-storage.csv};
+    \addplot[s2] table[x=t_d, y=last, col sep=comma] {data/ch22-storage.csv};
+    \legend{{ده چرخه حضور}, {فقط چرخه آخر}}
+    \addplot[only marks, mark=*, mark size=1.5pt, color=c1, forget plot] coordinates {(30,475.2)};
+    \node[note, anchor=south west] at (axis cs:33,480) {یک ماه: $475$ وات};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

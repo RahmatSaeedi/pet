@@ -1,0 +1,24 @@
+Single-failure analysis of a generic two-train function
+(success: at least one train works; every component may fail)
+configuration                          components  order 1  order 2  order 3
+-------------------------------------  ----------  -------  -------  -------
+shared bus and signal                           8        2        9        0
+separated supports                             10        0       25        0
+separated, train A in maintenance               5        5        0        0
+separated + common cause of the pumps          11        1       25        0
+
+Single failures that defeat the function
+  shared supports: bus, signal
+  separated: none
+  train A in maintenance: pumpB, valveB, hxB, busB, sigB
+  separated + CCF: ccf_pumps
+
+Order-2 cut sets, separated configuration (first 6 of 25)
+  pumpA + pumpB
+  pumpA + valveB
+  pumpA + hxB
+  pumpA + busB
+  pumpA + sigB
+  valveA + pumpB
+(minimal cut sets up to order 3; the sets of one train alone are
+ never cuts because the other train carries the function)

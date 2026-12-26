@@ -1,0 +1,450 @@
+{
+ "beam.energy_extracted": {
+  "value": 18.0,
+  "unit": "MeV",
+  "note": "illustrative: generic negative-ion medical cyclotron, brief range about 16 to 18 MeV (A-001); a teaching choice, not a machine specification",
+  "tag": "c",
+  "source": "Homayoun register, cyclotron.energy (ledger A-001), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "beam.simultaneous_beams": {
+  "value": 2.0,
+  "unit": "",
+  "note": "illustrative: two simultaneous extracted beams (A-001)",
+  "tag": "c",
+  "source": "Homayoun register, cyclotron.beams (ledger A-001), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "beam.central_field": {
+  "value": 1.2,
+  "unit": "T",
+  "note": "illustrative: generic teaching field (A-540), not a machine parameter",
+  "tag": "c",
+  "source": "Homayoun register, cyclotron28.b0_centre_T (ledger A-540), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "beam.rf_frequency_h4": {
+  "value": 73.09727501780299,
+  "unit": "MHz",
+  "note": "computed (tag m): H-minus, harmonic 4, f = 4 q B0 / (2 pi m); rests on two (c) inputs, B0 = 1.2 T (A-540) and harmonic 4 (A-541), so it is a teaching frequency, not a machine value",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; inputs A-540, A-541 (tag c), H-minus mass from Chapter 28 model",
+  "retrieved": "2026-12-23"
+ },
+ "beam.extraction_radius_18MeV": {
+  "value": 0.5039379144358037,
+  "unit": "m",
+  "note": "computed (tag m): isochronous H-minus, beta = r / R0 at T = 18 MeV; rests on B0 = 1.2 T (A-540, tag c) and on the extraction energy 18 MeV (A-001, tag c)",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; inputs A-540, A-001 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "beam.protons_per_s_per_uA": {
+  "value": 6241509074460.763,
+  "unit": "1/s",
+  "note": "computed (tag m): N = I / e for I = 1 microampere, e the exact SI elementary charge; no teaching input",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; e exact (SI 2019)",
+  "retrieved": "2026-12-23"
+ },
+ "beam.power_18MeV_50uA": {
+  "value": 900.0,
+  "unit": "W",
+  "note": "computed (tag m): P = I T / e, per beam, I = 50 uA (A-544, tag c), T = 18 MeV (A-001, tag c)",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; inputs A-544, A-001 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "beam.power_total_two_beams": {
+  "value": 1800.0,
+  "unit": "W",
+  "note": "computed (tag m): two simultaneous beams, 2 x per-beam power, each 50 uA at 18 MeV (A-001, A-544, tag c)",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; inputs A-001, A-544 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "window.spot_diameter": {
+  "value": 10.0,
+  "unit": "mm",
+  "note": "illustrative: beam spot on the window (A-543)",
+  "tag": "c",
+  "source": "Homayoun register, cyclotron28.spot_diameter_mm (ledger A-543), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "window.beam_power_flux_uniform": {
+  "value": 1145.9155902616465,
+  "unit": "W/cm2",
+  "note": "computed (tag m): 50 uA, 18 MeV, uniform 10 mm spot; rests on current (A-544), energy (A-001) and spot (A-543), all tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; inputs A-544, A-001, A-543 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "window.beam_power_flux_gauss_peak": {
+  "value": 2291.831180523293,
+  "unit": "W/cm2",
+  "note": "computed (tag m): Gaussian sigma = d/4 with d = 10 mm, peak = 2 x uniform; inputs as the uniform flux (tag c)",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; inputs A-544, A-001, A-543 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "window.foil_25um.energy_after": {
+  "value": 17.60392208376943,
+  "unit": "MeV",
+  "note": "computed (tag m): 25 um copper foil taken from PSTAR copper stopping power as a stand-in, rho from materials28, beam 18 MeV; rests on the foil choice (A-545, tag c)",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; PSTAR copper S (NIST), foil A-545 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "window.foil_25um.heat_flux_uniform": {
+  "value": 25.21510328705318,
+  "unit": "W/cm2",
+  "note": "computed (tag m): power left in the 25 um foil at 50 uA over the uniform 10 mm spot; inputs A-545, A-544, A-543 (tag c)",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; inputs A-545, A-544, A-543 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "window.foil_25um.heat_flux_gauss_peak": {
+  "value": 50.43020657410636,
+  "unit": "W/cm2",
+  "note": "computed (tag m): Gaussian peak = 2 x uniform, d = 10 mm; inputs as the uniform foil heat flux (tag c)",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; inputs A-545, A-544, A-543 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.18to3MeV.energy_in": {
+  "value": 18.0,
+  "unit": "MeV",
+  "note": "illustrative: energy at which the beam enters the target, start of 18 to 3 MeV (beam energy window, no window foil); ledger A-001",
+  "tag": "c",
+  "source": "Homayoun register, energy at target entry (ledger A-001), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.18to3MeV.energy_out": {
+  "value": 3.0,
+  "unit": "MeV",
+  "note": "illustrative: lower end of 18 to 3 MeV (beam energy window, no window foil); ledger A-549",
+  "tag": "c",
+  "source": "Homayoun register, lower end of the beam energy window (ledger A-549), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.18to3MeV.enrichment": {
+  "value": 0.98,
+  "unit": "",
+  "note": "illustrative: isotopic fraction theta = 0.98 of the target material; ledger A-043",
+  "tag": "c",
+  "source": "Homayoun register, isotopic fraction of the target (ledger A-043), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.18to3MeV.per_proton": {
+  "value": 0.001332483252182071,
+  "unit": "1/proton",
+  "note": "computed (tag m): per incident proton, window 18 to 3 MeV (beam energy window, no window foil), enriched target material at .enrichment = 0.98 (theta already INCLUDED; do not divide by theta again); sigma IAEA recommended table (IAEA-TECDOC-1211, 2001, Table 5.2.5a, tag a), PSTAR water S; the window and enrichment are tag c, so this is a teaching yield",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA-TECDOC-1211 Table 5.2.5a (recommended); S PSTAR water",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.18to3MeV.saturation_per_uA": {
+  "value": 8.316706310061384,
+  "unit": "GBq/uA",
+  "note": "computed (tag m): Y I / e per microampere, window 18 to 3 MeV (beam energy window, no window foil), theta 0.98 included; sigma IAEA recommended table (IAEA-TECDOC-1211, 2001, Table 5.2.5a, tag a), PSTAR water S; window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA-TECDOC-1211 Table 5.2.5a (recommended); S PSTAR water",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.18to3MeV.beam_current": {
+  "value": 50.0,
+  "unit": "uA",
+  "note": "illustrative: beam current on this target; ledger A-544",
+  "tag": "c",
+  "source": "Homayoun register, beam current on the target (ledger A-544), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.18to3MeV.run_hours": {
+  "value": 1.0,
+  "unit": "h",
+  "note": "illustrative: irradiation duration of this run; ledger A-550",
+  "tag": "c",
+  "source": "Homayoun register, irradiation duration (ledger A-550), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.18to3MeV.saturation_at_beam_current": {
+  "value": 415.83531550306924,
+  "unit": "GBq",
+  "note": "computed (tag m): A_sat at .beam_current = 50 uA, window 18 to 3 MeV (beam energy window, no window foil), theta 0.98 included; current and window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA-TECDOC-1211 Table 5.2.5a (recommended); S PSTAR water",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.18to3MeV.EOB_at_run": {
+  "value": 131.1407693890583,
+  "unit": "GBq",
+  "note": "computed (tag m): A_sat (1 - 2^(-t/T)) with t = .run_hours = 1 h, T = half-life of F-18, at .beam_current = 50 uA, window 18 to 3 MeV (beam energy window, no window foil), theta 0.98 included; current, duration and window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA-TECDOC-1211 Table 5.2.5a (recommended); S PSTAR water; half-life from the data layer",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu-64.12to9MeV.energy_in": {
+  "value": 12.0,
+  "unit": "MeV",
+  "note": "illustrative: energy at which the beam enters the target, start of 12 to 9 MeV (beam energy window, no window foil); ledger A-041",
+  "tag": "c",
+  "source": "Homayoun register, energy at target entry (ledger A-041), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu-64.12to9MeV.energy_out": {
+  "value": 9.0,
+  "unit": "MeV",
+  "note": "illustrative: lower end of 12 to 9 MeV (beam energy window, no window foil); ledger A-041",
+  "tag": "c",
+  "source": "Homayoun register, lower end of the beam energy window (ledger A-041), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu-64.12to9MeV.enrichment": {
+  "value": 0.95,
+  "unit": "",
+  "note": "illustrative: isotopic fraction theta = 0.95 of the target material; ledger A-040",
+  "tag": "c",
+  "source": "Homayoun register, isotopic fraction of the target (ledger A-040), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu-64.12to9MeV.per_proton": {
+  "value": 0.0006813782257099551,
+  "unit": "1/proton",
+  "note": "computed (tag m): per incident proton, window 12 to 9 MeV (beam energy window, no window foil), enriched target material at .enrichment = 0.95 (theta already INCLUDED; do not divide by theta again); sigma IAEA recommended curve, READ FROM A FIGURE (Hermanne et al. 2021 Fig. 7(b), U-274; the numeric table was not opened), S = Bethe x PSTAR/Bethe ratio interpolated in Z between Fe and Cu; the window and enrichment are tag c, so this is a teaching yield",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Hermanne et al. 2021 (U-274); S Bethe x PSTAR ratio of Fe and Cu",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu-64.12to9MeV.saturation_per_uA": {
+  "value": 4.252828378908658,
+  "unit": "GBq/uA",
+  "note": "computed (tag m): Y I / e per microampere, window 12 to 9 MeV (beam energy window, no window foil), theta 0.95 included; sigma IAEA recommended curve, READ FROM A FIGURE (Hermanne et al. 2021 Fig. 7(b), U-274; the numeric table was not opened), S = Bethe x PSTAR/Bethe ratio interpolated in Z between Fe and Cu; window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Hermanne et al. 2021 (U-274); S Bethe x PSTAR ratio of Fe and Cu",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu-64.12to9MeV.beam_current": {
+  "value": 20.0,
+  "unit": "uA",
+  "note": "illustrative: beam current on this target; ledger A-544",
+  "tag": "c",
+  "source": "Homayoun register, beam current on the target (ledger A-544), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu-64.12to9MeV.run_hours": {
+  "value": 2.0,
+  "unit": "h",
+  "note": "illustrative: irradiation duration of this run; ledger A-042",
+  "tag": "c",
+  "source": "Homayoun register, irradiation duration (ledger A-042), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu-64.12to9MeV.saturation_at_beam_current": {
+  "value": 85.05656757817317,
+  "unit": "GBq",
+  "note": "computed (tag m): A_sat at .beam_current = 20 uA, window 12 to 9 MeV (beam energy window, no window foil), theta 0.95 included; current and window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Hermanne et al. 2021 (U-274); S Bethe x PSTAR ratio of Fe and Cu",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Ni64.Cu-64.12to9MeV.EOB_at_run": {
+  "value": 8.795339621675481,
+  "unit": "GBq",
+  "note": "computed (tag m): A_sat (1 - 2^(-t/T)) with t = .run_hours = 2 h, T = half-life of Cu-64, at .beam_current = 20 uA, window 12 to 9 MeV (beam energy window, no window foil), theta 0.95 included; current, duration and window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Hermanne et al. 2021 (U-274); S Bethe x PSTAR ratio of Fe and Cu; half-life from the data layer",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga-68.14to9MeV.energy_in": {
+  "value": 14.0,
+  "unit": "MeV",
+  "note": "illustrative: energy at which the beam enters the target, start of 14 to 9 MeV (beam energy window, no window foil); ledger A-045",
+  "tag": "c",
+  "source": "Homayoun register, energy at target entry (ledger A-045), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga-68.14to9MeV.energy_out": {
+  "value": 9.0,
+  "unit": "MeV",
+  "note": "illustrative: lower end of 14 to 9 MeV (beam energy window, no window foil); ledger A-045",
+  "tag": "c",
+  "source": "Homayoun register, lower end of the beam energy window (ledger A-045), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga-68.14to9MeV.enrichment": {
+  "value": 0.98,
+  "unit": "",
+  "note": "illustrative: isotopic fraction theta = 0.98 of the target material; ledger A-044",
+  "tag": "c",
+  "source": "Homayoun register, isotopic fraction of the target (ledger A-044), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga-68.14to9MeV.per_proton": {
+  "value": 0.0014643700932776029,
+  "unit": "1/proton",
+  "note": "computed (tag m): per incident proton, window 14 to 9 MeV (beam energy window, no window foil), enriched target material at .enrichment = 0.98 (theta already INCLUDED; do not divide by theta again); sigma IAEA recommended curve, READ FROM A FIGURE (Tarkanyi et al. 2019 Fig. 62, U-274; the numeric table was not opened), S = Bethe x PSTAR/Bethe ratio interpolated in Z between Cu and Ge; the window and enrichment are tag c, so this is a teaching yield",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Tarkanyi et al. 2019 (U-274); S Bethe x PSTAR ratio of Cu and Ge",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga-68.14to9MeV.saturation_per_uA": {
+  "value": 9.139879225561112,
+  "unit": "GBq/uA",
+  "note": "computed (tag m): Y I / e per microampere, window 14 to 9 MeV (beam energy window, no window foil), theta 0.98 included; sigma IAEA recommended curve, READ FROM A FIGURE (Tarkanyi et al. 2019 Fig. 62, U-274; the numeric table was not opened), S = Bethe x PSTAR/Bethe ratio interpolated in Z between Cu and Ge; window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Tarkanyi et al. 2019 (U-274); S Bethe x PSTAR ratio of Cu and Ge",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga-68.14to9MeV.beam_current": {
+  "value": 20.0,
+  "unit": "uA",
+  "note": "illustrative: beam current on this target; ledger A-544",
+  "tag": "c",
+  "source": "Homayoun register, beam current on the target (ledger A-544), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga-68.14to9MeV.run_hours": {
+  "value": 1.0,
+  "unit": "h",
+  "note": "illustrative: irradiation duration of this run; ledger A-045",
+  "tag": "c",
+  "source": "Homayoun register, irradiation duration (ledger A-045), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga-68.14to9MeV.saturation_at_beam_current": {
+  "value": 182.79758451122223,
+  "unit": "GBq",
+  "note": "computed (tag m): A_sat at .beam_current = 20 uA, window 14 to 9 MeV (beam energy window, no window foil), theta 0.98 included; current and window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Tarkanyi et al. 2019 (U-274); S Bethe x PSTAR ratio of Cu and Ge",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Zn68.Ga-68.14to9MeV.EOB_at_run": {
+  "value": 83.89261112785694,
+  "unit": "GBq",
+  "note": "computed (tag m): A_sat (1 - 2^(-t/T)) with t = .run_hours = 1 h, T = half-life of Ga-68, at .beam_current = 20 uA, window 14 to 9 MeV (beam energy window, no window foil), theta 0.98 included; current, duration and window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Tarkanyi et al. 2019 (U-274); S Bethe x PSTAR ratio of Cu and Ge; half-life from the data layer",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr-89.14to9MeV.energy_in": {
+  "value": 14.0,
+  "unit": "MeV",
+  "note": "illustrative: energy at which the beam enters the target, start of 14 to 9 MeV (beam energy window, no window foil); ledger A-046",
+  "tag": "c",
+  "source": "Homayoun register, energy at target entry (ledger A-046), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr-89.14to9MeV.energy_out": {
+  "value": 9.0,
+  "unit": "MeV",
+  "note": "illustrative: lower end of 14 to 9 MeV (beam energy window, no window foil); ledger A-046",
+  "tag": "c",
+  "source": "Homayoun register, lower end of the beam energy window (ledger A-046), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr-89.14to9MeV.enrichment": {
+  "value": 1.0,
+  "unit": "",
+  "note": "illustrative: isotopic fraction theta = 1 of the target material; ledger natural yttrium is Y-89 only",
+  "tag": "c",
+  "source": "Homayoun register, isotopic fraction of the target (ledger natural yttrium is Y-89 only), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr-89.14to9MeV.per_proton": {
+  "value": 0.0010305384200895757,
+  "unit": "1/proton",
+  "note": "computed (tag m): per incident proton, window 14 to 9 MeV (beam energy window, no window foil), enriched target material at .enrichment = 1 (theta already INCLUDED; do not divide by theta again); sigma IAEA recommended curve, READ FROM A FIGURE (Tarkanyi et al. 2019 Fig. 111, U-274; the numeric table was not opened), S = Bethe x PSTAR/Bethe ratio interpolated in Z between Ge and Mo; the window and enrichment are tag c, so this is a teaching yield",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Tarkanyi et al. 2019 (U-274); S Bethe x PSTAR ratio of Ge and Mo",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr-89.14to9MeV.saturation_per_uA": {
+  "value": 6.432114900569544,
+  "unit": "GBq/uA",
+  "note": "computed (tag m): Y I / e per microampere, window 14 to 9 MeV (beam energy window, no window foil), theta 1 included; sigma IAEA recommended curve, READ FROM A FIGURE (Tarkanyi et al. 2019 Fig. 111, U-274; the numeric table was not opened), S = Bethe x PSTAR/Bethe ratio interpolated in Z between Ge and Mo; window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Tarkanyi et al. 2019 (U-274); S Bethe x PSTAR ratio of Ge and Mo",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr-89.14to9MeV.beam_current": {
+  "value": 20.0,
+  "unit": "uA",
+  "note": "illustrative: beam current on this target; ledger A-544",
+  "tag": "c",
+  "source": "Homayoun register, beam current on the target (ledger A-544), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr-89.14to9MeV.run_hours": {
+  "value": 2.0,
+  "unit": "h",
+  "note": "illustrative: irradiation duration of this run; ledger A-550",
+  "tag": "c",
+  "source": "Homayoun register, irradiation duration (ledger A-550), teaching value",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr-89.14to9MeV.saturation_at_beam_current": {
+  "value": 128.64229801139086,
+  "unit": "GBq",
+  "note": "computed (tag m): A_sat at .beam_current = 20 uA, window 14 to 9 MeV (beam energy window, no window foil), theta 1 included; current and window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Tarkanyi et al. 2019 (U-274); S Bethe x PSTAR ratio of Ge and Mo",
+  "retrieved": "2026-12-23"
+ },
+ "yield.Y89.Zr-89.14to9MeV.EOB_at_run": {
+  "value": 2.2544171010735536,
+  "unit": "GBq",
+  "note": "computed (tag m): A_sat (1 - 2^(-t/T)) with t = .run_hours = 2 h, T = half-life of Zr-89, at .beam_current = 20 uA, window 14 to 9 MeV (beam energy window, no window foil), theta 1 included; current, duration and window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA recommended, digitized from Tarkanyi et al. 2019 (U-274); S Bethe x PSTAR ratio of Ge and Mo; half-life from the data layer",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.after_foil.energy_in": {
+  "value": 17.60392208376943,
+  "unit": "MeV",
+  "note": "computed (tag m): beam energy after the 25 um foil, 18 MeV in (A-545, A-001, tag c)",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; PSTAR copper S (NIST), foil A-545 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.after_foil.per_proton": {
+  "value": 0.0013138666171260253,
+  "unit": "1/proton",
+  "note": "computed (tag m): per incident proton, window 17.60 to 3 MeV after the 25 um foil, enriched water theta 0.98 INCLUDED; sigma IAEA recommended table (IAEA-TECDOC-1211, 2001, Table 5.2.5a, tag a), PSTAR water S; window and foil tag c, so a teaching yield",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA-TECDOC-1211 Table 5.2.5a (recommended); S PSTAR water; foil A-545 and current A-544 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.after_foil.saturation_per_uA": {
+  "value": 8.200510413423151,
+  "unit": "GBq/uA",
+  "note": "computed (tag m): Y I / e per microampere, window 17.60 to 3 MeV, theta 0.98 included; window and foil tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA-TECDOC-1211 Table 5.2.5a (recommended); S PSTAR water; foil A-545 and current A-544 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.after_foil.EOB_1h_50uA_per_target": {
+  "value": 129.30855135503268,
+  "unit": "GBq",
+  "note": "computed (tag m): 1 h at 50 uA (A-544), one target, window 17.60 to 3 MeV, theta 0.98 included; current, duration and window tag c",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA-TECDOC-1211 Table 5.2.5a (recommended); S PSTAR water; foil A-545 and current A-544 (tag c)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.after_foil.EOB_1h_50uA_two_targets": {
+  "value": 258.61710271006535,
+  "unit": "GBq",
+  "note": "computed (tag m): two targets, 1 h at 50 uA each, window 17.60 to 3 MeV with the IAEA recommended sigma and the 25 um foil, so it is NOT the register run value 333 GBq (tag b, IAEA RRS No. 3 section 5.2.1, about 167 GBq per target-hour at 50 uA over 14 to 19 MeV, a planning figure whose derivation is not given there); the register value is 28.8 % above this one (Chapter 28 base) and this one is 22.3 % below it (register base); the register value is a reference, not a limit",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA-TECDOC-1211 Table 5.2.5a (recommended); S PSTAR water; foil A-545 and current A-544 (tag c); compared with register cyclotron.f18_max_eob_GBq (IAEA RRS No. 3, tag b)",
+  "retrieved": "2026-12-23"
+ },
+ "yield.O18.F-18.after_foil.ratio_to_register_value": {
+  "value": 0.7766279360662623,
+  "unit": "",
+  "note": "computed (tag m): ratio of the two-target value above (17.60 to 3 MeV, IAEA recommended sigma, foil) to the register value 333 GBq (tag b); base = register value, so the ratio 0.777 means 22.3 % below the register value, equivalently 28.8 % on the Chapter 28 base; a ratio of a teaching-input result to a reference is not itself a benchmark",
+  "tag": "m",
+  "source": "Chapter 28 program companion/ch28/p_yield.py; sigma IAEA-TECDOC-1211 Table 5.2.5a (recommended); S PSTAR water; foil A-545 and current A-544 (tag c); denominator register cyclotron.f18_max_eob_GBq (IAEA RRS No. 3, tag b)",
+  "retrieved": "2026-12-23"
+ }
+}

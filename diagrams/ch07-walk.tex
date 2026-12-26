@@ -1,0 +1,23 @@
+% Chapter 7, lesson e-moderators: 260 random walkers after 25, 100 and 400
+% flights of mean length 1; circle = rms distance sqrt(2N).
+% Data: diagrams/data/ch07-walk.csv (companion/ch07/lesson_pictures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \pgfplotsset{cl/.style={width=62mm, height=62mm, scale only axis=false, axis equal image,
+      xmin=-55, xmax=55, ymin=-55, ymax=55, axis lines=box, axis line style={draw=cRule},
+      xtick=\empty, ytick=\empty, clip=true, title style={font=\small, text=cInk}}}
+  \begin{axis}[cl, name=p1, title={۲۵ گام}]
+    \addplot[only marks, mark=*, mark size=0.55pt, c1] table[x=x25, y=y25, col sep=comma] {data/ch07-walk.csv};
+    \draw[c2, line width=1pt] (axis cs:0,0) circle[radius=7.07];
+  \end{axis}
+  \begin{axis}[cl, at={(p1.east)}, anchor=west, xshift=4mm, name=p2, title={۱۰۰ گام}]
+    \addplot[only marks, mark=*, mark size=0.55pt, c1] table[x=x100, y=y100, col sep=comma] {data/ch07-walk.csv};
+    \draw[c2, line width=1pt] (axis cs:0,0) circle[radius=14.14];
+  \end{axis}
+  \begin{axis}[cl, at={(p2.east)}, anchor=west, xshift=4mm, name=p3, title={۴۰۰ گام}]
+    \addplot[only marks, mark=*, mark size=0.55pt, c1] table[x=x400, y=y400, col sep=comma] {data/ch07-walk.csv};
+    \draw[c2, line width=1pt] (axis cs:0,0) circle[radius=28.28];
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

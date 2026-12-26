@@ -1,0 +1,26 @@
+uniform circular load q = 100 kPa, radius a = 3 m: centre stress against depth
+  z m   closed form   numeric (ring sum)   z/a
+   0.5      99.5557         99.5585        0.17
+   1.0      96.8377         96.8384        0.33
+   2.0      82.9323         82.9325        0.67
+   3.0      64.6447         64.6448        1.00
+   6.0      28.4458         28.4458        2.00
+  12.0       8.6925          8.6925        4.00
+
+strip of width B = 2 m, q = 100 kPa, centre line
+  z m   closed form   quad          2:1 method
+   0.5      95.9481      95.9481      80.0000
+   1.0      81.8310      81.8310      66.6667
+   2.0      54.9815      54.9815      50.0000
+   4.0      30.5751      30.5751      33.3333
+   8.0      15.7520      15.7520      20.0000
+
+rectangle 20 x 30 m raft, q = 100 kPa, centre
+equivalent circle radius ......... 13.8198 m
+  z m   rectangle   2:1       equiv circle
+   3.0    98.7711   79.0514     99.0453
+   6.0    92.3551   64.1026     93.6838
+   9.0    81.4997   53.0504     83.7480
+  15.0    58.0253   38.0952     60.2208
+  30.0    24.4942   20.0000     25.0736
+check: z -> 0 limit of the rectangle .. 100.0000 kPa

@@ -1,0 +1,27 @@
+Converter nuclei per cm3 and macroscopic cross section at 0.0253 eV
+gas                p kPa   N per cm3  sigma b  Sigma 1/cm
+-----------------  -----  ----------  -------  ----------
+BF3 (B-10 nuclei)     80  1.8975e+19     3835      0.0728
+He-3                 400  9.8830e+19     5333      0.5271
+
+Intrinsic efficiency, tube diameter 2.54 cm (1/v cross section)
+diam = chord through the axis; beam = average over a broad beam
+E eV    BF3 diam  BF3 beam  He3 diam  He3 beam
+------  --------  --------  --------  --------
+0.0253    0.1688    0.1344    0.7378    0.6327
+0.1       0.0888    0.0702    0.4900    0.4036
+1         0.0290    0.0228    0.1918    0.1530
+10        0.0093    0.0073    0.0651    0.0514
+100       0.0029    0.0023    0.0211    0.0166
+1000      0.0009    0.0007    0.0067    0.0053
+
+BF3: counts/s per n/(cm2 s) (beam) .. 10.24
+He-3: counts/s per n/(cm2 s) (beam) .. 48.21
+projected area d x L ............. 76.2 cm2
+
+BF3: full-energy fraction ........ 0.7038
+BF3: share below E1 (lighter ptl) .. 0.0858
+BF3: share below the lower edge .. 0.0003
+He-3: full-energy fraction ....... 0.2715
+He-3: share below E1 (lighter ptl) .. 0.4001
+He-3: share below the lower edge .. 0.0021

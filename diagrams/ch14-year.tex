@@ -1,0 +1,18 @@
+% Chapter 14: standard elements per year for the same yearly energy against
+% the discharge burnup. Data: diagrams/data/ch14-year.csv (figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=24, xmax=68, ymin=0, ymax=38, xtick={30,40,50,60}, ytick={0,10,20,30},
+      xlabel={سوختگی تخلیه (درصد)}, ylabel={مجموعه سوخت در سال}]
+    \addplot[s1, restrict x to domain=25:67] table[x=B, y=n, col sep=comma] {data/ch14-year.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(30.6,30.3) (46.0,20.2) (55.7,16.7) (61.3,15.1)};
+    \addplot[only marks, mark=square*, mark size=2pt, color=c2] coordinates {(50,18.6)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:31,30.4) {یک دسته: $30.3$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:46.3,20.6) {سه دسته: $20.2$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:55.4,17.6) {ده دسته: $16.7$};
+    \node[note, text=cInk, anchor=north] at (axis cs:62,14.3) {بی‌نهایت دسته: $15.1$};
+    \node[note, text=cInk, anchor=north east] at (axis cs:49.8,17.9) {فرض این کتاب: $18.6$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

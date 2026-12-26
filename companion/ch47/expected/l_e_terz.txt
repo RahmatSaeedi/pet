@@ -1,0 +1,29 @@
+strip footing B = 2.0 m, D = 1.0 m in the fill (phi' 30 deg, c' 0)
+unit weights moist, sat, buoyant .. 17.312 19.331 9.521 kN/m3
+Nq (exact) ....................... 18.4011
+N_gamma (upper bound, n = 8) ..... 21.7079
+
+scenario                 q kPa   gamma_eff   qult kPa   weight share
+table 1.0 m below base (design)  17.31    13.417    609.803     0.478
+table at the base               17.31     9.521    525.247     0.394
+table at grade (flood)           9.52     9.521    381.897     0.541
+table deep (>= B below base)    17.31    17.312    694.359     0.541
+
+applied pressure Q/B ............. 150.00 kPa
+allowable = qult/FS (FS = 3.0) ... 203.268 kPa
+actual factor of safety qult/(Q/B) .. 4.065
+
+eccentricity e ................... 0.25 m
+B/6 (kern limit) ................. 0.3333 m
+p_max, p_min (linear pressure) ... 262.50 kPa , 37.50
+effective width B' = B - 2e ...... 1.500 m
+qult with B' ..................... 558.130 kPa
+pressure on B'  Q/B' ............. 200.000 kPa
+factor of safety with eccentricity .. 2.791
+
+sensitivity to phi (Ngamma from n = 4 bounds)
+  phi 27.0: Nq  13.199  Ng  13.955  qult   415.73 kPa
+  phi 30.0: Nq  18.401  Ng  22.514  qult   620.62 kPa
+  phi 33.0: Nq  26.092  Ng  36.875  qult   946.43 kPa
+qult(33)/qult(27) ................ 2.2766
+ln ratio per degree .............. 0.1371 per deg

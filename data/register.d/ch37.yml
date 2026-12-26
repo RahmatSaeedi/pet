@@ -1,0 +1,55 @@
+# Chapter 37 additions to the Homayoun register (Appendix D).
+# Benchmark values (power, flow, inlet temperature, hot-channel factors, the
+# ANL transient problem definitions and results) are reused from
+# data/homayoun-register.yml (hrr) and the Chapter 12/13 overlays (hrr_kin12,
+# hrr_safety13); nothing is repeated here. Pool geometry is read from Chapter
+# 22 (ch22.pool). Everything below is a generic teaching value (tag c, L1/L2
+# depth, brief 3.3): no facility, no limit, no setpoint. Ledger A-720 ... A-739.
+
+ch37:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۳۷ (رویدادهای آغازگر، گذراها و روش‌های تحلیل ایمنی قطعی)"
+  freq_bins:
+    {value: {aoo_min_per_a: 1.0e-2, dba_min_per_a: 1.0e-6}, unit: "per reactor-year", tag: c, name_fa: "مرزهای آموزشی بسامد برای رده‌بندی رویدادها: رویداد پیش‌بینی‌شده عملیاتی، رویداد پایه طراحی و فراتر از آن", ledger: A-720, note: "teaching bins of the book, chosen only so that the three classes are populated in the lesson; they are NOT read from any IAEA text (the standards were not opened, see the chapter's open items) and no facility's classification is implied"}
+  experiment_worths:
+    {value: {sample_move_dollar: 0.20, capsule_void_dollar: 0.50, trap_item_removal_dollar: 1.00}, unit: "$ (book dollar, beta_eff = 0.007275 ANL LEU)", tag: c, name_fa: "ارزش‌های آموزشی خطای آزمایش: جابه‌جایی نمونه، تخلیه محفظه آزمایش و برداشتن یک قلم از تله شار", ledger: A-721, note: "illustrative sizes that span the benchmark's own insertions (0.09 $/s ramp, 1.35 and 1.50 $ in 0.5 s); no experiment of any facility is described"}
+  misload:
+    {value: {local_power_factor: 1.25, radial_neighbour_factor: 1.10}, unit: "-, -", tag: c, name_fa: "ضرایب آموزشی بارگذاری اشتباه: افزایش توان موضعی مجموعه و همسایه آن", ledger: A-722, note: "multiplies the benchmark hot-channel power (1.4 x 1.2); a teaching bracket, not an evaluated core-loading error"}
+  breach:
+    {value: {diameter_m: 0.10, Cd: 0.62, elevations_m: [0.0, 1.0, 3.0, 5.0], core_bottom_m: 0.9, core_top_m: 1.5}, unit: "m, -, m above pool floor, m, m", tag: c, name_fa: "نشتی آموزشی استخر: قطر روزنه، ضریب تخلیه، ارتفاع‌های فرضی روزنه از کف و ارتفاع پایین و بالای قلب", ledger: A-723, note: "generic pool of Chapter 22 (depth 10 m, free surface 24 m2, core top 8.5 m below the surface = 1.5 m above the floor); the core height 0.6 m is the heated length of the benchmark plate; Cd 0.62 is the textbook value for a sharp-edged orifice (assumed, not measured for any penetration)"}
+  dry_core:
+    {value: {h_air_W_m2K: 5.0, emissivity: 0.3, T_amb_C: 38.0, area_fraction_exposed: 1.0}, unit: "W/(m2 K), -, C, -", tag: c, name_fa: "خنک‌کاری آموزشی قلب بدون آب: ضریب انتقال گرما به هوا، گسیلندگی و دمای محیط", ledger: A-724, note: "used only to bracket the adiabatic bound (zero loss) from below; a convective and radiative loss to a surrounding at the inlet temperature, applied over the full heated area; no flow path, chimney or cavity is modelled"}
+  bepu_inputs:
+    {value: {coefficient_scale_range: [0.7, 1.3], trip_delay_range_s: [0.0125, 0.05], film_scale_range: [0.8, 1.2], scram_worth_range_dollar: [8.0, 10.0], n_runs: 200, seed: 20261203}, unit: "-, s, -, $, -, -", tag: c, name_fa: "ورودی‌های آموزشی روش بهترین برآورد با عدم قطعیت: بازه‌های یکنواخت ضریب‌های پسخوراند، تأخیر فرمان، ضریب انتقال گرما و ارزش درج منفی", ledger: A-725, note: "independent uniform distributions chosen for the lesson; the benchmark publishes no input uncertainties; the sample is a teaching device, not a statement about any reactor's uncertainty"}
+  two_train:
+    {value: {trains: 2, support: ["power bus", "signal channel"], components_per_train: ["pump", "valve", "heat exchanger"]}, unit: "-", tag: c, name_fa: "ساختار آموزشی یک کارکرد ایمنی دو ردیفه برای تحلیل خرابی واحد", ledger: A-726, note: "generic two-train decay-heat removal function with a shared support; nothing here describes a real system"}
+  sbo_times:
+    {value: {flywheel_I_kgm2: 50.0, battery_hours: 0.0}, unit: "kg m2, h", tag: c, name_fa: "فرض‌های آموزشی بی‌برقی کامل: لختی چرخ‌طیار (همان مقدار فصل ۲۲) و نبود منبع جایگزین", ledger: A-727, note: "the flywheel value repeats ch22.pump (A-422) for like-for-like comparison; battery_hours 0 means the lesson assumes no alternative supply, so the event shows the passive response only"}
+  pie_catalogue:
+    {value: [
+      {id: A1, cat: A, fa: "برداشتن ناخواسته میله کنترل در توان", f: 3.0e-2, fn: "RC", fam: "reactivity"},
+      {id: A2, cat: A, fa: "برداشتن میله از حالت زیربحرانی هنگام راه‌اندازی", f: 1.0e-1, fn: "RC", fam: "reactivity"},
+      {id: A3, cat: A, fa: "جابه‌جایی یا خروج نمونه آزمایش با ارزش واکنش‌پذیری", f: 5.0e-2, fn: "RC", fam: "reactivity"},
+      {id: A4, cat: A, fa: "ورود آب سرد به قلب (کاهش دمای ورودی)", f: 1.0e-2, fn: "RC", fam: "reactivity"},
+      {id: A5, cat: A, fa: "فروپاشی حفره در محفظه آزمایش", f: 1.0e-3, fn: "RC", fam: "reactivity"},
+      {id: B1, cat: B, fa: "قطع یک یا همه پمپ‌های مدار اول", f: 1.0e-1, fn: "HR", fam: "flow"},
+      {id: B2, cat: B, fa: "گیر کردن محور پمپ", f: 1.0e-3, fn: "HR", fam: "flow"},
+      {id: B3, cat: B, fa: "بسته شدن ناخواسته شیر مسیر اصلی جریان", f: 1.0e-2, fn: "HR", fam: "flow"},
+      {id: B4, cat: B, fa: "انسداد جزئی کانال‌های ورودی قلب", f: 1.0e-4, fn: "HR", fam: "flow"},
+      {id: C1, cat: C, fa: "نشتی کوچک لوله مدار اول", f: 1.0e-2, fn: "HR,CF", fam: "inventory"},
+      {id: C2, cat: C, fa: "نشتی پوشش یا گذرگاه استخر", f: 1.0e-3, fn: "HR,CF", fam: "inventory"},
+      {id: C3, cat: C, fa: "شکست بزرگ لوله مدار اول با خطر سیفون", f: 1.0e-5, fn: "HR,CF", fam: "inventory"},
+      {id: C4, cat: C, fa: "خرابی لوله باریکه و تخلیه استخر", f: 1.0e-6, fn: "HR,CF", fam: "inventory"},
+      {id: D1, cat: D, fa: "از دست رفتن مدار ثانویه یا برج خنک‌کن", f: 5.0e-2, fn: "HR", fam: "sink"},
+      {id: D2, cat: D, fa: "گرفتگی یا نشتی مبدل گرما", f: 1.0e-2, fn: "HR,CF", fam: "sink"},
+      {id: E1, cat: E, fa: "قطع برق شبکه", f: 1.0e-0, fn: "RC,HR", fam: "power"},
+      {id: E2, cat: E, fa: "قطع برق شبکه همراه با ناکامی منبع اضطراری", f: 1.0e-3, fn: "RC,HR", fam: "power"},
+      {id: F1, cat: F, fa: "بارگذاری اشتباه مجموعه سوخت", f: 1.0e-2, fn: "RC,HR", fam: "loading"},
+      {id: F2, cat: F, fa: "افتادن مجموعه سوخت هنگام جابه‌جایی", f: 1.0e-3, fn: "CF", fam: "handling"},
+      {id: F3, cat: F, fa: "افتادن بار سنگین روی قلب یا استخر", f: 1.0e-5, fn: "RC,HR,CF", fam: "handling"},
+      {id: G1, cat: G, fa: "شکستن محفظه آزمایش یا هدف در قلب", f: 5.0e-3, fn: "CF,RC", fam: "experiment"},
+      {id: G2, cat: G, fa: "گرم‌شدن بیش از حد هدف تابش", f: 1.0e-2, fn: "HR,CF", fam: "experiment"},
+      {id: H1, cat: H, fa: "آتش‌سوزی در ساختمان رآکتور", f: 1.0e-3, fn: "RC,HR,CF", fam: "hazard"},
+      {id: H2, cat: H, fa: "زمین‌لرزه فراتر از سطح طراحی", f: 1.0e-5, fn: "RC,HR,CF", fam: "hazard"},
+      {id: H3, cat: H, fa: "از دست رفتن سامانه ابزار دقیق و کنترل", f: 1.0e-2, fn: "RC,HR", fam: "hazard"},
+      {id: H4, cat: H, fa: "سقوط هواپیما یا رویداد مشابه بیرونی", f: 1.0e-7, fn: "RC,HR,CF", fam: "hazard"}],
+     unit: "-, -, text, per reactor-year, text, text", tag: c, name_fa: "فهرست آموزشی رویدادهای آغازگر فرضی با بسامدهای آموزشی، کارکرد ایمنی در معرض چالش و خانواده", ledger: A-728, note: "built top-down from the three safety functions (control reactivity RC, remove heat HR, confine CF) and bottom-up from the systems; the frequencies are teaching values chosen to populate the classes; they are NOT facility data and NOT read from the IAEA annex (the standard was not opened, so the list is a teaching construction)"}

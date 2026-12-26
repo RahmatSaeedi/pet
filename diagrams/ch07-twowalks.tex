@@ -1,0 +1,18 @@
+% Chapter 7, lesson h-modified: to scale, the equal-area circle of the paper
+% core (22.7 cm) and the rms displacement of a neutron while it slows down
+% (sqrt(6 x 47.2) = 16.8 cm) and after it is thermal (sqrt(6 x 2.47) = 3.9 cm).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1.35mm, y=1.35mm]
+  \fill[c1!6] (0,0) circle[radius=22.72]; \draw[c1, line width=1.1pt] (0,0) circle[radius=22.72];
+  \fill[cInk] (-4,-3) circle[radius=0.55];
+  \draw[c2, line width=1pt] (-4,-3) -- (1,2) -- (-1,7) -- (5,9.5) -- (9.6,6.8);
+  \draw[flow, draw=c2, line width=1.3pt, densely dashed] (-4,-3) -- (9.6,6.8);
+  \draw[c4, line width=1pt] (9.6,6.8) -- (10.6,8.2) -- (12,7) -- (11.2,9) -- (12.8,9.0);
+  \draw[c4, line width=1pt] (12.8,9.0) circle[radius=0.75];
+  \node[note, anchor=north] at (0.6,-4.2) {محل تولید};
+  \draw[c2, line width=2.2pt] (32,8) -- (48.8,8); \node[note, anchor=south west] at (31,9) {هنگام کند شدن: ۱۶٫۸ سانتی‌متر};
+  \draw[c4, line width=2.2pt] (32,-1) -- (35.9,-1); \node[note, anchor=south west] at (31,0) {پس از حرارتی شدن: ۳٫۹ سانتی‌متر};
+  \draw[c1, line width=2.2pt] (32,-10) -- (54.72,-10); \node[note, anchor=south west] at (31,-9) {شعاع قلب: ۲۲٫۷ سانتی‌متر};
+\end{tikzpicture}}
+\end{document}

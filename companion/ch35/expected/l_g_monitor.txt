@@ -1,0 +1,30 @@
+sigma of one reading (mSv) ....... 0.0200
+sigma of net reading (mSv) ....... 0.0283
+decision level L_C (mSv) ......... 0.0465
+detection limit L_D (mSv) ........ 0.0931
+
+monthly true dose -> chance a month is recorded -> annual recorded
+(recorded = reading if above L_C, else 0; mean over reading noise)
+true/month  P(recorded)  true/a  mean recorded/a
+----------  -----------  ------  ---------------
+0.02             0.1741   0.240            0.129
+0.05             0.5489   0.600            0.464
+0.10             0.9707   1.200            1.187
+0.20             1.0000   2.400            2.400
+0.50             1.0000   6.000            6.000
+
+badges per year .................. 12
+annual sigma if all 12 summed (mSv) .. 0.0980
+L_D annual, one yearly badge (mSv) .. 0.0931
+
+the normal distribution function
+z       Phi(z)
+------  ------
+-1.645  0.0500
+-0.124  0.4507
+0.000   0.5000
+0.500   0.6915
+0.769   0.7791
+0.936   0.8254
+1.645   0.9500
+z for a true month of 0.02 ....... 0.938

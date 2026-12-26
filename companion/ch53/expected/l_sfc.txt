@@ -1,0 +1,21 @@
+architecture A: 8 components, minimal cut sets of size 1/2/3 = 2/12/0
+  single failures that defeat the function: V, R
+  first pairs: S1+S2 S1+S3 S1+L2 S1+L3 S2+S3
+architecture B: 10 components, minimal cut sets of size 1/2/3 = 0/16/0
+  single failures that defeat the function: none
+  first pairs: S1+S2 S1+S3 S1+L2 S1+L3 S2+S3
+architecture C: 11 components, minimal cut sets of size 1/2/3 = 1/16/0
+  single failures that defeat the function: P
+  first pairs: S1+S2 S1+S3 S1+L2 S1+L3 S2+S3
+
+the other direction: single SAFE failures that trip with no demand
+architecture A: single safe failures that trip: 2  (V, R)
+architecture B: single safe failures that trip: 4  (V1, V2, R1, R2)
+architecture C: single safe failures that trip: 5  (V1, V2, R1, R2, P)
+
+degraded modes: one of three channels bypassed (two channels remain)
+bypass = tripped: 1oo2: single dangerous failures defeating it: 0
+bypass removed: 2oo2: single dangerous failures defeating it: 4
+
+(a safe failure in a sensor or logic unit raises that channel flag;
+ the spurious-trip rate that follows is the subject of lesson d-spur)

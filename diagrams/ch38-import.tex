@@ -1,0 +1,11 @@
+% Chapter 38: two importance measures of the small tree. Data: ch38-import.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=64mm, xmode=log, ymode=log, xmin=5e-3, xmax=1.5, ymin=4, ymax=8000, xlabel={سهم از احتمال کنونی (اهمیت فوسل–وزلی)}, ylabel={ارزش دستیابی به ریسک}]
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] table[x=fv, y=raw, col sep=comma] {data/ch38-import.csv};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.7252,2900) {$C$ علت مشترک}; \node[note, text=cInk, anchor=north] at (axis cs:0.2417,1900) {$E$ برق};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.0241,11) {$P_1$ و $P_2$ پمپ‌ها}; \node[note, text=cInk, anchor=south] at (axis cs:0.0089,11.5) {$V_1$ و $V_2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

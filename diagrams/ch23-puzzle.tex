@@ -1,0 +1,26 @@
+% Chapter 23: the puzzle. Two equal capsules side by side, one with helium in
+% the gap, one with argon. Cross-sections to scale (1 mm = 2.4 mm), gap drawn
+% wider than true so that it can be seen.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x/\g/\gc in {0/{آرگون}/c2, 7.2/{هلیم}/c1} {
+    \begin{scope}[shift={(\x,0)}]
+      \fill[c1!8] (0,0) circle (2.41);
+      \draw[cRule] (0,0) circle (2.41);
+      \fill[cRule!60] (0,0) circle (1.69);
+      \fill[\gc!45] (0,0) circle (1.47);
+      \fill[c4!25] (0,0) circle (1.38);
+      \draw[cInk, line width=0.5pt] (0,0) circle (1.38) (0,0) circle (1.47) (0,0) circle (1.69);
+      \node[font=\bfseries, text=cInk] at (0,0.25) {؟};
+      \node[note] at (0,-0.35) {دمای مرکز};
+      \node[text=\gc, font=\small\bfseries] at (0,3.0) {شکاف پر از \g};
+    \end{scope}
+  }
+  \draw[cInkB, line width=0.4pt] (7.2+1.04,1.04) -- (7.2+3.2,1.9) node[right, note, anchor=west] {شکاف $0.05$ میلی‌متر};
+  \draw[cInkB, line width=0.4pt] (7.2+1.1,-1.3) -- (7.2+3.2,-1.9) node[right, note, anchor=west] {دیواره آلومینیمی};
+  \draw[cInkB, line width=0.4pt] (7.2+0.6,-0.9) -- (7.2+3.2,-0.7) node[right, note, anchor=west] {اکسید تلوریم};
+  \draw[cInkB, line width=0.4pt] (7.2+1.6,1.6) -- (7.2+3.2,2.8) node[right, note, anchor=west] {آب، $40$ درجه};
+  \node[note] at (3.6,-3.0) {همه چیز برابر است جز گاز شکاف};
+\end{tikzpicture}}
+\end{document}

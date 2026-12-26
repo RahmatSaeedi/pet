@@ -1,0 +1,27 @@
+% Chapter 11, lesson f-xs: mass and thermal absorption strength of the three
+% teaching targets, each relative to the Lu target, logarithmic scale.
+% Values: companion/ch11/expected/figs_v5.txt (mass 0.01, 1, 20 g; s2 0.0761,
+% 0.0318, 0.3146 cm2).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=115mm, height=62mm, ybar, bar width=9mm, ymode=log, log origin=infty,
+      xmin=0.45, xmax=3.55, ymin=0.1, ymax=8000, ytick={0.1,1,10,100,1000},
+      yticklabels={$0.1$,$1$,$10$,$100$,$1000$}, xtick={1,2,3},
+      xticklabels={{هدف لوتسیم},{هدف مس},{هدف تلوریم}},
+      xticklabel style={align=center, font=\footnotesize, text=cInk},
+      ylabel={نسبت به هدف لوتسیم},
+      legend style={at={(0.5,-0.2)}, /tikz/every even column/.append style={column sep=4mm}},
+      legend image code/.code={\draw[#1] (0mm,-1mm) rectangle (3mm,1mm);}]
+    \addplot[fill=cRule, draw=none] coordinates {(1,1) (2,100) (3,2000)};
+    \addplot[fill=c1, draw=none] coordinates {(1,1) (2,0.418) (3,4.13)};
+    \legend{جرم, قدرت جذب حرارتی}
+    \node[note, anchor=south, text=cInk] at (axis cs:0.83,1) {$1$};
+    \node[note, anchor=south, text=cInk] at (axis cs:1.17,1) {$1$};
+    \node[note, anchor=south, text=cInk] at (axis cs:1.83,100) {$100$};
+    \node[note, anchor=south, text=cInk] at (axis cs:2.17,0.418) {$0.42$};
+    \node[note, anchor=south, text=cInk] at (axis cs:2.83,2000) {$2000$};
+    \node[note, anchor=south, text=cInk] at (axis cs:3.17,4.13) {$4.1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

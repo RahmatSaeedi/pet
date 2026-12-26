@@ -1,0 +1,37 @@
+WE 16-9: two-node nodal solution of a reflected one-group slab
+fuel D, Sigma_a, nuSigma_f ....... 1.2690, 0.025345, 0.037028
+  more digits .................... 1.2690345, 0.02534495, 0.03702836
+water D, Sigma_a ................. 0.4192, 0.013363
+  more digits .................... 0.4192227, 0.01336280
+fuel half-width, water ........... 20.0, 25.0 cm
+water: kappa, y = kappa h/2 ...... 0.178536 1/cm, 2.23170
+water: g_a, g_b .................. 1.879564e-02, 1.826988e-01 1/cm
+
+k guess        B   theta      g_a      g_b   phi_s  phibar2        R(k)
+-------  -------  ------  -------  -------  ------  -------  ----------
+1.30     0.04973  0.4973  0.10867  0.09162  0.7215   0.1580  -4.376e-04
+1.35     0.04052  0.4052  0.10566  0.09447  0.6885   0.1507  +4.938e-04
+secant k         R(k)
+----------  ---------
+1.32349109  +7.80e-06
+1.32306547  -1.42e-07
+1.32307306  +3.98e-11
+1.32307306  +2.08e-16
+
+k two-node (hand procedure) ...... 1.32307306
+k nodal solver (2 nodes) ......... 1.32307306
+k analytic (tan = coth condition) .. 1.32307306
+k analytic, constants rounded as printed .. 1.3230605
+FD h cm        k FD  dk/k 1e-5
+-------  ----------  ---------
+5.00     1.33166506     +649.4
+2.50     1.32539179     +175.3
+1.25     1.32366470      +44.7
+0.25     1.32309688       +1.8
+phi_s / phibar_1, phibar_2 / phibar_1 .. 0.70571, 0.15451
+input changed        k analytic  dk/k pcm
+-------------------  ----------  --------
+fuel D +10 %           1.319509      -269
+fuel Sigma_a +10 %     1.213204     -8304
+water D +10 %          1.318914      -314
+water Sigma_a +10 %    1.318935      -313

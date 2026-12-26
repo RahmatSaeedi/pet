@@ -1,0 +1,26 @@
+mean photon energy per Ar-41 decay (Ch 32 data) .. 1283.64 keV
+energy per decay ................. 2.05662e-13 J
+concentration from lesson e-ar41 .. 2.0120e+04 Bq/m3
+infinite-cloud kerma rate  C E / rho .. 12.362 uGy/h
+half-space (ground) value at the surface = half .. 6.181 uGy/h
+beta energy per decay (not counted above) .. 464.01 keV
+ratio mean beta / mean photon energy .. 0.361
+Gamma_K Ar-41 (Chapter 32 key) ... 0.15572 uGy m2/(MBq h)
+energy balance over the two listed lines .. 12.362 uGy/h
+fraction of the mean photon energy carried by those lines .. 1.00000
+total mu/rho of air at 1293.64 keV (Ch 33, log-log) .. 0.05587 cm2/g
+linear total attenuation (mu/rho) rho .. 6.7322e-05 1/cm
+linear total attenuation, per metre .. 0.00673 1/m
+mean free path 1/mu .............. 148.5 m
+mu_en/rho of air at 1293.64 keV (log-log interpolation) .. 0.02643 cm2/g
+linear mu_en = (mu_en/rho) rho ... 0.00319 1/m
+point kernel over the cloud, 4 pi C Gamma_K / mu_en .. 12.361 uGy/h
+ratio to the energy balance ...... 1.0000
+radius of the sphere with the hall volume .. 9.847 m
+mu_en R .......................... 0.03136
+kerma at the centre of that cloud sphere .. 0.3817 uGy/h
+same as a fraction of the infinite cloud .. 0.03088
+small-R limit 4 pi C Gamma_K R ... 0.3877 uGy/h
+ACH 0.5: kerma rate scale  33.447 uGy/h
+ACH 2.0: kerma rate scale  12.362 uGy/h
+ACH 8.0: kerma rate scale   3.510 uGy/h

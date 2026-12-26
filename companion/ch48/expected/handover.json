@@ -1,0 +1,218 @@
+{
+ "balance.loop_temperature_rise": {
+  "value": 8.674263362164309,
+  "unit": "K",
+  "note": "P/(m cp) at 10 MW (tag b, TECDOC-233) and 1000 m3/h (tag b, TECDOC-643), water properties at 1.7 bar (tag a). The LOOP rise on the 1000 m3/h flow basis; Chapters 19 and 32 print channel rises on smaller flow bases, so the three rises are not interchangeable (lesson c3)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "balance.loop_mass_flow": {
+  "value": 275.8261111111111,
+  "unit": "kg/s",
+  "note": "density at 38.0 C (tag a) times 1000 m3/h (tag b)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "exchanger.effectiveness_design": {
+  "value": 0.5202190440410003,
+  "unit": "1",
+  "note": "duty 10 MW over C_min (T_hot_out = inlet temperature, tag b; secondary 30 C and 1200 m3/h, tag c, A-941); counterflow",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "exchanger.NTU_design": {
+  "value": 0.9956870876099969,
+  "unit": "1",
+  "note": "UA/C_min of the design rating; UA from the LMTD (lesson d)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "exchanger.UA_required": {
+  "value": 1147861.915575861,
+  "unit": "W/K",
+  "note": "duty over the counterflow LMTD; hot and cold capacity rates as in effectiveness_design",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "exchanger.plates_required": {
+  "value": 247.0,
+  "unit": "1",
+  "note": "smallest whole plate count whose UA reaches the requirement; plate 0.5 x 1.2 m, gap 3.0 mm, Nu constant 0.2 (all tag c, A-940; the Nu coefficient is a recalled value, U-470)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "pool.heat_up_time_constant": {
+  "value": 663.9675554944002,
+  "unit": "s",
+  "note": "pool heat capacity (200 m3, tag c, A-421 of Chapter 22) over the lumped conductance G = eps C_h/(1 - eps) (tag m); well-mixed assumption",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "pump.throttle_head_at_design": {
+  "value": 6.161964663215084,
+  "unit": "m",
+  "note": "head the throttling valve must burn at the design flow so that the pump curve meets the system curve (lesson e2); pump curve tag c, A-943",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "hammer.wave_speed": {
+  "value": 1187.9543225404682,
+  "unit": "m/s",
+  "note": "Korteweg speed with K_water 2.2 GPa (tag c, recalled, U-474), wall 6.0 mm (tag c, A-945) and pipe steel E = 193 GPa read from Chapter 24 materials24.ss304l (tag b)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "hammer.joukowsky_rise": {
+  "value": 4635565.560311945,
+  "unit": "Pa",
+  "note": "rho a dv for a sudden stop of the loop speed 3.93 m/s (flow tag b over the 0.30 m pipe, tag c, A-944; wave speed as in hammer.wave_speed); the pressure rise of an INSTANT closure, an upper bound for slower ones",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "coast.flow_time_constant": {
+  "value": 14.776716349805033,
+  "unit": "s",
+  "note": "hyperbolic coast-down time constant from the flywheel inertia and the shaft power (Chapter 22 pump, tag c, A-422)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "flywheel.disc_radius": {
+  "value": 0.4385388691638862,
+  "unit": "m",
+  "note": "solid steel disc of constant thickness, thickness/radius 0.25 and density 7850 kg/m3 (tag c, A-952)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "flywheel.disc_mass": {
+  "value": 519.9766183199705,
+  "unit": "kg",
+  "note": "same disc as flywheel.disc_radius",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "flywheel.centre_stress": {
+  "value": 14958583.192660535,
+  "unit": "Pa",
+  "note": "stress at the CENTRE of the disc, the largest one (the rim has (1 - nu)/4 rho omega2 R2, 0.42 of it): rho omega2 R2 (3 + nu)/8 for Poisson ratio 0.3 (tag c, recalled, U-474); no allowable stress is stated anywhere",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "drain.time_to_quarter_head": {
+  "value": 456.3888791538013,
+  "unit": "s",
+  "note": "Torricelli drain through a 0.2 m pipe, K = 2.5, from 2.0 m to one quarter of that head (tag c, A-947)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "siphon.crest_pressure": {
+  "value": 58200.6853157,
+  "unit": "Pa",
+  "note": "absolute pressure at the crest 1.0 m above the surface (tag c, A-947), atmospheric pressure at the surface and K_up of the leg",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "siphon.maximum_crest_height": {
+  "value": 6.295712434064509,
+  "unit": "m",
+  "note": "crest height at which the crest pressure reaches the IF97 vapour pressure (tag a) of the pool water; a physical limit of the siphon, not a design margin",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "boiloff.energy_to_uncover": {
+  "value": 318036370033.88135,
+  "unit": "J",
+  "note": "pool that has first lost 2.0 m of level (tag c, A-947): sensible heat of the 152 m3 left to 100 C plus latent heat of the water above the core top; hfg from the NIST saturation rows (tag a). Water volume 200 m3 of a 240 m3 geometric pool; structures and racks take 40 m3 (tag c, A-421), spread evenly below 2 m; packed at the bottom instead they give 19 % more. It bounds BOIL-OFF BY DECAY HEAT ONLY: no heat loss is in it, and evaporation without make-up can lower the level sooner (lesson g4, companion/ch48/expected/l_a_three.txt)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "layer.bulk_richardson_number": {
+  "value": 42.98447236282062,
+  "unit": "1",
+  "note": "g' h/U2 with the layer 55 C, thickness 1.5 m and return flow 0.05 m/s (tag c, A-950); NOT to be compared with 0.25: that value belongs to the gradient number, layer.gradient_richardson_number",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "layer.gradient_richardson_number": {
+  "value": 5.731262981709415,
+  "unit": "1",
+  "note": "g' delta/U2 with the interface thickness 0.2 m (tag c, A-950), same layer and return flow; the critical value 0.25 belongs to this number and is recalled (U-475)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "layer.holding_power": {
+  "value": 10520.1939551203,
+  "unit": "W",
+  "note": "extra heat over a cool pool: interface conduction plus the evaporation at the layer temperature minus the evaporation at 38 C (lesson h). No wall term: the 0.8 kW/K of A-421 already contains evaporation. Inputs: layer 55 C, thickness and interface (tag c, A-950); pool 38 C (tag c, A-421 of Chapter 22); room air, humidity, h_air and Lewis number (tag c, A-948); latent heat h_fg(T) derived in lesson g5 from the IF97 region-4 coefficients (tag b) and the water density rows (tag a), NOT the recalled 2.4 MJ/kg of A-948 (which would give about 1.3 % more)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "plume.buoyancy_flux_after_trip": {
+  "value": 0.00011416234532454852,
+  "unit": "m4/s3",
+  "note": "g beta P/(rho cp) one hour after a one-cycle trip, decay power on the ENDF/B-VIII.0 summation basis (Chapter 22, tag m)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "n16.pipe_inventory": {
+  "value": 5424819536108.331,
+  "unit": "Bq",
+  "note": "C0 Q/lambda: concentration at the core exit and flow through the CHANNELS (both Chapter 32, tag m), endless pipe, plug flow; using the whole loop flow instead would be 16.8 % higher",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "n16.decay_tank_factor_plug": {
+  "value": 0.0029294646065645305,
+  "unit": "1",
+  "note": "exp(-lambda tau), tau = 60 s (tag c, A-951)",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "n16.decay_tank_factor_mixed": {
+  "value": 0.1463499816806589,
+  "unit": "1",
+  "note": "1/(1 + lambda tau), same tau, one well-mixed tank",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "n16.decay_tank_factor_cells": {
+  "value": 0.012514256584767292,
+  "unit": "1",
+  "note": "(1 + lambda tau/N)^-N for N = 8 cells in series, same total volume",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ },
+ "n16.surface_kerma_per_concentration": {
+  "value": 0.7745974409150321,
+  "unit": "uGy/h per Bq/cm3",
+  "note": "uncollided air kerma at the water surface per unit concentration of a semi-infinite pool, photon lines >= 30 keV of Chapter 32 and NIST mu, mu_en (tag a). A LOWER bound: no buildup is applied and the book holds water buildup only to 2 MeV, so the looseness is not quantified",
+  "tag": "m",
+  "source": "Chapter 48 teaching models (register ch48, A-940 ... A-957)",
+  "retrieved": "2026-12-04"
+ }
+}

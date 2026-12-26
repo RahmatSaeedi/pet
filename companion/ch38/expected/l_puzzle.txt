@@ -1,0 +1,15 @@
+P(A) ............................. 0.0100
+P(B | A) = both / A .............. 0.1083
+P(B | not A) ..................... 0.00901
+P(A and B), record ............... 1.0833e-03
+A or B ........................... 227
+P(A or B) ........................ 0.01892
+expected both, independent ....... 1.20
+P(at least 13 | mean 1.2) ........ 5.66e-10
+U with beta 0.10 ................. 1.081e-03
+expected both with beta 0.10 ..... 12.97
+  independent part ............... 0.97
+  common part .................... 12.00
+beta solved from the record ...... 0.1002
+90 % interval of the mean behind 13 .. 7.7 to 20.7
+  as P(B|A) ...................... 0.064 to 0.172

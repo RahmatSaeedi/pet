@@ -1,0 +1,21 @@
+Lesson h-steels: thermal absorption of 304L against aluminium
+304L density (bulletin) .......... 8.03 g/cm3
+element   wt %  atom frac  Sigma_a 1/cm  share
+-------  -----  ---------  ------------  -----
+Fe       68.98     0.6795       0.15291  0.585
+Cr       19.00     0.2010       0.05390  0.206
+Ni       10.00     0.0937       0.03699  0.141
+Mn        1.50     0.0150       0.01756  0.067
+Si        0.50     0.0098       0.00015  0.001
+C         0.02     0.0009       0.00000  0.000
+Sigma_a 304L (nominal) ........... 0.2615 1/cm
+Sigma_a aluminium ................ 0.01392 1/cm
+ratio steel / aluminium .......... 18.79
+clad thickness (benchmark) ....... 0.38 mm
+absorbed in one Al clad, normal .. 0.00053
+absorbed in one steel clad, normal .. 0.00989
+304 conductivity at 293 K (NIST) .. 15.1 W/(m K)
+Sigma_a with Ni 8, Cr 18 wt % .... 0.2579 1/cm
+Sigma_a with Ni 12, Cr 20 wt % ... 0.2651 1/cm
+10 ppm boron: Sigma_a ............ 0.00343 1/cm
+  same as wt % of nickel ......... 0.93 %

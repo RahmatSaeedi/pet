@@ -1,0 +1,25 @@
+Chapter 49 hand-over: key, value, unit (all tag m)
+balance.heat_to_reject                                  1e+07 W
+secondary.range                                        7.2095 K
+secondary.hot_water_temperature                        37.209 degC
+air.design_inlet_enthalpy                               64171 J/kg
+tower.merkel_number_design                            0.73029 1
+tower.approach_design                                       8 K
+tower.air_mass_flow_design                             331.89 kg/s
+tower.max_liquid_to_gas_ratio                          2.6654 1
+tower.fan_power_design                                  67539 W
+climate.cold_water_at_wetbulb_band_top                 33.801 degC
+climate.cold_water_sensitivity_to_wetbulb             0.60449 K/K
+climate.exchanger_UA_ratio_at_wetbulb_band_top         1.7796 1
+cost.poppe_cold_water_excess_over_merkel              0.23905 K
+dry.NTU_sizing                                         1.1247 1
+dry.cold_water_on_design_day_of_wet_tower                  42 degC
+compare.conductance_ratio_dry_to_wet_at_dry_sizi        8.564 1
+water.evaporation                                      3.9323 kg/s
+water.evaporation_per_heat_rejected                    1415.6 kg/MWh
+water.blowdown_at_reference_cycles                     1.2187 kg/s
+water.makeup_at_reference_cycles                        5.243 kg/s
+water.drift_with_eliminator                          0.092074 kg/s
+drift.mass_fraction_removed                           0.94452 1
+scale.primary_return_rise_for_reference_film           6.7387 K
+legionella.growth_to_dilution_ratio_classroom          7.3129 1

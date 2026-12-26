@@ -1,0 +1,13 @@
+% Chapter 42: lesson e-tail: three shapes that the thirty numbers do not reject. Data: ch42-shape.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=9.6, ymin=3, ymax=17.5, xtick={0.3665,2.2504,3.3843,4.6001,6.9073,9.2103}, xticklabels={$2$,$10$,$30$,$100$,$1000$,$10\,000$}, xlabel={دوره بازگشت (سال)، روی محور گامبل}, ylabel={تراز آب (متر)}]
+    \addplot[s1] table[x=y, y=x0, col sep=comma] {data/ch42-shape.csv};
+    \addplot[s2] table[x=y, y=x1, col sep=comma] {data/ch42-shape.csv};
+    \addplot[s3] table[x=y, y=x2, col sep=comma] {data/ch42-shape.csv};
+    \draw[sLimit] (axis cs:3.38,3) -- (axis cs:3.38,14); \node[note, anchor=south] at (axis cs:3.38,14) {پایان داده};
+    \node[note, text=cInk, anchor=west] at (axis cs:9.35,8.9) {$\xi=0$}; \node[note, text=cInk, anchor=west] at (axis cs:9.35,11.5) {$\xi=0.1$}; \node[note, text=cInk, anchor=west] at (axis cs:9.35,16.6) {$\xi=0.2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

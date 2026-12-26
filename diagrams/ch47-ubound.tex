@@ -1,0 +1,11 @@
+% Chapter 47: kinematic upper bounds of Nq, data ch47-ubound.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{axis}[bookplot, width=105mm, height=60mm, xmode=log, log basis x=2, xmin=0.85, xmax=20, ymin=18, ymax=23, xtick={1,2,4,8,16}, xticklabels={$1$,$2$,$4$,$8$,$16$}, xlabel={شمار بلوک‌ها در هر طرف}, ylabel={$N_q$}]
+ \addplot[s1, mark=*, mark size=1.8pt] table[x=n, y=ub, col sep=comma] {data/ch47-ubound.csv};
+ \addplot[s2] table[x=n, y=exact, col sep=comma] {data/ch47-ubound.csv};
+ \node[note, text=cInk, anchor=west] at (axis cs:1.5,21.4) {کران بالا}; \node[note, text=cInk, anchor=south west] at (axis cs:0.95,18.4) {تعادل: $18.40$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

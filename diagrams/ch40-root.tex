@@ -1,0 +1,14 @@
+% Chapter 40: two supports with separate roots and with one root.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \o/\k in {8.4/a,0/b}{
+    \node[blk, minimum width=30mm, font=\bfseries] (\k t) at (\o+2.1,2.9) {ادعا};
+    \node[blkA, minimum width=28mm] (\k 1) at (\o+3.9,1.1) {محاسبه}; }
+  \node[blkC, minimum width=28mm] (a2) at (8.7,1.1) {دزیمتر روی دیوار}; \node[blkA, minimum width=28mm] (b2) at (0.3,1.1) {محاسبه دوم};
+  \node[blkA, minimum width=28mm] (ar) at (12.3,-0.9) {فعالیت، نسبت بدن}; \node[blkC, minimum width=28mm] (as) at (8.7,-0.9) {کالیبراسیون دزیمتر}; \node[blkWarn, minimum width=40mm] (br) at (2.1,-0.9) {همان فعالیت، زمان و ثابت کرما};
+  \draw[flow] (a1) -- (at); \draw[flow] (a2) -- (at); \draw[flow] (b1) -- (bt); \draw[flow] (b2) -- (bt);
+  \draw[flow] (ar) -- (a1); \draw[flow] (as) -- (a2); \draw[flow] (br) -- (b1); \draw[flow] (br) -- (b2);
+  \node[note, text=cInk] at (10.5,-2.1) {ریشه‌های جدا: $0.96$}; \node[note, text=cInk] at (2.1,-2.1) {نیمی از خطا مشترک: $0.89$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 20, lesson i-gap: rise factor of the water against the gap of one channel. Data: diagrams/data/ch20-gapflow.csv (lessons_figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=1.9, xmax=2.5, ymin=0.8, ymax=1.35,
+      xlabel={فاصله دو صفحه یک کانال $g$ ($\mathrm{mm}$)}, ylabel={ضریب افزایش دمای آب $F_b$},
+      xtick={1.9,2.0,2.13,2.23,2.33,2.5}, restrict x to domain=1.89:2.51,
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}]
+    \addplot[s1] table[x=g, y=rise, col sep=comma] {data/ch20-gapflow.csv};
+    \draw[sLimit] (axis cs:2.23,0.8) -- (axis cs:2.23,1) -- (axis cs:1.9,1);
+    \fill[cInk] (axis cs:2.23,1) circle (1.8pt) (axis cs:2.13,1.0782) circle (1.8pt) (axis cs:2.33,0.9307) circle (1.8pt);
+    \node[note, text=cInk, anchor=south west] at (axis cs:2.14,1.085) {$0.10\ \mathrm{mm}$ باریک‌تر: $1.078$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:2.34,0.935) {$0.10\ \mathrm{mm}$ گشادتر: $0.931$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

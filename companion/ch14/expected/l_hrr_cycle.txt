@@ -1,0 +1,23 @@
+The HRR cycle (benchmark 5 % step, ANL keff rods withdrawn)
+energy per cycle ................. 401.4 MWd
+full-power days per cycle ........ 40.14 d
+rho BOL, rho EOL (ANL) ........... 2083, 142 pcm
+swing over the cycle ............. 1941 pcm
+mean loss per full-power day ..... 48.4 pcm/d
+  in dollars (ANL 0.007275) ...... 0.0665 $/d
+teaching outage between cycles ... 7 d
+cycles per year .................. 7.749
+full-power days per year ......... 311.0 d
+time fraction at power ........... 0.8515
+energy per year .................. 3110 MWd
+equilibrium Xe, Sm worth (one group) .. -2131, -445 pcm
+excess at clean startup (no Xe) .. 4214 pcm
+excess 2 d after the first startup .. 2004 pcm
+excess at the end of cycle 1 ..... 144 pcm
+excess at the restart of cycle 2 .. 4019 pcm
+
+With the worth in the core (1.5 x the one-group worth)
+core worth: equilibrium Xe, Sm ... -3197, -668 pcm
+core worth: excess at clean startup .. 5280 pcm
+core worth: excess 2 d after it .. 2013 pcm
+core worth: excess at the restart of cycle 2 .. 4986 pcm

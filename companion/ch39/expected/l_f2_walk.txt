@@ -1,0 +1,11 @@
+Random walk, 2000000 particles, 40 steps, sigma = sqrt(2 K tau) = 20.000 m
+var(y) theory .................... 400.0000 m2
+var(y) sample .................... 399.8347 m2
+standard error of that variance .. 0.3998 m2
+(sample - theory) / se ........... -0.414
+
+P(z < 10 m) theory ............... 0.135905
+P(z < 10 m) walk ................. 0.135814
+standard error (binomial) ........ 0.000242
+(walk - theory) / se ............. -0.378
+particles N = 2000000; a fixed seed; the two z-scores are the check

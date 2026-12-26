@@ -1,0 +1,16 @@
+% Chapter 45: free body of the box
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \fill[cFill] (-1.2,-0.7) rectangle (7.6,0); \draw[line width=0.9pt] (-1.2,0) -- (7.6,0);
+  \draw[draw=c1, fill=c1!10, line width=0.8pt] (0,0) rectangle (6.4,3.6);
+  \fill[cInk] (3.2,2.0) circle (0.08);
+  \draw[flow, draw=c5] (3.2,2.0) -- (1.2,2.0) node[midway, above] {$F$};
+  \draw[flow] (3.2,2.0) -- (3.2,0.5) node[midway, right] {$W$};
+  \draw[flow, draw=c2] (6.0,0) -- (6.0,-1.15) node[below] {$T$};
+  \draw[flow, draw=c3] (0,-1.15) -- (0,-0.05); \node[note] at (0,-1.4) {لبه فشاری};
+  \draw[dimline] (7.1,0) -- (7.1,2.0) node[midway, right] {$h$}; \draw[draw=cRule] (3.3,2.0) -- (7.3,2.0);
+  \draw[dimline] (0,4.0) -- (6.4,4.0) node[midway, above] {$B$};
+  \draw[dimline] (0,-2.0) -- (6.0,-2.0) node[midway, below] {بازوی کشش، $\ell$};
+\end{tikzpicture}}
+\end{document}

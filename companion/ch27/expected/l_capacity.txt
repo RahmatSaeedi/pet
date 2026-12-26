@@ -1,0 +1,52 @@
+Lesson 9: capacity of the current irradiators (NEA/NDC/R(2023)1)
+reactor     per week  weeks  week x weeks  printed/yr
+----------  --------  -----  ------------  ----------
+BR-2            8600     29        249400      249400
+HFR             6200     38        235600      235600
+LVR-15          3000     30         90000       90000
+MARIA           2200     36         79200       79200
+MURR            3000     52        156000      156000
+OPAL            3200     44        140800      140800
+RA-3/RA-10       500     46         23000       23000
+SAFARI-1        3000     44        132000      130700
+RIAR             540     50         27000       27000
+KARPOV           350     48         16800       16800
+
+sum of weekly capacities ......... 30590 6-day Ci/wk
+sum of yearly (printed) .......... 1148500 6-day Ci/yr
+sum of weekly x weeks ............ 1149800 6-day Ci/yr
+yearly / 52 = average weekly ..... 22087 6-day Ci/wk
+demand (end-2022) ................ 10000 6-day Ci/wk
+demand per year .................. 520000 6-day Ci/yr
+demand + 35 % reserve ............ 13500 6-day Ci/wk
+
+nameplate / demand ............... 3.059
+average weekly / demand .......... 2.209
+average weekly / (demand + 35 %) .. 1.636
+share of yearly capacity at a demand-load .. 0.453
+
+N-1 on the weekly nameplate: lose the largest unit
+largest unit ..................... BR-2
+rest per week .................... 21990 6-day Ci/wk
+rest / demand .................... 2.199
+largest annual contributor ....... BR-2
+rest per year .................... 899100 6-day Ci/yr
+rest per year / demand per year .. 1.729
+HHI of weekly shares (10 units) .. 0.166
+
+the same without MURR
+sum of weekly capacities ......... 27590 6-day Ci/wk
+sum of yearly (printed) .......... 992500 6-day Ci/yr
+yearly / 52 ...................... 19087 6-day Ci/wk
+nameplate / demand ............... 2.759
+average weekly / demand .......... 1.909
+rest without the largest ......... 18990 6-day Ci/wk
+rest / demand .................... 1.899
+rest without the two largest ..... 12790 6-day Ci/wk
+
+processing capacity of the same report (Table 2)
+eight processors, weekly sum ..... 19090 6-day Ci/wk
+   / demand ...................... 1.909
+without MURR/NorthStar ........... 16090 6-day Ci/wk
+   / demand ...................... 1.609
+   and without the largest ....... 11090

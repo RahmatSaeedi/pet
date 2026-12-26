@@ -1,0 +1,16 @@
+% Chapter 32: Ba-140 and La-140 from pure Ba-140 (data/ch32-chain.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=64mm, width=118mm, ymode=log, xmin=0, xmax=40, ymin=0.05, ymax=1.3, ytick={0.1,1}, yticklabels={$0.1$,$1$}, clip=true, xlabel={زمان ($\mathrm{d}$)}, ylabel={فعالیت نسبت به باریم در آغاز}]
+    \addplot[s1] table[x=d, y=ba, col sep=comma] {data/ch32-chain.csv};
+    \addplot[s2] table[x=d, y=la, col sep=comma] {data/ch32-chain.csv};
+    \addplot[s4] table[x=d, y=lafree, col sep=comma] {data/ch32-chain.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] coordinates {(5.655,0.7354)};
+    \node[note, anchor=south west] at (axis cs:6,0.76) {بیشینه لانتانیم، روز $5.7$};
+    \node[note, anchor=north east] at (axis cs:24,0.26) {باریم ۱۴۰};
+    \node[note, anchor=south west] at (axis cs:26,0.30) {لانتانیم ۱۴۰};
+    \node[note, anchor=west] at (axis cs:6.6,0.075) {لانتانیم بدون باریم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

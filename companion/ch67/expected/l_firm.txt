@@ -1,0 +1,29 @@
+share of random programmes that leave at least one pair out (40000 programmes
+  each)
+orgs  room  fewest  pair bound  seat bound  ten, random  ten, campus always
+----  ----  ------  ----------  ----------  -----------  ------------------
+6        3       6           5           6        0.854               1.000
+6        4       3           3           3        0.084               0.255
+6        5       3           2           3        0.000               0.001
+7        3       7           7           7        0.999               1.000
+7        4       5           4           4        0.511               0.857
+7        5       3           3           3        0.031               0.088
+8        3      11          10          11        1.000               1.000
+8        4       6           5           6        0.936               0.999
+8        5       4           3           4        0.270               0.514
+9        3      12          12          12        1.000               1.000
+9        4       8           6           7        0.999               1.000
+9        5       5           4           4        0.732               0.934
+
+seven organisations, rooms of four, number of exercises n
+n   random  campus always
+--  ------  -------------
+5    0.996          1.000
+7    0.888          0.992
+10   0.515          0.856
+15   0.122          0.429
+20   0.024          0.166
+30   0.001          0.018
+largest standard error ........... 0.0025
+one given pair, n = 10, random: (5/7)^10 .. 0.0346
+21 pairs, mean number left out ... 0.726

@@ -1,0 +1,24 @@
+% Chapter 20: Darcy friction factor of the HRR channel (alpha 0.0335) vs Re:
+% Shah-London laminar, Blasius, Colebrook smooth and the curve the programs
+% use (laminar to 2200, PLTEMP bridge to 3000, Blasius above).
+% Data: diagrams/data/ch20-moody.csv (lessons_bc.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1000, xmax=100000,
+      ymin=0.015, ymax=0.2, unbounded coords=jump,
+      xlabel={عدد رینولدز $\mathrm{Re}$}, ylabel={ضریب اصطکاک دارسی $f$},
+      legend pos=north east, legend columns=2, ytick={0.02,0.03,0.05,0.1},
+      yticklabels={0.02,0.03,0.05,0.1}, log ticks with fixed point]
+    \addplot[s4, line width=3pt, opacity=0.35] table[x=re, y=chan, col sep=comma] {data/ch20-moody.csv};
+    \addplot[s1] table[x=re, y=lam, col sep=comma] {data/ch20-moody.csv};
+    \addplot[s2] table[x=re, y=blas, col sep=comma] {data/ch20-moody.csv};
+    \addplot[s3] table[x=re, y=cole, col sep=comma] {data/ch20-moody.csv};
+    \legend{{منحنی برنامه‌ها}, {آرام $91.84/\mathrm{Re}$}, {بلازیوس}, {کول‌بروک صاف}}
+    \draw[sLimit] (axis cs:20935,0.015) -- (axis cs:20935,0.09);
+    \node[note, anchor=south east] at (axis cs:19500,0.021) {کانال رآکتور همایون};
+    \node[note, anchor=north] at (axis cs:1500,0.045) {آرام};
+    \node[note, anchor=south] at (axis cs:2600,0.046) {گذار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

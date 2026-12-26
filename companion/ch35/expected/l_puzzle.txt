@@ -1,0 +1,40 @@
+P(12 zeros) with no dose at all .. 0.540
+P(12 zeros) with the invented 0.18 mSv .. 0.182
+equal monthly dose, 5 percent chance of 12 zeros (mSv) .. 0.0248
+the same per year (mSv) .......... 0.297
+the same per year, 50 percent chance (mSv) .. 0.019
+z of the monthly condition ....... 0.769
+P of one month zero at that dose .. 0.7791
+12 x L_D (mSv) ................... 1.117
+
+the same dose concentrated in k months: largest hidden year, 5 percent
+k   mSv/a
+--  -----
+1   0.085
+2   0.125
+3   0.155
+6   0.219
+12  0.297
+
+twelve zeros written as 0 (mSv/a) .. 0.000
+twelve zeros written as L_C/2 (mSv/a) .. 0.279
+twelve zeros written as L_C (mSv/a) .. 0.558
+
+simulated years until one with 12 zeros .. 7
+its net readings (mSv):
+-0.012 +0.025 +0.042 +0.024 -0.024 +0.010
+-0.002 +0.011 -0.003 +0.001 +0.025 +0.007
+sum of the readings kept (mSv) ... 0.104
+sigma of that sum (mSv) .......... 0.098
+mean sum of years selected for 12 zeros, 0.18 true (mSv) .. 0.096
+
+hidden year as effective dose, front (mSv) .. 0.245
+hidden year / constraint 3 mSv ... 0.099
+
+two workplaces of 100 people, each person either 0 or 0.30 mSv a year
+10 people with 0.30: zero records with 0, with 0.30, share .. 48.6  0.5  0.010
+90 people with 0.30: zero records with 0, with 0.30, share .. 5.4  4.3  0.445
+
+passes a year, badge dose of each (uSv) .. 4500  0.040
+badge rate at 1 m from a fresh patient (uSv/h) .. 26.2
+seconds at 1 m that give it ...... 5.5

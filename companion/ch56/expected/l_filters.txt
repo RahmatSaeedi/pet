@@ -1,0 +1,9 @@
+Oil carry-over through series filters (A-1105)
+stage  penetration  mg/m3 after
+-----  -----------  -----------
+1             0.05         0.15
+2             0.01       0.0015
+3            0.001      1.5e-06
+product of the three ............. 5.000e-07
+ng/m3 after stage 3 .............. 1.5 ng/m3
+ratio of last to first stage ..... 0.02

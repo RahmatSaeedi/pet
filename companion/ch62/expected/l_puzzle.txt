@@ -1,0 +1,53 @@
+Ten orders; every supplier on time with probability 0.90 (A-1237)
+scatter 20 d; harbour closes with 0.05 and adds 60 d to all
+
+quantity                          independent  one harbour
+--------------------------------  -----------  -----------
+planned margin, d                     25.6310      31.6536
+one item on time, harbour open         0.9000       0.9433
+one item on time, harbour closed       0.0429       0.0782
+all ten on time                        0.3487       0.5297
+  one supplier made perfect            0.3874       0.5615
+  five orders in place of ten          0.5905       0.7094
+  all ordered 21 d earlier             0.9056       0.9105
+  second harbour, same dates           0.3487       0.5575
+five or more late                      0.0016       0.0501
+mean delay of the opening, d           7.5355       6.9868
+  all ordered 21 d earlier, d          0.6516       2.1539
+  second harbour, d                    7.5355       4.2429
+  both, d                              0.6516       0.2608
+
+One input at a time, -50 to +50 per cent: does the statement hold?
+earlier beats a second harbour (on time): always
+late more likely than on time (independent): fails n-50 late-50
+with the harbour, all on time is MORE likely: always
+with the harbour, half or more late is more likely: always
+  ... at least ten times more likely: fails n-50 late+50
+earlier > half the orders > one perfect (indep.): always
+earlier > half the orders > one perfect (harbour): always
+one perfect supplier adds less than 0.1 (both): always
+all earlier: more delay left with the harbour: always
+all earlier: harbour is most of the delay left: always
+
+All inputs at once, uniform, 2000 cases: share of cases in which it holds
+statement                                            10 %   25 %   50 %
+--------------------------------------------------  -----  -----  -----
+earlier beats a second harbour (on time)            1.000  1.000  0.966
+late more likely than on time (independent)         1.000  0.972  0.772
+with the harbour, all on time is MORE likely        1.000  1.000  1.000
+with the harbour, half or more late is more likely  1.000  1.000  1.000
+  ... at least ten times more likely                1.000  0.888  0.742
+earlier > half the orders > one perfect (indep.)    1.000  1.000  0.993
+earlier > half the orders > one perfect (harbour)   1.000  1.000  0.998
+one perfect supplier adds less than 0.1 (both)      1.000  1.000  1.000
+all earlier: more delay left with the harbour       1.000  1.000  0.999
+all earlier: harbour is most of the delay left      1.000  0.997  0.864
+
+Another shape, same record 0.90: delay exponential with mean 20 d after a
+fixed earliest day (independent orders)
+remedy                       normal  exponential
+---------------------------  ------  -----------
+all ten on time              0.3487       0.3487
+one supplier made perfect    0.3874       0.3874
+five orders in place of ten  0.5905       0.5905
+all ordered 21 d earlier     0.9056       0.7003

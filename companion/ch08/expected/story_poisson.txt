@@ -1,0 +1,5 @@
+Hydrogen, Sa/Ss = 0.05 constant, 10 keV -> 1 eV
+mean number of collisions 1 + u .. 10.21
+c to the mean number ............. 0.6076
+average of c^(1+k), k Poisson .... 0.61423
+closed form c exp(-(1-c)u) ....... 0.61423

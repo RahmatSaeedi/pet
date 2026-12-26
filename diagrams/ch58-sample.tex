@@ -1,0 +1,13 @@
+% Chapter 58: chance that a random sample finds at least one unit
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=112mm, height=68mm, xmin=0, xmax=100, ymin=0, ymax=1.12, ytick={0,0.2,...,1}, xlabel={شمار باکتری در دسته}, ylabel={احتمال دیده شدن آلودگی}]
+    \addplot[s3] table[x=N, y=s50, col sep=comma] {data/ch58-sample.csv};
+    \addplot[s2] table[x=N, y=s10, col sep=comma] {data/ch58-sample.csv};
+    \addplot[s1] table[x=N, y=s3, col sep=comma] {data/ch58-sample.csv};
+    \node[text=cInk, anchor=south west] at (axis cs:8,1.0) {نصف ویال}; \node[text=cInk, anchor=west] at (axis cs:23,0.80) {یک‌دهم}; \node[text=cInk, anchor=west] at (axis cs:45,0.66) {سه صدم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

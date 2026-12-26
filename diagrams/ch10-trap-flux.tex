@@ -1,0 +1,25 @@
+% Chapter 10: radial fast and thermal flux and the power density in the
+% equivalent HRR cylinder with the benchmark water trap (WE 10-3), relative
+% to the fuel-average thermal flux / fuel-average power density.
+% Data: diagrams/data/ch10-trap-flux.csv (companion/ch10/we3_trap.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=47, ymin=0, ymax=7.5,
+      xtick={0,5,10,15,20,25,30,35,40,45}, ytick={0,1,2,3,4,5,6,7},
+      xlabel={شعاع $r$ (cm)}, ylabel={نسبت به $\bar\phi_2$ سوخت}]
+    \fill[c1!22] (axis cs:0,0) rectangle (axis cs:4.456,7.5);
+    \fill[c4!8] (axis cs:4.456,0) rectangle (axis cs:22.72,7.5);
+    \fill[c1!10] (axis cs:22.72,0) rectangle (axis cs:47,7.5);
+    \addplot[s1] table[x=r, y=f1, col sep=comma] {data/ch10-trap-flux.csv};
+    \addplot[s2] table[x=r, y=f2, col sep=comma] {data/ch10-trap-flux.csv};
+    \legend{شار سریع $\phi_1$, شار حرارتی $\phi_2$}
+    \node[note, anchor=south] at (axis cs:2.23,7.5) {تله شار};
+    \node[note, anchor=south] at (axis cs:35,7.5) {بازتابنده آب};
+    \node[note, anchor=south] at (axis cs:13.6,7.5) {سوخت};
+    \node[note, anchor=west] at (axis cs:2.2,6.75) {$\phi_2$};
+    \node[note, anchor=south] at (axis cs:12.6,5.3) {$\phi_1$};
+    \node[note, anchor=west] at (axis cs:26.2,2.5) {بیشینه شار حرارتی در بازتابنده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,25 @@
+closed form ...................... 8.2982e-05
+Markov chain (3 states, exponentials) .. 8.2982e-05
+Monte Carlo ...................... 7.9000e-05
+MC standard error of that estimator .. 6.28e-06
+histories ........................ 2,000,000
+MC minus closed, in standard errors .. -0.63
+
+P(grid still down at 24 h) ....... 2.479e-03
+P(diesel down at 24 h) ........... 3.348e-02
+
+blackout frequency, one diesel ... 1.660e-05 per a
+blackout probability, two diesels, beta 0.10 .. 1.055e-05
+blackout frequency, two diesels .. 2.110e-06 per a
+expected loss events in 30 a ..... 6.0
+P(at least one in 30 a) .......... 0.9975
+
+optimal test interval sqrt(2 t_d / lam) .. 1414.2 h
+Chapter 38's published value ..... 1414.2 h
+mean unavailability at that interval .. 7.070e-04
+small-argument form lam T / 2 + t_d / T .. 7.071e-04
+
+hand figures of the lesson, recomputed here
+histories that ended in a blackout .. 158
+relative standard error of the estimate .. 8.0 %
+histories for 1 % at the closed-form value .. 1.21e+08

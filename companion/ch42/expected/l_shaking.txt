@@ -1,0 +1,29 @@
+moment magnitude: M0 = 10^(1.5 M + 9.1) N m
+M     M0 [N m]   M0/M0(5)
+---  ---------  ---------
+5.0  3.981e+16          1
+6.0  1.259e+18      31.62
+7.0  3.981e+19       1000
+8.0  1.259e+21  3.162e+04
+one magnitude unit = factor 31.6228 in moment; two = 1000
+
+Newmark against the exact steady-state amplitude, T = 1 s, zeta = 0.05
+r=Om/w     exact  Newmark   rel diff
+------  --------  -------  ---------
+0.5      1.33038  1.33053   1.15e-04
+1.0     10.00000  9.99911  -8.88e-05
+2.0      0.33260  0.33321   1.84e-03
+
+synthetic accelerogram: 4000 samples, dt = 0.005 s, PGA = 0.300 g
+T [s]  SA [g]  SA/PGA
+-----  ------  ------
+0.05   0.6017   2.006
+0.10   0.7932   2.644
+0.20   0.7564   2.521
+0.30   0.7365   2.455
+0.50   0.3036   1.012
+0.75   0.1300   0.433
+1.00   0.0734   0.245
+2.00   0.0141   0.047
+4.00   0.0026   0.009
+largest ordinate at T = 0.1 s; SA/PGA = 2.64

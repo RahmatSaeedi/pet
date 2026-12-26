@@ -1,0 +1,30 @@
+WE 69-1: cost of a delivered GBq and break-even volume, three rates
+rate  crf(20)  capital cu/a  B per dose  per GBq  A per dose  break-even Q
+----  -------  ------------  ----------  -------  ----------  ------------
+0.05  0.08024       1123396      816.09   3264.4      503.92          9203
+0.07  0.09439       1321501      862.05   3448.2      510.16          9825
+0.08  0.10185       1425931      886.28   3545.1      513.42         10154
+
+demand (Chapter 1 need via Chapter 5) .. 4310 doses/a
+break-even over demand at 0.05 ... 2.135
+break-even over demand at 0.08 ... 2.356
+break-even rise from 0.05 to 0.08 .. 0.1034
+B per dose, 0.08 over 0.05 ....... 0.0860
+Chapter 5 printed break-even (rate 0.08) .. 10154 doses/a
+
+Chapter 5's three options over their own lives (rates 0.05 and 0.08)
+option  rate  life a  PV costs Mcu  cost/dose
+------  ----  ------  ------------  ---------
+A       0.05      15         22.54     503.92
+A       0.08      15         18.94     513.42
+B       0.05      20         43.83     816.09
+B       0.08      20         37.50     886.28
+C       0.05      40        537.87    7272.92
+C       0.08      40        453.11    8816.15
+Row C puts the WHOLE reactor on FDG doses; Chapter 5 charges share 0.0
+reactor share charged to FDG (Chapter 5) .. 0.0
+C charged that share: cost per dose = B's, at 0.08 .. 886.28 cu
+C with the whole reactor on FDG, at 0.08 .. 8816.15 cu
+   that over B's ................. 9.95
+PV of costs: A over B at 0.08 .... 0.5050
+cost per dose: A over B at 0.08 .. 0.5793

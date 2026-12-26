@@ -1,0 +1,10 @@
+Mirshak CHF for the HRR hot channel (heated-exit subcooling)
+velocity U ....................... 3.064 m/s
+exit subcooling T_sat - T_out .... 58.16 K
+exit pressure .................... 1.5500 bar
+factors (1+0.1198U), (1+0.00914dT) .. 1.3671  1.5316
+factor (1+0.19P) ................. 1.2945
+q_CHF = 1.51 x product ........... 4.093 MW/m2
+peak heat flux of the hot channel .. 0.5778 MW/m2
+CHF ratio (Mirshak) .............. 7.083
+data range U, P .................. 1.52-13.72 m/s, 1.7-5.8 bar

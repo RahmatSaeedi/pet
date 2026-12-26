@@ -1,0 +1,29 @@
+mu of concrete at 0.5 MeV, no coherent (Chapter 33) .. 0.20402 1/cm
+histories per case ............... 3000000
+nothing under the plug, cover 20 cm: transmission .. 0.05221 +- 0.00016
+    (build-up 6.95)
+nothing under the plug, cover 26 cm: transmission .. 0.01976 +- 0.00009
+    (build-up 9.96)
+nothing under the plug, cover 29 cm: transmission .. 0.01215 +- 0.00009
+    (build-up 11.82)
+nothing under the plug, cover 31 cm: transmission .. 0.00878 +- 0.00008
+    (build-up 13.22)
+nothing under the plug, cover 33 cm: transmission .. 0.00614 +- 0.00006
+    (build-up 14.29)
+  one hundredth reached at ....... 30.20 +- 0.06 cm
+concrete under the plug, cover 20 cm: transmission .. 0.05587 +- 0.00016
+    (build-up 7.44)
+concrete under the plug, cover 26 cm: transmission .. 0.02069 +- 0.00011
+    (build-up 10.43)
+concrete under the plug, cover 29 cm: transmission .. 0.01265 +- 0.00008
+    (build-up 12.31)
+concrete under the plug, cover 31 cm: transmission .. 0.00902 +- 0.00010
+    (build-up 13.59)
+concrete under the plug, cover 33 cm: transmission .. 0.00646 +- 0.00007
+    (build-up 15.03)
+  one hundredth reached at ....... 30.39 +- 0.06 cm
+histories per point case ......... 15000000
+point, concrete behind too: build-up at 4 mean free paths .. 9.303 +- 0.056
+point, nothing behind: build-up at 4 mean free paths .. 7.683 +- 0.044
+wide normal beam, nothing behind (Chapter 33's slab run, l_line.py) .. 5.218
+missing concrete takes; shape of the source takes .. 17 +- 1 %; 32 %

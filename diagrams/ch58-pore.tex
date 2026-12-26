@@ -1,0 +1,12 @@
+% Chapter 58: pressure at which air opens a wet capillary, against its diameter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, xmode=log, ymode=log, width=112mm, height=66mm, xmin=0.1, xmax=30, ymin=5, ymax=3000, xtick={0.2,1,5,20}, xticklabels={$0.2$,$1$,$5$,$20$}, ytick={10,100,1000}, yticklabels={$10$,$100$,$1000$}, xlabel={قطر منفذ ($\mathrm{\mu m}$)}, ylabel={اختلاف فشار لازم ($\mathrm{kPa}$)}]
+    \addplot[s1, domain=0.1:30, samples=20] {288/x};
+    \fill[c1] (axis cs:0.2,1440) circle (2pt) (axis cs:5,57.6) circle (2pt);
+    \node[text=cInk, anchor=west] at (axis cs:0.25,1500) {منفذ سالم}; \node[text=cInk, anchor=south west] at (axis cs:5.2,62) {پارگی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

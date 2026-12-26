@@ -1,0 +1,91 @@
+DS-IV tasks 4 (heat), 5 and 6
+
+Task 4: heat of the capsules, and the best irradiation time
+TeO2, W/g (Ch 23) ................ 3.698
+Lu2O3: photon, W/g ............... 8.482
+Lu2O3: neutron, W/g .............. 0.037
+Lu2O3: own reactions, W/g (Ch 23) .. 13.061
+Lu2O3: total, W/g (Ch 23) ........ 21.580
+Lu-176 atom fraction, Ch 23 ...... 0.80
+Lu-176 atom fraction, Ch 26 ...... 0.60
+rate behind the Ch 23 value, 1/s .. 2.795e-07
+  trap centre over trap mean ..... 1.783
+  self-shielding already in it ... 0.264
+our rate at the trap centre, 1/s .. 3.204e-07
+own reactions, rescaled, W/g ..... 11.227
+total, rescaled, W/g ............. 19.746
+  against Ch 23, percent (base Ch 23) .. -8.5
+oxide of 10 mg Lu, mg ............ 11.37
+capsule, W: Ch 23 heating ........ 0.245
+capsule, W: rescaled ............. 0.224
+Lu-177: T_ref, d ................. 7.00
+  T*, d .......................... 2.99
+  A(T*)/A(T_ref) ................. 0.5962
+  activity per place-day at T*, percent .. +19.39
+I-131: T_ref, d .................. 5.00
+  T*, d .......................... 4.47
+  A(T*)/A(T_ref) ................. 0.9136
+  activity per place-day at T*, percent .. +0.20
+Cu-64: T_ref, d .................. 2.00
+  T*, d .......................... 0.98
+  A(T*)/A(T_ref) ................. 0.7779
+  activity per place-day at T*, percent .. +18.15
+
+Task 5: the fission route, counting only
+Mo-99 per MW after 5 d, Ci ....... 36688
+six-day factor after 12 h ........ 0.1939
+six-day Ci per MW ................ 7115
+world weekly demand, six-day Ci .. 10000
+least fission power, MW .......... 1.4055
+  with 80 % kept in processing, MW .. 1.757
+  with 7 d of irradiation, MW .... 1.215
+natural Mo for one six-day Ci, g .. 2.254
+  for the world demand, kg per week .. 22.5
+U-235 fissioned per week, g ...... 7.346
+core U-235 per week, g ........... 67.21
+  share, percent ................. 10.93
+capsule, 5 g natural Mo, 7 d, Ci .. 11.436
+  six-day Ci ..................... 2.2179
+12 places (step): batches per cycle .. 5
+  six-day Ci per cycle ........... 133.1
+  six-day Ci per week ............ 19.76
+  share of the demand, percent ... 0.198
+12 places (hot): batches per cycle .. 4
+  six-day Ci per cycle ........... 106.5
+  six-day Ci per week ............ 18.62
+  share of the demand, percent ... 0.186
+fissions per s per MW, benchmark .. 3.100e+16
+  Ch 6 energy per fission ........ 3.216e+16
+
+Task 6: what else is in the vial
+N-13 after 1 h at 50 uA, GBq ..... 1.228
+  over F-18 ...................... 0.00962
+N-13 of the hospital run, GBq .... 0.912
+  over F-18 at 10:00 ............. 0.02004
+  over F-18 at 11:30 ............. 6.733e-05
+Lu-177m/Lu-177, end of irradiation .. 1.9971e-04
+  at delivery, 60 h (Ch 25) ...... 2.5643e-04
+  at delivery, by hand ........... 2.5643e-04
+  after 21 d ..................... 1.631e-03
+  doubling time, d ............... 6.93
+detection limit as a ratio ....... 3.109e-06
+  expected over limit at delivery .. 82.5
+Cu-64 purity, all radionuclides .. 0.99154
+Cu-64 purity, copper only ........ 0.99923
+dose calibrator U (k = 2), percent .. 3.472
+  systematic share of variance, percent .. 99.1
+  U of the 17.42 GBq, GBq ........ 0.605
+HPGe U (k = 2), percent .......... 2.752
+Lu-177 vial of Ch 30, two instruments (k = 1)
+dose calibrator, before, GBq ..... 1.8422
+  u, GBq ......................... 0.0319
+factor for the height of the vial .. 1.0899
+dose calibrator, after, GBq ...... 2.0078
+  u, GBq ......................... 0.0401
+germanium, GBq ................... 2.0042
+  u, GBq ......................... 0.0279
+gap before, percent of germanium .. -8.08
+  normalised ..................... -3.83
+gap after, percent of germanium .. +0.18
+  normalised ..................... +0.07
+guide over our hour, percent (base ours) .. +30.4

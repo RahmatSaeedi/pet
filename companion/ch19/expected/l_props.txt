@@ -1,0 +1,11 @@
+material              k W/mK  rho kg/m3  cp J/kgK  alpha m2/s
+-------------------  -------  ---------  --------  ----------
+meat LEU (UAlx-Al)    50.000     6108.0     340.0   2.408e-05
+meat HEU             158.000          -         -           -
+clad Al              180.000     2699.0     892.0   7.477e-05
+oxide (boehmite)       2.250          -         -           -
+water 40 C, 1.7 bar    0.629      992.2    4179.2   1.516e-07
+clad / water conductivity ........ 286
+clad / oxide conductivity ........ 80.0
+meat conduction time a^2/alpha ... 2.701 ms
+clad conduction time t_c^2/alpha .. 1.931 ms

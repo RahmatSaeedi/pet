@@ -1,0 +1,14 @@
+WE 54-1: fire-load density of the radiopharmacy laboratory
+wood: 250 kg x 17 MJ/kg .......... 4250.0 MJ
+paper: 120 kg x 17 MJ/kg ......... 2040.0 MJ
+polyethylene: 60 kg x 43 MJ/kg ... 2580.0 MJ
+ethanol: 12 kg x 27 MJ/kg ........ 324.0 MJ
+total fire load .................. 9194.0 MJ
+floor area ....................... 60.0 m2
+fire-load density ................ 153.23 MJ/m2
+wood-equivalent mass per m2 ...... 9.014 kg/m2
+wood -20 % ....................... 139.07 MJ/m2
+wood +20 % ....................... 167.40 MJ/m2
+without the 12 kg of ethanol ..... 147.83 MJ/m2
+area 80 m2 instead of 60 ......... 114.92 MJ/m2
+burn time at the opening-limited rate .. 35.19 min

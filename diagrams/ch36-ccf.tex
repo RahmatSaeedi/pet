@@ -1,0 +1,15 @@
+% Chapter 36: unavailability of one-of-two and two-of-three against beta. Data: ch36-ccf.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=0.2, ymin=5e-5, ymax=2e-2, xtick={0,0.05,0.1,0.15,0.2}, x tick label style={/pgf/number format/.cd,fixed,precision=2},
+      xlabel={سهم علت مشترک $\beta$}, ylabel={عدم دسترس‌پذیری هنگام نیاز}]
+    \addplot[s1] table[x=beta, y=one_oo_two, col sep=comma] {data/ch36-ccf.csv};
+    \addplot[s2] table[x=beta, y=two_oo_three, col sep=comma] {data/ch36-ccf.csv};
+    \addplot[sLimit] table[x=beta, y=one_train, col sep=comma] {data/ch36-ccf.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.01,1.05e-2) {یک شیر};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.075,1.15e-3) {دو از سه};
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.05,5.3e-4) {یک از دو};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,47 @@
+% Chapter 47: map; five columns, supplementary lessons dashed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\tikzset{lesson/.style={blk, minimum width=25mm, text width=23.5mm, minimum height=8mm, align=center, font=\footnotesize, inner sep=1mm},
+ extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+\node[blkA, minimum width=25mm, text width=23mm] (h0) at (11.4,0) {زمین و آب آن};
+\node[lesson, draw=c1] (n00) at (11.4,-1.35) {وزن مخصوص خاک}; \draw[cInkB, line width=0.5pt] (h0) -- (n00);
+\node[lesson, draw=c1] (n01) at (11.4,-2.4000000000000004) {تنش مؤثر}; \draw[cInkB, line width=0.5pt] (n00) -- (n01);
+\node[lesson, draw=c1] (n02) at (11.4,-3.45) {سطح آب بالا می‌آید}; \draw[cInkB, line width=0.5pt] (n01) -- (n02);
+\node[lesson, draw=c1] (n03) at (11.4,-4.5) {زاویه اصطکاک}; \draw[cInkB, line width=0.5pt] (n02) -- (n03);
+\node[extra, draw=c1] (n04) at (11.4,-5.550000000000001) {دقت زاویه}; \draw[cInkB, line width=0.5pt] (n03) -- (n04);
+\node[extra, draw=c1] (n05) at (11.4,-6.6) {نمونه و گمانه}; \draw[cInkB, line width=0.5pt] (n04) -- (n05);
+\node[blkB, minimum width=25mm, text width=23mm] (h1) at (8.55,0) {بار می‌رسد};
+\node[lesson, draw=c2] (n10) at (8.55,-1.35) {ظرفیت باربری}; \draw[cInkB, line width=0.5pt] (h1) -- (n10);
+\node[extra, draw=c2] (n11) at (8.55,-2.4000000000000004) {$N_q$ و $N_c$}; \draw[cInkB, line width=0.5pt] (n10) -- (n11);
+\node[extra, draw=c2] (n12) at (8.55,-3.45) {$N_\gamma$}; \draw[cInkB, line width=0.5pt] (n11) -- (n12);
+\node[extra, draw=c2] (n13) at (8.55,-4.5) {پخش فشار}; \draw[cInkB, line width=0.5pt] (n12) -- (n13);
+\node[blkC, minimum width=25mm, text width=23mm] (h2) at (5.7,0) {رس و زمان};
+\node[lesson, draw=c3] (n20) at (5.7,-1.35) {اندازه نشست}; \draw[cInkB, line width=0.5pt] (h2) -- (n20);
+\node[lesson, draw=c3] (n21) at (5.7,-2.4000000000000004) {زمان نشست}; \draw[cInkB, line width=0.5pt] (n20) -- (n21);
+\node[extra, draw=c3] (n22) at (5.7,-3.45) {نشست ماسه}; \draw[cInkB, line width=0.5pt] (n21) -- (n22);
+\node[extra, draw=c3] (n23) at (5.7,-4.5) {اختلاف نشست}; \draw[cInkB, line width=0.5pt] (n22) -- (n23);
+\node[blkD, minimum width=25mm, text width=23mm] (h3) at (2.85,0) {آب در زمین و باران};
+\node[lesson, draw=c4] (n30) at (2.85,-1.35) {نشت زیر دیوار}; \draw[cInkB, line width=0.5pt] (h3) -- (n30);
+\node[lesson, draw=c4] (n31) at (2.85,-2.4000000000000004) {شناوری مخزن}; \draw[cInkB, line width=0.5pt] (n30) -- (n31);
+\node[lesson, draw=c4] (n32) at (2.85,-3.45) {باران تا لوله}; \draw[cInkB, line width=0.5pt] (n31) -- (n32);
+\node[lesson, draw=c4] (n33) at (2.85,-4.5) {شب بارانی}; \draw[cInkB, line width=0.5pt] (n32) -- (n33);
+\node[lesson, draw=c4] (n34) at (2.85,-5.550000000000001) {حجم ذخیره}; \draw[cInkB, line width=0.5pt] (n33) -- (n34);
+\node[extra, draw=c4] (n35) at (2.85,-6.6) {چاه کنار گود}; \draw[cInkB, line width=0.5pt] (n34) -- (n35);
+\node[extra, draw=c4] (n36) at (2.85,-7.65) {مسیر آلودگی}; \draw[cInkB, line width=0.5pt] (n35) -- (n36);
+\node[extra, draw=c4] (n37) at (2.85,-8.700000000000001) {دبی لوله}; \draw[cInkB, line width=0.5pt] (n36) -- (n37);
+\node[extra, draw=c4] (n38) at (2.85,-9.75) {خاک‌ریز دیگر}; \draw[cInkB, line width=0.5pt] (n37) -- (n38);
+\node[blkWarn, minimum width=25mm, text width=23mm] (h4) at (0.0,0) {آب آلوده؛ بار چرخ};
+\node[lesson, draw=c5] (n40) at (0.0,-1.35) {تمیز و آلوده}; \draw[cInkB, line width=0.5pt] (h4) -- (n40);
+\node[lesson, draw=c5] (n41) at (0.0,-2.4000000000000004) {آب آتش‌نشانی}; \draw[cInkB, line width=0.5pt] (n40) -- (n41);
+\node[lesson, draw=c5] (n42) at (0.0,-3.45) {دو دریچه}; \draw[cInkB, line width=0.5pt] (n41) -- (n42);
+\node[extra, draw=c5] (n43) at (0.0,-4.5) {حد آشکارسازی}; \draw[cInkB, line width=0.5pt] (n42) -- (n43);
+\node[extra, draw=c5] (n44) at (0.0,-5.550000000000001) {چرخ}; \draw[cInkB, line width=0.5pt] (n43) -- (n44);
+\node[extra, draw=c5] (n45) at (0.0,-6.6) {دال}; \draw[cInkB, line width=0.5pt] (n44) -- (n45);
+\draw[flow, draw=cInkB] (h0) -- (h1);
+\draw[flow, draw=cInkB] (h1) -- (h2);
+\draw[flow, draw=cInkB] (h2) -- (h3);
+\draw[flow, draw=cInkB] (h3) -- (h4);
+\node[note] at (7.4,-8.7) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

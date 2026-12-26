@@ -1,0 +1,15 @@
+tau (h) .......................... 2.6394
+no-wait dose, a quarter of the time, body counted, 1 m (uSv) .. 14.19
+no-wait dose, reference case (uSv) .. 91.42
+
+shortest release delay (min) for a target, 1 m, 250 MBq
+target (uSv)  reference (min)  teaching (min)
+------------  ---------------  --------------
+5000                      0.0             0.0
+1000                      0.0             0.0
+100                       0.0             0.0
+10                      350.4            55.5
+
+delay for 1 uSv target, reference (min) .. 715.1
+extra delay for a 10x lower target (min) .. 364.6
+tau ln 10 (min) .................. 364.6

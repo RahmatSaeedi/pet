@@ -1,0 +1,19 @@
+% Chapter 12: the first tenth of a second after +0.5 $ with the precursors
+% frozen (exact level 2): explicit Euler with 30 ms and 10 ms steps, implicit
+% Euler with 30 ms. Data: diagrams/data/ch12-euler-*.csv (l_story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=122, ymin=-3.4, ymax=5.9,
+      xlabel={زمان پس از پله (ms)}, ylabel={توان نسبی $n/n_0$},
+      xtick={0,30,60,90,120}, ytick={-3,-2,-1,0,1,2,3,4,5}]
+    \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:122,0);
+    \addplot[sInk, line width=1.7pt] table[x=t, y=n, col sep=comma] {data/ch12-euler-exact.csv};
+    \addplot[s5, solid, mark=*, mark size=2pt] table[x=t, y=n, col sep=comma] {data/ch12-euler-ex30.csv};
+    \addplot[s1, solid, line width=0.7pt, mark=o, mark size=1.8pt] table[x=t, y=n, col sep=comma] {data/ch12-euler-ex10.csv};
+    \addplot[s3, mark=square*, mark size=1.8pt, mark options={solid}] table[x=t, y=n, col sep=comma] {data/ch12-euler-im30.csv};
+    \legend{{جواب دقیق}, {صریح، $30\ \mathrm{ms}$}, {صریح، $10\ \mathrm{ms}$}, {ضمنی، $30\ \mathrm{ms}$}}
+    \node[note, anchor=north] at (axis cs:60,-0.35) {توان منفی!};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Chapter 16, lesson e-condense: condensation of groups 1 and 2 of the
+% homogenized cell into one fast group (l_figs.py condense).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1mm, y=1mm]
+  % width = share of flux, height = Sigma_a (1/cm) x 2000
+  \filldraw[fill=c1!25, draw=c1] (0,0) rectangle (69.859,2.35);
+  \filldraw[fill=c2!25, draw=c2] (69.859,0) rectangle (100,34.44);
+  \draw[cInk, line width=1pt, dashed] (0,12.02) -- (100,12.02);
+  \node[anchor=south, text=cInk] at (35,2.6) {گروه ۱: $\Sigma_a=0.001175$};
+  \node[anchor=south, text=cInk] at (85,35) {گروه ۲: $\Sigma_a=0.017221$};
+  \node[anchor=south, text=cInk] at (35,12.4) {میانگین با وزن شار: $\Sigma_{a1}=0.00601$};
+  \draw[dimline] (0,-3) -- (69.859,-3); \node[anchor=north, text=cInk] at (35,-3.4) {سهم شار $0.699$};
+  \draw[dimline] (69.859,-3) -- (100,-3); \node[anchor=north, text=cInk] at (85,-3.4) {سهم شار $0.301$};
+  \draw[cRule, line width=0.6pt] (0,0) -- (100,0);
+\end{tikzpicture}}
+\end{document}

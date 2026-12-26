@@ -1,0 +1,34 @@
+Allocating the joint cost to four missions: the key decides (A-1368)
+mission              space-time  revenue   hours   equal  element
+-------------------  ----------  -------  ------  ------  -------
+therapy_isotopes         13.151   18.477  14.927  11.376   14.126
+ntd_silicon              14.202   12.427  10.651   8.876   13.002
+activation_analysis       3.550    5.326   5.326   8.876    4.225
+training_research         7.101    1.775   7.101   8.876    6.651
+sum                      38.004   38.004  38.004  38.004   38.004
+
+full cost at 0.08 (A+B+C+D+E) .... 38.0044 Mcu/a
+largest |sum - full cost| over the five keys .. 0.00e+00 Mcu
+
+therapy mission, lowest of the five .. 11.376 Mcu/a
+therapy mission, highest of the five .. 18.477 Mcu/a
+highest over lowest .............. 1.6242
+therapy cost per GBq, lowest ..... 5472 cu
+therapy cost per GBq, highest .... 8887 cu
+
+A customer leaves: the silicon mission (key space-time) stops
+therapy share before ............. 0.300
+therapy share after .............. 0.5000
+therapy cost before (incl. E) .... 13.1513 Mcu/a
+therapy cost after (incl. E) ..... 20.2522 Mcu/a
+rise ............................. 0.5399
+total recovered after (fixed cost unchanged) .. 38.0044 Mcu/a
+
+The convex family: therapy share s on the line between two keys
+weight on revenue   share  therapy Mcu/a
+-----------------  ------  -------------
+0.00               0.3000        13.1513
+0.25               0.3375        14.4827
+0.50               0.3750        15.8141
+0.75               0.4125        17.1456
+1.00               0.4500        18.4770

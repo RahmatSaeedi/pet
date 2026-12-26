@@ -1,0 +1,19 @@
+planning anchors READ from the register (IAEA HHS No. 11, EANM, OECD)
+scans per scanner per year ....... 2000 1/a
+scanners per million (lo,dev lo,dev hi) .. 1.0 2.0 2.5
+uptake places per scanner (lo, hi) .. 3 4
+EANM uptake window (min) ......... 55 75
+OECD exams per 1000 (4 countries) .. 1.2 7.3 15.9 31.1
+
+exams per 1000 implied (1.0/M) ... 2.00 per 1000
+exams per 1000 implied (2.5/M) ... 5.00 per 1000
+population for 2 scanners at 2.5/M .. 0.80 million
+population for 2 scanners at 1.0/M .. 2.00 million
+inside OECD range [1.2, 31.1]? ... True
+Chapter 43 base exam rate ........ 8.0 per 1000
+
+suite exams per year (2 scanners x 9 x 250) .. 4500 1/a
+scanner-equivalents at 2000 per scanner .. 2.250
+population served at 2.0 per 1000 .. 2.250 million
+population served at 5.0 per 1000 .. 0.900 million
+population served at 8.0 per 1000 .. 0.562 million

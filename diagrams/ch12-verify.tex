@@ -1,0 +1,19 @@
+% Chapter 12, WE 12-8: relative error of n(10 s) after a +0.5 $ step for the
+% book's own fixed-step theta methods against the exact inhour solution:
+% backward Euler (slope 1) and Crank-Nicolson (slope 2) on log-log axes.
+% Data: diagrams/data/ch12-verify.csv (companion/ch12/we8_verify.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=0.002, xmax=0.15, ymin=1e-8, ymax=0.1,
+      xlabel={اندازه گام $h$ (s)}, ylabel={خطای نسبی $n(10\ \mathrm{s})$},
+      xtick={0.003,0.01,0.03,0.1}, xticklabels={$0.003$,$0.01$,$0.03$,$0.1$},
+      ytick={1e-8,1e-6,1e-4,1e-2}]
+    \addplot[s1, mark=*, mark size=1.4pt, mark options={solid}] table[x=h, y=be, col sep=comma] {data/ch12-verify.csv};
+    \addplot[s2, mark=square*, mark size=1.4pt, mark options={solid}] table[x=h, y=cn, col sep=comma] {data/ch12-verify.csv};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.05,0.012) {اویلر ضمنی، شیب ۱};
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.014,4e-7) {کرانک–نیکلسون، شیب ۲};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

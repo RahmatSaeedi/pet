@@ -1,0 +1,16 @@
+Thermal albedo (one group, P1); thickness for a share of alpha_inf
+medium   a_inf  a 10cm  a 30cm  t90 cm  t95 cm  t99 cm
+------  ------  ------  ------  ------  ------  ------
+H2O     0.7981  0.7978  0.7981     2.0     2.9     5.1
+C 1.7   0.9448  0.7586  0.8954    18.7    30.9    68.2
+Be      0.9128  0.8216  0.9024    10.0    15.6    31.3
+D2O     0.9647  0.7429  0.8929    23.4    40.6    99.7
+
+Graphite 1.7 g/cm3: what is lost, 1 - alpha, and the leakage of
+the 30 cm water slab of WE 7-4 with that reflector on both sides
+cm      alpha  1-alpha  over limit  slab leak
+-----  ------  -------  ----------  ---------
+18.7   0.8501   0.1499        2.71     0.0796
+30.0   0.8954   0.1046        1.89     0.0626
+68.2   0.9353   0.0647        1.17     0.0436
+100.0  0.9419   0.0581        1.05     0.0400

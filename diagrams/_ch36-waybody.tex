@@ -1,0 +1,21 @@
+% "From the event to the evidence": five stations of Part VI, right to left.
+% Shared body of ch36-way.tex; the other chapters of the Part can reuse it.
+% Before \input, define one switch per station, "on" (lit) or "off":
+%   \WA event   \WB safety function   \WC barrier   \WD consequence   \WE evidence
+\def\wayon{on}
+\tikzset{
+  way/.style    = {draw=cInkB, line width=0.6pt, rounded corners=2pt, minimum width=23mm,
+                   minimum height=14mm, text width=21mm, align=center, inner sep=1mm,
+                   font=\footnotesize, text=cInk},
+  wayoff/.style = {way, draw=cRule, fill=white, text=cMuted}}
+\newcommand{\WayBox}[5]{% x, switch, colour, name, text
+  \ifx#2\wayon \node[way, fill=#3!16, draw=#3, line width=0.9pt] (#4) at (#1,0) {#5};%
+  \else \node[wayoff] (#4) at (#1,0) {#5};\fi}
+\babelsublr{\begin{tikzpicture}
+  \WayBox{12}{\WA}{c5}{wa}{رویداد}
+  \WayBox{9}{\WB}{c1}{wb}{کارکرد ایمنی}
+  \WayBox{6}{\WC}{c3}{wc}{سد}
+  \WayBox{3}{\WD}{c2}{wd}{پیامد}
+  \WayBox{0}{\WE}{c4}{we}{شاهد}
+  \foreach \u/\v in {wa/wb, wb/wc, wc/wd, wd/we} \draw[flow, draw=cInkB] (\u) -- (\v);
+\end{tikzpicture}}

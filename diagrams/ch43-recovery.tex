@@ -1,0 +1,14 @@
+% Chapter 43: lesson d3: exp(-N t) for 10, 20 and 40 changes an hour.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, ymode=log, xmin=0, xmax=30, ymin=0.001, ymax=1, ytick={1,0.1,0.01,0.001}, yticklabels={$1$,$0.1$,$0.01$,$0.001$}, xlabel={زمان پس از بسته شدن در (دقیقه)}, ylabel={غلظت نسبت به آغاز}]
+\addplot[s1] coordinates {(0,1) (30.000,0.006738)};
+\addplot[s2] coordinates {(0,1) (20.723,0.001000)};
+\addplot[s3] coordinates {(0,1) (10.362,0.001000)};
+\addplot[sLimit] coordinates {(0,0.01) (30,0.01)};
+\addplot[only marks, mark=*, mark size=1.8pt, color=cInk] coordinates {(27.63,0.01) (13.82,0.01) (6.91,0.01)};
+\legend{$10$ تعویض در ساعت,$20$ تعویض,$40$ تعویض}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,166 @@
+{
+ "fluxes": {
+  "anl.bol.phi2.fuel_avg.axial_avg": {
+   "value": 44719000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "ANL Table 11, hrr_anl.flux_leu_bol[3]",
+   "tag": "b",
+   "source": "IAEA-TECDOC-233 App. F-1 Table 11, via register hrr_anl.flux_leu_bol (tag b); column order in its `fields`",
+   "retrieved": "2026-11-21"
+  },
+  "anl.bol.phi2.trap_vol_avg.axial_avg": {
+   "value": 190170000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "ANL Table 11, hrr_anl.flux_leu_bol[4]",
+   "tag": "b",
+   "source": "IAEA-TECDOC-233 App. F-1 Table 11, via register hrr_anl.flux_leu_bol (tag b); column order in its `fields`",
+   "retrieved": "2026-11-21"
+  },
+  "anl.bol.phi2.trap_centre.axial_avg": {
+   "value": 258520000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "ANL Table 11, hrr_anl.flux_leu_bol[5]",
+   "tag": "b",
+   "source": "IAEA-TECDOC-233 App. F-1 Table 11, via register hrr_anl.flux_leu_bol (tag b); column order in its `fields`",
+   "retrieved": "2026-11-21"
+  },
+  "anl.bol.phi2.trap_centre.midplane": {
+   "value": 338960000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "ANL Table 11, hrr_anl.flux_leu_bol[6]",
+   "tag": "b",
+   "source": "IAEA-TECDOC-233 App. F-1 Table 11, via register hrr_anl.flux_leu_bol (tag b); column order in its `fields`",
+   "retrieved": "2026-11-21"
+  },
+  "anl.eol.phi2.fuel_avg.axial_avg": {
+   "value": 47048000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "ANL Table 11, hrr_anl.flux_leu_eol[3]",
+   "tag": "b",
+   "source": "IAEA-TECDOC-233 App. F-1 Table 11, via register hrr_anl.flux_leu_eol (tag b); column order in its `fields`",
+   "retrieved": "2026-11-21"
+  },
+  "anl.eol.phi2.trap_vol_avg.axial_avg": {
+   "value": 194980000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "ANL Table 11, hrr_anl.flux_leu_eol[4]",
+   "tag": "b",
+   "source": "IAEA-TECDOC-233 App. F-1 Table 11, via register hrr_anl.flux_leu_eol (tag b); column order in its `fields`",
+   "retrieved": "2026-11-21"
+  },
+  "anl.eol.phi2.trap_centre.axial_avg": {
+   "value": 263520000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "ANL Table 11, hrr_anl.flux_leu_eol[5]",
+   "tag": "b",
+   "source": "IAEA-TECDOC-233 App. F-1 Table 11, via register hrr_anl.flux_leu_eol (tag b); column order in its `fields`",
+   "retrieved": "2026-11-21"
+  },
+  "anl.eol.phi2.trap_centre.midplane": {
+   "value": 345510000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "ANL Table 11, hrr_anl.flux_leu_eol[6]",
+   "tag": "b",
+   "source": "IAEA-TECDOC-233 App. F-1 Table 11, via register hrr_anl.flux_leu_eol (tag b); column order in its `fields`",
+   "retrieved": "2026-11-21"
+  },
+  "anl.bol.phi_th.fuel_avg.axial_avg": {
+   "value": 31424000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "Chapter 6 lesson_benchmark (1/E tail removed); inputs: ANL thermal group (b) and the Chapter 6 teaching spectrum (c)",
+   "tag": "c",
+   "source": "Chapter 6 lesson sec-ch06-f-composite: ANL thermal group split into a Maxwellian plus a joined 1/E tail; register ch06 phi_th / f_ratio, A-100 (trap f computed, Chapter 17 Monte Carlo), A-102",
+   "retrieved": "2026-12-03"
+  },
+  "anl.bol.phi_th.trap_vol_avg.axial_avg": {
+   "value": 158870000000000.0,
+   "unit": "n/(cm2 s)",
+   "note": "Chapter 6 lesson_benchmark (f = 23); inputs: ANL thermal group (b), f = 23 (m: volume mean of the water-filled trap from the book's continuous-energy Monte Carlo, Chapter 17; the benchmark publishes no spectrum at any irradiation position, U-051) and the Chapter 6 join at 5 kT (c, A-102)",
+   "tag": "c",
+   "source": "Chapter 6 lesson sec-ch06-f-composite: ANL thermal group split into a Maxwellian plus a joined 1/E tail; register ch06 phi_th / f_ratio, A-100 (trap f computed, Chapter 17 Monte Carlo), A-102",
+   "retrieved": "2026-12-03"
+  },
+  "model.fresh.phi2.trap_vol_avg.axial_avg": {
+   "value": 218711972200052.94,
+   "unit": "n/(cm2 s)",
+   "note": "model ratio x ANL BOL fuel-region average phi2; inputs: Chapter 10 model ratio (m) and ANL phi2 (b)",
+   "tag": "m",
+   "source": "Chapter 10 hrr_solve, the 1-D equivalent cylinder, with its trap/fuel ratios anchored to ANL's BOL fuel-region average thermal flux 4.4719e13 (IAEA-TECDOC-233 App. F-1 Table 11, column 3); lesson sec-ch10-h-positions",
+   "retrieved": "2026-12-03"
+  },
+  "model.fresh.phi2.trap_vol_avg.midplane": {
+   "value": 286762834975044.1,
+   "unit": "n/(cm2 s)",
+   "note": "model ratio x ANL BOL fuel-region average phi2; inputs: Chapter 10 model ratio (m) and ANL phi2 (b); / 0.7627 (cosine shape assumed)",
+   "tag": "m",
+   "source": "Chapter 10 hrr_solve, the 1-D equivalent cylinder, with its trap/fuel ratios anchored to ANL's BOL fuel-region average thermal flux 4.4719e13 (IAEA-TECDOC-233 App. F-1 Table 11, column 3); lesson sec-ch10-h-positions",
+   "retrieved": "2026-12-03"
+  },
+  "model.fresh.phi2.trap_centre.axial_avg": {
+   "value": 302134265773230.5,
+   "unit": "n/(cm2 s)",
+   "note": "model ratio x ANL BOL fuel-region average phi2; inputs: Chapter 10 model ratio (m) and ANL phi2 (b)",
+   "tag": "m",
+   "source": "Chapter 10 hrr_solve, the 1-D equivalent cylinder, with its trap/fuel ratios anchored to ANL's BOL fuel-region average thermal flux 4.4719e13 (IAEA-TECDOC-233 App. F-1 Table 11, column 3); lesson sec-ch10-h-positions",
+   "retrieved": "2026-12-03"
+  },
+  "model.fresh.phi2.trap_centre.midplane": {
+   "value": 396141453641987.94,
+   "unit": "n/(cm2 s)",
+   "note": "model ratio x ANL BOL fuel-region average phi2; inputs: Chapter 10 model ratio (m) and ANL phi2 (b); / 0.7627",
+   "tag": "m",
+   "source": "Chapter 10 hrr_solve, the 1-D equivalent cylinder, with its trap/fuel ratios anchored to ANL's BOL fuel-region average thermal flux 4.4719e13 (IAEA-TECDOC-233 App. F-1 Table 11, column 3); lesson sec-ch10-h-positions",
+   "retrieved": "2026-12-03"
+  },
+  "model.bol_interp.phi2.trap_vol_avg.axial_avg": {
+   "value": 208059861615337.75,
+   "unit": "n/(cm2 s)",
+   "note": "model ratio x ANL BOL fuel-region average phi2; inputs: Chapter 10 model ratio (m) and ANL phi2 (b)",
+   "tag": "m",
+   "source": "Chapter 10 hrr_solve, the 1-D equivalent cylinder, with its trap/fuel ratios anchored to ANL's BOL fuel-region average thermal flux 4.4719e13 (IAEA-TECDOC-233 App. F-1 Table 11, column 3); lesson sec-ch10-h-positions",
+   "retrieved": "2026-12-03"
+  },
+  "model.bol_interp.phi2.trap_vol_avg.midplane": {
+   "value": 272796386778296.25,
+   "unit": "n/(cm2 s)",
+   "note": "model ratio x ANL BOL fuel-region average phi2; inputs: Chapter 10 model ratio (m) and ANL phi2 (b); / 0.7627 (cosine shape assumed)",
+   "tag": "m",
+   "source": "Chapter 10 hrr_solve, the 1-D equivalent cylinder, with its trap/fuel ratios anchored to ANL's BOL fuel-region average thermal flux 4.4719e13 (IAEA-TECDOC-233 App. F-1 Table 11, column 3); lesson sec-ch10-h-positions",
+   "retrieved": "2026-12-03"
+  },
+  "model.bol_interp.phi2.trap_centre.axial_avg": {
+   "value": 284856918536729.9,
+   "unit": "n/(cm2 s)",
+   "note": "model ratio x ANL BOL fuel-region average phi2; inputs: Chapter 10 model ratio (m) and ANL phi2 (b)",
+   "tag": "m",
+   "source": "Chapter 10 hrr_solve, the 1-D equivalent cylinder, with its trap/fuel ratios anchored to ANL's BOL fuel-region average thermal flux 4.4719e13 (IAEA-TECDOC-233 App. F-1 Table 11, column 3); lesson sec-ch10-h-positions",
+   "retrieved": "2026-12-03"
+  },
+  "model.bol_interp.phi2.trap_centre.midplane": {
+   "value": 373488367829861.75,
+   "unit": "n/(cm2 s)",
+   "note": "model ratio x ANL BOL fuel-region average phi2; inputs: Chapter 10 model ratio (m) and ANL phi2 (b); / 0.7627",
+   "tag": "m",
+   "source": "Chapter 10 hrr_solve, the 1-D equivalent cylinder, with its trap/fuel ratios anchored to ANL's BOL fuel-region average thermal flux 4.4719e13 (IAEA-TECDOC-233 App. F-1 Table 11, column 3); lesson sec-ch10-h-positions",
+   "retrieved": "2026-12-03"
+  },
+  "model.fresh.phi_th.trap_vol_avg.axial_avg": {
+   "value": 182714261047601.66,
+   "unit": "n/(cm2 s)",
+   "note": "model fresh phi2 x Chapter 6 trap factor 0.8354; inputs: model ratio (m), ANL fuel-region average (b), Chapter 6 trap factor (c)",
+   "tag": "m",
+   "source": "Chapter 10 hrr_solve, the 1-D equivalent cylinder, with its trap/fuel ratios anchored to ANL's BOL fuel-region average thermal flux 4.4719e13 (IAEA-TECDOC-233 App. F-1 Table 11, column 3); lesson sec-ch10-h-positions",
+   "retrieved": "2026-12-03"
+  }
+ },
+ "ratios": {
+  "model.fresh.trap_centre/fuel_avg": 6.756284035269807,
+  "model.fresh.trap_vol_avg/fuel_avg": 4.8908064178548925,
+  "model.bol_interp.trap_centre/fuel_avg": 6.369930421895165,
+  "model.bol_interp.trap_vol_avg/fuel_avg": 4.652605416385379,
+  "anl.bol.trap_centre/fuel_avg": 5.780987946957669,
+  "anl.bol.trap_vol_avg/fuel_avg": 4.252554842460699,
+  "axial_avg/midplane": 0.7626928790095362,
+  "bol_map_mean_burnup_pct": 24.2
+ }
+}

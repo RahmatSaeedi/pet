@@ -1,0 +1,16 @@
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=1 reg=out/reg-none-1.txt -> k = 1.08948 +- 0.00034  [289s]  leak/source fast 0.0026 epi 0.0005 th 0.0016 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=5 xe=xe-eq.txt reg=out/reg-eq-1.txt -> k = 1.05318 +- 0.00029  [291s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00016
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=9 xe=xe-peak.txt reg=out/reg-peak-1.txt -> k = 1.01710 +- 0.00034  [279s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=13 xe=xe-peak-even.txt reg=out/reg-peak-even-1.txt -> k = 1.02317 +- 0.00025  [248s]  leak/source fast 0.0026 epi 0.0005 th 0.0016 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=2 reg=out/reg-none-2.txt -> k = 1.08957 +- 0.00027  [248s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=6 xe=xe-eq.txt reg=out/reg-eq-2.txt -> k = 1.05355 +- 0.00033  [276s]  leak/source fast 0.0026 epi 0.0005 th 0.0016 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=10 xe=xe-peak.txt reg=out/reg-peak-2.txt -> k = 1.01760 +- 0.00031  [278s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00014
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=14 xe=xe-peak-even.txt reg=out/reg-peak-even-2.txt -> k = 1.02274 +- 0.00029  [255s]  leak/source fast 0.0026 epi 0.0005 th 0.0016 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=3 reg=out/reg-none-3.txt -> k = 1.08987 +- 0.00026  [253s]  leak/source fast 0.0026 epi 0.0005 th 0.0016 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=7 xe=xe-eq.txt reg=out/reg-eq-3.txt -> k = 1.05333 +- 0.00035  [266s]  leak/source fast 0.0026 epi 0.0005 th 0.0016 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=11 xe=xe-peak.txt reg=out/reg-peak-3.txt -> k = 1.01748 +- 0.00029  [261s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=15 xe=xe-peak-even.txt reg=out/reg-peak-even-3.txt -> k = 1.02218 +- 0.00032  [257s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=4 reg=out/reg-none-4.txt -> k = 1.09003 +- 0.00028  [260s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=8 xe=xe-eq.txt reg=out/reg-eq-4.txt -> k = 1.05335 +- 0.00035  [288s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=12 xe=xe-peak.txt reg=out/reg-peak-4.txt -> k = 1.01771 +- 0.00031  [260s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=../r14b/bin geo=xcore threads=16 n=500000 skip=15 act=48 seed=16 xe=xe-peak-even.txt reg=out/reg-peak-even-4.txt -> k = 1.02277 +- 0.00037  [251s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015

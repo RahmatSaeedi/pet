@@ -1,0 +1,51 @@
+# موقعیت‌های پرتودهی و طراحی مفهومی هدف {#sec-ch26}
+
+<!--
+  Chapter 26 (v5, written new on 2026-12-23). Log and plan: outline/plans/ch26-rewrite.md.
+  Companion: companion/ch26/ (run_all.py). Generated files: 26/_26-x-exercises.qmd,
+  26/_26-gen-handover.qmd. Ledger ids: A-500...A-519, U-250...U-259, D-260...D-269.
+-->
+
+{{< include /chapters/26/_26-a-goals.qmd >}}
+
+## نظریه {#sec-ch26-theory}
+
+{{< include /chapters/26/_26-b-map.qmd >}}
+
+{{< include /chapters/26/_26-c-positions.qmd >}}
+
+{{< include /chapters/26/_26-d-thermal.qmd >}}
+
+{{< include /chapters/26/_26-e-resonance.qmd >}}
+
+{{< include /chapters/26/_26-f-depression.qmd >}}
+
+{{< include /chapters/26/_26-g-pneumatic.qmd >}}
+
+{{< include /chapters/26/_26-h-capacity.qmd >}}
+
+{{< include /chapters/26/_26-i-encapsulation.qmd >}}
+
+{{< include /chapters/26/_26-j-limits.qmd >}}
+
+{{< include /chapters/26/_26-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch26-examples}
+
+{{< include /chapters/26/_26-m-examples.qmd >}}
+
+{{< include /chapters/26/_26-n-examples.qmd >}}
+
+{{< include /chapters/26/_26-u-homayoun.qmd >}}
+
+{{< include /chapters/26/_26-v-tools.qmd >}}
+
+{{< include /chapters/26/_26-w-pitfalls.qmd >}}
+
+{{< include /chapters/26/_26-w2-summary.qmd >}}
+
+{{< include /chapters/26/_26-x-exercises.qmd >}}
+
+{{< include /chapters/26/_26-y-references.qmd >}}
+
+{{< include /chapters/26/_26-z-scope.qmd >}}

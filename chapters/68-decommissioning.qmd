@@ -1,0 +1,68 @@
+# از کاراندازی و پایان عمر {#sec-ch68}
+
+<!--
+  Chapter 68 (v5, readability rewrite). Plan and log: outline/plans/ch68-rewrite.md. Companion: companion/ch68/.
+  Ids of this chapter (ledger only, never in reader text): A-1340...A-1354, U-670...U-679.
+-->
+
+{{< include /chapters/68/_68-a-goals.qmd >}}
+
+## نظریه {#sec-ch68-theory}
+
+{{< include /chapters/68/_68-b-map.qmd >}}
+
+{{< include /chapters/68/_68-c-why.qmd >}}
+
+{{< include /chapters/68/_68-d-cobalt.qmd >}}
+
+{{< include /chapters/68/_68-c-clock.qmd >}}
+
+{{< include /chapters/68/_68-d-light.qmd >}}
+
+{{< include /chapters/68/_68-d-concrete.qmd >}}
+
+{{< include /chapters/68/_68-c-strategies.qmd >}}
+
+{{< include /chapters/68/_68-e-volume.qmd >}}
+
+{{< include /chapters/68/_68-e-waste.qmd >}}
+
+{{< include /chapters/68/_68-e-fuel.qmd >}}
+
+{{< include /chapters/68/_68-f-cut.qmd >}}
+
+{{< include /chapters/68/_68-g-cost.qmd >}}
+
+{{< include /chapters/68/_68-g-fund.qmd >}}
+
+{{< include /chapters/68/_68-g-gov.qmd >}}
+
+{{< include /chapters/68/_68-h-design.qmd >}}
+
+{{< include /chapters/68/_68-i-records.qmd >}}
+
+{{< include /chapters/68/_68-i-loss.qmd >}}
+
+{{< include /chapters/68/_68-j-survey.qmd >}}
+
+{{< include /chapters/68/_68-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch68-examples}
+
+{{< include /chapters/68/_68-m-examples.qmd >}}
+
+{{< include /chapters/68/_68-u-homayoun.qmd >}}
+
+{{< include /chapters/68/_68-w-pitfalls.qmd >}}
+
+{{< include /chapters/68/_68-w2-summary.qmd >}}
+
+{{< include /chapters/68/_68-x-exercises.qmd >}}
+
+{{< include /chapters/68/_68-v1-data.qmd >}}
+
+{{< include /chapters/68/_68-v-tools.qmd >}}
+
+{{< include /chapters/68/_68-y-references.qmd >}}
+
+{{< include /chapters/68/_68-z-scope.qmd >}}

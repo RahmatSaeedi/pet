@@ -1,0 +1,13 @@
+% Chapter 69: lesson g-lattice: wait one year, two outcomes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkA, minimum width=26mm] (o) at (0,0) {امروز\\ارزش $15.5$};
+  \node[blkC, minimum width=26mm] (u) at (5,1.5) {سال بعد\\ارزش $20.15$};
+  \node[blkWarn, minimum width=26mm] (d) at (5,-1.5) {سال بعد\\ارزش $11.92$};
+  \draw[flow] (o) -- (u); \draw[flow] (o) -- (d);
+  \node[note, text=cInk] at (2.4,1.35) {$\times1.3$}; \node[note, text=cInk] at (2.4,-1.35) {$\div1.3$};
+  \draw[flow, draw=cInkB] (u) -- (7.4,1.5); \draw[flow, draw=cInkB] (d) -- (7.4,-1.5);
+  \node[note, text=cInk, anchor=west] at (7.5,1.5) {می‌سازیم: $20.15-14=6.15$}; \node[note, text=cInk, anchor=west] at (7.5,-1.5) {نمی‌سازیم: $0$};
+\end{tikzpicture}}
+\end{document}

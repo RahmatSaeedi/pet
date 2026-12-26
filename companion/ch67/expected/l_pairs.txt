@@ -1,0 +1,17 @@
+draft: rows without exactly one A [(7, 2), (8, 0)]; pairs needed 17, with
+  agreement 11
+  without agreement: campus-carrier; regulator-carrier; municipality-hospital;
+  fire service-hospital; hospital-secretariat; carrier-secretariat
+  agreement not needed: regulator-hospital
+  fewest rooms of four for the needed pairs 4: [(0, 1, 5), (0, 2, 3, 4), (0,
+  3, 4, 6), (1, 2, 5, 6)]
+repaired: rows without exactly one A []; pairs needed 16, with agreement 11
+  without agreement: campus-carrier; municipality-hospital; fire service-
+  hospital; hospital-secretariat; carrier-secretariat
+  agreement not needed: regulator-hospital
+  fewest rooms of four for the needed pairs 4: [(0, 1, 2), (0, 2, 3, 4), (0,
+  2, 5, 6), (1, 3, 4, 6)]
+printed plan of four [(0, 1, 2, 3), (0, 1, 5, 6), (0, 2, 4, 5), (2, 3, 4, 6)]
+  holds the 17 pairs; sets of three rooms that do: 0 of 6545
+agreements per organisation: [5, 4, 5, 3, 2, 1, 4]
+pairs n(n-1)/2: {2: 1, 3: 3, 4: 6, 7: 21, 8: 28, 10: 45, 15: 105}

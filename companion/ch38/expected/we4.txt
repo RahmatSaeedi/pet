@@ -1,0 +1,18 @@
+prior a, b (h) ................... 1.5 , 50000
+prior mean ....................... 3.000e-05 /h
+data: failures , hours ........... 1 , 40000
+posterior a, b (h) ............... 2.5 , 90000
+posterior mean ................... 2.7778e-05 /h
+posterior mode (a-1)/b ........... 1.6667e-05 /h
+posterior standard deviation sqrt(a)/b .. 1.7568e-05 /h
+posterior 5 % / 95 % ............. 6.364e-06 / 6.150e-05
+MLE n/t .......................... 2.5000e-05 /h
+weight of the prior (b0/(b0+t)) .. 0.5556
+check: prior mean x w + MLE x (1-w) .. 2.7778e-05
+
+mission of 720 h with the posterior
+failure probability, plug-in mean rate .. 1.98013e-02
+failure probability, predictive .. 1.97233e-02
+
+second record, posterior mean .... 1.7857e-05 /h
+second record, 5 % / 95 % ........ 4.091e-06 / 3.954e-05

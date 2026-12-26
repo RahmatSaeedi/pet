@@ -1,0 +1,38 @@
+
+profile length (A-1166) .......... 15.0 cm
+Co-60 at depth 0 cm .............. 7.0219e-01 Bq/g
+Co-60 at depth 15 cm ............. 2.5832e-01 Bq/g
+Co-60 at depth 30 cm ............. 9.5031e-02 Bq/g
+Co-60 at depth 45 cm ............. 3.4960e-02 Bq/g
+Co-60 at depth 60 cm ............. 1.2861e-02 Bq/g
+Co-60 at depth 100 cm ............ 8.9363e-04 Bq/g
+share of all activation within 10 cm .. 0.4866
+share of all activation within 20 cm .. 0.7364
+share of all activation within 30 cm .. 0.8647
+share of all activation within 40 cm .. 0.9305
+share of all activation within 60 cm .. 0.9817
+activity per cm2 of wall surface, Co-60 ordinary .. 2.4225e+01 Bq/cm2
+
+time to fall to 1 Bq/g at the surface: Co-60, ordinary .. 0.00 a
+time to fall to 1 Bq/g at the surface: Eu-152, ordinary .. 6.94 a
+time to fall to 1 Bq/g at the surface: Co-60, selected .. 0.00 a
+time to fall to 1 Bq/g at the surface: Eu-152, selected .. 0.00 a
+
+removal depth, Co-60, ordinary, no wait .. 0.00 cm
+removal depth, Eu-152, ordinary, no wait .. 5.33 cm
+removal depth, Eu-152, profile length 10 cm .. 3.55 cm
+removal depth, Eu-152, profile length 15 cm .. 5.33 cm
+removal depth, Eu-152, profile length 20 cm .. 7.11 cm
+removal depth, Eu-152, profile length 30 cm .. 10.66 cm
+
+years  Co-60 Bq/g  Eu-152 Bq/g
+-----  ----------  -----------
+1       9.324e-02    1.111e-01
+2       1.750e-01    2.167e-01
+5       3.646e-01    5.028e-01
+10      5.536e-01    8.920e-01
+20      7.022e-01    1.427e+00
+30      7.421e-01    1.747e+00
+40      7.528e-01    1.939e+00
+saturation Co-60 (T -> infinity) .. 7.5673e-01 Bq/g
+saturation Eu-152 (T -> infinity) .. 2.2260e+00 Bq/g

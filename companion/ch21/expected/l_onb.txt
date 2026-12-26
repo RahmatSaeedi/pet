@@ -1,0 +1,27 @@
+Onset of nucleate boiling at 1.7 bar: tangency vs Bergles-Rohsenow
+q kW/m2  dT DA K  dT BR K  BR/DA  r* um
+-------  -------  -------  -----  -----
+100.0       3.45     3.48  1.009  11.74
+200.0       4.87     4.81  0.987   8.30
+300.0       5.97     5.82  0.975   6.78
+400.0       6.89     6.66  0.966   5.87
+577.8       8.28     7.91  0.955   4.88
+800.0       9.74     9.21  0.946   4.15
+1000.0     10.89    10.23  0.939   3.71
+1500.0     13.34    12.37  0.927   3.03
+BR exponent 2.16/p^0.0234 at 1.7 bar .. 2.1333
+BR constant 1082.9 p^1.156 ....... 1999.8
+hot spot: (q / 1999.8)^(1/n) / 1.8 .. 7.911 K
+tangency at the hot-spot flux, three versions:
+  linear superheat, tip at r ..... 8.28 K
+  exact superheat, tip at r ...... 8.05 K
+    r* exact ..................... 4.62 um
+  exact superheat, tip at 1.6 r .. 10.12 K
+  Bergles-Rohsenow ............... 7.91 K
+  linear/exact - 1, exact/BR - 1 .. +0.028  +0.018
+  B = 2 sigma T_sat / (rho_v h_fg) at 1.7 bar .. 2.0220e-05 K m
+household kettle, NIST saturation row at 1.0043 bar (99.73 C):
+  B = 2 sigma T_sat / (rho_v h_fg) .. 3.2869e-05 K m
+  tangency superheat 2 sqrt(B q/k) at 50 kW/m2 .. 3.12 K
+  tangency superheat 2 sqrt(B q/k) at 100 kW/m2 .. 4.41 K
+  tangency superheat 2 sqrt(B q/k) at 200 kW/m2 .. 6.23 K

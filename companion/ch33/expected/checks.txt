@@ -1,0 +1,17 @@
+Checks of the chapter
+check                                                             diff     se
+--------------------------------------------------------------  ------  -----
+XCOM: sum over elements against NIST's own compound table       +0.02%  0.00%
+buildup water 1 MeV, 1 to 10 mfp, against NUREG/CR-5740         +2.23%  0.56%
+buildup iron 1 MeV, 1 to 10 mfp, against NUREG/CR-5740          +1.63%  0.68%
+buildup lead 1 MeV, 1 to 10 mfp, against NUREG/CR-5740          +1.04%  1.22%
+buildup concrete 1 MeV, 1 to 10 mfp, against NUREG/CR-5740      -1.84%  0.39%
+buildup at 0.5 and 2 MeV, 1 to 10 mfp, against NUREG/CR-5740    -5.68%  4.78%
+lead slab, plane beam, 1 MeV, 1 to 10 mfp, against NUREG/CR-57  +5.84%  0.40%
+wide beam behind 4 mfp of concrete: analog program against wei  +0.31%  0.51%
+buildup, concrete 1 MeV, 3 mfp: shell estimator against point   -1.01%  1.34%
+one-speed slab, 15 mfp: Monte Carlo with a weight window again  -2.51%  2.11%
+skyshine 100 m: single-scatter integral against first-collisio  +0.32%  0.19%
+bent duct, exactly one collision: transport tally against a di  +0.20%  0.23%
+removal cross section of the wet concrete: element sum against  -0.70%  0.00%
+Klein-Nishina sampler: mean E'/E at 1 MeV against quadrature    +0.10%  0.07%

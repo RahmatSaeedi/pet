@@ -1,0 +1,32 @@
+% Chapter 26: flux trap cell with four guide tubes, to scale (1 cm = 1 cm)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \fill[c1!10] (0,0) rectangle (8.1,7.7);
+  \draw[cInk, line width=0.8pt] (0,0) rectangle (8.1,7.7);
+  \fill[cInkB!45] (2.9499999999999997,2.75) circle (1.1);
+  \fill[c1!10] (2.9499999999999997,2.75) circle (1.005);
+  \filldraw[fill=cInkB!30, draw=cInkB, line width=0.3pt] (2.9499999999999997,2.75) circle (0.705);
+  \filldraw[fill=c2!45, draw=c2, line width=0.3pt] (2.9499999999999997,2.75) circle (0.6);
+  \fill[cInkB!45] (2.9499999999999997,4.95) circle (1.1);
+  \fill[c1!10] (2.9499999999999997,4.95) circle (1.005);
+  \filldraw[fill=cInkB!30, draw=cInkB, line width=0.3pt] (2.9499999999999997,4.95) circle (0.705);
+  \filldraw[fill=c2!45, draw=c2, line width=0.3pt] (2.9499999999999997,4.95) circle (0.6);
+  \fill[cInkB!45] (5.15,2.75) circle (1.1);
+  \fill[c1!10] (5.15,2.75) circle (1.005);
+  \filldraw[fill=cInkB!30, draw=cInkB, line width=0.3pt] (5.15,2.75) circle (0.705);
+  \filldraw[fill=c2!45, draw=c2, line width=0.3pt] (5.15,2.75) circle (0.6);
+  \fill[cInkB!45] (5.15,4.95) circle (1.1);
+  \fill[c1!10] (5.15,4.95) circle (1.005);
+  \filldraw[fill=cInkB!30, draw=cInkB, line width=0.3pt] (5.15,4.95) circle (0.705);
+  \filldraw[fill=c2!45, draw=c2, line width=0.3pt] (5.15,4.95) circle (0.6);
+  \draw[dimline] (2.95,7.05) -- node[above, note] {$2.2\ \mathrm{cm}$} (5.15,7.05);
+  \draw[cInkB, densely dotted] (2.95,4.95) -- (2.95,7.05) (5.15,4.95) -- (5.15,7.05);
+  \draw[dimline] (0,-0.35) -- node[below, note] {$8.1\ \mathrm{cm}$} (8.1,-0.35);
+  \draw[dimline] (-0.35,0) -- node[left, note] {$7.7\ \mathrm{cm}$} (-0.35,7.7);
+  \draw[cInkB] (5.15,2.75) -- (8.7,2.2) node[right, note] {هدف};
+  \draw[cInkB] (5.80,3.05) -- (8.7,3.3) node[right, note] {کپسول};
+  \draw[cInkB] (6.18,2.98) ++(0.02,0.1) -- (8.7,4.4) node[right, note] {لوله راهنما};
+  \node[note] at (1.0,0.6) {آب};
+\end{tikzpicture}}
+\end{document}

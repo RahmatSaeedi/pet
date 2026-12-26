@@ -1,0 +1,18 @@
+Fermi age to 0.625 eV (age theory, this chapter) and to thermal
+(Lamarsh Table 5.3); L^2 Lamarsh Table 5.2; lengths in cm
+
+moderator  xi-bar  tau AT  tau L   L^2   M^2     M  sqrt(tau)
+---------  ------  ------  -----  ----  ----  ----  ---------
+H2O         0.925    17.8     27   8.1  35.1   5.9        5.2
+D2O         0.509   109.1    131  9400  9531  97.6       11.4
+Be          0.208    65.5    102   480   582  24.1       10.1
+graphite    0.159   290.0    368  3500  3868  62.2       19.2
+
+Thermal albedo of a slab of physical thickness w, vacuum behind
+(one-group diffusion, Chapter 7 albedo_physical)
+mod.   R(inf)   w95    w=5   w=10   w=15   w=20   w=30   w=40   w=60
+-----  ------  ----  -----  -----  -----  -----  -----  -----  -----
+H2O     0.798   2.9  0.789  0.798  0.798  0.798  0.798  0.798  0.798
+D2O     0.965  40.6  0.595  0.743  0.811  0.850  0.893  0.915  0.938
+Be      0.909  15.2  0.710  0.821  0.862  0.882  0.900  0.906  0.909
+graph   0.945  32.7  0.602  0.748  0.814  0.851  0.891  0.911  0.930

@@ -1,0 +1,20 @@
+WE 66-3: FMEA of a generic cooling pump, 4 pumps (A-1303, A-1317)
+pump failure-to-run rate (Chapter 38) .. 3.0e-05 per h
+pump failures per year, fleet of 4 .. 1.0512
+mode               S  O  D  RPN  rank   per a  RPN D^2  rank D^2
+-----------------  -  -  -  ---  ----  ------  -------  --------
+bearing_wear       6  6  3  108     4  0.2943      324         6
+shaft_seal_leak    5  7  2   70     8  0.2628      140         8
+impeller_erosion   6  4  5  120     3  0.1261      600         3
+coupling_failure   8  2  6   96     5  0.0736      576         4
+motor_winding      7  3  7  147     2  0.1051     1029         2
+motor_bearing      5  5  3   75     7  0.0841      225         7
+lubrication_loss   7  3  4   84     6  0.0526      336         5
+flow_sensor_drift  4  5  8  160     1  0.0526     1280         1
+pairs whose order flips under D -> D^2 .. 2
+  bearing_wear / coupling_failure
+  bearing_wear / lubrication_loss
+failures per year carried by the top three by RPN .. 0.2838
+failures per year carried by the top three by rate .. 0.6833
+modes with severity at or above the action level .. 3
+their share of the pump failure rate .. 0.22

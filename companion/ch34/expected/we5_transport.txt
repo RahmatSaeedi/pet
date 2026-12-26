@@ -1,0 +1,27 @@
+WE 34-5: moving patient, corridor and lift
+A to scanner / back (MBq) ........ 171.2 / 141.6
+equivalent standing time pi d / v (s) .. 3.927
+pass dose to scanner, closed form (uSv) .. 0.01607
+same, numerical sum over +-200 m (uSv) .. 0.01602
+numerical / closed form .......... 0.99682
+
+finite corridor: dose share vs length of the walked stretch
+half-length   1.0 m: 0.5000 of the infinite-line dose
+half-length   2.0 m: 0.7048 of the infinite-line dose
+half-length   5.0 m: 0.8743 of the infinite-line dose
+half-length  10.0 m: 0.9365 of the infinite-line dose
+half-length  25.0 m: 0.9745 of the infinite-line dose
+
+per patient both ways (uSv) ...... 0.02937
+patients per year ................ 4500
+annual dose to a person fixed at 1 m (uSv) .. 132.17
+distance scaling: pass dose ~ 1/d
+d = 0.5 m: 0.03215 uSv per pass
+d = 1.0 m: 0.01607 uSv per pass
+d = 2.0 m: 0.00804 uSv per pass
+d = 3.0 m: 0.00536 uSv per pass
+
+lift: the attendant at 0.8 m for the whole ride, no body shield credit
+one ride, f_b included (uSv) ..... 0.1919
+same at 0.5 m (uSv) .............. 0.4912
+ride at 0.8 m / pass at 1 m ...... 11.94

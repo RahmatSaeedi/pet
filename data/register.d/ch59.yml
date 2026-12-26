@@ -1,0 +1,68 @@
+# Chapter 59 overlay of the Homayoun register (adds keys only). Group cyc59 (tag c throughout):
+# TEACHING values of Chapter 59 (cyclotron vault and facility: layout, activation, transfer lines,
+# services, access architecture, installation, maintenance, decommissioning-relevant choices).
+# Ledger ids A-1160 ... A-1175 used (primary block A-1160 ... A-1179; no overflow id used).
+#
+# PROVENANCE (revised 2026-12-24): the numbers are classroom values (tag c). Three groups were checked against
+# documents opened that day and the notes say so: the Eu-151 capture cross section (5900 b, two sources), the
+# cobalt and europium contents (inside published ranges) and the air-change rate (the lowest value named for a
+# cyclotron vault in IAEA TRS 471). The unit masses, loads, interlock probabilities and the warm-part mix stay invented.
+# What this chapter READS, by name, from other chapters (never restated): Chapter 28 and 29 (beam,
+# yield, target chamber, EOB activity), Chapter 32 (neutron rate, vault thermal flux, Ar-41 rate,
+# air-kerma-rate constants), Chapter 33 (mu and buildup of concrete from the SAME producer),
+# Chapter 34 (wall relaxation length, source placeholder, maze legs, self-shielded leakage).
+# Nothing below is a design value, an operating limit, a setpoint or an adequacy claim.
+#
+# Open items of this chapter (U-580 ... U-589, none from the overflow pool):
+#   U-580  NARROWED 2026-12-24: the cross section to the 13.5-year state of Eu-152 is 5900 b in NUREG/CR-3474 (1984) and in
+#          Fujibuchi et al. (2015); both give ranges of cobalt and europium in concrete. Still open: the campus's own concrete.
+#   U-581  NARROWED 2026-12-24: depth profile inside the wall. One exponential (15 cm) is kept for the arithmetic; a two-group
+#          slab model with Chapter 32's constants (l_conc.py) and published cores show a hump a few cm deep instead
+#   U-582  NARROWED 2026-12-24: 14N(n,2n)13N in air and 16O(n,p)16N in water are computed with the published spectra of the whole
+#          water target (Chapter 32's data, two simulations that differ by 2 to 3 in the tail); no measured tail was read
+#   U-583  CLOSED 2026-12-24: Chapter 34 now uses the published yield of the whole water target (3.21e10 per s and uA), Chapter 32's
+#          key counts the main reaction only; the wall here is Chapter 34's; the activation stands on Chapter 32's room flux, the lower edge of the
+#          estimate with all neutrons (probably 1 to 2 times it, at most 4)
+#   U-584  unit masses, dimensions and the crane rating are invented; no vendor datum was read
+#   U-585  the interlock failure probability per channel and the demand data are invented (the
+#          common-cause fraction is Chapter 5's A-083, read by name, not invented here)
+#   U-586  the activated-component dose-rate mix at end of bombardment is invented
+#   U-587  the classroom reference concentration of decommissioning is NOT a clearance level
+#   U-588  the electrical load of a cyclotron is vendor class; no datum was read
+#   U-589  Chapters 57 and 58 (hot cells, radiopharmacy) were written in parallel and were not read
+
+cyc59:
+  title_fa:
+    "مقدارهای آموزشی فصل ۵۹ (طراحی تأسیسات سیکلوترون)"
+  structure:
+    {value: {roof_cm: 150.0, floor_slab_cm: 100.0, wall_exterior_margin_m: 0.5, soil_ref_kPa: 200.0}, unit: "cm, m, kPa", tag: c, name_fa: "سقف و کف آموزشی اتاق سیکلوترون: ضخامت سقف و دال کف، حاشیه اطراف بیرون دیوار و فشار مرجع آموزشی خاک برای مقایسه (حد نیست)", ledger: A-1160, note: "the exterior wall thickness is read from Chapter 34; the soil reference is a classroom comparison number and not a bearing limit of any site"}
+  selfshield_unit:
+    {value: {mass_t: 110.0, footprint_m: [3.2, 3.6], height_m: 2.4, service_clearance_m: 1.0}, unit: "t, m", tag: c, name_fa: "یک واحد خودحفاظ آموزشی: جرم، سطح اشغال، ارتفاع و فاصله خدمات اطراف", ledger: A-1161, note: "mass inside the range of IAEA TRS 471 (2009) section 3.3.2: bare machine 15 to 25 t plus self-shield 85 to 100 t (it was an invented 28 t until 2026-12-24); footprint and clearance are invented (U-584); the leakage figure is Chapter 34's"}
+  vault_plan:
+    {value: {body_mass_t: 22.0, body_dims_m: [2.0, 2.2, 1.6], maze_width_m: 1.2, door_clear_m: [1.2, 2.2], ceiling_free_m: 3.0}, unit: "t, m", tag: c, name_fa: "جرم و ابعاد بدنه آموزشی شتاب‌دهنده، پهنای پیچ‌راهه و عرض و ارتفاع آزاد در", ledger: A-1162, note: "invented (U-584); the vault interior 6 x 5 x 3 m is read from Chapter 32 and the maze legs from Chapter 34"}
+  exhaust:
+    {value: {ach_base_per_h: 3.0, ach_sweep_per_h: [0.0, 0.5, 1.0, 3.0, 6.0], delay_volume_m3: 60.0, years_of_use: 20}, unit: "1/h, m3, a", tag: c, name_fa: "نرخ تعویض هوای پایه آموزشی اتاق سیکلوترون، شبکه پویش، حجم مسیر تأخیر (کانال و مخزن) و سال‌های کار", ledger: A-1163, note: "3 per hour is the lowest rate IAEA Technical Reports Series 471 (2009), section 3.3.2, names for a cyclotron vault, which adds that the exact number depends on the machine; here a PARAMETER of the balance (it was 2 until 2026-12-24). Chapter 51 works its own example with another room, 300 m3 and 6 per hour"}
+  concrete_traces:
+    {value: {co_ordinary: 1.0e-5, co_selected: 1.0e-6, eu_ordinary: 1.0e-6, eu_selected: 1.0e-7}, unit: "mass fraction", tag: c, name_fa: "کسر جرمی آموزشی کبالت و اروپیم در بتن معمولی و بتن گزینش‌شده", ledger: A-1164, note: "teaching values inside published ranges, opened 2026-12-24: eleven measurements of US bioshield concretes, cobalt 9.8 ppm on average (1.1 to 31) and europium 0.55 ppm (0.11 to 1.2), NUREG/CR-3474 Table 4.15; ordinary concretes 8 to 30 and 0.7 to 1 ppm, low-activation concretes 0.1 to 1 and 0.004 to 0.08 ppm, Fujibuchi et al. 2015 Table 4. No concrete of the campus is characterised (U-580)"}
+  eu152:
+    {value: {abundance_Eu151: 0.478, sigma_b: 5.9e+3, atomic_weight: 151.964, I0_over_sigma0: 0.55, f_epi_grid: [10.0, 40.0, 200.0]}, unit: "-, b, a, g/mol", tag: c, name_fa: "ثابت‌های آموزشی اروپیم ۱۵۲ از حافظه: فراوانی ۱۵۱ در اروپیم طبیعی، سطح مقطع گیراندازی نوترون حرارتی، وزن اتمی، نسبت انتگرال تشدید به آن سطح مقطع و شبکه نسبت شار حرارتی به اپی‌ترمال", ledger: A-1165, note: "sigma 5900 b leads to the 13.5-year state of Eu-152 and was READ on 2026-12-24 in NUREG/CR-3474 section 2.2.1.2 and in Fujibuchi et al. 2015 Table 3; the total capture of Eu-151, which also feeds a short-lived state, is larger. Abundance, atomic weight and I0/sigma0 are recalled (U-580), tag c. The Eu-152 HALF-LIFE is NOT in this entry: it is read by name from the Chapter 22 decay library (data/nuclear.d/ch22.yml, ENDF/B-VIII.0 MF8/MT457, 4.27195e8 s = 13.537 a, tag a); the first draft recalled 13.5 a and that value survives only as the labelled comparison in checks.py"}
+  activation_profile:
+    {value: {lambda_act_cm: 15.0, surface_flux_factor: 1.0, years: 20, hours_per_year: 500.0}, unit: "cm, -, a, h", tag: c, name_fa: "نمایه فعال‌سازی در عمق دیوار: طول افت نمایی، ضریب شار سطحی نسبت به شار اتاق، سال‌ها و ساعت باریکه در سال", ledger: A-1166, note: "lambda_act is a round teaching length close to the dose attenuation length of Chapter 34 (14 cm), not a measured thermal length (U-581); hours per year = Chapter 32's 2 h/day x 5 d/week (A-623) times 50 working weeks per year; the 50 weeks are THIS chapter's own assumption (tag c), Chapter 32 holds no weeks-per-year"}
+  cooling_water:
+    {value: {d_to_water_m: 0.5, irradiated_volume_L: 5.0, loop_volume_L: 300.0, flow_L_min: 60.0, hold_before_shield_s: 20.0, spectrum_bins: 40}, unit: "m, L, L/min, s", tag: c, name_fa: "حلقه آب خنک‌کن آموزشی: فاصله آب از هدف، حجم آب در میدان نوترون، حجم کل، دبی و مدت ماندن تا نخستین قطعه حفاظت‌شده", ledger: A-1167, note: "geometry is invented; the neutron field is the uncollided 1/(4 pi r2) of Chapter 32's rate, which ignores scatter (direction stated in the text); since 2026-12-24 all neutrons of ONE target with the published spectrum"}
+  transfer_line:
+    {value: {length_m: 25.0, id_mm: 1.0, obs_m: [0.3, 0.5, 1.0], cover_cm: [0.0, 10.0, 20.0, 30.0], plug_centre_m: 12.5}, unit: "m, mm, cm", tag: c, name_fa: "خط انتقال آموزشی از هدف تا سلول: طول، قطر درونی لوله، فاصله‌های ناظر، ضخامت‌های پوشش بتنی و مرکز تکه مایع", ledger: A-1168, note: "the target chamber volume and the EOB activity are read from Chapters 29 and 28; the line is invented"}
+  services:
+    {value: {magnet_kW: 8.0, rf_kW: 25.0, ionsource_vacuum_kW: 4.0, aux_kW: 3.0, cool_dT_K: 5.0, to_water_share: 0.85, chilled_dT_K: 5.0, c_p_J_kgK: 4180.0, rho_kg_m3: 998.0}, unit: "kW, K, -, J/(kg K), kg/m3", tag: c, name_fa: "بار برق و خنک‌کاری آموزشی یک شتاب‌دهنده (رده فروشنده نامعلوم)، اختلاف دمای آب خنک‌کن و سهم گرمای رفته به آب؛ گرمای ویژه و چگالی آب مقدار درسی", ledger: A-1169, note: "invented (U-588); c_p and rho of water are textbook values near room temperature, quoted for arithmetic only. Checked: the book holds water properties only for the hot reactor loop (Chapter 21 table at 105-115 C, 4.22 kJ/(kg K), 947-955 kg/m3), which is the wrong state for a 20-40 C cooling loop, so they are not read; tag c stays"}
+  interlock:
+    {value: {p_channel: 1.0e-3, demands_per_year: 500, exposure_s: 20.0, proof_test_months: 6}, unit: "-, 1/a, s, month", tag: c, name_fa: "احتمال خرابی خطرناک هر کانال به ازای هر نیاز، شمار نیاز در سال، مدت ماندن فرد در پرتو پیش از قطع و دوره آزمون", ledger: A-1170, note: "p_channel and the other values are invented (U-585); the common-cause fraction beta is NOT here: it is Chapter 5's A-083 (reliability.common_cause_beta = 0.10) read by name; the demand-based model is a lesson device and not a safety-integrity claim"}
+  install:
+    {value: {heaviest_lift_t: 11.0, crane_rating_t: 15.0, hatch_m: [1.4, 1.4], roof_blocks: 4, route_corner_radius_m: 2.5}, unit: "t, m", tag: c, name_fa: "سنگین‌ترین قطعه بلندشدنی هنگام نصب (نیمه یوغ)، ظرفیت اسمی آموزشی جرثقیل، دهانه دریچه سقف، شمار بلوک‌های سقف و شعاع پیچ مسیر", ledger: A-1171, note: "invented (U-584); snatch and dynamic loads belong to Chapter 56 and are not computed here"}
+  maintenance:
+    {value: {contact_rate_uSv_h_at_EOB: 2000.0, share: {Co-55: 0.45, Mn-52: 0.15, Co-58: 0.15, Co-56: 0.08, Mn-54: 0.05, Co-60: 0.02, Cu-64: 0.10}, reference_rate_uSv_h: 200.0, crew: 2, task_min: 30.0, distance_factor: 0.25}, unit: "uSv/h, -, min", tag: c, name_fa: "فعال‌شدگی آموزشی قطعه بدنه پس از ماه‌ها کار: آهنگ دز تماسی در پایان باریکه، سهم هر هسته، آهنگ مرجع آموزشی برای شروع کار (حد نیست)، شمار کارکنان، مدت کار و ضریب فاصله", ledger: A-1172, note: "the nuclide mix is invented (U-586) and sums to 1; half-lives come from the book's evaluated data; the reference rate is a classroom value, not a limit of any regulator"}
+  decom:
+    {value: {reference_Bq_g: 1.0, layers_cm: [10.0, 20.0, 30.0, 40.0, 60.0], area_fraction_active: 0.5}, unit: "Bq/g, cm, -", tag: c, name_fa: "غلظت مرجع آموزشی برای مقایسه زمان افت (سطح ترخیص هیچ نهادی نیست)، ضخامت‌های لایه و سهم سطحی از دیوار که شار می‌بیند", ledger: A-1173, note: "the same reference for Co-60 and Eu-152, combined by the sum of ratios; NOT a clearance level (U-587)"}
+  comparison:
+    {value: {years: 20, vault_wall_zone: "a", selfshield_extra_goal: "a"}, unit: "a", tag: c, name_fa: "مبنای ثابت مقایسه دو چیدمان: یک ماشین با دو هدف، ۲۰ سال، هدف طراحی ناحیه الف فصل ۳۴", ledger: A-1174, note: "what is held fixed in the layout comparison; only the layout varies"}
+  beamline:
+    {value: {loss_fraction: 0.01, loss_point_to_wall_m: 1.0, loss_material: "copper collimator"}, unit: "-, m", tag: c, name_fa: "افت آموزشی باریکه روی کولیماتور: کسر جریان گم‌شده، فاصله نقطه افت از دیوار و جنس آن", ledger: A-1175, note: "invented; the neutron yield per lost proton is taken equal to that of the whole water target (Chapter 34), not a copper datum"}

@@ -1,0 +1,12 @@
+lognormal s for 9 % above 1.4 x mean .. 0.2802
+coefficient of variation ......... 0.2858
+rooms  ours  clinic  centre    both  se both   c acq   b acq
+-----  ----  ------  ------  ------  -------  ------  ------
+4      6.97   5.634  7.5233  6.3835   0.0180  7.2213  5.9996
+5      0.27   0.345  0.9323  0.9618   0.0091  0.4651  0.5182
+6      0.00   0.004  0.0696  0.0770   0.0024  0.0069  0.0115
+7      0.00   0.000  0.0030  0.0035   0.0004  0.0000  0.0001
+c acq: scatter of the centre on the 20 min acquisition only; b acq: + clinic
+days per value ................... 40000
+clinic form: share late, mean of the late .. 7.67 %, 16.76 min
+centre form: share above 1.4 x 45 min .. 9.06 %

@@ -1,0 +1,69 @@
+Task 3: the length of the delay (new division before filling, filled vials)
+from 0.0 min ..................... 0   0
+from 0.1 min ..................... 1   3
+from 14.7 min .................... 2   3
+from 30.9 min .................... 3   3
+from 39.6 min .................... 3   4
+from 46.5 min .................... 3   5
+from 47.8 min .................... 4   5
+from 62.3 min .................... 4   6
+from 64.3 min .................... 5   6
+from 82.0 min .................... 5   7
+from 82.7 min .................... 6   7
+from 98.9 min .................... 6   8
+from 102.2 min ................... 7   8
+first tie ........................ 30.9 min
+First tie with one input changed (min)
+  road ........................... 0.50: 32.8  0.75: 31.1  0.90: 30.7  1.10:
+    31.2  1.25: 31.8  1.50: 35.4
+  patients ....................... 0.50: 58.9  0.75: 40.2  0.90: 34.5  1.10:
+    29.9  1.25: 27.7  1.50: 27.3
+  gap ............................ 0.50: 29.5  0.75: 28.9  0.90: 29.8  1.10:
+    32.1  1.25: 34.4  1.50: 39.4
+  prep ........................... 0.50: 30.9  0.75: 30.9  0.90: 30.9  1.10:
+    30.9  1.25: 30.9  1.50: 30.9
+  T .............................. 0.50: 22.8  0.75: 26.7  0.90: 29.2  1.10:
+    32.6  1.25: 35.3  1.50: 39.7
+all inputs, 10%: smallest, 5th percentile, median, share above 25 min .. 27.0
+    29.0  32.0  1.000
+all inputs, 25%: smallest, 5th percentile, median, share above 25 min .. 23.0
+    27.5  34.5  0.989
+all inputs, 50%: smallest, 5th percentile, median, share above 25 min .. 17.5
+    25.5  49.2  0.959
+invented days, delay 1 to 15 min: fewer lost before filling .. 100.0 %
+invented days, delay 15 to 30 min: fewer lost before filling .. 92.0 %
+invented days, delay 30 to 60 min: fewer lost before filling .. 85.2 %
+invented days, delay 60 to 120 min: fewer lost before filling .. 88.1 %
+The rules changed one at a time: before, beam, cell, tests, road, ward
+  base ........................... 0  1  1  3  1  1
+  fixed .......................... 3  3  3  3  1  1
+  first .......................... 0  0  1  3  1  1
+  close .......................... 2  2  2  3  1  1
+  more_beam ...................... 0  0  1  3  1  1
+  same_split ..................... 0  3  3  3  1  1
+  fill_last ...................... 0  1  1  1  1  1
+  one_vial ....................... 0  1  1  1  1  1
+  margin ......................... 0  0  0  0  0  0
+  margin_fixed ................... 3  3  3  3  1  1
+  margin_close ................... 2  2  2  2  0  0
+  early_fixed .................... 0  0  0  0  0  0
+shorter spacing that saves all, hospitals A, B, C .. 27.7, 26.7, 24.2 min
+days of the reader: [synthesis, tests] and one van late before A, B, C ..
+    {'four': [1, 4], 'one': [1, 3], 'one_road': [3, 2, 1]}
+
+Task 4: ten minutes in advance
+  k .............................. 1.0652
+  eob ............................ 49.3376
+  beam0 .......................... 19.2402
+  beam1 .......................... 20.5793
+  per_min ........................ 0.1292
+  wall_cm ........................ 0.8842
+  lead_mm ........................ 0.3554
+  hvl ............................ 3.9017
+  cell_ratio ..................... 1.4751
+  cell_mm ........................ 2.1882
+  at_half_life ................... 10.6743
+beam minutes per minute, beam 10, 20, 60, 110 min .. 0.07, 0.13, 0.46, 1.00
+more beam after the stop in the middle .. 0.61 min
+Second code (puzzle.py, syringe after syringe): van B late by 0, 10, 30, 60:
+    0, 1, 1, 2

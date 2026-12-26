@@ -1,0 +1,13 @@
+% Chapter 72: a thousand sheets, four signatures
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{b/.style={blk, minimum width=34mm, text width=32mm, minimum height=12mm, font=\footnotesize}}
+  \node[b] (A) at (11.4,0) {$1000$ برگه\\$100$ تا شرط نانوشته دارند};
+  \node[b, draw=c2, fill=c2!9] (B) at (6.2,1.4) {چهار نفر ضرب را\\وارسی می‌کنند};
+  \node[b, draw=c1, fill=c1!9] (C) at (6.2,-1.4) {چهار نفر جدا از هم\\شاید لحظه را بپرسند};
+  \node[b, draw=c5, fill=c5!7] (D) at (1,1.4) {$1000$ برگه امضا دارند\\$100$ تا شرط نانوشته دارند};
+  \node[b, draw=c3, fill=c3!10] (E) at (1,-1.4) {حدود $903$ برگه امضا دارند\\حدود $3$ تا شرط نانوشته دارند};
+  \draw[flow] (A.west) -- ++(-0.5,0) |- (B.east); \draw[flow] (A.west) -- ++(-0.5,0) |- (C.east); \draw[flow] (B) -- (D); \draw[flow] (C) -- (E);
+\end{tikzpicture}}
+\end{document}

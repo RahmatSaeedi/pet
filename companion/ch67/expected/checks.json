@@ -1,0 +1,103 @@
+{
+ "rows": [
+  [
+   "four",
+   "argument",
+   "enumeration",
+   "search",
+   0.0,
+   null,
+   null
+  ],
+  [
+   "pair",
+   "(5/7)^10",
+   "sampling",
+   "sampling",
+   0.00031161303360782017,
+   0.0004085120353542981,
+   200000
+  ],
+  [
+   "absent",
+   "21 (1-0.81)^2",
+   "sampling",
+   "sampling",
+   0.0009299999999995423,
+   0.0034226942473729667,
+   100000
+  ],
+  [
+   "split",
+   "closed form",
+   "steps of 0.05",
+   "search",
+   5.513253471396554e-08,
+   null,
+   null
+  ],
+  [
+   "factor",
+   "exp(z sigma)",
+   "search",
+   "search",
+   0.0020871070061530134,
+   null,
+   null
+  ],
+  [
+   "cycle",
+   "12/216",
+   "sampling",
+   "sampling",
+   3.05555555555545e-05,
+   0.0011453071182271279,
+   40000
+  ],
+  [
+   "meeting",
+   "binomial sums",
+   "sampling",
+   "sampling",
+   -0.0007553972508907991,
+   0.0014153688969644161,
+   100000
+  ],
+  [
+   "findings",
+   "f/(c(1-r))",
+   "sampling",
+   "sampling",
+   -0.002966577540107096,
+   0.015994822367271035,
+   4000
+  ],
+  [
+   "findings_before",
+   "f/(c(1-r)) - f",
+   "sampling",
+   "sampling",
+   -0.008657754010696017,
+   0.008896440486534487,
+   4000
+  ],
+  [
+   "ch63",
+   "1-c(1-r)",
+   "Chapter 63",
+   "re-run",
+   0.0,
+   null,
+   null
+  ],
+  [
+   "valid",
+   "(1-exp(-x))/x",
+   "Simpson",
+   "search",
+   -2.120525977034049e-14,
+   null,
+   null
+  ]
+ ]
+}

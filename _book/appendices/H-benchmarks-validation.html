@@ -1,0 +1,1917 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>پیوست H — محک‌ها و منابع صحه‌گذاری – مهندسی هسته‌ای و طراحی تأسیسات رآکتور پژوهشی و پردیس تولید رادیوایزوتوپ</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../appendices/I-management-templates.html" rel="next">
+<link href="../appendices/G-answers.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-bf0a93587e161b84f29c5f5d0dcbd6c3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "نتیجه‌ای یافت نشد",
+    "search-matching-documents-text": "سندِ منطبق",
+    "search-copy-link-title": "کپی پیوند جست‌وجو",
+    "search-hide-matches-text": "پنهان کردن نتیجه‌های دیگر",
+    "search-more-match-text": "نتیجه دیگر در این سند",
+    "search-more-matches-text": "نتیجه دیگر در این سند",
+    "search-clear-button-title": "پاک کردن",
+    "search-text-placeholder": "جست‌وجو",
+    "search-detached-cancel-button-title": "انصراف",
+    "search-submit-button-title": "جست‌وجو",
+    "search-label": "جست‌وجو"
+  }
+}</script>
+<!-- MathJax config: make Persian (Arabic-script) text render correctly INSIDE
+     equations in HTML. By default MathJax types \text{...} in its own math font
+     (no Persian glyphs) and lays glyphs out individually, so Persian appears as
+     broken, disconnected left-to-right letters. `mtextInheritFont: true` makes
+     \text{...} use the surrounding page font (Vazirmatn), and the browser then
+     shapes the connected Arabic letters correctly. (PDF already renders these
+     correctly via LaTeX + babel.) -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]],
+    displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+    processEscapes: true,
+    tags: "ams",
+    tagSide: "right"
+  },
+  chtml: { mtextInheritFont: true },
+  svg: { mtextInheritFont: true }
+};
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="نمایش/پنهان‌کردنِ نوارِ کناری" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-glossary.html">پیوست‌ها</a></li><li class="breadcrumb-item"><a href="../appendices/H-benchmarks-validation.html"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">محک‌ها و منابع صحه‌گذاری</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="جست‌وجو" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">مهندسی هسته‌ای و طراحی تأسیسات رآکتور پژوهشی و پردیس تولید رادیوایزوتوپ</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="جست‌وجو"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">پیش‌گفتار</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">بخش اول — مأموریت پزشکی و مبانی هسته‌ای تولید</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-clinical-need-to-requirements.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">از نیاز بالینی <span class="ltr" dir="ltr">PET</span> تا الزامات تولید رادیونوکلئید</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-pet-imaging-physics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">فیزیک تصویربرداری <span class="ltr" dir="ltr">PET</span> و پیامدهای آن برای تأمین ردیاب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-nuclear-physics-of-production.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">فیزیک هسته‌ای تولید رادیونوکلئیدهای پزشکی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-decay-chains-and-generators.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">واپاشی، زنجیره‌های واپاشی و ژنراتورهای رادیونوکلئیدی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-production-route-selection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">انتخاب مسیر تولید: رآکتور، سیکلوترون، ژنراتور یا تأمین خارجی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">بخش دوم — فیزیک رآکتور پژوهشی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-neutron-interactions-and-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">برهم‌کنش نوترون با ماده و طیف نوترونی رآکتور</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-transport-and-diffusion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">نظریه ترابرد و پخش نوترون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-slowing-down-and-multigroup.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">نظریه کندشدن نوترون و روش‌های چندگروهی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-multiplication-lattice-homogenization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">تکثیر نوترون، فیزیک شبکه و همگن‌سازی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-two-group-reflectors-flux-traps.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">نظریه دوگروهی، بازتابنده و تله شار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-perturbation-adjoint-worth.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">نظریه اختلال، شار الحاقی و ارزش واکنش‌پذیری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-point-kinetics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">سینتیک نقطه‌ای رآکتور</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-dynamics-feedback-stability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">دینامیک رآکتور، پسخوراند واکنش‌پذیری و پایداری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-burnup-poisons-core-management.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">سوختن سوخت، سموم نوترونی و مدیریت قلب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-reactivity-control-core-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">کنترل واکنش‌پذیری و اصول طراحی قلب رآکتور پژوهشی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-computational-methods-nuclear-data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">روش‌های محاسباتی: قطعی، گره‌ای و مونت‌کارلو؛ داده‌های هسته‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-sensitivity-and-uncertainty.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">تحلیل حساسیت و عدم قطعیت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/18-neutron-detection-flux-measurement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">آشکارسازی نوترون و اندازه‌گیری شار</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">بخش سوم — ترموهیدرولیک و مواد</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/19-plate-fuel-heat-conduction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">تولید گرما و رسانش در سوخت صفحه‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/20-plate-assembly-hydraulics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">هیدرولیک مجموعه‌های سوخت صفحه‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/21-convection-hot-channel.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">انتقال گرمای جابه‌جایی و تحلیل کانال داغ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/22-decay-heat-natural-circulation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">گرمای واپاشی، گردش طبیعی و گذرای از دست رفتن جریان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/23-gamma-heating-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">گرمایش گاما و خنک‌سازی هدف‌های پرتودهی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/24-research-reactor-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">مواد رآکتور پژوهشی: سوخت، غلاف، بازتابنده، خوردگی و آسیب پرتویی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">بخش چهارم — مهندسی تولید ایزوتوپ و بهره‌برداری چندمنظوره</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/25-activation-equation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">معادله فعال‌سازی و بهینه‌سازی پرتودهی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/26-irradiation-positions-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">موقعیت‌های پرتودهی و طراحی مفهومی هدف</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/27-fission-product-isotopes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">تولید ایزوتوپ از شکافت: مبانی و ملاحظات عدم اشاعه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/28-cyclotron-physics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">فیزیک سیکلوترون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/29-cyclotron-targetry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">هدف‌های سیکلوترون: بازده، گرما و خلوص رادیونوکلئیدی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/30-radionuclide-measurement-qc.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">اندازه‌گیری رادیونوکلئید و فیزیک کنترل کیفیت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/31-multipurpose-reactor-use.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">کاربردهای چندمنظوره رآکتور: تحلیل فعال‌سازی نوترونی، آلایش سیلیکون و باریکه‌ها</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">بخش پنجم — حفاظت در برابر پرتو و حفاظ‌سازی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/32-campus-radiation-sources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">چشمه‌های پرتو در پردیس</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/33-shielding-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">نظریه حفاظ‌سازی فوتون و نوترون و مباحث پیشرفته</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/34-shielding-pet-hotlab-cyclotron.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">روش طراحی حفاظ بخش PET/CT، آزمایشگاه داغ و سیکلوترون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/35-dosimetry-alara-monitoring.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">دزیمتری، ALARA، دز بیمار و پایش</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">بخش ششم — ایمنی، تحلیل ایمنی و صدور مجوز</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/36-safety-principles-graded-approach.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">اصول ایمنی رآکتورهای پژوهشی و رویکرد درجه‌بندی‌شده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/37-deterministic-safety-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">تحلیل ایمنی قطعی: رویدادهای آغازگر و گذراها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/38-psa-and-reliability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">ارزیابی احتمالاتی ایمنی و قابلیت اطمینان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/39-source-term-dispersion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">عبارت چشمه، پراکنش جوی و پیامدهای محیطی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/40-licensing-and-sar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">چارچوب مجوز، استانداردها و گزارش تحلیل ایمنی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">بخش هفتم — فرآیند طراحی، ساختگاه و طرح جامع</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/41-design-process-design-basis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">فرآیند طراحی تأسیسات هسته‌ای و مبنای طراحی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/42-site-evaluation-external-hazards.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">ارزیابی ساختگاه و مخاطرات خارجی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/43-campus-master-plan-zoning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">طرح جامع پردیس و منطقه‌بندی عملکردی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/44-architecture-human-factors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">معماری، عوامل انسانی و جریان‌ها</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">بخش هشتم — مهندسی سازه و عمران</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/45-structural-seismic-methods.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">روش‌های تحلیل سازه‌ای و لرزه‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/46-pool-structures-concrete.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">سازه‌های استخر، بتن حفاظ و اثرات حرارتی و پرتویی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/47-civil-foundations-drainage.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">عمران، پی و زهکشی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">بخش نهم — سامانه‌های فرآیندی و ساختمانی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/48-pool-primary-cooling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">استخر و سامانه خنک‌سازی اولیه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/49-secondary-cooling-heat-rejection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">خنک‌سازی ثانویه و دفع گرما به محیط</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/50-water-chemistry-purification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">شیمی آب و تصفیه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/51-ventilation-confinement-gmp-air.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">تهویه، محصورسازی و سامانه‌های هوای <span class="ltr" dir="ltr">GMP</span></span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/52-electrical-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">سامانه‌های برق</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/53-ic-data-cyber-governance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">53</span>&nbsp; <span class="chapter-title">ابزار دقیق، کنترل، سامانه‌های داده و حاکمیت امنیت سایبری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/54-fire-protection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">54</span>&nbsp; <span class="chapter-title">حفاظت در برابر آتش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/55-radioactive-waste-systems.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">55</span>&nbsp; <span class="chapter-title">سامانه‌های پسماند پرتوزا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/56-auxiliary-systems.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">56</span>&nbsp; <span class="chapter-title">سامانه‌های جانبی: هوای فشرده، انتقال پنوماتیک، گازها و جابه‌جایی بار</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">بخش دهم — تأسیسات تولید و بالینی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/57-hot-cells.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">57</span>&nbsp; <span class="chapter-title">سلول‌های داغ و تأسیسات پردازش ایزوتوپ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/58-radiopharmacy-gmp-qc.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">58</span>&nbsp; <span class="chapter-title">رادیوداروسازی، GMP و آزمایشگاه‌های کنترل کیفیت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/59-cyclotron-facility-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">59</span>&nbsp; <span class="chapter-title">طراحی تأسیسات سیکلوترون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/60-pet-ct-suite-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">60</span>&nbsp; <span class="chapter-title">طراحی بخش PET/CT</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/61-logistics-packaging-transport.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">61</span>&nbsp; <span class="chapter-title">لجستیک، بسته‌بندی و حمل‌ونقل</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">بخش یازدهم — اجرای پروژه و چرخه عمر</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/62-procurement-contracts-vendors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">62</span>&nbsp; <span class="chapter-title">تدارکات، قراردادها و یکپارچه‌سازی فروشندگان</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/63-design-assurance-configuration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">63</span>&nbsp; <span class="chapter-title">تضمین طراحی، مدیریت پیکربندی و مهندسی دیجیتال</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/64-construction-management-quality.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">64</span>&nbsp; <span class="chapter-title">مدیریت ساخت و سوابق کیفیت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/65-verification-commissioning-readiness.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">صحه‌گذاری، راه‌اندازی و آمادگی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/66-operations-maintenance-ram-ageing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">بهره‌برداری، نگهداری، قابلیت اطمینان–دسترس‌پذیری–نگهداشت‌پذیری و پیری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/67-physical-protection-emergency-governance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">حفاظت فیزیکی و آمادگی اضطراری (فقط سطح حاکمیتی)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/68-decommissioning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">68</span>&nbsp; <span class="chapter-title">از کاراندازی و پایان عمر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/69-cost-schedule-risk-economics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">69</span>&nbsp; <span class="chapter-title">هزینه، زمان‌بندی، ریسک و اقتصاد تولید ایزوتوپ</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">بخش دوازدهم — یکپارچه‌سازی، مطالعه موردی و شواهد دسترسی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/70-teaching-cdr.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">70</span>&nbsp; <span class="chapter-title">گزارش طراحی مفهومی آموزشی پردیس همایون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/71-option-comparison.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">71</span>&nbsp; <span class="chapter-title">مطالعه موردی مقایسه گزینه‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/72-coordination-failures-lessons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">72</span>&nbsp; <span class="chapter-title">شکست‌های هماهنگی طراحی و درس‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/73-patient-access-evidence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">73</span>&nbsp; <span class="chapter-title">مهندسی شواهد بهبود دسترسی بیماران</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" aria-controls="quarto-sidebar-section-13" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-13-label">پیوست‌ها</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-13" aria-labelledby="quarto-sidebar-section-13-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/A-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">واژه‌نامه فارسی–انگلیسی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/B-symbols-units.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">نمادها و یکاها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/C-nuclear-data-sheet.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">برگه داده‌های هسته‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/D-homayoun-data-register.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">ثبت داده‌های پردیس همایون</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/E-worked-example-register.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">فهرست مثال‌های حل‌شده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/F-companion-scripts.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">اسکریپت‌های پایتون همراه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/G-answers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">پاسخ تمرین‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/H-benchmarks-validation.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">محک‌ها و منابع صحه‌گذاری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/I-management-templates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">I</span>&nbsp; <span class="chapter-title">الگوهای مدیریتی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/J-facility-design-templates.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">J</span>&nbsp; <span class="chapter-title">الگوهای طراحی تأسیسات</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/K-design-review-checklists.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">K</span>&nbsp; <span class="chapter-title">فهرست بررسی طراحی به تفکیک رشته</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/L-cdr-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">L</span>&nbsp; <span class="chapter-title">ساختار گزارش طراحی مفهومی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/M-verified-bibliography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">M</span>&nbsp; <span class="chapter-title">کتاب‌شناسی تأییدشده</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">فهرست</h2>
+   
+  <ul>
+  <li><a href="#sec-app-h-choose" id="toc-sec-app-h-choose" class="nav-link active" data-scroll-target="#sec-app-h-choose"><span class="header-section-number">H.1</span> از کدام سند آغاز کنم؟</a></li>
+  <li><a href="#sec-app-h-mtr" id="toc-sec-app-h-mtr" class="nav-link" data-scroll-target="#sec-app-h-mtr"><span class="header-section-number">H.2</span> محک ده مگاواتی آژانس، حالت پایا</a></li>
+  <li><a href="#sec-app-h-transient" id="toc-sec-app-h-transient" class="nav-link" data-scroll-target="#sec-app-h-transient"><span class="header-section-number">H.3</span> محک ده مگاواتی آژانس، سینتیک و گذرا</a></li>
+  <li><a href="#sec-app-h-critical" id="toc-sec-app-h-critical" class="nav-link" data-scroll-target="#sec-app-h-critical"><span class="header-section-number">H.4</span> آزمایش‌های بحرانی</a></li>
+  <li><a href="#sec-app-h-analytic" id="toc-sec-app-h-analytic" class="nav-link" data-scroll-target="#sec-app-h-analytic"><span class="header-section-number">H.5</span> مسئله‌هایی با جواب دقیق</a></li>
+  <li><a href="#sec-app-h-spert" id="toc-sec-app-h-spert" class="nav-link" data-scroll-target="#sec-app-h-spert"><span class="header-section-number">H.6</span> آزمایش‌های <span class="ltr" dir="ltr">BORAX-I</span> و <span class="ltr" dir="ltr">SPERT I</span></a></li>
+  <li><a href="#sec-app-h-decay" id="toc-sec-app-h-decay" class="nav-link" data-scroll-target="#sec-app-h-decay"><span class="header-section-number">H.7</span> گرمای واپاشی</a></li>
+  <li><a href="#sec-app-h-plate" id="toc-sec-app-h-plate" class="nav-link" data-scroll-target="#sec-app-h-plate"><span class="header-section-number">H.8</span> صفحه سوخت در جریان آب و اکسید غلاف</a></li>
+  <li><a href="#sec-app-h-failure" id="toc-sec-app-h-failure" class="nav-link" data-scroll-target="#sec-app-h-failure"><span class="header-section-number">H.9</span> سابقه خرابی‌ها</a></li>
+  <li><a href="#sec-app-h-targets" id="toc-sec-app-h-targets" class="nav-link" data-scroll-target="#sec-app-h-targets"><span class="header-section-number">H.10</span> فعالیت لوتسیم و خودحفاظی هدف</a></li>
+  <li><a href="#sec-app-h-yield" id="toc-sec-app-h-yield" class="nav-link" data-scroll-target="#sec-app-h-yield"><span class="header-section-number">H.11</span> بازده هدف سیکلوترون</a></li>
+  <li><a href="#sec-app-h-shield" id="toc-sec-app-h-shield" class="nav-link" data-scroll-target="#sec-app-h-shield"><span class="header-section-number">H.12</span> چشمه و حفاظ</a></li>
+  <li><a href="#sec-app-h-building" id="toc-sec-app-h-building" class="nav-link" data-scroll-target="#sec-app-h-building"><span class="header-section-number">H.13</span> ساختمان و تأسیسات</a></li>
+  <li><a href="#sec-app-h-unread" id="toc-sec-app-h-unread" class="nav-link" data-scroll-target="#sec-app-h-unread"><span class="header-section-number">H.14</span> نام برده‌ایم، ولی محک ما نیست</a></li>
+  <li><a href="#sec-app-h-limits" id="toc-sec-app-h-limits" class="nav-link" data-scroll-target="#sec-app-h-limits"><span class="header-section-number">H.15</span> محک چه چیزی را ثابت نمی‌کند؟</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-glossary.html">پیوست‌ها</a></li><li class="breadcrumb-item"><a href="../appendices/H-benchmarks-validation.html"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">محک‌ها و منابع صحه‌گذاری</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-app-h" class="quarto-section-identifier">پیوست H — محک‌ها و منابع صحه‌گذاری</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- title_en: Benchmarks and validation sources -->
+<p>کسی عددی از یک برنامه به دست آورده است و می‌پرسد: «با چه بسنجم؟» این پیوست برای همان لحظه است. سندهای مهمی که این کتاب مدلی را با آن‌ها سنجیده است این‌جا آمده‌اند. برای هر سند می‌خوانید که سند چیست، چه در آن هست، کتاب با آن چه کرد، نتیجه مقایسه چه شد و سند چه چیزی را تأیید نمی‌کند. این فهرست جای خواندن خود سند را نمی‌گیرد و نشان نمی‌دهد که مدل شما درست است.</p>
+<p>دو واژه را از هم جدا نگه دارید. <strong>راستی‌آزمایی</strong> (<span class="ltr" dir="ltr">verification</span>) می‌پرسد معادله درست حل شده است یا نه، و برای جواب به یک جواب دقیق یا یک حل جداگانه نیاز دارد. <strong>صحه‌گذاری</strong> (<span class="ltr" dir="ltr">validation</span>) می‌پرسد معادله طبیعت را توصیف می‌کند یا نه، و برای جواب به اندازه‌گیری نیاز دارد. درس‌های <a href="../chapters/16-computational-methods-nuclear-data.html#sec-ch16-j-verification" class="quarto-xref"><span>16.2.10.1</span></a> و <a href="../chapters/16-computational-methods-nuclear-data.html#sec-ch16-j-validation" class="quarto-xref"><span>16.2.10.2</span></a> این دو را از پایه می‌سازند.</p>
+<p>یک هشدار از همان آغاز: بیشتر سندهای رآکتوری این فهرست <strong>محاسبه‌اند</strong>، نه اندازه‌گیری. در هر مدخل نوشته‌ایم کدام است.</p>
+<section id="sec-app-h-choose" class="level2" data-number="H.1">
+<h2 data-number="H.1" class="anchored" data-anchor-id="sec-app-h-choose"><span class="header-section-number">H.1</span> از کدام سند آغاز کنم؟</h2>
+<div id="tbl-app-h-choose" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[30,45,25]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-h-choose-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;H.1: هر پرسش محک خودش را می‌خواهد
+</figcaption>
+<div aria-describedby="tbl-app-h-choose-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 45%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">پرسش شما</th>
+<th style="text-align: left;">چه نوع محکی لازم است؟</th>
+<th style="text-align: left;">نمونه در این پیوست</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">برنامه‌ام معادله را درست حل می‌کند؟</td>
+<td style="text-align: left;">مسئله‌ای با جواب دقیق، یا جواب چندرقمی دیگران</td>
+<td style="text-align: left;"><a href="#sec-app-h-analytic" class="quarto-xref"><span>بخش H.5</span></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">برنامه و کتابخانه، <span class="math inline">\(k\)</span> را چقدر جابه‌جا می‌کنند؟</td>
+<td style="text-align: left;">آزمایش‌های بحرانی، شبیه قلب شما</td>
+<td style="text-align: left;"><a href="#sec-app-h-critical" class="quarto-xref"><span>بخش H.4</span></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">اثر یک تغییر کوچک در قلب چقدر است؟</td>
+<td style="text-align: left;">محاسبه چند مرکز از یک قلب؛ تفاضل را بسنجید، نه <span class="math inline">\(k\)</span> را</td>
+<td style="text-align: left;"><a href="#sec-app-h-mtr" class="quarto-xref"><span>بخش H.2</span></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">شار یک جایگاه چقدر است؟</td>
+<td style="text-align: left;">اندازه‌گیری با ورقه در همان جایگاه؛ در سندهای ما نیست</td>
+<td style="text-align: left;"><a href="../chapters/18-neutron-detection-flux-measurement.html" class="quarto-xref"><span>فصل 18</span></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">توان در یک گذرا چه می‌کند؟</td>
+<td style="text-align: left;">آزمایش گذرا، سپس محاسبه منتشرشده همان نوع قلب</td>
+<td style="text-align: left;"><a href="#sec-app-h-spert" class="quarto-xref"><span>بخش H.6</span></a> و <a href="#sec-app-h-transient" class="quarto-xref"><span>بخش H.3</span></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">گرمای واپاشی چقدر است؟</td>
+<td style="text-align: left;">اندازه‌گیری گرمای پاره‌های شکافت</td>
+<td style="text-align: left;"><a href="#sec-app-h-decay" class="quarto-xref"><span>بخش H.7</span></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">بازده هدف سیکلوترون چقدر است؟</td>
+<td style="text-align: left;">بازده اندازه‌گیری‌شده هدفی با همان انرژی، غنا و ورقه</td>
+<td style="text-align: left;"><a href="#sec-app-h-yield" class="quarto-xref"><span>بخش H.11</span></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">دز پشت دیوار چقدر است؟</td>
+<td style="text-align: left;">آزمایش حفاظ؛ در سندهای ما نیست. جدول منتشرشده فقط محاسبه را می‌سنجد</td>
+<td style="text-align: left;"><a href="#sec-app-h-shield" class="quarto-xref"><span>بخش H.12</span></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">یک جزء ساختمان چه می‌کند؟</td>
+<td style="text-align: left;">آزمایش روی همان جزء، در مقیاس نزدیک</td>
+<td style="text-align: left;"><a href="#sec-app-h-building" class="quarto-xref"><span>بخش H.13</span></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">احتمال یک خرابی چقدر است؟</td>
+<td style="text-align: left;">سابقه خرابی همان نوع تجهیز، با تعداد نیازها یا ساعت‌های کار</td>
+<td style="text-align: left;"><a href="#sec-app-h-failure" class="quarto-xref"><span>بخش H.9</span></a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-app-h-mtr" class="level2" data-number="H.2">
+<h2 data-number="H.2" class="anchored" data-anchor-id="sec-app-h-mtr"><span class="header-section-number">H.2</span> محک ده مگاواتی آژانس، حالت پایا</h2>
+<ul>
+<li><strong>چیست.</strong> راهنمای ۱۹۸۰ آژانس بین‌المللی انرژی اتمی برای رآکتورهای پژوهشی صفحه‌ای <span class="citation" data-cites="iaea_tecdoc233">(<a href="M-verified-bibliography.html#ref-iaea_tecdoc233" role="doc-biblioref">International Atomic Energy Agency 1980</a>)</span>. قلبی فرضی با ۲۱ مجموعه سوخت، ۴ مجموعه کنترل و تله شاری پر از آب را چند آزمایشگاه، هر کدام جداگانه، حساب کرده‌اند. <strong>محاسبه است؛ این قلب هرگز ساخته نشده است.</strong></li>
+<li><strong>در آن هست.</strong> ابعاد و جرم سوخت، ثابت‌های گروهی چند مرکز، <span class="math inline">\(k\)</span> در آغاز و پایان چرخه از هفت مرکز، شار تله شار و سوخت، و تغییر <span class="math inline">\(k_\infty\)</span> با سوختگی.</li>
+<li><strong>کتاب چه برداشت.</strong> قلب آموزشی رآکتور همایون (اگر ساخته شود) همین قلب است. هندسه، ترکیب، ثابت‌های دوگروهی و شارها از این‌جا آمده‌اند. جدول‌های به‌کاررفته را در هر فصل زیر عنوان «از محک ده مگاواتی» می‌بینید، مثلاً <a href="../chapters/09-multiplication-lattice-homogenization.html#sec-ch09-v1-benchmark" class="quarto-xref"><span>بخش 9.9.1</span></a> و <a href="../chapters/16-computational-methods-nuclear-data.html#sec-ch16-v1-benchmark" class="quarto-xref"><span>بخش 16.9.2</span></a>.</li>
+<li><strong>مقایسه چه شد.</strong> <a href="#tbl-app-h-mtr" class="quarto-xref">جدول&nbsp;<span>H.2</span></a>.</li>
+<li><strong>چه را تأیید نمی‌کند.</strong> شار یا <span class="math inline">\(k\)</span> هیچ رآکتور واقعی را. حتی میان خود هفت مرکز، بزرگ‌ترین و کوچک‌ترین <span class="math inline">\(k\)</span> آغاز چرخه <span class="math inline">\(3715\)</span> <span class="ltr" dir="ltr">pcm</span> فاصله دارند (<a href="../chapters/16-computational-methods-nuclear-data.html#sec-ch16-j-codes" class="quarto-xref"><span>بخش 16.2.10.3</span></a>). طیف نوترون در جایگاه‌ها هم در سند نیست؛ هر عدد طیفی کتاب از خود کتاب است.</li>
+</ul>
+<div id="tbl-app-h-mtr" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[34,16,34,16]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-h-mtr-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;H.2: مدل‌های کتاب در برابر محاسبه‌های محک. نتیجه آموزشی
+</figcaption>
+<div aria-describedby="tbl-app-h-mtr-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 16%">
+<col style="width: 34%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">کمیت</th>
+<th style="text-align: left;">کتاب</th>
+<th style="text-align: left;">مرجع</th>
+<th style="text-align: left;">فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(k\)</span> سوخت تازه</td>
+<td style="text-align: left;"><span class="math inline">\(1.1806\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(1.1683\)</span> (<span class="ltr" dir="ltr">ANL</span>)، <span class="math inline">\(1.1594\)</span> (<span class="ltr" dir="ltr">EIR</span>)، <span class="math inline">\(1.1815\)</span> (<span class="ltr" dir="ltr">CNEA</span>)</td>
+<td style="text-align: left;"><a href="../chapters/10-two-group-reflectors-flux-traps.html#sec-ch10-v-validation" class="quarto-xref"><span>بخش 10.10.3</span></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">نسبت شار مرکز تله شار به شار سوخت، با نقشه سوختگی محک</td>
+<td style="text-align: left;"><span class="math inline">\(5.82\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(5.78\)</span>، <span class="math inline">\(6.19\)</span> و <span class="math inline">\(5.70\)</span> از همان سه مرکز</td>
+<td style="text-align: left;"><a href="../chapters/10-two-group-reflectors-flux-traps.html#sec-ch10-v-validation" class="quarto-xref"><span>بخش 10.10.3</span></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">شار مرکز تله شار (<span class="math inline">\(10^{14}\ \mathrm{cm^{-2}s^{-1}}\)</span>)، با مونت‌کارلو</td>
+<td style="text-align: left;"><span class="math inline">\(2.480\pm0.006\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(2.481\)</span>، میانگین سه مرکز</td>
+<td style="text-align: left;"><a href="../chapters/17-sensitivity-and-uncertainty.html#sec-ch17-i-flux" class="quarto-xref"><span>بخش 17.2.7.2</span></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ارزش زنون در آغاز چرخه (<span class="ltr" dir="ltr">pcm</span>)</td>
+<td style="text-align: left;"><span class="math inline">\(3200\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(3255\)</span></td>
+<td style="text-align: left;"><a href="../chapters/14-burnup-poisons-core-management.html#sec-ch14-v-validation" class="quarto-xref"><span>بخش 14.10.3</span></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">سهم پلوتونیم ۲۳۹ از همه شکافت‌ها، در پایان چرخه</td>
+<td style="text-align: left;"><span class="math inline">\(0.044\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(0.060\)</span>؛ مدل در این سطر رد می‌شود</td>
+<td style="text-align: left;"><a href="../chapters/14-burnup-poisons-core-management.html#sec-ch14-v-validation" class="quarto-xref"><span>بخش 14.10.3</span></a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>ارزش چهار میله کنترل در این جدول نیست. <a href="../chapters/11-perturbation-adjoint-worth.html" class="quarto-xref"><span>فصل 11</span></a> جذب میله را طوری تنظیم کرده است که همان عدد محک به دست آید. برابری دو عددی که یکی از روی دیگری تنظیم شده، سنجش نیست.</p>
+</section>
+<section id="sec-app-h-transient" class="level2" data-number="H.3">
+<h2 data-number="H.3" class="anchored" data-anchor-id="sec-app-h-transient"><span class="header-section-number">H.3</span> محک ده مگاواتی آژانس، سینتیک و گذرا</h2>
+<ul>
+<li><strong>چیست.</strong> جلد سوم راهنمای ۱۹۹۲ همان مجموعه <span class="citation" data-cites="iaea_tecdoc643v3">(<a href="M-verified-bibliography.html#ref-iaea_tecdoc643v3" role="doc-biblioref">International Atomic Energy Agency 1992</a>)</span>. گذراهای همان قلب را تعریف می‌کند و نتیجه چند آزمایشگاه را می‌آورد. <strong>محاسبه است.</strong> تله شار این‌جا بلوکی آلومینیمی با حفره‌ای پر از آب است؛ عددهایش را کنار عددهای سند ۱۹۸۰ نگذارید.</li>
+<li><strong>در آن هست.</strong> <span class="math inline">\(\beta_\mathrm{eff}\)</span>، <span class="math inline">\(\Lambda\)</span> و شش گروه نوترون تأخیری؛ ضریب‌های دما و چگالی؛ درج‌های تند و کند؛ دو گذرای کاهش جریان؛ توان، انرژی و دمای بیشینه.</li>
+<li><strong>کتاب چه برداشت.</strong> دلار کتاب، <span class="math inline">\(\beta_\mathrm{eff}=0.007275\)</span>، و <span class="math inline">\(\Lambda=43.74\)</span> میکروثانیه (<a href="../chapters/12-point-kinetics.html#sec-ch12-v1-benchmark" class="quarto-xref"><span>بخش 12.9.1</span></a>). ضریب‌های پسخوراند (<a href="../chapters/13-dynamics-feedback-stability.html#sec-ch13-v1-benchmark" class="quarto-xref"><span>بخش 13.9.1</span></a>). تعریف گذراهای فصل‌های <a href="../chapters/22-decay-heat-natural-circulation.html" class="quarto-xref"><span>22</span></a> و <a href="../chapters/37-deterministic-safety-analysis.html" class="quarto-xref"><span>37</span></a>.</li>
+<li><strong>مقایسه چه شد.</strong> در گذراهایی که درج منفی آن‌ها را قطع می‌کند، قله توان تا یک درصد با محاسبه آزمایشگاه آرگون می‌خواند. بدون درج منفی، قله توان مدل <a href="../chapters/13-dynamics-feedback-stability.html" class="quarto-xref"><span>فصل 13</span></a> هشت درصد و انرژی آن سی درصد بیشتر است. در کاهش جریان تند، دمای غلاف کانال داغ فقط <span class="math inline">\(0.8\)</span> کلوین با محاسبه آرگون فرق داشت؛ ولی درس <a href="../chapters/37-deterministic-safety-analysis.html#sec-ch37-g-bench" class="quarto-xref"><span>37.2.7.2</span></a> نشان داد که این نزدیکی از دو تفاوتی می‌آید که اثر یکدیگر را پوشانده بودند.</li>
+<li><strong>چه را تأیید نمی‌کند.</strong> ورودی‌ها را: کتاب همان <span class="math inline">\(\beta\)</span>، همان ضریب‌ها و همان هندسه را به کار برده است. شار گرمای بحرانی را هم نه؛ مدل ما آن را ندارد و در گذرای بی‌خاموشی، دمای غلاف را <span class="math inline">\(90\)</span> کلوین کمتر می‌دهد (<a href="../chapters/37-deterministic-safety-analysis.html#tbl-ch37-valid" class="quarto-xref">جدول&nbsp;<span>37.44</span></a>).</li>
+</ul>
+<p>سه آزمایشگاه دیگر همان سند برای همین قلب <span class="math inline">\(\beta_\mathrm{eff}\)</span> را از <span class="math inline">\(0.00713\)</span> تا <span class="math inline">\(0.00732\)</span> داده‌اند. پس کنار هر عددی که با دلار نوشته می‌شود، باید نوشت یک دلار با کدام <span class="math inline">\(\beta_\mathrm{eff}\)</span> حساب شده است.</p>
+</section>
+<section id="sec-app-h-critical" class="level2" data-number="H.4">
+<h2 data-number="H.4" class="anchored" data-anchor-id="sec-app-h-critical"><span class="header-section-number">H.4</span> آزمایش‌های بحرانی</h2>
+<ul>
+<li><strong>چیست.</strong> دو مجموعه جهانی از آزمایش‌های واقعی: یکی برای ایمنی بحرانیت، <span class="ltr" dir="ltr">ICSBEP</span> <span class="citation" data-cites="nea2024icsbep">(<a href="M-verified-bibliography.html#ref-nea2024icsbep" role="doc-biblioref">OECD Nuclear Energy Agency 2024a</a>)</span>، و یکی برای فیزیک رآکتور، <span class="ltr" dir="ltr">IRPhEP</span> <span class="citation" data-cites="nea2024irphe">(<a href="M-verified-bibliography.html#ref-nea2024irphe" role="doc-biblioref">OECD Nuclear Energy Agency 2024b</a>)</span>. هر آزمایش به مدلی با ابعاد، مواد و عدم قطعیت معلوم تبدیل شده است.</li>
+<li><strong>در آن هست.</strong> <span class="math inline">\(k\)</span> آزمایشی و عدم قطعیت آن؛ در مجموعه دوم، کمیت‌های دیگر قلب هم هست.</li>
+<li><strong>کتاب چه برداشت.</strong> از خود مجموعه‌ها هیچ. نسبت محاسبه به آزمایش را از مقاله انتشار کتابخانه <span class="ltr" dir="ltr">ENDF/B-VIII.1</span> برداشتیم <span class="citation" data-cites="nobre2026endf">(<a href="M-verified-bibliography.html#ref-nobre2026endf" role="doc-biblioref"><span class="nocase">Nobre و همکاران</span> 2026</a>)</span>؛ آن محاسبه‌ها را هم ما نکرده‌ایم.</li>
+<li><strong>مقایسه چه شد.</strong> با شانزده آزمایش اورانیم کم‌غنا و آب، سوگیری برنامه و کتابخانه <span class="math inline">\((-43\pm65)\times10^{-5}\)</span> است. ولی از <span class="math inline">\(252\)</span> آزمایش حرارتی کم‌غنای همان جدول فقط <span class="math inline">\(82\)</span> درصد در بازه پیش‌بینی <span class="math inline">\(95\)</span> درصدی این شانزده آزمایش قرار گرفتند، نه حدود <span class="math inline">\(95\)</span> درصد (<a href="../chapters/16-computational-methods-nuclear-data.html#sec-ch16-j-validation" class="quarto-xref"><span>بخش 16.2.10.2</span></a>).</li>
+<li><strong>چه را تأیید نمی‌کند.</strong> قلب همایون را. سوخت صفحه‌ای با غلاف آلومینیمی و تله شار پر از آب در آن شانزده آزمایش نیست. سنجش <span class="math inline">\(k\)</span> هم چیزی درباره شار نمی‌گوید.</li>
+<li><strong>وضعیت خواندن.</strong> خود این دو مجموعه را نخوانده‌ایم.</li>
+</ul>
+</section>
+<section id="sec-app-h-analytic" class="level2" data-number="H.5">
+<h2 data-number="H.5" class="anchored" data-anchor-id="sec-app-h-analytic"><span class="header-section-number">H.5</span> مسئله‌هایی با جواب دقیق</h2>
+<p><strong>تیغه و کره بحرانی.</strong> گزارش لوس‌آلاموس <span class="citation" data-cites="sood1999">(<a href="M-verified-bibliography.html#ref-sood1999" role="doc-biblioref">Sood و همکاران 1999</a>)</span> اندازه بحرانی تیغه، استوانه و کره را برای نوترون تک‌انرژی با روش تحلیلی و هفت رقم می‌دهد. برنامه ترابرد <a href="../chapters/07-transport-and-diffusion.html" class="quarto-xref"><span>فصل 7</span></a> در سه تیغه آن <span class="math inline">\(k=1\)</span> را با خطایی کمتر از دو در میلیون داد (<a href="../chapters/07-transport-and-diffusion.html#exm-ch07-sn" class="quarto-xref">مثال&nbsp;<span>7.7</span></a>). این فقط درستی حل را نشان می‌دهد؛ مسئله‌ها رآکتور نیستند و داده هسته‌ای را نمی‌سنجند.</p>
+<p><strong>سینتیک نقطه‌ای.</strong> گاناپول جواب چند پله و درج شیب‌دار را با دوازده رقم منتشر کرده است <span class="citation" data-cites="ganapol2024">(<a href="M-verified-bibliography.html#ref-ganapol2024" role="doc-biblioref">Ganapol 2024</a>)</span>؛ ما نسخه آزاد مقاله را خوانده‌ایم. حل‌گر <a href="../chapters/12-point-kinetics.html" class="quarto-xref"><span>فصل 12</span></a> در دو مسئله همه رقم‌ها را بازساخت (<a href="../chapters/12-point-kinetics.html#tbl-ch12-bench" class="quarto-xref">جدول&nbsp;<span>12.22</span></a>). برنامه و روش او از ما جداست؛ داده مسئله را از خود او گرفته‌ایم. ولی معادله هر دو همان سینتیک نقطه‌ای است؛ پس اثر تغییر شکل شار و اثر پسخوراند آزموده نشده‌اند.</p>
+</section>
+<section id="sec-app-h-spert" class="level2" data-number="H.6">
+<h2 data-number="H.6" class="anchored" data-anchor-id="sec-app-h-spert"><span class="header-section-number">H.6</span> آزمایش‌های <span class="ltr" dir="ltr">BORAX-I</span> و <span class="ltr" dir="ltr">SPERT I</span></h2>
+<ul>
+<li><strong>چیست.</strong> دو رآکتور آزمایشی با سوخت صفحه‌ای در آمریکا، ۱۹۵۴ <span class="citation" data-cites="dietrich1954borax">(<a href="M-verified-bibliography.html#ref-dietrich1954borax" role="doc-biblioref">Dietrich 1955</a>)</span> و ۱۹۶۲ <span class="citation" data-cites="miller1964spert">(<a href="M-verified-bibliography.html#ref-miller1964spert" role="doc-biblioref">Miller و همکاران 1964</a>)</span>. واکنش‌پذیری را ناگهان بالا بردند و توان را ثبت کردند. <strong>اندازه‌گیری است.</strong></li>
+<li><strong>در آن هست.</strong> برای قلب <span class="ltr" dir="ltr">D-12/25</span> از <span class="ltr" dir="ltr">SPERT I</span>: پله، وارون دوره، توان بیشینه و انرژی ده‌ها آزمایش.</li>
+<li><strong>کتاب چه برداشت.</strong> فقط داده منتشرشده را برای آزمودن دو رابطه ساده.</li>
+<li><strong>مقایسه چه شد.</strong> رابطه پله و دوره با این داده می‌خواند: نسبت <span class="math inline">\(\Lambda/\beta\)</span> که از پله‌های بزرگ‌تر از <span class="math inline">\(1.1\)</span> دلار به دست می‌آید <span class="math inline">\(8.09\)</span> میلی‌ثانیه است، و آنچه از افت‌وخیز آماری همان قلب به دست می‌آید <span class="math inline">\(8.3\pm0.4\)</span> میلی‌ثانیه (<a href="../chapters/13-dynamics-feedback-stability.html#tbl-ch13-vv" class="quarto-xref">جدول&nbsp;<span>13.43</span></a>). الگوی نوردهایم–فوکس با ضریب پسخوراند ثابت رد شد: توان بیشینه با وارون دوره به نمای <span class="math inline">\(1.7\)</span> بالا می‌رود، نه ۲ (<a href="../chapters/13-dynamics-feedback-stability.html#sec-ch13-i-spert" class="quarto-xref"><span>بخش 13.2.8.1</span></a>).</li>
+<li><strong>چه را تأیید نمی‌کند.</strong> مدل دوگره <a href="../chapters/13-dynamics-feedback-stability.html" class="quarto-xref"><span>فصل 13</span></a> یا مدل <a href="../chapters/37-deterministic-safety-analysis.html" class="quarto-xref"><span>فصل 37</span></a> را. ضریب‌ها و زمان نسل آن قلب پرغنا از قلب کم‌غنای محک جداست. این آزمایش‌ها روند را نشان می‌دهند؛ عددهایشان فقط برای همان قلب‌هاست.</li>
+<li><strong>وضعیت خواندن.</strong> جدول <span class="ltr" dir="ltr">SPERT</span> را از نسخه‌ای دیگر خوانده‌ایم، نه از نسخه بایگانی گزارش.</li>
+</ul>
+</section>
+<section id="sec-app-h-decay" class="level2" data-number="H.7">
+<h2 data-number="H.7" class="anchored" data-anchor-id="sec-app-h-decay"><span class="header-section-number">H.7</span> گرمای واپاشی</h2>
+<ul>
+<li><strong>چیست.</strong> آزمایش دیکنز و همکاران در اوک‌ریج <span class="citation" data-cites="dickens1977">(<a href="M-verified-bibliography.html#ref-dickens1977" role="doc-biblioref">Dickens و همکاران 1977</a>)</span>. نمونه‌های اورانیم ۲۳۵ را چند ثانیه در برابر نوترون گذاشتند و گرمای بتا و گاما را از <span class="math inline">\(2\)</span> تا <span class="math inline">\(14\,000\)</span> ثانیه پس از پایان تابش اندازه گرفتند. <strong>اندازه‌گیری است.</strong></li>
+<li><strong>مقایسه چه شد.</strong> جمع‌زنی <a href="../chapters/22-decay-heat-natural-circulation.html" class="quarto-xref"><span>فصل 22</span></a> به طور میانگین <span class="math inline">\(1.008\)</span> برابر اندازه‌گیری است و در هیچ زمانی بیش از <span class="math inline">\(1.24\)</span> انحراف معیارِ اندازه‌گیری با آن فرق ندارد (<a href="../chapters/22-decay-heat-natural-circulation.html#sec-ch22-c-summation" class="quarto-xref"><span>بخش 22.2.2.1</span></a>). جدول ۲۳ جمله‌ای ۱۹۷۹ <span class="citation" data-cites="yarnell1978">(<a href="M-verified-bibliography.html#ref-yarnell1978" role="doc-biblioref">Yarnell و Bendt 1978</a>)</span> در زمان‌های کوتاه <span class="math inline">\(3\)</span> تا <span class="math inline">\(5\)</span> درصد بالاتر از اندازه‌گیری است.</li>
+<li><strong>چه را تأیید نمی‌کند.</strong> گرمای بیش از چهار ساعت پس از خاموشی، سهم اکتینیدها، یا قلبی با تاریخچه دیگر. تقسیم گرما میان بتا و گاما هم ضعیف‌تر است: صد ثانیه پس از پایان تابش، گرمای گامای ما پنج درصد بیشتر از اندازه‌گیری است.</li>
+<li><strong>وضعیت خواندن.</strong> متن استاندارد کنونی گرمای واپاشی <span class="citation" data-cites="ans51_2014">(<a href="M-verified-bibliography.html#ref-ans51_2014" role="doc-biblioref">American Nuclear Society 2014</a>)</span> را نخوانده‌ایم.</li>
+</ul>
+</section>
+<section id="sec-app-h-plate" class="level2" data-number="H.8">
+<h2 data-number="H.8" class="anchored" data-anchor-id="sec-app-h-plate"><span class="header-section-number">H.8</span> صفحه سوخت در جریان آب و اکسید غلاف</h2>
+<p><strong>فروریزش صفحه.</strong> سرعت بحرانی میلر را با آزمایش‌های منتشرشده مقایسه کردیم <span class="citation" data-cites="miller1958kapl ho2004fiv">(<a href="M-verified-bibliography.html#ref-miller1958kapl" role="doc-biblioref">Miller 1958</a>; <a href="M-verified-bibliography.html#ref-ho2004fiv" role="doc-biblioref">Ho و همکاران 2004</a>)</span>. در سه آزمایش ناپایداری در <span class="math inline">\(0.56\)</span> تا <span class="math inline">\(0.85\)</span> سرعت میلر دیده شد و در آزمایش‌های دیگر تا نزدیک دو برابر آن (<a href="../chapters/20-plate-assembly-hydraulics.html#sec-ch20-v-tools" class="quarto-xref"><span>بخش 20.10</span></a>). پس رابطه فقط مرتبه بزرگی را می‌دهد. برای بسامد صفحه در هوا، حساب ما <span class="math inline">\(1088\)</span> هرتز و اندازه‌گیری <span class="math inline">\(684\)</span> هرتز می‌دهد؛ پس مدل ساده بسامد رد می‌شود.</p>
+<p><strong>رشد اکسید.</strong> دو رابطه از دو دسته آزمایش آمده است: گریس <span class="citation" data-cites="griess1964">(<a href="M-verified-bibliography.html#ref-griess1964" role="doc-biblioref">Griess و همکاران 1964</a>)</span> و پاول <span class="citation" data-cites="pawel1990">(<a href="M-verified-bibliography.html#ref-pawel1990" role="doc-biblioref">Pawel و همکاران 1990</a>)</span>. در نقطه داغ قلب محک، یکی <span class="math inline">\(82.9\)</span> و دیگری <span class="math inline">\(0.73\)</span> میکرومتر می‌دهد (<a href="../chapters/24-research-reactor-materials.html#sec-ch24-e-griess" class="quarto-xref"><span>بخش 24.2.4.3</span></a>). هر دو را بیرون از گستره آزمایش خودشان به کار برده‌ایم. پس کتاب ضخامت را به صورت بازه می‌نویسد. اندازه‌گیری روی صفحه‌های کارکرده <span class="citation" data-cites="kim2020">(<a href="M-verified-bibliography.html#ref-kim2020" role="doc-biblioref">Kim و همکاران 2020</a>)</span> نشان داد رابطه گریس در بعضی آزمایش‌ها ضخامت را درست پیش‌بینی می‌کند و در بعضی تا ۹ برابر ضخامت اندازه‌گیری‌شده می‌دهد.</p>
+</section>
+<section id="sec-app-h-failure" class="level2" data-number="H.9">
+<h2 data-number="H.9" class="anchored" data-anchor-id="sec-app-h-failure"><span class="header-section-number">H.9</span> سابقه خرابی‌ها</h2>
+<ul>
+<li><strong>چیست.</strong> گزارش ۲۰۲۰ آژانس، با داده چند رآکتور پژوهشی <span class="citation" data-cites="iaea_te1922_ch38">(<a href="M-verified-bibliography.html#ref-iaea_te1922_ch38" role="doc-biblioref">International Atomic Energy Agency 2020</a>)</span>؛ شمارش رویدادهای علت مشترک در نیروگاه‌های آمریکا <span class="citation" data-cites="inl_ccf2020_ch38">(<a href="M-verified-bibliography.html#ref-inl_ccf2020_ch38" role="doc-biblioref">Ma و Kvarfordt 2022</a>)</span>؛ و قطع برق همان نیروگاه‌ها از ۱۹۹۷ تا ۲۰۱۴ <span class="citation" data-cites="inl_loop2014_ch52">(<a href="M-verified-bibliography.html#ref-inl_loop2014_ch52" role="doc-biblioref">Bower و Schroeder 2016</a>)</span>. <strong>ثبت تجربه است.</strong></li>
+<li><strong>مقایسه چه شد.</strong> بازه‌های آماری چهار سطر میله خاموشی را از تعدادها بازساختیم و کمتر از یک درصد فرق داشت؛ این فقط درستی حساب ماست (<a href="../chapters/38-psa-and-reliability.html#tbl-ch38-valid" class="quarto-xref">جدول&nbsp;<span>38.47</span></a>). مدل نمایی زمان قطع برق در زمان‌های بلند رد شد: طبق مدل، <span class="math inline">\(24\)</span> ساعت پس از آغاز قطع، <span class="math inline">\(0.25\)</span> درصد قطع‌ها هنوز ادامه دارند و طبق داده <span class="math inline">\(11\)</span> درصد (<a href="../chapters/52-electrical-power.html#sec-ch52-h-rbd" class="quarto-xref"><span>بخش 52.2.7.1</span></a>).</li>
+<li><strong>چه را تأیید نمی‌کند.</strong> کامل بودن هیچ درخت خطایی را. شبکه برق، نگهداری و تجهیزات نیروگاه آمریکایی هم از پردیس جداست.</li>
+<li><strong>وضعیت خواندن.</strong> از هر سه سند بخش‌هایی را خوانده‌ایم، نه همه را.</li>
+</ul>
+</section>
+<section id="sec-app-h-targets" class="level2" data-number="H.10">
+<h2 data-number="H.10" class="anchored" data-anchor-id="sec-app-h-targets"><span class="header-section-number">H.10</span> فعالیت لوتسیم و خودحفاظی هدف</h2>
+<p><strong>فعالیت ویژه لوتسیم ۱۷۷.</strong> مروری <span class="citation" data-cites="dash2015lu177">(<a href="M-verified-bibliography.html#ref-dash2015lu177" role="doc-biblioref">Dash و همکاران 2015</a>)</span> برای هدفی با غنای ۸۲ درصد، شار <span class="math inline">\(1.2\times10^{14}\ \mathrm{cm^{-2}s^{-1}}\)</span> و <span class="math inline">\(21\)</span> روز تابش، <span class="math inline">\(1108\pm24\)</span> گیگابکرل بر میلی‌گرم گزارش می‌کند؛ مرور نمی‌گوید این جرم کدام لوتسیم است. مدل <a href="../chapters/25-activation-equation.html" class="quarto-xref"><span>فصل 25</span></a> به <span class="math inline">\(883\)</span> می‌رسد: <span class="math inline">\(20\)</span> درصد کمتر (<a href="../chapters/25-activation-equation.html#tbl-ch25-v-tools" class="quarto-xref">جدول&nbsp;<span>25.24</span></a>). این اندازه‌گیری است، ولی طیف نوترون آن رآکتور در مرور نیامده است؛ پس نمی‌شود گفت کدام ورودی فاصله را می‌سازد.</p>
+<p><strong>خودحفاظی تشدیدی طلا.</strong> منحنی منتشرشده <span class="citation" data-cites="sublet2013">(<a href="M-verified-bibliography.html#ref-sublet2013" role="doc-biblioref">Sublet و همکاران 2013</a>)</span> برای ورقه‌های <span class="math inline">\(25\)</span> و <span class="math inline">\(100\)</span> میکرومتری <span class="math inline">\(0.371\)</span> و <span class="math inline">\(0.189\)</span> می‌دهد و <a href="../chapters/26-irradiation-positions-targets.html" class="quarto-xref"><span>فصل 26</span></a> به <span class="math inline">\(0.343\)</span> و <span class="math inline">\(0.177\)</span> می‌رسد (<a href="../chapters/26-irradiation-positions-targets.html#tbl-ch26-v-tools" class="quarto-xref">جدول&nbsp;<span>26.35</span></a>). این منحنی از نقطه‌های محاسبه‌شده ساخته شده و سپس با اندازه‌گیری سنجیده شده است؛ مقاله اصلی آن را نخوانده‌ایم. همه عددها فقط برای تشدید <span class="math inline">\(4.9\)</span> الکترون‌ولت‌اند، و اگر منحنی را با قله ساکن بخوانیم، <span class="math inline">\(0.340\)</span> و <span class="math inline">\(0.172\)</span> می‌دهد. برای هدف لوتسیم یا افت شار در آب پیرامون آن اندازه‌گیری نخوانده‌ایم.</p>
+</section>
+<section id="sec-app-h-yield" class="level2" data-number="H.11">
+<h2 data-number="H.11" class="anchored" data-anchor-id="sec-app-h-yield"><span class="header-section-number">H.11</span> بازده هدف سیکلوترون</h2>
+<ul>
+<li><strong>چیست.</strong> جدول‌های سطح مقطع و بازده آژانس <span class="citation" data-cites="iaea_tecdoc1211">(<a href="M-verified-bibliography.html#ref-iaea_tecdoc1211" role="doc-biblioref">International Atomic Energy Agency 2001</a>)</span> و دو گزارش از هدف‌های آبی واقعی <span class="citation" data-cites="devillet2013 strangis2007">(<a href="M-verified-bibliography.html#ref-devillet2013" role="doc-biblioref">Devillet و همکاران 2013</a>; <a href="M-verified-bibliography.html#ref-strangis2007" role="doc-biblioref">Strangis و Gonzalez Lepera 2007</a>)</span>. جدول‌های آژانس داده <strong>ارزیابی‌شده</strong>‌اند؛ عددهای آن دو گزارش از <strong>اندازه‌گیری</strong> آمده‌اند.</li>
+<li><strong>مقایسه چه شد.</strong> بازده اکسیژن ۱۸ خالص تا <span class="math inline">\(0.8\)</span> درصد با جدول آژانس می‌خواند، ولی سطح مقطع دو طرف یکی است (<a href="../chapters/28-cyclotron-physics.html#tbl-ch28-checks" class="quarto-xref">جدول&nbsp;<span>28.42</span></a>). در برابر هدف‌های آزموده‌شده، بازده اشباعِ حساب‌شده ما <span class="math inline">\(7.7\)</span> تا <span class="math inline">\(8.2\)</span> گیگابکرل بر میکروآمپر است و اندازه‌گیری‌شده <span class="math inline">\(8.3\)</span> تا <span class="math inline">\(8.7\)</span> (<a href="../chapters/28-cyclotron-physics.html#tbl-ch28-validation" class="quarto-xref">جدول&nbsp;<span>28.43</span></a>).</li>
+<li><strong>چه را تأیید نمی‌کند.</strong> ماشین یا هدف معینی را. غنای آب و ورقه آن هدف‌ها با مدل ما یکی نیست.</li>
+</ul>
+</section>
+<section id="sec-app-h-shield" class="level2" data-number="H.12">
+<h2 data-number="H.12" class="anchored" data-anchor-id="sec-app-h-shield"><span class="header-section-number">H.12</span> چشمه و حفاظ</h2>
+<div id="tbl-app-h-shield" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[25,33,17,25]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-h-shield-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;H.3: سندهای چشمه، حفاظ و پخش
+</figcaption>
+<div aria-describedby="tbl-app-h-shield-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 33%">
+<col style="width: 17%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">سند</th>
+<th style="text-align: left;">با چه سنجیدیم و چه شد؟</th>
+<th style="text-align: left;">نوع</th>
+<th style="text-align: left;">چه را نمی‌گوید؟</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">جدول‌های ضریب انباشت <span class="citation" data-cites="trubey1991 berger_rsic26">(<a href="M-verified-bibliography.html#ref-trubey1991" role="doc-biblioref">Trubey 1991</a>; <a href="M-verified-bibliography.html#ref-berger_rsic26" role="doc-biblioref">Schmidt 1970</a>)</span></td>
+<td style="text-align: left;">مونت‌کارلوی <a href="../chapters/33-shielding-theory.html" class="quarto-xref"><span>فصل 33</span></a>؛ در <span class="math inline">\(1\ \mathrm{MeV}\)</span> تا <span class="math inline">\(2.2\)</span> درصد</td>
+<td style="text-align: left;">محاسبه؛ داده تاریخی، استانداردش پس گرفته شده است</td>
+<td style="text-align: left;">دز پشت یک دیوار واقعی</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">عبور فوتون فلوئور ۱۸ از سرب و بتن <span class="citation" data-cites="oumano2025">(<a href="M-verified-bibliography.html#ref-oumano2025" role="doc-biblioref">Oumano و همکاران 2025</a>)</span></td>
+<td style="text-align: left;"><a href="../chapters/34-shielding-pet-hotlab-cyclotron.html" class="quarto-xref"><span>فصل 34</span></a>؛ سرب تا <span class="math inline">\(10\)</span> و بتن تا <span class="math inline">\(14\)</span> درصد (<a href="../chapters/34-shielding-pet-hotlab-cyclotron.html#tbl-ch34-valid" class="quarto-xref">جدول&nbsp;<span>34.29</span></a>)</td>
+<td style="text-align: left;">محاسبه</td>
+<td style="text-align: left;">علت اختلاف سرب پیدا نشد</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">نوترون هدف سیکلوترون <span class="citation" data-cites="konheiser2020">(<a href="M-verified-bibliography.html#ref-konheiser2020" role="doc-biblioref">Konheiser و همکاران 2020</a>)</span></td>
+<td style="text-align: left;"><a href="../chapters/32-campus-radiation-sources.html" class="quarto-xref"><span>فصل 32</span></a>؛ عدد ما <span class="math inline">\(53\)</span> درصد یکی و <span class="math inline">\(74\)</span> درصد دیگری از دو اندازه‌گیری نقل‌شده در آن مقاله است</td>
+<td style="text-align: left;">هر دو</td>
+<td style="text-align: left;">نوترون بدنه هدف و کولیماتور ماشین شما</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">نوترون کند در اتاق بتنی <span class="citation" data-cites="ishikawa1989">(<a href="M-verified-bibliography.html#ref-ishikawa1989" role="doc-biblioref">Ishikawa و همکاران 1989</a>)</span></td>
+<td style="text-align: left;"><a href="../chapters/32-campus-radiation-sources.html" class="quarto-xref"><span>فصل 32</span></a>؛ ضریب شار نوترون کند ما <span class="math inline">\(3.1\)</span> برابر ضریب اندازه‌گیری‌شده در یکی از اتاق‌های آن</td>
+<td style="text-align: left;">اندازه‌گیری</td>
+<td style="text-align: left;">اتاقی با بتن و انرژی دیگر</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">دز کنار بیمار <span class="citation" data-cites="quinn2012 soliman2018">(<a href="M-verified-bibliography.html#ref-quinn2012" role="doc-biblioref">Quinn و همکاران 2012</a>; <a href="M-verified-bibliography.html#ref-soliman2018" role="doc-biblioref">Soliman و همکاران 2018</a>)</span></td>
+<td style="text-align: left;"><a href="../chapters/32-campus-radiation-sources.html" class="quarto-xref"><span>فصل 32</span></a>؛ در یک متری، یک ساعت پس از تزریق، یک‌سوم کمتر از میانگین <span class="math inline">\(152\)</span> بیمار</td>
+<td style="text-align: left;">اندازه‌گیری</td>
+<td style="text-align: left;">یک بیمار معین؛ در گروهی <span class="math inline">\(57\)</span> نفره، از <span class="math inline">\(0.065\)</span> تا <span class="math inline">\(0.136\)</span> میکروسیورت در ساعت به ازای هر مگابکرل تغییر می‌کند</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">بتن فعال‌شده یک اتاق سیکلوترون <span class="citation" data-cites="carroll_vault">(<a href="M-verified-bibliography.html#ref-carroll_vault" role="doc-biblioref">Carroll, بدون تاریخ</a>)</span></td>
+<td style="text-align: left;"><a href="../chapters/59-cyclotron-facility-design.html" class="quarto-xref"><span>فصل 59</span></a>؛ کبالت ما <span class="math inline">\(6\)</span> و اروپیم ما <span class="math inline">\(16\)</span> برابر آن</td>
+<td style="text-align: left;">اندازه‌گیری</td>
+<td style="text-align: left;">نه تأیید است و نه رد: شار، ساعت و عنصر آن اتاق دیگر است</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ستون دود دو تأسیسات <span class="citation" data-cites="lauritzen2002 frankemolle2022">(<a href="M-verified-bibliography.html#ref-lauritzen2002" role="doc-biblioref">Lauritzen و همکاران 2002</a>; <a href="M-verified-bibliography.html#ref-frankemolle2022" role="doc-biblioref">Frankemölle و همکاران 2022</a>)</span></td>
+<td style="text-align: left;">مقایسه عددی نکرده‌ایم؛ <a href="../chapters/39-source-term-dispersion.html" class="quarto-xref"><span>فصل 39</span></a> فقط هشدار آن‌ها را به کار برد</td>
+<td style="text-align: left;">اندازه‌گیری و مدل</td>
+<td style="text-align: left;">پخش ماده در ساختگاه شما</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>از مقاله کویین <span class="citation" data-cites="quinn2012">(<a href="M-verified-bibliography.html#ref-quinn2012" role="doc-biblioref">Quinn و همکاران 2012</a>)</span> فقط چکیده را خوانده‌ایم. از دو گزارش ضریب انباشت فقط چند جدول را از روی اسکن خوانده‌ایم.</p>
+</section>
+<section id="sec-app-h-building" class="level2" data-number="H.13">
+<h2 data-number="H.13" class="anchored" data-anchor-id="sec-app-h-building"><span class="header-section-number">H.13</span> ساختمان و تأسیسات</h2>
+<p>این هشت سند داده اندازه‌گیری‌شده یا ارزیابی‌شده دارند، و هر کدام یک جزء را می‌سنجد، نه ساختمان را. از گزارش‌های برج خنک‌کن، خوردگی و آتش فقط بخش‌هایی را خوانده‌ایم، و نقطه‌های بلوک بتنی و سیفون از روی نمودار خوانده شده‌اند.</p>
+<div id="tbl-app-h-building" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[30,42,28]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-h-building-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;H.4: محک‌های ساختمان و تأسیسات
+</figcaption>
+<div aria-describedby="tbl-app-h-building-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 42%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">سند</th>
+<th style="text-align: left;">مقایسه چه شد؟</th>
+<th style="text-align: left;">چه آزموده نشد؟</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">بلوک بتنی <span class="math inline">\(1.07\)</span> متری، فلوریدا <span class="citation" data-cites="tia2010_ch46">(<a href="M-verified-bibliography.html#ref-tia2010_ch46" role="doc-biblioref">Tia و همکاران 2010</a>)</span></td>
+<td style="text-align: left;">دمای مرکز هنگام سرد شدن: اختلاف حساب و اندازه‌گیری <span class="math inline">\(2.8\)</span> کلوین (<a href="../chapters/46-pool-structures-concrete.html#sec-ch46-v-validation" class="quarto-xref"><span>بخش 46.10.3</span></a>)؛ اوج دما تنظیم شده بود</td>
+<td style="text-align: left;">میانگین دما، گیرداری، ترک، دیوار دو متری</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">پنج پی مربعی روی ماسه، تگزاس <span class="citation" data-cites="briaud1997_ch47">(<a href="M-verified-bibliography.html#ref-briaud1997_ch47" role="doc-biblioref">Briaud و Gibbens 1997</a>)</span></td>
+<td style="text-align: left;">حساب، <span class="math inline">\(0.34\)</span> تا <span class="math inline">\(0.81\)</span> برابر بار اندازه‌گیری‌شده (<a href="../chapters/47-civil-foundations-drainage.html#tbl-ch47-fieldtest" class="quarto-xref">جدول&nbsp;<span>47.14</span></a>)</td>
+<td style="text-align: left;">رس، آب زیرزمینی، نشست پی‌های پردیس</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">سیفون‌شکن استخری آزمایشی <span class="citation" data-cites="bae2014_ch48">(<a href="M-verified-bibliography.html#ref-bae2014_ch48" role="doc-biblioref">Bae و همکاران 2014</a>)</span></td>
+<td style="text-align: left;">افت تراز حساب‌شده <span class="math inline">\(12\)</span> درصد کمتر تا <span class="math inline">\(48\)</span> درصد بیشتر از آزمایش (<a href="../chapters/48-pool-primary-cooling.html#sec-ch48-v-validation" class="quarto-xref"><span>بخش 48.10.3</span></a>)؛ نقطه‌های آزمایش از پژوهشی دیگرند و از نمودار این مقاله خوانده شده‌اند</td>
+<td style="text-align: left;">لوله و استخری دیگر</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">برج خنک‌کن ساوانا ریور <span class="citation" data-cites="lee2009_ch49">(<a href="M-verified-bibliography.html#ref-lee2009_ch49" role="doc-biblioref">Lee و همکاران 2009</a>)</span></td>
+<td style="text-align: left;">هوای خروجی با خطای <span class="math inline">\(0.47\)</span> کلوین؛ یک قاعده ساده‌تر هم به همین خوبی بود (<a href="../chapters/49-secondary-cooling-heat-rejection.html#sec-ch49-v-validation" class="quarto-xref"><span>بخش 49.10.3</span></a>)</td>
+<td style="text-align: left;">دمای آب سرد</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">حفره در آلومینیم استخرهای سوخت <span class="citation" data-cites="iaea_trs418_ch50">(<a href="M-verified-bibliography.html#ref-iaea_trs418_ch50" role="doc-biblioref">International Atomic Energy Agency 2003</a>)</span></td>
+<td style="text-align: left;">عمق مشخصه <span class="math inline">\(1.3\)</span> در برابر <span class="math inline">\(0.75\)</span> میلی‌متر (<a href="../chapters/50-water-chemistry-purification.html#sec-ch50-d2-pit" class="quarto-xref"><span>بخش 50.2.3.3</span></a>)</td>
+<td style="text-align: left;">بیش از مرتبه بزرگی</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">فشار اتاق بسته در آتش <span class="citation" data-cites="hamins2005">(<a href="M-verified-bibliography.html#ref-hamins2005" role="doc-biblioref"><span class="nocase">Hamins و همکاران</span> 2005</a>)</span></td>
+<td style="text-align: left;">سهم گرمای مانده در گاز <span class="math inline">\(0.23\)</span> تا <span class="math inline">\(0.70\)</span>؛ فرض ما <span class="math inline">\(0.3\)</span> (<a href="../chapters/54-fire-protection.html#sec-ch54-v-validation" class="quarto-xref"><span>بخش 54.10.3</span></a>)</td>
+<td style="text-align: left;">دود راهرو و مدل دولایه</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">چگالی نیتروژن <span class="citation" data-cites="nist_webbook">(<a href="M-verified-bibliography.html#ref-nist_webbook" role="doc-biblioref">National Institute of Standards and Technology 2026</a>)</span></td>
+<td style="text-align: left;">گاز ایدئال تا <span class="math inline">\(25\)</span> بار نیم درصد و در <span class="math inline">\(200\)</span> بار پنج درصد خطا دارد (<a href="../chapters/56-auxiliary-systems.html#sec-ch56-v-validation" class="quarto-xref"><span>بخش 56.10.3</span></a>)</td>
+<td style="text-align: left;">زمان کپسول، سوراخ، اتاق</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">تراز دریای پورت پیری <span class="citation" data-cites="openturns_ch42">(<a href="M-verified-bibliography.html#ref-openturns_ch42" role="doc-biblioref">OpenTURNS developers 2026</a>)</span></td>
+<td style="text-align: left;">سه پارامتر برازش در رقم چاپ‌شده یکی شد (<a href="../chapters/42-site-evaluation-external-hazards.html#tbl-ch42-valid" class="quarto-xref">جدول&nbsp;<span>42.41</span></a>)</td>
+<td style="text-align: left;">تراز سالانه یک در ده هزار؛ خود کتاب مرجع داده را هم نخوانده‌ایم</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-app-h-unread" class="level2" data-number="H.14">
+<h2 data-number="H.14" class="anchored" data-anchor-id="sec-app-h-unread"><span class="header-section-number">H.14</span> نام برده‌ایم، ولی محک ما نیست</h2>
+<p>این سه نمونه از سندهایی است که کتاب نام می‌برد ولی مدلی را با آن‌ها نسنجیده است. پیش از آنکه حسابی به چنین سندی تکیه کند، باید خود سند را خواند.</p>
+<div id="tbl-app-h-unread" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[45,25,30]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-h-unread-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;H.5: سندهایی که هنوز محک نیستند
+</figcaption>
+<div aria-describedby="tbl-app-h-unread-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 45%">
+<col style="width: 25%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">سند</th>
+<th style="text-align: left;">در کتاب کجاست؟</th>
+<th style="text-align: left;">وضعیت</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">کانال باریک با گرمایش یک‌سویه برای رآکتور <span class="ltr" dir="ltr">HFBR</span> <span class="citation" data-cites="ozar2024">(<a href="M-verified-bibliography.html#ref-ozar2024" role="doc-biblioref">Ozar و همکاران 2024</a>)</span></td>
+<td style="text-align: left;"><a href="../chapters/22-decay-heat-natural-circulation.html#sec-ch22-g-limits" class="quarto-xref"><span>بخش 22.2.5.3</span></a></td>
+<td style="text-align: left;">متن را نخوانده‌ایم</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">کاهش جریان در قلب محک با برنامه <span class="ltr" dir="ltr">MERSAT</span> <span class="citation" data-cites="hainoun2010">(<a href="M-verified-bibliography.html#ref-hainoun2010" role="doc-biblioref">Hainoun و همکاران 2010</a>)</span></td>
+<td style="text-align: left;"><a href="../chapters/22-decay-heat-natural-circulation.html#sec-ch22-g-limits" class="quarto-xref"><span>بخش 22.2.5.3</span></a></td>
+<td style="text-align: left;">متن را نخوانده‌ایم</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">گزارش <span class="ltr" dir="ltr">TG-108</span> درباره حفاظ <span class="ltr" dir="ltr">PET</span> <span class="citation" data-cites="tg108">(<a href="M-verified-bibliography.html#ref-tg108" role="doc-biblioref">AAPM Task Group 108 2006</a>)</span></td>
+<td style="text-align: left;"><a href="../chapters/32-campus-radiation-sources.html#sec-ch32-l-patient" class="quarto-xref"><span>بخش 32.2.8.1</span></a> و <a href="../chapters/34-shielding-pet-hotlab-cyclotron.html#sec-ch34-d-source" class="quarto-xref"><span>بخش 34.2.3.1</span></a></td>
+<td style="text-align: left;">متن را نخوانده‌ایم؛ عددهایش را از مقاله‌های دیگر نقل کرده‌ایم</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-app-h-limits" class="level2" data-number="H.15">
+<h2 data-number="H.15" class="anchored" data-anchor-id="sec-app-h-limits"><span class="header-section-number">H.15</span> محک چه چیزی را ثابت نمی‌کند؟</h2>
+<p>یک محک روش را در <strong>حالت خودش</strong> می‌سنجد. از موفقیت در آن فقط با یک گام دیگر به قلب، دیوار یا هدف شما می‌رسید: باید نشان دهید دو سیستم در آنچه جواب را می‌سازد شبیه‌اند. <a href="../chapters/17-sensitivity-and-uncertainty.html" class="quarto-xref"><span>فصل 17</span></a> این شباهت را با عدد می‌سنجد.</p>
+<p>چهار پرسش را کنار هر توافقی بنویسید:</p>
+<p>۱. <strong>مرجع اندازه‌گیری است یا محاسبه؟</strong> توافق با یک محاسبه دیگر، صحه‌گذاری نیست.<br>
+۲. <strong>دو راه در چه فرق دارند؟</strong> اگر داده و معادله یکی باشند، خطای مشترک در تفریق ناپدید می‌شود (<a href="../chapters/16-computational-methods-nuclear-data.html#sec-ch16-j-codes" class="quarto-xref"><span>بخش 16.2.10.3</span></a>).<br>
+۳. <strong>چیزی از پیش تنظیم شده است؟</strong> عدد تنظیم‌شده شاهد خودش نیست.<br>
+۴. <strong>توافق در حالت دوم هم می‌ماند؟</strong> در <a href="../chapters/37-deterministic-safety-analysis.html#sec-ch37-g-bench" class="quarto-xref"><span>بخش 37.2.7.2</span></a> همین پرسش دو خطای پنهان را آشکار کرد.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-tg108" class="csl-entry" role="listitem">
+AAPM Task Group 108. 2006. <em><span>AAPM Task Group 108: PET and PET/CT Shielding Requirements</span></em>. American Association of Physicists in Medicine.
+</div>
+<div id="ref-ans51_2014" class="csl-entry" role="listitem">
+American Nuclear Society. 2014. <em><span>ANSI/ANS-5.1-2014: Decay Heat Power in Light Water Reactors</span></em>. American Nuclear Society.
+</div>
+<div id="ref-bae2014_ch48" class="csl-entry" role="listitem">
+Bae, Youngmin, Young-In Kim, Jae-Kwang Seo, Keung Koo Kim, و Juhyeon Yoon. 2014. <span>“A Theoretical Model for the Prediction of Siphon Breaking Phenomenon.”</span> <em>Transactions of the Korean Nuclear Society Autumn Meeting</em> (Pyeongchang, Korea).
+</div>
+<div id="ref-inl_loop2014_ch52" class="csl-entry" role="listitem">
+Bower, Gordon R., و John A. Schroeder. 2016. <em>Analysis of Loss-of-Offsite-Power Events 1997–2014</em>. INL/EXT-16-37873. Idaho National Laboratory.
+</div>
+<div id="ref-briaud1997_ch47" class="csl-entry" role="listitem">
+Briaud, Jean-Louis, و Robert Gibbens. 1997. <em>Large-Scale Load Tests and Data Base of Spread Footings on Sand</em>. FHWA-RD-97-068. Federal Highway Administration.
+</div>
+<div id="ref-carroll_vault" class="csl-entry" role="listitem">
+Carroll, L. R. بدون تاریخ. <em>Predicting Long-Lived, Neutron-Induced Activation of Concrete in a Cyclotron Vault</em>. <span>Carroll &amp; Ramsey Associates</span>, technical paper, undated.
+</div>
+<div id="ref-dash2015lu177" class="csl-entry" role="listitem">
+Dash, Ashutosh, Maroor Raghavan Ambikalmajan Pillai, و Furn F. Knapp. 2015. <span>“Production of <span>177Lu</span> for Targeted Radionuclide Therapy: Available Options.”</span> <em>Nuclear Medicine and Molecular Imaging</em> 49 (2): 85–107. <a href="https://doi.org/10.1007/s13139-014-0315-z">https://doi.org/10.1007/s13139-014-0315-z</a>.
+</div>
+<div id="ref-devillet2013" class="csl-entry" role="listitem">
+Devillet, F., J.-M. Geets, M. Ghyoot, و همکاران. 2013. <span>“Performance of <span>IBA</span> new conical shaped niobium [<span>18O</span>] water targets.”</span> <em>Proceedings of Cyclotrons 2013, Vancouver, Canada</em>. <a href="https://proceedings.jacow.org/CYCLOTRONS2013/papers/wepsh043.pdf">https://proceedings.jacow.org/CYCLOTRONS2013/papers/wepsh043.pdf</a>.
+</div>
+<div id="ref-dickens1977" class="csl-entry" role="listitem">
+Dickens, J. K., J. F. Emery, T. A. Love, و همکاران. 1977. <em>Fission-Product Energy Release for Times Following Thermal-Neutron Fission of <span class="math inline">\(^{235}\)</span>U Between 2 and 14000 Seconds</em>. ORNL/NUREG-14. Oak Ridge National Laboratory. <a href="https://www.osti.gov/servlets/purl/5348997">https://www.osti.gov/servlets/purl/5348997</a>.
+</div>
+<div id="ref-dietrich1954borax" class="csl-entry" role="listitem">
+Dietrich, J. R. 1955. <em>Experimental Investigation of the Self-Limitation of Power during Reactivity Transients in a Subcooled, Water-Moderated Reactor: <span>Borax-I</span> Experiments, 1954</em>. AECD-3668. Argonne National Laboratory, for the U.S. Atomic Energy Commission.
+</div>
+<div id="ref-frankemolle2022" class="csl-entry" role="listitem">
+Frankemölle, J. P., J. Camps, P. De Meutter, و J. Meyers. 2022. <span>“Near-range Gaussian plume modelling for gamma dose rate reconstruction.”</span> <em>21st International Conference on Harmonisation within Atmospheric Dispersion Modelling for Regulatory Purposes, Aveiro</em>.
+</div>
+<div id="ref-ganapol2024" class="csl-entry" role="listitem">
+Ganapol, Barry D. 2024. <span>“A Precision Benchmark Suite for Nuclear Reactor Point Kinetics Equations via Converged Accelerated <span>Taylor</span> Series (<span>CATS</span>).”</span> <em>Nuclear Science and Engineering</em> 198: 1497–533. <a href="https://doi.org/10.1080/00295639.2023.2255727">https://doi.org/10.1080/00295639.2023.2255727</a>.
+</div>
+<div id="ref-griess1964" class="csl-entry" role="listitem">
+Griess, J. C., H. C. Savage, و J. L. English. 1964. <em>Effect of Heat Flux on the Corrosion of Aluminum by Water. Part <span>IV</span>. Tests Relative to the <span>Advanced Test Reactor</span> and Correlation with Previous Results</em>. ORNL-3541. Oak Ridge National Laboratory.
+</div>
+<div id="ref-hainoun2010" class="csl-entry" role="listitem">
+Hainoun, A., N. Ghazi, و B. M. Abdul-Moaiz. 2010. <span>“Safety analysis of the <span>IAEA</span> reference research reactor during loss of flow accident using the code <span>MERSAT</span>.”</span> <em>Nuclear Engineering and Design</em> 240 (5): 1132–38. <a href="https://doi.org/10.1016/j.nucengdes.2010.01.001">https://doi.org/10.1016/j.nucengdes.2010.01.001</a>.
+</div>
+<div id="ref-hamins2005" class="csl-entry" role="listitem">
+<span class="nocase">Hamins, Anthony, Alexander Maranghides, Rik Johnsson, و همکاران</span>. 2005. <em>Report of Experimental Results for the International Fire Model Benchmarking and Validation Exercise 3, NIST Special Publication 1013-1</em>. <span>National Institute of Standards and Technology</span>.
+</div>
+<div id="ref-ho2004fiv" class="csl-entry" role="listitem">
+Ho, M., G. Hong, و A. N. F. Mack. 2004. <span>“Experimental Investigation of Flow-Induced Vibration in a Parallel Plate Reactor Fuel Assembly.”</span> <em>15th Australasian Fluid Mechanics Conference</em> (The University of Sydney, Sydney), دسامبر. <a href="https://people.eng.unimelb.edu.au/imarusic/proceedings/15/AFMC00163.pdf">https://people.eng.unimelb.edu.au/imarusic/proceedings/15/AFMC00163.pdf</a>.
+</div>
+<div id="ref-iaea_tecdoc233" class="csl-entry" role="listitem">
+International Atomic Energy Agency. 1980. <em>Research Reactor Core Conversion from the Use of Highly Enriched Uranium to the Use of Low Enriched Uranium Fuels: Guidebook</em>. IAEA-TECDOC 233. IAEA.
+</div>
+<div id="ref-iaea_tecdoc643v3" class="csl-entry" role="listitem">
+International Atomic Energy Agency. 1992. <em>Research Reactor Core Conversion Guidebook, Volume 3 (Appendices <span>G</span> and <span>H</span>)</em>. IAEA-TECDOC 643. IAEA.
+</div>
+<div id="ref-iaea_tecdoc1211" class="csl-entry" role="listitem">
+International Atomic Energy Agency. 2001. <em>Charged particle cross-section database for medical radioisotope production: diagnostic radioisotopes and monitor reactions</em>. IAEA-TECDOC No. 1211. International Atomic Energy Agency. <a href="https://www-pub.iaea.org/MTCD/Publications/PDF/te_1211_prn.pdf">https://www-pub.iaea.org/MTCD/Publications/PDF/te_1211_prn.pdf</a>.
+</div>
+<div id="ref-iaea_trs418_ch50" class="csl-entry" role="listitem">
+International Atomic Energy Agency. 2003. <em>Corrosion of Research Reactor Aluminium Clad Spent Fuel in Water</em>. Technical Reports Series No. 418. IAEA.
+</div>
+<div id="ref-iaea_te1922_ch38" class="csl-entry" role="listitem">
+International Atomic Energy Agency. 2020. <em>Reliability Data for Research Reactor Probabilistic Safety Assessment: Final Results of a Coordinated Research Project</em>. IAEA-TECDOC No. 1922. IAEA.
+</div>
+<div id="ref-ishikawa1989" class="csl-entry" role="listitem">
+Ishikawa, T., H. Sugita, و T. Nakamura. 1989. <span>“Thermalization of Accelerator-Produced Neutrons in a Concrete Room.”</span> <em>Proceedings of the 7th Symposium on Accelerator Science and Technology</em> (Osaka, Japan), 333–35.
+</div>
+<div id="ref-kim2020" class="csl-entry" role="listitem">
+Kim, Yeon Soo, H. T. Chae, S. Van den Berghe, A. Leenaers, V. Kuzminov, و A. M. Yacout. 2020. <span>“Aluminum Cladding Oxide Growth Prediction for High Flux Research Reactors.”</span> <em>Journal of Nuclear Materials</em> 529: 151926. <a href="https://doi.org/10.1016/j.jnucmat.2019.151926">https://doi.org/10.1016/j.jnucmat.2019.151926</a>.
+</div>
+<div id="ref-konheiser2020" class="csl-entry" role="listitem">
+Konheiser, J., S. E. Müller, A. Magin, B. Naumann, و A. Ferrari. 2020. <em>Source term calculation and validation for <span>18F</span>-production with a cyclotron for medical applications at <span>HZDR</span></em>. arXiv:1903.02453v2. <a href="https://arxiv.org/abs/1903.02453">https://arxiv.org/abs/1903.02453</a>.
+</div>
+<div id="ref-lauritzen2002" class="csl-entry" role="listitem">
+Lauritzen, B., H. K. Aage, P. Astrup, و همکاران. 2002. <span>“Atmospheric dispersion of radioactive releases from a nuclear research reactor: measurement and modelling of plume geometry and gamma radiation field.”</span> <em>8th International Conference on Harmonisation within Atmospheric Dispersion Modelling for Regulatory Purposes, Sofia</em>, 68–72.
+</div>
+<div id="ref-lee2009_ch49" class="csl-entry" role="listitem">
+Lee, S. Y., A. J. Garrett, و J. S. Bollinger. 2009. <em><span>CFD</span> Modeling and Analysis for <span>A-Area</span> and <span>H-Area</span> Cooling Towers</em>. SRNL-STI-2009-00137. Savannah River National Laboratory. <a href="https://sti.srs.gov/fulltext/SRNL-STI-2009-00137.pdf">https://sti.srs.gov/fulltext/SRNL-STI-2009-00137.pdf</a>.
+</div>
+<div id="ref-inl_ccf2020_ch38" class="csl-entry" role="listitem">
+Ma, Zhegang, و Kellie J. Kvarfordt. 2022. <em><span>CCF</span> Parameter Estimations, 2020 Update</em>. INL/EXT-21-62940, Rev. 1. Idaho National Laboratory.
+</div>
+<div id="ref-miller1958kapl" class="csl-entry" role="listitem">
+Miller, Daniel R. 1958. <em>Critical Flow Velocities for Collapse of Reactor Parallel-Plate Fuel Assemblies</em>. KAPL-1954. General Electric Co., Knolls Atomic Power Laboratory. <a href="https://doi.org/10.2172/4199355">https://doi.org/10.2172/4199355</a>.
+</div>
+<div id="ref-miller1964spert" class="csl-entry" role="listitem">
+Miller, R. W., A. Sola, و R. K. McCardell. 1964. <em>Report of the <span>SPERT I</span> Destructive Test Program on an Aluminum, Plate-Type, Water-Moderated Reactor</em>. IDO-16883. Phillips Petroleum Company, Atomic Energy Division, for the U.S. Atomic Energy Commission.
+</div>
+<div id="ref-nist_webbook" class="csl-entry" role="listitem">
+National Institute of Standards and Technology. 2026. <em>NIST Chemistry WebBook, NIST Standard Reference Database Number 69: Thermophysical Properties of Fluid Systems</em>.
+</div>
+<div id="ref-nobre2026endf" class="csl-entry" role="listitem">
+<span class="nocase">Nobre, G. P. A., R. Capote, M. T. Pigni, و همکاران</span>. 2026. <span>“<span>ENDF/B-VIII.1</span>: Updated Nuclear Reaction Data Library for Science and Applications.”</span> <em>Nuclear Data Sheets</em> 210: 1–224. <a href="https://doi.org/10.1016/j.nds.2026.04.001">https://doi.org/10.1016/j.nds.2026.04.001</a>.
+</div>
+<div id="ref-nea2024icsbep" class="csl-entry" role="listitem">
+OECD Nuclear Energy Agency. 2024a. <em>International Handbook of Evaluated Criticality Safety Benchmark Experiments (<span>ICSBEP</span> Handbook 2022-23)</em>. OECD Publishing, Paris (data set). <a href="https://doi.org/10.1787/3541ea43-en">https://doi.org/10.1787/3541ea43-en</a>.
+</div>
+<div id="ref-nea2024irphe" class="csl-entry" role="listitem">
+OECD Nuclear Energy Agency. 2024b. <em>International Handbook of Evaluated Reactor Physics Benchmark Experiments (<span>IRPhE</span> Handbook 2022-2023)</em>. OECD Publishing, Paris (data set). <a href="https://doi.org/10.1787/a4c83b65-en">https://doi.org/10.1787/a4c83b65-en</a>.
+</div>
+<div id="ref-openturns_ch42" class="csl-entry" role="listitem">
+OpenTURNS developers. 2026. <em>Estimate a <span>GEV</span> on the <span>Port Pirie</span> Sea-Levels Data</em>. OpenTURNS documentation and data set <code>portpirie.csv</code>.
+</div>
+<div id="ref-oumano2025" class="csl-entry" role="listitem">
+Oumano, Michael, Richard Wendt, Jacob Botti, و همکاران. 2025. <span>“Shielding resources for four common radiopharmaceuticals utilized for imaging and therapy: <span>Tc-99m</span>, <span>F-18</span>, <span>I-131</span>, and <span>Lu-177</span>.”</span> <em>Journal of Applied Clinical Medical Physics</em> 26 (5): e70084. <a href="https://doi.org/10.1002/acm2.70084">https://doi.org/10.1002/acm2.70084</a>.
+</div>
+<div id="ref-ozar2024" class="csl-entry" role="listitem">
+Ozar, Basar, Francesco Occhiogrosso, Alberto Ghione, Aurélien Bergeron, و Jeremy R. Licht. 2024. <span>“Flow reversal benchmark of a one-sided heated narrow rectangular channel with <span>CATHARE</span> and <span>RELAP5</span>.”</span> <em>Nuclear Engineering and Design</em> 427: 113432. <a href="https://doi.org/10.1016/j.nucengdes.2024.113432">https://doi.org/10.1016/j.nucengdes.2024.113432</a>.
+</div>
+<div id="ref-pawel1990" class="csl-entry" role="listitem">
+Pawel, R. E., G. L. Yoder, C. D. West, و B. H. Montgomery. 1990. <em>The Development of a Preliminary Correlation of Data on Oxide Growth on 6061 Aluminum under <span>ANS</span> Thermal-Hydraulic Conditions</em>. ORNL/TM-11517. Oak Ridge National Laboratory.
+</div>
+<div id="ref-quinn2012" class="csl-entry" role="listitem">
+Quinn, B., B. Holahan, J. Aime, J. Humm, J. St. Germain, و L. T. Dauer. 2012. <span>“Measured dose rate constant from oncology patients administered <span>18F</span> for positron emission tomography.”</span> <em>Medical Physics</em> 39 (10): 6071–79. <a href="https://doi.org/10.1118/1.4749966">https://doi.org/10.1118/1.4749966</a>.
+</div>
+<div id="ref-berger_rsic26" class="csl-entry" role="listitem">
+Schmidt, F. A. R. 1970. <em>Attenuation Properties of Concrete for Shielding of Neutrons of Energy Less Than 15 <span>MeV</span></em>. ORNL-RSIC-26. Oak Ridge National Laboratory. <a href="https://www.osti.gov/biblio/4115490">https://www.osti.gov/biblio/4115490</a>.
+</div>
+<div id="ref-soliman2018" class="csl-entry" role="listitem">
+Soliman, K., S. Al Qahtani, و A. Alenezi. 2018. <span>“Relationship between Patient-Dependent Parameters and Radiation Dose Rates Measured around Patients Undergoing <span>PET/CT</span> Imaging Using <span>18F-FDG</span>.”</span> <em>International Journal of Medical Physics, Clinical Engineering and Radiation Oncology</em> 7 (3): 403–13. <a href="https://doi.org/10.4236/ijmpcero.2018.73033">https://doi.org/10.4236/ijmpcero.2018.73033</a>.
+</div>
+<div id="ref-sood1999" class="csl-entry" role="listitem">
+Sood, Avneet, R. Arthur Forster, و D. Kent Parsons. 1999. <em>Analytical Benchmark Test Set for Criticality Code Verification</em>. LA-13511. Los Alamos National Laboratory. <a href="https://www.osti.gov/servlets/purl/10601">https://www.osti.gov/servlets/purl/10601</a>.
+</div>
+<div id="ref-strangis2007" class="csl-entry" role="listitem">
+Strangis, Roberto, و Carlos Gonzalez Lepera. 2007. <span>“Reliable Fluorine-18 [18F-] Production at High Beam Power.”</span> <em>Cyclotrons and Their Applications 2007</em>, 251–53. <a href="https://accelconf.web.cern.ch/c07/PAPERS/251.PDF">https://accelconf.web.cern.ch/c07/PAPERS/251.PDF</a>.
+</div>
+<div id="ref-sublet2013" class="csl-entry" role="listitem">
+Sublet, Jean-Christophe, James Eastwood, Guy Morgan, Arjan Koning, و Dimitri Rochman. 2013. <span>“<span>EASY-II</span>: a system for modelling of n, d, p, <span class="math inline">\(\gamma\)</span> and <span class="math inline">\(\alpha\)</span> activation and transmutation processes.”</span> <em>Joint International Conference on Supercomputing in Nuclear Applications and Monte Carlo 2013 (SNA + MC 2013)</em> (Paris). <a href="https://arxiv.org/abs/1309.7178">https://arxiv.org/abs/1309.7178</a>.
+</div>
+<div id="ref-tia2010_ch46" class="csl-entry" role="listitem">
+Tia, Mang, Christopher Ferraro, Adrian Lawrence, Samuel Smith, و Eiji Ochiai. 2010. <em>Development of Design Parameters for Mass Concrete Using Finite Element Analysis</em>. BD545 RPWO 60. University of Florida, for the Florida Department of Transportation.
+</div>
+<div id="ref-trubey1991" class="csl-entry" role="listitem">
+Trubey, D. K. 1991. <em>New Gamma-Ray Buildup Factor Data for Point Kernel Calculations: <span>ANS</span>-6.4.3 Standard Reference Data</em>. NUREG/CR-5740, ORNL/RSIC-49/R1. Oak Ridge National Laboratory. <a href="https://www.osti.gov/biblio/5441669">https://www.osti.gov/biblio/5441669</a>.
+</div>
+<div id="ref-yarnell1978" class="csl-entry" role="listitem">
+Yarnell, J. L., و P. J. Bendt. 1978. <em>Calorimetric Fission Product Decay Heat Measurements for <span class="math inline">\(^{239}\)</span>Pu, <span class="math inline">\(^{233}\)</span>U, and <span class="math inline">\(^{235}\)</span>U</em>. LA-7452-MS (NUREG/CR-0349). Los Alamos Scientific Laboratory. <a href="https://www.osti.gov/servlets/purl/6577911">https://www.osti.gov/servlets/purl/6577911</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "کپی شد");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "کپی شد");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../appendices/G-answers.html" class="pagination-link" aria-label="پاسخ تمرین‌ها">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">پاسخ تمرین‌ها</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../appendices/I-management-templates.html" class="pagination-link" aria-label="الگوهای مدیریتی">
+        <span class="nav-page-text"><span class="chapter-number">I</span>&nbsp; <span class="chapter-title">الگوهای مدیریتی</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

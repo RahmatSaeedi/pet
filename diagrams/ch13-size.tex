@@ -1,0 +1,20 @@
+% Chapter 13: the sign of the density effect against core size, for two cells
+% with the same leakage (two-term cell estimate, bare model of Ch 9).
+% Data: data/ch13-size.csv (companion/ch13/l_figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0.7, xmax=8, ymin=-0.15, ymax=0.8,
+      xlabel={اندازه قلب نسبت به قلب رآکتور همایون}, ylabel={$d\ln k/d\ln\varrho_w$},
+      xtick={1,2,3,4,5,6,7,8}, ytick={0,0.2,0.4,0.6,0.8}]
+    \addplot[s1, restrict x to domain=0.7:8] table[x=s, y=leu, col sep=comma] {data/ch13-size.csv};
+    \addplot[s2, restrict x to domain=0.7:8] table[x=s, y=heu, col sep=comma] {data/ch13-size.csv};
+    \draw[draw=cInkB, line width=0.6pt] (axis cs:0.7,0) -- (axis cs:8,0);
+    \fill[cInk] (axis cs:1,0.566) circle (1.8pt);
+    \node[note, text=cInk, anchor=west] at (axis cs:1.15,0.60) {قلب رآکتور همایون، سوخت ۲۰ درصد\\ (مدل برهنه)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:2.3,0.19) {نشت علامت را تعیین می‌کند:\\ آب کم‌چگال‌تر، $k$ کمتر};
+    \node[note, text=cInk, anchor=south west] at (axis cs:5.2,0.045) {سوخت ۲۰ درصد: نزدیک صفر};
+    \node[note, text=cInk, anchor=north west] at (axis cs:3.6,-0.065) {سوخت ۹۳ درصد: علامت عوض می‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

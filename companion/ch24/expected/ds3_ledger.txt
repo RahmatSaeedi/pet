@@ -1,0 +1,113 @@
+DS-III task 8: numbers of Part III that do not agree
+rows ............................. 19
+  kind basis ..................... 5
+  kind definition ................ 3
+  kind core ...................... 1
+  kind relation .................. 3
+  kind model ..................... 6
+  kind none ...................... 1
+  settled by: write .............. 10
+  settled by: calculate .......... 5
+  settled by: measure ............ 3
+
+water speed, inner channel, m/s
+  first value .................... 3.0641
+  second value ................... 3.3995
+  second minus first ............. +10.95 % (base: network value)
+
+water rise of the mean channel, K
+  first value .................... 8.8783
+  second value ................... 9.6264
+  second minus first ............. +8.43 % (base: element flow)
+
+wall maximum, benchmark factors, C
+  first value .................... 79.501
+  second value ................... 73.839
+  second minus first ............. -5.66 K
+
+wall maximum: specified against computed factors, C
+  first value .................... 91.806
+  second value ................... 79.501
+  second minus first ............. -12.30 K
+
+hottest wall of two cores, Ch 19, without 1.2, C
+  first value .................... 86.72
+  second value ................... 74.682
+  second minus first ............. -12.04 K
+
+the plate beside the trap, without 1.2, C
+  first value .................... 83.42
+  second value ................... 86.72
+  second minus first ............. +3.30 K
+
+form loss of the core, kPa
+  first value .................... 7.8993
+  second value ................... 4.3277
+  second minus first ............. -45.21 % (base: Ch 20)
+
+ONB power ratio, published against ours
+  first value .................... 1.58
+  second value ................... 1.484
+  second minus first ............. -6.08 % (base: ANL)
+
+CHF flux ratio of our channel: two relations
+  first value .................... 5.2167
+  second value ................... 2.4805
+  ratio, larger / smaller ........ 2.1
+
+S-K for our channel: flux ratio or power ratio
+  first value .................... 2.4805
+  second value ................... 3.3874
+  ratio, larger / smaller ........ 1.37
+
+decay heat at 1 h: fission products or all, kW
+  first value .................... 114.2
+  second value ................... 111
+  second minus first ............. -2.80 % (base: all)
+
+decay heat at 1 h: summation against Way-Wigner, P/P0
+  first value .................... 0.0111
+  second value ................... 0.00903
+  second minus first ............. -18.65 % (base: summation)
+
+decay heat at 1 h: 40.14 d against 30 d of operation, P/P0
+  first value .................... 0.0111
+  second value ................... 0.01091
+  second minus first ............. -1.71 % (base: 40.14 d)
+
+slow loss of flow from 12 MW: hottest fuel, C
+  first value .................... 101.5
+  second value ................... 86.8
+  second minus first ............. +14.70 K
+
+gamma heating: model / scaled measurement
+  first value .................... 1
+  second value ................... 0.977
+  second minus first ............. -2.30 % (base: scaled measurement)
+
+oxide at end of life, benchmark factors, um
+  first value .................... 82.862
+  second value ................... 0.72855
+  ratio, larger / smaller ........ 114
+
+fission density at discharge, 1/cm3
+  first value .................... 1.0121e+21
+  second value ................... 9.6355e+20
+  second minus first ............. -4.80 % (base: Ch 24)
+
+He-3 after 96 d of shutdown, pcm
+  first value .................... -606
+  second value ................... -425
+  second minus first ............. +42.59 % (base: HFIR)
+
+element size against lattice pitch
+
+figure ch24-ds3-spread: largest / smallest answer
+  oxide .......................... 113.736
+  chf ............................ 2.103
+  form ........................... 1.825
+  he3 ............................ 1.426
+  decay .......................... 1.229
+  speed .......................... 1.109
+  rise ........................... 1.084
+  fission ........................ 1.050

@@ -1,0 +1,101 @@
+# روش‌های تحلیل سازه‌ای و لرزه‌ای {#sec-ch45}
+
+<!--
+  Chapter 45 (v5, readability rewrite). Plan and log:
+  outline/plans/ch45-rewrite.md. Companion: companion/ch45/.
+  Ids of this chapter (ledger only, never in reader text): A-880...A-899, U-440...U-449 (not U-443).
+-->
+
+{{< include /chapters/45/_45-a-goals.qmd >}}
+
+## نظریه {#sec-ch45-theory}
+
+{{< include /chapters/45/_45-b-map.qmd >}}
+
+### یک جرم روی فنر {#sec-ch45-d}
+
+{{< include /chapters/45/_45-d-eom.qmd >}}
+
+{{< include /chapters/45/_45-d-base.qmd >}}
+
+{{< include /chapters/45/_45-d-damped.qmd >}}
+
+{{< include /chapters/45/_45-d-arrow.qmd >}}
+
+{{< include /chapters/45/_45-d-forced.qmd >}}
+
+{{< include /chapters/45/_45-d-duhamel.qmd >}}
+
+### طیف پاسخ {#sec-ch45-e}
+
+{{< include /chapters/45/_45-e-spec.qmd >}}
+
+{{< include /chapters/45/_45-e-read.qmd >}}
+
+{{< include /chapters/45/_45-e-duct.qmd >}}
+
+### ساختمان چندطبقه {#sec-ch45-f}
+
+{{< include /chapters/45/_45-f-eigen.qmd >}}
+
+{{< include /chapters/45/_45-f-modal.qmd >}}
+
+{{< include /chapters/45/_45-f-comb.qmd >}}
+
+```{=latex}
+\bookneedspace{14\baselineskip}
+```
+
+### میرایی و خاک {#sec-ch45-g}
+
+{{< include /chapters/45/_45-g-damp.qmd >}}
+
+{{< include /chapters/45/_45-g-hyst.qmd >}}
+
+{{< include /chapters/45/_45-g-ssi.qmd >}}
+
+### تجهیز روی طبقه {#sec-ch45-i}
+
+{{< include /chapters/45/_45-i-isrs.qmd >}}
+
+{{< include /chapters/45/_45-i-broad.qmd >}}
+
+{{< include /chapters/45/_45-i-tuned.qmd >}}
+
+{{< include /chapters/45/_45-i-anchor.qmd >}}
+
+{{< include /chapters/45/_45-i-flex.qmd >}}
+
+### بارها، ظرفیت و آزمون {#sec-ch45-p}
+
+{{< include /chapters/45/_45-c-combo.qmd >}}
+
+{{< include /chapters/45/_45-c-factor.qmd >}}
+
+{{< include /chapters/45/_45-h-hclpf.qmd >}}
+
+{{< include /chapters/45/_45-j-qual.qmd >}}
+
+{{< include /chapters/45/_45-j-sweep.qmd >}}
+
+{{< include /chapters/45/_45-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch45-examples}
+
+{{< include /chapters/45/_45-m-examples.qmd >}}
+
+{{< include /chapters/45/_45-u-homayoun.qmd >}}
+
+{{< include /chapters/45/_45-w-pitfalls.qmd >}}
+
+{{< include /chapters/45/_45-w2-summary.qmd >}}
+
+{{< include /chapters/45/_45-x-exercises.qmd >}}
+
+{{< include /chapters/45/_45-v1-data.qmd >}}
+
+{{< include /chapters/45/_45-v-tools.qmd >}}
+
+{{< include /chapters/45/_45-y-references.qmd >}}
+
+{{< include /chapters/45/_45-z-scope.qmd >}}

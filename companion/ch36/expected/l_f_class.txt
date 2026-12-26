@@ -1,0 +1,17 @@
+component                     safety fn  failure  cover  class
+----------------------------  ---------  -------  -----  -----
+rod_drive_and_rods                  yes     high     no      1
+scram_logic_channel_A               yes     high    yes      2
+primary_pump                         no   medium    yes      3
+pool_water_makeup                   yes   medium    yes      2
+confinement_isolation_damper        yes     high    yes      2
+pool_liner                          yes     high     no      1
+crane_over_pool                      no     high     no      2
+cooling_tower_fan                    no      low    yes      0
+radiation_monitor_stack             yes   medium    yes      2
+office_lighting                      no     none    yes      0
+
+components in class 1 ............ 2
+components in class 2 ............ 5
+components in class 3 ............ 1
+components in class 0 ............ 2

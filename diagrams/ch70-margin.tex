@@ -1,0 +1,15 @@
+% Chapter 70: what is available, what is needed, and the margin between them
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=0.56cm]
+  \foreach \y/\w/\t/\k in {1.5/18.88/{امروز}/c1,0/20.01/{زمان لازم، شش درصد بیشتر}/c4} {
+    \fill[\k!30] (0,\y) rectangle (\w,\y+0.8); \draw[\k, line width=0.8pt] (0,\y) rectangle (\w,\y+0.8);
+    \node[text=cInk] at (9,\y+0.4) {{\t}: $\w$ دقیقه};}
+  \draw[cInk, line width=1.1pt] (20,-0.4) -- (20,2.9);
+  \node[text=cInk] at (20,3.2) {وقت باریکه: $20$ دقیقه};
+  \draw[<->, c1] (18.88,2.55) -- (20,2.55); \node[text=c1, anchor=east] at (18.7,2.6) {حاشیه $1.12$};
+  \node[text=c4, anchor=west] at (20.4,0.4) {حاشیه صفر};
+  \draw[cInkB, ->] (0,-0.4) -- (22.4,-0.4); \foreach \x in {0,5,10,15,20} {\draw[cInkB] (\x,-0.4) -- (\x,-0.52); \node[note] at (\x,-0.8) {$\x$};}
+  \node[note] at (11,-1.35) {زمان باریکه برای دسته بیمارستان‌ها، دقیقه};
+\end{tikzpicture}}
+\end{document}

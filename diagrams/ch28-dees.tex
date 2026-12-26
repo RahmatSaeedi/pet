@@ -1,0 +1,54 @@
+% Chapter 28: two dee arrangements seen from above, field towards the viewer,
+% negative ion counter-clockwise. Left: two half-circle dees, h = 1. Right: the
+% teaching machine, one 45 degree dee, h = 4. Under each, the voltage at the
+% ion's position over one turn, cos(h theta) from crossing 1, with the two
+% crossings marked: the voltage has reversed between them in both machines.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % ---------------- left machine
+  \begin{scope}[shift={(0,0)}]
+    \fill[c1!12] (-0.12,2.5) arc (90:270:2.5) -- cycle;
+    \draw[c1, line width=0.8pt] (-0.12,2.5) arc (90:270:2.5) -- cycle;
+    \fill[c3!12] (0.12,-2.5) arc (-90:90:2.5) -- cycle;
+    \draw[c3, line width=0.8pt] (0.12,-2.5) arc (-90:90:2.5) -- cycle;
+    \draw[sInk] (0,-0.25) arc (-90:90:0.35) arc (90:270:0.6) arc (-90:90:0.8)
+       arc (90:270:0.98) arc (-90:90:1.14) arc (90:270:1.29) arc (-90:90:1.42) arc (90:270:1.55)
+       arc (-90:90:1.67);
+    \draw[flow] (0,-1.90) arc (-90:-30:1.75);
+    \node[note] at (-1.55,1.0) {};
+    \node[note, anchor=south] at (0,2.75) {دو دی نیم‌دایره، $h=1$};
+    \node[note, fill=white, inner sep=1.2pt, circle, draw=c2] at (0,-2.18) {\scriptsize 1};
+    \node[note, fill=white, inner sep=1.2pt, circle, draw=c2] at (0,2.18) {\scriptsize 2};
+  \end{scope}
+  % ---------------- right machine
+  \begin{scope}[shift={(7.4,0)}]
+    \fill[c1!12] (0,0) -- (67.5:2.5) arc (67.5:112.5:2.5) -- cycle;
+    \draw[c1, line width=0.8pt] (0,0) -- (67.5:2.5) arc (67.5:112.5:2.5) -- cycle;
+    \draw[cInkB, line width=0.5pt, dash pattern=on 3pt off 2pt] (112.5:2.5) arc (112.5:427.5:2.5);
+    \draw[sInk, domain=0:1500, samples=300, smooth, variable=\t] plot ({\t}:{0.25+1.85*sqrt(\t/1500)});
+    \draw[flow] (-60:2.16) arc (-60:0:2.19);
+    \node[note, anchor=south] at (0,2.75) {یک دی $45$ درجه، $h=4$};
+    \node[note, fill=white, inner sep=1.2pt, circle, draw=c2] at (67.5:2.2) {\scriptsize 1};
+    \node[note, fill=white, inner sep=1.2pt, circle, draw=c2] at (112.5:2.2) {\scriptsize 2};
+  \end{scope}
+  % ---------------- voltage plots
+  \begin{axis}[bookplot, at={(-2.35cm,-6.3cm)}, anchor=south west, width=62mm, height=40mm,
+      xmin=0, xmax=360, ymin=-1.35, ymax=1.35, xtick={0,90,180,270,360}, ytick={-1,0,1},
+      xlabel={زاویه پس از عبور ۱ (درجه)}, ylabel={$V/V_0$}, tick label style={font=\scriptsize}]
+    \addplot[s1, domain=0:360, samples=121] {cos(x)};
+    \addplot[only marks, mark=*, mark size=2pt, c2] coordinates {(0,1) (180,-1)};
+    \node[note, anchor=west] at (axis cs:8,1.08) {\scriptsize 1};
+    \node[note, anchor=south] at (axis cs:180,-0.95) {\scriptsize 2};
+  \end{axis}
+  \begin{axis}[bookplot, at={(5.05cm,-6.3cm)}, anchor=south west, width=62mm, height=40mm,
+      xmin=0, xmax=360, ymin=-1.35, ymax=1.35, xtick={0,45,90,180,270,360}, ytick={-1,0,1},
+      xticklabels={$0$,$45$,$90$,$180$,$270$,$360$},
+      xlabel={زاویه پس از عبور ۱ (درجه)}, ylabel={$V/V_0$}, tick label style={font=\scriptsize}]
+    \addplot[s1, domain=0:360, samples=241] {cos(4*x)};
+    \addplot[only marks, mark=*, mark size=2pt, c2] coordinates {(0,1) (45,-1)};
+    \node[note, anchor=west] at (axis cs:8,1.13) {\scriptsize 1};
+    \node[note, anchor=west] at (axis cs:52,-1.12) {\scriptsize 2};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

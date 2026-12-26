@@ -1,0 +1,17 @@
+% Chapter 22: largest relative error of the exponential fit of the HRR
+% pulse against the number of groups (log-spaced lambda, 1e-10 .. 30 /s).
+% Data: diagrams/data/ch22-groups.csv (figdata_v5.py from l_groups_a,
+% lessons_c.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1.5, xmax=50, ymin=0.005, ymax=2,
+      xtick={2,4,8,16,34}, xticklabels={2,4,8,16,34},
+      xlabel={شمار گروه‌ها}, ylabel={بیشینه خطای نسبی برازش}]
+    \addplot[s1, mark=*, mark size=1.6pt] table[x=n, y=err, col sep=comma] {data/ch22-groups.csv};
+    \draw[sLimit] (axis cs:1.5,0.01) -- (axis cs:50,0.01);
+    \node[note, anchor=south west] at (axis cs:1.6,0.0105) {یک درصد};
+    \node[note, anchor=south east] at (axis cs:31,0.0125) {$34$ گروه: $1.2$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+% Chapter 35: air-kerma rate beside a patient against distance: body model and inverse square from the 1 m value. Data: ch35-near.csv (near_body.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=0.27, xmax=2.2, ymin=3, ymax=300, xtick={0.3,0.5,0.7,1,1.5,2}, xticklabels={$0.3$,$0.5$,$0.7$,$1$,$1.5$,$2$}, ytick={3,10,30,100,300}, yticklabels={$3$,$10$,$30$,$100$,$300$}, xlabel={فاصله از محور بدن ($\mathrm{m}$)}, ylabel={آهنگ کرما ($\mathrm{\mu Gy/h}$)}]
+    \addplot[s1, mark=*, mark size=1.6pt] table[x=r_m, y=body, col sep=comma] {data/ch35-near.csv};
+    \addplot[sLimit] table[x=r_m, y=point, col sep=comma] {data/ch35-near.csv};
+    \legend{بیمار در مدل بدن, عکس مجذور فاصله از عدد یک متری}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

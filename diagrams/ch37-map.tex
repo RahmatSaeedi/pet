@@ -1,0 +1,43 @@
+% Chapter 37: map. Five heads; supplementary lessons in dashed boxes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=27mm, text width=25.5mm, minimum height=9mm, align=center, font=\footnotesize, inner sep=1mm},
+           extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  \node[blkA, minimum width=27mm, text width=25mm] (a) at (12.8,0) {چه بپرسیم\\و با چه بسنجیم};
+  \node[blkB, minimum width=27mm, text width=25mm] (b) at (9.6,0) {واکنش‌پذیری};
+  \node[blkC, minimum width=27mm, text width=25mm] (c) at (6.4,0) {دبی};
+  \node[blkD, minimum width=27mm, text width=25mm] (d) at (3.2,0) {آب و چاه گرما};
+  \node[blkWarn, minimum width=27mm, text width=25mm] (e) at (0,0) {از عدد\\به ادعا};
+  \node[lesson, draw=c1] (a1) at (12.8,-1.6) {مسابقه گرما};
+  \node[lesson, draw=c1] (a2) at (12.8,-2.8) {زمان‌های مشخصه};
+  \node[lesson, draw=c1] (a3) at (12.8,-4.0) {فهرست رویدادها};
+  \node[lesson, draw=c1] (a4) at (12.8,-5.2) {رویداد پوشاننده};
+  \node[lesson, draw=c1] (a5) at (12.8,-6.4) {معیار و حاشیه};
+  \node[lesson, draw=c1] (a6) at (12.8,-7.6) {فرض محافظه‌کارانه};
+  \node[extra, draw=c1] (a7) at (12.8,-8.8) {خرابی واحد};
+  \node[extra, draw=c1] (a8) at (12.8,-10.0) {برنامه‌ها};
+  \node[lesson, draw=c2] (b1) at (9.6,-1.6) {مدل مرجع};
+  \node[lesson, draw=c2] (b2) at (9.6,-2.8) {پله و یک دلار};
+  \node[lesson, draw=c2] (b3) at (9.6,-4.0) {درج با خاموشی};
+  \node[lesson, draw=c2] (b4) at (9.6,-5.2) {تأخیر فرمان};
+  \node[lesson, draw=c2] (b5) at (9.6,-6.4) {لبه پرتگاه};
+  \node[extra, draw=c2] (b6) at (9.6,-7.6) {خطای آزمایش};
+  \node[extra, draw=c2] (b7) at (9.6,-8.8) {تعداد اجرای لازم};
+  \node[extra, draw=c2] (b8) at (9.6,-10.0) {پراکندگی جواب};
+  \node[lesson, draw=c3] (c1) at (6.4,-1.6) {ایستادن پمپ};
+  \node[lesson, draw=c3] (c2) at (6.4,-2.8) {قله نخست};
+  \node[lesson, draw=c3] (c3) at (6.4,-4.0) {وارونگی و قله دوم};
+  \node[extra, draw=c3] (c4) at (6.4,-5.2) {لختی پمپ};
+  \node[lesson, draw=c4] (d1) at (3.2,-1.6) {نشت استخر};
+  \node[lesson, draw=c4] (d2) at (3.2,-2.8) {قلب بی‌آب};
+  \node[lesson, draw=c4] (d3) at (3.2,-4.0) {استخر بدون چاه گرما};
+  \node[extra, draw=c4] (d4) at (3.2,-5.2) {بی‌برقی کامل};
+  \node[lesson, draw=c5] (e1) at (0,-1.6) {جمله پنج‌جزئی};
+  \node[extra, draw=c5] (e2) at (0,-2.8) {گذرای بدون خاموشی};
+  \foreach \h/\n in {a/a1,b/b1,c/c1,d/d1,e/e1} \draw[flow, draw=cInkB] (\h) -- (\n);
+  \foreach \u/\v in {a1/a2,a2/a3,a3/a4,a4/a5,a5/a6,a6/a7,a7/a8,b1/b2,b2/b3,b3/b4,b4/b5,b5/b6,b6/b7,b7/b8,c1/c2,c2/c3,c3/c4,d1/d2,d2/d3,d3/d4,e1/e2} \draw[cInkB, line width=0.5pt] (\u) -- (\v);
+  \foreach \u/\v in {a/b,b/c,c/d,d/e} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (1.8,-8.8) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

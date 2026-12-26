@@ -1,0 +1,15 @@
+% Chapter 16, lesson h-statistics: standard error of k of eight cell runs of
+% the book's continuous-energy Monte Carlo against the number of active
+% histories, with the line 1.7/sqrt(N). Data: diagrams/data/ch16-ourmc.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=105mm, height=64mm, xmode=log, ymode=log, xmin=6e6, xmax=5e7, ymin=0.0002, ymax=0.0008,
+      xlabel={تعداد تاریخچه‌های فعال $N$ (میلیون)}, ylabel={خطای معیار $k_\infty$}, xtick={8e6,1.2e7,1.8e7,3.6e7}, xticklabels={$8$,$12$,$18$,$36$},
+      ytick={0.0002,0.0003,0.0004,0.0006,0.0008}, yticklabels={$0.0002$,$0.0003$,$0.0004$,$0.0006$,$0.0008$}, minor tick style={draw=none}, scaled y ticks=false]
+    \addplot[s1, domain=6e6:5e7, samples=2] {1.7/sqrt(x)};
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] table[x=N, y=s, col sep=comma] {data/ch16-ourmc.csv};
+    \node[note, anchor=south west, text=cInk] at (axis cs:1.35e7,0.00047) {$1.7/\sqrt N$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

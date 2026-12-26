@@ -1,0 +1,14 @@
+% Chapter 53: needed level against the calibration interval, two drift models.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=45, ymin=95.4, ymax=98.4, xlabel={فاصله کالیبراسیون (هزار ساعت)}, ylabel={سطح فرمان (یکای دلخواه)}, legend cell align=right, yticklabel style={/pgf/number format/fixed}]
+    \addplot[s1] table[x=kh, y=root, col sep=comma, restrict expr to domain={\thisrow{root}}{95.4:99}] {data/ch53-drift.csv};
+    \addplot[s2] table[x=kh, y=lin, col sep=comma, restrict expr to domain={\thisrow{lin}}{95.4:99}] {data/ch53-drift.csv};
+    \legend{رانش تصادفی, رانش یک‌سویه}
+    \draw[sLimit] (axis cs:0,96) -- (axis cs:45,96); \node[note, anchor=north east] at (axis cs:45,95.98) {بیشینه کار عادی};
+    \filldraw[cInk] (axis cs:4.38,97.67) circle (1.2pt); \node[note, anchor=west] at (axis cs:5.2,97.8) {نیم سال: هر دو یکی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

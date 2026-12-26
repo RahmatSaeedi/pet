@@ -1,0 +1,34 @@
+One month, three bases
+examined / came .................. 335/344 = 0.9738
+examined / booked ................ 335/360 = 0.9306
+examined / referred .............. 335/400 = 0.8375
+
+Ten waits before and after (days)
+before ........................... mean 14.0, median 10.0, within 14 d 9/10
+after ............................ mean 11.0, median 11.0, within 14 d 10/10
+after, with those still waiting .. mean >= 17.7, median 11, within 14 d 10/13
+  = 0.769
+
+Referral chain
+product of the four stages ....... 0.86619
+before ........................... 762/880 = 0.866 of the linked; bounds 0.762
+  ... 0.882
+after ............................ 790/950 = 0.832 of the linked; bounds 0.790
+  ... 0.840
+
+Four districts
+mean ............................. 0.8226 -> 0.8538
+largest gap ...................... 0.28 -> 0.40
+Gini of the shares ............... 0.0590 -> 0.0815
+
+Two roads: both better, the mean worse
+mean ............................. 0.9000 -> 0.8440 (-0.0560); groups +0.0440,
+  mix -0.1000
+other split: old mix, new shares ... +0.0280, -0.0840
+far fraction above which it falls .. 0.3333
+fixed old mix .................... 0.9000 -> 0.9280
+fixed new mix .................... 0.8000 -> 0.8440
+
+Two equal groups: Gini of the share and of the rest
+before ........................... share 0.1154; rest 0.2143
+after ............................ share 0.0758; rest 0.3571

@@ -1,0 +1,14 @@
+% Chapter 68: lesson d-concrete: sum of ratios against depth, today and thirty years later (data/ch68-wall.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=72mm, ymode=log, xmin=0, xmax=150, ymin=0.008, ymax=100000, xlabel={عمق از رویه بتن (سانتی‌متر)}, ylabel={مجموع کسرها، $S$}]
+    \addplot[s2] table[x=x, y=now, col sep=comma] {data/ch68-wall.csv}; \addplot[s1] table[x=x, y=later, col sep=comma] {data/ch68-wall.csv};
+    \draw[sLimit] (axis cs:0,1) -- (axis cs:150,1);
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(119.41,1) (99.19,1)};
+    \draw[flow] (axis cs:119.41,0.4) -- (axis cs:99.19,0.4);
+    \node[note, text=cInk, anchor=east] at (axis cs:98,0.4) {$20$ سانتی‌متر};
+    \node[note, text=cInk, anchor=south west] at (axis cs:52,560) {روز پایان کار}; \node[note, text=cInk, anchor=north east] at (axis cs:36,220) {سی سال بعد}; \node[note, text=cInk, anchor=south west] at (axis cs:1,1.1) {مرجع ساختگی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,78 @@
+Product routes on the provisional list (Chapter 5 route record)
+product  cyclotron route  reactor route
+-------  ---------------  -------------
+F-18                 yes              -
+C-11                 yes              -
+Ga-68                yes              -
+Cu-64                yes            yes
+Zr-89                yes              -
+Lu-177                 -            yes
+I-131                  -            yes
+Mo-99                  -            yes
+
+option  counted score  Chapter 5 judged
+------  -------------  ----------------
+A         not counted              4.00
+B                6.25              6.00
+C               10.00             10.00
+products on the list ............. 8
+B can make, own routes ........... 5
+C can make, own routes ........... 8
+B counted minus judged ........... 0.25
+C counted minus judged ........... 0.00
+
+B-C breadth difference, judged ... -4.00
+B-C breadth difference, counted .. -3.75
+B-C margin at base, judged ....... 0.2400
+B-C margin at base, counted ...... 0.2850
+weight to move, judged ........... 0.0300
+weight to move, counted .......... 0.0356
+
+B-C difference on reliability .... 0.000
+B-C difference on cost per dose .. 0.000
+
+a PET share s of the reactor in the cost criterion, base weights
+s     C cost score      A      B      C    B-C  order
+----  ------------  -----  -----  -----  -----  -----
+0.0          5.793  7.651  6.693  6.453  0.240    ABC
+0.01         5.271  7.651  6.693  6.348  0.344    ABC
+0.02         4.836  7.651  6.693  6.261  0.431    ABC
+0.05         3.875  7.651  6.693  6.069  0.624    ABC
+0.1          2.911  7.651  6.693  5.876  0.816    ABC
+Lifecycle burden: Chapter 59 cyclotron vault, Chapter 68 reactor
+quantity   cyc 59  reactor 68  cyc/reactor  C = both  B / C
+---------  ------  ----------  -----------  --------  -----
+volume m3    5.44       63.60        0.086     69.04  0.079
+mass t      12.51       86.42        0.145     98.94  0.126
+years       10.65       87.84        0.121     87.84  0.121
+active area (96 m2 x 0.5) ........ 48.0 m2
+concrete density, Ch 59 mass over volume .. 2.300 t/m3
+geometric mean of the three B / C ratios .. 0.1065
+
+d (B minus C, burden) from the ratios, two rules, and the margin
+basis           d (B=6)  d (best=10)  margin (B=6)  margin (10)
+--------------  -------  -----------  ------------  -----------
+mass              5.241        8.735        0.3889       0.8082
+volume            5.527        9.212        0.4233       0.8654
+years             5.273        8.788        0.3927       0.8145
+geometric mean    5.361        8.935        0.4033       0.8322
+Ch 5 judged d (6 against 2) ...... 4.00
+d at which B and C tie, base weights .. 2.000
+margin at the Chapter 5 judged d .. 0.2400
+
+NOT B against C: the cyclotron against the reactor alone
+basis   cyc/reactor  d if C = reactor  margin
+------  -----------  ----------------  ------
+mass          0.145             5.131  0.3758
+volume        0.086             5.487  0.4184
+years         0.121             5.273  0.3927
+
+margin, weight to move and P(B beats C), normal and sampled
+case            margin    move   N c50  MC c50   N c10  MC c10
+--------------  ------  ------  ------  ------  ------  ------
+Ch 5 judged     0.2400  0.0300  0.7138  0.7149  0.6034  0.6060
+burden meas.    0.4033  0.0431  0.8113  0.8109  0.6591  0.6563
+burden+breadth  0.4483  0.0479  0.8412  0.8404  0.6788  0.6748
+samples .......................... 200000
+seed ............................. 7101
+

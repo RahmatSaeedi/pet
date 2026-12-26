@@ -1,0 +1,31 @@
+EIR fresh-LEU cell constants; bare slab, extrapolated width 60 cm
+(no transverse leakage)
+B1^2 = (pi/a)^2 .................. 2.74156e-03 1/cm2
+k analytic (mode 1) .............. 1.44042
+k of mode 3 (B^2 = 9 B1^2) ....... 0.71807
+k of mode 2 (B^2 = 4 B1^2) ....... 1.05345
+dominance ratio k2/k1 (any start) .. 0.7314
+k3/k1 (symmetric start) .......... 0.4985
+cells    k (FD)  iterations  k - k1 (1e-5)
+-----  --------  ----------  -------------
+15     1.441055          28          +63.4
+30     1.440580          28          +15.9
+60     1.440461          28           +4.0
+120    1.440432          28           +1.0
+
+a start on one side of the slab, 60 cells
+ratio of successive errors of k, iterations 6 to 10 .. 0.498
+the same for the shape of the source .. 0.729
+largest difference from a centred start in k, iterations 1 to 8 .. 4.4e-16
+
+iteration history, 60 cells (error vs converged k)
+it         k  |k - k_conv|   ratio
+--  --------  ------------  ------
+1   1.248707     1.918e-01     nan
+2   1.388094     5.237e-02  0.2731
+3   1.418167     2.229e-02  0.4257
+4   1.429993     1.047e-02  0.4696
+5   1.435371     5.091e-03  0.4863
+6   1.437950     2.511e-03  0.4934
+7   1.439214     1.247e-03  0.4965
+8   1.439840     6.209e-04  0.4979

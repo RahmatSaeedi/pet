@@ -1,0 +1,1 @@
+bin=../r15b/run geo=rod threads=8 n=200000 skip=20 trap=w rods= act=100 xe=1.884e-8 seed=12 trapout=out/base12.txt -> k = 1.05328 +- 0.00035  [507s]  leak/source fast 0.0026 epi 0.0005 th 0.0016 n2n 0.00015

@@ -1,0 +1,20 @@
+N-squared matrix: row i gives to column j (X)
+                 1  2  3  4  5  6  7  8  9 10
+ 1 reactor       .  X  X  .  X  .  .  X  .  .
+ 2 primary       .  .  X  X  X  .  .  .  .  .
+ 3 pool          .  .  .  X  .  X  .  .  .  .
+ 4 power         .  .  .  .  X  .  X  .  .  .
+ 5 protection    X  X  .  .  .  .  X  .  .  .
+ 6 building      .  .  .  .  .  .  X  .  .  .
+ 7 ventilation   .  .  .  .  .  X  .  .  .  .
+ 8 irradiation   .  .  .  .  .  X  .  .  X  .
+ 9 transfer      .  .  .  .  X  .  .  .  .  X
+10 hotlab        .  .  .  X  .  .  X  .  .  .
+
+interfaces ....................... 22
+out-degree, max (system giving the most) .. 4
+in-degree, max (system receiving the most) .. 4
+smallest feedback set (interfaces to cut) .. 3
+  protection -> reactor
+  protection -> primary
+  building -> ventilation

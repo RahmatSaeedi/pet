@@ -1,0 +1,11 @@
+% Chapter 50: ions brought by the make-up water
+% Numbers and data: companion/ch50/l_h.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=56mm, xmin=0, xmax=365, ymin=0, ymax=0.42, xlabel={زمان (روز)}, ylabel={افزایش رسانندگی ($\mathrm{\mu S/cm}$)}, ytick={0,0.1,0.2,0.3,0.4}, yticklabels={$0$,$0.1$,$0.2$,$0.3$,$0.4$}]
+    \addplot[s2] coordinates {(0,0) (365,0.3691)}; \addplot[s1] coordinates {(0,0) (4,0.0017) (10,0.00187) (365,0.00187)};
+    \node[note, text=cInk, anchor=east] at (axis cs:235,0.27) {بی رزین}; \node[note, text=cInk, anchor=south] at (axis cs:290,0.008) {با رزین: $0.0019$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

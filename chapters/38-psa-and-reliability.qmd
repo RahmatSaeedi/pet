@@ -1,0 +1,103 @@
+# ارزیابی احتمالاتی ایمنی و قابلیت اطمینان {#sec-ch38}
+
+<!--
+  Chapter 38 (v5, readability rewrite). Plan and log:
+  outline/plans/ch38-rewrite.md. Companion: companion/ch38/.
+  Ids of this chapter (ledger only, never in reader text): A-740...A-759, U-370...U-379.
+-->
+
+{{< include /chapters/38/_38-a-goals.qmd >}}
+
+## نظریه {#sec-ch38-theory}
+
+{{< include /chapters/38/_38-b-map.qmd >}}
+
+### یک جزء: چند بار خراب می‌شود، و چه کسی می‌فهمد؟ {#sec-ch38-c}
+
+{{< include /chapters/38/_38-c-prob.qmd >}}
+
+{{< include /chapters/38/_38-c-reliab.qmd >}}
+
+{{< include /chapters/38/_38-c-models.qmd >}}
+
+### جزئی که باید آماده باشد {#sec-ch38-d}
+
+{{< include /chapters/38/_38-d-standby.qmd >}}
+
+{{< include /chapters/38/_38-d-optimum.qmd >}}
+
+{{< include /chapters/38/_38-d-avail.qmd >}}
+
+### چند جزء با هم {#sec-ch38-e}
+
+{{< include /chapters/38/_38-e-blocks.qmd >}}
+
+{{< include /chapters/38/_38-e-ccf.qmd >}}
+
+{{< include /chapters/38/_38-e-redund.qmd >}}
+
+{{< include /chapters/38/_38-e-mgl.qmd >}}
+
+### درخت خطا: چه باید رخ داده باشد؟ {#sec-ch38-f}
+
+{{< include /chapters/38/_38-f-build.qmd >}}
+
+{{< include /chapters/38/_38-f-cutsets.qmd >}}
+
+{{< include /chapters/38/_38-f-quant.qmd >}}
+
+### درخت رویداد: پس از آن چه می‌شود؟ {#sec-ch38-g}
+
+{{< include /chapters/38/_38-g-ie.qmd >}}
+
+{{< include /chapters/38/_38-g-et.qmd >}}
+
+{{< include /chapters/38/_38-g-link.qmd >}}
+
+### انسان در درخت {#sec-ch38-h}
+
+دو رویداد پایه درخت برداشت گرما کار انسان است. این بخش یک درس تکمیلی دارد: احتمال آن دو از کجا می‌آید؟ بار اول می‌توانید از آن بگذرید و به @sec-ch38-i-zero بروید.
+
+{{< include /chapters/38/_38-h-hra.qmd >}}
+
+### از پرونده تا عدد {#sec-ch38-i}
+
+{{< include /chapters/38/_38-i-zero.qmd >}}
+
+{{< include /chapters/38/_38-i-bayes.qmd >}}
+
+{{< include /chapters/38/_38-i-beta.qmd >}}
+
+{{< include /chapters/38/_38-i-uncert.qmd >}}
+
+{{< include /chapters/38/_38-i-sokc.qmd >}}
+
+{{< include /chapters/38/_38-i-import.qmd >}}
+
+### عدد چه می‌گوید و چه نمی‌گوید؟ {#sec-ch38-j}
+
+{{< include /chapters/38/_38-j-scope.qmd >}}
+
+{{< include /chapters/38/_38-j-levels.qmd >}}
+
+{{< include /chapters/38/_38-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch38-examples}
+
+{{< include /chapters/38/_38-m-examples.qmd >}}
+
+{{< include /chapters/38/_38-u-homayoun.qmd >}}
+
+{{< include /chapters/38/_38-w-pitfalls.qmd >}}
+
+{{< include /chapters/38/_38-w2-summary.qmd >}}
+
+{{< include /chapters/38/_38-x-exercises.qmd >}}
+
+{{< include /chapters/38/_38-v1-data.qmd >}}
+
+{{< include /chapters/38/_38-v-tools.qmd >}}
+
+{{< include /chapters/38/_38-y-references.qmd >}}
+
+{{< include /chapters/38/_38-z-scope.qmd >}}

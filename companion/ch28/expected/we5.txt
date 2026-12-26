@@ -1,0 +1,15 @@
+WE 28-5: extraction energy vs stripping radius
+T at r = 0.470 m ................. 15.598 MeV
+  mean field there ............... 1.2199 T
+T at r = 0.490 m ................. 16.991 MeV
+  mean field there ............... 1.2217 T
+T at r = 0.500 m ................. 17.712 MeV
+  mean field there ............... 1.2226 T
+R0 ............................... 2.6110 m
+dT/dr = mc2 beta gamma^3/R0 at r = 0.4900 m .. 71.25 keV/mm
+  first-order shift for -1 MeV with that slope .. 14.04 mm
+dT/dr = mc2 beta gamma^3/R0 at r = 0.5039 m .. 73.50 keV/mm
+  first-order shift for -1 MeV with that slope .. 13.60 mm
+r(18) ............................ 0.50394 m
+r(17) ............................ 0.49012 m
+exact shift r(18) - r(17) ........ 13.82 mm

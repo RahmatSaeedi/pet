@@ -1,0 +1,13 @@
+Chapter 34 checks: difference = route 2 / route 1 - 1
+transmission curve: n = 200000 per thickness; patient MC n = 4000000
+check                                    route 1     route 2    diff %    se %
+------------------------------------  ----------  ----------  --------  ------
+Pb 2 cm: B, ours / TG-108                0.05479     0.05347      -2.4    0.37
+Pb 2 cm: B, ours / GATE                  0.05479     0.04934      -9.9    0.37
+concrete 20 cm: B, ours / TG-108         0.09231     0.09034      -2.1    0.32
+concrete 20 cm: B, ours / GATE           0.09231      0.1053     +14.0    0.32
+published vault, 270 cm (uSv/h)          0.07708       0.049     -36.4       -
+patient constant (uSv m2/(MBq h))        0.08675       0.092      +6.1    0.20
+R_t: closed form / 60 steps               0.8324      0.8324      -0.0       -
+one pass: closed form / sum (uSv)        0.01607     0.01602      -0.3       -
+wall put back in the formula (mSv/a)         0.1         0.1      +0.0       -

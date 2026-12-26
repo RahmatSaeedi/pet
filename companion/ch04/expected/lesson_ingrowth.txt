@@ -1,0 +1,23 @@
+Ge-68/Ga-68: Ga-68 regrowth after a complete elution
+hours  fraction of equilibrium
+-----  -----------------------
+1                        0.459
+2                        0.707
+3                        0.842
+4                        0.914
+5                        0.954
+7                        0.986
+14                       1.000
+time to 50 % ..................... 67.72 min
+equilibrium A2/A1 - 1 ............ 1.74e-04
+lambda_1 / lambda_2 .............. 1.74e-04
+
+Secular approximation, Ga at 7 h (per unit A1(0)):
+exact K F(t) e^{-l1 t} ........... 0.985850
+approx 1 - e^{-l2 t} ............. 0.986425
+relative difference .............. 5.8e-04
+Ge-68 left after 7 d ............. 0.9823
+Pair with l1/l2 = 0.01 at t = 3 T2 (per unit A1(0)):
+exact ............................ 0.86305
+approx, A1 constant .............. 0.87500
+approx, A1(t) .................... 0.85699

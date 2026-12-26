@@ -1,0 +1,20 @@
+% Chapter 15: blackness parameter of a purely absorbing slab against its
+% optical thickness; the five Ag-In-Cd group points of TECDOC-643 Table 19.
+% Data: diagrams/data/ch15-blackness.csv, ch15-blackness-pts.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{loglogaxis}[bookplot, width=118mm, height=76mm, xmin=8e-4, xmax=20, ymin=0.3, ymax=1200,
+      xlabel={ضخامت نوری پره $\tau=\Sigma_a t$}, ylabel={پارامتر سیاهی $a$}]
+    \addplot[sLimit, domain=8e-4:20] {0.7104};
+    \addplot[s1] table[x=tau, y=aanl, col sep=comma] {data/ch15-blackness.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] table[x=tau, y=a, col sep=comma] {data/ch15-blackness-pts.csv};
+    \node[anchor=west] at (axis cs:1.6e-3,663) {۱: سریع، تقریباً شفاف};
+    \node[anchor=west] at (axis cs:1.05e-2,101) {۲};
+    \node[anchor=west] at (axis cs:0.19,6.6) {۳};
+    \node[anchor=south west] at (axis cs:1.25,1.15) {۴: خاکستری};
+    \node[anchor=north] at (axis cs:3.2,0.62) {۵: حرارتی};
+    \node[note, anchor=south west] at (axis cs:1e-3,0.78) {حد سیاه: $0.71$};
+  \end{loglogaxis}
+\end{tikzpicture}}
+\end{document}

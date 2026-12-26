@@ -1,0 +1,82 @@
+5-1 Ga-68 for hospital C
+minutes EOB/elution to injection .. 230
+F by road ........................ 10.53
+half-life needed at cap 5 ........ 99.1 min
+F with its own generator (no road) .. 2.05
+doses; batches in its working weeks .. 225; 131.7
+weeks with 1, 2, 3 elutions ...... 30, 37, 11
+cost per dose .................... 782
+
+5-2 Hospital B: road 0.98, supplier 0.95
+case                          hole  days/a  patients/a
+-------------------------  -------  ------  ----------
+one supplier, its road     0.06900   17.25         104
+two suppliers, two roads   0.00476    1.19           7
+two suppliers, one pass    0.02245    5.61          34
+three suppliers, one pass  0.02012    5.03          30
+shared pass, by listing eight states .. 0.02245
+
+5-3 Lu-177 offers 2 and 3 (offer 1 is screened out)
+offer  reliability  price  flexibility  total
+-----  -----------  -----  -----------  -----
+2             5.00   7.00         8.00   6.40
+3             8.75   5.00         4.00   6.30
+flip weight of reliability ....... 0.416
+doses a year / a week ............ 297 / 5.71
+money per lost dose in the weights .. 52000
+money per dose saved by offer 3 .. 27733
+
+5-4 A vial that expires by mass
+mass limit ....................... 1.667 ug
+mass of one injection at EOS ..... 0.250 ug
+factor; time to the limit ........ 6.67; 300 min
+share of the vial in one syringe then .. 0.167
+with half the ligand: time ....... 410 min
+
+5-5 LCOD with three rates; 4310 doses a year
+rate   CRF 15   CRF 20   F_A M   F_B M  c_A  c_B
+----  -------  -------  ------  ------  ---  ---
+0.00  0.06667  0.05000  0.7333  2.9000  490  718
+0.04  0.08994  0.07358  0.7799  3.2301  501  794
+0.08  0.11683  0.10185  0.8337  3.6259  513  886
+rate  break-even  extra M  per C-11 scan  extra M at 8810
+----  ----------  -------  -------------  ---------------
+0.00        7879     0.98           1963            -0.26
+0.04        8910     1.27           2530             0.03
+0.08       10154     1.61           3214             0.37
+
+5-6 Weekly Lu-177
+two suppliers: hole .............. 0.003729
+reactor availability that ties ... 0.876
+
+5-8 Share of 20000 committees with B above C (standard error)
+weights only ..................... 0.715 (0.003); totals 6.69 6.45
+judged scores +/- 1 .............. 0.730 (0.003); totals 6.69 6.45
+judged scores +/- 2 .............. 0.718 (0.003); totals 6.69 6.45
+C one point too high ............. 0.351 (0.003); totals 6.69 6.85
+
+5-9 Hospitals on the down day
+dispatch at the supplier ......... 37.2 GBq at 9:30
+supplier EOB ..................... 97.2 GBq at 8:00
+latest call, made on request ..... 7:00
+
+Loan of 14 M at 8 % over 20 years (lesson f-money)
+year   debt  interest  payment   left
+----  -----  --------  -------  -----
+1     14.00      1.12     1.43  13.69
+2     13.69      1.10     1.43  13.36
+3     13.36      1.07     1.43  13.01
+19     2.54      0.20     1.43   1.32
+20     1.32      0.11     1.43   0.00
+
+Three answers 2, 3, 4 (lesson e-ahp): power iteration
+step     w1     w2     w3    mu
+----  -----  -----  -----  ----
+1     0.535  0.344  0.121  4.36
+2     0.559  0.319  0.121  3.05
+3     0.559  0.319  0.122  3.01
+4     0.558  0.320  0.122  3.02
+5     0.558  0.320  0.122  3.02
+6     0.558  0.320  0.122  3.02
+CR ............................... 0.016
+Ga-68 programme of lesson g-routes runs .. yes

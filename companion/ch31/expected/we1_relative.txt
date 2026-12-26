@@ -1,0 +1,15 @@
+WE 31-1: Mn by the relative method, synthetic record
+lambda (1/s) ..................... 7.46601e-05
+net counts sample ................ 6001943
+net counts standard .............. 710399
+                S        D        C
+--------  -------  -------  -------
+sample    0.04381  0.87425  0.96714
+standard  0.04381  0.79933  0.96714
+content, flux ratio taken as 1 (ug/g) .. 41.198
+content, flux ratio 1.03 (ug/g) .. 39.998
+true content (ug/g) .............. 40.000
+relative u of the counts: sample % .. 0.041
+  standard % ..................... 0.119
+combined relative u % ............ 1.81
+combined u (ug/g) ................ 0.72

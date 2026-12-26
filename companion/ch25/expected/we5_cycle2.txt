@@ -1,0 +1,13 @@
+cycle total at n = 11 ............ 18.280 TBq
+cycle total at n = 12 ............ 17.820 TBq
+
+Weekly delivery calendar: T + tau = 7 d periods
+T d  period d  A_del TBq  TBq per 7 d
+---  --------  ---------  -----------
+4           5      2.811        3.935
+5           6      3.234        3.773
+6           7      3.573        3.573
+13         14      4.387        2.193
+
+free optimum of A/(T+tau): T* .... 2.995 d
+A_del per 7 d at T* (period T*+tau) .. 4.010 TBq

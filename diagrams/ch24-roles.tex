@@ -1,0 +1,21 @@
+% Chapter 24: cross-section of one benchmark fuel plate and its two water channels,
+% with the job of each layer (not to scale; thicknesses from the benchmark).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!9] (-3.2,0) rectangle (0,3); \fill[c1!9] (5.4,0) rectangle (8.6,3);
+  \fill[cFill] (0,0) rectangle (1.6,3); \fill[cFill] (3.8,0) rectangle (5.4,3);
+  \fill[c2!35] (1.6,0) rectangle (3.8,3);
+  \foreach \x in {0,1.6,3.8,5.4} \draw[draw=cInkB, line width=0.6pt] (\x,0) -- (\x,3);
+  \draw[draw=cInkB, line width=0.6pt] (-3.2,0) -- (8.6,0) (-3.2,3) -- (8.6,3);
+  \node at (-1.6,1.5) {آب}; \node at (0.8,1.5) {غلاف}; \node at (2.7,1.5) {مغز سوخت}; \node at (4.6,1.5) {غلاف}; \node at (7,1.5) {آب};
+  \node[note] at (-1.6,3.3) {$2.23\ \mathrm{mm}$}; \node[note] at (0.8,3.3) {$0.38\ \mathrm{mm}$};
+  \node[note] at (2.7,3.3) {$0.51\ \mathrm{mm}$}; \node[note] at (4.6,3.3) {$0.38\ \mathrm{mm}$}; \node[note] at (7,3.3) {$2.23\ \mathrm{mm}$};
+  \node[note, text width=34mm, anchor=north] (w) at (7.6,-0.5) {گرما را می‌برد، نوترون را کند می‌کند، با آلومینیم واکنش می‌دهد};
+  \node[note, text width=33mm, anchor=north] (m) at (2.7,-0.5) {شکافت این‌جاست. پاره‌ها و گاز در آن می‌مانند و مغز متورم می‌شود};
+  \node[note, text width=37mm, anchor=north] (c) at (-1.9,-0.5) {پاره‌ها را نگه می‌دارد، گرما را می‌رساند، شکل را حفظ می‌کند، نوترون کمی جذب می‌کند};
+  \draw[flowinfo] (w.north) -- (7.0,0.9);
+  \draw[flowinfo] (m.north) -- (2.7,0.9);
+  \draw[flowinfo] (c.north) -- (0.7,0.9);
+\end{tikzpicture}}
+\end{document}

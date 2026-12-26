@@ -1,0 +1,53 @@
+CSDA range of protons: PSTAR table vs integral of 1/S
+T MeV  PSTAR R  int PSTAR S  int Bethe S  diff %
+-----  -------  -----------  -----------  ------
+3       0.0150       0.0149       0.0145   -2.98
+6       0.0498       0.0496       0.0492   -1.31
+10      0.1230       0.1226       0.1223   -0.56
+14      0.2244       0.2239       0.2239   -0.24
+18      0.3524       0.3518       0.3522   -0.05
+
+water, 18 MeV (PSTAR) ............ 0.3524 g/cm2
+water, 18 MeV in mm .............. 3.52 mm
+copper, 18 MeV (PSTAR) ........... 0.5972 g/cm2
+copper, 18 MeV in mm ............. 0.667 mm
+range ratio water/copper (g/cm2) .. 0.590
+range exponent p, R ~ T^p (6-18) .. 1.780
+
+sigma_R, water 18 MeV (Bohr) ..... 0.00446 g/cm2
+sigma_R / R ...................... 1.27 %
+
+Bragg curve of ONE proton in water: layers that take 1 % of the
+energy each, PSTAR S down to 0.02 MeV
+depth g/cm2   T MeV  S MeVcm2/g
+-----------  ------  ----------
+0.0000       18.000        28.4
+0.0687       15.955        31.3
+0.1279       14.001        34.8
+0.1809       12.041        39.3
+0.2281       10.049        45.5
+0.2699        7.975        54.8
+0.3020        6.019        68.4
+0.3275        3.986        94.4
+0.3444        1.992       159.1
+0.3494        0.996       261.6
+0.3510        0.498       414.4
+0.3516        0.199       662.1
+0.3517        0.080       826.0
+0.3518        0.020       575.1
+largest S of PSTAR water ......... 826 MeV cm2/g
+  at the energy .................. 0.08 MeV
+  over the entry value 28.4 ...... 29.1
+  range left there ............... 1.4 um
+range left at 1 MeV .............. 25 um
+sum of the layers + range left at the end .. 0.3519 g/cm2
+
+The same curve averaged over a beam (end depths Gaussian, sigma_R)
+peak of the beam average ......... 185 MeV cm2/g
+  at depth ....................... 0.348 g/cm2
+  over the entry value ........... 6.5
+
+25 um copper foil, mass thickness .. 22.40 mg/cm2
+energy after foil ................ 17.604 MeV
+energy lost ...................... 0.396 MeV
+Bohr sigma_E in the foil ......... 40.05 keV

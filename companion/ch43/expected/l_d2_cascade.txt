@@ -1,0 +1,28 @@
+door limit |dp| .................. 50.0 Pa
+rooms: EXT LOBBY GOWN PREP DISP CELL RADC QC  (+ SINK where stated)
+
+step Pa  sink     verdict  dp DISP-door min  slack Pa
+-------  ----  ----------  ----------------  --------
+10.0       no    feasible              40.0      10.0
+10.0      yes    feasible              10.0      40.0
+12.5       no    feasible              50.0       0.0
+12.5      yes    feasible              12.5      37.5
+15.0       no  INFEASIBLE                 -         -
+15.0      yes    feasible              15.0      35.0
+(door DISP-RADC without a sink; DISP-SINK with one; slack = max - min)
+
+loop LOBBY-GOWN-PREP-DISP-RADC-LOBBY by hand, step s:
+  s = 10.0: required DISP-RADC drop 4s .. 40.0 Pa
+  s = 12.5: required DISP-RADC drop 4s .. 50.0 Pa
+  s = 15.0: required DISP-RADC drop 4s .. 60.0 Pa
+
+step 12.5 with sink: feasible ranges of every door (Pa)
+  EXT   -LOBBY   -50.0 ..  -12.5
+  LOBBY -GOWN    -50.0 ..  -12.5
+  GOWN  -PREP    -50.0 ..  -12.5
+  PREP  -DISP    -50.0 ..  -12.5
+  DISP  -CELL     12.5 ..   20.0
+  LOBBY -QC      -50.0 ..  -12.5
+  LOBBY -RADC     12.5 ..   50.0
+  DISP  -SINK     12.5 ..   50.0
+  SINK  -RADC     12.5 ..   50.0

@@ -1,0 +1,32 @@
+Skyshine, 1 MeV vertical beam in unbounded air, per source photon
+  response = air-kerma response (MeV cm2/g per cm2)
+Histories: 200000 for the first collision, 24 runs of 1000000 for all;
+se = relative standard error of the tally itself
+d m     single   1st coll  se 1st  1st/sgl-1    full MC  se full  full/1st
+---  ---------  ---------  ------  ---------  ---------  -------  --------
+100  4.038e-13  4.051e-13  0.0019    +0.0032  2.353e-12    0.005      5.81
+200  4.098e-14  4.107e-14  0.0014    +0.0021  6.217e-13    0.035     15.14
+300  6.216e-15  6.226e-15  0.0011    +0.0016  1.792e-13    0.008     28.79
+500  2.245e-16  2.248e-16  0.0009    +0.0011  1.835e-14    0.030     81.62
+
+Fit  R = K exp(-d/lam)/d:  K = 5.908e-10, lam = 122 m
+Dose rate for 1e10 photons/s straight up (unbounded air, no ground)
+d m      uGy/h
+---  ---------
+100  1.357e-02
+200  3.586e-03
+300  1.034e-03
+500  1.058e-04
+
+The single-scatter integrand at height 0 and distance 100 m
+  E' 0.3382 MeV, mu_c 7.655e-05 /cm, p_KN 0.0493 /sr,
+  exp(-mu' l) 0.2946, 1/l2 1.0e-08, k(E') 0.00982
+  product 1.093e-16 per cm of beam; integral / product = 37 m
+
+A ground that absorbs every photon (cached runs, group sky)
+d m  no ground  rel se  absorbing  rel se  change
+---  ---------  ------  ---------  ------  ------
+100  2.353e-12   0.005  1.589e-12   0.005    -32%
+200  6.217e-13   0.035  3.387e-13   0.006    -46%
+300  1.792e-13   0.008  8.985e-14   0.007    -50%
+500  1.835e-14   0.030  8.094e-15   0.022    -56%

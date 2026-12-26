@@ -1,0 +1,21 @@
+Same target atom at other positions: rate per atom relative to the trap
+(Hogdahl, sigma0 g phi_th + I0 phi_th/f; thin atoms, no shielding)
+nuclide   position    phi_th  rate/trap  caps/trap
+-------  ---------  --------  ---------  ---------
+Lu-176   flux trap  1.59e+14     1.0000       1.00
+Lu-176     in-core  3.14e+13     0.2059       4.86
+Lu-176    graphite  6.00e+13     0.3747       2.67
+Lu-176   pneumatic  1.00e+13     0.0623      16.06
+Te-130   flux trap  1.59e+14     1.0000       1.00
+Te-130     in-core  3.14e+13     0.2506       3.99
+Te-130    graphite  6.00e+13     0.3586       2.79
+Te-130   pneumatic  1.00e+13     0.0586      17.07
+Cu-63    flux trap  1.59e+14     1.0000       1.00
+Cu-63      in-core  3.14e+13     0.2273       4.40
+Cu-63     graphite  6.00e+13     0.3670       2.72
+Cu-63    pneumatic  1.00e+13     0.0605      16.53
+Au-197   flux trap  1.59e+14     1.0000       1.00
+Au-197     in-core  3.14e+13     0.4595       2.18
+Au-197    graphite  6.00e+13     0.2831       3.53
+Au-197   pneumatic  1.00e+13     0.0413      24.20
+last column: capsules needed at that position for one trap capsule's rate

@@ -1,0 +1,6 @@
+Reflector modes with transverse leakage D B_z^2 (H_ext = 76 cm)
+material   kappa1   kappa2  1/kappa1 cm  1/kappa2 cm      s_r
+--------  -------  -------  -----------  -----------  -------
+water     0.21675  0.33078         4.61         3.02   5.0068
+graphite  0.05739  0.04393        17.42        22.76  -1.8344
+Be        0.08405  0.05425        11.90        18.43  -3.3349

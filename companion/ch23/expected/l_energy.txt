@@ -1,0 +1,17 @@
+Energy release of one thermal U-235 fission (ENDF/B-VIII.0 MT458)
+carrier                    MeV  share of ER                  where
+--------------------  --------  -----------  ---------------------
+fragments EFR         169.1300       0.8715         fuel meat (um)
+prompt neutrons ENP     4.8277       0.0249         moderator (cm)
+delayed neutrons END    0.0081       0.0000         moderator (cm)
+prompt gammas EGP       7.2812       0.0375  everywhere (10-20 cm)
+delayed gammas EGD      6.3300       0.0326  everywhere (10-20 cm)
+delayed betas EB        6.5000       0.0335         fuel meat (mm)
+neutrinos ENU           8.7500       0.0000                 escape
+ER (total less neutrinos) ........ 194.077 MeV
+sum of the six recoverable parts .. 194.077 MeV
+photons from fission EGP + EGD ... 13.611 MeV
+photon share of ER ............... 0.0701
+prompt share of fission photons .. 0.5349
+local (fragments + betas) share .. 0.9050
+neutron kinetic energy share ..... 0.0249

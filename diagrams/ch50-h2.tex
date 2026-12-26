@@ -1,0 +1,11 @@
+% Chapter 50: from activity to hydrogen
+% Numbers and data: companion/ch50/l_h.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={text width=27mm, minimum width=29mm, minimum height=15mm, font=\footnotesize}}
+  \node[blkA, b] (a) at (12.6,0) {فعالیت بستر:\\$122$ مگابکرل}; \node[blk, b] (c) at (8.4,0) {توان جذب‌شده:\\$3.6$ میکرووات}; \node[blk, b] (d) at (4.2,0) {هیدروژن:\\$5.3\times10^{-6}$ مول در سال}; \node[blkC, b] (e) at (0,0) {حجم گاز:\\$0.13$ میلی‌لیتر در سال};
+  \foreach \u/\v in {a/c,c/d,d/e} \draw[flow] (\u) -- (\v);
+  \node[note, anchor=north] at (10.5,-0.9) {انرژی هر واپاشی}; \node[note, anchor=north] at (6.3,-0.9) {بازده $G$}; 
+\end{tikzpicture}}
+\end{document}

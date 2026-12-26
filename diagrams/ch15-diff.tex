@@ -1,0 +1,17 @@
+% Chapter 15: differential worth of the bank against the depth of the tip.
+% Steps: slopes between the points of TECDOC-643 Table 21; curve: sin^2.
+% Data: diagrams/data/ch15-diff.csv, ch15-diff-anl.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=72mm, xmin=0, xmax=60, ymin=0, ymax=430,
+      xtick={0,15,30,45,60}, ytick={0,100,200,300,400},
+      xlabel={عمق نوک میله در سوخت (سانتی‌متر)}, ylabel={ارزش دیفرانسیلی ($\mathrm{pcm/cm}$)}]
+    \addplot[s1] table[x=za, y=pcm, col sep=comma] {data/ch15-diff.csv};
+    \addplot[color=c2, line width=1.1pt] table[x=za, y=pcm, col sep=comma] {data/ch15-diff-anl.csv};
+    \draw[cInkB, densely dotted, line width=0.7pt] (axis cs:30,0) -- (axis cs:30,400); \node[note, anchor=south] at (axis cs:30,398) {میانه سوخت};
+    \node[anchor=east, text=cInk] at (axis cs:17.6,315) {رابطه مربع سینوس};
+    \node[anchor=west, text=cInk, align=center] at (axis cs:48.6,320) {محک\\ سه‌بعدی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

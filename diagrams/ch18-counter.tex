@@ -1,0 +1,31 @@
+% Right: cross section of the tube with the avalanche ring (not to scale).
+% Left: field against distance, avalanche part coloured.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{loglogaxis}[bookplot, width=82mm, height=66mm, xmin=0.002, xmax=1.6, ymin=80, ymax=2e5,
+      xlabel={فاصله از محور $r$ ($\mathrm{cm}$)}, ylabel={میدان $E$ ($\mathrm{V/cm}$)}]
+    \addplot[sInk] table[x=r, y=E, col sep=comma] {data/ch18-counter.csv};
+    \addplot[c2, line width=2.6pt] table[x=r, y=E, col sep=comma] {data/ch18-counter-av.csv};
+    \draw[sLimit] (axis cs:0.0193,80) -- (axis cs:0.0193,9980);
+    \node[note, anchor=west, align=right] at (axis cs:0.010,50000) {ناحیه بهمن};
+    \node[note, anchor=south west] at (axis cs:0.021,100) {$r_\mathrm{c}=0.019$};
+    \node[note, anchor=north east] at (axis cs:1.2,160) {دیواره};
+  \end{loglogaxis}
+  \begin{scope}[shift={(11.2,2.6)}]
+    \draw[fill=cFill, draw=cInk, line width=1.4pt] (0,0) circle (2.3);
+    \fill[c2!35] (0,0) circle (0.42);
+    \fill[cInk] (0,0) circle (0.09);
+    \draw[c1, line width=0.9pt] (1.75,1.0) -- (1.15,0.66);
+    \draw[flow, draw=c1] (1.12,0.64) -- (0.45,0.26);
+    \node[note, anchor=west, text=cInk] at (1.0,1.25) {$e^-$};
+    \foreach \a in {150,185,220,255} {\draw[flow, draw=c5] (\a:0.5) -- (\a:1.45);}
+    \node[note, text=cInk] at (205:1.85) {$+$};
+    \draw[cInkB, line width=0.4pt] (0.06,0.08) -- (1.0,2.75);
+    \node[note, anchor=south] at (1.0,2.72) {سیم، ولتاژ مثبت};
+    \draw[cInkB, line width=0.4pt] (-0.3,0.25) -- (-1.5,2.6);
+    \node[note, anchor=south] at (-1.5,2.6) {حلقه بهمن};
+    \node[note, anchor=north] at (0,-2.45) {الکترون‌ها به سوی سیم، یون‌ها به سوی دیواره};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

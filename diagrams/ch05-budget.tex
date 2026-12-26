@@ -1,0 +1,31 @@
+% Chapter 5: the F-18 time budget for four overfill caps. Full bar =
+% T1/2 log2(F); fixed work (90 min) and waiting (30 min) eat from the right,
+% what is left is the road at 60 km/h. Numbers: companion/ch05/expected/lessons.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=0.0455cm, y=1cm]
+  % time runs right to left: x = 256 - t
+  \foreach \t in {0,60,120,180,240} {
+    \draw[cGridline, line width=0.4pt] ({256-\t},0.55) -- ({256-\t},-3.75);
+    \node[text=cMuted] at ({256-\t},0.8) {$\t$};}
+  \node[text=cInkB] at (286,0.8) {دقیقه};
+  \foreach \f/\b/\y/\km in {2/109.8/0/{۰}, 3/174.0/-1/{۵۴}, 4/219.5/-2/{۱۰۰}, 5/254.9/-3/{۱۳۵}} {
+    \pgfmathsetmacro{\p}{min(90,\b)}
+    \pgfmathsetmacro{\w}{min(120,\b)}
+    \fill[c2!35] (256,\y+0.28) rectangle ({256-\p},\y-0.28);
+    \fill[cRule!75] ({256-\p},\y+0.28) rectangle ({256-\w},\y-0.28);
+    \ifdim\b pt>120pt \fill[c3!45] (136,\y+0.28) rectangle ({256-\b},\y-0.28); \fi
+    \draw[cInkB, line width=0.6pt] (256,\y+0.28) rectangle ({256-\b},\y-0.28);
+    \node[text=cInk, font=\small\bfseries] at (286,\y) {$F=\f$};
+  }
+  \node[text=cInk] at (211,0) {آزمایشگاه};
+  \node[text=cInk] at (211,-1) {آزمایشگاه};
+  \node[text=cInk] at (211,-2) {آزمایشگاه};
+  \node[text=cInk] at (211,-3) {آزمایشگاه};
+  \foreach \y in {-1,-2,-3} \node[text=cInk] at (151,\y) {انتظار};
+  \node[text=c5, anchor=east] at (140,0) {زمانی برای جاده نمی‌ماند: ۱۰ دقیقه کم است};
+  \node[text=cInk, font=\bfseries] at (109,-1) {۵۴ کیلومتر};
+  \node[text=cInk, font=\bfseries] at (86,-2) {۱۰۰ کیلومتر};
+  \node[text=cInk, font=\bfseries] at (68,-3) {جاده: ۱۳۵ کیلومتر};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+Second-elution yield, % of the first elution
+
+t h  label  model (a)  model (b)  (b), eta 0.85
+---  -----  ---------  ---------  -------------
+1       10       10.0        9.9           23.2
+2       19       18.9       18.5           30.4
+3       27       27.0       26.2           36.8
+4       35       34.3       32.9           42.3
+5       41       40.8       38.7           47.1
+6       47       46.7       43.8           51.4
+
+rms difference, model (a) - label .. 0.34 points
+rms difference, model (b) - label .. 1.86 points
+(a) relative to the equilibrium amount at time t; (b) relative to
+the first elution, complete; last column: the first elution left
+a residual of (1 - eta) on the column.
+
+First elution 20 GBq; second elution 6 h later, GBq
+label figure read as % of the first .. 9.4
+model, first elution complete .... 8.8
+model, every elution takes 85 % .. 10.3

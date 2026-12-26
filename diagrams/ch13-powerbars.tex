@@ -1,0 +1,15 @@
+% Chapter 13: the power coefficient as two products: K per MW times pcm per K.
+% Widths: temperature rise per MW; heights: coefficient; areas: pcm per MW.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=2.5, ymin=0, ymax=24,
+      xlabel={گرم شدن به ازای هر مگاوات ($\mathrm{K/MW}$)}, ylabel={قدر مطلق ضریب دما ($\mathrm{pcm/K}$)},
+      xtick={0,0.5,1,1.5,2,2.5}, ytick={0,5,10,15,20}]
+    \path[fill=c1!18, draw=c1, line width=0.9pt] (axis cs:0,0) rectangle (axis cs:0.4338,20.36);
+    \path[fill=c2!18, draw=c2, line width=0.9pt] (axis cs:0.55,0) rectangle (axis cs:2.311,2.58);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.47,17) {آب: $0.434\times20.36=8.83\ \mathrm{pcm/MW}$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.62,3.0) {سوخت: $1.761\times2.58=4.54\ \mathrm{pcm/MW}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

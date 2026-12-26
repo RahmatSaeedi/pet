@@ -1,0 +1,60 @@
+# Chapter 73 overlay of the Homayoun register (adds keys only). Group acc73.
+# TEACHING values of Chapter 73 (evidence that access improved). Ledger ids A-1440 and A-1442 ... A-1449;
+# A-1441 was reserved and never written. Open items U-720 ... U-729.
+#
+# NOTHING here is a patient, a population, a register, a waiting list or a standard. Every number is invented (tag c).
+# "within two weeks" is an invented measure. Values of other chapters are read by name in companion/ch73/common.py and
+# not repeated here: Chapter 1 (pet.*, need by indication, growth of demand), Chapter 5 (route.*, hospitals.*, reliability.*),
+# Chapter 60 (slots lost to scanner downtime).
+#
+#   U-720  no document on access, referral or waiting-list measurement was opened; the definitions are this chapter's
+#   U-721  no published access study was read
+#   U-722  districts and regions are invented and describe no real place
+#   U-723  open: where every referral of the region was scanned, in the year before and the year after
+#   U-724  which difference between districts is unjust is not a calculation; the chapter decides nothing
+#   U-725  the small-cell threshold is invented; no privacy rule was opened
+#   U-726  the referral counts are invented
+#   U-727  the monthly series is generated from a known truth
+#   U-728  numbers of days without product rest on Chapter 5's teaching values
+#   U-729  no patient outcome is held, modelled or implied
+
+acc73:
+  title_fa:
+    "مقدارهای آموزشی فصل ۷۳ (مهندسی شواهد بهبود دسترسی بیماران)"
+  puzzle:
+    {value: {n_before: [900, 100], n_after: [900, 600], on_time_before: [720, 40], on_time_after: [765, 300]},
+     unit: "patients", tag: c, name_fa: "معمای فصل: بیماران اسکن‌شده شهر و روستا در سال پیش از گشایش و سال پس از آن، و تعداد کسانی که ظرف دو هفته اسکن شده‌اند", ledger: A-1440,
+     note: "invented; two weeks is an invented measure"}
+  districts:
+    {value: {share: [0.45, 0.25, 0.18, 0.12], before: [0.90, 0.84, 0.74, 0.62], after: [0.96, 0.90, 0.72, 0.56]},
+     unit: "-", tag: c, name_fa: "چهار ناحیه: سهم از ارجاع‌ها و سهم ارجاع‌های به‌نتیجه‌رسیده، پیش از تغییر و پس از آن", ledger: A-1442,
+     note: "invented"}
+  roads:
+    {value: {before: [0.95, 0.70], after: [0.97, 0.76], far_before: 0.20, far_after: 0.60},
+     unit: "-", tag: c, name_fa: "محموله‌های به‌موقع در راه نزدیک و راه دور، و سهم راه دور", ledger: A-1443,
+     note: "invented; the mix example of the lesson"}
+  causes:
+    {value: {slots: 4500, year_1: {product: 120, scanner: 50, both: 30}, year_2: {product: 50, scanner: 120, both: 30}},
+     unit: "slots per year", tag: c, name_fa: "نوبت‌های ازدست‌رفته در دو سال ساختگی بر حسب علت", ledger: A-1444,
+     note: "invented; both years add to 200 on purpose"}
+  chain:
+    {value: {referred: 1000, linked: [880, 950], reported: [762, 790], stages: [0.93, 0.96, 0.99, 0.98],
+             month: {referred: 400, booked: 360, came: 344, examined: 335}},
+     unit: "referrals", tag: c, name_fa: "زنجیره ارجاع: ارجاع‌ها، پرونده‌های وصل‌شده و گزارش‌های رسیده در دو سال، نرخ چهار مرحله، و شمار یک ماه", ledger: A-1445,
+     note: "invented; 762 = 0.866 of 880"}
+  privacy:
+    {value: {small_cell_k: 5, monthly_mean: 3.0, villages: {A: 41, B: 27, C: 19, D: 3}},
+     unit: "count", tag: c, name_fa: "آستانه خانه کم‌شمار، میانگین ماهانه یک روستا و جدول سالانه چهار روستا", ledger: A-1446,
+     note: "invented; no rule was opened"}
+  its:
+    {value: {n_months: 48, t0: 24, level: 14.0, pre_slope: 0.04, level_change: -3.0, slope_change: 0.0, noise_sd: 1.1, rho: 0.45, seed: 7301, mc_runs: 4000},
+     unit: "months; month; d; d per month; d; d per month; d; -; -; runs", tag: c, name_fa: "سری ماهانه ساختگی انتظار با پله معلوم", ledger: A-1447,
+     note: "generated from a known truth"}
+  did:
+    {value: {campus: [16.0, 14.0, 11.5], other: [16.0, 15.0, 14.0]},
+     unit: "d", tag: c, name_fa: "میانگین انتظار در منطقه پردیس و منطقه مقایسه: دو سال پیش از گشایش، سال پیش از گشایش، سال پس از آن", ledger: A-1448,
+     note: "invented; no real region is compared"}
+  records:
+    {value: {p_before: 0.08, p_after: 0.06, n_small: 100, power: 0.80, slots_per_day: 18, waits_before: [6, 7, 8, 9, 10, 10, 11, 12, 13, 54], waits_after: [9, 10, 10, 11, 11, 11, 11, 12, 12, 13], still_waiting: 3, still_min: 40, indicators: 20},
+     unit: "-; -; slots; -; slots; d; d; persons; d; count", tag: c, name_fa: "ورودی‌های درس تعداد رکورد، ده انتظار پیش از تغییر و ده انتظار پس از آن، منتظران، و تعداد شاخص‌ها", ledger: A-1449,
+     note: "invented"}

@@ -1,0 +1,14 @@
+% Chapter 53: random errors combine like the sides of a right triangle; errors of one sign lie end to end.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \fill[c1!10] (0,0) -- (4,0) -- (4,3) -- cycle; \draw[s1] (0,0) -- (4,0) -- (4,3); \draw[c5, line width=1.4pt] (0,0) -- (4,3);
+  \draw[cInkB] (3.7,0) -- (3.7,0.3) -- (4,0.3);
+  \node[note, text=cInk] at (2,-0.35) {$4$}; \node[note, text=cInk] at (4.35,1.5) {$3$}; \node[note, text=cInk] at (1.6,1.75) {$5$};
+  \node[note] at (2,-1.1) {تصادفی و مستقل: $\sqrt{4^2+3^2}=5$};
+  \draw[{|-|}, c1, line width=1.2pt] (6.5,1.6) -- (10.5,1.6); \draw[{|-|}, c2, line width=1.2pt] (10.5,1.6) -- (13.5,1.6); \draw[{|-|}, c5, line width=1.4pt] (6.5,0.8) -- (13.5,0.8);
+  \node[note, text=cInk] at (8.5,1.95) {$4$}; \node[note, text=cInk] at (12,1.95) {$3$}; \node[note, text=cInk] at (10,0.45) {$7$};
+  \node[note] at (10,-1.1) {هم‌علامت: $4+3=7$};
+\end{tikzpicture}}
+\end{document}

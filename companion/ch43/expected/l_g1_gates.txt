@@ -1,0 +1,19 @@
+persons entering per day (flow table) .. 158
+cars per day ..................... 85.1
+industrial arrivals per day ...... 19 (12 truck + 3 maint + 3 van + 1 pickup)
+clinical arrivals per peak hour .. 17.02
+industrial arrivals per window hour .. 6.33
+gate time clinical / industrial .. 40 / 120 s
+overlaps per peak hour (formula) .. 4.7895
+overlaps per day (3 peak hours) .. 14.369
+overlaps per year ................ 3592.1
+gate utilisation clinical ........ 0.1891
+gate utilisation industrial ...... 0.2111
+sum of utilisations .............. 0.4002
+simulation, 5 runs of 2000 h: mean .. 4.7557
+simulation standard error ........ 0.0407
+
+gate occupied if vehicles may stand together .. 0.330
+one lane, entry only: occupied / mean wait .. 0.400 / 27.4 s
+one lane, both streams doubled: occupied / mean wait .. 0.800 / 164.8 s
+separate gates: overlaps per hour .. 0.0

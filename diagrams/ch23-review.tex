@@ -1,0 +1,18 @@
+% Chapter 23: what the thermal analysis hands over and where the decision is
+% made. Right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{it/.style={blkA, minimum width=40mm, text width=38mm, minimum height=8mm, align=center}}
+  \node[font=\small\bfseries, text=cInk] at (8,2.4) {تحلیل گرمایی};
+  \node[it] (a) at (8,1.4) {چشمه گرما و عدم قطعیت آن};
+  \node[it] (b) at (8,0.4) {دماها با $u_T$};
+  \node[it] (c) at (8,-0.6) {رفتار در زمان};
+  \node[it] (d) at (8,-1.6) {مجهول‌ها};
+  \node[blkD, minimum width=46mm, text width=44mm, minimum height=34mm, align=center] (r) at (0,-0.1)
+    {\textbf{بازنگری ایمنی آزمایش}\\[2mm] دمای مجاز هر ماده\\ کافی بودن فاصله‌ها\\ دسته‌بندی آزمایش\\ تصمیم};
+  \draw[boundary] (5.5,2.0) rectangle (10.5,-2.2);
+  \draw[flow] (5.5,-0.1) -- (r.east);
+  \node[note, anchor=south] at (4.0,0.0) {سند تحویل گرمایی};
+\end{tikzpicture}}
+\end{document}

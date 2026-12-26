@@ -1,0 +1,33 @@
+ring diameter D .................. 886 mm
+crystal width d (base / coarse) .. 3.2 / 4.0 mm
+
+nuclide   d/2  range  acol  quad  Gamma
+-------  ----  -----  ----  ----  -----
+F-18     1.60   0.54  1.95  2.58   3.22
+Ga-68    1.60   2.83  1.95  3.79   4.74
+Rb-82    1.60   6.14  1.95  6.64   8.30
+all in mm FWHM; Gamma = 1.25 x quadrature sum (centre of FOV)
+
+nuclide  Gamma d=4.0  Gamma Shibuya  range share %
+-------  -----------  -------------  -------------
+F-18            3.56           3.42            4.4
+Ga-68           4.97           4.87           55.7
+Rb-82           8.43           8.38           85.6
+
+Gamma(Ga-68) / Gamma(F-18) ....... 1.47
+Gamma(Rb-82) / Gamma(F-18) ....... 2.57
+check: F-18 range + acol, D = 800 mm .. 1.84 mm
+
+Brain centre (WE 2-1): d 3.2 or 2.0 mm, D 886 or 500 mm; Gamma in mm
+option         F-18  Ga-68  Rb-82
+-------------  ----  -----  -----
+as it is       3.22   4.74   8.30
+finer crystal  2.82   4.47   8.15
+narrow ring    2.52   4.29   8.05
+both           1.98   4.00   7.90
+shares of the squared sum for the narrow ring, %:
+nuclide  crystal  range  acol
+-------  -------  -----  ----
+F-18          63      7    30
+Ga-68         22     68    10
+Rb-82          6     91     3

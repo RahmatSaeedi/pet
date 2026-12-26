@@ -1,0 +1,13 @@
+% Chapter 52: The same loads and the same diesel in two orders.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=40, ymin=22, ymax=53, xlabel={زمان پس از آماده شدن دیزل (ثانیه)}, ylabel={بسامد (هرتز)}, legend cell align=right]
+    \addplot[s5] table[x=t, y=f, col sep=comma] {data/ch52-stall.csv};
+    \addplot[s1] table[x expr=\thisrow{t}-10, y=f, col sep=comma, restrict expr to domain={\thisrow{t}}{10:50}] {data/ch52-seq.csv};
+    \legend{همه بارها با هم, بارها به نوبت}
+    \node[note, anchor=west] at (axis cs:2,26) {پس از $1.2$ ثانیه: زیر $25$ هرتز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

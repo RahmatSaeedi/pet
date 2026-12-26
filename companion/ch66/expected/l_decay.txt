@@ -1,0 +1,42 @@
+Skill decay with no practice (A-1312, teaching values)
+proficiency just after a drill  P0 .. 0.95
+lowest acceptable proficiency .... 0.70
+recovery fraction of a drill ..... 0.99
+
+task type  tau d  P at 90 d  P at 365 d  refresh d  drills/a  mean P
+---------  -----  ---------  ----------  ---------  --------  ------
+routine     1500     0.8947      0.7448      458.1      0.80  0.8186
+rare         400     0.7586      0.3814      122.2      2.99  0.8186
+emergency    250     0.6628      0.2206       76.3      4.78  0.8186
+
+Annual drilling effort for one crew of 3, one drill takes 0.5 day
+routine .......................... 1.20 person-days per year
+rare ............................. 4.49 person-days per year
+emergency ........................ 7.18 person-days per year
+
+Interval when the floor rises or the time constant is mis-estimated
+floor  routine   rare  emergency
+-----  -------  -----  ---------
+0.60     689.3  183.8      114.9
+0.70     458.1  122.2       76.3
+0.80     257.8   68.7       43.0
+0.85     166.8   44.5       27.8
+0.90      81.1   21.6       13.5
+Rare-task interval planned with tau = 400 d, true tau scaled:
+scale  true tau d  planned T d  P at T  above floor
+-----  ----------  -----------  ------  -----------
+0.50          200        122.2  0.5158        False
+0.75          300        122.2  0.6323        False
+1.00          400        122.2  0.7000         True
+1.50          600        122.2  0.7750         True
+2.00          800        122.2  0.8155         True
+
+A partial recovery: each drill restores a fraction 0.99 of the loss
+drill  P before it
+-----  -----------
+1          0.70000
+2          0.69816
+3          0.69814
+4          0.69814
+5          0.69814
+fixed point of P before the drill .. 0.69814

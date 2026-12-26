@@ -1,0 +1,13 @@
+% Chapter 13: peak power of the 1.50 $ transient in five models (l_nf_limits).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, bar width=5mm, width=108mm, height=66mm, xmin=0, xmax=430, ymin=0.4, ymax=5.6,
+      xlabel={توان بیشینه ($\mathrm{MW}$)}, xmajorgrids=true, ymajorgrids=false,
+      ytick={1,2,3,4,5}, yticklabel style={align=right, text=cInk},
+      yticklabels={{\textsf{ANL}}, {مدل دوگره کامل}, {فقط سوخت، با نوترون‌های تأخیری}, {نوردهایم–فوکس، فقط سوخت}, {نوردهایم–فوکس، سوخت و آب}},
+      nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, anchor=west}]
+    \addplot[fill=c1!25, draw=c1] coordinates {(283,1) (306,2) (362.9,3) (352.8,4) (173.6,5)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

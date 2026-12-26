@@ -1,0 +1,7 @@
+bin=run geo=rod threads=8 n=200000 skip=20 act=100 trap=w rods= xe=1.884e-8 seed=5 mesh=out/m_w_.txt -> k = 1.05293 +- 0.00035  [443s]  leak/source fast 0.0026 epi 0.0005 th 0.0016 n2n 0.00015
+bin=run geo=rod threads=8 n=200000 skip=20 act=100 trap=al rods= xe=1.884e-8 seed=5 mesh=out/m_al_.txt -> k = 1.05879 +- 0.00035  [418s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=run geo=rod threads=8 n=200000 skip=20 act=100 trap=w rods=0123 xe=1.884e-8 seed=5 mesh=out/m_w_0123.txt -> k = 0.92980 +- 0.00033  [406s]  leak/source fast 0.0027 epi 0.0005 th 0.0017 n2n 0.00015
+bin=run geo=rod threads=8 n=200000 skip=20 act=100 trap=w rods=0 xe=1.884e-8 seed=5 mesh=out/m_w_0.txt -> k = 1.02739 +- 0.00032  [406s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=run geo=rod threads=8 n=200000 skip=20 act=100 trap=w rods=123 xe=1.884e-8 seed=5 mesh=out/m_w_123.txt -> k = 0.96841 +- 0.00033  [409s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=run geo=rod threads=8 n=200000 skip=20 act=100 trap=w rods=01 xe=1.884e-8 seed=5 mesh=out/m_w_01.txt -> k = 0.99933 +- 0.00033  [422s]  leak/source fast 0.0026 epi 0.0005 th 0.0017 n2n 0.00015
+bin=run geo=rod threads=8 n=200000 skip=20 act=100 trap=al rods=0123 xe=1.884e-8 seed=5 mesh=out/m_al_0123.txt -> k = 0.93176 +- 0.00028  [401s]  leak/source fast 0.0027 epi 0.0005 th 0.0017 n2n 0.00015

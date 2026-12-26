@@ -1,0 +1,22 @@
+% Chapter 3: a proton wave (E = 3 MeV) meets a rectangular barrier
+% (V0 = 6 MeV, width 3 fm). Real part of psi and |psi|^2, scaled to a unit
+% incident wave. Data: diagrams/data/ch03-tunnel.csv (companion/ch03/tunnel.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-9, xmax=6, ymin=-2.4, ymax=4.6,
+      xlabel={مکان $x$ (fm)}, ylabel={$\psi$ و $|\psi|^2$ (بی‌بعد)},
+      xtick={-9,-6,-3,0,3,6}, ytick={-2,-1,0,1,2,3,4}]
+    \addplot[s1] table[x=x, y=re, col sep=comma] {data/ch03-tunnel.csv};
+    \addplot[s2] table[x=x, y=abs2, col sep=comma] {data/ch03-tunnel.csv};
+    \legend{{بخش حقیقی $\psi$}, {$|\psi|^2$}}
+    \draw[sLimit] (axis cs:0,-2.4) -- (axis cs:0,4.6);
+    \draw[sLimit] (axis cs:3,-2.4) -- (axis cs:3,4.6);
+    \node[note, anchor=south] at (axis cs:1.5,3.7) {سد};
+    \node[note, anchor=south] at (axis cs:1.5,3.1) {$V_0=6\ \mathrm{MeV}$};
+    \node[note, anchor=south] at (axis cs:-4.5,3.7) {موج تابیده و بازتابیده};
+    \node[note, anchor=south] at (axis cs:4.6,3.7) {موج عبوری};
+    \node[note, anchor=west] at (axis cs:-8.8,-2.05) {$E=3\ \mathrm{MeV}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

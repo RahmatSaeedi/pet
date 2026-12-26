@@ -1,0 +1,26 @@
+% Chapter 19, opening puzzle: half of a fuel plate, thicknesses to scale
+% (0.255 mm of meat, 0.38 mm of clad, 0.02 mm of oxide), then water.
+% Scale 1 mm = 11 cm. Question marks: the four temperature drops.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=11cm, y=1cm]
+  \fill[c2!28] (0,0) rectangle (0.255,3.2);
+  \fill[cInkB!16] (0.255,0) rectangle (0.635,3.2);
+  \fill[c4!75] (0.635,0) rectangle (0.655,3.2);
+  \fill[c1!12] (0.655,0) rectangle (1.0,3.2);
+  \draw[cInkB] (0,0) -- (1.0,0) (0,3.2) -- (1.0,3.2);
+  \draw[cInkB, dash pattern=on 5pt off 2pt on 1pt off 2pt] (0,-0.35) -- (0,3.55);
+  \node[note, anchor=south] at (0,3.6) {صفحه میانی مغز};
+  \node[text=cInk] at (0.1275,2.75) {مغز سوخت};
+  \node[text=cInk] at (0.445,2.75) {غلاف آلومینیمی};
+  \node[text=cInk] at (0.83,2.75) {آب جاری};
+  \node[note, anchor=south] (ox) at (0.645,3.6) {لایه اکسید \textcolor{c5}{\LARGE\bfseries ؟}};
+  \draw[cInkB, line width=0.4pt] (ox.south) -- (0.645,3.1);
+  \foreach \x in {0.1275,0.445,0.83} \node[text=c5, font=\LARGE\bfseries] at (\x,1.55) {؟};
+  \draw[dimline] (0,-0.25) -- node[below, note] {$0.255\,\mathrm{mm}$} (0.255,-0.25);
+  \draw[dimline] (0.255,-0.25) -- node[below, note] {$0.38\,\mathrm{mm}$} (0.635,-0.25);
+  \node[note, anchor=north] at (0.70,-0.3) {$0.02\,\mathrm{mm}$};
+  \draw[flow, draw=c5] (0.06,0.55) -- (0.93,0.55);
+  \node[note, fill=white, inner sep=1.5pt, rounded corners=1pt] at (0.445,0.55) {گرما};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,31 @@
+% Chapter 28: three proton orbits in a uniform 1.2 T field, 1, 5 and 18 MeV,
+% drawn to scale (1 m = 7 cm). Radii and revolution times: tbl-ch28-circles
+% (companion/ch28/p_orbit.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \def\s{7}
+  \fill[cFill] (0,0) circle (0.513*\s);
+  \draw[c1, line width=1.1pt] (0,0) circle (0.120*\s);
+  \draw[c3, line width=1.1pt] (0,0) circle (0.270*\s);
+  \draw[c2, line width=1.1pt] (0,0) circle (0.513*\s);
+  \fill[cInk] (0,0) circle (0.6pt);
+  \foreach \r/\c in {0.120/c1, 0.270/c3, 0.513/c2}
+    \draw[dimline, draw=\c] (0,0) -- (-90+30:\r*\s);
+  \node[note, text=c1, anchor=west] at (0.120*\s+0.05,0.15) {$1\ \mathrm{MeV}$};
+  \node[note, text=c3, anchor=west] at (0.270*\s+0.05,0.15) {$5\ \mathrm{MeV}$};
+  \node[note, text=c2, anchor=west] at (0.513*\s+0.05,0.15) {$18\ \mathrm{MeV}$};
+  \node[note, text=c1] at (0,-0.120*\s-0.35) {$r=0.120\ \mathrm{m}$};
+  \node[note, text=c3] at (0,-0.270*\s-0.35) {$r=0.270\ \mathrm{m}$};
+  \node[note, text=c2] at (0,-0.513*\s-0.35) {$r=0.513\ \mathrm{m}$};
+  \node[note, anchor=north west, align=left] at (0.513*\s+0.6,2.2) {%
+    زمان یک دور ($\mathrm{ns}$)\\[2pt]
+    \begin{tabular}{rcc}
+      & غیرنسبیتی & نسبیتی\\
+      $1\ \mathrm{MeV}$ & $54.66$ & $54.72$\\
+      $5\ \mathrm{MeV}$ & $54.66$ & $54.95$\\
+      $18\ \mathrm{MeV}$ & $54.66$ & $55.71$
+    \end{tabular}};
+  \node[note] at (0,0.513*\s+0.35) {$B=1.2\ \mathrm{T}$، عمود بر صفحه};
+\end{tikzpicture}}
+\end{document}

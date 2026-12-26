@@ -1,0 +1,194 @@
+{
+ "atten.mu_Pb_511keV_total": {
+  "value": 1.776513246477314,
+  "unit": "1/cm",
+  "note": "TOTAL linear attenuation coefficient of lead at 511 keV, coherent (Rayleigh) scattering INCLUDED (Ch 33 attenuation.*.mu_per_cm_no_coherent excludes it and is 7.8 % lower for lead; both are correct, do not align them): NIST mu/rho (a) log-log interpolated between 0.5 and 0.6 MeV times NIST density 11.35 g/cm3 (a)",
+  "tag": "m",
+  "source": "NIST XrayMassCoef (Hubbell and Seltzer), read 2026-12-03; Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "atten.mu_concrete_511keV_total": {
+  "value": 0.203115318808896,
+  "unit": "1/cm",
+  "note": "TOTAL linear attenuation coefficient of ordinary concrete at 511 keV, coherent (Rayleigh) scattering INCLUDED (Ch 33 attenuation.*.mu_per_cm_no_coherent excludes it and is 7.8 % lower for lead; both are correct, do not align them): NIST mu/rho (a) log-log interpolated between 0.5 and 0.6 MeV times NIST density 2.3 g/cm3 (a)",
+  "tag": "m",
+  "source": "NIST XrayMassCoef (Hubbell and Seltzer), read 2026-12-03; Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "atten.mu_W_511keV_total": {
+  "value": 2.586995470789842,
+  "unit": "1/cm",
+  "note": "TOTAL linear attenuation coefficient of tungsten at 511 keV, coherent (Rayleigh) scattering INCLUDED (Ch 33 attenuation.*.mu_per_cm_no_coherent excludes it and is 7.8 % lower for lead; both are correct, do not align them): NIST mu/rho (a) log-log interpolated between 0.5 and 0.6 MeV times NIST density 19.3 g/cm3 (a)",
+  "tag": "m",
+  "source": "NIST XrayMassCoef (Hubbell and Seltzer), read 2026-12-03; Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "decay.Rt_uptake": {
+  "value": 0.8323832078158826,
+  "unit": "-",
+  "note": "time-averaged decay factor (1-exp(-lam t))/(lam t) of F-18 for an uptake of 60 min; half-life 109.77 min (a, ENSDF)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "decay.tau_F18": {
+  "value": 2.6394105773063585,
+  "unit": "h",
+  "note": "mean life of F-18 from half-life 109.77 min (a, ENSDF)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "uptake_room.dose_per_visit_at_1m": {
+  "value": 17.914345366470023,
+  "unit": "uSv",
+  "note": "dose per patient visit at 1 m: Gamma (m) x f_b 0.64 (b, TG-108 as quoted in Alfuraih 2021) x A0 250 MBq (c, A-008) x R_t x 60 min",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "uptake_room.D1_annual_at_1m": {
+  "value": 13.435759024852517,
+  "unit": "mSv/a",
+  "note": "unshielded dose a year at 1 m from one uptake room: 750 visits per room per year (2 scanners x 9 patients/day over 6 rooms x 250 d; c, A-002, A-005, A-007, A-662) x dose per visit",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "scan_room.D1_annual_at_1m": {
+  "value": 9.746256595538936,
+  "unit": "mSv/a",
+  "note": "unshielded dose a year at 1 m from one scan room: 9 patients/day x 250 d, window 70-90 min after injection (c)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "barrier.uptake_room.B_required": {
+  "value": 0.04651765477811259,
+  "unit": "-",
+  "note": "transmission required by Eq. chain: goal P 0.1 mSv/a (c, fictional register J-0, A-660), d 2.5 m, T 1, U 1, D1 13.436 mSv/a (m)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "barrier.uptake_room.Pb_narrow_mm": {
+  "value": 17.26935260337696,
+  "unit": "mm",
+  "note": "narrow-beam lead thickness (lower bound): goal P 0.1 mSv/a (c, fictional register J-0, A-660), d 2.5 m, T 1, U 1, D1 13.436 mSv/a (m)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "barrier.uptake_room.Pb_slabMC_mm": {
+  "value": 21.063222195414085,
+  "unit": "mm",
+  "note": "lead thickness from this chapter's transmission curve (Chapter 33 wall program, coherent scattering left out, 200000 histories per thickness): goal P 0.1 mSv/a (c, fictional register J-0, A-660), d 2.5 m, T 1, U 1, D1 13.436 mSv/a (m). Until 2026-12-24 the program counted coherent scattering as absorption",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "barrier.uptake_room.Pb_Archer_mm": {
+  "value": 20.903223195273668,
+  "unit": "mm",
+  "note": "lead thickness from the Archer form with the AAPM TG-108 parameters as printed by Oumano et al. 2025 (b, secondary source): goal P 0.1 mSv/a (c, fictional register J-0, A-660), d 2.5 m, T 1, U 1, D1 13.436 mSv/a (m)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "barrier.curve.concrete_TVL_narrow": {
+  "value": 11.336343839040849,
+  "unit": "cm",
+  "note": "narrow-beam tenth-value layer of ordinary concrete at 511 keV, ln10/mu",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "vault.neutron_rate_no_wall": {
+  "value": 6953.47645508485,
+  "unit": "mSv/h",
+  "note": "neutron ambient dose-equivalent rate at 2.3 m with no wall: Q 3.21e+12 n/s = Chapter 32 cyclotron.neutron_yield.whole_water_target.simulated_high (b; water alone, no foil, body or collimator) x 100 uA (c), h* 400 pSv cm2 (ICRP 74 table folded with the published spectrum, rounded)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "vault.wall_concrete.zone_a": {
+  "value": 202.86108113873087,
+  "unit": "cm",
+  "note": "concrete for annual dose = goal 1.0 mSv/a (c, J-0), T 1, 1000 h/a, lambda 14.0 cm (c, declared teaching value for neutrons and capture gammas together; the measured length scaled to our density is 14.7 to 15.2 cm, for which the dose behind this wall is 2.1 to 3.2 times the goal)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "vault.wall_concrete.zone_b": {
+  "value": 233.2004660689093,
+  "unit": "cm",
+  "note": "same, goal 0.1 mSv/a (c, J-0)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "vault.dose_factor_lambda_plus20pct": {
+  "value": 11.18991437864767,
+  "unit": "-",
+  "note": "dose rate outside the zone-a wall built for the nominal lambda, if the true lambda is 20 % larger than 14.0 cm: ratio to the nominal rate",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "self_shielded.annual_at_point": {
+  "value": 1.25,
+  "unit": "mSv/a",
+  "note": "annual dose from a vendor leakage figure 5.0 uSv/h at 1 m (c, A-667, U-334) at 2.0 m, 1000 h/a, T 1",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "dispensing.finger_dose_per_syringe_unshielded": {
+  "value": 700.5778801828432,
+  "unit": "uGy",
+  "note": "photon air kerma to a finger from a point source 250 MBq at 2.0 cm for 30 s (c, A-668); photons only, no beta",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "dispensing.tungsten_half_value_mm": {
+  "value": 2.6793521225157724,
+  "unit": "mm",
+  "note": "ln2/mu of tungsten at 511 keV, narrow beam, no buildup",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "transport.corridor_pass_dose": {
+  "value": 0.016072846420114535,
+  "unit": "uSv",
+  "note": "one pass of a patient with 171.2 MBq at 0.8 m/s past a person at 1.0 m, infinite straight line, Gamma pi f_b A/(v d)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "transport.lift_ride_dose": {
+  "value": 0.19185547179885767,
+  "unit": "uSv",
+  "note": "one lift ride of 30 s at 0.8 m with 171.2 MBq (f_b included)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "waste_store.annual_no_wall": {
+  "value": 84.03458898614777,
+  "unit": "mSv/a",
+  "note": "F-18 2.0 GBq/d plus Cu-64 0.5 GBq/week (c, A-670) at 1.5 m, integral A0 tau; Chapter 32 constants, Cu-64 with all lines above 30 keV",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ },
+ "stack.assumption_factor_uptake_room": {
+  "value": 0.246429443359375,
+  "unit": "-",
+  "note": "product of the share of planned patients that come, occupancy and average-distance factors (realistic/design), all (c, A-671)",
+  "tag": "m",
+  "source": "Chapter 34 model (companion/ch34)",
+  "retrieved": "2026-12-24"
+ }
+}

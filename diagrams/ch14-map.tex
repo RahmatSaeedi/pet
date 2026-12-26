@@ -1,0 +1,33 @@
+% Chapter 14, v5 map: the times of the chapter on one logarithmic axis.
+% x = 31 mm per decade of hours, 1 h at 0. Upper row: products that absorb
+% neutrons; lower row: the fuel. Numbers in the circles are the lesson groups.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=31mm, y=1mm, font=\small,
+    num/.style={circle, draw=cInk, fill=white, inner sep=1.2pt, font=\footnotesize\bfseries, text=cInk},
+    ev/.style={font=\footnotesize, text=cInkB, align=center},
+    ttl/.style={font=\small\bfseries, text=cInk}]
+  % axis
+  \draw[cInkB, line width=0.8pt, -{Stealth[length=2.2mm]}] (-0.12,0) -- (4.32,0);
+  \foreach \x/\t in {0/{۱ ساعت}, 1.0/{۱۰ ساعت}, 1.38/{۱ روز}, 2.225/{۱ هفته}, 2.857/{۱ ماه}, 3.943/{۱ سال}}
+    {\draw[cInkB] (\x,-1.4) -- (\x,1.4); \node[ev, anchor=north] at (\x,-1.8) {\t};}
+  % upper bands
+  \filldraw[fill=c2!22, draw=c2] (0.1,13) rectangle (1.68,21);
+  \node[ttl] at (0.5,17) {زنون ۱۳۵};
+  \filldraw[fill=c2!10, draw=c2] (1.82,13) rectangle (2.91,21);
+  \node[ttl] at (2.36,17) {ساماریم ۱۴۹};
+  \foreach \x/\y/\t in {0.924/32/{قله پس از خاموشی\\ $8.4$ ساعت}, 1.68/32/{۹۹٪ تعادل زنون\\ ۲ روز}, 2.91/32/{۹۹٪ تعادل ساماریم\\ ۵ هفته}}
+    {\draw[cInkB, line width=0.4pt] (\x,1.5) -- (\x,\y-5); \node[ev] at (\x,\y) {\t};}
+  \node[num] at (3.3,20) {۳}; \node[ev, anchor=west] at (3.4,20) {سم‌ها در توان ثابت};
+  \node[num] at (3.3,13) {۴}; \node[ev, anchor=west] at (3.4,13) {وقتی توان عوض می‌شود};
+  % lower bands
+  \filldraw[fill=c1!18, draw=c1] (2.1,-22) rectangle (4.2,-14);
+  \node[ttl] at (3.15,-18) {اورانیم ۲۳۵ و پلوتونیم ۲۳۹};
+  \foreach \x/\y/\t in {2.984/-33/{یک چرخه\\ ۴۰ روز}, 3.97/-33/{نیمی از اورانیم ۲۳۵\\ یک مجموعه، ۳۸۹ روز}}
+    {\draw[cInkB, line width=0.4pt] (\x,-22) -- (\x,\y+5); \node[ev] at (\x,\y) {\t};}
+  \foreach \n/\y/\t in {۱/-12/{حساب سوختگی}, ۲/-19/{اورانیم کم می‌شود، پلوتونیم ساخته می‌شود}, ۵/-26/{افت واکنش‌پذیری}, ۶/-33/{چرخه سوخت}}
+    {\node[num] at (-0.05,\y) {\n}; \node[ev, anchor=west] at (0.05,\y) {\t};}
+  \foreach \n/\y/\t in {۷/-26/{جاذب سوختنی (درس تکمیلی)}, ۸/-33/{یک سال با رآکتور}}
+    {\node[num] at (1.15,\y) {\n}; \node[ev, anchor=west] at (1.25,\y) {\t};}
+\end{tikzpicture}}
+\end{document}

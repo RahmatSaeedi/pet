@@ -1,0 +1,27 @@
+% Chapter 10: trap-size trade study (WE 10-5). Top: thermal flux at the
+% trap centre and averaged over the trap (fixed power). Bottom: reactivity
+% relative to the core without a trap, in dollars (beta_eff = 0.007275).
+% Data: diagrams/data/ch10-trap-trade.csv (companion/ch10/we5_trade.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=58mm, xmin=0, xmax=12, ymin=0, ymax=8,
+      xtick={0,2,4,6,8,10,12}, xticklabels={}, ytick={0,2,4,6,8},
+      ylabel={نسبت به $\bar\phi_2$ سوخت}, name=top]
+    \addplot[s2, mark=*, mark size=1.3pt, mark options={solid}] table[x=rt, y=centre, col sep=comma] {data/ch10-trap-trade.csv};
+    \addplot[color=c4, line width=1.1pt, mark=square*, mark size=1.2pt] table[x=rt, y=trap, col sep=comma] {data/ch10-trap-trade.csv};
+    \draw[sLimit] (axis cs:4.456,0) -- (axis cs:4.456,8);
+    \node[note, anchor=south west] at (axis cs:4.6,0.2) {اندازه محک، $4.46\ \mathrm{cm}$};
+    \node[note, anchor=south, text=cInk] at (axis cs:9.4,6.75) {شار حرارتی در مرکز تله شار};
+    \node[note, anchor=north, text=cInk] at (axis cs:9.2,4.1) {میانگین در تله شار};
+  \end{axis}
+  \begin{axis}[bookplot, height=50mm, xmin=0, xmax=12, ymin=-16, ymax=1,
+      xtick={0,2,4,6,8,10,12}, ytick={-15,-10,-5,0},
+      xlabel={شعاع تله شار $r_\mathrm{t}$ (cm)}, ylabel={تغییر واکنش‌پذیری (\$)},
+      at={(top.south)}, anchor=north, yshift=-6mm]
+    \addplot[s5, mark=triangle*, mark size=1.5pt, mark options={solid}] table[x=rt, y=rho, col sep=comma] {data/ch10-trap-trade.csv};
+    \draw[sLimit] (axis cs:4.456,-16) -- (axis cs:4.456,1);
+    \node[note, anchor=west, align=right, text=cInk] at (axis cs:0.25,-11.5) {نسبت به همان\\ سوخت، بدون تله شار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

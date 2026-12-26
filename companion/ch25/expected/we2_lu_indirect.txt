@@ -1,0 +1,28 @@
+WE 25-2: 1 g Yb (97 % Yb-176, 0.2 % Yb-174), 7 d in the trap
+Yb-176 atoms ..................... 3.3757e+21
+capture rate of Yb-176 ........... 5.0044e-10 1/s
+Yb-177 half-life ................. 1.911 h
+Lu-177 activity at EOB ........... 830.41 GBq
+Yb-177 activity at EOB ........... 1688.83 GBq
+Yb-176 left ...................... 0.99970
+
+t h  A_Lu GBq  175/177  SA GBq/mg  SA/SA_free
+---  --------  -------  ---------  ----------
+0      830.41   0.0249     4010.5      0.9759
+24     766.60   0.0330     3979.6      0.9684
+48     690.66   0.0422     3944.7      0.9599
+72     622.24   0.0522     3907.8      0.9510
+SA of the lutetium that a chemical separation would deliver;
+mass from the real masses of Lu-177 and Lu-175
+
+direct route A at EOB (10 mg Lu) .. 4983.0 GBq
+Yb mass for the same activity .... 6.00 g
+ratio of target masses (Yb / Lu) .. 600.1
+ratio of thermal cross sections 2020 / 2.85 .. 708.8
+
+isomer ratio, direct route (EOB) .. 2.00e-04
+isomer ratio, Yb route (upper bound) .. 1.20e-08
+
+Same Yb target with natural isotopic composition
+Lu-177 A after 3 d ............... 82.67 GBq
+Lu-175 atoms per Lu-177 atom ..... 62.62

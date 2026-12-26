@@ -1,0 +1,17 @@
+HRR at 10 MW: fission power after -10 $ (no decay heat)
+t s    step: P MW  0.5 s ramp: P MW   ratio
+-----  ----------  ----------------  ------
+0.5        0.7746           0.79408  1.0251
+1.0       0.68987           0.70245  1.0182
+10.0      0.26161           0.26304  1.0055
+60.0     0.050782          0.050886  1.0020
+300.0  0.00090979        0.00091077  1.0011
+asymptotic period -1/omega_1 ..... 79.05 s
+amplitude of that mode A_1 ....... 0.00396
+prompt drop beta/(beta-rho) ...... 0.09091
+
+set                  -1/omega_1 s  1/lambda_1 s
+-------------------  ------------  ------------
+HRR (ANL, LEU)              79.05         78.74
+U-235 ENDF/B-VIII.0         75.25         74.99
+U-235 Keepin                80.92         80.65

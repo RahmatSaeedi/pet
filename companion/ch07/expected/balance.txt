@@ -1,0 +1,9 @@
+Water slab 30 cm, uniform source, Marshak vacuum faces
+(per cm2 of face, one half of the slab)
+production S a/2 ................. 1.50000e+07 1/(cm2 s)
+absorption (FD) .................. 1.24380e+07 1/(cm2 s)
+leakage through the face (FD) .... 2.56204e+06 1/(cm2 s)
+leakage, analytic ................ 2.56206e+06 1/(cm2 s)
+balance error (prod - abs - leak) .. 1.50e-06
+leakage fraction ................. 0.1708
+centre flux / (S/Sigma_a) ........ 0.990690

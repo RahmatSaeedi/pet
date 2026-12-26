@@ -1,0 +1,31 @@
+rods: A = row 3 col 2, B = row 3 col 5, C = row 5 col 2,
+D = row 5 col 5 (rows from the top of the map, graphite row 1);
+the trap is at the centre of the core, so the four rods are equal
+rods in  exact worth  sum of singles  together/sum
+-------  -----------  --------------  ------------
+A           -0.02530        -0.02530         1.000
+B           -0.02530        -0.02530         1.000
+C           -0.02530        -0.02530         1.000
+D           -0.02530        -0.02530         1.000
+AB          -0.05714        -0.05060         1.129
+AC          -0.04787        -0.05060         0.946
+AD          -0.06174        -0.05060         1.220
+BC          -0.06174        -0.05060         1.220
+BD          -0.04787        -0.05060         0.946
+CD          -0.05714        -0.05060         1.129
+ABC         -0.09272        -0.07590         1.222
+ABD         -0.09272        -0.07590         1.222
+ACD         -0.09272        -0.07590         1.222
+BCD         -0.09272        -0.07590         1.222
+ABCD        -0.14467        -0.10121         1.429
+
+one rod left out: worth of the other three
+out   W three   W3/W4   W4 - W3  W single  x ANL W4
+---  --------  ------  --------  --------  --------
+A    -0.09272  0.6409  -0.05195  -0.02530  -0.09274
+B    -0.09272  0.6409  -0.05195  -0.02530  -0.09274
+C    -0.09272  0.6409  -0.05195  -0.02530  -0.09274
+D    -0.09272  0.6409  -0.05195  -0.02530  -0.09274
+ANL rods-out rho (BOL) ........... +0.02299
+rho, worst rod out, scaled ....... -0.06975
+same, cold clean (Xe removed) .... -0.03778

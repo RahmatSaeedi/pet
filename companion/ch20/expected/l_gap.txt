@@ -1,0 +1,4 @@
+Lesson e-gap: velocity ratio for a gap 10 % smaller, v ~ g^m
+  laminar b = 1: m, 0.9^m ........ 2.0000 0.8100
+  Blasius b = 1/4: m, 0.9^m ...... 0.7143 0.9275
+  rough b = 0: m, 0.9^m .......... 0.5000 0.9487

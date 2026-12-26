@@ -1,0 +1,15 @@
+Darkening of the glass: dose at the inner face (A-1126)
+e-folding dose 1/kappa ........... 500 Gy
+hours of source in the cell per year .. 300 h
+case           mGy/h  Gy/year  loss %/yr  yr to T=0.8
+------------  ------  -------  ---------  -----------
+I-131 batch    8.669     2.60      0.519           43
+Lu-177 batch   1.576     0.47      0.095          236
+F-18 100 GBq  84.069    25.22      4.919            4
+
+dose that leaves 80 % of the light .. 111.6 Gy
+activity for a 5-year life to T=0.8 (I-131) .. 233 GBq
+activity for a 1-year life to T=0.8 (I-131) .. 1165 GBq
+moving the glass 0.4 -> 0.6 m cuts the dose by .. 2.250
+exact loss after 1 yr (I-131) against kappa D .. 0.5188 %
+kappa D itself ................... 0.5201 %

@@ -1,0 +1,55 @@
+0.10 $ step from 10 MW: how much of the rise is still missing
+final power ...................... 15.439 MW
+t s   P MW  missing %
+---  -----  ---------
+60   13.93       27.8
+120  14.74       12.9
+200  15.17        5.0
+300  15.35        1.7
+missing part falls to 5 % at ..... 200 s
+
+Fuel and water after a step of 1 MW in the power (two nodes)
+d(dT_f)/dt, d(dT_c)/dt = A (dT_f, dT_c) + b, K, s, MW
+  fuel     -11.96    11.96   + 15.872 K/s per MW
+  water      3.54   -14.89   +  0.222 K/s per MW
+final rise, fuel and water ....... 1.761, 0.434 K
+t s    fuel, share  water, share
+-----  -----------  ------------
+0.084         0.50          0.25
+0.250         0.85          0.73
+0.500         0.97          0.95
+1.000         1.00          1.00
+time to 63 %, fuel, water ........ 0.13, 0.20 s
+time to 95 %, fuel, water ........ 0.42, 0.50 s
+
+Five time constants of one core at 10 MW, s
+hand, two nodes, 0.10 $ step ..... 57.1
+full solution, gap / e after 1 s .. 56.1
+hand, two nodes, very small step .. 81.3
+hand, one node, very small step .. 104.8
+slowest pole of the full model ... 116.7
+
+Slowest pole, 1/s: which error does the hand model make?
+P MW  1 node 1 gr  2 nodes 1 gr        full  group %  node %  both %
+----  -----------  ------------  ----------  -------  ------  ------
+0.01   -1.083e-05    -1.455e-05  -1.455e-05       +0     -26     -26
+1       -0.001069      -0.00143    -0.00138       +4     -25     -23
+10      -0.009539      -0.01232   -0.008566      +44     -23     +11
+group %: one delayed group instead of six; node %: one node instead
+of two; both %: hand model against the full model
+
+One point of the Bode diagram by hand, f = 0.01 Hz, beta G0
+omega, and sqrt(omega^2 + lambda^2) .. 0.0628, 0.1011 rad/s
+one group: size, angle ........... 1.61, -51.6 deg
+six groups: size, angle .......... 2.73, -44.3 deg
+
+Axial shape: hot places weigh more (weight flux x importance)
+axial peak over average .......... 1.50
+weighted over plain mean ......... 1.27
+alpha_P: fuel over water, with water .. -3.43, -9.95 pcm/MW
+weight                       alpha_P pcm/MW  larger %  final power MW
+---------------------------  --------------  --------  --------------
+plain mean                           -13.38         0           15.44
+axial weight                         -14.31         7           15.08
+axial x assumed radial 1.05          -15.03        12           14.84
+axial x assumed radial 1.10          -15.74        18           14.62

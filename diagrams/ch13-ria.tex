@@ -1,0 +1,19 @@
+% Chapter 13: power during the benchmark's fast ramp (1.50 $ in 0.5 s from
+% 1 W), teaching model with feedback: with the benchmark's defined shutdown
+% and without any shutdown (self-limited). Data: diagrams/data/ch13-ria.csv
+% (we6_fast.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0.45, xmax=0.85, ymin=0, ymax=330,
+      xlabel={زمان ($\mathrm{s}$)}, ylabel={توان ($\mathrm{MW}$)},
+      xtick={0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85},
+      x tick label style={/pgf/number format/fixed, /pgf/number format/precision=2}]
+    \addplot[s1] table[x=t, y=pn, col sep=comma] {data/ch13-ria.csv};
+    \addplot[s2] table[x=t, y=ps, col sep=comma] {data/ch13-ria.csv};
+    \legend{{بدون درج منفی}, {با درج منفی محک}}
+    \draw[sLimit] (axis cs:0.5,0) -- (axis cs:0.5,330);
+    \node[note, anchor=south west] at (axis cs:0.505,300) {پایان درج};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

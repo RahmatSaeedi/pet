@@ -1,0 +1,62 @@
+100 decisions: closed, wrong, rework
+     5    4.5   30   135.0
+    25   17.5   12   210.0
+    40   16.0    4    64.0
+    30    3.0    1     3.0
+sum .............................. 412
+ten decisions one phase later .... 344
+
+V: of 100 faults, found against drawing, architecture, requirement, need
+(rows: need and requirement, architecture, detail, build); last: escaped
+   20   3.00   2.55   2.17   7.37   4.91
+   25   3.75   3.19  11.74   0.95   5.37
+   30   4.50  17.85   1.15   0.98   5.53
+   25  18.75   0.94   0.80   0.68   3.84
+escaped .......................... 19.65
+escaped if each test sees only its own level .. 32.0
+
+margins, six factors
+rho 0.0  M 1.496  ln M 0.4029  concrete 5.3 cm
+rho 0.5  M 2.125  ln M 0.7538  concrete 9.9 cm
+rho 1.0  M 2.683  ln M 0.9869  concrete 13.0 cm
+one factor ....................... 1.179
+chance over the rho 0 margin if rho is 0.5 .. 0.190
+
+two blank sheets, e 0.3, 15 faults .. 4.76e-04, 3.9 times the product
+cursory reader, one document in twenty with 0.5 fault .. 0.598
+example 3, 28 to 60 read as 10 and 90 % .. 0.270
+example 3, 32 to 52 read as 10 and 90 % .. 0.168
+40 faults (.6, .5), total ........ mean 40.0, sd 5.5, 95 %: 31.0 to 52.3
+40 faults (.6, .5), left ......... mean 8.0, sd 4.5, 95 %: 2.2 to 19.1
+
+copies k, any stale, pairs
+  1 0.0200 0
+  2 0.0396 1
+  4 0.0776 6
+  5 0.0961 10
+  8 0.1492 28
+
+small table: blocks [['wall', 'door', 'foundation', 'duct']]
+smallest cut 2, number of such cuts 2
+   wall>duct; foundation>wall
+   duct>wall; foundation>wall
+ten systems: smallest cut 3, number of such cuts 2
+   protection>reactor; protection>primary; building>ventilation
+   protection>reactor; protection>primary; ventilation>building
+
+beads ............................ 250
+faults, seen, left ............... 40, 32, 8
+Chapman .......................... 39.4
+both   8: N 60.0, seen 36, left 24.0, Chapman 57.3
+both  12: N 40.0, seen 32, left 8.0, Chapman 39.4
+both  16: N 30.0, seen 28, left 2.0, Chapman 29.9
+both   0: N inf, seen 44, left inf, Chapman 524.0
+
+easy 0.9, hard 0.1: each 50, both 41.0, N 61.0, seen 59.0
+easy 0.7, hard 0.3: each 50, both 29.0, N 86.2, seen 71.0
+crane: decide now ................ 30.0
+crane: wait, full answer ......... 20.5
+crane: wait, answer right in 0.8 .. 26.0
+crane: last month, 0.8 ........... 3.67
+crane: reliability at which waiting = larger .. 0.945
+example 3: median of the range, chance over 48 .. 41.0, 0.248

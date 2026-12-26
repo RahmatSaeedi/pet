@@ -1,0 +1,14 @@
+% Chapter 46: puzzle, plan view: thin wall whole, thick wall cracked through its thickness.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10, draw=c1, line width=0.8pt] (0,3.6) rectangle (9,3.9);
+  \fill[c2!12, draw=c2, line width=0.8pt] (0,0) rectangle (9,2.03);
+  \draw[cInk, line width=1.1pt] (4.4,0) -- (4.55,0.5) -- (4.35,1.0) -- (4.6,1.5) -- (4.45,2.03);
+  \draw[dimline] (9.3,3.6) -- (9.3,3.9); \node[note, anchor=west, text=cInk] at (9.35,3.75) {$30$ سانتی‌متر};
+  \draw[dimline] (9.3,0) -- (9.3,2.03); \node[note, anchor=west, text=cInk] at (9.35,1.0) {$203$ سانتی‌متر};
+  \draw[dimline] (0,-0.35) -- (9,-0.35); \node[note, anchor=north, text=cInk] at (4.5,-0.4) {درازای دیوار};
+  \node[note, anchor=south, text=cInk] at (4.5,3.95) {دیوار نازک، روز چهاردهم: بی‌ترک};
+  \node[note, anchor=south, text=cInk] at (4.5,2.1) {دیوار ضخیم، روز چهاردهم: ترک از یک وجه تا وجه دیگر};
+\end{tikzpicture}}
+\end{document}

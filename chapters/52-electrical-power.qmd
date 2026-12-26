@@ -1,0 +1,90 @@
+# سامانه‌های برق {#sec-ch52}
+
+<!--
+  Chapter 52 (v5, readability rewrite). Plan and log: outline/plans/ch52-rewrite.md. Companion: companion/ch52/.
+  Ids of this chapter (ledger only, never in reader text): A-1020...A-1039, A-1740, A-1741, U-510...U-519.
+-->
+
+{{< include /chapters/52/_52-a-goals.qmd >}}
+
+## نظریه {#sec-ch52-theory}
+
+{{< include /chapters/52/_52-b-map.qmd >}}
+
+### زبان برق {#sec-ch52-c}
+
+{{< include /chapters/52/_52-c-ac.qmd >}}
+
+{{< include /chapters/52/_52-c-power.qmd >}}
+
+{{< include /chapters/52/_52-c-three.qmd >}}
+
+{{< include /chapters/52/_52-c-pu.qmd >}}
+
+### چه کسی برق می‌خواهد، و از کجا می‌رسد؟ {#sec-ch52-d}
+
+{{< include /chapters/52/_52-d-load.qmd >}}
+
+{{< include /chapters/52/_52-d-xfmr.qmd >}}
+
+{{< include /chapters/52/_52-i-campus.qmd >}}
+
+### سیم و زمین {#sec-ch52-e}
+
+{{< include /chapters/52/_52-e-cable.qmd >}}
+
+{{< include /chapters/52/_52-e-sc.qmd >}}
+
+{{< include /chapters/52/_52-d-prot.qmd >}}
+
+{{< include /chapters/52/_52-e-earth.qmd >}}
+
+### وقتی شبکه می‌رود {#sec-ch52-f}
+
+{{< include /chapters/52/_52-f-batt.qmd >}}
+
+{{< include /chapters/52/_52-f-ups.qmd >}}
+
+{{< include /chapters/52/_52-f-diesel.qmd >}}
+
+{{< include /chapters/52/_52-f-seq.qmd >}}
+
+{{< include /chapters/52/_52-i-shed.qmd >}}
+
+### شکل موج و کیفیت برق {#sec-ch52-g}
+
+{{< include /chapters/52/_52-g-harm.qmd >}}
+
+{{< include /chapters/52/_52-g-pq.qmd >}}
+
+### دو منبع، و باز هم بی‌برق {#sec-ch52-h}
+
+{{< include /chapters/52/_52-h-rbd.qmd >}}
+
+{{< include /chapters/52/_52-h-markov.qmd >}}
+
+### همه با هم {#sec-ch52-i}
+
+{{< include /chapters/52/_52-i-timeline.qmd >}}
+
+{{< include /chapters/52/_52-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch52-examples}
+
+{{< include /chapters/52/_52-m-examples.qmd >}}
+
+{{< include /chapters/52/_52-u-homayoun.qmd >}}
+
+{{< include /chapters/52/_52-w-pitfalls.qmd >}}
+
+{{< include /chapters/52/_52-w2-summary.qmd >}}
+
+{{< include /chapters/52/_52-x-exercises.qmd >}}
+
+{{< include /chapters/52/_52-v1-data.qmd >}}
+
+{{< include /chapters/52/_52-v-tools.qmd >}}
+
+{{< include /chapters/52/_52-y-references.qmd >}}
+
+{{< include /chapters/52/_52-z-scope.qmd >}}

@@ -1,0 +1,37 @@
+Orifice meter in the main pipe
+beta = d / D, d .................. 0.75, 225.0 mm
+discharge coefficient (assumed) .. 0.610
+orifice differential at 1000 m3/h .. 44.52 kPa
+  as metres of water ............. 4.572
+flow back from that differential .. 1000.00 m3/h
+speed in the throat .............. 6.99 m/s
+throat Reynolds number ........... 2.3e+06
+
+flow against differential (the square root law)
+dp / dp_design   Q / Q_design   dp kPa
+        1.00          1.000     44.518
+        0.50          0.707     22.259
+        0.25          0.500     11.129
+        0.10          0.316      4.452
+        0.01          0.100      0.445
+
+Relative uncertainty of the flow from its inputs (assumed)
+   Cd                 input 0.0100  x 1.0  -> 0.01000
+   d, 2/(1-beta^4)    input 0.0010  x 2.9  -> 0.00293
+   dp (square root)   input 0.0050  x 0.5  -> 0.00250
+   rho (square root)  input 0.0020  x 0.5  -> 0.00100
+root-sum-square .................. 0.01076
+= flow uncertainty at 1000 m3/h .. 10.8 m3/h
+same absolute dp uncertainty (0.5 % of design dp) at low flow:
+   Q/Q_d 1.00   dp error   0.50 %  -> Q error   0.25 %
+   Q/Q_d 0.50   dp error   2.00 %  -> Q error   1.00 %
+   Q/Q_d 0.25   dp error   8.00 %  -> Q error   4.00 %
+   Q/Q_d 0.10   dp error  50.00 %  -> Q error  25.00 %
+
+Flow from the heat balance Q = P/(rho cp dT); assumed
+sigma_P 2 %, sigma_T 0.05 K for each of the two thermometers
+dT at the design flow ............ 8.674 K
+relative uncertainty of dT ....... 0.0082
+relative uncertainty of Q ........ 0.0216
+both combined (inverse variance) .. 0.0096
+uncertainty of the DIFFERENCE of the two ways .. 0.0241

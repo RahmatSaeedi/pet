@@ -1,0 +1,17 @@
+% Chapter 26: activity of Al-28 and Mn-56 against irradiation time. Data: data/ch26-clock.csv (l_figures.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, xmin=0.1, xmax=600, ymin=0, ymax=105, xtick={0.1,1,10,60,600}, xticklabels={$6\ \mathrm s$,$1\ \mathrm{min}$,$10\ \mathrm{min}$,$1\ \mathrm h$,$10\ \mathrm h$},
+      ytick={0,25,50,75,100}, xlabel={زمان تابش}, ylabel={درصد فعالیت اشباع}]
+    \draw[sLimit] (axis cs:1,0) -- (axis cs:1,100);
+    \addplot[s1, domain=0.1:600, samples=120] {100*(1-exp(-0.693147*60*x/134.7))};
+    \addplot[s2, domain=0.1:600, samples=120] {100*(1-exp(-0.693147*60*x/9284.04))};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(1,26.56) (1,0.45)};
+    \node[note, anchor=west] at (axis cs:1.15,24) {$27$ درصد};
+    \node[note, anchor=south west] at (axis cs:1.15,1.5) {$0.45$ درصد};
+    \node[note, anchor=west] at (axis cs:7,82) {آلومینیم ۲۸};
+    \node[note, anchor=east] at (axis cs:125,60) {منگنز ۵۶};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

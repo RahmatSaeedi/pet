@@ -1,0 +1,22 @@
+WE 14-7: xenon worth in a power manoeuvre and a clean start-up
+low power, duration .............. 50 %, 8 h
+rho_X at 100 % equilibrium ....... -2131.1 pcm
+most negative while at 50 % ...... -2726.1 pcm at 5.38 h
+rho_X when power returns ......... -2667.9 pcm
+least negative after return ...... -1844.2 pcm at 14.74 h
+swing (least - most negative) .... 881.9 pcm
+rho_X at 72 h .................... -2130.1 pcm
+  difference from equilibrium at 24 h .. 148.0 pcm
+  difference from equilibrium at 48 h .. 12.1 pcm
+implicit Euler (60 s) max deviation .. 1.33 pcm
+
+Clean start-up to 100 % (xenon-free core)
+  rho_X after 1 h ................ -59.3 pcm
+  rho_X after 4 h ................ -415.9 pcm
+  rho_X after 8 h ................ -931.9 pcm
+  rho_X after 12 h ............... -1327.1 pcm
+  rho_X after 24 h ............... -1901.4 pcm
+  rho_X after 36 h ............... -2066.2 pcm
+  rho_X after 48 h ............... -2112.7 pcm
+  rho_X after 72 h ............... -2129.6 pcm
+  first-hour change .............. -59.3 pcm

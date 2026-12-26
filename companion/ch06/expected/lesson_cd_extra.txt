@@ -1,0 +1,24 @@
+Neutron separation energy of the compound nucleus (AME2020)
+S_n(Co-60) = D(Co-59) + D(n) - D(Co-60) .. 7.491917 MeV
+S_n(U-236) = D(U-235) + D(n) - D(U-236) .. 6.545518 MeV
+
+Stored s-wave levels with 0 < E_r < E_max (ENDF/B-VIII.0)
+nuclide  E_max eV  levels  mean D eV  mean G meV       G/D
+-------  --------  ------  ---------  ----------  --------
+U-238        1000      43      23.45       70.52  3.01e-03
+Au-197       1000      64      15.72       261.4  1.66e-02
+In-115       1000      79      12.78       163.4  1.28e-02
+Co-59       10000       7       1594   1.196e+05  7.50e-02
+D = (E_last - E_first)/(levels - 1), all J together
+
+Peak of the Doppler-broadened line psi(zeta, x = 0)
+zeta     psi(0)  sqrt(pi) zeta/2  natural line
+-------  ------  ---------------  ------------
+0.050    0.0431           0.0443           1.0
+0.200    0.1589           0.1772           1.0
+0.452    0.3159           0.4006           1.0
+1.000    0.5456           0.8862           1.0
+2.706    0.8331           2.3981           1.0
+10.000   0.9811           8.8623           1.0
+100.000  0.9998          88.6227           1.0
+small zeta: psi(0) -> sqrt(pi) zeta/2; large zeta: psi(0) -> 1

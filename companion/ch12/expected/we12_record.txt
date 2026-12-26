@@ -1,0 +1,15 @@
+Data-set comparison for the decision record (Lambda = 43.74 us)
+set                  T(0.5 own$)  T(363.8pcm)  rho(10 s) pcm  -T(-10$) s
+-------------------  -----------  -----------  -------------  ----------
+HRR (ANL, LEU)             5.371        5.371         282.51       79.05
+U-235 ENDF/B-VIII.0        4.626        3.405         235.36       75.25
+U-235 Keepin               5.754        4.172         260.01       80.92
+quantity                 max/min - 1
+-----------------------  -----------
+T at 0.5 own $                 0.244
+T at 363.8 pcm                 0.577
+rho for T = 10 s               0.200
+asymptotic -10 $ period        0.075
+beta_eff estimate / ANL - 1 ...... 0.035
+T(363.8 pcm) if beta_eff is that much larger .. 5.891 s
+change of the period ............. +0.097

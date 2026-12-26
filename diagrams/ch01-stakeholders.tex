@@ -1,0 +1,35 @@
+% Chapter 1: stakeholder map. Four "rings" drawn as four groups around the
+% design authority (a ring drawing left no room for the member names).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small,
+    grp/.style={blk, text width=52mm, minimum height=27mm, align=right, inner sep=3mm},
+    gt/.style={font=\small\bfseries, text=cInk}]
+
+  \node[blkWarn, minimum width=30mm, minimum height=12mm, font=\small\bfseries]
+       (da) at (0,0) {مرجع طراحی\\[-1pt]{\footnotesize\mdseries تصویب الزامات و تغییرها}};
+
+  \node[grp, draw=c1, fill=c1!8] (pat) at (4.6,2.6)
+    {{\bfseries حلقه بیمار}\\[2pt]
+     بیماران و خانواده‌ها\\
+     انجمن‌های بیماران\\
+     {\footnotesize\color{cInkB} اثرپذیری زیاد، اثرگذاری کم}};
+  \node[grp, draw=c2, fill=c2!8] (cli) at (-4.6,2.6)
+    {{\bfseries حلقه بالینی}\\[2pt]
+     پزشکان ارجاع‌دهنده؛ پزشکی هسته‌ای\\
+     فیزیک پزشکی؛ پرستاری و فناوری پرتو\\
+     {\footnotesize\color{cInkB} تقاضا و برنامه روزانه را تعیین می‌کند}};
+  \node[grp, draw=c3, fill=c3!9] (pro) at (4.6,-2.6)
+    {{\bfseries حلقه تولید و بهره‌برداری}\\[2pt]
+     سیکلوترون و رآکتور؛ رادیوداروسازی\\
+     کنترل کیفیت؛ حفاظت پرتو؛ لجستیک\\
+     {\footnotesize\color{cInkB} الزامات را برآورده می‌کند}};
+  \node[grp, draw=c4, fill=c4!7] (gov) at (-4.6,-2.6)
+    {{\bfseries حلقه حاکمیت و بیرون}\\[2pt]
+     مالک؛ وزارت بهداشت؛ نهاد نظارتی\\
+     بیمه‌گرها؛ همسایگان؛ تأمین‌کنندگان\\
+     {\footnotesize\color{cInkB} مجوز، بودجه و مشروعیت می‌دهد}};
+
+  \foreach \g in {pat,cli,pro,gov} {\draw[flowinfo, <->] (da) -- (\g);}
+\end{tikzpicture}}
+\end{document}

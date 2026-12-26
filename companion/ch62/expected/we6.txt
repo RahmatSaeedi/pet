@@ -1,0 +1,29 @@
+WE 62-6: a spare ordered from the same vendor (A-1220, A-1234)
+repeat-order lead time (sum of 5 activities) .. 192 d
+in years ......................... 0.52603 a
+mean failures in that time ....... 0.75748
+spares for 0.95 .................. 3
+spares for 0.99 .................. 4
+
+k  P(K = k)  P(K <= k)
+-  --------  ---------
+0   0.46885    0.46885
+1   0.35514    0.82399
+2   0.13451    0.95849
+3   0.03396    0.99246
+4   0.00643    0.99889
+5   0.00097    0.99986
+
+What if the lead time is the full chain from the tender (spec to receive)?
+lead time ........................ 377 d
+mean failures .................... 1.4873
+spares for 0.95 .................. 5
+spares for 0.99 .................. 6
+
+Value of the second spare (empty-shelf failures per year)
+P(shelf empty) with 1 spare ...... 0.53115
+P(shelf empty) with 2 spares ..... 0.17601
+expected failures per year ....... 1.440
+empty-shelf failures per year, 1 spare .. 0.7649
+empty-shelf failures per year, 2 spares .. 0.2535
+empty-shelf failures avoided per year by the 2nd .. 0.5114

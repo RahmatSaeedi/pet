@@ -1,0 +1,18 @@
+T, years  valid at the end  mean valid  loss a year
+--------  ----------------  ----------  -----------
+0.5                  0.861       0.929         9.43
+1.0                  0.741       0.864         6.72
+2.0                  0.549       0.752         6.96
+3.0                  0.407       0.659         8.15
+5.0                  0.223       0.518        10.44
+longest interval with mean 0.8 ... 1.547 a
+cheapest interval ................ 1.314 a
+its loss a year .................. 6.52
+hand formula sqrt(2 c/(lambda L)) .. 1.155 a
+extra loss at a multiple of the cheapest: 0.333333: 0.595, 0.666667: 0.071,
+  1.5: 0.064, 2: 0.180, 3: 0.425
+all n entries valid after one year: 1: 0.741, 2: 0.549, 5: 0.223, 10: 0.050
+two documents, one entry each, mean over two years: reviewed the same day and
+  never apart 0.582
+2000 cases, three laws of ageing: 1.5 times too short or long costs more by
+  median 0.084, 95 per cent 0.174; three times: median 0.66, 5 per cent 0.40

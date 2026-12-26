@@ -1,0 +1,19 @@
+criteria: conta, produ, perso, react
+weights : 0.35, 0.25, 0.20, 0.20
+option           cont  prod  pers  reac  score
+---------------  ----  ----  ----  ----  -----
+sprinkler water     1     1     5     2  2.000
+water mist          3     2     5     3  3.150
+clean agent         5     4     3     4  4.150
+inert gas           5     4     2     5  4.150
+
+highest score: clean agent
+personnel weight varied, others rescaled
+w_pers  sprinkler   mist  clean  inert          top
+------  ---------  -----  -----  -----  -----------
+0.05        1.437  2.803  4.366  4.553    inert gas
+0.20        2.000  3.150  4.150  4.150  clean agent
+0.40        2.750  3.612  3.862  3.612  clean agent
+0.60        3.500  4.075  3.575  3.075   water mist
+
+w_pers at which inert and clean tie .. 0.2000

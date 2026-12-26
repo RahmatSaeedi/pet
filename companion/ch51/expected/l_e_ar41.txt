@@ -1,0 +1,28 @@
+lambda Ar-41 = ln2 / T1/2 (Ch 32 key) .. 1.05396e-04 1/s
+P section-integrated (Ch 32 key) .. 5.04690e+08 1/s
+P axis-disc (Ch 32 key) .......... 5.94840e+08 1/s
+ratio section / axis ............. 0.848447
+closed form of the section/axis ratio (a = 3, L = 600 cm) .. 0.848447
+axis-disc excess over section (base: section) .. 0.1786
+
+hall: n = ACH/3600 ............... 5.555556e-04 1/s
+hall: equilibrium activity lambda P/(lambda+n) .. 8.0478e+07 Bq
+hall: concentration Aeq / V ...... 2.0120e+04 Bq/m3
+hall: activity leaving by the exhaust, n Aeq .. 4.4710e+04 Bq/s
+hall: atoms leaving per second, n P/(lambda+n) .. 4.2421e+08 1/s
+hall: fraction of atoms that decay inside, lambda/(lambda+n) .. 0.1595
+
+ACH  0.5  C 5.444e+04 Bq/m3  exhaust 3.024e+04 Bq/s
+         atoms/s 2.869e+08  decay inside 0.4314
+ACH  1.0  C 3.471e+04 Bq/m3  exhaust 3.856e+04 Bq/s
+         atoms/s 3.659e+08  decay inside 0.2751
+ACH  2.0  C 2.012e+04 Bq/m3  exhaust 4.471e+04 Bq/s
+         atoms/s 4.242e+08  decay inside 0.1595
+ACH  4.0  C 1.093e+04 Bq/m3  exhaust 4.858e+04 Bq/s
+         atoms/s 4.610e+08  decay inside 0.0866
+ACH  8.0  C 5.713e+03 Bq/m3  exhaust 5.078e+04 Bq/s
+         atoms/s 4.818e+08  decay inside 0.0453
+vault: concentration ............. 9.5420e+03 Bq/m3
+vault: exhaust activity .......... 4.7710e+03 Bq/s
+closed hall: time to half of saturation .. 6576.6 s
+closed hall: saturation concentration P/V .. 1.2617e+05 Bq/m3

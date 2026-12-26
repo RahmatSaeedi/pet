@@ -1,0 +1,21 @@
+The fate of photon pairs born in the patient (simulation, tag c)
+body cylinder: radius ............ 11.9 cm
+pairs followed ................... 4,000,000
+
+of every million pairs                  pairs
+----------------------------------  ---------
+born in the body                    1,000,000
+line meets the ring at both ends       22,311
+... and neither photon interacts        3,536
+... and both are recorded               1,132
+exactly one direct photon recorded     59,394
+
+mean chord of the lines that meet the ring ..... 20.2 cm
+share of them that leave the body intact ....... 0.159
+efficiency of one crystal ...................... 0.562
+
+pairs born per second at the scan start ........ 1.656e+08 1/s
+recorded per second, this simulation ........... 187 kcps
+true rate of the HS-1 phantom model ............ 75.9 kcps
+HS-1: one pair in .............................. 2182 pairs
+HS-1: singles per true coincidence ............. 23

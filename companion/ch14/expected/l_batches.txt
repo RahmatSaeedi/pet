@@ -1,0 +1,24 @@
+Linear reactivity model in the k form (ANL k_inf table, 5-50 %)
+k0 (intercept of the fit) ........ 1.59749
+a (loss of k_inf per % burnup) ... 0.004952
+max |residual| of the fit ........ 0.01054
+<k_inf> of the BOL map (25 elements) .. 1.47653
+ANL keff BOL ..................... 1.02127
+P_NL = keff/<k_inf> .............. 0.69167
+1/P_NL (k_inf needed for keff 1) .. 1.44578
+single-batch burnup B1 ........... 30.64 %
+core days per % burnup (10 MW) ... 8.0274 d
+
+N    Bc %   Bd %  cycle FPD  elements/cycle
+--  -----  -----  ---------  --------------
+1   30.64  30.64      245.9           23.96
+2   20.42  40.85      163.9           11.98
+3   15.32  45.95      123.0            7.99
+4   12.25  49.02       98.4            5.99
+5   10.21  51.06       82.0            4.79
+6    8.75  52.52       70.3            3.99
+7    7.66  53.61       61.5            3.42
+8    6.81  54.46       54.6            2.99
+9    6.13  55.14       49.2            2.66
+10   5.57  55.70       44.7            2.40
+limit N -> infinity: Bd = 2 B1 ... 61.27 %

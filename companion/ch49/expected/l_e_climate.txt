@@ -1,0 +1,28 @@
+Chapter 49, lesson e: the fixed tower (sized at wet-bulb 22 C)
+fill coefficient c (sized at 22 C wet-bulb) .. 0.730288
+range (fixed by duty and flow) ... 7.2095 K
+depression Tdb - Twb held at ..... 10.0 K
+
+Twb C  h_in kJ/kg  cold C  approach  need@30C  UA/UA48
+-----  ----------  ------  --------  --------  -------
+10.0        29.14  23.376    13.376    0.3940    0.568
+14.0        39.07  25.452    11.452    0.4530    0.657
+18.0        50.62  27.656     9.656    0.5487    0.788
+20.0        57.12  28.810     8.810    0.6229    0.880
+22.0        64.17  30.000     8.000    0.7303    1.000
+24.0        71.84  31.228     7.228    0.8995    1.165
+26.0        80.19  32.495     6.495    1.2061    1.403
+28.0        89.31  33.801     5.801    1.9436    1.780
+29.0        94.18  34.469     5.469    2.9590    2.064
+29.5        96.70  34.806     5.306    4.1901    2.245
+(need@30C = KaV/L the tower would need to hold the 30 C of Chapter 48;
+ UA/UA48 = UA the Chapter 48 exchanger needs at that cold water)
+
+the dry-bulb at a fixed wet-bulb of 22 C
+Tdb C   RH %  h_in kJ/kg   cold C
+-----  -----  ----------  -------
+24.0   84.22      64.480  30.0507
+32.0   41.85      64.171  30.0000
+40.0   19.90      63.866  29.9498
+
+dTc/dTwb at the design wet-bulb .. 0.6045 K/K

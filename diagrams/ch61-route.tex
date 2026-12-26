@@ -1,0 +1,14 @@
+% Chapter 61: two stops in opposite directions, two orders
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA] (p) at (0,0) {پردیس}; \node[blkC] (n) at (-3.6,0) {درمانگاه\\ $2$ بیمار}; \node[blkB] (q) at (6.6,0) {بیمارستان\\ $8$ بیمار};
+  \draw[cInk, line width=0.9pt] (p) -- node[above, text=cInk] {$30$} (n); \draw[cInk, line width=0.9pt] (p) -- node[above, text=cInk] {$60$ دقیقه} (q);
+  \begin{scope}[shift={(-3.6,-2.1)}, x=0.72mm]
+    \fill[c3!35] (0,0) rectangle (8.1,0.62); \fill[c2!30] (8.1,0) rectangle (125,0.62); \draw[cInkB] (0,0) rectangle (125,0.62); \node[text=cInk, anchor=west] at (127,0.31) {$12.5$ گیگابکرل};
+    \node[text=cInk, anchor=south west] at (0,0.64) {اول مقصد نزدیک‌تر};
+    \fill[c2!30] (0,-1.6) rectangle (75.2,-0.98); \fill[c3!35] (75.2,-1.6) rectangle (93.5,-0.98); \draw[cInkB] (0,-1.6) rectangle (93.5,-0.98); \node[text=cInk, anchor=west] at (95.5,-1.29) {$9.3$ گیگابکرل};
+    \node[text=cInk, anchor=south west] at (0,-0.98) {اول مقصد پربیمارتر};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

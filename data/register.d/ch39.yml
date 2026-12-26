@@ -1,0 +1,114 @@
+# Chapter 39 additions to the Homayoun register (Appendix D): source term,
+# atmospheric dispersion and environmental consequences.  Ledger A-760 ... A-779,
+# unknowns U-380 ... U-389 (overflow U-935+).
+#
+# PROVENANCE (read this first).  Tag b: values read in an opened document that
+# the entry names (Briggs sigma formulas, wind exponents, inhalation and
+# submersion coefficients, cyclotron releases).  Tag c: teaching assumptions;
+# notes say what was read beside them.  `dispersion_fit` (tag c) came from a web
+# page and is now the second route only.  No value here is a design value, a
+# limit or a setpoint.
+
+dispersion_fit:
+  title_fa: "برازش لگاریتمی-درجه‌دوم σ_y و σ_z برای رده‌های پاسکوییل (فصل ۳۹)"
+  coefficients:
+    {value: {A: {Iy: -1.104, Jy: 0.9878, Ky: -0.0076, Iz: 4.679, Jz: -1.7172, Kz: 0.2770}, B: {Iy: -1.634, Jy: 1.0350, Ky: -0.0096, Iz: -1.999, Jz: 0.8752, Kz: 0.0136}, C: {Iy: -2.054, Jy: 1.0231, Ky: -0.0076, Iz: -2.341, Jz: 0.9477, Kz: -0.0020}, D: {Iy: -2.555, Jy: 1.0423, Ky: -0.0087, Iz: -3.186, Jz: 1.1737, Kz: -0.0316}, E: {Iy: -2.754, Jy: 1.0106, Ky: -0.0064, Iz: -3.783, Jz: 1.3010, Kz: -0.0450}, F: {Iy: -3.143, Jy: 1.0148, Ky: -0.0070, Iz: -4.490, Jz: 1.4024, Kz: -0.0540}}, unit: "ln(m) fit, x in m", tag: c, ledger: A-900, name_fa: "ضرایب برازش [داده نیازمند تأیید]: ضرایب برازش σ_y = exp(I + J ln x + K ln² x) و σ_z با x برحسب متر برای رده‌های A تا F", source: "Wikipedia 'Atmospheric dispersion modeling' (read 2026-12-03 through a summarising fetch), which attributes the table to Seinfeld 2006 and Hanna 1982; neither original opened; Wikipedia is not an acceptable source for a published property (D-922), so this is a teaching assumption (c) and not a (b); values re-checked here against the sigma_z of a 1 km distance for A, D and F (U-380)", note: "chain named; domain of the fit not stated by the page, the chapter uses 100 m to 10 km only"}
+
+dispersion_briggs:
+  title_fa: "رابطه‌های بریگز برای σ_y و σ_z در زمین باز (فصل ۳۹)"
+  open_country:
+    {value: {A: {ay: 0.22, az: 0.20, bz: 0.0, nz: 0.0}, B: {ay: 0.16, az: 0.12, bz: 0.0, nz: 0.0}, C: {ay: 0.11, az: 0.08, bz: 0.0002, nz: -0.5}, D: {ay: 0.08, az: 0.06, bz: 0.0015, nz: -0.5}, E: {ay: 0.06, az: 0.03, bz: 0.0003, nz: -1.0}, F: {ay: 0.04, az: 0.016, bz: 0.0003, nz: -1.0}}, unit: "sigma_y = ay x (1 + 0.0001 x)^-1/2, sigma_z = az x (1 + bz x)^nz, m", tag: b, name_fa: "ضرایب σ_y و σ_z در زمین باز برای رده‌های A تا F، از ۱۰۰ متر تا ۱۰ کیلومتر", source: "Hanna, Briggs, Hosker, Handbook on Atmospheric Diffusion, DOE/TIC-11223 (1982), Table 4.5, open country; opened 2026-12-23", note: "about 10 min averaging; experiments behind the curves were over flat grass"}
+  urban_D:
+    {value: {ay: 0.16, by: 0.0004, az: 0.14, bz: 0.0003, nz: -0.5}, unit: "same form", tag: b, name_fa: "ضرایب رده خنثی بر فراز شهر", source: "Hanna, Briggs, Hosker (1982), Table 4.5, urban conditions; opened 2026-12-23", note: "used only to show what rougher ground does"}
+  sampling_time_exponent:
+    {value: 0.2, unit: "-", tag: b, name_fa: "نمای وابستگی σ_y به زمان نمونه‌برداری، از ۳ دقیقه تا یک ساعت", source: "Hanna, Briggs, Hosker (1982), section 4-7; opened 2026-12-23"}
+
+stability:
+  title_fa: "رده‌های پایداری و مقدارهای هواشناسی آموزشی (فصل ۳۹)"
+  met_cases:
+    {value: {B: {u10_m_s: 2.0, label_fa: "ناپایدار متوسط"}, C: {u10_m_s: 4.0, label_fa: "کمی ناپایدار"}, D: {u10_m_s: 5.0, label_fa: "خنثی"}, E: {u10_m_s: 3.0, label_fa: "کمی پایدار"}, F: {u10_m_s: 2.0, label_fa: "پایدار"}}, unit: "m/s", tag: c, name_fa: "باد آموزشی در هر رده پایداری (برای مقایسه رده‌ها؛ باد معمول آن رده در هوای واقعی نیست)", ledger: A-760, note: "chosen so each class has a plausible wind; the pairing is not read from the Pasquill table, which was not read"}
+  wind_profile_exponent:
+    {value: {A: 0.07, B: 0.07, C: 0.10, D: 0.15, E: 0.35, F: 0.55}, unit: "-", tag: b, name_fa: "نمای قانون توانی باد با ارتفاع در هر رده، زمین باز", ledger: A-761, source: "Hanna, Briggs, Hosker (1982), Table 4.6 (Irwin), rural; opened 2026-12-23", note: "power-law u(z)=u10 (z/10)^p"}
+  mixing_height:
+    {value: {D: 800.0, B: 1500.0, C: 1200.0, E: 300.0, F: 200.0}, unit: m, tag: c, name_fa: "ارتفاع لایه آمیزش آموزشی هر رده", ledger: A-762, note: "teaching values; only lesson on the mixing lid uses them"}
+
+stack:
+  title_fa: "دودکش و ساختمان آموزشی (فصل ۳۹)"
+  geometry:
+    {value: {stack_height_m: 30.0, stack_diameter_m: 1.0, exit_velocity_m_s: 8.0, exit_temperature_K: 300.0, ambient_temperature_K: 288.0, building_height_m: 15.0, building_width_m: 30.0, wake_c: 0.5}, unit: "m; m/s; K", tag: c, name_fa: "دودکش ۳۰ متری با قطر یک متر و ساختمان ۱۵ در ۳۰ متر برای نمونه‌های فصل", ledger: A-763, note: "generic; not the Homayoun stack; wake_c is a recalled Gifford wake factor and is a teaching assumption"}
+  briggs:
+    {value: {buoyant_coeff: 1.6, momentum_coeff: 3.0, xstar_coeff: 14.0, xfinal_over_xstar: 3.5}, unit: "-", tag: c, name_fa: "ضرایب خیز ستون: دو ضریب از مرجع خوانده‌شده و فاصله پایان خیز آموزشی", ledger: A-764, note: "1.6 (within 40 percent) and 3 d (w/u - 1) read in Hanna, Briggs, Hosker (1982), Eqs. 2.15 and 2.26 (no verifying data for the jet); the end of the rise 3.5 x*, x* = 14 F^(5/8), is recalled and not read, so the group stays c"}
+
+source_term:
+  title_fa: "عبارت چشمه آموزشی (فصل ۳۹)"
+  history:
+    {value: {cycles: 7, outage_d: 7.0, hold_h: 1.0, element_share: 0.04}, unit: "cycles; d; h; -", tag: c, name_fa: "سابقه کاری آموزشی هسته (هفت چرخه با فاصله هفت‌روزه)، تأخیر تا رهایش یک ساعت، سهم یک مجموعه سوخت از ۲۵ جایگاه", ledger: A-765, note: "cycle length 40.14 FPD is read from Chapter 14 via Chapter 22; the count of seven cycles and the one-hour hold are teaching choices; element share = 1/25"}
+  release_fraction:
+    {value: {RC1: {noble: 0.03, halogen: 0.02, alkali: 0.02, tellurium: 0.001, other: 0.0001}, RC2: {noble: 1.0, halogen: 0.5, alkali: 0.4, tellurium: 0.2, other: 0.01}}, unit: "-", tag: c, name_fa: "کسر رهایش از سوخت به سامانه خنک‌کننده در دو رده رهایش آموزشی: RC1، ذوب حدود سه درصد سوخت یک مجموعه، و RC2، ذوب همه سوخت یک مجموعه", ledger: A-766, note: "teaching values; IAEA Safety Reports Series No. 53 (2008), opened 2026-12-23, lists for plate-fuel analyses noble 100 percent and iodine 27 to 50 percent of the damaged or molten fuel; not a source term of any facility, standard or code"}
+  pool_retention:
+    {value: {noble: 1.0, halogen: 100.0, alkali: 1000.0, tellurium: 1000.0, other: 1000.0}, unit: "decontamination factor", tag: c, name_fa: "ضریب دکونتامیناسیون آموزشی عبور از آب استخر برای هر گروه", ledger: A-767, note: "teaching; SRS 53: plate-fuel analyses let 1e-4 to 5e-3 of the iodine out of the water; its TRIGA-type analysis, with 10 percent organic iodine, lets 0.11 out; so a factor of 100 is not an upper bound"}
+  confinement:
+    {value: {volume_m3: 6000.0, vent_rate_per_h: 1.0, isolated_leak_per_h: 0.1}, unit: "m3; 1/h", tag: c, name_fa: "حجم آزاد تالار آموزشی و نرخ تهویه یا نشتی آن", ledger: A-768, note: "generic hall; not the Homayoun hall"}
+  filter:
+    {value: {noble: 0.0, halogen: 0.95, alkali: 0.999, tellurium: 0.999, other: 0.999}, unit: "-", tag: c, name_fa: "کارایی آموزشی فیلتر برای هر گروه", ledger: A-769, note: "teaching; analyses quoted in SRS 53 use 97.5 percent (organic iodine) to 99.99 percent"}
+  hall_deposition:
+    {value: {iodine_inorganic_per_s: 3.85e-5, leak_low_per_d: 0.03}, unit: "1/s; 1/d", tag: b, name_fa: "نرخ کم شدن ید غیرآلی از هوای تالار با نشستن روی سطح‌ها، و یک نشت کند؛ فقط برای مقایسه", source: "IAEA Safety Reports Series No. 53 (2008), Tables 20 and 21; opened 2026-12-23", note: "used only to show what the chain leaves out; the chain itself has no deposition in the hall"}
+  pool_noble:
+    {value: {assumed: 0.02, tests: [0.005, 0.015], expelled: 0.4}, unit: "share reaching the hall", tag: b, name_fa: "سهم گاز نجیب که از آب استخر به هوا می‌رسد: فرض یک تحلیل، دو اندازه‌گیری، و حالتی که آب بیرون رانده شود", source: "IAEA Safety Reports Series No. 53 (2008), App. V.4; opened 2026-12-23", note: "the chain keeps 1 (as the analysis of its Table 19 does); this group shows the other side"}
+  deposition_velocity:
+    {value: {noble: 0.0, halogen: 0.005, alkali: 0.002, tellurium: 0.002, other: 0.002}, unit: "m/s", tag: c, name_fa: "سرعت نشست خشک آموزشی هر گروه", ledger: A-770, note: "teaching magnitudes, not read from a document"}
+
+ar41:
+  title_fa: "آرگون ۴۱ در تهویه (فصل ۳۹)"
+  hall:
+    {value: {volume_m3: 5000.0, vent_rate_per_h: 1.0}, unit: "m3; 1/h", tag: c, name_fa: "حجم هوای در معرض و آهنگ تهویه برای آرگون ۴۱", ledger: A-771, note: "generic; the Ar-41 production rate itself is Chapter 32's integrated beam-tube value, read by name"}
+
+dose_model:
+  title_fa: "پارامترهای دز آموزشی (فصل ۳۹)"
+  thyroid:
+    {value: {uptake_fraction: 0.3, mass_kg: 0.020, biological_half_life_d: 80.0, beta_absorbed_fraction: 1.0, gamma_absorbed_fraction: 0.05}, unit: "-; kg; d", tag: c, name_fa: "مدل زیست‌سینتیک ساده تیروئید برای ید ۱۳۱ و ۱۳۳ و ۱۳۵ (آموزشی)", ledger: A-772, note: "teaching; the book holds no ICRP inhalation or ingestion coefficient, so the chapter derives a coefficient from these"}
+  inhalation_other:
+    {value: {whole_body_mass_kg: 70.0, retained_fraction: 0.25, effective_half_life_d: 30.0, photon_absorbed_fraction: 0.3, ba137m_branch: 0.9469945}, unit: "-", tag: c, name_fa: "مدل ساده بدن‌کل برای سزیم و ذرات (آموزشی)", ledger: A-773, note: "teaching; ba137m_branch is the ENDF Cs-137 -> Ba-137m branch quoted by Chapter 32 (read there, tag b of that chapter)"}
+  ground:
+    {value: {stay_h: 24.0, shielding_factor: 0.7, roughness_factor: 0.7, photon_energy_cap_MeV: 0.7, detector_height_m: 1.0}, unit: "h; -", tag: c, name_fa: "ماندن ۲۴ ساعت، ضریب پناه ۰٫۷، ضریب زبری ۰٫۷، سقف انرژی مؤثر فوتون ۰٫۷ مگاالکترون‌ولت و ارتفاع آشکارساز یک متر برای دز زمین‌تابی (آموزشی)", ledger: A-774, note: "teaching; each nuclide is represented by photons of energy min(E_gamma per decay, cap), their number set so the energy per decay is kept"}
+  milk:
+    {value: {interception: 0.3, yield_kg_m2: 0.7, cow_intake_kg_d: 50.0, milk_transfer_d_per_L: 0.005, child_milk_L_d: 0.5, weathering_half_life_d: 14.0}, unit: "-", tag: c, name_fa: "زنجیره علف-گاو-شیر ساده (آموزشی)", ledger: A-775, note: "teaching values; none read from a document"}
+  receptors:
+    {value: {distances_m: [100.0, 200.0, 300.0, 500.0, 1000.0, 2000.0, 5000.0], reference_m: 300.0}, unit: m, tag: c, name_fa: "فاصله‌های گیرنده و فاصله مرجع ۳۰۰ متر", ledger: A-776, note: "the 300 m reference is a naming convenience; it is NOT a site boundary of the campus"}
+
+wind_rose:
+  title_fa: "رز باد ساختگی ۱۶ قطاعی برای میانگین سالانه (فصل ۳۹)"
+  sectors:
+    {value: {freq: [0.04, 0.05, 0.07, 0.09, 0.10, 0.08, 0.06, 0.05, 0.05, 0.06, 0.09, 0.10, 0.07, 0.04, 0.03, 0.02], class_share: {B: 0.08, C: 0.17, D: 0.45, E: 0.15, F: 0.15}}, unit: "-", tag: c, name_fa: "بسامد جهت باد در ۱۶ قطاع (جمع ۱)، سهم رده‌های پایداری؛ همه ساختگی. باد هر رده همان `stability.met_cases` است", ledger: A-777, note: "freq = share of the year in which the wind blows TOWARD the sector (a weather service gives the direction it comes from); wind speed per class from stability.met_cases; fictional wind rose; a site needs several years of hourly data (outside this book)"}
+
+uncertainty:
+  title_fa: "عدم‌قطعیت‌های آموزشی ورودی (فصل ۳۹)"
+  gsd:
+    {value: {release_fraction: 3.0, retention: 2.0, sigma_z: 1.5, wind: 1.3, dose_coeff: 1.5, samples: 20000, seed: 39}, unit: "-", tag: c, name_fa: "انحراف هندسی ورودی‌های لگاریتم‌نرمال برای نمونه‌گیری مونت‌کارلو عدم‌قطعیت زنجیره", ledger: A-778, note: "teaching; seed 39"}
+
+monitoring:
+  title_fa: "نمونه‌برداری هوا و شمارش (آموزشی)"
+  air_sampler:
+    {value: {flow_m3_h: 1.0, hours: 168.0, efficiency: 0.03, gamma_yield: 0.8, background_counts: 250.0, count_s: 3600.0, z: 1.645}, unit: "-", tag: c, name_fa: "نمونه‌بردار هوا با شارش ۱ مترمکعب بر ساعت و یک هفته، بازده شمارش ۰٫۰۳، یک گاما با بازده ۰٫۸ و پس‌زمینه ۲۵۰ شمار", ledger: A-779, note: "teaching; the decision and detection limit follow the book's own rule (L_C = z sigma, L_D = 2 L_C) of Chapter 35, not a named standard"}
+
+inhalation_public:
+  title_fa: "ضریب‌های دز مؤثر متعهد تنفس برای بزرگسال (فصل ۳۹)"
+  effective:
+    {value: {I-131: 2.0e-8, I-132: 3.1e-10, I-133: 4.0e-9, I-134: 1.5e-10, I-135: 9.2e-10}, unit: "Sv/Bq", tag: b, name_fa: "دز مؤثر متعهد به ازای ورود، بخار ید عنصری، بزرگسال", source: "IAEA GSR Part 3 (2014), Table III.2G, elemental iodine, age over 17 a; opened 2026-12-23", note: "aerosol of fast absorption, Table III.2E: I-131 7.4e-9; methyl iodide 1.5e-8"}
+  other:
+    {value: {I-131_aerosol: 7.4e-9, I-131_methyl: 1.5e-8, I-131_infant_aerosol: 7.2e-8, Cs-137_F: 4.6e-9, F-18_low: 2.8e-11, F-18_high: 5.9e-11, C-11_dioxide: 2.2e-12}, unit: "Sv/Bq", tag: b, name_fa: "دز مؤثر متعهد به ازای ورود، شکل‌ها و نوکلئیدهای دیگر، بزرگسال مگر آنکه گفته شود", source: "IAEA GSR Part 3 (2014), Tables III.2E and III.2G; opened 2026-12-23"}
+  w_T_thyroid_of_coefficients:
+    {value: 0.05, unit: "-", tag: b, name_fa: "وزن بافت تیروئید در ضریب‌های منتشرشده (ICRP 60)", source: "IAEA Safety Reports Series No. 53 (2008), section 4.4.4 (weighting factor 0.05); IAEA GSR Part 3 para III.7 refers its tables to ICRP 119, based on ICRP 60; opened 2026-12-23/24", note: "for comparison with the one-organ model only; today's weight 0.04 is Chapter 35's"}
+  I-131_infant_vapour:
+    {value: 1.7e-7, unit: "Sv/Bq", tag: b, name_fa: "دز مؤثر متعهد تنفس بخار ید ۱۳۱، سن تا یک سال", source: "IAEA GSR Part 3 (2014), Table III.2G; opened 2026-12-24"}
+  submersion_Sv_d_per_Bq_m3:
+    {value: {Ar-41: 5.3e-9, Kr-85: 2.2e-11, Kr-85m: 5.9e-10, Kr-87: 3.4e-9, Kr-88: 8.4e-9, Xe-133: 1.2e-10, Xe-135: 9.6e-10}, unit: "Sv/d per Bq/m3", tag: b, name_fa: "آهنگ دز مؤثر در ابر بسیار بزرگ گاز نجیب، بزرگسال", source: "IAEA GSR Part 3 (2014), Table III.2H; opened 2026-12-23"}
+  natural_background_mSv_a:
+    {value: 2.4, unit: "mSv/a", tag: b, name_fa: "میانگین جهانی دز سالانه از چشمه‌های طبیعی، با رادون", source: "IAEA GSR Part 3 (2014), footnote 7, quoting UNSCEAR; opened 2026-12-23"}
+
+cyclotron_release:
+  title_fa: "رهایش سالانه آموزشی ساختمان سیکلوترون (فصل ۳۹)"
+  published:
+    {value: {C-11: 3.5e+11, F-18: 1.2e+11}, unit: "Bq/a", tag: b, name_fa: "رهایش سالانه کربن ۱۱ و فلوئور ۱۸ که یک پژوهش مدل‌سازی به کار برده است", source: "N. Terho, Modelling the Spread of Cyclotron Exhausts, master's thesis, Tampere University (2022); opened 2026-12-24", note: "the thesis quotes the values realised at a similar centre through a personal communication; not a value of the campus"}
+  teaching:
+    {value: {N-13: 5.0e+10, beam_hours_per_a: 1500.0, sector_frequency: 0.1, height_m: 34.0}, unit: "Bq/a; h/a; -; m", tag: c, name_fa: "رهایش سالانه نیتروژن ۱۳، ساعت‌های باریکه، سهم باد به سوی یک قطاع و ارتفاع مؤثر، همه آموزشی", ledger: A-771, note: "invented"}

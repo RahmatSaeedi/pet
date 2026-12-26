@@ -1,0 +1,31 @@
+Lesson d3: Faraday's law for aluminium (A-985)
+molar mass Al (book data) ........ 26.9815 g/mol
+density Al (book data) ........... 2.699 g/cm3
+1 uA/cm2 -> penetration .......... 10.8990 um/year
+
+j uA/cm2   um/year   years to eat the 0.38 mm clad
+    0.01      0.109         3486.6
+    0.10      1.090          348.7
+    1.00     10.899           34.9
+   10.00    108.990            3.5
+  100.00   1089.896            0.3
+
+area effect: the same charge through a smaller area
+anodic area fraction   1e+00: local j       0.1 uA/cm2 ->       1.09 um/year
+anodic area fraction   1e-02: local j      10.0 uA/cm2 ->     108.99 um/year
+anodic area fraction   1e-04: local j    1000.0 uA/cm2 ->   10898.96 um/year
+
+a uniform j over the whole core (meat strip only: lower bound on area)
+plates (21 x 23 + 4 x 17) ........ 551
+area of one plate, two faces of the meat strip .. 0.0756 m2
+total area ....................... 41.66 m2
+uniform j ........................ 0.10 uA/cm2
+total corrosion current .......... 41.66 mA
+equivalents per day .............. 0.0373 eq/d
+moles of Al per day .............. 0.0124 mol/d
+mass of Al per day ............... 0.3355 g/d
+penetration ...................... 1.090 um/year
+
+if the charge were carried by a +1 ion (z = 1) the same current gives
+  equivalents per day (unchanged) .. 0.0373 eq/d
+  mass rate per z = 1 of molar mass 26.98 .. 1.0065 g/d

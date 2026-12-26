@@ -1,0 +1,25 @@
+mean resistance for beta = 3 ..... 304.629 kN
+sd of resistance ................. 30.463 kN
+sd of total load ................. 23.065 kN
+
+load   mean    sd   alpha   design   gamma=design/mean
+D     100.00   8.00  0.2094  105.025     1.0502
+L      60.00  18.00  0.4711   85.438     1.4240
+W      30.00  12.00  0.3141   41.306     1.3769
+R     304.63  30.46  0.7973  231.769     0.7608
+sum of alpha^2 (must be 1) ....... 1.000000
+sum of design loads .............. 231.769 kN
+design resistance R* ............. 231.769 kN
+
+stand-alone design values (D + one variable load, same beta, same R COV)
+L: design value alone   90.005  gamma 1.5001  alpha 0.5556
+W: design value alone   47.221  gamma 1.5740  alpha 0.4784
+D* + alone values of L and W ..... 242.250 kN
+joint design total ............... 231.769 kN
+ratio naive / joint .............. 1.0452
+
+P_f by sampling .................. 1.3215e-03
+standard error of that estimate .. 2.57e-05
+n samples ........................ 2000000
+P_f = Phi(-beta) ................. 1.3499e-03
+difference in standard errors .... -1.11

@@ -1,0 +1,23 @@
+Lesson i-ledger: exposure per CDR year, core average unless named
+CDR year at power ................ 301.4 FPD
+fast fluence E > 0.1 MeV ......... 2.473e+21 n/cm2
+fast fluence E > 1 MeV ........... 1.493e+21 n/cm2
+ANL group 1 fluence (> 5.531 keV) .. 2.941e+21 n/cm2
+dpa in aluminium (NRT) ........... 3.806
+thermal fluence, flux trap ....... 4.137e+21 n/cm2
+thermal fluence, in-core ......... 8.183e+20 n/cm2
+thermal fluence, graphite reflector .. 1.562e+21 n/cm2
+thermal fluence, pneumatic ....... 2.604e+20 n/cm2
+Monitor Al-27(n,alpha)Na-24 read into the ledger cuts
+rate per Al atom, core model ..... 5.9522e-14 1/s
+spectrum      sig_eff >0.1 mb  sig_eff >1 mb
+------------  ---------------  -------------
+core model             0.6267         1.0383
+fission only           0.7294         1.0385
+core: phi(>0.1) from fission factor / true .. 0.859
+core: phi(>1) from fission factor / true .. 1.000
+monitor reactions per Al atom in a CDR year .. 1.550e-06
+share of year-end activity made in the last 3 d (constant rate, 365 d)
+  Al-27(n,a)Na-24, T1/2 0.6232 d .. 0.964
+  Ni-58(n,p)Co-58, T1/2 70.86 d .. 0.030
+  Fe-54(n,p)Mn-54, T1/2 312.2 d .. 0.012

@@ -1,0 +1,87 @@
+Vault wall after the pour (thickness: Chapter 34)
+each run ends when the mean excess is below 0.5 % of its peak
+L = 0.300 m
+      peak   12.115    t_peak    0.790 mean_peak   10.880    t_mean    0.780
+      dmax    3.707    t_dmax    0.810     mid14    0.061    face14    0.042
+    mean14    0.054    t_half    2.330   t_tenth    4.790     t_end    9.280
+    strain   28.287    held14   28.146       s14    0.395     s_end    0.395
+L = 0.500 m
+      peak   19.108    t_peak    1.160 mean_peak   16.419    t_mean    1.140
+      dmax    8.087    t_dmax    1.200     mid14    0.096    face14    0.054
+    mean14    0.082    t_half    3.130   t_tenth    5.850     t_end   10.440
+    strain   42.689    held14   42.476       s14    0.580     s_end    0.580
+L = 1.000 m
+      peak   32.864    t_peak    1.960 mean_peak   26.465    t_mean    1.880
+      dmax   19.479    t_dmax    2.090     mid14    0.600    face14    0.225
+    mean14    0.468    t_half    5.150   t_tenth    9.630     t_end   17.130
+    strain   68.808    held14   67.590       s14    0.851     s_end    0.871
+L = 1.500 m
+      peak   42.145    t_peak    2.670 mean_peak   32.922    t_mean    2.460
+      dmax   28.764    t_dmax    2.910     mid14    5.509    face14    1.543
+    mean14    4.110    t_half    7.350   t_tenth   15.050     t_end   29.070
+    strain   85.597    held14   74.912       s14    0.828     s_end    1.065
+L = 2.029 m
+      peak   48.583    t_peak    3.380 mean_peak   37.504    t_mean    2.960
+      dmax   35.941    t_dmax    3.760     mid14   15.512    face14    3.421
+    mean14   11.220    t_half    9.970   t_tenth   22.550     t_end   45.910
+    strain   97.509    held14   68.338       s14    0.554     s_end    1.231
+L = 3.000 m
+      peak   55.083    t_peak    4.610 mean_peak   42.778    t_mean    3.630
+      dmax   44.077    t_dmax    5.330     mid14   34.241    face14    5.431
+    mean14   23.971    t_half   15.780   t_tenth   40.800     t_end   87.390
+    strain  111.223    held14   48.898       s14   -0.031     s_end    1.464
+vault wall thickness (m) ......... 2.0286
+t^2/(pi^2 a) (d) ................. 5.746
+strain capacity at 14 d (1e-6) ... 105.31
+R at which held strain at 14 d reaches capacity .. 0.616
+R at which final held strain reaches capacity at 28 d .. 0.505
+one change at a time (vault wall)
+  film 5     peak  50.291 mean  41.262 diff  29.530
+             mean14  16.548 strain  107.28 held14   64.26
+  film 20    peak  47.348 mean  34.813 diff  40.279
+             mean14   8.449 strain   90.51 held14   68.54
+  tau 1.0 d  peak  52.591 mean  41.226 diff  38.675
+             mean14  10.399 strain  107.19 held14   80.15
+  tau 2.5 d  peak  42.450 mean  32.357 diff  31.564
+             mean14  13.056 strain   84.13 held14   50.18
+  grid 120   peak  48.587 mean  37.510 diff  35.943
+             mean14  11.221 strain   97.53 held14   68.35
+two cooling faces with film: exact slowest time constant (d)
+  0.30 m 0.460   vault 7.796   ratio 17.0
+  short cut (t+2k/h)^2/(pi^2 a): 0.572   7.833
+  ratio of the times to a tenth of the mean peak: 4.71
+heat balance at the time of the mean peak (share of all the heat)
+  L 0.300: day 0.78 made 0.405 stored 0.180 left 0.226
+  L 2.029: day 2.96 made 0.861 stored 0.620 left 0.241
+cracking: three concretes, tensile strain at cracking (1e-6)
+  lesson concrete 2.5/28 000 .. 89.3
+  article (day 3, 14, 28) ..... 66.0 105.3 123.0
+  Florida 3.303/25.213, 28 d .. 131.0
+fall of the mean needed, lesson concrete, K1 R = 0.26 (K) .. 34.3
+  L 0.300: fall of the mean to day 14 10.83 K, to the end 10.88 K
+  L 2.029: fall of the mean to day 14 26.28 K, to the end 37.50 K
+vault wall passes the lesson value on day .. 23.9
+R with which it would pass it on day 14 .. 0.523
+hard test, 0.30 m fully held (R = 1): final 70.7, day 14 70.4
+stress route: final stress at R = 0.4 and R that would reach 3.303 MPa
+  L 2.029: 1.231 MPa, R = 1 gives 3.08, R needed 1.07
+  L 3.000: 1.464 MPa, R = 1 gives 3.66, R needed 0.90
+  day 14, vault / thin: strain 2.43, stress 1.40
+wall of 2.40 m (exercise 14)
+  mean_peak 39.88 t_mean 3.24 dmax 39.68 strain 103.68 held14 60.73
+measured block: side U 0.656 W/(m2 K)
+  fitted heat 48.84 K, fitted tau 0.24 d, peak at 19.9 h
+  h   computed  measured   excess over 23 C: computed measured  diff K  diff %
+   20    67.20     67.2              44.20      44.2    -0.00    -0.0
+   60    57.35     60.1              34.35      37.1    -2.75    -7.4
+  100    48.87     51.2              25.87      28.2    -2.33    -8.3
+  140    42.62     43.8              19.62      20.8    -1.18    -5.7
+  200    36.01     36.2              13.01      13.2    -0.19    -1.5
+  240    32.89     32.6               9.89       9.6     0.29     3.0
+  288    30.12     29.4               7.12       6.4     0.72    11.3
+share of the heat that left through the four sides .. 0.460
+radiation, upper estimates (Chapter 34: 3.21e12 n/s, 2 m, 1000 h/a)
+energy flux if all energy lands (W/m2) .. 0.111
+neutron flux at 2 m (1/cm2 s) .... 6.386e+06
+neutrons per cm2 in 40 a ......... 9.196e+14
+hydration heat of the wall, one side (W/m2, first day mean) .. 699.8

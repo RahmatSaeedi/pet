@@ -1,0 +1,23 @@
+Lutetium target, 7 d in the trap, per mg of element Lu
+theta176  A_EOB GBq/mg  vs natural  theta ratio  mg for 5 TBq  N s=0.1 mg/cm2
+--------  ------------  ----------  -----------  ------------  --------------
+0.02586          21.78        1.00         1.00         229.6           285.8
+0.60000          498.3       22.88        23.20         10.03           15.18
+0.99000            822       37.74        38.28         6.083           9.239
+vs natural includes Lu-175 ingrowth; theta ratio is the atom ratio;
+N s = atoms per cm2 x cross section averaged over the Maxwell flux
+(311 K, with g of Lu-176, Lu-175 included); perpendicular beam
+
+Ytterbium target, 1 g of element Yb, 7 d in the trap
+theta176  A_EOB GBq  vs natural
+--------  ---------  ----------
+0.12887       110.3        1.00
+0.97000       830.4        7.53
+0.99500       851.8        7.72
+Yb-174 held at the Chapter 25 value; the carrier effect of the
+neighbours is in the carrier lesson, not here
+
+Natural Lu: the product comes from the minor isotope
+abundance of Lu-175 .............. 0.97414
+abundance of Lu-176 .............. 0.02586
+Lu-176 atoms per Lu-175 atom ..... 0.02655

@@ -1,0 +1,19 @@
+P(TOP) exact ..................... 4.13635e-04
+
+event         p   Birnbaum      FV       RAW     RRW  criticality
+-----  --------  ---------  ------  --------  ------  -----------
+CCF    3.00e-04  9.999e-01  0.7252  2.42e+03  3.6389       0.7252
+ELEC   1.00e-04  9.997e-01  0.2417  2.42e+03  1.3187       0.2417
+PA     2.70e-03  3.692e-03  0.0241       9.9  1.0247       0.0241
+VA     1.00e-03  3.686e-03  0.0089       9.9  1.0090       0.0089
+
+hand route for PA: cut sets containing PA are {PA,PB} and {PA,VB}
+FV(PA), rare-event cut-set form .. 0.0241
+FV(PA), exact .................... 0.0241
+Birnbaum(PA) ~ P(PB) + P(VB) ..... 3.7000e-03
+Birnbaum(PA), exact .............. 3.6921e-03
+
+rankings by measure (equal-probability events form ties, shown with =)
+order by FV ...................... CCF > ELEC > PA = PB > VA = VB
+order by RAW ..................... CCF = ELEC > PA = PB = VA = VB
+order by B ....................... CCF > ELEC > PA = PB > VA = VB

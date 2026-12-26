@@ -1,0 +1,84 @@
+# سامانه‌های جانبی: هوای فشرده، انتقال پنوماتیک، گازها و جابه‌جایی بار {#sec-ch56}
+
+<!--
+  Chapter 56 (v5, readability rewrite). Plan and log: outline/plans/ch56-rewrite.md. Companion: companion/ch56/.
+  Ids of this chapter (ledger only, never in reader text): A-1100...A-1119; U-550...U-559.
+-->
+
+{{< include /chapters/56/_56-a-goals.qmd >}}
+
+## نظریه {#sec-ch56-theory}
+
+{{< include /chapters/56/_56-b-map.qmd >}}
+
+### هوای فشرده: یک ذخیره {#sec-ch56-c}
+
+{{< include /chapters/56/_56-c-demand.qmd >}}
+
+{{< include /chapters/56/_56-c-receiver.qmd >}}
+
+{{< include /chapters/56/_56-e-flow.qmd >}}
+
+{{< include /chapters/56/_56-c-moisture.qmd >}}
+
+{{< include /chapters/56/_56-c-quality.qmd >}}
+
+{{< include /chapters/56/_56-c-fail.qmd >}}
+
+### انتقال پنوماتیک {#sec-ch56-d}
+
+{{< include /chapters/56/_56-d-pipe.qmd >}}
+
+{{< include /chapters/56/_56-d-shot.qmd >}}
+
+{{< include /chapters/56/_56-d-motion.qmd >}}
+
+### گاز در سیلندر، محفظه و اتاق {#sec-ch56-e}
+
+{{< include /chapters/56/_56-e-ideal.qmd >}}
+
+{{< include /chapters/56/_56-e-purge.qmd >}}
+
+{{< include /chapters/56/_56-e-room.qmd >}}
+
+### انرژی و نیرو در جابه‌جایی بار {#sec-ch56-f}
+
+{{< include /chapters/56/_56-f-why.qmd >}}
+
+{{< include /chapters/56/_56-f-dyn.qmd >}}
+
+{{< include /chapters/56/_56-f-water.qmd >}}
+
+{{< include /chapters/56/_56-f-matrix.qmd >}}
+
+### گاز در آزمایشگاه {#sec-ch56-g}
+
+{{< include /chapters/56/_56-g-use.qmd >}}
+
+{{< include /chapters/56/_56-g-purity.qmd >}}
+
+{{< include /chapters/56/_56-g-flam.qmd >}}
+
+{{< include /chapters/56/_56-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch56-examples}
+
+{{< include /chapters/56/_56-m-examples.qmd >}}
+
+{{< include /chapters/56/_56-u-homayoun.qmd >}}
+
+{{< include /chapters/56/_56-w-pitfalls.qmd >}}
+
+{{< include /chapters/56/_56-w2-summary.qmd >}}
+
+{{< include /chapters/56/_56-x-exercises.qmd >}}
+
+{{< include /chapters/56/_56-v1-data.qmd >}}
+
+{{< include /chapters/56/_56-v-tools.qmd >}}
+
+{{< include /chapters/56/_56-y-references.qmd >}}
+
+{{< include /chapters/56/_56-z-scope.qmd >}}
+
+{{< include /chapters/56/_56-zz-ds9.qmd >}}

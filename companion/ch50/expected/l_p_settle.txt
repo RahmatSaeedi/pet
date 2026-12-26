@@ -1,0 +1,14 @@
+Lesson d6: grains in still water, and the race between floor and filter
+water at 38 C .................... rho 993.0 kg/m3, mu 0.6793 mPa s
+grain um   speed m/s     mm/h     5 m takes h   floor share
+     1   1.610e-06        5.8     862.54    0.030
+     2   6.441e-06       23.2     215.63    0.110
+     5   4.026e-05      144.9      34.50    0.436
+    10   1.610e-04      579.7       8.63    0.756
+    20   6.441e-04     2318.7       2.16    0.925
+    50   4.026e-03    14492.2       0.35    0.987
+grain for which floor and filter take equal shares .. 5.69 um
+Reynolds number of the 50 um grain .. 0.294
+deposit of 1 mg/L over 5 m ....... 0.50 mg/cm2
+mass of one 10 um grain .......... 1.571 ng
+grains per cm2 ................... 3.183e+05

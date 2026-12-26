@@ -1,0 +1,18 @@
+% Chapter 30: fitted full-energy-peak efficiency with a +-2u band, the
+% calibration points and the (teaching) true curve.
+% Data: diagrams/data/ch30-efficiency.csv, ch30-eff-points.csv (l_d_efficiency.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=40, xmax=1500, ymin=1e-3, ymax=6e-2,
+      xlabel={انرژی (keV)}, ylabel={بازده قله $\varepsilon$}, legend style={legend columns=2}]
+    \addplot[name path=lo, draw=none, forget plot] table[x=E, y=lo, col sep=comma] {data/ch30-efficiency.csv};
+    \addplot[name path=hi, draw=none, forget plot] table[x=E, y=hi, col sep=comma] {data/ch30-efficiency.csv};
+    \addplot[c1!25, area legend] fill between[of=lo and hi];
+    \addplot[s1] table[x=E, y=fit, col sep=comma] {data/ch30-efficiency.csv};
+    \addplot[s2] table[x=E, y=true, col sep=comma] {data/ch30-efficiency.csv};
+    \addplot[only marks, mark=*, mark size=1.6pt, color=cInk] table[x=E, y=eps, col sep=comma] {data/ch30-eff-points.csv};
+    \legend{عدم قطعیت برازش، $\pm2u$, برازش درجه چهار, بازده درست, خط‌های کالیبراسیون}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

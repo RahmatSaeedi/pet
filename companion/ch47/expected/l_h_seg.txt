@@ -1,0 +1,31 @@
+storm duration ................... 40 min
+intensity i(40 min) .............. 58.501 mm/h
+rainfall depth ................... 39.001 mm
+
+apron area / site area ........... 900 m2 / 42093
+apron share of the site area ..... 0.02138
+runoff volume from the apron ..... 31.591 m3
+runoff volume from the whole site .. 999.78 m3
+ratio site / apron ............... 31.648
+
+an F-18 spill of 2000 MBq washed off in this storm
+                         segregated      mixed into the site drain
+  volume to hold m3           31.59            999.78
+  concentration Bq/m3     6.331e+07         2.000e+06
+  hold time to Cr  h         23.103            13.985
+  C / detection conc.       76881.6            2429.3
+  volume x hold time          729.8           13982.0  m3 h
+extra decay time bought by dilution .. 9.118 h
+volume penalty of dilution ....... 31.648
+
+smaller uncovered apron (the rest roofed and drained clean)
+  uncovered m2   volume m3   hold volume as share of the 900 m2 case
+        900         31.59        1.0000
+        600         21.06        0.6667
+        300         10.53        0.3333
+        150          5.27        0.1667
+
+first-flush rule of thumb: volume for the first d mm over the apron
+   2.0 mm ->   1.620 m3
+   5.0 mm ->   4.050 m3
+  10.0 mm ->   8.100 m3

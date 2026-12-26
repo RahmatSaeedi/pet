@@ -1,0 +1,41 @@
+ten phi' values (generated, true mean 33.0 deg, true sd 2.5 deg), seed 473
+  31.8  34.8  35.7  33.4  32.7  32.1  33.6  31.4  33.8  33.3
+sample mean ...................... 33.240 deg
+sample sd (n-1) .................. 1.353 deg
+t (0.95, 9) ...................... 1.8331
+cautious mean  m - t s/sqrt(n) ... 32.456 deg
+cautious fractile  m - t s sqrt(1+1/n) .. 30.639 deg
+naive fractile  m - 1.645 s ...... 31.015 deg
+
+   n   t(0.95,n-1)   k_mean = t/sqrt(n)   k_frac = t sqrt(1+1/n)
+    3      2.9200           1.6859           3.3717
+    4      2.3534           1.1767           2.6311
+    6      2.0150           0.8226           2.1765
+   10      1.8331           0.5797           1.9226
+   20      1.7291           0.3866           1.7718
+   30      1.6991           0.3102           1.7272
+  100      1.6604           0.1660           1.6687
+
+Monte Carlo, N = 200000 samples of n = 10
+P(cautious mean <= true mean) .... 0.9497
+standard error ................... 0.0005
+P(next test >= cautious fractile) .. 0.9500
+standard error ................... 0.0005
+same for the naive fractile ...... 0.9243
+
+grid spacing 40 m on 200 x 120 m: 6 x 4 = 24 boreholes
+  d/s    P(hit) formula   MC       se(MC)
+  0.100     0.00785    0.00808  0.00020
+  0.200     0.03142    0.03231  0.00040
+  0.300     0.07069    0.07204  0.00058
+  0.500     0.19635    0.19851  0.00089
+  0.750     0.44179    0.44281  0.00111
+  1.000     0.78540    0.78443  0.00092
+  1.200     0.95079    0.95110  0.00048
+  1.414     1.00000    1.00000  0.00000
+lens 12 m on 40 m grid ........... 0.07069
+expected pockets found if 5 pockets .. 0.353
+spacing at which a 12 m lens is always hit .. 8.485 m
+spacing for P = 0.9 if the d <= s formula were used .. 11.210 m
+P(hit) at that spacing (d > s, so the formula fails) .. 0.8637
+spacing for P = 0.9 by solving the exact P(d, s) .. 10.760 m

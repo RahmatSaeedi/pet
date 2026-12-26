@@ -1,0 +1,22 @@
+nuclide  up min  acq min      b+  decays/MBq  pairs/MBq
+-------  ------  -------  ------  ----------  ---------
+F-18         60       20  0.9673   7.718e+08  7.466e+08
+Ga-68        60       20  0.8891   5.871e+08  5.220e+08
+C-11         20       20  0.9977   4.406e+08  4.396e+08
+Rb-82       1.5        5  0.9540   4.459e+07  4.254e+07
+Cu-64        60       20  0.1749   1.126e+09  1.969e+08
+Zr-89      4320       30  0.2274   9.504e+08  2.161e+08
+decays and pairs during the acquisition per MBq injected
+
+nuclide  b_F/b_X  W_F/W_X  A x F-18  rate at 60 min
+-------  -------  -------  --------  --------------
+F-18       1.000    1.000      1.00            1.00
+Ga-68      1.088    1.315      1.43            1.38
+C-11       0.970    1.752      1.70               -
+Rb-82      1.014   17.309     17.55               -
+Cu-64      5.531    0.685      3.79            4.00
+Zr-89      4.254    0.812      3.45               -
+A x F-18 = injected activity for the F-18 number of pairs
+         = (positrons per decay) x (timing) factors
+rate at 60 min = activity factor for the same instantaneous
+positron rate at scan start (60-min uptake protocols only)

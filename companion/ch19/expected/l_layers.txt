@@ -1,0 +1,20 @@
+oxide conductivity (Griess 1961) .. 2.250 W/(m K)
+  its 1-sigma .................... 0.346 W/(m K)
+clad / oxide conductivity ........ 80.0
+spec hot spot, oxide band of Ch 24 (Pawel lower, Griess upper)
+band end                 oxide um  dT oxide K  T centre C  film share
+-----------------------  --------  ----------  ----------  ----------
+clean                       0.000        0.00       79.47       0.927
+1 cycle, Pawel              0.115        0.03       79.50       0.926
+1 cycle, Griess            11.870        3.05       82.52       0.855
+end of life, Pawel          0.729        0.19       79.66       0.922
+end of life, Griess        82.860       21.28      100.74       0.586
+1 cycle, mixed ref.        16.730        4.30       83.76       0.829
+end of life, mixed ref.   116.830       30.00      109.47       0.510
+imperfect meat/clad bond (contact conductance h_c), mean plate
+h_c W/m2K  dT contact K  T centre C
+---------  ------------  ----------
+1.0e+05           2.293       59.65
+3.0e+05           0.764       58.12
+1.0e+06           0.229       57.59
+clad-equivalent thickness of 10 um oxide .. 0.800 mm

@@ -1,0 +1,19 @@
+step of q''' ..................... 0.10
+centre rise at the end ........... 1.4501 K
+time to 63.2 % of the rise (FV) .. 0.0845 s
+new steady centre - old (FV) ..... 1.4546 K
+late-time decay time of the gap (FV) .. 0.0869 s
+half plate L = a + c ............. 0.635 mm
+mean rho c of the half plate ..... 2.2747e+06 J/(m3 K)
+series conductivity of the half plate .. 88.06 W/(m K)
+Biot number h L / k .............. 0.12267
+roots of lambda tan(lambda) = Bi and mode time constants
+mode    lambda      tau s
+----  --------  ---------
+1     0.343240  8.841e-02
+2     3.180147  1.030e-03
+3     6.302646  2.622e-04
+lumped L rho c / h ............... 0.0849 s
+lumped with conduction R (L rho c R_tot) .. 0.0904 s
+Ch 13 fuel-node time constant .... 0.0836 s
+conduction time a^2 rho c / k (meat) .. 2.701 ms

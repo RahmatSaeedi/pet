@@ -1,0 +1,18 @@
+% Chapter 8: rise of the shielded resonance integral of U-238 from 293.6 K to
+% 600 K, against the dilution cross section.
+% Data: diagrams/data/ch08-dopplergain.csv (companion/ch08/figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=60mm, xmode=log, xmin=5, xmax=1e6, ymin=0, ymax=15,
+      xtick={10,100,1000,10000,100000,1000000}, xticklabels={$10$,$10^{2}$,$10^{3}$,$10^{4}$,$10^{5}$,$10^{6}$},
+      ytick={0,3,...,15},
+      xlabel={سطح مقطع رقت، $\sigma_d$ ($\mathrm{b}$)}, ylabel={افزایش $I_\mathrm{eff}$ (درصد)}]
+    \addplot[s1] table[x=sd, y=gain, col sep=comma] {data/ch08-dopplergain.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c2] coordinates {(9.6,2.6) (837,11.8) (100000,1.2)};
+    \node[note, anchor=north west] at (axis cs:9,2.3) {سوخت ضخیم};
+    \node[note, anchor=south] at (axis cs:837,12.4) {مخلوط قلب همایون};
+    \node[note, anchor=south west] at (axis cs:90000,1.6) {نمونه رقیق};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,25 @@
+relative covariance of the twelve parameters, C = J U J^T:
+parameter   sd %
+---------  -----
+fuel D1    2.236
+fuel D2    2.236
+fuel Sa1   2.000
+fuel Sa2   0.251
+fuel nSf1  1.874
+fuel nSf2  0.512
+fuel S12   1.581
+water D1   2.236
+water D2   2.236
+water Sa1  5.000
+water Sa2  0.210
+water S12  1.581
+non-zero correlations (i < j):
+parameter i  parameter j     r_ij
+-----------  -----------  -------
+fuel D1         water D1  +0.8000
+fuel D2         water D2  +0.8000
+fuel Sa2       fuel nSf2  +0.3316
+fuel Sa2       water Sa2  +0.0602
+fuel nSf1      fuel nSf2  +0.2143
+fuel S12       water S12  +0.9000
+smallest / largest eigenvalue .... 4.338e-06  2.500e-03

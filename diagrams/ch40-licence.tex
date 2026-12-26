@@ -1,0 +1,14 @@
+% Chapter 40: who gains, who decides and who takes the dose.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkA, minimum width=36mm] (m) at (10,1.2) {مدیر\\تصمیم می‌گیرد، هزینه می‌دهد};
+  \node[blkA, minimum width=36mm] (a) at (10,-1.2) {آرش\\حساب می‌کند};
+  \fill[cInkB!55] (4.9,-2.1) rectangle (5.2,2.1); \node[note] at (5.05,2.45) {دیوار};
+  \node[blkWarn, minimum width=36mm] (n) at (0.9,0) {نگار\\دز را می‌گیرد};
+  \draw[flow] (m.west) -- (5.3,1.2); \draw[flow] (a.west) -- (5.3,-1.2);
+  \draw[flow, draw=c5] (4.8,0) -- (n.east);
+  \node[blkD, minimum width=52mm] (r) at (5.05,-3.6) {نهاد نظارتی: پیش از کار می‌پرسد\\و می‌تواند «نه» بگوید};
+  \draw[flowinfo] (r.north) -- (5.05,-2.2);
+\end{tikzpicture}}
+\end{document}

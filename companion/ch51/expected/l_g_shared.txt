@@ -1,0 +1,30 @@
+--- two equal small fans into one duct, no rooms (dp0 200, q0 0.2, a 300)
+  one fan alone: duct   35.50 Pa, flows 0.1538, sum 0.1538
+  two equal fans: duct   89.15 Pa, flows 0.1219 0.1219, sum 0.2438
+  old fan beside a strong one: duct  143.03 Pa, flows 0.0809 0.2279, sum
+      0.3088
+--- the day of the three rooms, real fans
+base
+  p    2.897   -5.425  -10.085 | duct   48.60 | fans  0.1200  0.0600
+  corr>lab  0.1341 lab>cell   0.0502 cell>out  -0.0098 lab>out  -0.0361
+cell filter x 1.5
+  p    3.081   -4.987   -8.759 | duct   46.35 | fans  0.1215  0.0543
+  corr>lab  0.1320 lab>cell   0.0451 cell>out  -0.0092 lab>out  -0.0346
+cell filter x 2.0
+  p    3.245   -4.608   -7.684 | duct   44.42 | fans  0.1227  0.0493
+  corr>lab  0.1302 lab>cell   0.0408 cell>out  -0.0086 lab>out  -0.0333
+cell filter x 3.0
+  p    3.515   -3.997   -6.091 | duct   41.34 | fans  0.1247  0.0413
+  corr>lab  0.1274 lab>cell   0.0336 cell>out  -0.0076 lab>out  -0.0310
+cell fan stopped, duct open
+  p    5.465   -0.082    1.049 | duct   18.39 | fans  0.1386 -0.0279
+  corr>lab  0.1095 lab>cell  -0.0247 cell>out   0.0032 lab>out  -0.0044
+cell fan stopped, damper closed
+  p    4.912   -1.121   -1.101 | duct   26.86 | fans  0.1338
+  corr>lab  0.1142 lab>cell  -0.0033 cell>out  -0.0033 lab>out  -0.0164
+both exhaust fans stopped, dampers closed
+  p   12.769   11.012   10.820 | duct    0.00 | fans  0.0000
+  corr>lab  0.0616 lab>cell   0.0102 cell>out   0.0102 lab>out   0.0514
+supply stopped
+  p   -7.634  -12.935  -16.775 | duct   46.16 | fans  0.1172  0.0582
+  corr>lab  0.1070 lab>cell   0.0455 cell>out  -0.0127 lab>out  -0.0557

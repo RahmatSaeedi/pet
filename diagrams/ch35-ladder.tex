@@ -1,0 +1,18 @@
+% Chapter 35: from joule per kilogram to a comparison; who supplies each step.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{st/.style={blk, minimum width=29mm, text width=27mm, minimum height=14mm, align=center}}
+  \node[st, draw=c1, fill=c1!9] (a) at (11.4,0) {دز جذبی\\$D$، گری};
+  \node[st, draw=c2, fill=c2!9] (b) at (7.6,0) {دز معادل\\$H_\mathrm{T}$، سیورت};
+  \node[st, draw=c3, fill=c3!10] (c) at (3.8,0) {دز مؤثر\\$E$، سیورت};
+  \node[st, draw=c4, fill=c4!8] (d) at (0,0) {دز جمعی\\$S$، نفر-سیورت};
+  \draw[flow] (a) -- node[above, note] {$\times w_\mathrm{R}$} (b);
+  \draw[flow] (b) -- node[above, note] {$\sum w_\mathrm{T}$} (c);
+  \draw[flow] (c) -- node[above, note] {$\sum$} (d);
+  \node[note, text=cInk] at (11.4,-1.35) {فیزیک:\\حساب یا اندازه‌گیری};
+  \node[note, text=cInk] at (7.6,-1.35) {انتخاب کمیسیون:\\نوع پرتو};
+  \node[note, text=cInk] at (3.8,-1.35) {انتخاب کمیسیون:\\نوع بافت};
+  \node[note, text=cInk] at (0,-1.35) {جمع روی آدم‌ها:\\فقط برای مقایسه};
+\end{tikzpicture}}
+\end{document}

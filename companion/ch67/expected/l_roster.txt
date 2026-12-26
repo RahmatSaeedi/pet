@@ -1,0 +1,26 @@
+12 duties: nine with one of three people, three with two of five; present
+  0.85, in a thin week 0.5, share of thin weeks 0.3
+present 0.850: one of three ...... 0.9966
+present 0.850: whole meeting ..... 0.964
+present 0.500: one of three ...... 0.8750
+present 0.500: whole meeting ..... 0.161
+present 0.745: one of three ...... 0.9834
+present 0.745: whole meeting ..... 0.818
+two kinds of week, whole meeting .. 0.723
+same mean attendance, independent .. 0.818
+one person each: two kinds of week .. 0.100
+one person each: same mean, independent .. 0.029
+people per duty n (needs one), 12 duties, both ways:
+n  two kinds  independent
+-  ---------  -----------
+1      0.100        0.029
+2      0.542        0.446
+3      0.733        0.818
+4      0.834        0.950
+5      0.904        0.987
+1 duties, two kinds of week minus independent, n = 1 to 5: +0.000 -0.026
+  -0.023 -0.015 -0.008
+12 duties, two kinds of week minus independent, n = 1 to 5: +0.070 +0.096
+  -0.086 -0.116 -0.083
+40 duties, two kinds of week minus independent, n = 1 to 5: +0.001 +0.214
+  +0.101 -0.135 -0.176

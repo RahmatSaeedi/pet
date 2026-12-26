@@ -1,0 +1,27 @@
+% Chapter 1: the hospital-B chain in one currency, minutes. Solid: real
+% minutes. Hatched: losses written as the minutes of decay that cost the same.
+% Numbers: companion/ch01/expected/lesson_minutes.txt (figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=0.043cm, y=1cm]
+  \newcommand{\solid}[4]{\fill[#3] (#1,0) rectangle (#1+#2,0.8); \draw[white, line width=0.8pt] (#1,0) rectangle (#1+#2,0.8);
+     \node[text=cInk] at (#1+#2/2,0.4) {#4};}
+  \newcommand{\ghost}[4]{\fill[#3] (#1,0) rectangle (#1+#2,0.8); \fill[pattern=north east lines, pattern color=white] (#1,0) rectangle (#1+#2,0.8);
+     \draw[white, line width=0.8pt] (#1,0) rectangle (#1+#2,0.8);}
+  \solid{0}{5}{c4!35}{}
+  \solid{5}{30}{c4!35}{$30$}
+  \solid{35}{40}{c3!35}{$40$}
+  \solid{75}{15}{cRule!90}{$15$}
+  \solid{90}{90}{c2!35}{$90$}
+  \solid{180}{60}{cGridline}{$60$}
+  \ghost{240}{8.1}{c5!60}{}
+  \ghost{248.1}{50.9}{c5!60}{}
+  \ghost{299}{3.2}{c5!60}{}
+  \ghost{302.2}{8.1}{c5!60}{}
+  \foreach \x/\t in {20/{سنتز}, 55/{کنترل کیفیت}, 135/{جاده}, 210/{انتظار}, 273/{بازده سنتز}}
+    \node[text=cInkB] at (\x,-0.28) {\t};
+  \node[text=cInkB] at (273,-0.68) {($51$)};
+  \draw[decorate, decoration={brace, amplitude=2mm}] (0,0.95) -- (239.5,0.95) node[midway, above=2.5mm, text=cInk, font=\small\bfseries] {۲۴۰ دقیقه واقعی};
+  \draw[decorate, decoration={brace, amplitude=2mm}] (240.5,0.95) -- (310.3,0.95) node[midway, above=2.5mm, text=c5, font=\small\bfseries] {اتلاف‌ها: هم‌ارز ۷۰ دقیقه};
+\end{tikzpicture}}
+\end{document}

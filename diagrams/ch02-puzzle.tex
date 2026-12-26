@@ -1,0 +1,21 @@
+% Chapter 2: the 2 x 2 reconstruction puzzle. Numbers: companion/ch02/expected/figures.txt.
+\input{_preamble}
+\newcommand{\four}[6]{%  x, four values, title
+  \begin{scope}[shift={(#1,0)}]
+    \draw[cInkB, line width=0.8pt] (0,0) rectangle (2.4,2.4) (1.2,0) -- (1.2,2.4) (0,1.2) -- (2.4,1.2);
+    \node[font=\large, text=cInk] at (0.6,1.8) {#2}; \node[font=\large, text=cInk] at (1.8,1.8) {#3};
+    \node[font=\large, text=cInk] at (0.6,0.6) {#4}; \node[font=\large, text=cInk] at (1.8,0.6) {#5};
+    \node[font=\small, text=cInk] at (1.2,-0.95) {#6};
+  \end{scope}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \four{10.2}{?}{?}{?}{?}{فقط مجموع‌ها معلوم است}
+  \foreach \y/\v in {1.8/3,0.6/7} {\draw[c1, ->, line width=0.8pt] (12.7,\y) -- (13.2,\y); \node[text=cInk] at (13.45,\y) {$\v$};}
+  \foreach \x/\v in {0.6/4,1.8/6} {\draw[c1, ->, line width=0.8pt] (10.2+\x,-0.08) -- (10.2+\x,-0.36); \node[text=cInk, font=\small] at (10.42+\x,-0.28) {$\v$};}
+  \draw[c1, ->, line width=0.8pt] (10.1,2.5) -- (9.8,2.8); \node[text=cInk] at (9.6,2.95) {$5$};
+  \four{5.1}{$2.5$}{$2.5$}{$2.5$}{$2.5$}{حدس اول}
+  \four{0}{$1.1$}{$2.0$}{$3.0$}{$3.9$}{پس از یک دور}
+  \draw[flow] (9.5,1.2) -- (8.0,1.2);
+  \draw[flow] (4.6,1.2) -- node[above, font=\footnotesize, text=cInkB, align=center] {سطر، ستون،\\قطر} (2.9,1.2);
+\end{tikzpicture}}
+\end{document}

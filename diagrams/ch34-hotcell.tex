@@ -1,0 +1,16 @@
+% Chapter 34: dose rate from a 5 GBq vial, distance against lead. Numbers: companion/ch34/l_hotlab.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=0.14, xmax=1.1, ymin=0.2, ymax=1e5, xtick={0.15,0.3,0.6,1}, xticklabels={$0.15$,$0.3$,$0.6$,$1$}, xlabel={فاصله (متر)}, ylabel={آهنگ کرمای هوا ($\mathrm{\mu Gy/h}$)}]
+    \addplot[s2, domain=0.15:1] {672.6/x^2};
+    \addplot[s1, domain=0.15:1] {7.85/x^2};
+    \addplot[s3, domain=0.15:1] {0.328/x^2};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(0.3,7473) (0.6,1868) (0.3,87.2)};
+    \draw[flow, draw=cInkB] (axis cs:0.31,7000) -- (axis cs:0.585,2050); \draw[flow, draw=c5] (axis cs:0.3,6000) -- (axis cs:0.3,115);
+    \node[note, anchor=south west] at (axis cs:0.42,4300) {دو برابر فاصله: $4$ بار کمتر};
+    \node[note, anchor=west] at (axis cs:0.31,700) {$3$ سانتی‌متر سرب: $86$ بار کمتر};
+    \legend{بدون سرب, $30$ میلی‌متر, $50$ میلی‌متر}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

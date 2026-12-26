@@ -1,0 +1,24 @@
+% Chapter 17: thermal flux, thermal importance and the generalized importance
+% of R_t (fast and thermal) across the teaching slab, each normalised to its
+% largest magnitude. Data: diagrams/data/ch17-gamma.csv (lessons_e.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=47.4, ymin=-0.6, ymax=1.1,
+      xlabel={فاصله از مرکز تله شار (cm)},
+      ylabel={مقدار بهنجارشده},
+      legend columns=2]
+    \fill[c4!10] (axis cs:0,-0.6) rectangle (axis cs:3.85,1.1);
+    \fill[c1!8] (axis cs:3.85,-0.6) rectangle (axis cs:23.1,1.1);
+    \addplot[s1, mark=none] table[x=x, y=phi2, col sep=comma] {data/ch17-gamma.csv};
+    \addplot[s2, mark=none] table[x=x, y=ad2, col sep=comma] {data/ch17-gamma.csv};
+    \addplot[s3, mark=none] table[x=x, y=g2, col sep=comma] {data/ch17-gamma.csv};
+    \addplot[s4, mark=none] table[x=x, y=g1, col sep=comma] {data/ch17-gamma.csv};
+    \addplot[sInk, mark=none, domain=0:47.4, samples=2, forget plot] {0};
+    \legend{$\phi_2$, $\phi_2^\dagger$, $\Gamma_2$, $\Gamma_1$}
+    \node[note, anchor=south] at (axis cs:2.2,-0.58) {تله شار};
+    \node[note, anchor=south] at (axis cs:13.5,-0.58) {سوخت};
+    \node[note, anchor=south] at (axis cs:35,-0.58) {بازتابنده آب};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

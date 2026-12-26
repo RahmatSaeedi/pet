@@ -1,0 +1,20 @@
+% Chapter 23: one Compton scattering in a thin slab. The electron's energy
+% stays within millimetres; the scattered photon carries the rest away.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \fill[c4!12] (0,0) rectangle (3.2,3.2);
+  \draw[cInkB] (0,0) rectangle (3.2,3.2);
+  \node[note, anchor=north] at (1.6,-0.1) {تیغه نازک، ضخامت $dx$};
+  \draw[c2, line width=1pt, decorate, decoration={snake, amplitude=0.9mm, segment length=3mm}] (-3.0,1.6) -- (1.4,1.6);
+  \draw[c2, -{Stealth[length=2.2mm]}, line width=1pt] (1.3,1.6) -- (1.45,1.6);
+  \node[text=c2, anchor=south] at (-1.8,1.85) {فوتون، $E$};
+  \fill[cInk] (1.5,1.6) circle (0.6mm);
+  \draw[c2, line width=1pt, decorate, decoration={snake, amplitude=0.8mm, segment length=3mm}] (1.5,1.6) -- (5.6,3.4);
+  \draw[c2, -{Stealth[length=2.2mm]}, line width=1pt] (5.5,3.35) -- (5.65,3.42);
+  \node[text=c2, anchor=west, align=left] at (5.7,3.4) {فوتون پراکنده، $E'$\\ از تیغه می‌رود};
+  \draw[c5, line width=0.9pt] (1.5,1.6) .. controls (1.8,1.2) and (2.0,1.25) .. (2.1,0.95) .. controls (2.2,0.8) and (2.05,0.7) .. (2.2,0.55);
+  \node[text=c5, anchor=west, align=left] at (3.5,0.7) {الکترون، $E-E'$\\ همین‌جا گرما می‌شود};
+  \draw[cInkB, line width=0.4pt] (2.25,0.6) -- (3.45,0.7);
+\end{tikzpicture}}
+\end{document}

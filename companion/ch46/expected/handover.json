@@ -1,0 +1,298 @@
+{
+ "housner.reference_pool.impulsive_mass_fraction": {
+  "value": 0.62127471875567,
+  "unit": "-",
+  "note": "M_i/M from the exact potential-flow series (Lesson d2), pool 2L = 10 m, depth 7 m, width 4 m (c, A-1520); water density 1000 kg/m3 (a, Ch 2)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "housner.reference_pool.convective_mass_fraction_mode1": {
+  "value": 0.3596325010209796,
+  "unit": "-",
+  "note": "m_1/M of the first sloshing mode, pool 2L = 10 m, depth 7 m, width 4 m (c, A-1520)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "housner.reference_pool.sloshing_period_mode1": {
+  "value": 3.6239841706276557,
+  "unit": "s",
+  "note": "T_1 = 2 pi / sqrt(g k tanh(k h)), k = pi/(2L), pool 2L = 10 m, depth 7 m, width 4 m (c, A-1520); g = 9.80665 m/s2 (a, exact by definition)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "housner.reference_pool.surface_rise_per_unit_Sa_over_g": {
+  "value": 4.052847345693511,
+  "unit": "m",
+  "note": "peak first-mode surface rise at the wall per unit Sa/g, (8L/pi^2) with L = 5 m (c, A-1520)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "housner.reference_pool.impulsive_base_shear": {
+  "value": 511.78039253756447,
+  "unit": "kN",
+  "note": "M_i x Sa_i x g, pool 2L = 10 m, depth 7 m, width 4 m (c, A-1520); Sa impulsive 0.3 g, convective 0.1 g (c, A-1525)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "housner.reference_pool.convective_base_shear": {
+  "value": 98.75012185184691,
+  "unit": "kN",
+  "note": "m_1 x Sa_c x g, pool 2L = 10 m, depth 7 m, width 4 m (c, A-1520); Sa impulsive 0.3 g, convective 0.1 g (c, A-1525)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "hydrostatic.reference_pool.base_moment_per_metre": {
+  "value": 560.6134916666666,
+  "unit": "kN m/m",
+  "note": "rho g h^3 / 6 at the wall base, water depth 7 m (c, A-1520), rho 1000 kg/m3 (a, Ch 2)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "hydrostatic.reference_pool.uncracked_extreme_stress": {
+  "value": 1.4949693111111106,
+  "unit": "MPa",
+  "note": "6M/t^2, uncracked cantilever wall, depth 7 m and thickness 1.5 m (c, A-1520)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "wall.thermal_gradient.clamped_surface_stress": {
+  "value": 1.575,
+  "unit": "MPa",
+  "note": "E_eff alpha dT/(2(1-nu)) with E 28 GPa times creep factor 0.5, nu 0.2, alpha 1e-05 /K, dT 18 K (all c, A-1521, A-1524); an UPPER bound that assumes the curvature is fully prevented, the free plate is stress-free for a linear gradient",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "gamma_heating.concrete_1MeV.mu_en_linear": {
+  "value": 0.065389,
+  "unit": "1/cm",
+  "note": "NIST mu_en/rho of ordinary concrete at 1.0 MeV (a, data/nuclear.d/ch34.yml) times the NIST density 2.300 g/cm3 (a)",
+  "tag": "m",
+  "source": "NIST XrayMassCoef (Hubbell and Seltzer), read 2026-12-03 by Chapter 34; Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "gamma_heating.concrete_1MeV.absorbed_fraction_local": {
+  "value": 0.43851226982626673,
+  "unit": "-",
+  "note": "mu_en / mu: mu_en as above (a); mu = Chapter 33 attenuation.concrete.1MeV.mu_per_cm_no_coherent (m, narrow beam WITHOUT coherent scattering, the convention of its buildup tables)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "gamma_heating.concrete_1MeV.W_per_m3_per_unit_energy_fluence_rate": {
+  "value": 1.04764727920626e-08,
+  "unit": "W/m3 per MeV/(cm2 s)",
+  "note": "mu_en x 1.602177e-13 J/MeV x 1e6 cm3/m3, mu_en as above (a)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "gamma_heating.reference_wall.peak_excess_mid_field": {
+  "value": 2.262561712466244,
+  "unit": "K",
+  "note": "largest temperature excess caused by heating, face field 1e+11 MeV/(cm2 s) 1 MeV (c, A-1526), k 1.7 W/(m K) (c, A-1522), wall 1.5 m, faces 38/20 degC (c, A-1524); PRIMARY attenuation only, buildup not counted (it raises the heating at depth, Lesson f2)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "gamma_heating.reference_wall.life_dose_mid_field": {
+  "value": 574977978.7526864,
+  "unit": "Gy",
+  "note": "q0/rho x 40 years (c, A-1531), face field 1e+11 MeV/(cm2 s) (c, A-1526), primary attenuation, face value",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_light.density": {
+  "value": 2.794568320345652,
+  "unit": "g/cm3",
+  "note": "volume-additive density, ordinary concrete plus iron aggregate at mass fraction 0.25 (c, A-1530); Chapter 33 Medium class; iron 7.874 g/cm3 (a, NIST via Ch 29)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class; iron density via Chapter 29 (NIST)",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_light.mu_1MeV_no_coherent": {
+  "value": 0.1774599144556316,
+  "unit": "1/cm",
+  "note": "narrow-beam mu WITHOUT coherent scattering at 1 MeV, ordinary concrete plus iron aggregate at mass fraction 0.25 (c, A-1530); Chapter 33 Medium class",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_light.thickness_ratio_equal_attenuation": {
+  "value": 0.8402773907631595,
+  "unit": "-",
+  "note": "thickness for transmission 0.01 with the Chapter 33 concrete buildup B(1 MeV) divided by the ordinary-concrete thickness, ordinary concrete plus iron aggregate at mass fraction 0.25 (c, A-1530); Chapter 33 Medium class; buildup of iron would change the ratio by under 1 %, see Lesson g",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_light.mass_ratio_equal_attenuation": {
+  "value": 1.0209619897954045,
+  "unit": "-",
+  "note": "thickness ratio times density ratio, ordinary concrete plus iron aggregate at mass fraction 0.25 (c, A-1530); Chapter 33 Medium class",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_mid.density": {
+  "value": 3.5600943581678783,
+  "unit": "g/cm3",
+  "note": "volume-additive density, ordinary concrete plus iron aggregate at mass fraction 0.5 (c, A-1530); Chapter 33 Medium class; iron 7.874 g/cm3 (a, NIST via Ch 29)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class; iron density via Chapter 29 (NIST)",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_mid.mu_1MeV_no_coherent": {
+  "value": 0.22133322037185074,
+  "unit": "1/cm",
+  "note": "narrow-beam mu WITHOUT coherent scattering at 1 MeV, ordinary concrete plus iron aggregate at mass fraction 0.5 (c, A-1530); Chapter 33 Medium class",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_mid.thickness_ratio_equal_attenuation": {
+  "value": 0.6737151957275558,
+  "unit": "-",
+  "note": "thickness for transmission 0.01 with the Chapter 33 concrete buildup B(1 MeV) divided by the ordinary-concrete thickness, ordinary concrete plus iron aggregate at mass fraction 0.5 (c, A-1530); Chapter 33 Medium class; buildup of iron would change the ratio by under 1 %, see Lesson g",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_mid.mass_ratio_equal_attenuation": {
+  "value": 1.0428215944876693,
+  "unit": "-",
+  "note": "thickness ratio times density ratio, ordinary concrete plus iron aggregate at mass fraction 0.5 (c, A-1530); Chapter 33 Medium class",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_heavy.density": {
+  "value": 4.9032624881548665,
+  "unit": "g/cm3",
+  "note": "volume-additive density, ordinary concrete plus iron aggregate at mass fraction 0.75 (c, A-1530); Chapter 33 Medium class; iron 7.874 g/cm3 (a, NIST via Ch 29)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class; iron density via Chapter 29 (NIST)",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_heavy.mu_1MeV_no_coherent": {
+  "value": 0.2983119589784578,
+  "unit": "1/cm",
+  "note": "narrow-beam mu WITHOUT coherent scattering at 1 MeV, ordinary concrete plus iron aggregate at mass fraction 0.75 (c, A-1530); Chapter 33 Medium class",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_heavy.thickness_ratio_equal_attenuation": {
+  "value": 0.4998644854683811,
+  "unit": "-",
+  "note": "thickness for transmission 0.01 with the Chapter 33 concrete buildup B(1 MeV) divided by the ordinary-concrete thickness, ordinary concrete plus iron aggregate at mass fraction 0.75 (c, A-1530); Chapter 33 Medium class; buildup of iron would change the ratio by under 1 %, see Lesson g",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "hdc.iron_heavy.mass_ratio_equal_attenuation": {
+  "value": 1.0656377307643246,
+  "unit": "-",
+  "note": "thickness ratio times density ratio, ordinary concrete plus iron aggregate at mass fraction 0.75 (c, A-1530); Chapter 33 Medium class",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); reads Chapter 33 attenuation/buildup keys and Medium class",
+  "retrieved": "2026-12-24"
+ },
+ "mass_concrete.adiabatic_rise_infinite_age": {
+  "value": 60.523715415019765,
+  "unit": "K",
+  "note": "Q C/(rho cp), Q 350 kJ/kg, C 350 kg/m3 (c, A-1527), rho 2300 kg/m3 and cp 880 J/(kg K) (c, A-1521, A-1522)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "mass_concrete.lift_1p0m.fixed_face_peak_rise": {
+  "value": 26.396078678352172,
+  "unit": "K",
+  "note": "exact modal series, both faces held at the placing temperature (any film on the faces gives a higher peak; the adiabatic rise 60.52 K is the ceiling), tau 1.5 d (c, A-1527), k 1.7 W/(m K) (c)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "mass_concrete.lift_3p0m.fixed_face_peak_rise": {
+  "value": 53.74950139309661,
+  "unit": "K",
+  "note": "exact modal series, both faces held at the placing temperature (any film on the faces gives a higher peak; the adiabatic rise 60.52 K is the ceiling), tau 1.5 d (c, A-1527), k 1.7 W/(m K) (c)",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "mass_concrete.vault_wall.centre_peak_rise": {
+  "value": 48.58346545368402,
+  "unit": "K",
+  "note": "peak of the centre above the placing temperature, wall 2.0286 m (Chapter 34 vault.wall_concrete.zone_a), film 10 W/(m2 K) on both faces (c, A-1533), heat and time constant (c, A-1527); one-dimensional, 60 slices, run until cooled",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); Chapter 34 NIST mu_en/rho overlay",
+  "retrieved": "2026-12-24"
+ },
+ "mass_concrete.vault_wall.mean_peak_rise": {
+  "value": 37.50361751577572,
+  "unit": "K",
+  "note": "peak of the mean over the thickness, wall 2.0286 m (Chapter 34 vault.wall_concrete.zone_a), film 10 W/(m2 K) on both faces (c, A-1533), heat and time constant (c, A-1527); one-dimensional, 60 slices, run until cooled",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); Chapter 34 NIST mu_en/rho overlay",
+  "retrieved": "2026-12-24"
+ },
+ "mass_concrete.vault_wall.centre_peak_time": {
+  "value": 3.379999999999972,
+  "unit": "d",
+  "note": "time of the centre peak after placing, wall 2.0286 m (Chapter 34 vault.wall_concrete.zone_a), film 10 W/(m2 K) on both faces (c, A-1533), heat and time constant (c, A-1527); one-dimensional, 60 slices, run until cooled",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); Chapter 34 NIST mu_en/rho overlay",
+  "retrieved": "2026-12-24"
+ },
+ "mass_concrete.vault_wall.max_centre_face_difference": {
+  "value": 35.9408406020759,
+  "unit": "K",
+  "note": "largest centre minus face temperature, wall 2.0286 m (Chapter 34 vault.wall_concrete.zone_a), film 10 W/(m2 K) on both faces (c, A-1533), heat and time constant (c, A-1527); one-dimensional, 60 slices, run until cooled",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); Chapter 34 NIST mu_en/rho overlay",
+  "retrieved": "2026-12-24"
+ },
+ "mass_concrete.vault_wall.held_strain_final": {
+  "value": 97.50940554101689,
+  "unit": "1e-6",
+  "note": "K1 R alpha dT_mean with R 0.4 and K1 0.65 (b, A-1534), alpha 1e-05 (c, A-1521); wall 2.0286 m (Chapter 34 vault.wall_concrete.zone_a), film 10 W/(m2 K) on both faces (c, A-1533), heat and time constant (c, A-1527); one-dimensional, 60 slices, run until cooled",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46); Chapter 34 NIST mu_en/rho overlay",
+  "retrieved": "2026-12-24"
+ },
+ "cracking.reference_wall.first_crack_width": {
+  "value": 0.14285714285714285,
+  "unit": "mm",
+  "note": "l_t sigma_s2/E_s, bar 16 mm, effective ratio 0.02, bond 2.5 MPa (c, A-1528), f_ct 2.5 MPa (c, A-1521); constant-bond model",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "leakage.reference_wall.litres_per_day_per_metre_of_crack": {
+  "value": 53.3695238095238,
+  "unit": "L/day/m",
+  "note": "cubic law with head at the pool bottom (depth 7 m, wall 1.5 m), viscosity 0.0009 Pa s and reduction factor 0.05 (c, A-1529); the reduction factor is a teaching number spanning an order of magnitude",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ },
+ "liner.stainless_on_concrete.warmup_mismatch_stress": {
+  "value": 34.25070422535211,
+  "unit": "MPa",
+  "note": "E/(1-nu) (alpha_liner - alpha_concrete) dT with dT 18 K (c, A-1523, A-1521, A-1524); liner held by the concrete",
+  "tag": "m",
+  "source": "Chapter 46 model (companion/ch46)",
+  "retrieved": "2026-12-24"
+ }
+}

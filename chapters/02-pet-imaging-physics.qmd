@@ -1,0 +1,60 @@
+# فیزیک تصویربرداری [PET]{.ltr} و پیامدهای آن برای تأمین ردیاب {#sec-ch02}
+
+<!--
+  Chapter 2 (v5, readability rewrite). Plan and status: outline/plans/ch02-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch02/.
+-->
+
+{{< include /chapters/02/_02-a-goals.qmd >}}
+
+## نظریه {#sec-ch02-theory}
+
+{{< include /chapters/02/_02-b-photons.qmd >}}
+
+{{< include /chapters/02/_02-c1-matter.qmd >}}
+
+{{< include /chapters/02/_02-c2-detect.qmd >}}
+
+{{< include /chapters/02/_02-c3-rates.qmd >}}
+
+{{< include /chapters/02/_02-d-sensitivity.qmd >}}
+
+{{< include /chapters/02/_02-e1-image.qmd >}}
+
+{{< include /chapters/02/_02-e2-noise.qmd >}}
+
+{{< include /chapters/02/_02-f-tof.qmd >}}
+
+{{< include /chapters/02/_02-g-resolution.qmd >}}
+
+{{< include /chapters/02/_02-j1-suv.qmd >}}
+
+{{< include /chapters/02/_02-i-nema.qmd >}}
+
+{{< include /chapters/02/_02-j2-dose.qmd >}}
+
+{{< include /chapters/02/_02-h-supply.qmd >}}
+
+{{< include /chapters/02/_02-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch02-examples}
+
+{{< include /chapters/02/_02-m-examples.qmd >}}
+
+{{< include /chapters/02/_02-n-examples-extra.qmd >}}
+
+{{< include /chapters/02/_02-u-homayoun.qmd >}}
+
+{{< include /chapters/02/_02-w-pitfalls.qmd >}}
+
+{{< include /chapters/02/_02-w2-summary.qmd >}}
+
+{{< include /chapters/02/_02-x-exercises.qmd >}}
+
+{{< include /chapters/02/_02-v1-data.qmd >}}
+
+{{< include /chapters/02/_02-v-tools.qmd >}}
+
+{{< include /chapters/02/_02-y-references.qmd >}}
+
+{{< include /chapters/02/_02-z-scope.qmd >}}

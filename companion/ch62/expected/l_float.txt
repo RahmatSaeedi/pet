@@ -1,0 +1,58 @@
+What a late activity does to the project (A-1220)
+activity     late by d  TF d  slip d  max(0,late-TF)  cost cu
+-----------  ---------  ----  ------  --------------  -------
+manufacture         40     0      40              40     4.80
+excavate           100   227       0               0     0.00
+excavate           227   227       0               0     0.00
+excavate           300   227      73              73     8.76
+embeds             200   142      58              58     6.96
+b_make               8    10       0               0     0.00
+b_make              25    10      15              15     1.80
+vdesign             25     0      25              25     3.00
+tender              15     0      15              15     1.80
+
+Float is shared along a chain: late by 150 d in excavate, then foundation
+  slip of excavate alone 150 d ... 0 d
+  both: excavate 150 d and foundation 100 d .. 23 d
+  sum of the two delays .......... 250 d
+  total float of excavate ........ 227 d
+  total float of foundation ...... 227 d
+  free float of excavate ......... 0 d
+  free float of foundation ....... 227 d
+
+Near-critical second package (b_*): float 10 d, shared by four activities
+  b_design +6 d and b_make +6 d together .. 2 d
+  each alone ..................... 0 d
+
+Monte Carlo: every duration lognormal, median = planned, log-sd 0.25
+histories n ...................... 20000
+planned critical path length ..... 422 d
+mean of the main chain alone (sum d e^(s^2/2)) .. 435.4 d
+mean project length .............. 452.9 d
+standard error of that mean ...... 0.29 d
+sd of project length ............. 41.7 d
+merge effect: mean length minus the main chain mean .. 17.5 d
+share of histories no longer than the plan .. 0.2331
+standard error of that share ..... 0.0030
+
+Probability that an activity is on the critical path (se = sqrt(p(1-p)/n)):
+activity     P(critical)      se
+-----------  -----------  ------
+spec              1.0000  0.0000
+tender            1.0000  0.0000
+eval              1.0000  0.0000
+award             1.0000  0.0000
+vdesign           0.5856  0.0035
+vdata_ok          0.5856  0.0035
+manufacture       0.5856  0.0035
+fat               0.5856  0.0035
+ship              0.5856  0.0035
+receive           0.5856  0.0035
+excavate          0.0000  0.0000
+foundation        0.0000  0.0000
+embeds            0.0000  0.0000
+b_design          0.4144  0.0035
+b_make            0.4144  0.0035
+b_ship            0.4144  0.0035
+b_receive         0.4144  0.0035
+install           1.0000  0.0000

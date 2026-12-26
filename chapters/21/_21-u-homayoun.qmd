@@ -1,0 +1,66 @@
+## پیامدها برای پردیس همایون {#sec-ch21-u}
+
+<!--
+  Ledger ids of this chapter (never in reader text):
+  A-400 gap tolerance 2.23 - 0.10 mm, alpha 0.2 (ch21.gap_tolerance)
+  A-401 teaching subfactor table (ch21.hcf_teaching)
+  A-402 Monte Carlo settings, k = 2 sigma (ch21.monte_carlo)
+  A-403 teaching scans of inlet temperature and flow (ch21.scans)
+  A-404 model choices (ch21.model_choices)
+  U-200 Davis-Anderson form not verified in an open copy of the original (derived in the text)
+  U-201 textbook statements (Incropera/Bergman: DB/ST 25 %, Gnielinski 10 %, DB validity range)
+        not re-read on the page
+  U-202 Bowring eta (INTERATOM, dimensional) vs Whittle-Forgan eta (dimensionless): link not verified
+  U-203 what the benchmark engineering factor 1.2 multiplies is not stated in TECDOC-643 G-0
+        (chapter's choice, D-913a: hot-channel power, F_q = F_bulk = F_film = 1.2)
+  U-204 no manufacturing statistics for the benchmark fuel: teaching subfactor table only
+  U-205 narrow rectangular channel correction of single-phase correlations not verified
+        (Forrest et al. 2016, read 2026-12-11: DB not appropriate for one-sided heating there)
+  U-206 ANL steady-state margins (TECDOC-643 Vol. 2 A-2) are for the aluminium-block core;
+        velocity and factor placement not given in enough detail to reproduce (model 1.48 vs 1.58)
+  U-207 Mirshak used slightly below its pressure range (1.55 vs 1.7 bar); Sudo-Kaminaga slightly
+        below its gap range (2.23 vs 2.25 mm)
+  U-208 Bergles-Rohsenow on oxidized aluminium cladding (data on stainless steel and nickel)
+  U-209 thermal entrance length of the slot: Shah and Bhatti coefficient 0.0115439 read through
+        Crespi-Llorens and Galanis 2017, handbook not opened
+  Two named chains (v5): published keys = benchmark spec factors as ANL (D-913a);
+  water-trap core chain published beside them as new keys.
+  No new campus fact.
+-->
+
+پردیس رآکتوری ندارد و برای ساختن آن هم تصمیمی نگرفته است. عددهای این بخش برای قلب محک‌اند و هیچ‌کدام حد کاری، معیار پذیرش یا ادعای ایمنی نیست. پرسش سارا در آغاز فصل این بود: آیا آب کنار صفحه‌های سوخت هم، مثل کتری، پیش از جوشیدن آواز می‌خواند؟ پاسخ: در توان اسمی نه. کانال داغ تک‌فاز است و دمای دیواره‌اش $42$ کلوین زیر دمای آغاز جوشش هسته‌ای است. به زبان توان، نخستین حباب در کانال داغ با ضریب‌های محک در $2.25$ برابر توان اسمی پدید می‌آید؛ در کانال داغ قلب ما (تله شار پر از آب) در $1.70$ برابر.
+
+از شش نتیجه جدول زیر، دو مورد آخر برای کسی که سوخت را می‌خرد مهم‌ترند: روش ترکیب ضریب‌ها و انتخاب رابطه شار گرمای بحرانی هر کدام عدد را تا یک‌سوم یا بیشتر تغییر می‌دهند.
+
+| نتیجه | عدد | برای چه کسی مهم است؟ |
+|:-----------------------------|:-------------------|:-----------------|
+| کانال داغ تک‌فاز است و دمای دیواره‌اش زیر دمای اشباع است | $79.5$ درجه، دمای اشباع $112$ تا $115$ | فصل @sec-ch19، دمای سوخت |
+| ترتیب آستانه‌ها با بالا رفتن توان | آغاز جوشش هسته‌ای همیشه نخست؛ ترتیب ناپایداری جریان و بحران جوشش به تعریف نسبت شار بستگی دارد | فصل @sec-ch22، گذراها |
+| دو مجموعه ضریب، دو کانال داغ | نسبت توان آغاز جوشش هسته‌ای $2.25$ و $1.70$ | هر فصلی که کانال داغ را می‌خواند |
+| ناپایداری به ترازنامه انرژی حساس است، نه به $h$ | هر درصد دبی نسبت را یک درصد تغییر می‌دهد؛ هر کلوین دمای ورودی $1.35$ درصد | فصل @sec-ch48، مدار خنک‌سازی |
+| روش ترکیب ضریب‌ها نسبت را تغییر می‌دهد | نسبت توان آغاز جوشش هسته‌ای از $2.130$ تا $1.433$ | سوخت و بازرسی ساخت |
+| دو رابطه شار گرمای بحرانی بیش از دو برابر فرق دارند | $7.08$ و $3.25$ | سنجش با داده‌های همین هندسه |
+
+: شش نتیجه برای گروه طراحی {#tbl-ch21-results}
+
+### عددهایی که فصل‌های دیگر می‌خواهند {#sec-ch21-u-deliverables}
+
+{{< include /chapters/21/_21-gen-handover.qmd >}}
+
+ستون اول همان عددهای منتشرشده پیشین است؛ ستون قلب ما را فصل‌های بعد کنار آن می‌خوانند، و هر بار که یکی را به کار می‌برند می‌گویند کدام است. عددهای [ANL]{.ltr} در @tbl-ch21-anl برای قلب دیگری‌اند، قلب [ANL]{.ltr} با بلوک آلومینیمی در تله شار، و با هیچ‌کدام از این دو ستون مخلوط نمی‌شوند.
+
+### چه چیزی را نمی‌دانیم؟ {#sec-ch21-u-open}
+
+| پرسش باز | چرا مهم است؟ | کجا دنبال می‌شود؟ |
+|:-----------------------------|:---------------------|:-----------------|
+| ضریب مهندسی $1.2$ محک در چه ضرب می‌شود؟ | دمای دیواره را تا چهار کلوین تغییر می‌دهد | منبع محک |
+| آمار ساخت سوخت: ضخامت مغز، اورانیم، فاصله دو صفحه | زیرضریب‌ها بدون آن آموزشی‌اند | مشخصات و بازرسی سوخت |
+| رابطه تک‌فاز برای کانال باریک با گرمایش دوطرفه | عدم قطعیت $h$ بزرگ‌ترین زیرضریب است | آزمایش؛ @sec-ch21-i-limits |
+| آغاز جوشش روی آلومینیم اکسیدشده | برگلس–روزنو روی فولاد و نیکل ساخته شده است | فصل @sec-ch24؛ آزمایش |
+| رابطه شار گرمای بحرانی برای این هندسه و جریان رو به پایین | دو رابطه بیش از دو برابر فرق دارند | سنجش با پایگاه داده |
+| پیوند پارامتر بورینگ با $\eta$ ویتل–فورگان | دو گزارش یک عدد را برای دو کمیت آورده‌اند | منبع اصلی |
+| بازسازی نسبت‌های منتشرشده [ANL]{.ltr} برای قلب [ANL]{.ltr} با بلوک آلومینیمی | نسبت توان آغاز جوشش هسته‌ای: مدل ما $1.48$ در برابر $1.58$ [ANL]{.ltr} | جزئیات حالت قلب در منبع |
+
+: هفت پرسش باز پس از فصل ۲۱ {#tbl-ch21-open}
+
+فصل @sec-ch22 گذراهای کاهش دبی را می‌سازد و مدل این فصل در دبی کم (@exm-ch21-flow) به آن‌جا می‌رود. فصل @sec-ch23 $h$ پیرامون هدف‌های تابش را با همین ابزارها می‌سازد. فصل @sec-ch24 اکسید غلاف و کاهش فاصله دو صفحه را در طول کار می‌سازد. اگر عددی که این فصل از فصل دیگر به نام می‌خواند تغییر کند، برنامه‌های همراه را دوباره اجرا کنید ([companion/ch21/run_all.py]{.ltr}).

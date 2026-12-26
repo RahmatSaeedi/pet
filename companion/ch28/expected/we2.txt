@@ -1,0 +1,20 @@
+WE 28-2: proton range from PSTAR
+water R(18) ...................... 0.3524 g/cm2
+water R(16) ...................... 0.2851 g/cm2
+water R(18) - R(16) .............. 0.0673 g/cm2
+= thickness for 18 -> 16 MeV ..... 0.67 mm water
+copper R(18) ..................... 0.5972 g/cm2
+copper R(18) in mm ............... 0.667 mm
+energy after 25 um copper ........ 17.604 MeV
+  one step S(18) rho x, MeV ...... 0.3927
+  program loss, MeV .............. 0.3961
+  one step against the program ... -0.9 %
+energy after 50 um copper ........ 17.201 MeV
+  one step S(18) rho x, MeV ...... 0.7853
+  program loss, MeV .............. 0.7990
+  one step against the program ... -1.7 %
+energy after 100 um copper ....... 16.373 MeV
+  one step S(18) rho x, MeV ...... 1.5707
+  program loss, MeV .............. 1.6270
+  one step against the program ... -3.5 %
+thickness that stops 18 MeV (CSDA) .. 667 um

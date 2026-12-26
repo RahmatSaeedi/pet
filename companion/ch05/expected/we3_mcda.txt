@@ -1,0 +1,55 @@
+Option A at its best: two regional FDG suppliers (beta 0.10)
+Screen: purchased C-11 radius at F_max = 5: 0 km
+option  lost pat./a  cost/dose  passes screen
+------  -----------  ---------  -------------
+A              30.3        513             no
+B               6.5        886            yes
+C               6.5        886            yes
+reliability scale: worst (1 supplier) .. 215.5 patients/a
+
+Scores 0-10 (rel. interval, cost ratio; others judged)
+criterion         weight     A    B     C
+----------------  ------  ----  ---  ----
+reliability         0.22   8.6  9.7   9.7
+cost_per_dose       0.20  10.0  5.8   5.8
+product_breadth     0.18   4.0  6.0  10.0
+lifecycle_burden    0.12   9.0  6.0   2.0
+workforce           0.10   9.0  6.0   2.0
+regulatory          0.10   9.0  6.0   2.0
+strategic           0.08   2.0  5.0   9.0
+                     A     B     C
+--------------    ----  ----  ----
+weighted total    7.65  6.69  6.45
+
+first among all three ............ A
+first among feasible (B, C) ...... B
+extra cost of keeping C-11 (B-A) .. 1.61 M/a
+
+Weight of each criterion at which two options tie:
+criterion         base  B=C at  B first from     to  A=B at
+----------------  ----  ------  ------------  -----  ------
+reliability       0.22    none         0.000  1.000   0.582
+cost_per_dose     0.20    none         0.000  1.000    none
+product_breadth   0.18   0.226         0.000  0.226   0.446
+lifecycle_burden  0.12   0.064         0.064  1.000    none
+workforce         0.10   0.043         0.043  1.000    none
+regulatory        0.10   0.043         0.043  1.000    none
+strategic         0.08   0.132         0.000  0.132   0.303
+
+No screen: one weight turned until A is no longer first, and who is then
+criterion         base  A=C at  A loses at  to
+----------------  ----  ------  ----------  --
+reliability       0.22   0.626       0.582   B
+cost_per_dose     0.20    none        none   -
+product_breadth   0.18   0.317       0.317   C
+lifecycle_burden  0.12    none        none   -
+workforce         0.10    none        none   -
+regulatory        0.10    none        none   -
+strategic         0.08   0.214       0.214   C
+
+P(rank 1) with Dirichlet weights:
+option  B,C c=50  B,C c=10  all c=50
+------  --------  --------  --------
+A              -         -     0.944
+B          0.715     0.606     0.000
+C          0.285     0.394     0.056

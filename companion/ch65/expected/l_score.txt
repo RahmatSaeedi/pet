@@ -1,0 +1,38 @@
+eight criteria, two cases (A-1291)
+weights sum to ................... 1.00
+crit     w  case A  case B    w*A    w*B
+----  ----  ------  ------  -----  -----
+SF    0.18      92      92  16.56  16.56
+RP    0.16      90      60  14.40   9.60
+VH    0.12      85      85  10.20  10.20
+QC    0.12      88      88  10.56  10.56
+DO    0.10      80      90   8.00   9.00
+ST    0.12      74      90   8.88  10.80
+PR    0.10      70      90   7.00   9.00
+OI    0.10      60      90   6.00   9.00
+
+case A
+  weighted total ................. 81.60
+  threshold ...................... 75
+  clears the threshold ........... True
+  clears every gate .............. True
+  verdict ........................ go
+  lowest score ................... 60
+  weighted geometric mean ........ 80.90
+case B
+  weighted total ................. 84.72
+  threshold ...................... 75
+  clears the threshold ........... True
+  clears every gate .............. False
+  verdict ........................ no-go
+  lowest score ................... 60
+  weighted geometric mean ........ 83.88
+
+weight of RP over weight of OI ... 1.60
+RP points case B lacks at the gate .. 20
+weighted total after lifting RP to the gate .. 87.92
+OI points that offset one lost RP point .. 1.60
+
+how far the weighted total sits above the threshold
+  case A margin .................. 6.60
+  case B margin .................. 9.72

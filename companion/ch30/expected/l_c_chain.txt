@@ -1,0 +1,13 @@
+argon density rho ................ 0.01661 g/cm3
+W (ion pair, argon) .............. 26.4 eV
+G, closed form in rho ............ 5.0533 cm
+G, brute-force 2-D sum ........... 5.0533 cm
+
+line     E/keV  P/decay  mu_en/rho  T_wall  absorbed   eV/decay
+Tc-99m
+         140.5   0.8900    0.04135  0.9259  3.464e-03     401.11
+  K = e/W x eV/decay x 1e6 ....... 2.4343 pA/MBq
+F-18
+         511.0   1.9346    0.02705  0.9558  2.267e-03    2142.19
+  K = e/W x eV/decay x 1e6 ....... 13.0006 pA/MBq
+K(F-18)/K(Tc-99m) ................ 5.341

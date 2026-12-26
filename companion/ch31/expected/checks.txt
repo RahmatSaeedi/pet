@@ -1,0 +1,19 @@
+t =   1.5 h  closed 0.1997440  ODE 0.1997440
+t =   2.0 h  closed 0.2988756  ODE 0.2988756
+t =   4.0 h  closed 0.5868958  ODE 0.5868958
+t =   8.0 h  closed 0.8565869  ODE 0.8565869
+t =  16.0 h  closed 0.9827159  ODE 0.9827159
+t =  26.0 h  closed 0.9987726  ODE 0.9987726
+largest |closed - ODE| ........... 1.55e-09
+
+D = 10.0 cm  1/I0 0.9855856  finite difference 0.9855856  diff +7.22e-11
+D = 15.0 cm  1/I0 0.9680010  finite difference 0.9680010  diff +2.10e-10
+D = 20.0 cm  1/I0 0.9441595  finite difference 0.9441595  diff +1.58e-10
+
+L/D    5 paraxial 2.500000e-03 exact 2.475248e-03 rel +1.0e-02
+L/D   10 paraxial 6.250000e-04 exact 6.234414e-04 rel +2.5e-03
+L/D   50 paraxial 2.500000e-05 exact 2.499750e-05 rel +1.0e-04
+L/D  100 paraxial 6.250000e-06 exact 6.249844e-06 rel +2.5e-05
+L/D  200 paraxial 1.562500e-06 exact 1.562490e-06 rel +6.2e-06
+
+largest |HiGHS - vertex enumeration| (value units) .. 1.82e-12

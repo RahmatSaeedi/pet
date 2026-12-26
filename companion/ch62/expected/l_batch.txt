@@ -1,0 +1,37 @@
+A common cause: batch events that fail several units at once (A-1234)
+single failures: mean in a lead time .. 1.0800
+batch events per year ............ 0.020
+units failed per batch ........... 3
+batch events in a lead time (mean) .. 0.0150
+mean units failed in a lead time .. 1.1250
+share of all failures that come in batches .. 0.0400
+
+S  Poisson same mean  with batches  P(empty)  ratio of P(empty)
+-  -----------------  ------------  --------  -----------------
+1            0.32465       0.33454   0.66546               0.99
+2            0.68989       0.69584   0.30416               0.98
+3            0.89533       0.89095   0.10905               1.04
+4            0.97237       0.96620   0.03380               1.22
+5            0.99404       0.99058   0.00942               1.58
+6            0.99892       0.99761   0.00239               2.21
+
+spares for 0.95, Poisson of the same mean .. 4
+spares for 0.95, with batches .... 4
+spares for 0.99, Poisson of the same mean .. 5
+spares for 0.99, with batches .... 5
+
+The mean and the variance of the units failed in a lead time
+mean (both models) ............... 1.12500
+variance, Poisson of the same mean .. 1.12500
+variance with batches: mu1 + m^2 mu_b .. 1.21500
+variance summed from the pmf ..... 1.21500
+ratio variance / mean ............ 1.0800
+
+The batch share grown: batch events per year against spares for 0.95
+batch /a  mean units  S at 0.95  S at 0.99
+--------  ----------  ---------  ---------
+0.00          1.0800          4          5
+0.02          1.1250          4          5
+0.05          1.1925          4          6
+0.10          1.3050          5          7
+0.20          1.5300          6          8

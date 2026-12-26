@@ -1,0 +1,63 @@
+# Chapter 54 overlay of the Homayoun register (merged by companion/homayoun/data.py; adds keys only).
+# Group fire: TEACHING values of Chapter 54 (fire and smoke). Ledger ids A-1060 ... A-1079.
+#
+# PROVENANCE (rewritten 2026-12-24). Entries tagged b were read in open documents (source and date in each entry).
+# Entries tagged c are invented round values or values recalled from textbooks; where an opened document gives a value
+# to compare with, the note names it. Nothing here is a requirement, a rating, a spacing, a density or a limit of any
+# standard, code or authority. NFPA 801, NFPA 13 and every other paid standard were NOT read.
+#
+# Open items (U-530 ... U-539):
+#   U-530  NFPA 801 not read: only its title and one register line are known
+#   U-531  NFPA 13 and any sprinkler density or spacing not read: area/density numbers are teaching values
+#   U-532  NARROWED: wood and paper heats compared with measurements (NIST TN 2102); the other heats are recalled
+#   U-533  CLOSED for ceiling jet, plume flow and growth (opened: NIST-hosted handbook chapter, SP 1169, TN 1889v1, IR 7079)
+#   U-534  NARROWED: the furnace curve was read (Zehfuss et al. 2020, quoting EN 1991-1-2); the 140 K criterion was not
+#   U-535  CLOSED: gaps, fans and pressures are those of Chapter 51, read by name
+#   U-536  tenability limits for people and exposure limits for inert gas are not read
+#   U-537  egress speed, specific flow and the pre-movement time are recalled values
+#   U-538  detector false-alarm rates and listings are not read
+#   U-539  filter loading and damage temperature, and the wash-off fraction into fire water, are illustrative
+
+fire:
+  title_fa:
+    "مقدارهای آموزشی فصل ۵۴ (حفاظت در برابر آتش)"
+  growth:
+    {value: {alpha_slow: 0.003, alpha_medium: 0.012, alpha_fast: 0.047, alpha_ultrafast: 0.19}, unit: "kW/s2", tag: b, source: "Vettori, NISTIR 7079 (2003): fast 0.0468, slow 0.00293 kW/s2 (1055 kW in 150 s and 600 s); NIST glossary at iaff.org: fast 150 s, slow 600 s to 1 MW; rounded here", retrieved: "2026-12-24", name_fa: "ضریب رشد آتش تی‌دو برای چهار رده، گردشده", ledger: A-1060, note: "medium and ultrafast follow from 300 s and 75 s to 1055 kW"}
+  materials:
+    {value: {wood: 17.0, paper: 17.0, polyethylene: 43.0, pvc_cable: 20.0, hydraulic_oil: 42.0, ethanol: 27.0, acetonitrile: 30.0, charcoal: 30.0, graphite: 32.0}, unit: "MJ/kg", tag: c, name_fa: "گرمای احتراق مؤثر نه ماده، گرد‌شده", ledger: A-1061, note: "recalled round heats of combustion (U-532); measured in NIST TN 2102: wood pallets and cribs 16.7 to 17.2, cardboard boxes with paper 13.8 to 14.8, HDPE bin with contents 27.6 MJ/kg"}
+  rooms:
+    {value: {rph_area_m2: 60.0, rph_height_m: 3.2, rph_door_w_m: 0.9, rph_door_h_m: 2.1, rph_kg: {wood: 250.0, paper: 120.0, polyethylene: 60.0, ethanol: 12.0}, flt_area_m2: 30.0, flt_height_m: 3.5, flt_kg: {charcoal: 400.0, polyethylene: 40.0}, cab_area_m2: 25.0, cab_height_m: 3.0, cab_kg: {pvc_cable: 500.0}}, unit: "m2, m, m, kg", tag: c, name_fa: "سه اتاق نمونه: آزمایشگاه داغ، اتاق فیلتر و اتاق کابل، با کف، ارتفاع، در و موجودی", ledger: A-1062, note: "three illustrative compartments; the masses are round teaching values and no real room or inventory is implied (U-532)"}
+  opening:
+    {value: {Cd: 0.7, T_gas_K: 900.0, T_amb_K: 293.15, rho_amb: 1.2, cp_air_kJ_kgK: 1.0, E_air_MJ_per_kg: 3.0}, unit: "-, K, K, kg/m3, kJ/kgK, MJ/kg air", tag: c, name_fa: "ضریب تخلیه، دمای گاز و هوا، چگالی هوا، گرمای ویژه و گرمای آزادشده به‌ازای هر کیلوگرم هوای مصرفی", ledger: A-1063, note: "3.0 MJ per kg of air is 13.1 MJ per kg of oxygen (read: NIST TN 1889v1) times the oxygen mass fraction 0.232, rounded; the rest are round teaching values"}
+  barrier_wall:
+    {value: {k_W_mK: 1.6, rho_kg_m3: 2300.0, c_J_kgK: 900.0, thickness_m: 0.20, curve_coef_K: 345.0, T0_C: 20.0, crit_rise_K: 140.0}, unit: "W/mK, kg/m3, J/kgK, m, K, C, K", tag: c, name_fa: "دیوار بتنی نمونه: رسانندگی، چگالی، گرمای ویژه، ضخامت، ضریب منحنی کوره و افزایش دمای پذیرفته رویه سرد", ledger: A-1064, note: "density, heat capacity at room temperature and the curve 20 + 345 log10(8t+1) read in Zehfuss et al. 2020 (quoting EN 1992-1-2 and ISO 834); conductivity 1.6 lies between its lower 1.36 and upper 2.0 W/mK; the 140 K criterion is recalled (U-534)"}
+  barrier_elements:
+    {value: {names: [wall, door, damper, seal], minutes: [120.0, 60.0, 90.0, 90.0], p_open: [0.0, 0.03, 0.01, 0.005]}, unit: "min, -", tag: c, name_fa: "چهار عنصر مرز محفظه: دیوار، در، دمپر و آب‌بند نفوذ؛ زمان آزمون فرضی و احتمال بسته‌نشدن هنگام نیاز", ledger: A-1065, note: "illustrative times and demand failure probabilities; no listing or test was read (U-534)"}
+  plume:
+    {value: {CT_near: 16.9, CT_far: 5.38, rH_T: 0.18, Cu_near: 0.96, Cu_far: 0.195, rH_u: 0.15, T_amb_C: 20.0}, unit: "-", tag: b, source: "Hurley and Bukowski, Fire Hazard Analysis Techniques, Fire Protection Handbook Sec. 3 Ch. 7, Eqs. 13-16 (tsapps.nist.gov pub_id 900092)", retrieved: "2026-12-24", name_fa: "ضرایب جت سقفی برای دما و سرعت (نزدیک و دور از محور)", ledger: A-1066, note: "Alpert form, units kW, m, K, m/s; NIST SP 1169 prints 0.947 and 0.197 for the speed"}
+  detector:
+    {value: {RTI: 50.0, act_T_C: 68.0, smoke_Q_kW: 10.0, r_m: 3.0, spacing_m: 3.0}, unit: "(m s)^0.5, C, kW, m, m", tag: c, name_fa: "شاخص زمان پاسخ و دمای فعال‌سازی، اندازه آتش در آستانه آشکارساز دود، فاصله افقی از محور و گام شبکه", ledger: A-1067, note: "teaching values; the opened handbook chapter works an example with RTI 50 and NIST SP 1169 one with RTI 55 and 68 C; 3 m is NOT a spacing requirement (U-538)"}
+  vote:
+    {value: {lambda_false_per_yr: 0.5, window_s: 60.0, p_miss: 0.02, n_per_zone: 2}, unit: "1/a, s, -, -", tag: c, name_fa: "بسامد خبر بی‌جای هر آشکارساز، پنجره هم‌زمانی، احتمال ندیدن و تعداد در هر ناحیه", ledger: A-1068, note: "illustrative; U-538"}
+  sprinkler:
+    {value: {density_L_min_m2: 6.0, duration_min: 60.0, hose_L_min: 500.0, cw_kJ_kgK: 4.19, hfg_kJ_kg: 2257.0, dT_water_K: 80.0, eta_ideal: 0.5}, unit: "L/min/m2, min, L/min, kJ/kgK, kJ/kg, K, -", tag: c, name_fa: "چگالی پاشش، مدت، سهم شیلنگ، گرمای ویژه و نهان آب، افزایش دمای آب و بازده آرمانی جذب", ledger: A-1069, note: "classroom density and duration, NOT a design density of any standard (U-531); water properties recalled round values"}
+  gas:
+    {value: {O2_amb_pct: 20.9, O2_target_pct: 14.0, room_V_m3: 192.0}, unit: "%, %, m3", tag: c, name_fa: "کسر اکسیژن هوا، هدف اکسیژن در نمونه گاز بی‌اثر و حجم اتاق", ledger: A-1070, note: "the oxygen target is an illustrative number and is NOT an extinguishing or exposure limit (U-536)"}
+  smoke:
+    {value: {c_plume: 0.071, c_corr: 0.026, convective_fraction: 0.7, layer_dT_K: 60.0, z_tenable_m: 2.0}, unit: "-, -, -, K, m", tag: c, name_fa: "ضریب‌های جریان جرمی ستون دود، سهم جابه‌جایی، افزایش دمای لایه و ارتفاع مقایسه", ledger: A-1071, note: "0.071 and 0.026 agree with 0.0713 and 0.0272 computed here from the dimensional form in NIST TN 1889v1 (Heskestad); convective share 0.65 there; 2.0 m is a comparison height and not a tenability criterion (U-536)"}
+  pressure:
+    {value: {gamma: 1.4, p_Pa: 101325.0, share_gas: 0.3, cascade_dP_Pa: 25.0}, unit: "-, Pa, -, Pa", tag: c, name_fa: "نسبت گرماهای ویژه، فشار جو، سهم توان آتش که در گاز می‌ماند و اختلاف فشار یک مثال", ledger: A-1072, note: "share 0.3 = 1 - 0.7; heat-loss fraction 0.6 to 0.9 read in Walton, NBSIR 85-3144, and Cooper, NBSIR 80-2172; gaps, fans and pressures come from Chapter 51 by name; 25 Pa is invented for one worked example"}
+  filter:
+    {value: {soot_yield: 0.02, filter_area_m2: 6.0, dp0_Pa: 250.0, kL_Pa_per_g_m2: 15.0, damage_T_C: 200.0, penetration: 1.0e-3, heat_of_comb_MJ_kg: 20.0, fan_dp_Pa: 1000.0}, unit: "-, m2, Pa, Pa/(g/m2), C, -, MJ/kg, Pa", tag: c, name_fa: "بهره دوده، سطح فیلتر، افت فشار آغازی، ضریب بار، دمای مقایسه، کسر عبور، گرمای احتراق سوخت و افت فشار بیشینه بادزن", ledger: A-1073, note: "invented filter bank (U-539); measured soot yields in NIST TN 2102 run from 0.0014 (cardboard) to 0.098 (box with foam); DOE-STD-1066-2023 asks for a calculated inlet temperature below 250 F (121 C)"}
+  strategy:
+    {value: {smoke_extract_m3_s: 0.6, makeup_m2: 0.4, makeup_top_m: 0.5, horizon_s: 600.0}, unit: "m3/s, m2, m, s", tag: c, name_fa: "دبی تخلیه دود، سطح و لبه بالایی دریچه هوای جبرانی و مدت حساب", ledger: A-1074, note: "invented; not a recommendation of any strategy"}
+  egress:
+    {value: {walk_m_s: 1.2, flow_per_m_s: 1.3, door_w_m: 0.9, people: 8, path_m: 18.0, t_alarm_s: 30.0, t_premove_s: 60.0, monitor_s_per_person: 20.0}, unit: "m/s, 1/(m s), m, -, m, s, s, s", tag: c, name_fa: "سرعت راه رفتن، گذر ویژه در، پهنای در، شمار افراد، طول مسیر، زمان هشدار، زمان پیش‌حرکت و زمان پایشگر آلودگی", ledger: A-1075, note: "recalled round values; no code was read (U-537)"}
+  water:
+    {value: {wash_fraction: 0.10, phi_override: 0.20}, unit: "-, -", tag: c, name_fa: "سهم فعالیت شسته‌شده به آب آتش و حاشیه حجم", ledger: A-1076, note: "illustrative wash-off fraction (U-539); the margin repeats Chapter 47's"}
+  comparator:
+    {value: {topics: [hazard_analysis, construction, detection, suppression, smoke_ventilation, water_drainage, contamination, preplan, criticality_shielding, management]}, unit: "-", tag: c, name_fa: "فهرست موضوع‌هایی که از عنوان استاندارد انتظار می‌رود", ledger: A-1077, note: "topic list inferred from the title only; the standard was not read (U-530)"}
+  scoring:
+    {value: {suppression_w: [0.35, 0.25, 0.2, 0.2], suppression_names: [contamination_spread, product_damage, personnel_hazard, reactor_interface], suppression_options: [sprinkler water, water mist, clean agent, inert gas], suppression_scores: {sprinkler water: [1, 1, 5, 2], water mist: [3, 2, 5, 3], clean agent: [5, 4, 3, 4], inert gas: [5, 4, 2, 5]}}, unit: "-", tag: c, name_fa: "وزن‌های فرضی چهار معیار ماتریس انتخاب", ledger: A-1078, note: "weights and 1-5 scores (5 = best) are classroom judgements and the argument of the lesson, not a recommendation or a rating of any product (U-536)"}
+  puzzle:
+    {value: {Q_max_kW: 100.0, y_door_m: 2.1, door_open_from_s: 120.0, door_open_s: 20.0, seed: 54, n_random: 200, h_wall: [10.0, 20.0, 40.0], out_s: 300.0, long_s: 4500.0}, unit: "kW, m, s, s, -, -, W/m2K, s, s", tag: c, name_fa: "آتش کوچک چیستان: توان ثابت پس از رشد سریع، لبه بالایی درز در، و آزمون بازشدن در", ledger: A-1079, note: "invented; NIST TN 2102 measured one 4.5 kg cardboard box filled with dry cotton rags at a peak of 114 kW after 3.2 min and 62 MJ: only size and energy are borrowed, the growth here is faster; the three wall coefficients are invented round values with the wall kept cold"}

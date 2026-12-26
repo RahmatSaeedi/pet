@@ -1,0 +1,25 @@
+FDG line = cyclotron line (40 d, 1.2 d) and transport (20 d, 0.2 d)
+
+these two only
+  two crews          P(line up) 0.96126   days lost a year  14.15
+  long, may leave    P(line up) 0.96099   days lost a year  14.25
+  short, may leave   P(line up) 0.96098   days lost a year  14.25
+  long, stays        P(line up) 0.96099   days lost a year  14.25
+  short, stays       P(line up) 0.96099   days lost a year  14.25
+
+reactor and synthesis share the crew
+  two crews          P(line up) 0.96126   days lost a year  14.15
+  long, may leave    P(line up) 0.95268   days lost a year  17.28
+  short, may leave   P(line up) 0.96031   days lost a year  14.50
+  long, stays        P(line up) 0.95387   days lost a year  16.85
+  short, stays       P(line up) 0.95415   days lost a year  16.75
+best of the 24 orders, may leave .. 0.96099
+worst of the 24 orders ........... 0.95201
+
+Every mean time varied; order fixed by the VARIED repair times; 2000 cases
++-10 %: short first better 1.000; it closes over half the gap 1.000;
+      crew stays: short better 1.000; closes over half the gap 0.000
++-25 %: short first better 1.000; it closes over half the gap 1.000;
+      crew stays: short better 1.000; closes over half the gap 0.000
++-50 %: short first better 0.983; it closes over half the gap 0.955;
+      crew stays: short better 0.991; closes over half the gap 0.000

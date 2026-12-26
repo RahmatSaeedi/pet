@@ -1,0 +1,12 @@
+WE 34-11: two uptake rooms behind one wall, unequal distances
+D1 of one room (mSv/a at 1 m) .... 13.436
+case                       sum D1/d^2   B       Pb MC mm   TG-108
+near room only (2.5 m)         2.150   0.0465     21.06     20.90
+far room only (4.0 m)          0.840   0.1191     14.96     14.80
+both: 2.5 m and 4.0 m          2.989   0.0335     23.21     23.04
+both at 2.5 m                  4.299   0.0233     25.56     25.40
+
+sum of the two separate walls (wrong), mm .. 36.02
+true combined wall, mm ........... 23.21
+extra over the near room alone, mm .. 2.14
+far room alone would need, mm .... 14.96

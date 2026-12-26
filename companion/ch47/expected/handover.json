@@ -1,0 +1,186 @@
+{
+ "bearing.Nq_phi30": {
+  "value": 18.401122218708668,
+  "unit": "1",
+  "note": "Prandtl factor e^(pi tan phi) tan^2(45 + phi/2) for phi = 30 deg; closed form, no input beyond the angle (tag c, A-920)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "bearing.Ngamma_phi30_upper_bound": {
+  "value": 21.70793620629726,
+  "unit": "1",
+  "note": "kinematic upper bound of the weight-term factor for phi = 30 deg from a block mechanism with 8 rays and associated flow; it is an UPPER bound, not an exact value: the published exact plasticity value for a rough base WITHOUT surcharge (lambda = 0) is 14.75, so this bound is 1.47 times the exact value (lesson e-ngamma; angle tag c, A-920)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "bearing.qult_strip_design": {
+  "value": 609.8029781611033,
+  "unit": "kPa",
+  "note": "ultimate pressure of a 2.0 m strip at 1.0 m depth in the fill with the water table 1.0 m below the base, qNq + 0.5 gamma_eff B Ngamma; layer parameters (tag c, A-920), Ngamma an upper bound for lambda = 0, 1.47 times the exact value there; the sum of three terms is neither a bound of qult nor the full solution",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "bearing.fs_strip_design": {
+  "value": 4.065353187740689,
+  "unit": "1",
+  "note": "qult over the pressure 300.0 kN/m / 2.0 m of the same strip (column load tag c, A-924); sum of three terms with an upper-bound N_gamma: neither a bound nor the full solution, which is near 4.2 (N_gamma with surcharge); 3.44 with N_gamma for no surcharge; a teaching ratio, not a verification against a code factor",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "bearing.fs_strip_Ngamma_no_surcharge": {
+  "value": 3.4430067231239065,
+  "unit": "1",
+  "note": "the same strip and load with the published N_gamma = 14.75 for a rough base (tag b, A-910), exact only for lambda = q/(gamma B) = 0; with the surcharge of this strip it is a low estimate; teaching soil values (tag c, A-920)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "bearing.fs_strip_Ngamma_with_surcharge": {
+  "value": 4.160991136256825,
+  "unit": "1",
+  "note": "the same strip and load with N_gamma = 22.8 for its own surcharge ratio lambda = 0.645, from the fitted formula of Han et al. 2016 (eqs. 27 and 30, stated accuracy 2 %; tag b, A-910); teaching soil values (tag c, A-920)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "settlement.clay_consolidation_raft_mm": {
+  "value": 147.88681196377453,
+  "unit": "mm",
+  "note": "consolidation settlement of the 6 m clay layer under the raft, 12 sublayers, e0, Cc and stresses from layer table (tag c, A-920 and A-925)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "settlement.t90_yr": {
+  "value": 3.053107468965691,
+  "unit": "a",
+  "note": "time for 90 % consolidation of the clay layer with cv = 2.5 m2/a (tag c, A-925) and drainage through both faces (H_dr = half the layer)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "groundwater.tank_flotation_factor_100a": {
+  "value": 1.0483872841157134,
+  "unit": "1",
+  "note": "weight of the empty tank with its cover over the uplift if the GROUNDWATER stood at the 100-year flood level of the river, an upper case that needs a long flood; no wall friction; flood level read from Chapter 42 (tag m), grade assumed 7.5 m in the Chapter 42 datum (tag c, A-927), tank dimensions tag c, A-924. The flood level carries a standard error of 0.392 m in Chapter 42's own note: the factor is 0.959 one se higher and 0.915 at that chapter's stated generator truth 7.058 m, and it reaches 1 at 6.635 m, so the margin is narrower than its input's error bar",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "groundwater.tank_balance_depth_m": {
+  "value": 0.8647351201886582,
+  "unit": "m",
+  "note": "depth of the water table below the ground at which the uplift equals the weight of the empty tank with 0.5 m of moist cover, without wall friction (dimensions tag c, A-924); a teaching result, not an alarm level",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "groundwater.boil_check_embed_2m": {
+  "value": 2.6641975308641976,
+  "unit": "1",
+  "note": "critical gradient (Gs - 1)/(1 + e) over the AVERAGE gradient across a 2 m embedment (tag c, A-920), lesson g-seep. The exit gradient next to the wall is above the average for a shallow wall and below it for a deep wall, so the direction of the error depends on the embedment: with the exit gradient from a 2-D flow net (assumed geometry) the factor is 3.255 at d = 2 m and 0.956 at d = 0.5 m",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "groundwater.dewatering_Q_m3h": {
+  "value": 11.710138039530156,
+  "unit": "m3/h",
+  "note": "Dupuit unconfined well Q = pi k (H^2 - h^2)/ln(R/re) for the pit, k = 0.0001 m/s, R = 150.0 m (all tag c, A-923); depends on R only through ln R",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "transport.retardation_Co60": {
+  "value": 44.1578947368421,
+  "unit": "1",
+  "note": "1 + rho_b Kd / n for Co-60 with Kd = 10.0 mL/g (tag c, A-926); dry density 1640 kg/m3 = Gs/(1 + e) of the sand; linear equilibrium sorption assumed",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "transport.seepage_velocity_m_a": {
+  "value": 41.52315789473685,
+  "unit": "m/a",
+  "note": "Darcy velocity k i over porosity: k = 0.0001 m/s, gradient 0.005, n = 0.38 (tag c, A-926)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "drainage.peak_site_Q_m3s": {
+  "value": 0.9099609266890357,
+  "unit": "m3/s",
+  "note": "rational method C i A/360 with the area-weighted C and the site area 4.2093 ha read from Chapter 43 (space.site_area, tag m); the intensity curve is invented (tag c, A-927)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "drainage.site_tc_min": {
+  "value": 7.641364086991116,
+  "unit": "min",
+  "note": "overland time by the kinematic-wave equilibrium formula iterated with the intensity curve, plus pipe travel time (tag c, A-927 and A-928)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "drainage.collector_diameter_mm": {
+  "value": 900.0,
+  "unit": "mm",
+  "note": "smallest of the teaching list of sizes (A-928) whose full-pipe Manning capacity at slope 0.005 exceeds the peak",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "segregation.apron_runoff_40min_m3": {
+  "value": 31.590677627853236,
+  "unit": "m3",
+  "note": "runoff of a 900 m2 hardstanding in a 40 min storm of the invented intensity curve (tag c, A-927)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "holdup.F18_hold_h": {
+  "value": 22.480369798385716,
+  "unit": "h",
+  "note": "decay time of F-18 for a concentration ratio 5000 to a TEACHING reference concentration (tag c, A-929; it is not a discharge limit); half-life read from the nuclear data file (tag a)",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "pavement.wheel_load_kN": {
+  "value": 48.498205172351575,
+  "unit": "kN",
+  "note": "wheel load of a transporter of 18.0 t (tag c, A-930) carrying the plug mass read from Chapter 44 (route.plug_mass_t, tag m), heaviest axle share and two wheels per axle tag c",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "pavement.slab_bending_stress_kPa": {
+  "value": 1547.5668334638817,
+  "unit": "kPa",
+  "note": "bending stress under a wheel for a 0.25 m slab on a Winkler foundation (k, E tag c, A-930); strip-beam model for a wheel far from the edges; a wheel near an edge or a corner can give more",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "firewater.retention_design_m3": {
+  "value": 531.7721139220984,
+  "unit": "m3",
+  "note": "3000 L/min for 120 min plus rain on 1500 m2 plus 6.0 m3 spill, with freeboard fraction 0.2 (all tag c, A-931); a teaching volume, not a design basis",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ },
+ "firewater.isolation_both_fail_beta": {
+  "value": 0.001162,
+  "unit": "1",
+  "note": "probability that two isolation devices both fail to close with beta-factor 0.1 (tag c, A-931); common cause dominates the independent product",
+  "tag": "m",
+  "source": "Chapter 47 teaching models (register gt, tag c inputs)",
+  "retrieved": "2026-12-24"
+ }
+}

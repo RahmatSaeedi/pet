@@ -1,0 +1,73 @@
+{
+ "note": "Chapter 21 hand-over; teaching results, not design values, not limits. Benchmark spec factors 1.4 x 1.5 x 1.2 (TECDOC-643 G-0); Ch 20 velocity and pressure; Ch 19 fuel share and axial shape (H_e 0.63 m); Dittus-Boelter; Bergles-Rohsenow; Whittle-Forgan eta 32.5 on the heated diameter; Mirshak with heated-exit subcooling.",
+ "sources": {
+  "Ch 19": "Ch 19 hand-over",
+  "Ch 20": "Ch 20 hand-over"
+ },
+ "v_hot_channel_m_s": 3.064085485114426,
+ "dT_rise_hot_K": 16.167742617758925,
+ "T_out_hot_C": 54.167742617758925,
+ "q_peak_W_m2": 577811.1436266755,
+ "Tw_max_C": 79.50149434911704,
+ "z_Tw_max_m": 0.3375,
+ "h_midplane_W_m2K": 17579.820235607218,
+ "onb_gap_K": 41.86476114451551,
+ "onb_power_ratio": 2.247561287879943,
+ "ofi_power_ratio": 3.6630433167919954,
+ "R_whittle_forgan": 0.7968098096141005,
+ "chfr_mirshak": 7.083066531676967,
+ "chfr_sudo_kaminaga": 3.2518444951455168,
+ "mixed_factors": {
+  "Fq": 1.218654973244195,
+  "Fbulk": 1.2538553099154908,
+  "Ffilm": 1.5457288667212636
+ },
+ "mixed_onb_power_ratio": 1.763898873329163,
+ "mixed_Tw_max_C": 89.04081648920383,
+ "note_water_trap": "Keys *_water_trap: hot channel of the core with the WATER-FILLED trap (Ch 19 hand-over F_RL_film_water_trap on flux and film, F_RL_water_rise_water_trap on the water rise, F_z_cosine with He_m), engineering factor 1.2 on both as ANL; same velocity, pressure and correlations as the specification chain. Not the aluminium-block core.",
+ "Tw_max_water_trap_C": 91.80637697361917,
+ "z_Tw_max_water_trap_m": 0.3475,
+ "q_peak_water_trap_W_m2": 757496.8417382026,
+ "T_out_water_trap_C": 59.94193640981568,
+ "onb_gap_water_trap_K": 30.60715764216279,
+ "onb_power_ratio_water_trap": 1.7019944429397584,
+ "ofi_power_ratio_water_trap": 2.699084549215154,
+ "chfr_mirshak_water_trap": 5.216714862892909,
+ "chfr_sudo_kaminaga_water_trap": 2.480475010726872,
+ "h_correlation": "Dittus-Boelter 0.023 Re^0.8 Pr^0.4, bulk properties, D_h 4.315 mm",
+ "T_mean_coolant_C": 42.33702169816682,
+ "h_mean_v551_W_m2K": 18485.415517227644,
+ "h_mean_ch20_W_m2K": 17011.17865075387,
+ "h_hot_channel_profile": {
+  "z_m": [
+   0.0,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6
+  ],
+  "h_W_m2K": [
+   16398.096981243176,
+   16458.14813267251,
+   16591.830665839392,
+   16783.699658815305,
+   17015.21975978624,
+   17291.98725896908,
+   17579.820235607218,
+   17862.42761932388,
+   18139.55580012265,
+   18361.244469189798,
+   18541.671464515886,
+   18666.339114932987,
+   18724.07046658525
+  ]
+ }
+}

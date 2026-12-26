@@ -1,0 +1,21 @@
+absent on an ordinary day so that the mean stays .. 0.1263
+n   nobody there, independent   with a common cause   days a year (365) each
+1   0.15000   0.15000     54.75    54.75
+2   0.02250   0.03316      8.21    12.10
+3   0.00337   0.01271      1.23     4.64
+4   0.00051   0.00672      0.18     2.45
+5   0.00008   0.00392      0.03     1.43
+6   0.00001   0.00234      0.00     0.85
+fewest for 0.99, independent ..... 3
+fewest for 0.99, common cause .... 4
+
+n for at least m present with probability 0.99, absent 0.15 -> [3, 5, 6]
+P(at least 1 of 2), (1 of 3): 0.9775 0.9966
+P(at least 3 of 3..6): 0.6141 0.8905 0.9734 0.9941
+
+routine    tau   1500 d  reaches 0.7 after   458 d; after a year 0.74; half
+    the assumed tau 0.52
+rare       tau    400 d  reaches 0.7 after   122 d; after a year 0.38; half
+    the assumed tau 0.52
+emergency  tau    250 d  reaches 0.7 after    76 d; after a year 0.22; half
+    the assumed tau 0.52

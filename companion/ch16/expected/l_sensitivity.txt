@@ -1,0 +1,6 @@
+Water thermal absorption +1 %: hand estimate and MOC
+share of absorptions in water, G3 .. 0.0546
+hand dk/k = -share x 0.01 ........ -54.6 pcm
+MOC k before ..................... 1.673632
+MOC k after ...................... 1.672628
+MOC dk/k ......................... -60.0 pcm

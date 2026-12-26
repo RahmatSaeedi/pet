@@ -1,0 +1,46 @@
+Present value from first principles (A-1228)
+progress payments (year, share) .. (0, 0.1)  (0.5, 0.3)  (1, 0.5)  (1.2, 0.1)
+sum of the shares ................ 1.00
+year-by-year sum of 20 payments of 1 at r = 0.06 .. 11.469921
+closed form (1 - (1+r)^-n)/r ..... 11.469921
+difference ....................... -1.07e-14
+same at r = 0.06, n = 5, 10, 20, 40 .. 4.2124  7.3601  11.4699  15.0463
+limit 1/r as n grows ............. 16.6667
+
+Annual cost of each bid: opex + spares + downtime hours x cost/hour
+bid  price  opex  spares  downtime  annual
+---  -----  ----  ------  --------  ------
+P    100.0  6.00    0.80      1.75    8.55
+Q     94.0  5.20    0.70      1.25    7.15
+R     88.0  6.40    1.00      3.00   10.40
+S    103.0  4.60    0.50      1.00    6.10
+
+Total cost of ownership over 20 years against the discount rate
+r          P       Q       R       S  cheapest
+----  ------  ------  ------  ------  --------
+0.00  271.00  237.00  296.00  225.00         S
+0.03  221.88  195.69  237.01  189.25         S
+0.05  198.66  176.13  209.25  172.23         S
+0.06  189.09  168.04  197.83  165.18         S
+0.08  173.05  154.49  178.78  153.31         S
+0.10  160.25  143.66  163.65  143.76         Q
+0.12  149.87  134.84  151.44  135.96         Q
+0.15  137.58  124.38  137.11  126.62         Q
+
+present-value factor of the payment schedule at r = 0.06 .. 0.95633
+price of S paid at once at time 0 (factor 1) .. 103.00
+price of S as discounted progress payments .. 98.502
+
+rate where S and Q cost the same .. 0.098146
+TCO of S at that rate ............ 144.5658
+TCO of Q at that rate ............ 144.5658
+undiscounted (r = 0): S minus Q .. -12.000
+r = 0.15: S minus Q .............. 2.237
+price-only ranking winner ........ R
+
+Equal annual cost (EAC) for bid Q at different lives, r = 0.06
+life a      CRF  price/yr      EAC
+------  -------  --------  -------
+15      0.10296    9.2558  16.4058
+20      0.08718    7.8375  14.9875
+30      0.07265    6.5308  13.6808

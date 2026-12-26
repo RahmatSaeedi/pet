@@ -1,0 +1,14 @@
+% Chapter 41: lesson f-interfaces: six works, two loops.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkA] (cy) at (10.5,0) {سیکلوترون}; \node[blkB, line width=1.1pt] (w) at (6,0) {دیوار}; \node[blk] (d) at (1.2,1.6) {در}; \node[blk] (f) at (1.2,-1.0) {پی};
+  \node[blk] (v) at (10.5,-3.4) {تهویه}; \node[blk] (k) at (6,-3.4) {جای کانال‌ها};
+  \draw[flow] (cy) -- node[note, above] {چشمه} (w); \draw[flow] (cy) -- node[note, right] {گرما} (v); \draw[flow] (v) -- node[note, above] {قطر} (k);
+  \draw[flow] (w) -- node[note, above, sloped] {عمق} (d); \draw[flow] (d) -- node[note, left] {وزن} (f);
+  \draw[flow] (w.west) -- node[note, above, pos=0.55] {وزن} (f.north east);
+  \draw[flow] ([xshift=4mm]w.south) -- node[note, right] {ضخامت} ([xshift=4mm]k.north);
+  \draw[flowinfo, draw=c5, line width=1pt] ([xshift=-4mm]k.north) -- node[note, left, text=c5] {جای سوراخ} ([xshift=-4mm]w.south);
+  \draw[flowinfo, draw=c5, line width=1pt] (f.south east) to[out=-20, in=215] node[note, below, text=c5, pos=0.35] {وزن مجاز} (w.south west);
+\end{tikzpicture}}
+\end{document}

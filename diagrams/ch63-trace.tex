@@ -1,0 +1,13 @@
+% Chapter 63: lesson d-trace: requirement, document, test.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{q/.style={blkA, minimum width=38mm, minimum height=7.5mm, font=\footnotesize}, d/.style={blkB, minimum width=30mm, minimum height=7.5mm, font=\footnotesize}, t/.style={blkC, minimum width=30mm, minimum height=7.5mm, font=\footnotesize}}
+  \node[note] at (10,1) {الزام}; \node[note] at (5,1) {سند}; \node[note] at (0,1) {آزمون};
+  \node[q] (a) at (10,0) {دز پشت دیوار}; \node[q] (b) at (10,-1.2) {عبور بزرگ‌ترین دستگاه}; \node[q] (c) at (10,-2.4) {بردن گرما}; \node[q] (e) at (10,-3.6) {بازرسی کانال}; \node[q] (g) at (10,-4.8) {قطع باریکه با باز شدن در}; \node[q] (h) at (10,-6) {جدا کردن بتن در برچیدن};
+  \node[d] (w) at (5,0) {نقشه دیوار}; \node[d] (o) at (5,-1.2) {سفارش در}; \node[d] (u) at (5,-2.8) {نقشه کانال هوا}; \node[d] (k) at (5,-4.8) {نقشه کنترل};
+  \node[t] (x) at (0,0) {اندازه‌گیری دز}; \node[t] (y) at (0,-1.2) {عبور نمونه هم‌اندازه}; \node[t] (z) at (0,-2.8) {سنجش جریان هوا};
+  \draw[flow] (a) -- (w); \draw[flow] (b) -- (o); \draw[flow] (c) -- (u); \draw[flow] (e) -- (u); \draw[flow] (g) -- (k);
+  \draw[flow] (w) -- (x); \draw[flow] (o) -- (y); \draw[flow] (u) -- (z);
+\end{tikzpicture}}
+\end{document}

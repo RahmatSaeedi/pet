@@ -1,0 +1,50 @@
+Ni target, window 12 -> 9 MeV, irradiation 2 h, comparison 4 h after EOB
+
+isotope  natural  enriched
+-------  -------  --------
+Ni-58    0.68077   0.03436
+Ni-60    0.26223   0.01323
+Ni-61    0.01140   0.00058
+Ni-62    0.03635   0.00183
+Ni-64    0.00926   0.95000
+
+Window integrals I = integral(sigma dE), 12 -> 9 MeV, and saturation factors S
+channel          I mb MeV       S
+---------------  --------  ------
+Ni-64(p,n)Cu-64    2139.0  0.1034
+Ni-60(p,n)Cu-60     995.9  0.9701
+Ni-61(p,n)Cu-61    1115.0  0.3400
+Ni-62(p,n)Cu-62    1884.0  0.9998
+Ni-64(p,a)Co-61      18.1  0.5686
+Ni-58(p,x)Co-55      28.2  0.0760
+Ni-58(p,x)Co-57       0.3  0.0002
+Ni-60(p,x)Co-57      79.5  0.0002
+
+Activity at EOB relative to Cu-64
+product  T1/2 h    natural   enriched
+-------  ------  ---------  ---------
+Cu-64      12.7  1.000e+00  1.000e+00
+Cu-60     0.395  1.237e+02  6.084e-02
+Cu-61     3.336  2.111e+00  1.038e-03
+Cu-62    0.1612  3.344e+01  1.644e-02
+Co-61     1.649  4.641e-02  4.641e-02
+Ni-57      35.6  2.317e-06  1.139e-09
+Co-55     17.53  7.136e-01  3.509e-04
+Co-56      1854  0.000e+00  0.000e+00
+Co-57      6522  2.185e-03  1.074e-06
+
+Cu-64 purity among Cu, natural, EOB .. 0.00624
+Cu-64 purity among Cu, natural, +4 h .. 0.43831
+Cu-64 purity among Cu, enriched, EOB .. 0.92736
+Cu-64 purity among Cu, enriched, +4 h .. 0.99937
+Co-55/Cu-64 reduction by enrichment .. 2034
+Cu-64 rate, enriched / natural ... 102.6
+stable Cu-63 atoms per Cu-64 atom, natural .. 0.0970
+stable Cu-63 atoms per Cu-64 atom, enriched .. 0.0970
+
+Sensitivity to the Ni-64 enrichment (same window and times)
+theta64  rate/natural  purity EOB  purity +4 h
+-------  ------------  ----------  -----------
+0.90             97.2      0.8581      0.99867
+0.95            102.6      0.9274      0.99937
+0.99            107.0      0.9852      0.99988

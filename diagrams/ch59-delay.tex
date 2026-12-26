@@ -1,0 +1,13 @@
+% Chapter 59: what survives a duct (plug) and a mixed tank (data/ch59-delay.csv)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=72mm, xmin=0, xmax=5, ymin=0, ymax=1.05, xlabel={زمان ماندن ضرب در ثابت واپاشی، $\lambda\tau$}, ylabel={کسر باقی‌مانده فعالیت}]
+    \addplot[s2] table[x=x, y=mixed, col sep=comma] {data/ch59-delay.csv}; \addplot[s1] table[x=x, y=plug, col sep=comma] {data/ch59-delay.csv};
+    \foreach \x/\p/\m in {0.0843/0.919/0.922,0.927/0.396/0.519,4.54/0.0107/0.181} {\edef\t{\noexpand\draw[cRule, line width=0.8pt] (axis cs:\x,\p) -- (axis cs:\x,\m);
+      \noexpand\addplot[only marks, mark=*, mark size=1.8pt, color=c1] coordinates {(\x,\p)}; \noexpand\addplot[only marks, mark=*, mark size=1.8pt, color=c2] coordinates {(\x,\m)};}\t}
+    \node[note, text=cInk, anchor=west] at (axis cs:0.2,0.95) {آرگون ۴۱}; \node[note, text=cInk, anchor=west] at (axis cs:1.05,0.56) {نیتروژن ۱۳}; \node[note, text=cInk, anchor=south] at (axis cs:4.45,0.22) {اکسیژن ۱۵};
+    \node[note, text=cInk, anchor=south west] at (axis cs:2.6,0.29) {مخزن خوب‌مخلوط}; \node[note, text=cInk, anchor=west] at (axis cs:0.45,0.12) {جریان پیستونی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

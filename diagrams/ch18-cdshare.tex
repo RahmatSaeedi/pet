@@ -1,0 +1,21 @@
+% Epithermal share of captures in a bare foil (Hogdahl), three metals, four teaching positions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=122mm, height=68mm, ybar, bar width=7mm, xmin=-0.6, xmax=3.6, ymin=0, ymax=85,
+      x dir=reverse, axis y line*=right, axis x line*=bottom, ylabel near ticks,
+      xtick={0,1,2,3}, xticklabels={{درون قلب}, {تله شار}, {بازتابنده گرافیت}, {جایگاه پنوماتیک}},
+      ylabel={سهم اپی‌ترمال (درصد)}, legend style={at={(0.5,-0.2)}}]
+    \addplot[fill=c2!70, draw=c2] table[x=k, y=Au, col sep=comma] {data/ch18-cdshare.csv};
+    \addplot[fill=c1!55, draw=c1] table[x=k, y=Co, col sep=comma] {data/ch18-cdshare.csv};
+    \addplot[fill=c3!45, draw=c3] table[x=k, y=Mn, col sep=comma] {data/ch18-cdshare.csv};
+    \legend{{طلا}, {کبالت}, {منگنز}}
+    \node[note, anchor=south, text=cInk] at (axis cs:0.27,75) {$74$};
+    \node[note, anchor=south, text=cInk] at (axis cs:1.27,41.5) {$41$};
+    \node[note, anchor=south, text=cInk] at (axis cs:2.27,21) {$21$};
+    \node[note, anchor=south, text=cInk] at (axis cs:3.27,10) {$9$};
+    \node[note, anchor=south, text=cInk] at (axis cs:0,27.2) {$27$};
+    \node[note, anchor=south, text=cInk] at (axis cs:-0.27,16) {$16$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

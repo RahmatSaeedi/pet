@@ -1,0 +1,13 @@
+aircraft.impact_frequency_total      7.04489e-07 1/a
+blast.Ps_at_site                     9.16949 kPa
+blast.TNT_equivalent                 26290.6 kg
+flood.level_100a_ML                  6.43056 m
+flood.level_1e4a_ML                  8.8789 m
+risk.annual_PF_generic               4.81395e-05 1/a
+seismic.P_exceed_life_1e4            0.00598204 1
+seismic.pga_10000_a                  0.626685 g
+seismic.pga_2475_a                   0.420943 g
+seismic.pga_475_a                    0.242167 g
+seismic.pga_uhs_2475.T0p2            0.831172 g
+wind.V10min_50a                      33.0955 m/s
+wind.gust_factor_3s                  1.40442 1

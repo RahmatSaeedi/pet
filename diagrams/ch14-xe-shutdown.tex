@@ -1,0 +1,24 @@
+% Chapter 14: xenon after a shutdown from equilibrium, X/X_eq against time,
+% for five core-average thermal-group fluxes (power proportional to flux).
+% Data: diagrams/data/ch14-xe-shutdown.csv (companion/ch14/l_transients.py).
+% The curve of the HRR is named in the legend only: a label inside the axes
+% would be crossed by a curve.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=72, ymin=0, ymax=6,
+      xtick={0,12,24,36,48,60,72},
+      xlabel={زمان پس از خاموشی ($\mathrm{h}$)},
+      ylabel={$X(t)/X_\mathrm{eq}$}, legend columns=3]
+    \addplot[s5] table[x=t, y=f4, col sep=comma] {data/ch14-xe-shutdown.csv};
+    \addplot[s4] table[x=t, y=f3, col sep=comma] {data/ch14-xe-shutdown.csv};
+    \addplot[s1] table[x=t, y=f2, col sep=comma] {data/ch14-xe-shutdown.csv};
+    \addplot[s2] table[x=t, y=f1, col sep=comma] {data/ch14-xe-shutdown.csv};
+    \addplot[s3] table[x=t, y=f0, col sep=comma] {data/ch14-xe-shutdown.csv};
+    \legend{{$2\times10^{14}$}, {$10^{14}$}, {$4.47\times10^{13}$ (رآکتور همایون)}, {$3\times10^{13}$}, {$10^{13}$}}
+    \draw[sLimit] (axis cs:0,1) -- (axis cs:72,1);
+    \node[note, anchor=south west] at (axis cs:10.4,5.8) {$2\times10^{14}$};
+    \node[note, anchor=south west] at (axis cs:9.6,3.28) {$10^{14}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,45 @@
+catalogue: 150 events with M >= 4.5 in 100 a (synthetic, seed 4201)
+largest magnitude in the catalogue: 6.3
+
+M    N(>=M)  rate [1/a]  log10 rate
+---  ------  ----------  ----------
+4.5     150      1.5000       0.176
+5.0      55      0.5500      -0.260
+5.5      20      0.2000      -0.699
+6.0       4      0.0400      -1.398
+
+b (Aki-Utsu ML)        = 0.9333   se = b/sqrt(n) = 0.0762
+b (bootstrap, 4000)    = 0.9402   se = 0.0697
+b (least squares cum.) = 1.1319
+true b                 = 0.9000
+(b_ML - true)/se       = +0.44
+nu(M>=4.5) = 1.5000 /a, relative se 1/sqrt(n) = 0.0816
+a = log10 nu + b mc    = 4.3759   (log N = a - b M, rate per year)
+
+extrapolated rate nu(>=M) and its relative standard error
+  ln nu(M) = ln nu_c - beta (M - mc);  rel var = 1/n + ((M-mc) beta)^2 / n
+M    nu fit [1/a]  rel se  T fit [a]  nu true
+---  ------------  ------  ---------  -------
+5.5       0.17490   0.194          6  0.14918
+6.0       0.05972   0.276         17  0.05154
+6.5       0.02039   0.360         49  0.01689
+7.0       0.00696   0.446        144  0.00460
+7.5       0.00238   0.533        421  0.00024
+b (truncated ML, Mmax=7.5 given) = 0.9241
+
+2000 repeated 100-a catalogues from the same truth (b = 0.9)
+estimator      mean b  sd of b     bias  se of mean
+-------------  ------  -------  -------  ----------
+Aki-Utsu ML    0.9163   0.0806  +0.0163      0.0018
+truncated ML   0.9054   0.0848  +0.0054      0.0019
+least squares  0.9226   0.1410  +0.0226      0.0032
+bias of Aki-Utsu b, 20000 catalogues each, mean n = 120.0, se of each mean
+  0.0006:
+    untruncated law, unbinned magnitudes: +0.0076   (prediction b n/(n-1) =
+    +0.0076)
+  untruncated law, binned at 0.1:        +0.0043   -> binning -0.0033
+    truncated law (as the table, 2000):  +0.0163   -> truncation +0.0120 (se
+    0.0018)
+mean of the formula se over the repeats = 0.0839
+sd of the ML b over the repeats       = 0.0806
+fraction of repeats with |b_ML - b_true| < se = 0.701  (normal: 0.683)

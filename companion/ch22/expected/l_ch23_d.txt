@@ -1,0 +1,7 @@
+Delayed gamma, 30 d history: Way-Wigner below the summation
+(base: summation), on a 241-point log grid from 10 s to 1 h
+WW = 0.0622 [t^-0.2 - (t+T)^-0.2] x Ch 23's gamma part
+largest gap, % ................... 35.1
+  at t ........................... 847 s
+smallest gap, % .................. 22.0
+  at t ........................... 10 s

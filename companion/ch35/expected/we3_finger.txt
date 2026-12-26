@@ -1,0 +1,17 @@
+line-source rate, one syringe (mGy/h) .. 103.9
+point-source rate (mGy/h) ........ 149.5
+point / line ..................... 1.438
+kerma per syringe handling (mGy) .. 0.2310
+dose per GBq handled (mGy/GBq) ... 0.9239
+GBq/a that reaches 500 mSv/a (one person) .. 541
+dispensed per year (GBq) ......... 1125
+dispensed / reaching-500 ......... 2.079
+
+with shield transmission 0.01: mGy/GBq .. 0.00924
+GBq/a reaching 500 mSv/a ......... 54116
+
+sensitivity of dose/GBq to the finger distance
+d = 1.0 cm (mGy/GBq) ............. 1.6547
+d = 1.5 cm (mGy/GBq) ............. 0.9239
+d = 2.0 cm (mGy/GBq) ............. 0.5869
+d = 3.0 cm (mGy/GBq) ............. 0.2929

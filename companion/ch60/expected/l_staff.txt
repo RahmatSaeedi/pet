@@ -1,0 +1,16 @@
+patients scanned per day (mean) .. 17.100
+direct minutes per patient ....... 33 min
+console minutes per patient ...... 45 min
+fixed minutes per day ............ 100 min
+workload ......................... 23.897 h/day
+seats on shift ................... 3.514
+people (FTE) ..................... 4.313
+roster factor 250/220 x 1.08 ..... 1.2273
+register technologists per shift .. 4
+register patients per technologist .. 7
+scanned / patients-per-technologist .. 2.443
+registered capacity (4 x 7) ...... 28 patients/day
+
+the busiest hour: two scanners at slots, injections every 22.5 min
+injection rate ................... 2.667 per hour
+seats in a busy hour ............. 3.467

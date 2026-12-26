@@ -1,0 +1,18 @@
+tau (min) ........................ 158.36
+reference activity (MBq) ......... 250
+reference weighted window (min) .. 12.863
+
+A (MBq)  E (mSv)  scan (min)  slot (min)  per day
+-------  -------  ----------  ----------  -------
+125.0       2.38        42.9        67.9     6.01
+187.5       3.56        27.3        52.3     7.81
+250.0       4.75        20.0        45.0     9.07
+312.5       5.94        15.8        40.8    10.00
+
+half activity: dose against reference (base: reference) .. -0.500
+half activity: scan time against reference (base: reference) .. 1.145
+half activity: patients per day against reference (base: reference) .. -0.337
+dose per patient-day ratio, half / reference .. 0.331
+
+same activity, later start (uptake 90 min)
+scan time for equal counts (min) .. 24.5

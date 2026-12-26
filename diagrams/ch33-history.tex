@@ -1,0 +1,23 @@
+% Chapter 33: one photon history by hand in a concrete wall of 4 mfp (26.8 cm).
+% Numbers: companion/ch33/l_history.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, x=0.36cm, y=0.36cm]
+  \fill[cFill] (0,-7) rectangle (26.82,7);
+  \draw[cInkB, line width=0.8pt] (0,-7) -- (0,7) (26.82,-7) -- (26.82,7);
+  \draw[flow, draw=c1] (32,0) -- (26.82,0);
+  \draw[s1] (26.82,0) -- (18.75,0);
+  \draw[c5, line width=1pt, densely dashed] (18.75,0) -- (13.72,5.03);
+  \draw[flow, draw=c4, line width=1pt] (13.72,5.03) -- (-3,5.03);
+  \fill[cInk] (18.75,0) circle (2.2pt) (13.72,5.03) circle (2.2pt);
+  \node[note, anchor=north west] at (18.9,-0.2) {برخورد اول};
+  \node[note, anchor=south] at (14.9,5.2) {برخورد دوم};
+  \node[note, anchor=south] at (30.4,0.4) {$1\ \mathrm{MeV}$};
+  \node[note, anchor=west] at (17.0,3.0) {$0.636\ \mathrm{MeV}$};
+  \node[note, anchor=south] at (6.6,5.2) {$0.466\ \mathrm{MeV}$};
+  \draw[dimline] (26.82,-4.6) -- (18.75,-4.6); \node[note, anchor=north] at (22.8,-4.7) {$8.07\ \mathrm{cm}$};
+  \draw[dimline] (18.75,-4.6) -- (13.72,-4.6); \node[note, anchor=north] at (16.2,-4.7) {$5.03\ \mathrm{cm}$}; \draw[dimline] (13.72,-4.6) -- (0,-4.6); \node[note, anchor=north] at (6.9,-4.7) {$13.72\ \mathrm{cm}$ مانده};
+  \node[note, anchor=south] at (13.4,7.2) {دیوار بتنی $26.82\ \mathrm{cm}$، یعنی $X=4$};
+  \node[note, anchor=east] at (-3.2,5.03) {به آشکارساز};
+\end{tikzpicture}}
+\end{document}

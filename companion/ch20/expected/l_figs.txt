@@ -1,0 +1,38 @@
+The puzzle by hand: gap 2.13 mm against 2.23 mm
+gap ratio ........................ 0.95516
+D_h ratio ........................ 0.95655
+flow, gap ratio ^(12/7) .......... 0.9244
+flow, D_h ratio ^(5/7) x gap ratio .. 0.9253
+laminar, gap ratio ^3 ............ 0.8714
+with inlet and outlet loss (program) .. 0.9274
+
+From the 551-channel estimate to the network
+area of 551 channels (m2) ........ 0.08171
+area of one standard, one control element (mm2) .. 3444.0  3612.9
+area of all channels of all elements (m2) .. 0.08678
+flow through the elements (m3/h) .. 978.76
+mean velocity over that area (m/s) .. 3.133
+inner channel, network (m/s) ..... 3.064
+both absorber slots of one control element (m3/h) .. 13.93
+share of the control element flow .. 0.3179
+
+Heat made by the pressure loss, against the heat of the fuel
+core loss (Pa) ................... 25628
+warming by the loss dp/(rho cp) (K) .. 0.00619
+warming by 10 MW (K) ............. 8.674
+dissipated power Q dp (kW) ....... 7.13
+
+Scatter of the rise factor, gap sd 0.05 mm
+samples .......................... 20000
+mean, sd ......................... 1.0016  0.0366
+linear sd ........................ 0.0368
+quantile 0.95: sampled, its standard error, linear .. 1.0634  0.0006  1.0605
+quantile 0.999: sampled, its standard error, linear .. 1.1228  0.0021  1.1136
+share of channels with gap below 2.13 mm .. 0.0228
+normal law, beyond two sd ........ 0.02275
+expected number among 551 ........ 12.5
+largest of 551 independent channels: median, 95 % .. 1.1223  1.1553
+plus and minus 0.10 mm: rise ..... 1.0782  0.9307
+
+Friction loss (kPa), same mass flow, water at 20, 38, 60 C
+  20, 38, 60 C ................... 23.82  21.73  19.97

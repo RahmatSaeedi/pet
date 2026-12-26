@@ -1,0 +1,50 @@
+# فیزیک سیکلوترون {#sec-ch28}
+
+<!--
+  Chapter 28 (v5, readability rewrite). Plan and log:
+  outline/plans/ch28-rewrite.md. Companion: companion/ch28/.
+  Ids of this chapter (ledger only, never in reader text): A-540...A-559,
+  U-270...U-279, D-280...D-289.
+-->
+
+{{< include /chapters/28/_28-a-goals.qmd >}}
+
+## نظریه {#sec-ch28-theory}
+
+{{< include /chapters/28/_28-b-map.qmd >}}
+
+{{< include /chapters/28/_28-c-orbit.qmd >}}
+
+{{< include /chapters/28/_28-d-iso.qmd >}}
+
+{{< include /chapters/28/_28-e-beam.qmd >}}
+
+{{< include /chapters/28/_28-e2-power.qmd >}}
+
+{{< include /chapters/28/_28-f-stopping.qmd >}}
+
+{{< include /chapters/28/_28-g-yield.qmd >}}
+
+{{< include /chapters/28/_28-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch28-examples}
+
+{{< include /chapters/28/_28-m-examples.qmd >}}
+
+{{< include /chapters/28/_28-n-examples-extra.qmd >}}
+
+{{< include /chapters/28/_28-u-homayoun.qmd >}}
+
+{{< include /chapters/28/_28-w-pitfalls.qmd >}}
+
+{{< include /chapters/28/_28-w2-summary.qmd >}}
+
+{{< include /chapters/28/_28-x-exercises.qmd >}}
+
+{{< include /chapters/28/_28-v1-data.qmd >}}
+
+{{< include /chapters/28/_28-v-tools.qmd >}}
+
+{{< include /chapters/28/_28-y-references.qmd >}}
+
+{{< include /chapters/28/_28-z-scope.qmd >}}

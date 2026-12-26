@@ -1,0 +1,18 @@
+composition     k_inf  M2 cm2   D cm  B_m2 1/cm2  d cm
+-------------  ------  ------  -----  ----------  ----
+fast Pu/Na     2.6069   383.4  3.203  4.1912e-03  6.83
+thermal U/H2O  1.0882    30.8  0.160  2.8602e-03  0.34
+
+Physical critical sizes (extrapolation distance removed)
+composition    slab a  sphere R  cyl R  cyl H
+-------------  ------  --------  -----  -----
+fast Pu/Na       34.9      41.7   38.7   70.4
+thermal U/H2O    58.1      58.4   54.7  101.1
+
+composition    V sphere L  V cyl L  cyl/sphere
+-------------  ----------  -------  ----------
+fast Pu/Na          303.7    330.7       1.089
+thermal U/H2O       834.4    951.0       1.140
+
+Lamarsh Ex. 6.3 printed R_ext, R .. 49.5 cm, 42.7 cm
+this code R_ext, R ............... 48.5 cm, 41.7 cm

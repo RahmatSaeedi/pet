@@ -1,0 +1,25 @@
+Lesson d5: the pH step of the Griess prefactor against the solubility model
+prefactor ratio a(5.7-7.0) / a(5.0) .. 2.709
+net oxide at pH 5.0 relative to pH 5.7-7 .. 0.3692
+loss needed at pH 5.0 (none at 5.7-7) .. 0.6308
+the book's own loss at 5.7-7 (1 - retained) .. 0.30
+loss needed at pH 5.0 if 5.7-7 already loses l0 .. 0.7416
+Griess velocity range ............ 7.6 to 13.7 m/s
+core channel velocity (Chapter 20 hand-over) .. 3.064 m/s
+channel velocity / lower end of the range .. 0.403
+
+model solubility at pH 5.0 ....... 3.619e-07 mol/L
+model solubility at pH 5.7 ....... 2.948e-08 mol/L
+ratio 5.0 / 5.7 (direction: more soluble at 5.0) .. 12.3
+
+aluminium oxidised per day (lesson d3) .. 0.01243 mol/d
+dissolution needed at pH 5.0 ..... 0.00784 mol/d
+loop water per day ............... 2.400e+07 L/d
+water carries away at saturation, pH 5.0 .. 8.6846 mol/d
+water carries away at saturation, pH 5.7 .. 0.7075 mol/d
+capacity / need at pH 5.0 ........ 1107
+capacity / need at pH 5.7 (if the same loss were asked) .. 90.2
+flux per unit area that the need implies .. 2.179e-09 mol/(m2 s)
+
+pH 5.7 reading: capacity per day against oxide made per day
+capacity / oxide made at pH 5.7 .. 56.9

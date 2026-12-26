@@ -1,0 +1,7 @@
+pure hydrogen, Sigma_a/Sigma_s = 0.05, source at 10000 eV
+c = Sigma_s/Sigma_t .............. 0.952381
+Sigma_a/Sigma_t .................. 0.047619
+lethargy to 1 eV ................. 9.2103
+exact q(1 eV)/S = c exp(-(1-c)u) .. 0.61423
+numeric solver ................... 0.61425
+weak absorption exp(-r u) ........ 0.63096

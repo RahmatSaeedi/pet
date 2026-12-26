@@ -1,0 +1,10 @@
+Lesson e-network: bisection by hand, one element + trap, 40 m3/h
+  step 1: dp  20.000 kPa  Q_A  33.405  Q_B  4.526  sum  37.931
+  step 2: dp  30.000 kPa  Q_A  41.706  Q_B  5.543  sum  47.250
+  step 3: dp  25.000 kPa  Q_A  37.747  Q_B  5.060  sum  42.807
+  step 4: dp  22.500 kPa  Q_A  35.631  Q_B  4.801  sum  40.432
+  step 5: dp  21.250 kPa  Q_A  34.533  Q_B  4.665  sum  39.199
+  step 6: dp  21.875 kPa  Q_A  35.086  Q_B  4.733  sum  39.819
+converged dp (kPa) ............... 22.0584
+Q_A, Q_B (m3/h) .................. 35.2468 4.7532
+steps to 1e-12 ................... 46

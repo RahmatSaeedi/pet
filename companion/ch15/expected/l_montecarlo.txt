@@ -1,0 +1,39 @@
+Monte Carlo of the benchmark core, start of cycle, equilibrium xenon
+(one run per state, 20,000,000 active histories; errors: one sigma)
+trap       rods in        k    sigma  rho pcm
+---------  -------  -------  -------  -------
+water         none  1.05293  0.00035     5027
+aluminium     none  1.05879  0.00035     5553
+water         0123  0.92980  0.00033    -7550
+water            0  1.02739  0.00032     2666
+water          123  0.96841  0.00033    -3262
+water           01  0.99933  0.00033      -67
+aluminium     0123  0.93176  0.00028    -7324
+
+quantity                          Monte Carlo    sigma  2D model
+--------------------------------  -----------  -------  --------
+trap change alone, pcm                    526       44         -
+four rods, water trap                  0.1258   0.0005    0.1447
+four rods, aluminium trap              0.1288  0.00045         -
+aluminium / water bank                  1.024   0.0054         -
+one rod                               0.02361  0.00044    0.0253
+pair 0,1 across the trap              0.05094  0.00046         -
+three rods                            0.08289  0.00047    0.0927
+three / four                           0.6591   0.0035    0.6409
+share of the bank lost                 0.3409   0.0035    0.3591
+lost, in single-rod worths              1.816     0.04    2.0532
+pair / sum of two singles               1.079    0.017    1.1292
+four / sum of four singles              1.332    0.023    1.4295
+four rods / published, water           0.8692   0.0034         -
+four rods / published, aluminium       0.8899   0.0031         -
+
+production by position, rods out: F_R per plate, and the mean of the
+three largest strips (one plate x 0.35 cm of real meat) over the core mean
+(551 plates x 6.3 cm); half element: whole plates only, from plate row 12
+element                    F_R water  F_R al  RxL water  RxL al
+-------------------------  ---------  ------  ---------  ------
+45 % above the trap            1.122   1.094       2.15    1.61
+45 % half beside the trap      1.395   1.250       2.08    1.61
+control element                1.074   1.095       1.45    1.48
+5 % at the corner (SFE-1)      0.980   0.992       1.61    1.63
+5 % at the edge                0.934   0.942       1.49    1.50

@@ -1,0 +1,30 @@
+Lesson h2: evaporation of the pool surface and the chemistry (Chapter 48 code)
+T C   E m3/d   k_E = E/V 1/d   H-3 A_ss  (register V)
+  30   0.1099      5.494e-04  2.478e+09
+  38   0.2023      1.011e-03  1.496e+09
+  45   0.3140      1.570e-03  1.011e+09
+  55   0.5400      2.700e-03  6.108e+08
+
+level fall at 38 C ............... 8.43 mm/d
+make-up water (replaces the evaporation) .. 0.2023 m3/d
+ions in 1 uS/cm make-up (kappa/lambda) .. 0.01000 eq/m3
+ions brought per day ............. 0.00202 eq/d
+
+no bed: the ions only accumulate (linear in time)
+  after   30 d: +3.0339e-04 eq/m3  -> +0.0303 uS/cm
+  after  365 d: +3.6913e-03 eq/m3  -> +0.3691 uS/cm
+  (plus the concentrating effect of the lost water, below)
+
+with the bed: steady ion level from the make-up alone
+steady c = E c_mk / (eta Q) ...... 1.8728e-05 eq/m3
+as conductivity .................. 0.00187 uS/cm
+ratio to the make-up water itself .. 0.0019
+
+the water lost leaves its ions behind (no make-up, no bed), c0 = 1
+  after   1 d: c/c0 = 1.00101
+  after  10 d: c/c0 = 1.01022
+  after 100 d: c/c0 = 1.11251
+
+the tower analogy, only as a ratio: cycles of concentration of the POOL
+  E / (eta Q) .................... 0.00187
+  (< 1: the bed holds the ion level; Chapter 49 treats the tower)

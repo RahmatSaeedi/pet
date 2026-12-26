@@ -1,0 +1,14 @@
+Chart strip Z = 25..33, A = 52..72 classified from AME2020
+(the edge nuclides lack a measured neighbour mass)
+
+nuclides on side 'stable' ........ 22
+nuclides on side 'beta-' ......... 52
+nuclides on side 'EC/beta+' ...... 57
+nuclides on side 'both' .......... 4
+
+Stable by the single-beta test (Z, N, A):
+  Mn-55  Fe-54  Fe-56  Fe-57  Fe-58  Co-59  Ni-58  Ni-60
+  Ni-61  Ni-62  Ni-64  Cu-63  Cu-65  Zn-64  Zn-66  Zn-67
+  Zn-68  Zn-70  Ga-69  Ga-71  Ge-70  Ge-72
+Odd-odd nuclides that can decay both ways:
+  Mn-54  Co-58  Cu-64  Ga-70

@@ -1,0 +1,36 @@
+Gamma (uGy m2/(MBq h)) ........... 0.1345
+base task: 250 MBq, 0.40 m, 45 s (uGy) .. 2.627
+
+lever         dose (uGy)  factor
+------------  ----------  ------
+base               2.627    1.00
+time halved        1.314    0.50
+distance x2        0.657    0.25
+shield T=0.1       0.263    0.10
+
+distance needed to match a shield of T = 0.1
+r2 / r1 = 1 / sqrt(T) ............ 3.162
+
+dose against distance (250 MBq, 45 s)
+r (m)    dose  saved by +0.1 m  share saved
+-----  ------  ---------------  -----------
+0.10   42.035           31.526        0.750
+0.20   10.509            5.838        0.556
+0.30    4.671            2.043        0.438
+0.40    2.627            0.946        0.360
+0.60    1.168            0.310        0.265
+1.00    0.420            0.073        0.174
+2.00    0.105            0.010        0.093
+
+tongs: 0.10 m -> 0.30 m, dose factor .. 0.1111
+
+point model against 4 cm line source (ratio point/line)
+d (cm)  point / line
+------  ------------
+1.0           1.8064
+1.5           1.4379
+3.0           1.1338
+5.0           1.0512
+10.0          1.0132
+20.0          1.0033
+40.0          1.0008

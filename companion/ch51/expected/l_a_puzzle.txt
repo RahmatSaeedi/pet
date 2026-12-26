@@ -1,0 +1,44 @@
+filter of the laboratory fan (fitted) .. 616.46 Pa s/m3
+filter of the cell fan (fitted) .. 621.92 Pa s/m3
+p in Pa: corridor, lab, cell, common duct | flows in m3/s
+T0 before
+  p    2.897   -5.425  -10.085 | duct   48.60 | lab-cell   4.659
+  fans  0.1200  0.0600 | lab>cell   0.0502
+  corr>lab  0.1341  cell>out  -0.0098  lab>out  -0.0361  corr>out  0.0659
+T1 both changes
+  p   -0.037  -19.968  -19.829 | duct  126.59 | lab-cell  -0.139
+  fans  0.0587  0.0051  0.2267 | lab>cell  -0.0087
+  corr>lab  0.2075  cell>out  -0.0138  lab>out  -0.0692  corr>out -0.0075
+T2 new fan, its own duct
+  p   -3.897  -39.279  -41.106 | duct   37.56 | lab-cell   1.827
+  fans  0.1070  0.0513  0.2352 | lab>cell   0.0314
+  corr>lab  0.2765  cell>out  -0.0199  lab>out  -0.0971  corr>out -0.0765
+T3 common duct, new fan draws elsewhere
+  p    6.481    1.721    1.231 | duct  140.78 | lab-cell   0.490
+  fans  0.0648  0.0128  0.2287 | lab>cell   0.0163
+  corr>lab  0.1014  cell>out   0.0034  lab>out   0.0203  corr>out  0.0986
+T4 both, wider common duct
+  p   -3.398  -37.498  -38.598 | duct   55.73 | lab-cell   1.100
+  fans  0.0970  0.0436  0.2449 | lab>cell   0.0244
+  corr>lab  0.2714  cell>out  -0.0192  lab>out  -0.0949  corr>out -0.0714
+T5 both, cell flow held at 0.06
+  p   -0.351  -23.365  -26.937 | duct  147.82 | lab-cell   3.572
+  fans  0.0361  0.0600  0.2178 | lab>cell   0.0439
+  corr>lab  0.2230  cell>out  -0.0161  lab>out  -0.0749  corr>out -0.0230
+T6 both, outer gap of the cell sealed
+  p   -0.161  -21.670  -21.685 | duct  125.37 | lab-cell   0.015
+  fans  0.0583  0.0043  0.2265 | lab>cell   0.0028
+  corr>lab  0.2155  cell>out  -0.0014  lab>out  -0.0721  corr>out -0.0155
+T7 new fan draws from the corridor
+  p   -3.004   -3.685   -3.732 | duct  137.58 | lab-cell   0.047
+  fans  0.0630  0.0110  0.2288 | lab>cell   0.0050
+  corr>lab  0.0383  cell>out  -0.0060  lab>out  -0.0297  corr>out -0.0671
+T8 new fan draws from the cell
+  p    0.201  -15.245  -66.552 | duct  108.07 | lab-cell  51.307
+  fans  0.0767 -0.0248  0.2165 | lab>cell   0.1665
+  corr>lab  0.1827  cell>out  -0.0253  lab>out  -0.0605  corr>out  0.0173
+T1: share of the cell air that goes to the laboratory .. 0.6289
+T1: cell balance, in minus out ... -8.1e-17 m3/s
+T1: clearing time of the cell V/(back+up) .. 260.9 s
+T0: clearing time of the cell .... 60.0 s
+new-fan shut-off pressure at which lab>cell turns .. 373.9 Pa

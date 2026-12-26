@@ -1,0 +1,28 @@
+classes of open items and Little's law (A-1288, A-1289, A-1290)
+expected discoveries in all, lambda0*tau .. 120.0
+class  share  expected n  mean age wk  p bite  E[bites if open]
+-----  -----  ----------  -----------  ------  ----------------
+A       0.15        18.0         3.00   0.300             5.400
+B       0.35        42.0         5.00   0.050             2.100
+C       0.50        60.0        13.67   0.005             0.300
+
+E[bites] if every item stayed open .. 7.800
+E[bites] if only class A closed .. 2.400
+E[bites] if A and B closed ....... 0.300
+
+Little's law on the typed 24-week series
+weeks ............................ 24
+items that arrived ............... 123
+items closed ..................... 123
+closures reproduced by the capacity rule .. True
+backlog at the end ............... 0
+peak backlog ..................... 39
+week of the peak ................. 5
+item-weeks waited (sum of end-of-week backlogs) .. 309
+mean wait per item, area / arrivals .. 2.512 weeks
+mean backlog over 24 weeks ....... 12.875
+arrival rate over 24 weeks ....... 5.125 per week
+L = lambda W check: mean backlog .. 12.875
+
+the same law inside a steady state: 9 items per week, mean age 3 weeks
+mean backlog ..................... 27.0

@@ -1,0 +1,26 @@
+% Chapter 5, design studio DS-I: seven tasks in order (right) fill four sheets
+% (left); sheet 4 sends the decision back when something changes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{tk/.style={draw=c1, fill=c1!8, rounded corners=2pt, text width=52mm, align=center, minimum height=8.5mm},
+           sh/.style={draw=c2, fill=c2!9, rounded corners=2pt, text width=46mm, align=center}}
+  \foreach \k/\t in {
+    0/{۱. کدام محصول واجب است؟},
+    1/{۲. چند بیمار، و چقدر مطمئن؟},
+    2/{۳. هر محصول از کجا و با چه پشتیبانی؟},
+    3/{۴. غربال، امتیاز، وزن تعویض رتبه},
+    4/{۵. چند روز خالی، و چه قولی؟},
+    5/{۶. چقدر هزینه، و چه وقت؟},
+    6/{۷. چه چیزی را نمی‌دانیم؟}} {
+    \node[tk] (t\k) at (9,-1.2*\k) {\t};}
+  \foreach \u/\v in {t0/t1, t1/t2, t2/t3, t3/t4, t4/t5, t5/t6} \draw[flow] (\u) -- (\v);
+  \node[sh, minimum height=18mm] (s1) at (1.6,-0.6) {\textbf{برگه ۱}\\ مأموریت و تقاضا};
+  \node[sh, minimum height=8.5mm] (s2) at (1.6,-2.4) {\textbf{برگه ۲:} محصول‌ها و مسیرها};
+  \node[sh, minimum height=30mm] (s3) at (1.6,-4.8) {\textbf{برگه ۳}\\ سند تصمیم};
+  \node[sh, minimum height=8.5mm] (s4) at (1.6,-7.2) {\textbf{برگه ۴:} پرسش‌های باز};
+  \foreach \t/\y in {t0/0, t1/-1.2, t2/-2.4, t3/-3.6, t4/-4.8, t5/-6.0, t6/-7.2}
+    \draw[flow] (\t.west) -- (4.05,\y);
+  \draw[flowinfo] (s4.west) -- (-1.5,-7.2) -- node[left, text width=20mm, align=center] {اگر جوابی عوض شد} (-1.5,-4.8) -- (s3.west);
+\end{tikzpicture}}
+\end{document}

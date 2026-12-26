@@ -1,0 +1,27 @@
+% Chapter 11: integral rod worth against insertion depth: first-order
+% sin^2 law, its differential form (scaled to 1 at mid-height) and the exact
+% axial two-group result. Depth zeta is measured from the upper extrapolated
+% boundary of the bare-equivalent core; 0-8 and 68-76 cm are the axial
+% reflector-savings zones (shaded), which a real rod does not travel.
+% Data: diagrams/data/ch11-scurve.csv and ch11-scurve-pts.csv
+% (companion/ch11/l_scurve.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=76, ymin=0, ymax=1.08,
+      xtick={0,8,23,38,53,68,76}, ytick={0,0.25,0.5,0.75,1},
+      xlabel={عمق $z$ از مرز برون‌یابی‌شده بالایی (cm)؛ ارتفاع فعال سوخت از ۸ تا ۶۸},
+      ylabel={کسر ارزش کل میله}]
+    \fill[c3!14] (axis cs:0,0) rectangle (axis cs:8,1.08);
+    \fill[c3!14] (axis cs:68,0) rectangle (axis cs:76,1.08);
+    \addplot[s1] table[x=z, y=law, col sep=comma] {data/ch11-scurve.csv};
+    \addplot[s3] table[x=z, y=diff, col sep=comma] {data/ch11-scurve.csv};
+    \addplot[s2, mark=*, mark size=1.4pt] table[x=z, y=frac, col sep=comma] {data/ch11-scurve-pts.csv};
+    \legend{رابطه مرتبه اول\mbox{،} $F(z)$, ارزش دیفرانسیلی (نسبی), حل کامل}
+    \node[note, anchor=south east] at (axis cs:33,0.5) {$\sin^2$};
+    \node[note, anchor=north west] at (axis cs:45,0.4) {حل کامل};
+    \node[note, rotate=90] at (axis cs:4,0.62) {بازتابنده};
+    \node[note, rotate=90] at (axis cs:72,0.38) {بازتابنده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 45: uniform support motion split into two modes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \x/\c/\a/\b/\t in {0/cInk/1/1/{حرکت پایه},4.6/c1/0.724/1.171/{سهم مد اول},9.2/c2/0.276/-0.171/{سهم مد دوم}} {
+   \begin{scope}[shift={(\x,0)}]
+    \draw[line width=0.9pt] (-0.7,0) -- (1.7,0); \draw[dash pattern=on 3pt off 2pt, draw=cRule] (0,0) -- (0,3.4);
+    \draw[draw=\c, line width=1.3pt, ->] (0,1.5) -- (1.2*\a,1.5); \draw[draw=\c, line width=1.3pt, ->] (0,3.0) -- (1.2*\b,3.0);
+    \node[note, anchor=south west] at (0.05,1.55) {$\a$}; \node[note, anchor=south west] at (0.05,3.05) {$\b$};
+    \node[note] at (0.5,-0.6) {\t};
+   \end{scope}}
+  \node at (3.0,2.2) {$=$}; \node at (7.6,2.2) {$+$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+% Chapter 65: open items for three closing rates
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=68mm, xmin=0, xmax=20.5, ymin=0, ymax=52, xtick={0,4,8,12,16,20}, xlabel={هفته}, ylabel={بندهای باز}]
+    \addplot[s5] table[x=t, y=c6, col sep=comma] {data/ch65-open.csv}; \addplot[s1] table[x=t, y=c9, col sep=comma] {data/ch65-open.csv}; \addplot[s3] table[x=t, y=c18, col sep=comma] {data/ch65-open.csv};
+    \node[text=cInk, anchor=south] at (axis cs:9.2,48) {بستن $6$ بند در هفته}; \node[text=cInk, anchor=north] at (axis cs:5.6,29) {$9$ بند}; \node[text=cInk, anchor=west] at (axis cs:2.4,4.4) {$18$ بند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

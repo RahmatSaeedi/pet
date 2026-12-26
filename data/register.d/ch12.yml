@@ -1,0 +1,105 @@
+# Chapter 12 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Benchmark values (tag b) were read from the IAEA-TECDOC-643 Vol. 3 PDF
+# (https://www-pub.iaea.org/MTCD/Publications/PDF/te_643v3_prn.pdf, accessed
+# 2026-11-19); Tables 2, 3, 28 and 29 and the G-0 transient specification
+# (p. 13) were checked on page images (research/ch12-notes.md).
+# hrr.beta_eff and hrr.generation_time (the book's dollar and Lambda) are in
+# data/homayoun-register.yml and are used from there.
+# Teaching values (tag c) carry ledger ids A-220 ... A-239.
+
+hrr_kin12:
+  title_fa: "داده‌های سینتیکی و گذرای محک ایمنی ANL برای قلب همایون (فصل ۱۲)"
+  lambda_leu:
+    {value: [0.0127, 0.0317, 0.1167, 0.3121, 1.3985, 3.8521], unit: "1/s", tag: b, name_fa: "ثابت واپاشی شش گروه نوترون تأخیری، قلب LEU آغاز چرخه (ANL، داده ENDF/B-IV)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 3 (p. 18)"}
+  beta_i_leu:
+    {value: [2.7926e-4, 1.5178e-3, 1.3731e-3, 2.9627e-3, 9.4536e-4, 1.9716e-4], unit: "", tag: b, name_fa: "کسر مؤثر نوترون تأخیری هر گروه، قلب LEU آغاز چرخه (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 3 (p. 18)", note: "sum 0.0072753 = beta_eff of Table 2 to the printed digits"}
+  lambda_heu:
+    {value: [0.0127, 0.0317, 0.1160, 0.3110, 1.3999, 3.8689], unit: "1/s", tag: b, name_fa: "ثابت واپاشی شش گروه، قلب HEU محک (برای مقایسه)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 3 (p. 18)"}
+  beta_i_heu:
+    {value: [2.9648e-4, 1.5822e-3, 1.4352e-3, 3.1144e-3, 9.7969e-4, 1.9914e-4], unit: "", tag: b, name_fa: "کسر مؤثر هر گروه، قلب HEU محک (برای مقایسه)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 3 (p. 18)"}
+  beta_eff_heu:
+    {value: 0.007607, unit: "", tag: b, name_fa: "کسر مؤثر نوترون‌های تأخیری قلب HEU محک", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 2 (p. 18)"}
+  generation_time_heu:
+    {value: 55.96, unit: "us", tag: b, name_fa: "زمان نسل نوترون‌های آنی قلب HEU محک", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 2 (p. 18)"}
+  kin_other_laboratories:
+    {value: {INTERATOM: {beta_eff: 0.00732}, JAERI: {beta_eff: 0.007219, Lambda_us: 44.39}, JEN: {beta_eff: 0.00713, Lambda_us: 38.0}}, unit: "-, us", tag: b, name_fa: "کسر مؤثر نوترون‌های تأخیری و زمان نسل همان قلب کم‌غنا از سه آزمایشگاه دیگر", source: "IAEA-TECDOC-643 Vol. 3 App. G-2 p. 66, G-3 Table 1 (p. 92), G-5 sec. 3 (pp. 130-131); opened 2026-12-11", note: "JEN calls its generation time a hand calculation, a first approximation"}
+  delayed_data_basis:
+    {value: "ENDF/B-IV", unit: "", tag: b, name_fa: "کتابخانه داده نوترون تأخیری محاسبه ANL", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 sec. 2 (p. 18)"}
+  tr_initial_power:
+    {value: 1.0, unit: W, tag: b, name_fa: "توان اولیه بحرانی در مسئله‌های درج واکنش‌پذیری محک", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 13"}
+  tr_slow_ramp_leu:
+    {value: 0.09, unit: "$/s", tag: b, name_fa: "آهنگ درج شیب‌دار کند، قلب LEU", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 13"}
+  tr_fast_ramps_leu:
+    {value: [1.50, 1.35], unit: "$ in 0.5 s", tag: b, name_fa: "درج‌های شیب‌دار تند قلب LEU (هر کدام در نیم ثانیه)", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 13"}
+  tr_fast_ramp_time:
+    {value: 0.5, unit: s, tag: b, name_fa: "مدت درج شیب‌دار تند", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 13"}
+  tr_trip_power:
+    {value: 12.0e+6, unit: W, tag: b, name_fa: "توان فرمان خاموشی در تعریف مسئله محک (۱٫۲ برابر توان اسمی)", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 13", note: "a problem-definition parameter of the published benchmark, not a setpoint of any reactor"}
+  tr_trip_delay:
+    {value: 0.025, unit: s, tag: b, name_fa: "تأخیر پیش از آغاز درج واکنش‌پذیری منفی در تعریف مسئله", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 13"}
+  tr_scram_worth:
+    {value: 10.0, unit: "$", tag: b, name_fa: "واکنش‌پذیری منفی خطی درج‌شده پس از فرمان در تعریف مسئله", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 13"}
+  tr_scram_time:
+    {value: 0.5, unit: s, tag: b, name_fa: "مدت درج خطی واکنش‌پذیری منفی در تعریف مسئله", source: "IAEA-TECDOC-643 Vol. 3 App. G-0 p. 13"}
+  anl_slow_leu:
+    {value: {trip_s: 11.87, min_period_s: 0.11, p_peak_MW: 12.4, t_peak_s: 11.89, e_trip_MJ: 4.239, e_peak_MJ: 4.549}, unit: "s, MW, MJ", tag: b, name_fa: "نتیجه‌های منتشرشده ANL برای درج کند ۰٫۰۹ دلار بر ثانیه در قلب LEU (با پسخوراند)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 28 (p. 51)"}
+  anl_fast_leu_150:
+    {value: {trip_s: 0.573, min_period_s: 0.012, p_peak_MW: 147.7, t_peak_s: 0.613, e_peak_MJ: 2.95}, unit: "s, MW, MJ", tag: b, name_fa: "نتیجه‌های منتشرشده ANL برای درج ۱٫۵ دلار در نیم ثانیه، قلب LEU (با پسخوراند)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 29 (p. 53)"}
+  anl_fast_leu_135:
+    {value: {trip_s: 0.656, min_period_s: 0.017, p_peak_MW: 63.2, t_peak_s: 0.693, e_peak_MJ: 1.54}, unit: "s, MW, MJ", tag: b, name_fa: "نتیجه‌های منتشرشده ANL برای درج ۱٫۳۵ دلار در نیم ثانیه، قلب LEU (با پسخوراند)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 29 (p. 53)"}
+
+ch12:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۱۲ (سینتیک نقطه‌ای)"
+  solver_tol:
+    {value: [1.0e-10, 1.0e-14], unit: "rtol, atol (relative power)", tag: c, name_fa: "رواداری انتگرال‌گیر سخت (Radau) در حل‌های مرجع", ledger: A-220}
+  fixed_steps_s:
+    {value: [0.1, 0.05, 0.025, 0.0125, 0.00625, 0.003125], unit: s, tag: c, name_fa: "گام‌های ثابت در مطالعه همگرایی روش‌های تتا", ledger: A-220}
+  verify_case:
+    {value: [0.5, 10.0], unit: "$, s", tag: c, name_fa: "مسئله راستی‌آزمایی: پله نیم دلاری و زمان مقایسه", ledger: A-220}
+  rho_grid_dollar:
+    {value: [0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.5, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.5, 2.0], unit: "$", tag: c, name_fa: "مقدارهای واکنش‌پذیری مثبت برای جدول دوره پایدار", ledger: A-221}
+  negative_steps_dollar:
+    {value: [-0.1, -0.5, -1.0, -3.0, -10.0, -30.0], unit: "$", tag: c, name_fa: "پله‌های منفی در درس بلندعمرترین پیش‌ساز", ledger: A-221}
+  ramp_rates_dollar_s:
+    {value: [0.01, 0.03, 0.1, 0.3, 1.0, 3.0], unit: "$/s", tag: c, name_fa: "آهنگ‌های درج شیب‌دار در مطالعه عمومی شیب (از حالت بحرانی، بدون خاموشی و پسخوراند)", ledger: A-222}
+  u238_fission_share:
+    {value: [0.0, 0.0053, 0.01, 0.02, 0.05], unit: "", tag: c, name_fa: "سهم‌های آموزشی شکافت U-238 از کل شکافت‌ها در جاروب برآورد beta_eff", ledger: A-223, note: "0.0053 is Chapter 9's value (r = 0.005322 U-238 fissions per thermal U-235 fission, F8 = r/(1+r)); the others are a sensitivity sweep"}
+  u238_share_base:
+    {value: 0.0053, unit: "", tag: c, name_fa: "سهم پایه شکافت U-238 در برآورد beta_eff (از ضریب شکافت سریع فصل ۹)", ledger: A-223, note: "F8 = r/(1+r), r = 0.005322 (Ch 9 sec-ch09-c-eps); every U-235 fission counted as thermal"}
+  age_model:
+    {value: "Fermi age of the homogenised HRR-like cell (Ch 8, A-140) from the birth energy to 0.625 eV; fast non-leakage exp(-B^2 tau) with the ANL buckling; thermal leakage common to both and cancelled", unit: "", tag: c, name_fa: "مدل آموزشی نشت در حین کند شدن برای برآورد نسبت beta_eff به beta", ledger: A-224}
+  buckling_sweep:
+    {value: [0.0, 0.004, 0.0078367, 0.012, 0.016], unit: "1/cm2", tag: c, name_fa: "کمانش‌ها در حساسیت برآورد beta_eff (مقدار میانی کمانش ANL)", ledger: A-224}
+  period_meas:
+    {value: {rho_dollar: 0.20, settle_s: 60.0, window_s: 120.0, dt_s: 1.0, noise_rel: 0.01, seed: 12001, replicates: 200}, unit: "$, s, -", tag: c, name_fa: "سابقه مصنوعی اندازه‌گیری دوره: واکنش‌پذیری واقعی، زمان انتظار، پنجره برازش، فاصله نمونه، نوفه نسبی، بذر و تکرار", ledger: A-225, note: "synthetic data; not a measurement method or procedure of any reactor"}
+  source_floor_W:
+    {value: 1.0e-3, unit: W, tag: c, name_fa: "توان تعادلی آموزشی با چشمه خارجی در واکنش‌پذیری منفی یک دلار", ledger: A-226, note: "fixes q = Lambda S / n0 for the source lesson; no relation to any real source"}
+  target_insert_s:
+    {value: [0.1, 1.0, 5.0], unit: s, tag: c, name_fa: "مدت‌های آموزشی ورود یا خروج خطی هدف تابش", ledger: A-227}
+  target_worth_dollar:
+    {value: [-0.01912, -0.277], unit: "$", tag: c, name_fa: "ارزش دو هدف آموزشی: هدف اکسید تلوریم مثال ۱۱-۳ و بار ۰٫۰۰۲ بر سانتی‌متر تله در مثال ۱۰-۱۰", ledger: A-227, note: "fallback only: we11_target.py reads the Te worth from companion/ch11/expected/we3_targets.txt (row Te, column cents) and the trap load from Ch 10 WE 10-10 (-0.277 $)"}
+  sens_rel:
+    {value: [0.05, 0.10], unit: "", tag: c, name_fa: "تغییر نسبی آموزشی beta_eff و Lambda در مطالعه حساسیت", ledger: A-228}
+  ik_record:
+    {value: {dt_s: 0.01, noise_rel: 0.005, seed: 12002, smooth_pts: 11}, unit: "s, -", tag: c, name_fa: "سابقه مصنوعی برای محاسبه معکوس سینتیک: فاصله نمونه، نوفه نسبی، بذر و پنجره هموارسازی", ledger: A-229}
+  lesson_precursor_times_s:
+    {value: [60.0, 300.0], unit: s, tag: c, name_fa: "زمان‌های پس از خاموشی در درس فیزیک پیش‌ساز (Br-87)", ledger: A-230}
+  approach_k:
+    {value: [0.90, 0.95, 0.98, 0.99, 0.995, 0.999], unit: "", tag: c, name_fa: "ضریب‌های تکثیر زیربحرانی آموزشی در درس ضریب تکثیر معکوس", ledger: A-231, note: "illustrative states of a subcritical core; not a loading sequence or procedure"}
+  approach_equal_k:
+    {value: [0.90, 0.92, 0.94, 0.96, 0.98], unit: "", tag: c, name_fa: "پنج حالت زیربحرانی با فاصله برابر در معمای آغاز درس ضریب تکثیر معکوس", ledger: A-231, note: "arithmetic on a calculated example; no fuel, rod or step of a real start-up"}
+  root_search_guesses:
+    {value: [0.1, 0.3], unit: "1/s", tag: c, name_fa: "دو حدس نخست در پیدا کردن دستی ریشه معادله این‌آور در نیم دلار", ledger: A-221}
+  ramp_lesson:
+    {value: {rate_dollar_s: 0.1, times_s: [1.0, 3.0, 5.0, 8.0, 9.0]}, unit: "$/s, s", tag: c, name_fa: "آهنگ و زمان‌های مقایسه در درس جواب بسته درج شیب‌دار", ledger: A-232}
+  space_model:
+    {value: {mode: [2, 1, 1], geometry: "cube whose fundamental buckling equals the ANL buckling"}, unit: "", tag: c, name_fa: "مدل آموزشی مُد دوم برای سنجش ماندگاری اعوجاج شکل شار", ledger: A-233}
+  # Published solutions used to check the solver (opened 2026-12-11, arXiv:2406.11822).
+  ganapol_tri:
+    {value: {beta_i: [0.000285, 0.0015975, 0.00141, 0.0030525, 0.00096, 0.000195], lam: [0.0127, 0.0317, 0.115, 0.311, 1.40, 3.87], Lam_s: 5.0e-4}, unit: "-, 1/s, s", tag: b, name_fa: "پارامترهای سینتیکی مجموعه نخست در محک عددی منتشرشده برای سینتیک نقطه‌ای", source: "Ganapol, Nucl. Sci. Eng. 198 (2024) 1497-1533 (arXiv:2406.11822), Table A.II"}
+  ganapol_triii:
+    {value: {beta_i: [0.000266, 0.001491, 0.001316, 0.002849, 0.000896, 0.000182], lam: [0.0127, 0.0317, 0.115, 0.311, 1.40, 3.87], Lam_s: 2.0e-5}, unit: "-, 1/s, s", tag: b, name_fa: "پارامترهای سینتیکی مجموعه سوم در همان محک عددی", source: "Ganapol (2024), arXiv:2406.11822, Table A.IV"}
+  ganapol_step_m05:
+    {value: {t: [0.1, 1.0, 10.0, 100.0], n: [6.989252255707e-01, 6.070535656062e-01, 3.960776907155e-01, 7.158285443859e-02]}, unit: "s, -", tag: b, name_fa: "جواب منتشرشده برای پله منفی نیم دلار", source: "Ganapol (2024), arXiv:2406.11822, Table 2a"}
+  ganapol_ramp_01:
+    {value: {t: [2.0, 4.0, 6.0, 8.0, 10.0], n: [1.338200050049, 2.228441896810, 5.582052448674, 42.78629573112, 4.511636239090e+05]}, unit: "s, -", tag: b, name_fa: "جواب منتشرشده برای درج شیب‌دار یک دهم دلار بر ثانیه", source: "Ganapol (2024), arXiv:2406.11822, Table 3a", note: "the table heading names set TRII; its numbers are reproduced only with the parameters of Table A.IV"}

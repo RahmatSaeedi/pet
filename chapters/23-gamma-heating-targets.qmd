@@ -1,0 +1,52 @@
+# گرمایش گاما و خنک‌سازی هدف‌های پرتودهی {#sec-ch23}
+
+<!--
+  Chapter 23 (v4). Plan: outline/plans/ch23-plan.md. Skeleton D-004/D-012
+  and outline/teaching-standard.md. Companion: companion/ch23/.
+  Ids of this chapter (ledger only, never in reader text): A-440...A-459,
+  U-220...U-229, D-230...D-239.
+-->
+
+{{< include /chapters/23/_23-a-goals.qmd >}}
+
+## نظریه {#sec-ch23-theory}
+
+{{< include /chapters/23/_23-b-sources.qmd >}}
+
+{{< include /chapters/23/_23-c-photons.qmd >}}
+
+{{< include /chapters/23/_23-d-targets.qmd >}}
+
+{{< include /chapters/23/_23-e-conduction.qmd >}}
+
+{{< include /chapters/23/_23-f-gap.qmd >}}
+
+{{< include /chapters/23/_23-g-cooling.qmd >}}
+
+{{< include /chapters/23/_23-h-transient.qmd >}}
+
+{{< include /chapters/23/_23-i-materials.qmd >}}
+
+{{< include /chapters/23/_23-j-review.qmd >}}
+
+{{< include /chapters/23/_23-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch23-examples}
+
+{{< include /chapters/23/_23-m-examples.qmd >}}
+
+{{< include /chapters/23/_23-n-examples.qmd >}}
+
+{{< include /chapters/23/_23-u-homayoun.qmd >}}
+
+{{< include /chapters/23/_23-v-tools.qmd >}}
+
+{{< include /chapters/23/_23-w-pitfalls.qmd >}}
+
+{{< include /chapters/23/_23-w2-summary.qmd >}}
+
+{{< include /chapters/23/_23-x-exercises.qmd >}}
+
+{{< include /chapters/23/_23-y-references.qmd >}}
+
+{{< include /chapters/23/_23-z-scope.qmd >}}

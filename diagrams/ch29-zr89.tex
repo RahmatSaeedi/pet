@@ -1,0 +1,12 @@
+% Chapter 29: Zr-88 to Zr-89 activity in days, two bands.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=14.3, ymin=0, ymax=11.5, xlabel={روز پس از پایان بمباران}, ylabel={زیرکونیم ۸۸ به ۸۹ ($10^{-3}$)}, xtick={0,2,4,6,8,10,12,14}, ytick={0,2,4,6,8,10}, clip=false]
+    \addplot[s1] table[x=d, y=rule, col sep=comma] {data/ch29-zr89.csv};
+    \addplot[s2] table[x=d, y=ch3, col sep=comma] {data/ch29-zr89.csv};
+    \node[note, anchor=south east] at (axis cs:11.9,6.6) {ورود $14.0\ \mathrm{MeV}$};
+    \node[note, anchor=north west] at (axis cs:11.6,3.0) {ورود $13.7\ \mathrm{MeV}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

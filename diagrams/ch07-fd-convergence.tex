@@ -1,0 +1,20 @@
+% Chapter 7: error of the cell-centred FD solution against mesh size for a
+% uniform-source water slab with two vacuum conditions; a slope-2 guide.
+% Data: diagrams/data/ch07-fd-convergence.csv (companion/ch07/fd_order.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=0.03, xmax=4, ymin=1e-5, ymax=0.1,
+      xtick={0.05,0.1,0.2,0.5,1,2}, xticklabels={0.05,0.1,0.2,0.5,1,2},
+      xlabel={پهنای سلول $h$ (cm)}, ylabel={بیشینه خطای نسبی شار}]
+    \addplot[s1, mark=*, mark size=1.3pt] table[x=h, y=zero, col sep=comma] {data/ch07-fd-convergence.csv};
+    \addplot[s2, mark=square*, mark size=1.3pt] table[x=h, y=marshak, col sep=comma] {data/ch07-fd-convergence.csv};
+    \addplot[sLimit, domain=0.04:3, samples=2] {1.5e-2*x^2};
+    \node[note, anchor=north west] at (axis cs:0.06,4e-5) {خطا متناسب با $h^2$};
+    \node[note, anchor=south east] at (axis cs:0.7,1.1e-2) {شار صفر در مرز};
+    \node[note, anchor=north west] at (axis cs:0.9,4e-3) {شرط مارشاک};
+    \legend{شار صفر در مرز, شرط مارشاک, خطا متناسب با $h^2$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

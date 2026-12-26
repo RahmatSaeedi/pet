@@ -1,0 +1,38 @@
+% Chapter 5: reliability block diagrams. Top: series (all units needed).
+% Middle: parallel (any one source is enough). Bottom: parallel with a
+% common-cause block in series (beta-factor model). Read right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{u/.style={blk, minimum width=20mm, minimum height=7mm, align=center}}
+  % series
+  \node[note, anchor=east] at (12.6,5.1) {سری: همه لازم‌اند};
+  \node[u] (s1) at (8.6,4.6) {سیکلوترون};
+  \node[u] (s2) at (5.6,4.6) {سنتز};
+  \node[u] (s3) at (2.6,4.6) {کنترل کیفیت};
+  \draw[flow] (10.4,4.6) -- (s1); \draw[flow] (s1) -- (s2); \draw[flow] (s2) -- (s3);
+  \draw[flow] (s3) -- (0.6,4.6);
+  \node[note] at (5.6,3.85) {$p=p_1p_2p_3$};
+  % parallel
+  \node[note, anchor=east] at (12.6,2.75) {موازی: یکی کافی است};
+  \node[u] (p1) at (5.6,2.75) {تأمین‌کننده ۱};
+  \node[u] (p2) at (5.6,1.65) {تأمین‌کننده ۲};
+  \draw[line width=0.8pt, draw=cInk] (8.4,2.2) -- (8.0,2.2);
+  \draw[line width=0.8pt, draw=cInk] (8.0,2.75) -- (8.0,1.65);
+  \draw[line width=0.8pt, draw=cInk] (3.2,2.75) -- (3.2,1.65);
+  \draw[flow] (8.0,2.75) -- (p1); \draw[flow] (8.0,1.65) -- (p2);
+  \draw[line width=0.8pt, draw=cInk] (p1) -- (3.2,2.75); \draw[line width=0.8pt, draw=cInk] (p2) -- (3.2,1.65);
+  \draw[flow] (10.4,2.2) -- (8.4,2.2); \draw[flow] (3.2,2.2) -- (0.6,2.2);
+  \node[note] at (1.9,2.75) {$u=u_1u_2$};
+  % parallel + common cause
+  \node[note, anchor=east] at (12.6,0.25) {علت مشترک};
+  \node[u] (q1) at (6.4,0.25) {مستقل ۱: $(1-\beta)u_1$};
+  \node[u] (q2) at (6.4,-0.85) {مستقل ۲: $(1-\beta)u_1$};
+  \node[blkWarn, minimum width=20mm, minimum height=7mm, align=center] (cc) at (1.9,-0.3) {مشترک: $\beta u_1$};
+  \draw[line width=0.8pt, draw=cInk] (9.2,0.25) -- (9.2,-0.85);
+  \draw[line width=0.8pt, draw=cInk] (3.6,0.25) -- (3.6,-0.85);
+  \draw[flow] (9.2,0.25) -- (q1); \draw[flow] (9.2,-0.85) -- (q2);
+  \draw[line width=0.8pt, draw=cInk] (q1) -- (3.6,0.25); \draw[line width=0.8pt, draw=cInk] (q2) -- (3.6,-0.85);
+  \draw[flow] (10.4,-0.3) -- (9.2,-0.3); \draw[flow] (3.6,-0.3) -- (cc); \draw[flow] (cc) -- (0.0,-0.3);
+\end{tikzpicture}}
+\end{document}

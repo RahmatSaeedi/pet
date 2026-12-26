@@ -1,0 +1,21 @@
+X lead 3.296, X concrete 4.043; uncollided 0.8731 uGy/h
+hand rule                 B   uGy/h
+-------------------  ------  ------
+all in lead           1.929   1.684
+all in concrete      23.779  20.762
+concrete, own depth   9.734   8.499
+lead, own depth       1.524   1.330
+product              14.833  12.951
+
+transport                      B  rel se  uGy/h
+-------------------------  -----  ------  -----
+lead then concrete, beam   6.691   0.003  5.842
+lead then concrete, point  5.657   0.005  4.939
+concrete then lead, beam   2.383   0.005  2.081
+concrete then lead, point  2.549   0.005  2.226
+one layer only             B  rel se
+---------------------  -----  ------
+lead alone, beam       1.485   0.001
+lead alone, point      1.453   0.001
+concrete alone, beam   5.262   0.002
+concrete alone, point  5.587   0.002

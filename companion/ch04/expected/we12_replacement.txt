@@ -1,0 +1,28 @@
+Cost per Ga-68 patient (EUR, external doses included) for a
+replacement interval T (months):
+
+case              T=3  T=6  T=9  T=12  T=15  T=18
+----------------  ---  ---  ---  ----  ----  ----
+1.85 GBq, 5 d/wk  778  540  511   508   527   559
+3.70 GBq, 2 d/wk  881  542  451   414   424   468
+3.70 GBq, 5 d/wk  897  548  458   419   395   408
+
+case              best T  EUR/patient  kEUR/a
+----------------  ------  -----------  ------
+1.85 GBq, 5 d/wk      12          508     320
+3.70 GBq, 2 d/wk      12          414     261
+3.70 GBq, 5 d/wk      15          395     249
+
+Search of every month, and the share of patients served up to the
+best three-month step and up to 18 months (%):
+case              best month  EUR/patient  % at best T  % at 18
+----------------  ----------  -----------  -----------  -------
+1.85 GBq, 5 d/wk          11          507        100.0     86.6
+3.70 GBq, 2 d/wk          13          413         97.3     85.4
+3.70 GBq, 5 d/wk          16          395        100.0    100.0
+
+Cost of the batches, thousand EUR a year (500 EUR each):
+case                T=3    T=6    T=9   T=12   T=13   T=15   T=18
+----------------  -----  -----  -----  -----  -----  -----  -----
+3.70 GBq, 2 d/wk  115.0  121.7  131.2  135.9  136.9  136.9  139.1
+3.70 GBq, 5 d/wk  125.0  125.0  141.7  153.8  156.3  161.0  183.5

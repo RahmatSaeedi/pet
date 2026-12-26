@@ -1,0 +1,15 @@
+% Chapter 43: lesson h2: demand in three scenarios and capacity of 2, 3, 4 scanners.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, xmin=0, xmax=23, ymin=3, ymax=14.5, xtick={0,5,10,15,20}, xlabel={سال}, ylabel={آزمایش در سال (هزار)}]
+\addplot[s1] coordinates {(0,4.08) (2,4.2625) (4,4.4532) (6,4.6523) (8,4.8604) (10,5.0778) (12,5.305) (14,5.5423) (16,5.7902) (18,6.0491) (20,6.3197)};
+\addplot[s2] coordinates {(0,4.08) (2,4.39) (4,4.7236) (6,5.0826) (8,5.4688) (10,5.8844) (12,6.3316) (14,6.8127) (16,7.3304) (18,7.8875) (20,8.4869)};
+\addplot[s3] coordinates {(0,4.08) (2,4.6068) (4,5.2016) (6,5.8733) (8,6.6316) (10,7.4879) (12,8.4547) (14,9.5464) (16,10.779) (18,12.171) (20,13.742)};
+\addplot[sLimit, forget plot] coordinates {(0,4.5) (20,4.5)}; \node[note, anchor=west] at (axis cs:20,4.5) {دو اسکنر};
+\addplot[sLimit, forget plot] coordinates {(0,6.75) (20,6.75)}; \node[note, anchor=west] at (axis cs:20,7.0) {سه اسکنر};
+\addplot[sLimit, forget plot] coordinates {(0,9.0) (20,9.0)}; \node[note, anchor=west] at (axis cs:20,9.0) {چهار اسکنر};
+\legend{کند,میانه,تند}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

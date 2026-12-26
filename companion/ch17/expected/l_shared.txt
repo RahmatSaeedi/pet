@@ -1,0 +1,18 @@
+two measurements, own 1 sd u_o, shared normalisation u_c:
+u_o, u_c (%) ..................... 1.00  2.00
+sd of each (%) ................... 2.2361
+correlation r .................... 0.8000
+sd of the mean, true (%) ......... 2.1213
+sd of the mean, r = 0 assumed (%) .. 1.5811
+floor = u_c (%) .................. 2.0000
+
+nu-bar (thermal), IAEA standards 2017, common 0.4 %:
+u(nu) U-235, Pu-239 (%) .......... 0.4536  0.4517
+common systematic (%) ............ 0.40
+implied correlation U-235/Pu-239 .. 0.7809
+
+collapse of three fine groups to one (shares w):
+fine sd (%) ...................... 3.0  2.0  5.0
+weights w ........................ 0.50  0.30  0.20
+broad-group sd (%), with corr. ... 2.4269
+broad-group sd (%), corr. ignored .. 1.9000

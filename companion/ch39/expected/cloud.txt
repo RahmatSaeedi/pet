@@ -1,0 +1,21 @@
+Energy balance of the buildup: int B e^-x dx must equal mu/mu_en
+E MeV  mfp m  integral  mu/mu_en    diff
+-----  -----  --------  --------  ------
+0.5     95.5    2.9733    2.9308  +0.014
+1      130.7    2.2862    2.2766  +0.004
+2      188.6    1.8892    1.8763  +0.007
+
+uniform half space by the kernel / energy balance - 1 .. +0.0043
+grid check, stack, D, 500 m: n=1 / n=2 - 1 .. -0.00005
+grid check, ground, D, 300 m: n=1 / n=2 - 1 .. +0.00002
+
+Whole plume / half space of the ground concentration, class D, 1 MeV
+x m   chi/Q stack    factor  chi/Q ground  factor
+----  -----------  --------  ------------  ------
+100     1.041e-11  6.12e+05     5.401e-04  0.0666
+200     1.701e-06      4.02     2.625e-04  0.0943
+300     1.132e-05     0.622     1.476e-04   0.123
+500     1.969e-05     0.326     6.585e-05   0.177
+1000    1.246e-05     0.344     2.134e-05   0.282
+2000    5.242e-06     0.449     7.181e-06   0.417
+5000    1.521e-06     0.617     1.887e-06   0.604

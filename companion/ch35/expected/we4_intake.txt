@@ -1,0 +1,17 @@
+intake (MBq) ..................... 2.00
+committed dose, low bound (mSv) .. 0.0098
+committed dose, high bound (mSv) .. 0.0499
+high / low ....................... 5.09
+high bound / 20 mSv .............. 0.00250
+same activity injected as FDG, ICRP 128 (mSv) .. 0.0380
+FDG value inside [low, high]? .... yes
+published, inhaled, 5 um, F to S (uSv) .. 108  186
+published over the high bound .... 2.16  3.72
+
+sensitivity: body mass 60 / 75 / 90 kg, high bound (mSv)
+  60 kg .......................... 0.0624
+  75 kg .......................... 0.0499
+  90 kg .......................... 0.0416
+
+air concentration that gives the intake in 15 min (Bq/m3)
+C ................................ 6.667e+06

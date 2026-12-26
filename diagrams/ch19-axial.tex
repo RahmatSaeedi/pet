@@ -1,0 +1,21 @@
+% Chapter 19: water, wall and meat-centre temperatures along the flow, mean
+% plate; maxima at +6.78 cm (61.20 C) and +6.31 cm (62.55 C). data/ch19-axial.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-30, xmax=30, ymin=35, ymax=68, width=115mm, height=74mm,
+      xtick={-30,-15,0,15,30}, xlabel={فاصله از میانه قلب، در جهت جریان ($\mathrm{cm}$)},
+      ylabel={دما (${}^\circ\mathrm{C}$)}]
+    \addplot[s1] table[x=s_cm, y=Tb, col sep=comma] {data/ch19-axial.csv};
+    \addplot[s3] table[x=s_cm, y=Tw, col sep=comma] {data/ch19-axial.csv};
+    \addplot[s2] table[x=s_cm, y=Tm, col sep=comma] {data/ch19-axial.csv};
+    \draw[cInkB, line width=0.6pt, densely dotted] (axis cs:6.78,35) -- (axis cs:6.78,61.2);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c3] coordinates {(6.78,61.20)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(6.31,62.55)};
+    \node[note, text=cInk, anchor=south] at (axis cs:6.4,63.2) {گرم‌ترین نقطه، نزدیک $7\ \mathrm{cm}$ پایین‌تر از میانه};
+    \node[note, text=cInk, anchor=south east] at (axis cs:-17,54.8) {مرکز مغز $T_0$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:-19,50.5) {دیواره $T_w$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:-6,41.6) {توده آب $T_b$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

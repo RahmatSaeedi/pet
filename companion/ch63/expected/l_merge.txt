@@ -1,0 +1,11 @@
+f-merge: two people change one model at the same time (A-1248)
+files, changed by each ........... 400, 12
+some file changed by both ........ 0.3098
+  approximation 1 - exp(-n^2/N) .. 0.3023
+changed by each  both touch a file
+---------------  -----------------
+3                           0.0224
+6                           0.0872
+12                          0.3098
+20                          0.6507
+40                          0.9883

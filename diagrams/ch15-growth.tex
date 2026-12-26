@@ -1,0 +1,17 @@
+% Chapter 15: what xenon and burnup have taken from the reserve against time
+% at full power. Data: diagrams/data/ch15-growth.csv (companion/ch15/lessons_b.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=70mm, xmin=0, xmax=40, ymin=0, ymax=3800,
+      xtick={0,10,20,30,40}, ytick={0,1000,2000,3000},
+      xlabel={روز در توان کامل}, ylabel={کاهش واکنش‌پذیری ($\mathrm{pcm}$)}]
+    \draw[sLimit] (axis cs:33,0) -- (axis cs:33,3700);
+    \node[note, anchor=north east] at (axis cs:32.6,3760) {پایان چرخه};
+    \addplot[s4, restrict x to domain=0:40] table[x=t, y=xe, col sep=comma] {data/ch15-growth.csv};
+    \addplot[s2, restrict x to domain=0:40] table[x=t, y=burn, col sep=comma] {data/ch15-growth.csv};
+    \node[text=cInk, anchor=north] at (axis cs:12,3080) {زنون: $3197$، ثابت پس از سه روز};
+    \node[text=cInk, anchor=south east] at (axis cs:21.5,1080) {سوختن سوخت: هر روز $48$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

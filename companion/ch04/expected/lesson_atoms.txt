@@ -1,0 +1,12 @@
+Atoms and mass behind an activity (N = A / lambda)
+nuclide  A GBq     atoms N  mass ng  mean life h
+-------  -----  ----------  -------  -----------
+Tc-99m    1.00  3.1200e+13    5.129        8.667
+Ga-68     1.00  5.8611e+12   0.6618        1.628
+Rb-82     1.00  1.0885e+11  0.01482      0.03024
+Mo-99     1.00  3.4239e+14    56.29        95.11
+Ge-68     1.85  6.2481e+16     7055         9382
+Sr-82     3.33  1.0522e+16     1433        877.7
+Lu-177    1.00  8.2820e+14    243.4        230.1
+(total decays still to come = N; mean life = 1/lambda)
+Tc-99m, 1 GBq: decays in the first hour .. 3.4001e+12

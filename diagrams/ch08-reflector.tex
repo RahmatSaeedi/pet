@@ -1,0 +1,19 @@
+% Chapter 8: share of the thermal neutrons a slab gives back (albedo), four
+% materials, against thickness. Data: diagrams/data/ch08-reflector.csv
+% (companion/ch08/story.py; constants of Lamarsh, formula of Chapter 7).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=60, ymin=0, ymax=1,
+      xtick={0,10,...,60}, ytick={0,0.2,...,1},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1},
+      xlabel={ضخامت بازتابنده ($\mathrm{cm}$)}, ylabel={آلبدوی نوترون حرارتی}]
+    \addplot[s1] table[x=w, y=h2o, col sep=comma] {data/ch08-reflector.csv};
+    \addplot[s3] table[x=w, y=be, col sep=comma] {data/ch08-reflector.csv};
+    \addplot[s4] table[x=w, y=c, col sep=comma] {data/ch08-reflector.csv};
+    \addplot[s2] table[x=w, y=d2o, col sep=comma] {data/ch08-reflector.csv};
+    \legend{آب, بریلیم, گرافیت, آب سنگین}
+    \node[note, anchor=north west] at (axis cs:22,0.76) {آلبدوی آب دیگر زیاد نمی‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,39 @@
+--- ten pascals
+pressure of one paper sheet ...... 0.7845 Pa
+sheets in 10 Pa .................. 12.7
+water height of 10 Pa ............ 1.022 mm
+air height of 10 Pa .............. 0.850 m
+force of 10 Pa on a 2 m2 door .... 20 N
+10 Pa over atmospheric pressure .. 9.9e-05
+--- one room, extract 0.06, gap 0.03 to a room at 0 Pa, gap 0.004 to outside
+      at 0 Pa
+pressure with both sides at zero .. -5.190 Pa
+  cell p  -9.00: from lab   0.0439, from outside   0.0093, sum   0.0532, minus
+       0.06  -0.0068
+  cell p -10.00: from lab   0.0497, from outside   0.0098, sum   0.0595, minus
+       0.06  -0.0005
+  cell p -11.00: from lab   0.0549, from outside   0.0103, sum   0.0651, minus
+       0.06   0.0051
+  cell p -10.10: from lab   0.0502, from outside   0.0098, sum   0.0601, minus
+       0.06   0.0001
+--- trial and correction, three rooms
+  round  0: p   0.000  -5.000  -10.000 | balance   0.0961  -0.0334   0.0018
+  round  1: p   3.076  -5.312   -9.981 | balance  -0.0025   0.0001   0.0000
+  round  2: p   2.944  -5.369  -10.034 | balance  -0.0005  -0.0003   0.0000
+  round  3: p   2.920  -5.398  -10.059 | balance  -0.0002  -0.0001   0.0000
+  round  4: p   2.909  -5.412  -10.072 | balance  -0.0001  -0.0001   0.0000
+  round  5: p   2.903  -5.419  -10.078 | balance  -0.0001  -0.0000  -0.0000
+  round  6: p   2.900  -5.422  -10.082 | balance  -0.0000  -0.0000   0.0000
+  round  7: p   2.899  -5.424  -10.083 | balance  -0.0000  -0.0000   0.0000
+  round  8: p   2.898  -5.424  -10.084 | balance  -0.0000  -0.0000   0.0000
+  round  9: p   2.898  -5.425  -10.084 | balance  -0.0000  -0.0000   0.0000
+  round 10: p   2.897  -5.425  -10.084 | balance  -0.0000  -0.0000   0.0000
+  round 11: p   2.897  -5.425  -10.085 | balance  -0.0000  -0.0000   0.0000
+  round 12: p   2.897  -5.425  -10.085 | balance  -0.0000  -0.0000   0.0000
+--- doors
+  corridor-lab door open 2 m2: p   0.250   0.237  -4.982, corr>lab 0.1806,
+      lab>cell 0.0531
+     mean speed in the door 0.0903 m/s, corr-lab 0.01359 Pa
+  lab-cell door open 0.5 m2: p   2.773  -5.727  -5.745, corr>lab 0.1355,
+      lab>cell 0.0526
+     mean speed in the door 0.1051 m/s, corr-lab 8.50017 Pa

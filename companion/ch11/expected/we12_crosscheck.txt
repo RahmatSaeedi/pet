@@ -1,0 +1,60 @@
+(a) fresh element substituted in the BOL core, drho x 1000:
+element  exact  first order  ANL (Al trap)
+-------  -----  -----------  -------------
+CFE-1     5.32         5.20           4.69
+SFE-1     2.01         1.90           2.04
+SFE-3    11.81        12.24          12.66
+
+(b) fresh core
+k, 2D model ...................... 1.20727
+k, Ch 10 equivalent cylinder ..... 1.18055
+k, ANL x-y diffusion ............. 1.16830
+water trap vs fuel, 2D model ..... -1354 pcm
+water trap vs fuel, Ch 10 ........ -1477 pcm
+trap load 1/cm  2D exact $  2D first $  Ch 10 $
+--------------  ----------  ----------  -------
+0.002               -0.259      -0.269   -0.277
+0.050               -3.501      -6.727   -3.701
+
+(c) trap thermal-group flux phi_2 (n vbar kind), 10 MW, 1/(cm2 s)
+    Ch 11: 2-D x-y, BOL map, power-normalised
+    Ch 10: 1-D cylinder anchored to the ANL fuel average
+    (hand-over keys model.bol_interp / model.fresh)
+    ANL: TECDOC-233 Table 11, BOL (key anl.bol)
+quantity                     Ch 11   Ch10 BOL  Ch10 fresh    ANL BOL
+-----------------------  ---------  ---------  ----------  ---------
+trap centre, midplane    2.859e+14  3.735e+14   3.961e+14   3.39e+14
+trap centre, axial avg    2.18e+14  2.849e+14   3.021e+14  2.585e+14
+trap vol avg, axial avg   1.63e+14  2.081e+14   2.187e+14  1.902e+14
+fuel avg, axial avg      4.124e+13  4.472e+13   4.472e+13  4.472e+13
+trap centre/fuel avg         5.287       6.37       6.756      5.781
+trap vol avg/fuel avg        3.951      4.653       4.891      4.253
+ratio to ANL BOL:
+quantity                 Ch 11  Ch10 BOL  Ch10 fresh
+-----------------------  -----  --------  ----------
+trap centre, midplane    0.843     1.102       1.169
+trap centre, axial avg   0.843     1.102       1.169
+trap vol avg, axial avg  0.857     1.094       1.150
+fuel avg, axial avg      0.922     1.000       1.000
+trap centre/fuel avg     0.914     1.102       1.169
+trap vol avg/fuel avg    0.929     1.094       1.150
+Ch 11 / Ch 10 BOL, trap centre midplane .. 0.765
+Ch 11 / Ch 10 BOL, trap centre axial avg .. 0.765
+
+Same constants and burnup map; Chapter 10 has three rings of fuel
+in an equivalent cylinder (lesson_w, row 'map, 45/25/5')
+model                 k  centre/fuel  mean/fuel
+---------------  ------  -----------  ---------
+Ch 10, cylinder  1.0338         5.82       4.33
+Ch 11, x-y       1.0582         5.29       3.95
+centre/fuel, Ch 11 / Ch 10 ....... 0.908
+
+Ratio to the reference with 12 and with 6 cells per pitch
+change      12 cells  6 cells
+----------  --------  -------
+CFE-1           1.13     1.15
+SFE-1           0.99     0.98
+SFE-3           0.93     0.93
+water trap      0.92     1.00
+load 0.002      0.94     0.95
+load 0.05       0.95     0.95

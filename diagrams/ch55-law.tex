@@ -1,0 +1,11 @@
+% Chapter 55: halvings to the level
+% Numbers and data: companion/ch55/lessons.py, puzzle.py, gen_tables.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, clip=true, ymode=log, xmin=0, xmax=17, ymin=0.1, ymax=1e5, xlabel={زمان (تعداد نیمه‌عمر)}, ylabel={فلوئور ۱۸ (بکرل بر گرم)}]
+    \addplot[s1] table[x=n, y=C, col sep=comma] {data/ch55-law.csv}; \addplot[sLimit, domain=0:17, samples=2] {1}; \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(14.783,1)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.4,1.2) {سطح ساختگی}; \node[note, text=cInk, anchor=south east] at (axis cs:16.9,2.2) {$14.8$ نیمه‌عمر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

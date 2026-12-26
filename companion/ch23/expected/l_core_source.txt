@@ -1,0 +1,15 @@
+Core-average photon source (benchmark power and geometry)
+fuel positions x 7.7 x 8.1 x 60 cm .. 25
+core volume ...................... 93555 cm3
+average power density ............ 106.89 W/cm3
+photon share s_ph (l_capture) .... 0.0822
+photon source S .................. 8.786 W/cm3
+
+Core mixture (Ch 8 cell fractions, water at 38 C, benchmark U)
+partial density water ............ 0.5660 g/cm3
+partial density Al ............... 1.0530 g/cm3
+partial density U ................ 0.5211 g/cm3
+mixture density .................. 2.1401 g/cm3
+mass fraction water .............. 0.2645
+mass fraction Al ................. 0.4920
+mass fraction U .................. 0.2435

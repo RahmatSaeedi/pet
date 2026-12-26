@@ -1,0 +1,9 @@
+Cost of a 1-day stop (activity at end, fraction of saturation)
+removed: target out on the planned day; resumed: end delayed
+product  T d  ts d  removed     %  resumed     %    check
+-------  ---  ----  -------  ----  -------  ----  -------
+Lu-177    14     1   0.0283   3.7   0.0025   0.3  4.1e-17
+Lu-177    14     7   0.0530   6.9   0.0247   3.2  1.2e-16
+Lu-177    14    13   0.0991  12.9   0.0663   8.6  2.8e-17
+Mo-99      6     5   0.2230  28.6   0.1242  15.9  1.4e-16
+check = largest |closed form - segment by segment|

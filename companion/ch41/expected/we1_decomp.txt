@@ -1,0 +1,10 @@
+requirement decomposition: patients per day -> activity at EOB
+patients per scanner per day ..... 9
+patients per day ................. 18
+patients per batch ............... 9.0
+retained fraction EOB -> first syringe .. 0.3520
+activity at injection summed over the batch .. 3998.7 MBq
+required activity at EOB per batch .. 11.359 GBq
+required activity at EOB per day .. 22.719 GBq
+lambda F-18 ...................... 0.37887 1/h
+first-syringe delay after EOB .... 65 min

@@ -1,0 +1,134 @@
+Extra numbers of the rewritten lessons
+
+L1  same activity, different store
+Ga-68 mean life .................. 97.68 min
+atoms behind 1 GBq: Ga-68, Ge-68 .. 5.861e+12, 3.377e+16
+ratio ............................ 5762
+Ge-68 mean life .................. 390.9 d
+Ga-68, decays in 10 min / (A0 t) .. 0.9505
+Ga-68, decays in 60 min / (A0 t) .. 0.7472
+
+L3  births x time, no leak (per unit A1(0))
+slope b lambda_2 ................. 0.1011 1/h
+at 24 h: line, real .............. 2.427, 0.6887
+at 1 h: line, real ............... 0.1011, 0.0950
+
+L5  three starts (0, 0.5, 1.6), ratio A2/A1
+t h  from 0  from 0.5  from 1.6
+---  ------  --------  --------
+0    0.0000    0.5000    1.6000
+12   0.6903    0.8324    1.1449
+24   0.8864    0.9268    1.0156
+48   0.9580    0.9612    0.9684
+72   0.9638    0.9640    0.9646
+K ................................ 0.9643
+A2(t) = b A1(t - lag), lag ....... 9.09 h
+mean life of Tc-99m .............. 8.67 h
+
+L10 share of Tc-99m among technetium atoms
+t h  share  Tc-99 per Tc-99m
+---  -----  ----------------
+6    0.630              0.59
+24   0.281              2.55
+72   0.078             11.89
+
+L11 I-131 atoms per initial Te-131m atom
+highest point (2 h grid): t, atoms .. 102 h, 0.693
+
+L12 slope of the slow direction N2/N1 .. 0.0879
+
+L18 price list at release (MBq), one batch
+patient   share  running sum
+-------  ------  -----------
+1         166.2        166.2
+2         263.4        429.6
+3         417.6        847.2
+4         661.9       1509.1
+5        1049.2       2558.3
+released from a full 1.85 GBq column .. 718.7 MBq
+L19 one full-column wash must serve n patients
+n = 1: needed on column, months (1.85, 3.70) .. 428 MBq, 18.8, 27.7
+n = 2: needed on column, months (1.85, 3.70) .. 1106 MBq, 6.6, 15.5
+
+L17 share of the Ga-68 atoms born in a day that is eluted
+interval h  eluted / A1  share of births
+----------  -----------  ---------------
+24                0.650            0.044
+6                 0.639            0.174
+4                 0.613            0.249
+3                 0.579            0.314
+2                 0.512            0.417
+1                 0.368            0.599
+
+L18 gallium day, best schedules on a 15 min grid (1.85 GBq)
+at most 1 washes: patients of 7 .. 2  (07:15)
+at most 2 washes: patients of 7 .. 4  (07:15, 11:00)
+at most 3 washes: patients of 7 .. 6  (07:15, 08:45, 11:00)
+at most 4 washes: patients of 7 .. 7  (07:15, 08:45, 10:15, 11:45)
+three washes: timetables tried ... 1540
+of them, with 6 patients on day 1 .. 53
+with 3 patients after 9 months (918 MBq) .. 660
+
+L21 share of the births washed out, k/(l2 + k)
+k 1/min  share out  reaches patient (30 s)
+-------  ---------  ----------------------
+0.5          0.476                   0.361
+1.0          0.645                   0.489
+2.0          0.784                   0.595
+5.0          0.901                   0.684
+
+L24 crossing of the two parts of the mixture
+knee: the two exponentials are equal at .. 83 d
+
+L20 large generator, two days a week: thousand EUR a year
+months  generators  bought doses  total with batches
+------  ----------  ------------  ------------------
+6            220.0           0.0               341.7
+9            146.7           6.2               284.1
+12           110.0          15.1               260.9
+13           101.5          21.9               260.3
+14            94.3          29.2               260.7
+15            88.0          42.5               267.4
+18            73.3          82.6               295.1
+lowest total at .................. 13 months
+
+E1 one reading, three feedings: MBq per 1000 MBq of Mo at the
+last wash; first wash after 24 h gives 585, second 1 h later
+b used  Tc at 24 h  efficiency  Tc 1 h later  2nd wash
+------  ----------  ----------  ------------  --------
+0.8220         646       0.906           123       112
+0.8764         689       0.850           166       141
+1.0000         786       0.745           263       196
+
+E3 infusion on day 60 that gives what 1 min gave on day 0
+length ........................... 8.7 min
+
+E5 atoms 48 h after a complete wash
+N1 Mo-99 ......................... 0.6037
+N2 Tc-99m ........................ 0.0527
+N3 Tc-99 ......................... 0.3436
+N3 / N2 .......................... 6.52
+
+E6 spread of b when only one group of data is varied (points)
+beta feedings only ............... 0.19
+gamma intensities only ........... 0.07
+both ............................. 0.21
+
+E9 explicit Runge-Kutta 5(4) on Rb-82 over 60 d
+stable while h * l2 is below ..... 3.31
+largest step ..................... 6.0 min
+steps ............................ 14403
+calls, at 6 a step, no rejected step .. 86418
+
+E10 I-131 in the target, part of its maximum (full network)
+0 h after the end of irradiation .. 0.296
+24 h after the end of irradiation .. 0.700
+48 h after the end of irradiation .. 0.902
+72 h after the end of irradiation .. 0.985
+91 h after the end of irradiation .. 1.000
+120 h after the end of irradiation .. 0.974
+
+E11 vials in store at one vial a week (days to 1e-5 / 7)
+pure Lu-177 ...................... 16
+with Lu-177m ..................... 106
+with Lu-177m, from the day of use .. 152

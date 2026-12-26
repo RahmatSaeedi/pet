@@ -1,0 +1,29 @@
+limited test crews: only functional and integrated tests need a crew
+critical path length (unlimited crews) .. 116 d
+total crew-days of testing ....... 114 d
+earliest start of any crew task (head) .. 8 d
+shortest work left after any crew task (tail) .. 5 d
+
+crews  lower b.  greedy  best list  gap g  gap b
+-----  --------  ------  ---------  -----  -----
+1           127     140        139     13     12
+2           116     116        116      0      0
+3           116     116        116      0      0
+4           116     116        116      0      0
+
+random lists tried per crew count .. 4000
+
+one crew: where the days go
+random lists, one crew: minimum .. 139 d
+  percentile 10 .................. 140 d
+  percentile 50 .................. 142 d
+  percentile 90 .................. 146 d
+  maximum ........................ 147 d
+  mean ........................... 142.2 d
+  share of lists no longer than the chain rule .. 0.318
+greedy: crew idle between its first and last task .. 13 d
+best random list: crew idle between first and last task .. 12 d
+order of the first five crew tasks, greedy:        test_EL test_CW test_GS
+  test_CA test_TT
+order of the first five crew tasks, best list:     test_EL test_CW test_CA
+  test_GS test_TT

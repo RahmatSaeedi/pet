@@ -1,0 +1,16 @@
+TeO2 capsule in the trap centre, midplane (He, 50 um): chain of 23.2.6
+q per gram (gamma + neutron + local) .. 3.698 W/g
+q''' ............................. 1.5274e+07 W/m3
+q' target, q' wall ............... 1727.4, 324.4 W/m
+h convection ..................... 11111 W/(m2 K)
+h_gap (gas + radiation) .......... 3014.6 W/(m2 K)
+jump distance g (each wall) ...... 2.313 um
+gas k at the gap mean T .......... 0.1646 W/(m K)
+wall, water side ................. 44.17 C
+wall, gap side ................... 44.44 C
+target surface ................... 59.64 C
+target centre .................... 163.84 C
+mean kappa of the target ......... 1.2056 W/(m K)
+source shape factor f_c .......... 0.914
+chain, uniform source ............ 174.18 C
+check: finite volumes, uniform, 80 + 10 cells .. 174.24 C

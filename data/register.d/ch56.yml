@@ -1,0 +1,108 @@
+# Chapter 56 overlay of the Homayoun register (adds keys only). Group aux56 (tag c throughout):
+# TEACHING values of Chapter 56 (auxiliary systems: compressed air, pneumatic transfer,
+# target and process gases, heavy-load handling, laboratory gases).
+# Ledger ids A-1100 ... A-1117 (primary block A-1100 ... A-1119; no overflow id used).
+#
+# PROVENANCE (rewritten 2026-12-24, v5). The values below are teaching numbers (tag c) except the
+# row gas_nist (tag b, NIST Chemistry WebBook, opened 2026-12-24). The leak share of 0.20 and the timed
+# drain that also blows when there is no water are described in the sourcebook of the US Department of
+# Energy (opened 2026-12-24); the numbers of this plant are still invented.
+# The saturation pressure of water used by lesson c-moisture is computed from the IAPWS-IF97
+# region-4 coefficients that Chapter 21 holds (tag b), with an ice extension (A-1104, tag c).
+# Nothing below is a design value, an operating limit, a setpoint or an adequacy claim.
+#
+# Open items of this chapter (U-550 ... U-559):
+#   U-550  the air-change rate of the gas room is this chapter's own illustration
+#   U-551  no compressed-air quality standard (ISO 8573-1) was opened
+#   U-552  narrowed 2026-12-24: gamma and density of N2, He, H2 compared with NIST; the discharge
+#          coefficient compared with NACA TN 1947 (1949, opened) up to pressure ratio 3 and holes of
+#          about 1 cm; for a 0.1 mm hole at ratio 8 it is still assumed
+#   U-553  pneumatic transfer is a concept: no tube or facility datum was read
+#   U-554  no crane or lifting standard was opened
+#   U-555  closed: 200 m3 is the water, 240 m3 the geometry (Chapter 22); only depths are read here
+#   U-556  Chapter 29's fill pressure 17 bar is read as ABSOLUTE, as Chapter 29 does
+#   U-557  the transit times of Chapter 26 (4 s out, 6 s back) are assumptions of that chapter
+#   U-558  closed 2026-12-24: no flammability or oxygen threshold is used any more
+#   U-559  scope note on the design studio
+
+aux56:
+  title_fa:
+    "مقدارهای آموزشی فصل ۵۶ (سامانه‌های جانبی)"
+  ref_conditions:
+    {value: {p_ref_Pa: 101325.0, T_ref_K: 293.15, g_m_s2: 9.80665, mu_air_Pa_s: 1.81e-5}, unit: "Pa, K, m/s2, Pa s", tag: c, name_fa: "شرایط مرجع «هوای آزاد» برای بیان دبی، شتاب گرانش استاندارد و گرانروی هوا", ledger: A-1100, note: "recalled conventional values; the reference condition is a CHOICE made so that every flow in the chapter is stated at one pressure and one temperature (T_ref equals the 293.15 K of Chapter 29)"}
+  air_composition:
+    {value: {N2: 0.78084, O2: 0.20946, Ar: 0.00934}, unit: "mole fraction", tag: c, name_fa: "ترکیب هوای خشک (کسر مولی) از حافظه؛ جمع آن ۰٫۹۹۹۶۴ است و در برنامه بهنجار می‌شود", ledger: A-1101, note: "recalled; the remainder (CO2 and traces) is dropped and the three fractions are renormalised; molar masses come from the atomic weights of the book's data file (tag a)"}
+  consumers:
+    {value: {stroke_n: 48, stroke_V_L: 0.25, stroke_cycles_per_h: 30.0, damper_n: 24, damper_V_L: 1.5, damper_cycles_per_h: 4.0, bleed_n: 10, bleed_L_min: 5.0, tool_L_min: 100.0, tool_duty: 0.05, shots_per_h: 6.0}, unit: "count, L, 1/h, L/min, -", tag: c, name_fa: "مصرف‌کننده‌های آموزشی هوای فشرده: عملگرهای کوچک شیر، عملگرهای دمپر، نشتی‌های عمدی ابزار، ابزار دستی و شلیک‌های انتقال پنوماتیک در ساعت", ledger: A-1102, note: "invented for the demand arithmetic; stroke volume is the working-side volume of one cylinder"}
+  supply:
+    {value: {p_gauge_bar: 7.0, p_low_gauge_bar: 6.0, p_min_actuator_gauge_bar: 4.5, leak_share: 0.20, growth: 0.25, receiver_m3: 1.0, pipe_m3: 0.4, essential_share: 0.55, max_starts_per_h: 10.0}, unit: "bar, -, m3, 1/h", tag: c, name_fa: "سامانه تأمین آموزشی: فشار کار و فشار بار-برداری، کمینه فشار عملگر، سهم نشتی از تولید، رشد آینده، حجم مخزن و لوله، سهم مصرف ضروری هنگام قطع و بیشینه شروع در ساعت", ledger: A-1103, note: "gauge pressures; leak_share is a share of compressor OUTPUT (so capacity = use/(1-leak)); the same word read as a share of USE would give use*(1+leak): the chapter prints both"}
+  moisture:
+    {value: {T_amb_C: 30.0, RH: 0.60, T_after_C: 35.0, pdp_refrigerated_C: 3.0, pdp_desiccant_C: -40.0, L_sub_J_kg: 2.834e+6, T_cold_pipe_C: 5.0}, unit: "C, -, J/kg", tag: c, name_fa: "هوای ورودی آموزشی (دما، رطوبت نسبی)، دمای خروج پس‌خنک‌کن، دو نقطه شبنم فشاری هدف، گرمای نهان تصعید (از حافظه) و دمای سرد لوله", ledger: A-1104, note: "water saturation pressure above 0.01 C comes from the IF97 coefficients (tag b, Chapter 21); below it a Clausius-Clapeyron extension from the triple point with the recalled sublimation heat, valid as a teaching estimate only"}
+  filters:
+    {value: {oil_aerosol_mg_m3: 3.0, penetration_stages: [0.05, 0.01, 0.001], independence: 1.0}, unit: "mg/m3, -", tag: c, name_fa: "آیروسل روغن در خروجی کمپرسور و نفوذ سه مرحله صافی پشت‌سرهم", ledger: A-1105, note: "classroom numbers; the product rule assumes each stage removes its fraction independently of the others and the vapour phase is not modelled"}
+  pneumatic:
+    {value: {L_m: 60.0, capsule_mass_g: 25.0, friction_N: 0.5, dp_bar: 0.35, T_K: 293.15, k_loss: 1.5, shots_h: 6.0}, unit: "m, g, N, bar, K, -", tag: c, name_fa: "لوله آموزشی انتقال پنوماتیک: طول، جرم کپسول، نیروی اصطکاک خشک کپسول، افت فشار در دسترس بین دو سر، دما و ضریب افت موضعی (سر و ته)", ledger: A-1106, note: "bore 25 mm is Chapter 26's tube_diameter_cm; everything else is invented; a CONCEPT model, no vendor or facility datum"}
+  cylinder:
+    {value: {water_L: 50.0, fill_bar_abs: 200.0, cutoff_bar_abs: 25.0, Z_grid: [0.95, 1.00, 1.05], B2_N2_cm3_mol: -4.5, B2_He_cm3_mol: 11.8, dead_L: 0.2, gamma_N2: 1.40, gamma_He: 1.667, gamma_H2: 1.41, M_note: atomic weights from the data file}, unit: "L, bar, -, cm3/mol", tag: c, name_fa: "کپسول گاز آموزشی (حجم آبی، فشار پر شدن مطلق، فشار قطع، تراکم‌پذیری به‌عنوان پارامتر)، ضریب ویریال دوم و نسبت گرمای ویژه از حافظه، و حجم مرده خط", ledger: A-1107, note: "gamma compared with NIST on 2026-12-24 (row gas_nist): N2 and He within 0.1 percent, H2 0.3 percent high; the two-term virial coefficients have the wrong sign of the deviation of N2 at 200 bar and are no longer used in the text"}
+  orifice:
+    {value: {d_mm: 0.5, Cd: 0.80, p_supply_bar_abs: 50.0, T_K: 293.15}, unit: "mm, -, bar, K", tag: c, name_fa: "روزنه آموزشی (قطر و ضریب تخلیه) و فشار تأمین، برای دبی خفه و پر کردن محفظه", ledger: A-1108, note: "invented; Cd 0.8 is an assumption; NACA TN 1947 (opened 2026-12-24) measured about 0.73 at pressure ratio 1.9 and 0.81 at 3 for a 9.5 mm hole in a thin plate"}
+  purge:
+    {value: {V_system_L: 0.8, O2_start: 0.2095, O2_target: 1.0e-5, p_cycle_bar_abs: [2.0, 5.0, 17.0], flow_L_min: 2.0}, unit: "L, -, bar, L/min", tag: c, name_fa: "حجم سامانه (محفظه به‌علاوه خط)، کسر آغازین و هدف اکسیژن، فشارهای پر کردن در پاکسازی چرخه‌ای و دبی پاکسازی دائم", ledger: A-1109, note: "invented; the 17 bar entry equals Chapter 29's chamber fill pressure"}
+  room:
+    {value: {V_m3: 80.0, ach_per_h: 4.0, leak_hole_mm: 3.0, leak_p_bar_abs: 50.0}, unit: "m3, 1/h, mm, bar", tag: c, name_fa: "اتاق آموزشی گاز (حجم، تعویض هوا در ساعت)، قطر سوراخ و فشار خط", ledger: A-1110, note: "ventilation rate is THIS chapter's own illustration and not Chapter 51's (U-550)"}
+  lab:
+    {value: {gc_n: 2, carrier_mL_min: 30.0, h2_mL_min: 30.0, air_mL_min: 300.0, hours_per_day: 8.0, days_per_year: 250, inert_cell_L_min: 2.0, leak_mL_min: 0.002, cyl_water_L: 50.0, usable_bar: 175.0}, unit: "count, mL/min, h, d, L/min, bar", tag: c, name_fa: "مصرف آموزشی گاز آزمایشگاه: دو دستگاه کروماتوگراف، دبی حامل و سوخت و هوا، ساعت کار، پاکسازی دائم محفظه خنثی، نشتی ورودی هوا و کپسول", ledger: A-1111, note: "invented; the flows are recalled orders of magnitude of a bench instrument, not an instrument datasheet"}
+  flammable:
+    {value: {room_m3: 80.0, ach_per_h: 4.0, release_L_min: 1.0, round_fraction: 0.01}, unit: "m3, 1/h, L/min, -", tag: c, name_fa: "نشتی هیدروژن در اتاق آموزشی: حجم، تعویض هوا، دبی نشتی و یک کسر گرد برای حساب", ledger: A-1112, note: "round_fraction is a round number for the arithmetic of one lesson; it is no limit and no alarm level"}
+  crane_loads:
+    {value: {names: [yoke, cask, drum], mass_kg: [9000.0, 3500.0, 400.0]}, unit: "kg", tag: c, name_fa: "سه بار نمونه (نیم‌یوغ، ظرف حمل، بشکه) با جرم؛ جرم درپوش از فصل ۴۴ خوانده می‌شود", ledger: A-1113, note: "yoke 9 t is hf.maintenance.yoke_mass_t of Chapter 44; the plug is read from the hand-over key route.plug_mass_t of Chapter 44; cask and drum invented"}
+  rope:
+    {value: {stretch_mm: 5.0, hoist_speed_m_min: [0.5, 2.0, 5.0], slack_m: 0.05}, unit: "mm, m/min, m", tag: c, name_fa: "کشیدگی ایستای سامانه طناب و بوم زیر بار، سرعت‌های بالابردن و شل بودن اولیه برای ضریب دینامیکی", ledger: A-1114, note: "illustrative; Chapter 44's factor 1.15 is its own assumption and is only COMPARED here"}
+  water_drop:
+    {value: {C_d: 1.0, rho_w: 1000.0, face: flat, entry_heights_m: [1.0, 3.0, 5.0]}, unit: "-, kg/m3, m", tag: c, name_fa: "ضریب پسا برای بلوک با رویه تخت، چگالی آب و ارتفاع‌های رهاسازی بالای سطح", ledger: A-1115, note: "added mass neglected; flat face = the larger face of the envelope; depth and core-top depth are read from Chapter 22 by name"}
+  screening:
+    {value: {E_low_kJ: 5.0, E_high_kJ: 100.0, zone_names: [corridor, bay, over_equipment, over_pool], zone_h_m: [1.0, 2.0, 3.7, 3.0]}, unit: "kJ, m", tag: c, name_fa: "دو آستانه جانشین انرژی برای غربال و ارتفاع رهاسازی چهار ناحیه آموزشی", ledger: A-1116, note: "placeholders for the matrix arithmetic, not acceptance criteria; over_equipment is Chapter 44's obstacle 3.2 m plus clearance 0.5 m"}
+  reliability:
+    {value: {u_comp: 0.05, beta: 0.10}, unit: "-", tag: c, name_fa: "عدم دسترس‌پذیری یک کمپرسور و ضریب بتا برای خرابی علت مشترک", ledger: A-1117, note: "invented; the beta-factor form is Chapter 38's"}
+  weekend:
+    {value: {t_off_h: 61.0, hole_mm: 0.1, drain_mm: 3.0, drain_open_s: 3.0, drain_every_min: 30.0, water_L: 10.0, hall_T_C: 20.0, hall_dT_C: 8.0}, unit: "h, mm, s, min, L, C", tag: c, name_fa: "پایان هفته آموزشی: ساعت‌های خاموشی کمپرسور، قطر سوراخ، قطر و زمان باز بودن و فاصله تخلیه‌کننده زمان‌دار آب، آب روی تخلیه‌کننده در یکی از تغییرها، دمای سالن و سرد شدن فرضی آن", ledger: A-1118, note: "invented (paper rehearsal); Friday 18:00 to Monday 07:00 is 61 h; that a timed drain also opens without condensate is described in the DOE sourcebook, third edition (condensate drains); the base case has no water at the drain"}
+  gauge_test:
+    {value: {minutes: 10.0, division_bar: 0.1}, unit: "min, bar", tag: c, name_fa: "آزمون آموزشی جمعه‌شب: مدت نگاه به فشارسنج و کوچک‌ترین درجه آن", ledger: A-1119, note: "invented; not a test procedure"}
+  worked:
+    {value: {we1: {L_m: 40.0, dp_bar: 0.25, mass_g: 30.0, friction_N: 0.4, k_loss: 1.5}, we2: {mass_kg: [250.0, 1200.0, 6000.0], h_m: [0.5, 2.0]}, we3: {p_bar: 6.0, p_min_bar: 4.0, n: 30, V_L: 0.5, per_h: 20.0, bleed_n: 6, bleed_L_min: 4.0, tool_L_min: 150.0, tool_duty: 0.1, leak: 0.15, growth: 0.2, window_bar: 0.8, starts: 6.0}, we4: {T_C: 25.0, RH: 0.7, p_bar: 5.0, T_after_C: 30.0, T_pipe_C: 10.0, Q_L_min: 150.0, duty: 0.5}, we5: {cyl_L: 10.0, fill_bar: 150.0, cut_bar: 10.0, cell_cm3: 20.0, cell_bar: 12.0, dead_L: 0.1, purge_V_L: 0.5, residual: 1.0e-4}}, unit: "m, bar, g, N, kg, L, C", tag: c, name_fa: "ورودی‌های پنج مثال حل‌شده فصل", ledger: A-1119, note: "invented; pressures of examples 3 and 4 are gauge, of example 5 absolute"}
+  gas_nist:
+    {value: {T_K: 293.15, N2_mol_L: {p1: 0.041037, p17: 0.69987, p25: 1.0304, p200: 7.8014}, He_mol_L: {p200: 7.4925}, gamma_1bar: {N2: 1.40137, He: 1.66648, H2: 1.40607}}, unit: "K, mol/L, -", tag: b, name_fa: "چگالی مولی نیتروژن و هلیم در چند فشار مطلق (بار) و نسبت گرمای ویژه سه گاز در یک بار، همه در ۲۹۳٫۱۵ کلوین", source: "NIST Chemistry WebBook, SRD 69, thermophysical properties of fluid systems, isothermal data; accessed 2026-12-24", retrieved: "2026-12-24"}
+
+# ---- DS-IX (design studio of Part IX), A-1660 ... A-1689 overflow pool, tag c ----
+# Rewritten 2026-12-24 (v5). Open items: U-1031 what each air damper does when the air is lost;
+# U-1032 cell actuators of Chapter 57 not in the list; U-1033 fan interlock when dampers close;
+# U-1034 leak never measured; U-1035 one load row for compressor and water treatment;
+# U-1036 the seconds before the fans run again on the diesel (Chapter 52); U-1037 nine interfaces without a number.
+# Every other number of the studio is a key or a
+# register row of Chapters 38, 48 to 56 or a value of their own functions.
+ds9:
+  title_fa: "مقدارهای فرضی آموزشی کارگاه DS-IX (مفهوم سامانه‌های فرآیندی و ساختمانی)"
+  owner_map:
+    {value: {primary_pumps: 48, decay_pump: 48, secondary: 49, ventilation: 51, hotcell_hvac: 51, reactor_ic: 53, it_comms: 53, fire_panels: 54, waste_pumps: 55, crane: 56, utility_plant: 56}, unit: "chapter number", tag: c,
+     name_fa: "قاعده آموزشی نسبت‌دادن بارهای فهرست فصل ۵۲ به فصل مالک در بخش نهم؛ بارهای نیامده در این نگاشت (پایش پرتو، روشنایی، سیکلوترون، دستگاه PET، تهویه مطبوع، کارگاه) سامانه بخش نهم نیستند",
+     ledger: A-1660, note: "assignment by function made for this studio; no plant drawing was read, and where a load serves two systems it is given to the one named in its own Persian label (utility_plant: compressed air and water treatment, given to Chapter 56)"}
+  outage:
+    {value: {start_h: 18.0, length_h: 12.0}, unit: "h, h", tag: c,
+     name_fa: "شب آموزشی کارگاه: ساعت قطع برق شبکه و مدت آن",
+     ledger: A-1661, note: "the evening of Chapter 52 (18:00, winter) and its night of 12 h; not a forecast of any grid. The recovery model of Chapter 38 (time constant 4 h) gives such a length 5 percent of the cases"}
+  spring_step:
+    {value: {bar: 0.1}, unit: "bar", tag: c,
+     name_fa: "اختلاف فرضی فشار بسته شدن میان دو گروه دریچه هوا",
+     ledger: A-1662, note: "one division of the gauge of Chapter 56 (A-1119); invented, no actuator data were read"}
+  air_motor:
+    {value: {row_time_s: 45.0, small_plate_kW: 3.0, small_run_kW: 2.0}, unit: "s, kW, kW", tag: c,
+     name_fa: "آزمون افزودن کمپرسور به دیزل عصر: لحظه وصل، و توان نامی و توان کار یک موتور کوچک",
+     ledger: A-1663, note: "invented; 2 kW lies above the isothermal floor of 0.70 kW for 200 L/min at 7 bar(g); not a compressor rating"}
+  night_rules:
+    {value: {tower_blowdown_open: 0, users_go_on_after_closing: 0, evening_fuel_h: 24.0}, unit: "0 or 1, 0 or 1, h", tag: c,
+     name_fa: "سه قاعده شب کارگاه: تخلیه برج بسته است، پس از بسته شدن دریچه‌ها فقط نشتی از حلقه می‌رود، و سوخت فهرست عصر برای ۲۴ ساعت است",
+     ledger: A-1665, note: "chosen for the studio; the first two are turned round in the text (blowdown open: tower gap 10 h; users going on: the loop is empty in the morning for every leak), the third repeats Chapter 52's requirement for classes 2 and 3 (A-1026) on the evening list"}
+  changes:
+    {value: {fractions: [0.10, 0.25, 0.50], draws: 20000, seed: 9}, unit: "-, count, -", tag: c,
+     name_fa: "اندازه تغییر ورودی‌ها، یکی‌یکی و همه با هم، و شمار قرعه‌ها",
+     ledger: A-1664, note: "a test size chosen by us, not an uncertainty of any input"}

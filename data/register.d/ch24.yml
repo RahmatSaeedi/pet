@@ -1,0 +1,152 @@
+# Chapter 24 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Research note: research/ch24-notes.md (sources, URLs, access
+# date 2026-11-28, status of every fact).
+# Group materials24 (tag b): published material properties, correlations and
+# measured facts with their sources. They are PROPERTIES or published test
+# results, never a limit, an acceptance criterion or a setting for any reactor.
+# Group ch24 (tag c): teaching values of Chapter 24, ledger ids A-460 ... A-479.
+# Shared keys used from other chapters (not repeated here): materials19.oxide_k_btu,
+# materials19.btu_conversion (Ch 19, Griess 1961 oxide conductivity),
+# materials06.density_Al, spectra06.fission_join_eV (Ch 6), hrr_anl.* (Ch 10).
+
+materials24:
+  title_fa: "خواص و همبستگی‌های منتشرشده مواد رآکتور پژوهشی (فصل ۲۴)"
+  displacement_energy_eV:
+    {value: {Al: 25.0, Fe: 40.0, Ni: 39.0, Be: 31.0}, unit: eV, tag: b, name_fa: "انرژی آستانه جابه‌جایی E_d (مقدار به‌کاررفته در مدل NRT)", source: "Al: ASTM E521-96 recommended value as quoted in arXiv:2408.15779 and 'about 25 eV' in Farrell ORNL/TM-1999/208 p. 24; Fe, Ni: Nordlund et al., Nat. Commun. 9 (2018) 1084, Table 1; Be: Konobeyev et al., Nucl. Energy Technol. 3 (2017) 169, Table 4 (averaged threshold)", note: "Konobeyev 2017 gives Al 27 +- 5 eV (averaged threshold); the chapter shows the sensitivity"}
+  nrt_constants:
+    {value: {kappa: 0.8, g_a: 3.4008, g_b: 0.40244, k_coeff: 0.1337}, unit: "", tag: b, name_fa: "ثابت‌های مدل NRT و برازش رابینسون برای تقسیم لیندهارد", source: "Norgett, Robinson, Torrens, ORNL draft 1972 (OSTI 4560956) Eqs. (5)-(7) and Sec. 4; final NRT form as restated by Nordlund et al. 2018 Eq. (1)"}
+  arcdpa_fe:
+    {value: {E_d: 40.0, b: -0.568, c: 0.286}, unit: "eV, -, -", tag: b, name_fa: "پارامترهای کارایی arc-dpa برای آهن", source: "Nordlund et al., Nat. Commun. 9 (2018) 1084, Table 1"}
+  arcdpa_c_al:
+    {value: 0.44, unit: "", tag: b, name_fa: "پارامتر c کارایی arc-dpa برای آلومینیم (ارزیابی سامانه‌مند)", source: "Konobeyev et al. 2017 Table 7 (0.44 +- 0.13); b_arcdpa = -1.0 where no MD exists (same paper)"}
+  al_si_transmutation_note:
+    {value: 0.230, unit: b, tag: b, name_fa: "سطح مقطع تولید سیلیسیم از Al-27 در 2200 m/s (برای مقایسه با داده هسته‌ای)", source: "Farrell ORNL/TM-1999/208 p. 25 (230 mb); the chapter computes with Atlas 0.231 b (Ch 6 data)"}
+  al_disp_xs_fast:
+    {value: 1100, unit: b, tag: b, name_fa: "سطح مقطع جابه‌جایی آلومینیم برای نوترون‌های بالاتر از 1 MeV (کران پایین منتشرشده)", source: "Farrell ORNL/TM-1999/208 p. 25 ('more than 1100 b')"}
+  al_gas_farrell:
+    {value: {sigma_np_mb: 3.0, sigma_na_mb: 0.5, flux_gt_01MeV: 5.7e+13, H_appm_per_EFPY: 5.0, He_appm_per_EFPY: 1.0}, unit: "mb (E > 0.1 MeV), n/(cm2 s), appm", tag: b, name_fa: "تولید هیدروژن و هلیم در آلومینیم از (n,p) و (n,alpha) (نمونه HFIR)", source: "Farrell ORNL/TM-1999/208 p. 25 (flux 5.7e17 n/(m2 s), E > 0.1 MeV)"}
+  al6061_t6:
+    {value: {yield_MPa: 241, uts_MPa: 290, elongation_pct: [12, 18], Mg_wt_pct: [0.8, 1.2], Si_wt_pct: [0.4, 0.8]}, unit: "MPa, %, wt %", tag: b, name_fa: "آلیاژ ۶۰۶۱-T6: استحکام مشخصه در دمای اتاق، ازدیاد طول نوعی و عنصرهای اصلی", source: "Farrell ORNL/TM-1999/208 Sec. 4.1 p. 13"}
+  al6061_nist_fits:
+    {value: {k_log_coeffs: [0.07918, 1.0957, -0.07277, 0.08084, 0.02803, -0.09464, 0.04179, -0.00571, 0.0], E_GPa_coeffs: [77.71221, 1.030646e-2, -2.9241e-4, 8.9936e-7, -1.0709e-9], expansion_1e5_coeffs: [-412.77, -0.30389, 8.7696e-3, -9.9821e-6]}, unit: "W/(m K) (log10 fit), GPa (polynomial in K), 1e5 (L-L293)/L293 (polynomial in K)", tag: b, name_fa: "برازش‌های NIST برای رسانندگی گرمایی، مدول یانگ و انبساط خطی آلیاژ ۶۰۶۱-T6", source: "NIST Cryogenic Technologies Group, Material properties: 6061-T6 Aluminum (UNS A96061), https://trc.nist.gov/cryogenics/materials/6061%20Aluminum/6061_T6Aluminum_rev.htm (accessed 2026-11-28)", note: "fit ranges: k 1-300 K (0.5 %), E 2-295 K (1 %), expansion 4-300 K (4 %); used at 293 K only"}
+  al6061_hfir_hfbr:
+    {value: {uts_unirr_MPa: [300, 310], uts_hfir_MPa: 500, uts_hfbr_MPa: 700, thermal_fluence_n_cm2: 1.0e+23, ratio_hfir: [1, 3], ratio_hfbr: 20, merge_below_thermal_n_cm2: 1.0e+21, merge_si_pct: 0.02, temperature_C: [44, 67]}, unit: "MPa, n/cm2, -, wt %, C", tag: b, name_fa: "استحکام کششی ۶۰۶۱-T6 پرتودیده در HFIR و HFBR بر حسب شار انتگرالی حرارتی (خوانده از نمودار، تقریبی)", source: "Farrell CONF-941144-112 (1994), Figs. 1-2 and p. 2-3 (OSTI 36691)", note: "approximate values read from a figure; fluence 1e27 n/m2 = 1e23 n/cm2"}
+  griess:
+    {value: {a_mil: [443, 1200], pH: ["5.0", "5.7-7.0"], p: 0.778, b_K: 4600, q_valid_MW_m2: [3.15, 6.31], v_valid_m_s: [7.6, 13.7]}, unit: "mil, -, -, K, MW/m2, m/s", tag: b, name_fa: "همبستگی گریس برای ضخامت اکسید X = a t^p exp(-b/T_s) (X به میل، t به ساعت، T_s دمای سطح اکسید-آب به کلوین)", source: "Griess, Savage, English, ORNL-3541 (1964), Abstract and p. 26-32 (OSTI 4077613)", note: "valid at pH 5.0 for heat flux 1e6-2e6 Btu/(h ft2); below 1e6 Btu/(h ft2) the measured oxides were considerably thinner than calculated (rate about half at 0.5e6)"}
+  griess_facts:
+    {value: {spall_mil: 2.0, retained_fraction: 0.70, oxide_per_penetration: 1.4, rho_boehmite: 3.02}, unit: "mil, -, -, g/cm3", tag: b, name_fa: "یافته‌های گریس: ضخامت معمول پوسته‌شدن، کسر ماندگار اکسید، نسبت اکسید به عمق خوردگی و چگالی بوهمیت", source: "Griess et al. ORNL-3541 (1964) Abstract, p. 35; boehmite density from Ervin and Osborn (1951) as quoted there"}
+  pawel:
+    {value: {n: 0.351, k0: 6.992e+5, b_K: 7592, flux_coeff_K_per_MW_m2: 10.0, v_valid_m_s: [25, 28], q_valid_MW_m2: [5.2, 20.2], inlet_valid_C: [39, 49]}, unit: "-, um^(n+1)/h, K, K/(MW/m2), m/s, MW/m2, C", tag: b, name_fa: "همبستگی پاول برای رشد اکسید dx/dt = k/x^n با k = k0 exp(-b/(T_c + 10 q))", source: "Pawel, Yoder, West, Montgomery, ORNL/TM-11517 (1990), Eqs. (14)-(16) p. 17 (OSTI 5780409)", note: "T_c local coolant temperature in K, q local heat flux in MW/m2; ANS loop conditions"}
+  pawel_spall:
+    {value: 119, unit: K, tag: b, name_fa: "افت دمای لایه اکسید که در آزمایش‌های پاول بالای آن پوسته‌شدن غالب بود (یافته آزمایشی، نه حد)", source: "Pawel et al. ORNL/TM-11517 Sec. 9 p. 15-16"}
+  kim2020:
+    {value: {k0: 4500.0, b_K: 4340.0, p_a: 0.12, p_b: 9.22, cs0: 6.82e-9, A_a: 0.43, A_b: 3.21, A_v0_m_s: 13.39, A_dv_m_s: 3.60, k_ox: 2.25, k_ox_slope: 0.016, k_ox_x0_um: 25.0, cs_const: -13.79, cs_T: 1211.16, cs_H2: 0.041, cs_H1: -0.41, cs_H0: -0.07, T_valid_C: [25, 160], pH_valid: [5.0, 7.0], v_valid_m_s: [3.0, 20.0]}, unit: "um^(p+1)/h, K, -, -, -, -, -, m/s, m/s, W/(m K), W/(m K um), um, -, K, -, -, -, C, -, m/s", tag: b, name_fa: "رابطه بازنگری‌شده کیم برای رشد اکسید: dx/dt = k x^(-p) با نمای وابسته به pH و ثابت آهنگ وابسته به شار گرما و سرعت آب", source: "Kim, Chae, Van den Berghe, Leenaers, Kuzminov, Yacout, J. Nucl. Mater. 529 (2020) 151926, accepted manuscript (OSTI 1606400), Eqs. (9)-(17); equations read from the page images on 2026-12-11", note: "Cs = exp[-(cs_const - cs_T/T)(0.041 H^2 - 0.41 H - 0.07)]; p = p_a + p_b exp(-Cs/cs0); A = A_a + A_b/(1 + exp(-(v - v0)/dv)); k = k0 exp(-b/(T + A q/k_ox)), q in MW/m2, x in um, t in h. The pre-exponential 4500 belongs to temperatures from the Colburn correlation"}
+  kim2020_data:
+    {value: {"UMUS LEU": {steps: [[48, 82.6, 1.7, 6.5]], v: 8.3, measured: 16, err: 5, griess: 18, kim: 18}, "SIMONE": {steps: [[153, 72, 0.79, 6.5], [141, 56, 0.43, 6.5], [102, 59, 0.47, 6.5], [72, 53, 0.35, 6.5], [23, 67, 0.68, 6.5]], v: 6.6, measured: 43, err: 7, griess: 41, kim: 50}, "UMUS MEU": {steps: [[48, 107.4, 2.5, 6.5]], v: 8.3, measured: 61, err: 7, griess: 41, kim: 40}, "ORR A101": {steps: [[19, 96, 1.92, 5.2], [15, 95, 1.90, 5.4], [35, 89, 1.80, 5.6], [18, 88, 1.76, 5.9], [33, 81, 1.58, 6.1], [27, 79, 1.58, 6.3]], v: 8.5, measured: 14, err: 2, griess: 45, kim: 11}, "FUTURE": {steps: [[10, 113, 3.20, 6.2], [10, 111, 3.03, 6.2], [10, 109, 2.86, 6.2], [10, 106, 2.69, 6.2]], v: 12, measured: 21, err: 3, griess: 47, kim: 22}, "E-FUTURE": {steps: [[26, 120, 3.7, 6.2], [28, 108, 3.1, 6.2], [20, 103, 2.8, 6.2]], v: 12, measured: 36, err: 2, griess: 59, kim: 39}, "RERTR-7A": {steps: [[20, 102, 2.30, 5.2], [20, 101, 2.25, 5.2], [20, 99, 2.20, 5.2], [20, 97, 2.15, 5.2], [10, 94, 2.10, 5.2]], v: 10.8, measured: 6, err: 1, griess: 53, kim: 5}}, unit: "steps: d, C, MW/m2, pH; v in m/s; thickness in um", tag: b, name_fa: "ضخامت اکسید اندازه‌گیری‌شده در هفت آزمایش رآکتوری، در برابر رابطه گریس و رابطه بازنگری‌شده کیم", source: "Kim et al. 2020 (OSTI 1606400), Table 2", note: "these seven tests were themselves used to fit the revised Kim relation"}
+  ualx_phases:
+    {value: {rho_UAl2: 8.1, rho_UAl3: 6.8, rho_UAl4: 5.7, w_UAl2: 0.813, w_UAl3: 0.744, w_UAl4: 0.640, rho_UAlx: 6.4, w_UAlx: 0.70, a_UAlx: 0.306, porosity_typ: 0.07}, unit: "g/cm3, mass fraction of U, -", tag: b, name_fa: "چگالی و کسر جرمی اورانیم فازهای UAlx و رابطه چگالی اورانیم", source: "Matos and Snelgrove, IAEA-TECDOC-643 Vol. 4 App. I-1.1 Table 1 and Sec. 4.1 (1992)"}
+  u3si2_phase:
+    {value: {rho: 12.2, w_U: 0.927}, unit: "g/cm3, -", tag: b, name_fa: "چگالی U3Si2 و کسر جرمی اورانیم در آن", source: "Snelgrove et al. ANL/RERTR/TM-11 (1987) Sec. 2 (density); w_U from atomic weights (3 x 238.03)/(3 x 238.03 + 2 x 28.086)"}
+  particle_swelling:
+    {value: {UAlx: 6.0, U3Si2: 6.2}, unit: "% per 1e21 fissions/cm3 of particle", tag: b, name_fa: "آهنگ تورم ذره سوخت بر حسب چگالی شکافت در ذره", source: "NUREG-1313 (1988) Sec. 3.3.1 p. 7 (UAlx from Beeston et al. 1980); 1e27 /m3 = 1e21 /cm3"}
+  blister_tests:
+    {value: {u3si2_K: [788, 848], miniplates_C: [515, 530], full_size_C: [550, 575]}, unit: "K, C", tag: b, name_fa: "دمای آغاز تاول در آزمایش‌های بازپخت صفحه‌های پرتودیده (یافته آزمایشی، نه حد)", source: "NUREG-1313 Sec. 3.3.2 p. 7 and App. A Sec. 5.2.3 p. 43"}
+  qualification_facts:
+    {value: {burnup_peak_pct: 98, heat_flux_MW_m2: 1.4, thickness_change_um: 112}, unit: "%, MW/m2, um", tag: b, name_fa: "آزمایش‌های پذیرش U3Si2-Al در ORR: بیشینه سوختگی، شار گرما و تغییر ضخامت گزارش‌شده", source: "NUREG-1313 Sec. 3.3 p. 7 and App. B"}
+  be_density:
+    {value: 1.85, unit: "g/cm3", tag: b, name_fa: "چگالی بریلیم", source: "Chandler, Primm, Maldonado, ORNL/TM-2009/188 p. 2"}
+  be_swelling_safari:
+    {value: {dL_over_L_per_1e22: 0.00185, valid_below_n_cm2: 6.4e+22, he_cm3_stp_per_cm3_per_1e22: 22.0}, unit: "per 1e22 n/cm2 (E > 1 MeV), n/cm2, cm3 STP per cm3", tag: b, name_fa: "تورم خطی بریلیم زیر ۷۵ درجه و تولید هلیم بر حسب شار انتگرالی سریع", source: "Belal and Strydom, IAEA STI/PUB/1575 paper B12 (SAFARI-1), Sec. 3 p. 3 and p. 1 (citing Beeston, Nucl. Eng. Des. 14 (1970) 445)"}
+  be_replacement_reported:
+    {value: {petten_n_cm2: 5.0e+22, br2_n_cm2: 6.4e+22, hfir_removable_cycles: 40, hfir_semipermanent_cycles: 80, hfir_permanent_cycles: 135}, unit: "n/cm2 (E > 1 MeV), cycles", tag: b, name_fa: "عمر گزارش‌شده بازتابنده‌های بریلیمی در چند رآکتور (واقعیت گزارش‌شده، نه حد این کتاب)", source: "SAFARI paper B12 p. 1-2 (Petten, BR2 via Koonen IAEA-SM-310/68); ORNL/TM-2009/188 Sec. 2.1.2.4 p. 11 (HFIR)"}
+  hfir_be_outage:
+    {value: {outage_d: [96, 192, 384, 730], dk_over_k_pct: [-0.425, -0.919, -1.689, -2.693]}, unit: "d, %", tag: b, name_fa: "تغییر واکنش‌پذیری HFIR بر حسب طول توقف (سم‌های بازتابنده بریلیمی، محاسبه SCALE)", source: "Chandler, Primm, Maldonado, ORNL/TM-2009/188 Table 3 p. 20"}
+  maria_be:
+    {value: {li6_saturation_d: 200, rate_na_reflector_per_s: 1.0e-13}, unit: "d, 1/s", tag: b, name_fa: "یافته‌های MARIA: زمان اشباع Li-6 و مرتبه آهنگ (n,alpha) بر اتم بریلیم در بازتابنده", source: "Kulikowska, Andrzejewski, Bretscher, IAE-40/A (1999) p. 3"}
+  ni_thermal:
+    {value: {Ni58_g: 4.37, Ni59_g: 77.7, Ni59_a: 12.41, Ni59_p: 1.44}, unit: b, tag: b, name_fa: "سطح مقطع‌های حرارتی 2200 m/s نیکل-۵۸ و نیکل-۵۹", source: "(n,g): Atlas 2006 via Pritychenko and Mughabghab 2012 Table IV; Ni-59 (n,a) and (n,p): ENDF/B-VIII.0 n-028_Ni_059 MF3 MT107/MT103 at 0.0253 eV (read 2026-11-28)", note: "measured Ni-59 (n,a): 13.7 +- 1.2 b (Eiland and Kirouac 1974) and 18.0 +- 1.6 b (Werner and Santry 1975), search snippets only"}
+  ss304_nist_k:
+    {value: [-1.4087, 1.3982, 0.2543, -0.6260, 0.2334, 0.4256, -0.4658, 0.1650, -0.0199], unit: "W/(m K), log10 fit coefficients", tag: b, name_fa: "برازش NIST رسانندگی گرمایی فولاد زنگ‌نزن ۳۰۴", source: "NIST Cryogenic Technologies Group, Material properties: 304 stainless (accessed 2026-11-28)", note: "fit 1-300 K, 2 %"}
+  concrete_field:
+    {value: {fluence_n_cm2: 1.0e+19, strength_lower_bound_fraction: 0.5, tensile_loss_up_to: 0.75}, unit: "n/cm2 (energy cut not stated in the quoted text), -", tag: b, name_fa: "یافته مرور داده‌های بتن پرتودیده: کاهش محسوس استحکام فشاری بالای این شار انتگرالی", source: "Field, Remec, Le Pape, Nucl. Eng. Des. 282 (2015) 126, as quoted in Le Pape and Rosseel, ORNL/LTR-2015/82 Sec. 2.4.1 p. 10", note: "Field et al. not opened; only the quotation in ORNL/LTR-2015/82 was read. Chapter 24 compares it with the fluence above 0.1 MeV, its own choice (c)."}
+  concrete_attenuation:
+    {value: [12, 15], unit: "cm per decade", tag: b, name_fa: "تضعیف شار نوترون سریع در بتن معمولی: یک مرتبه بزرگی در هر ۱۲ تا ۱۵ سانتی‌متر", source: "Le Pape and Rosseel, ORNL/LTR-2015/82 p. 7"}
+
+  al6061_poisson:
+    {value: 0.33, unit: "", tag: b, name_fa: "نسبت پواسون آلیاژ ۶۰۶۱-T6", source: "Mott and Roland, arXiv:0909.4697 (2009), materials table (their ref. 22: Zhu and Emory, J. Sound Vib. 287 (2005) 637)"}
+  al_melting_C:
+    {value: 660.323, unit: "C", tag: b, name_fa: "نقطه انجماد آلومینیم خالص (نقطه ثابت ITS-90)", source: "BIPM CCT, Guide to the Realization of the ITS-90: Metal Fixed Points for Contact Thermometry (2018)"}
+  clad_solidus_K:
+    {value: 855, unit: K, tag: b, name_fa: "دمای جامدشدگی تقریبی غلاف آلومینیمی صفحه سوخت", source: "NUREG-1313 (1988) p. 8"}
+  al1100_nist_k:
+    {value: [23.39172, -148.5733, 422.1917, -653.6664, 607.0402, -346.152, 118.4276, -22.2781, 1.770187], unit: "W/(m K), log10 fit coefficients", tag: b, name_fa: "برازش NIST رسانندگی گرمایی آلومینیم ۱۱۰۰", source: "NIST Cryogenic Technologies Group, Material properties: 1100 Aluminum (accessed 2026-11-28)", note: "fit 4-300 K, 2 %"}
+  al_vacancy_eV:
+    {value: {formation: 0.62, migration: 0.65}, unit: eV, tag: b, name_fa: "انرژی تشکیل و مهاجرت تهی‌جا در آلومینیم", source: "formation: positron annihilation 0.62 +- 0.01 eV, Acta Mater. (2021) 117228, DOI 10.1016/j.actamat.2021.117228 (title and DOI via Crossref; value from a search snippet); migration: Farrell ORNL/TM-1999/208 p. 27", note: "formation energy seen only in a search snippet (open item)"}
+  sears_elements:
+    {value: {Al: 0.231, Mg: 0.063, Si: 0.171, Cu: 3.78, Cr: 3.05, Mn: 13.3, Fe: 2.56, Ni: 4.49, Zr: 0.185, Mo: 2.48}, unit: b, tag: b, name_fa: "سطح مقطع جذب حرارتی 2200 m/s عنصرهای طبیعی", source: "Sears 1992 as printed in the NIST NCNR scattering-length table (accessed 2026-11-28)"}
+  ss304l:
+    {value: {Cr: [18.0, 20.0], Ni: [8.0, 12.0], Mn_max: 2.0, Si_max: 0.75, C_max: 0.03, density: 8.03, yield_MPa: 276, E_GPa: 193, k_100C: 16.2, melting_C: [1399, 1454]}, unit: "wt %, g/cm3, MPa, GPa, W/(m K), C", tag: b, name_fa: "فولاد زنگ‌نزن ۳۰۴L: ترکیب، چگالی، استحکام تسلیم نوعی، مدول، رسانندگی و گستره ذوب", source: "Cleveland-Cliffs, 304/304L Stainless Steel product data bulletin (May 2021), pp. 2-3 (covers ASTM A240)"}
+  ss316l:
+    {value: {Cr: [16.0, 18.0], Ni: [10.0, 14.0], Mo: [2.0, 3.0], Mn_max: 2.0, density: 8.03, yield_MPa: 290, melting_C: [1371, 1399]}, unit: "wt %, g/cm3, MPa, C", tag: b, name_fa: "فولاد زنگ‌نزن ۳۱۶L: ترکیب، چگالی، استحکام تسلیم نوعی و گستره ذوب", source: "Cleveland-Cliffs, 316/316L Stainless Steel product data bulletin (May 2021)"}
+  be_materion:
+    {value: {density: 1.85, solidus_C: 1287, k_W_mK: 216, E_GPa: 290, alpha_ppm_K: 11.3}, unit: "g/cm3, C, W/(m K), GPa, 1e-6/K", tag: b, name_fa: "خواص نوعی بریلیم ساختاری S-200-F", source: "Materion data sheet DS-HPP-610 (2024), Typical Physical Properties"}
+  water_removal:
+    {value: {H_b: 1.00, O_b: 0.99}, unit: b, tag: b, name_fa: "سطح مقطع برداشت نوترون‌های شکافت برای عنصرهای آب", source: "Grotenhuis, Lecture notes on reactor shielding, ANL-6000 (1959) Tables 4.2-4.3 (from Chapman and Storrs, AECD-3978, 1955)"}
+  removal_other_elements:
+    {value: {Be_b: 1.07, C_b: 0.81, Al_b: 1.31, Fe_b: 1.98, Ni_b: 1.89}, unit: b, tag: b, name_fa: "سطح مقطع برداشت نوترون‌های شکافت برای چند عنصر دیگر", source: "Grotenhuis, ANL-6000 (1959) Tables 4.2-4.3 (from Chapman and Storrs, AECD-3978, 1955); uncertainties 0.05-0.10 b (research/ch24-notes.md sec. 9 d)"}
+  al_surface_energy:
+    {value: 1.14, unit: "J/m2", tag: b, name_fa: "انرژی سطحی آلومینیم (تجربی، میانگین برون‌یابی‌شده از مایع)", source: "W.R. Tyson, W.A. Miller, Surf. Sci. 62 (1977) 267, as tabulated in arXiv:0801.1077 (compilation; the paper itself not opened) -- data requiring verification", note: "DFT-PBE in the same compilation: Al(111) 0.67, (100) 0.86, (110) 0.93 J/m2"}
+
+  be_props_materion:
+    {value: {rho: 1.85, solidus_C: 1287, k_W_mK: 216, E_GPa: 290, alpha_ppm_K: 11.3}, unit: "g/cm3, C, W/(m K), GPa, 1e-6/K", tag: b, name_fa: "خواص نوعی بریلیم ساختاری S-200-F", source: "Materion data sheet DS-HPP-610 (4.9.2024), Typical Physical Properties (research/ch24-notes.md sec. 9 h)"}
+  sears_steel_elements:
+    {value: {Fe: 2.56, Cr: 3.05, Ni: 4.49, Mn: 13.30, Si: 0.171, C: 0.0035, Mo: 2.48}, unit: "b (sigma_a, 2200 m/s, natural element)", tag: b, name_fa: "سطح مقطع جذب حرارتی عنصرهای فولاد زنگ‌نزن", source: "Sears 1992 as printed in the NIST NCNR scattering-length table, accessed 2026-11-28"}
+  atomic_weights_steel:
+    {value: {Fe: 55.845, Cr: 51.9961, Ni: 58.6934, Mn: 54.938043, Si: 28.085, C: 12.011, Mo: 95.95}, unit: "g/mol", tag: b, name_fa: "جرم اتمی عنصرهای فولاد", source: "CIAAW standard atomic weights (conventional values for Si, C)"}
+  ss_composition:
+    {value: {"304L": {Cr: [18.0, 20.0], Ni: [8.0, 12.0], Mn_max: 2.0, Si_max: 0.75, C_max: 0.03}, "316L": {Cr: [16.0, 18.0], Ni: [10.0, 14.0], Mo: [2.0, 3.0], Mn_max: 2.0, Si_max: 0.75, C_max: 0.03}, rho: 8.03, yield_304L_MPa: 276, E_GPa: 193, melt_304_C: [1399, 1454]}, unit: "wt %, g/cm3, MPa, GPa, C", tag: b, name_fa: "ترکیب و خواص نوعی فولادهای زنگ‌نزن ۳۰۴L و ۳۱۶L", source: "Cleveland-Cliffs product data bulletins 304/304L and 316/316L (May 2021), composition per ASTM A240 (research/ch24-notes.md sec. 9 g)"}
+  b10_abundance_ncnr:
+    {value: 19.7, unit: "atom %", tag: b, name_fa: "فراوانی B-10 در بور طبیعی", source: "NIST NCNR scattering-length table (19.7(4) %), accessed 2026-11-28"}
+
+ch24:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۲۴ (مواد رآکتور پژوهشی)"
+  fast_spectrum_model:
+    {value: "ANL core-average group 1 (> 5.531 keV) split into a 1/E part with the per-lethargy amplitude of the ANL epithermal group (continuous at 5.531 keV) up to the Chapter 6 fission join (1 MeV) and a U-235 thermal-fission-spectrum-shaped part (ENDF/B-VIII.0 PFNS) scaled so that the group total is the ANL value", unit: "", tag: c, name_fa: "مدل آموزشی شکل طیف گروه سریع ANL در میانگین قلب", ledger: A-460}
+  dpa_model_scope:
+    {value: "elastic scattering with ENDF/B-VIII.0 CM Legendre a1-a4 and discrete inelastic levels (isotropic CM, sigma-weighted excitation energy); continuum inelastic, (n,2n), (n,p), (n,alpha) and (n,gamma) recoils left out", unit: "", tag: c, name_fa: "دامنه مدل آموزشی سطح مقطع جابه‌جایی", ledger: A-461}
+  thermal_state_provisional:
+    {value: "FINAL since 2026-11-30 (U-239 closed): mean plate flux and mean-channel rise from the Chapter 19 hand-over, mean film coefficient from Chapters 20/21, hot-spot flux, wall maximum, hot-channel rise and velocity from the Chapter 21 hand-over (benchmark factors 1.4 x 1.5 x 1.2 on hot-channel power, D-913a), mixed-method wall maximum (D-913c); bulk water for Pawel at half the hot-channel rise (A-477). Chapter 13's two-node state is kept only as a comparison base", unit: "", tag: c, name_fa: "حالت گرمایی موقت صفحه‌ها برای حساب اکسید", ledger: A-462}
+  oxide_feedback_test:
+    {value: "Griess constants (pH 5.7-7.0) with the Arrhenius temperature taken at the oxide-metal interface T_s + q'' x / k_ox (thought experiment, not a published correlation)", unit: "", tag: c, name_fa: "آزمایش فکری بازخورد دمای سطح مشترک اکسید و فلز", ledger: A-463}
+  alloy_midpoints:
+    {value: {al6061: {Mg: 1.0, Si: 0.6, Cu: 0.275, Cr: 0.195}}, unit: "wt %", tag: c, name_fa: "ترکیب میانه آموزشی آلیاژ ۶۰۶۱ برای حساب جذب (میانه گستره‌ها)", ledger: A-470, note: "the 304L teaching composition is steel_nominal (A-468)"}
+  restrained_dT:
+    {value: 30, unit: K, tag: c, name_fa: "اختلاف دمای آموزشی برای تنش گرمایی یک قطعه آلومینیمی مقیدشده", ledger: A-471}
+  water_to_wall_cm:
+    {value: [50, 100, 150, 200], unit: cm, tag: c, name_fa: "ضخامت‌های آموزشی آب میان لبه قلب و دیواره بتنی استخر", ledger: A-473, note: "generic illustrative pool; not a layout"}
+  concrete_years:
+    {value: 40, unit: a, tag: c, name_fa: "عمر آموزشی دیواره بتنی استخر برای حساب شار انتگرالی", ledger: A-474}
+  be_histories:
+    {value: {years_at_power: [1, 3, 10], outage_d: 384}, unit: "a, d", tag: c, name_fa: "تاریخچه‌های آموزشی کار بازتابنده بریلیمی پیش از یک توقف طولانی (مثال ۲۴-۳)", ledger: A-475}
+  be_replacement_costs:
+    {value: {full_set: 100.0, front_row: 33.3, rotation: 10.0, outage_cost: 20.0, discount_rate: 0.05, horizon_a: 40}, unit: "relative cost units, -, a", tag: c, name_fa: "هزینه‌های نسبی آموزشی برنامه تعویض بلوک‌های بریلیم (مثال ۲۴-۴)", ledger: A-476, note: "relative units only; not prices"}
+  service_years:
+    {value: 20, unit: a, tag: c, name_fa: "عمر آموزشی یک سازه آلومینیمی ماندگار کنار قلب برای حساب سیلیسیم", ledger: A-472}
+  be_reflector_teaching:
+    {value: {depth_cm: 3.85, outage_d: [30, 96, 192, 384, 730], years_at_power: 10}, unit: "cm, d, a", tag: c, name_fa: "مسئله آموزشی بازتابنده بریلیمی: عمق جایگاه (نیم گام شبکه از وجه قلب)، طول توقف‌ها و سال‌های کار", ledger: A-464, note: "Be-reflected version of Chapter 10's slab teaching problem (A-180), same 24.3 cm reflector thickness"}
+  be_spectrum_share:
+    {value: [1.0, 0.7, 0.5], unit: "-", tag: c, name_fa: "نسبت سهم شار بالای 1 MeV در گروه سریع بازتابنده به سهم آن در میانگین قلب (فرض پایه و حساسیت)", ledger: A-465}
+  phi_th_over_phi2_reflector:
+    {value: 0.8609, unit: "-", tag: c, name_fa: "نسبت شار حرارتی قراردادی n v0 به شار گروه حرارتی n vbar در بازتابنده (ماکسولی ۳۸ درجه)", ledger: A-466, note: "(sqrt(pi)/2) sqrt(T0/T) at 38 C (Chapter 6 convention, D-904); 1/E tail inside the thermal group neglected"}
+  be_fluence_illustrative:
+    {value: 4.0e+22, unit: "n/cm2 (E > 1 MeV)", tag: c, name_fa: "شار انتگرالی سریع آموزشی برای برنامه‌ریزی جایگزینی بلوک بریلیم (مقدار فرضی آموزشی، نه حد)", ledger: A-467}
+  steel_nominal:
+    {value: {Cr: 19.0, Ni: 10.0, Mn: 1.5, Si: 0.5, C: 0.02}, unit: "wt % (Fe balance)", tag: c, name_fa: "ترکیب اسمی آموزشی ۳۰۴L در میانه گستره‌های مشخصات", ledger: A-468}
+  steel_boron_ppm:
+    {value: 10.0, unit: "wppm natural boron", tag: c, name_fa: "ناخالصی بور آموزشی فولاد برای تولید هلیم از B-10", ledger: A-469}
+  ds3_oxide_state:
+    {value: {bulk_rise_fraction: 0.5, wall_temperature: "Chapter 21 hot-channel wall maximum (Griess temperature)"}, unit: "-", tag: c, name_fa: "حالت گرمایی نهایی برای بازاجرای اکسید در کارگاه DS-III: دمای آب نقطه داغ در نیمه گرم‌شدن کانال داغ و دمای سطح برابر بیشینه دیواره فصل ۲۱", ledger: A-477, note: "Chapter 21 WE 21-1 prints the bulk at the wall maximum (47.59 C) instead of the half-rise value (46.08 C); the Pawel sensitivity to that choice is printed by ds3_materials"}
+  ds3_flow_basis:
+    {value: {convention: "all 10 MW carried by the element flow of Chapter 20 at the 38 C density"}, unit: "-", tag: c, name_fa: "پایه ترازنامه انرژی در DS-III: همه ده مگاوات در دبی عنصرها (فصل ۲۰) با چگالی آب ۳۸ درجه", ledger: A-478, note: "the 0.955 plate share is the heat deposited in the plates; the rest is deposited in water and structure and still ends in the coolant"}
+  ds3_gap_exponent:
+    {value: {rule: "local exponent d ln Q / d ln gap from the Chapter 20 gap tolerance"}, unit: "-", tag: c, name_fa: "برآورد آموزشی دبی از تنگ‌شدن شکاف بر اثر تورم در DS-III با نمای محلی تحمل فصل ۲۰", ledger: A-479, note: "a note for fuel selection; not added to the hot channel of Chapters 20 and 21"}

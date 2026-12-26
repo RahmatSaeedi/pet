@@ -1,0 +1,21 @@
+% Chapter 7, lesson g-slab: the first three spatial modes of a bare slab of
+% extrapolated thickness a~ (cos(pi u), sin(2 pi u), cos(3 pi u) with
+% u = x/a~), each vanishing at u = -1/2 and +1/2.
+% Data: diagrams/data/ch07-g-modes.csv (companion/ch07/lesson_g_modes.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-0.5, xmax=0.5, ymin=-1.1, ymax=1.15,
+      xtick={-0.5,-0.25,0,0.25,0.5},
+      xlabel={$x/\tilde a$}, ylabel={شکل مُد (نرمال‌شده)}]
+    \addplot[s1] table[x=u, y=m1, col sep=comma] {data/ch07-g-modes.csv};
+    \addplot[s2] table[x=u, y=m2, col sep=comma] {data/ch07-g-modes.csv};
+    \addplot[s3] table[x=u, y=m3, col sep=comma] {data/ch07-g-modes.csv};
+    \draw[sLimit] (axis cs:-0.5,0) -- (axis cs:0.5,0);
+    \node[note, anchor=south east] at (axis cs:-0.17,0.86) {$n=1$};
+    \node[note, anchor=south] at (axis cs:0.25,1.0) {$n=2$};
+    \node[note, anchor=west] at (axis cs:0.36,-0.97) {$n=3$};
+    \legend{مُد بنیادی $n=1$, مُد $n=2$, مُد $n=3$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,42 @@
+WE 48-6: a hot-water layer of 1.5 m at 55 C on a pool at 38 C
+density of the pool water, of the layer .. 992.97, 985.72 kg/m3
+relative density step ............ 0.0073
+reduced gravity g' ............... 0.0716 m/s2
+layer weight deficit per m2 (g' h) .. 0.1075 m2/s2
+assumed horizontal return speed .. 0.050 m/s
+bulk Richardson number g' h / U^2 .. 43.0
+gradient Richardson number g' delta / U^2, delta 0.2 m .. 5.73
+reference value (assumed; belongs to the GRADIENT number) .. 0.25
+gradient number / reference ...... 22.9
+speed at which the gradient number equals the reference .. 0.239 m/s
+
+thermal diffusivity of water ..... 1.539e-07 m2/s
+diffusion time L^2/alpha, interface 0.2 m .. 3.0 d
+diffusion time L^2/alpha, whole layer 1.5 m .. 169.2 d
+
+heat balance that holds the layer (kW)
+conduction through the interface k dT/delta .. 54.1 W/m2
+  over 24 m2 ..................... 1.30 kW
+evaporation heat of the surface at 55 C .. 14.88 kW
+evaporation heat of the surface at 38 C .. 5.66 kW
+evaporation, hot layer / without layer .. 2.63
+evaporated water at 55 C ......... 0.540 m3/day
+extra heat the layer needs over the cool pool .. 10.52 kW
+all heat the layer gives away (conduction + evaporation) .. 16.18 kW
+heat to build the layer from 38 C water .. 2.52 GJ
+  = seconds of the 10 MW core .... 252 s
+  spent at the extra power in .... 2.8 d
+as a share of the 10 MW reactor power .. 0.00105
+
+the plume trapped under the layer: core outlet 46.7 C against 55 C
+plume (outlet) density ........... 989.51 kg/m3
+g' between outlet water and layer .. 0.0376 m/s2
+   rising at 0.1 m/s: overshoot w^2/(2 g') =  0.133 m
+   rising at 0.3 m/s: overshoot w^2/(2 g') =  1.197 m
+   rising at 1.0 m/s: overshoot w^2/(2 g') = 13.299 m
+layer temperature against the outlet temperature (g' of the step):
+   layer 40.0 C   g' = -0.0271 m/s2   plume rises through
+   layer 47.0 C   g' = +0.0014 m/s2   trapped
+   layer 50.0 C   g' = +0.0143 m/s2   trapped
+   layer 55.0 C   g' = +0.0376 m/s2   trapped
+   layer 60.0 C   g' = +0.0623 m/s2   trapped

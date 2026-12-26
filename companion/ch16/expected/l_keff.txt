@@ -1,0 +1,17 @@
+k estimators of the analog core-row run and generation correlation
+estimator           k  sd of mean
+------------  -------  ----------
+collision     1.07099     0.00111
+track length  1.07084     0.00114
+absorption    1.07033     0.00061
+correlation coll-track ........... 0.956
+correlation coll-abs ............. 0.577
+correlation track-abs ............ 0.543
+diffusion k (same data) .......... 1.06044
+lag-1 correlation of generation k .. -0.012
+lag-1 correlation of trap flux ... +0.254
+sd underestimate factor, k ....... 1.000
+sd underestimate factor, trap flux .. 1.296
+sd trap, generations as samples .. 2.448e-03
+sd trap, 20 batches of 10 ........ 2.716e-03
+ratio ............................ 1.110

@@ -1,0 +1,20 @@
+role                    tasks  level  reach  excess
+----------------------  -----  -----  -----  ------
+visitor                     1      0      1       0
+patient                     2      1      4       2
+clinical_staff              3      2      6       3
+lab_staff                   5      3      9       4
+maintenance_contractor      3      2      6       3
+reactor_operator            4      3      9       5
+(level = highest unit level among the tasks; reach = units at or below it)
+
+role-unit pairs needed (per-unit list) .. 18
+role-unit pairs opened by graded levels .. 35
+excess pairs of the graded scheme .. 17
+pairs opened if every role had full access .. 54
+graded scheme as share of full access .. 0.648
+per-unit list as share of full access .. 0.333
+units at level 0 ................. 1 A
+units at level 1 ................. 3 TLM
+units at level 2 ................. 2 FW
+units at level 3 ................. 3 RCP

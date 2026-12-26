@@ -1,0 +1,37 @@
+lu_direct.Lu-177.phi_th_trap.basis.target_mass_mg            10 mg
+lu_direct.Lu-177.phi_th_trap.basis.t_irr_d                    7 d
+lu_direct.Lu-177.phi_th_trap.basis.theta_Lu176              0.6 atom fraction
+lu_direct.Lu-177.phi_th_trap.rate.R_capture_Lu176    5.9415e-07 1/s
+lu_direct.Lu-177.phi_th_trap.rate.burn_Lu177         1.5887e-07 1/s
+lu_direct.Lu-177.phi_th_trap.eob.A_GBq                     4983 GBq
+lu_direct.Lu-177.phi_th_trap.delivery.A_GBq              3839.1 GBq
+lu_direct.Lu-177.phi_th_trap.eob.SA_GBq_per_mg_Lu        529.37 GBq/mg
+lu_direct.Lu-177.phi_th_trap.eob.SA_GBq_per_mg_Lu_initial      498.3 GBq/mg
+lu_direct.Lu-177.phi_th_trap.delivery.SA_GBq_per_mg_Lu     420.28 GBq/mg
+lu_direct.Lu-177.phi_th_trap.eob.Lu176_consumed         0.30152 fraction
+lu_direct.Lu-177.phi_th_trap.eob.ratio_177m_177      0.00019971 ratio
+lu_direct.Lu-177.phi_th_trap.delivery.ratio_177m_177 0.00025643 ratio
+lu_yb.Lu-177.phi_th_trap.basis.target_mass_mg              1000 mg
+lu_yb.Lu-177.phi_th_trap.basis.t_irr_d                        7 d
+lu_yb.Lu-177.phi_th_trap.basis.theta_Yb176                 0.97 atom fraction
+lu_yb.Lu-177.phi_th_trap.eob.A_GBq                       830.41 GBq
+lu_yb.Lu-177.phi_th_trap.eob.SA_over_SAfree             0.97593 ratio
+i131_te.I-131.phi_th_trap.basis.target_mass_mg             1000 mg
+i131_te.I-131.phi_th_trap.basis.t_irr_d                       5 d
+i131_te.I-131.phi_th_trap.eob.A_GBq                      14.857 GBq
+cu_ng.Cu-64.phi_th_trap.basis.target_mass_mg                100 mg
+cu_ng.Cu-64.phi_th_trap.basis.t_irr_d                         2 d
+cu_ng.Cu-64.phi_th_trap.eob.A_GBq                         455.2 GBq
+cu_ng.Cu-64.phi_th_trap.eob.SA_over_SAfree           3.1875e-05 ratio
+cu_np.Cu-64.phi_fast_core.basis.target_mass_mg             1000 mg
+cu_np.Cu-64.phi_fast_core.basis.t_irr_d                       2 d
+cu_np.Cu-64.phi_fast_core.eob.A_GBq                       18.09 GBq
+mo_ng.Mo-99.phi_th_trap.basis.target_mass_mg               5000 mg
+mo_ng.Mo-99.phi_th_trap.basis.t_irr_d                         7 d
+mo_ng.Mo-99.phi_th_trap.eob.A_GBq                        423.14 GBq
+mo_ng.Mo-99.phi_th_trap.eob.SA_over_SAfree            4.759e-06 ratio
+opt.Lu-177.phi_th_trap.rate.T_star_d                     2.9949 d
+opt.Cu-64.phi_th_trap.rate.T_star_d                     0.97516 d
+opt.I-131.phi_th_trap.rate.T_star_d                      4.4703 d
+opt.Mo-99.phi_th_trap.rate.T_star_d                      2.5178 d
+opt.Lu-177.phi_th_trap.eob.t_max_d                       12.482 d

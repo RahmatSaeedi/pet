@@ -1,0 +1,202 @@
+{
+ "adjacency.J.construction_order": {
+  "value": 1440.700077551171,
+  "unit": "cost units/d",
+  "note": "layout RCP/FTW/LMA; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "adjacency.J.hand_zoning": {
+  "value": 965.9750678572747,
+  "unit": "cost units/d",
+  "note": "layout ATF/RPC/WML; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "adjacency.J.global_optimum": {
+  "value": 841.4214922741761,
+  "unit": "cost units/d",
+  "note": "minimum over all 362880 assignments; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "adjacency.J.zoned_optimum": {
+  "value": 843.1465019680722,
+  "unit": "cost units/d",
+  "note": "minimum over assignments with T and A in the north row and W, L, M in the south row; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "adjacency.zoning_price_fraction": {
+  "value": 0.0020501136585349133,
+  "unit": "",
+  "note": "J_zoned / J_optimum - 1; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "adjacency.J.median_of_all": {
+  "value": 1299.9893701896685,
+  "unit": "cost units/d",
+  "note": "median over all assignments; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "flow.product.weight_per_module": {
+  "value": 2.517858527699479,
+  "unit": "cost units per trip-module",
+  "note": "dose value 400 (A-842, tag c) x (1 - exp(-lambda t)); lambda from the F-18 half-life 109.77 min (tag a); t = pitch / cart speed (A-840, A-842, tag c)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "crossing.Nx.greedy.construction_order": {
+  "value": 71.0,
+  "unit": "severity-weighted shared edges",
+  "note": "greedy routing in the order people, patients, material, product, waste, maintenance; K matrix A-843 tag c; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "crossing.Nx.greedy.hand_zoning": {
+  "value": 54.0,
+  "unit": "severity-weighted shared edges",
+  "note": "greedy routing in the order people, patients, material, product, waste, maintenance; K matrix A-843 tag c; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "crossing.Nx.greedy.global_optimum": {
+  "value": 66.0,
+  "unit": "severity-weighted shared edges",
+  "note": "greedy routing as above; K matrix A-843 tag c; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "crossing.Nx.greedy.zoned_optimum": {
+  "value": 68.0,
+  "unit": "severity-weighted shared edges",
+  "note": "greedy routing as above; K matrix A-843 tag c; nine units on a 3x3 grid of abstract slots, two gates, six flows (trips A-841 tag c; weights A-842 tag c with product weight 2.518 from the F-18 half-life tag a)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "pressure.loop.required_drop_at_step": {
+  "value": 50.0,
+  "unit": "Pa",
+  "note": "4 x step 12.5 Pa (A-847, tag c): the drop the loop LOBBY-GOWN-PREP-DISP-RADC-LOBBY forces on the door DISP-RADC; door limit 50.0 Pa (A-847, tag c)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "pressure.open_door_orifice_flow_at_step": {
+  "value": 5.477225575051661,
+  "unit": "m3/s",
+  "note": "Cd 0.6 x area 2.0 m2 x sqrt(2 dp/rho) at dp = step 12.5 Pa, rho 1.2 kg/m3 (A-847, tag c); an UPPER bound on the transient, not an operating value; sizing is Chapter 51's",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "boundary.radius.bare_uptake_room.controlled": {
+  "value": 1.4964268010192656,
+  "unit": "m",
+  "note": "sqrt(D1 / trigger): D1 13.436 mSv/a at 1 m (Chapter 34 key uptake_room.D1_annual_at_1m, tag m), trigger 6.0 mSv/a (A-845, tag c, values of regulation 17 of the UK IRR 2017 used as teaching thresholds); occupancy 1; no wall",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "boundary.radius.bare_uptake_room.supervised": {
+  "value": 3.665482099922535,
+  "unit": "m",
+  "note": "sqrt(D1 / trigger): D1 13.436 mSv/a at 1 m (Chapter 34 key uptake_room.D1_annual_at_1m, tag m), trigger 1.0 mSv/a (A-845, tag c, values of regulation 17 of the UK IRR 2017 used as teaching thresholds); occupancy 1; no wall",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "boundary.wall_thickness.supervised_at_wall_face.uptake_room": {
+  "value": 20.158121920585096,
+  "unit": "cm",
+  "note": "concrete thickness for the dose at 1.5 m to equal 1.0 mSv/a (A-845, A-846, tag c); D1 Chapter 34 (tag m); mu and buildup from ONE producer, Chapter 33: no-coherent concrete mu at 511 keV (tag m) and its concrete buildup table given at 0.5 MeV, point isotropic infinite medium (tag m), a conservative bound for a finite slab (D-943)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "gate.overlaps_per_peak_hour.shared": {
+  "value": 4.789515669515669,
+  "unit": "1/h",
+  "note": "clinical 17.02/h and industrial 6.33/h arrivals from the flow table A-841, delivery plan A-849 and A-848 (tag c); gate occupancy 40 s and 120 s (A-848, tag c)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "delivery.max_transit": {
+  "value": 109.77,
+  "unit": "min",
+  "note": "F-18 half-life 109.77 min (tag a) x log2(decay factor 2.0) (A-849, tag c)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "space.gross_total": {
+  "value": 13860.02966258806,
+  "unit": "m2",
+  "note": "sum of net / eta over nine units (A-850, tag c, order of magnitude)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "space.site_area": {
+  "value": 4.209343715239155,
+  "unit": "ha",
+  "note": "sum of footprints x site ratio 3.5 (A-850, tag c)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "expansion.expected_pv.retrofit": {
+  "value": 6.553983934668277,
+  "unit": "million currency",
+  "note": "scenario weights 0.25/0.5/0.25 (tag c), growth rates A-851, costs A-852 (tag c), population and growth A-004 (tag c); a fictional currency",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "expansion.expected_pv.provision": {
+  "value": 5.725942563853594,
+  "unit": "million currency",
+  "note": "scenario weights 0.25/0.5/0.25 (tag c), growth rates A-851, costs A-852 (tag c), population and growth A-004 (tag c); a fictional currency",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "expansion.expected_pv.modular": {
+  "value": 5.29839787814798,
+  "unit": "million currency",
+  "note": "scenario weights 0.25/0.5/0.25 (tag c), growth rates A-851, costs A-852 (tag c), population and growth A-004 (tag c); a fictional currency",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "expansion.breakeven_probability.provision_needed_in_year_8": {
+  "value": 0.1504532351066522,
+  "unit": "",
+  "note": "premium / discounted saving of provision against retrofit when the scanner is needed in year 8; A-852 (tag c)",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ },
+ "security.excess_pairs.graded_levels": {
+  "value": 17.0,
+  "unit": "role-unit pairs",
+  "note": "pairs opened by cumulative levels beyond the per-unit list; abstract roles and levels A-854 (tag c); no place or barrier is modelled",
+  "tag": "m",
+  "source": "Chapter 43 model (companion/ch43) reading register group ch43",
+  "retrieved": "2026-12-03"
+ }
+}

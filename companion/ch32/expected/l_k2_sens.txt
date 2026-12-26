@@ -1,0 +1,36 @@
+N-16 at the core exit
+input                    elasticity  +1% gives %
+-----------------------  ----------  -----------
+flux E>5.5 keV                1.000         1.00
+<sigma> of the spectrum       1.000         1.00
+transit time                  0.990         0.99
+O atoms                       1.000         1.00
+
+Ar-41 production
+input            elasticity  +1% gives %
+---------------  ----------  -----------
+inlet flux            1.000         1.00
+sigma Ar-40           1.000         1.00
+aperture radius       2.997         3.03
+tube length           0.003         0.00
+Ar-40 atoms           1.000         1.00
+
+vault thermal flux
+input                    elasticity  +1% gives %
+-----------------------  ----------  -----------
+neutron rate                  1.000         1.00
+wall area                    -1.000        -0.99
+D of the concrete            -1.000        -0.99
+kappa of the concrete        -1.659        -1.64
+Sigma_R of the concrete       0.659         0.66
+
+patient kerma at 1 m
+input                 elasticity  +1% gives %
+--------------------  ----------  -----------
+activity                   1.000         1.00
+mu of water               -0.651        -0.65
+torso radius              -0.651        -0.65
+time after injection      -0.379        -0.38
+
+spent element, slope d ln P/d ln t, 100 d to 1 a .. -1.785
+spent element, slope d ln P/d ln t, 1 a to 10 a .. -0.807

@@ -1,0 +1,15 @@
+% Chapter 70: which sheet reads which Part; cells from data/ch70-reads.tex (companion/ch70/figdata.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=0.62cm, y=0.52cm]
+  \foreach \k in {1,4,5,10} {\fill[c4!9] (\k,-1) rectangle (\k+1,-12); \fill[c4!9] (1,-\k) rectangle (12,-\k-1);}
+  \newcommand{\cell}[2]{\fill[c1!75] (#2+0.12,-#1-0.12) rectangle (#2+0.88,-#1-0.88);}
+  \input{data/ch70-reads}
+  \foreach \k in {1,...,12} {\draw[cGridline] (\k,-1) -- (\k,-12); \draw[cGridline] (1,-\k) -- (12,-\k);}
+  \foreach \k in {1,...,11} \fill[cRule] (\k,-\k) rectangle (\k+1,-\k-1);
+  \foreach \k/\n in {1/۱,2/۲,3/۳,4/۴,5/۵,6/۶,7/۷,8/۸,9/۹,10/۱۰,11/۱۱} {\node[text=cInk] at (\k+0.5,-0.55) {\n}; \node[text=cInk] at (0.5,-\k-0.5) {\n};}
+  \foreach \k/\n in {1/{نیاز},2/{فیزیک},3/{گرما},4/{تولید},5/{پرتو},6/{ایمنی},7/{ساختگاه},8/{سازه},9/{سامانه‌ها},10/{کلینیک},11/{تحویل}} \node[text=cInkB, anchor=east] at (0,-\k-0.5) {\n};
+  \node[text=cInk] at (6.5,0.35) {از بخش کتاب عدد می‌گیرد};
+  \node[text=cInk, rotate=90] at (-2.6,-6.5) {برگه};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+% Chapter 14: relative power of the three zones at the start of the cycle for
+% two loading patterns of a three-batch core (expected/l_shuffle.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=14mm, font=\small, lab/.style={font=\footnotesize, text=cInk, align=center}]
+  \foreach \oy/\ttl/\pa/\pb/\pc/\fa/\fb/\fc/\ca/\cb/\cc in {
+     0/{درون به بیرون\\ چرخه $137$ روز}/1.51/0.96/0.53/{تازه}/{یک چرخه}/{دو چرخه}/c3/c1/c2,
+     -2.15/{بیرون به درون\\ چرخه $112$ روز}/1.13/1.03/0.84/{دو چرخه}/{یک چرخه}/{تازه}/c2/c1/c3} {
+    \begin{scope}[shift={(0,\oy)}]
+      \draw[cInk, line width=0.8pt] (0,0) -- (102,0);
+      \draw[sLimit] (0,1) -- (102,1);
+      \foreach \x/\p/\f/\c in {4/\pa/\fa/\ca, 38/\pb/\fb/\cb, 72/\pc/\fc/\cc} {
+        \filldraw[fill=\c!30, draw=\c] (\x,0) rectangle ++(26,\p);
+        \node[lab] at (\x+13,\p/2) {\f};
+        \node[font=\small\bfseries, anchor=south, fill=white, inner sep=1pt] at (\x+13,\p+0.05) {$\p$};}
+      \node[anchor=west, align=right, font=\small] at (104,0.75) {\ttl};
+    \end{scope}}
+  \node[note, anchor=west, font=\footnotesize] at (104,-0.35) {خط‌چین: توان میانگین};
+  \node[lab, anchor=north] at (17,-2.18) {میانه قلب}; \node[lab, anchor=north] at (51,-2.18) {وسط}; \node[lab, anchor=north] at (85,-2.18) {لبه};
+\end{tikzpicture}}
+\end{document}

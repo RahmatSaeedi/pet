@@ -1,0 +1,25 @@
+the book's own N-squared matrix (producer -> reader)
+book files read 2026-12-03 (counts are of that day)
+chapters in at least one pair .... 21
+possible directed interfaces n(n-1) .. 420
+interfaces used .................. 39
+density .......................... 0.0929
+strongly connected blocks of 2+ chapters .. 0
+pairs where the producer is the earlier chapter .. 38
+most-read:  ch32 (6), ch10 (5), ch25 (4)
+widest readers: ch31 (6), ch40 (5), ch32 (4)
+
+campus systems (A-810)
+systems .......................... 10
+directed interfaces listed ....... 22
+density .......................... 0.2444
+block of 8: reactor,primary,pool,power,protection,irradiation,transfer,hotlab
+block of 2: building,ventilation
+single feedback edges whose removal shrinks the largest block:
+  reactor -> irradiation: block 8 -> 5
+  pool -> power: block 8 -> 7
+  power -> protection: block 8 -> 5
+  protection -> reactor: block 8 -> 4
+  irradiation -> transfer: block 8 -> 5
+  transfer -> hotlab: block 8 -> 7
+  hotlab -> power: block 8 -> 7

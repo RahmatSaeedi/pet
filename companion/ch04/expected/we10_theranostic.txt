@@ -1,0 +1,15 @@
+irradiation time (teaching) ...... 24 h
+Te-131m IT fraction .............. 0.259
+
+chain, production into  t_max after EOB h  A(max) / A(EOB)
+----------------------  -----------------  ---------------
+Yb-177 -> Lu-177                     6.45            1.093
+Te-131 fed -> I-131                  1.50            1.019
+Te-131m fed -> I-131                90.59            3.383
+
+Closed-form t_max for a pure precursor at t = 0 (no daughter):
+Yb-177 -> Lu-177 ................. 12.35 h
+Te-131 -> I-131 .................. 3.70 h
+
+Te-131m half-life in NUBASE2020 .. 32.48 h
+  I-131 maximum after EOB, A(max)/A(EOB) ... 89.1 h, 3.33

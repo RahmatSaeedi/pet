@@ -1,0 +1,34 @@
+Lesson e4: the ionic load budget of the pool (A-985, A-988, A-989)
+saturation CO2 in the pool ....... 0.0104 mol/m3
+surface of the pool .............. 24.0 m2
+lake transfer velocity at 38 C ... 8.613e-06 m/s
+k A against eta Q ................ 0.744 and 4.50 m3/h
+pool CO2 over its saturation, kA/(kA + eta Q) .. 0.1419
+CO2 ceiling with the lake value .. 0.1857 eq/d
+CO2 load with the lake value ..... 0.1594 eq/d
+pH of the pool at that CO2 level, no other ion .. 6.059
+its conductivity at 38 C ......... 0.3964 uS/cm
+CO2 ceiling, quiet surface kL 1e-6 m/s .. 0.0216 eq/d
+CO2 ceiling, stirred surface kL 2e-5 m/s .. 0.4313 eq/d
+evaporation at 38 C (Chapter 48 code) .. 0.2023 m3/d
+make-up carries (1 uS/cm water) .. 0.00202 eq/d
+corrosion of the clad at 0.1 uA/cm2 .. 0.0373 eq/d
+
+sum with the lake value .......... 0.1987 eq/d
+  bed life at that load .......... 126.8 d
+  same, up to breakthrough (e2) .. 162.3 d
+sum, quiet-surface ceiling ....... 0.0609 eq/d
+sum, stirred-surface ceiling ..... 0.4706 eq/d
+Chapter 55's classroom load ...... 0.0500 eq/d
+ratio of the two ceilings to Chapter 55 (low) .. 1.218
+ratio of the two ceilings to Chapter 55 (high) .. 9.413
+
+bed life (Chapter 55's bed, its changeout fraction) at each load
+  Chapter 55         0.0500 eq/d  ->    504.0 d
+  quiet ceiling      0.0609 eq/d  ->    413.9 d
+  stirred ceiling    0.4706 eq/d  ->     53.5 d
+
+shares of the quiet-surface sum
+  CO2          35.4 %
+  make-up       3.3 %
+  corrosion    61.3 %

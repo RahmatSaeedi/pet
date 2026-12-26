@@ -1,0 +1,26 @@
+Proton (m c^2 = 938.272 MeV), E = 3 MeV, rectangular barrier V0 = 6 MeV
+kappa inside the barrier ......... 0.3802 1/fm
+wave number outside, k ........... 0.3802 1/fm
+
+d fm  2 kappa d   T numeric     T thick  thick/num
+----  ---------  ----------  ----------  ---------
+1.0       0.760  8.6829e-01  1.8698e+00      2.153
+2.0       1.521  5.8866e-01  8.7402e-01      1.485
+4.0       3.042  1.7397e-01  1.9098e-01      1.098
+6.0       4.563  4.0873e-02  4.1730e-02      1.021
+8.0       6.084  9.0767e-03  9.1182e-03      1.005
+10.0      7.605  1.9904e-03  1.9924e-03      1.001
+closed form T, d = 4 fm .......... 1.7397e-01
+
+Same barrier (d = 4 fm), proton energy varied
+E MeV   T numeric     T thick
+-----  ----------  ----------
+1.0    4.3573e-02  4.3781e-02
+2.0    1.0125e-01  1.0604e-01
+3.0    1.7397e-01  1.9098e-01
+4.0    2.6097e-01  2.9666e-01
+5.0    3.5926e-01  3.8376e-01
+
+Same barrier (d = 4 fm, E = 3 MeV): a deuteron and an alpha
+T numeric, deuteron .............. 5.2789e-02
+T numeric, alpha ................. 9.2673e-03

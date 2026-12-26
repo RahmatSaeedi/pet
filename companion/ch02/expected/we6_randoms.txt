@@ -1,0 +1,22 @@
+singles of each detector S1 = S2 .. 50 kcps
+window             2tau ns  R cps  x max cm
+-----------------  -------  -----  --------
+Discovery MI           4.9   12.3      36.7
+Vision / HS-1          4.7   11.8      35.2
+narrow (teaching)      3.0    7.5      22.5
+x max = c tau / 2: farthest accepted point from the LOR middle
+tau to accept up to the ring, D/c .. 2.96 ns
+2 tau for a 70 cm transaxial FOV .. 4.67 ns
+
+Whole HS-1 scanner: operating point, twice it, NECR peak (k=1)
+window             a kBq/mL    R/T  NECR1 kcps  NECR2 kcps
+-----------------  --------  -----  ----------  ----------
+Discovery MI           2.28  0.036        46.0        45.1
+Discovery MI           4.56  0.072        85.6        82.1
+Discovery MI          33.92  0.532       258.9       207.5
+Vision / HS-1          2.28  0.034        46.1        45.1
+Vision / HS-1          4.56  0.069        85.8        82.4
+Vision / HS-1         33.92  0.510       261.6       210.9
+narrow (teaching)      2.28  0.022        46.4        45.8
+narrow (teaching)      4.56  0.044        87.1        84.8
+narrow (teaching)     33.92  0.326       286.5       245.3

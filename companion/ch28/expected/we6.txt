@@ -1,0 +1,31 @@
+WE 28-6: beam minutes of the exercise day, two foils
+F-18 one batch: A_EOB 31.4 GBq, 50 uA .. 12.6 min
+F-18 batch 1 of 2: A_EOB 9.0 GBq, 50 uA .. 3.5 min
+F-18 batch 2 of 2: A_EOB 7.2 GBq, 50 uA .. 2.8 min
+A_sat of the water target at 50 uA .. 410.0 GBq
+F-18 regional batch (Ch 1): A_EOB 45.5 GBq, 50 uA .. 18.6 min
+  linear estimate (A/A_sat) T_half/ln 2 .. 17.6 min
+  linear against exact ........... -5.7 %
+
+Cu-64: A_sat at 20 uA ............ 85.1 GBq
+Cu-64: time for 8.0 GBq at EOB ... 108.6 min
+Ga-68: A_sat at 20 uA ............ 182.8 GBq
+Ga-68: time for 6.0 GBq at EOB ... 3.3 min
+
+Ion current with eq-ch28-share: F1 = q1 / (1 - (1-q1)(1-q2))
+equal overlaps a1 = a2 = 0.50
+  q1 = a1 P ...................... 0.4950
+  q2 = a2 P ...................... 0.4950
+  F1 ............................. 0.6645
+  F2 ............................. 0.3355
+  I_src = 50 uA / F1 ............. 75.2 uA
+  beam 2 then gets F2 I_src ...... 25.2 uA
+overlaps that give 50 : 20
+  q1 = a1 P ...................... 0.5531
+  q2 = a2 P ...................... 0.4950
+  F1 ............................. 0.7143
+  F2 ............................. 0.2857
+  I_src = 50 uA / F1 ............. 70.0 uA
+  beam 2 then gets F2 I_src ...... 20.0 uA
+  a1 that gives 50 : 20 .......... 0.5587
+sum of the currents, 50 + 20 ..... 70 uA

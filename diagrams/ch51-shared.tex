@@ -1,0 +1,15 @@
+% Chapter 51: two fans and one common duct.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkA] (f1) at (10,1.4) {بادزن اول}; \node[blkB] (f2) at (10,-1.4) {بادزن همسایه};
+  \node[blk, minimum width=16mm] (a1) at (6.9,1.4) {فیلتر}; \node[blk, minimum width=16mm] (a2) at (6.9,-1.4) {فیلتر};
+  \fill[c5] (4.6,0) circle (3pt); \node[note, text=cInk, anchor=south] at (4.6,0.2) {گره};
+  \draw[flow] (12.6,1.4) -- (f1); \draw[flow] (12.6,-1.4) -- (f2);
+  \draw[flow, draw=c1] (f1) -- (a1); \draw[flow, draw=c2] (f2) -- (a2);
+  \draw[flow, draw=c1, line width=1pt] (a1.west) -- (4.75,0.12); \draw[flow, draw=c2, line width=1.8pt] (a2.west) -- (4.75,-0.12);
+  \draw[flow, line width=2.4pt] (4.45,0) -- (0.6,0); \node[note, text=cInk] at (2.4,0.45) {کانال مشترک}; \node[note, text=cInk] at (2.4,-0.45) {$k\,(q_1+q_2)^2$};
+  \node[note, text=cInk, anchor=east] at (0.5,0) {دودکش};
+  \node[note, text=cInk] at (5.5,1.15) {$q_1$}; \node[note, text=cInk] at (5.5,-1.15) {$q_2$};
+\end{tikzpicture}}
+\end{document}

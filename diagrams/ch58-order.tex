@@ -1,0 +1,44 @@
+% Chapter 58: time chart of the release tests with one operator
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[fill=c1!18, draw=c1, line width=0.6pt] (0.000,-0.32) rectangle (1.260,0.32);
+  \node[text=cInk] at (0.630,0.00) {$1$};
+  \draw[fill=c1!18, draw=c1, line width=0.6pt] (1.260,-0.32) rectangle (2.940,0.32);
+  \node[text=cInk] at (2.100,0.00) {$2$};
+  \draw[fill=c1!18, draw=c1, line width=0.6pt] (2.940,-0.32) rectangle (4.620,0.32);
+  \node[text=cInk] at (3.780,0.00) {$4$};
+  \draw[fill=c1!18, draw=c1, line width=0.6pt] (4.620,-0.32) rectangle (5.880,0.32);
+  \node[text=cInk] at (5.250,0.00) {$6$};
+  \draw[fill=c1!18, draw=c1, line width=0.6pt] (5.880,-0.32) rectangle (7.560,0.32);
+  \node[text=cInk] at (6.720,0.00) {$8$};
+  \draw[fill=c1!18, draw=c1, line width=0.6pt] (7.560,-0.32) rectangle (8.820,0.32);
+  \node[text=cInk] at (8.190,0.00) {$9$};
+  \draw[fill=c1!18, draw=c1, line width=0.6pt] (8.820,-0.32) rectangle (9.660,0.32);
+  \node[text=cInk] at (9.240,0.00) {$10$};
+  \draw[fill=c3!18, draw=c3, line width=0.6pt] (2.940,-1.32) rectangle (9.240,-0.68);
+  \node[text=cInk] at (6.090,-1.00) {$3$};
+  \draw[fill=c3!18, draw=c3, line width=0.6pt] (4.620,-2.32) rectangle (10.500,-1.68);
+  \node[text=cInk] at (7.560,-2.00) {$5$};
+  \draw[fill=c3!18, draw=c3, line width=0.6pt] (5.880,-3.32) rectangle (10.920,-2.68);
+  \node[text=cInk] at (8.400,-3.00) {$7$};
+  \draw[fill=c4!18, draw=c4, line width=0.6pt] (1.260,-4.32) rectangle (2.100,-3.68);
+  \node[text=cInk] at (1.680,-4.00) {$11$};
+  \draw[fill=c4!18, draw=c4, line width=0.6pt] (6.300,-4.32) rectangle (7.140,-3.68);
+  \node[text=cInk] at (6.720,-4.00) {$13$};
+  \draw[cInkB, densely dashed, line width=0.6pt] (2.10,-4) -- (6.30,-4);
+  \draw[cInkB] (0.000,-4.7) -- (0.000,-4.8) node[below, text=cInk] {$0$};
+  \draw[cInkB] (2.100,-4.7) -- (2.100,-4.8) node[below, text=cInk] {$5$};
+  \draw[cInkB] (4.200,-4.7) -- (4.200,-4.8) node[below, text=cInk] {$10$};
+  \draw[cInkB] (6.300,-4.7) -- (6.300,-4.8) node[below, text=cInk] {$15$};
+  \draw[cInkB] (8.400,-4.7) -- (8.400,-4.8) node[below, text=cInk] {$20$};
+  \draw[cInkB] (10.500,-4.7) -- (10.500,-4.8) node[below, text=cInk] {$25$};
+  \draw[cInkB] (0,-4.7) -- (11.34,-4.7); \node[text=cInk] at (5.6,-5.75) {دقیقه از برداشتن نمونه}; \draw[c5, line width=0.8pt] (10.92,0.5) -- (10.92,-4.7);
+  \node[text=cInk, anchor=west] at (11.6,0.00) {آزمایشگر};
+  \node[text=cInk, anchor=west] at (11.6,-1.00) {دستگاه خوانش};
+  \node[text=cInk, anchor=west] at (11.6,-2.00) {ستون مایع};
+  \node[text=cInk, anchor=west] at (11.6,-3.00) {ستون گاز};
+  \node[text=cInk, anchor=west] at (11.6,-4.00) {دزکالیبراتور};
+
+\end{tikzpicture}}
+\end{document}

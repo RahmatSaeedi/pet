@@ -1,0 +1,14 @@
+% Chapter 51: two ways through a filter stage.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[cInkB, line width=1pt] (0,0) -- (11,0) (0,3.2) -- (11,3.2);
+  \fill[cInkB] (5.0,2.95) rectangle (5.6,3.2); 
+  \draw[draw=c1, fill=c1!12, line width=0.8pt] (4.9,0) rectangle (5.7,2.7);
+  \foreach \y in {0.5,1.1,1.7,2.3} { \draw[flow, draw=c1] (8.0,\y) -- (5.8,\y); \draw[flow, draw=c1!60, line width=0.5pt] (4.8,\y) -- (2.8,\y); }
+  \draw[flow, draw=c5, line width=1.4pt] (8.0,2.82) -- (2.8,2.82);
+  \node[note, text=cInk, anchor=west] at (8.1,1.4) {$1000$ ذره};
+  \node[note, text=cInk, anchor=east] at (2.7,1.4) {از کاغذ: $1$}; \node[note, text=cInk, anchor=east] at (2.7,2.82) {از درز: $1$};
+  \node[note, text=cInk] at (5.3,-0.35) {فیلتر};
+\end{tikzpicture}}
+\end{document}

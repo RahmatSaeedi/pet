@@ -1,0 +1,20 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=-32, xmax=32, ymin=0.2, ymax=1.08, ytick={0.2,0.4,0.6,0.8,1}, xtick={-30,-15,0,15,30},
+      xlabel={فاصله از میانه قلب $z$ ($\mathrm{cm}$)، رو به پایین مثبت}, ylabel={شار نسبی}]
+    \addplot[s2, restrict x to domain=-31:31] table[x=z, y=calc, col sep=comma] {data/ch18-mapfit.csv};
+    \addplot[s1, restrict x to domain=-31:31] table[x=z, y=fit, col sep=comma] {data/ch18-mapfit.csv};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] table[x=z, y=y, col sep=comma] {data/ch18-mappts.csv};
+    \draw[cRule] (axis cs:0,0.2) -- (axis cs:0,1.05);
+    \draw[c1, line width=0.8pt] (axis cs:1.65,0.2) -- (axis cs:1.65,0.984);
+    \node[font=\footnotesize, anchor=west] at (axis cs:2.3,0.62) {قله: $z_0=1.65$};
+    \node[font=\footnotesize, anchor=east] at (axis cs:-19.5,0.82) {محاسبه متقارن};
+    \draw[cInkB, line width=0.4pt] (axis cs:-19.5,0.80) -- (axis cs:-17.5,0.75);
+    \node[font=\footnotesize, anchor=west] at (axis cs:17.5,0.88) {برازش پیمایش};
+    \draw[cInkB, line width=0.4pt] (axis cs:19,0.85) -- (axis cs:17.8,0.79);
+    \node[note] at (axis cs:-18,0.26) {بالا، سوی میله‌ها};
+    \node[note] at (axis cs:25,0.26) {پایین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

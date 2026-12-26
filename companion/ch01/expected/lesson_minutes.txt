@@ -1,0 +1,19 @@
+Hospital B chain in minutes: a loss eta is worth -ln(eta)/lambda
+
+stage             real min     eta  loss as min
+----------------  --------  ------  -----------
+transfer                 5  0.9500          8.1
+synthesis               30  0.7251         50.9
+dispense+QC             40  0.9800          3.2
+pack+dispatch           15  1.0000         -0.0
+transport               90  1.0000         -0.0
+wait                    60  1.0000         -0.0
+syringe residual         0  0.9500          8.1
+
+real minutes ..................... 240 min
+losses as minutes ................ 70.3 min
+A_EOB / A_inj = exp(lambda sum) .. 7.10
+yield 0.60 -> 0.63 as minutes .... 7.73 min
+10 min less ...................... -6.12 %
+yield 0.60 -> 0.63 ............... -4.76 %
+both ............................. -10.59 %

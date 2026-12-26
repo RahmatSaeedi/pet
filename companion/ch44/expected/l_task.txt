@@ -1,0 +1,36 @@
+leaf                       kind  time s
+1.1 read assay value       H      0.664
+1.2 reach port handle      F      0.763
+1.3 open port              X      6.000
+2.1 grasp item (manip)     FM     3.105
+2.2 move item to assay     FM     3.020
+2.3 check through window   X      5.000
+3.1 press confirm          F      0.831
+3.2 enter log line         H      0.761
+
+sum of leaf times ................ 20.146 s
+available per cycle .............. 60 s
+utilisation ...................... 0.3358
+
+Fitts index of difficulty, bits (D/W+1):
+  D=0.50 W=0.04  ID=3.755  T=0.763 s
+  D=0.50 W=0.02  ID=4.700  T=0.905 s
+  D=1.00 W=0.04  ID=4.700  T=0.905 s
+  D=0.25 W=0.04  ID=2.858  T=0.629 s
+
+Hick time for n alternatives (bits = log2(n+1)):
+  n= 2  bits=1.585  T=0.317 s
+  n= 4  bits=2.322  T=0.464 s
+  n= 8  bits=3.170  T=0.634 s
+  n=16  bits=4.087  T=0.817 s
+
+invented scenario, 10 events, 2 operators: channel-min per min (V, M):
+  minute 0: V 1.00  M 0.50
+  minute 1: V 0.50  M 1.50
+  minute 2: V 0.50  M 1.00
+  minute 3: V 0.50  M 1.50
+  minute 4: V 2.00  M 1.00
+  minute 5: V 0.50  M 1.00
+  minute 6: V 1.00  M 1.00
+  minute 7: V 0.50  M 0.00
+peak single-channel demand ....... 2.00

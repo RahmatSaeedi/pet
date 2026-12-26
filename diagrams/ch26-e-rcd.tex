@@ -1,0 +1,17 @@
+% Chapter 26: f read from a gold foil without a shielding correction. Data: data/ch26-rcd.csv (l_figures.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=105, ymin=0, ymax=110, xtick={0,25,50,75,100}, ytick={0,23,50,75,100},
+      xlabel={ضخامت ورقه طلا ($\mathrm{\mu m}$)}, ylabel={$f$ خوانده‌شده}]
+    \draw[sLimit] (axis cs:0,23) -- (axis cs:105,23);
+    \addplot[s1] table[x=t, y=trap, col sep=comma] {data/ch26-rcd.csv};
+    \draw[s2] (axis cs:0,47.95) -- (axis cs:100,102.6);
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(25,61.6) (100,102.6)};
+    \addplot[only marks, mark=o, mark size=2.2pt, c2] coordinates {(0,47.95)};
+    \node[note, anchor=south east] at (axis cs:104,23) {$f$ واقعی طیف: ۲۳};
+    \draw[cInkB] (axis cs:1,48) -- (axis cs:8,72) node[above, note] {برون‌یابی: ۴۸};
+    \node[note, anchor=north west] at (axis cs:42,72) {بدون تصحیح خودحفاظی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+% Chapter 65: chance to pass a true 70 against the number of judges
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=66mm, xmode=log, log ticks with fixed point, xmin=1, xmax=100, ymin=0, ymax=46, xtick={1,2,5,10,20,50,100}, xticklabels={$1$,$2$,$5$,$10$,$20$,$50$,$100$}, xlabel={تعداد داور}, ylabel={احتمال قبول نادرست (درصد)}]
+    \addplot[s2] table[x=n, y=shared, col sep=comma] {data/ch65-raters.csv}; \addplot[s1] table[x=n, y=own, col sep=comma] {data/ch65-raters.csv};
+    \draw[sLimit] (axis cs:1,25.25) -- (axis cs:100,25.25); \node[text=cInk, anchor=south west] at (axis cs:14,20.6) {حد: $25$};
+    \node[text=cInk, anchor=west] at (axis cs:4.5,37) {با خطای مشترک}; \node[text=cInk, anchor=south east] at (axis cs:98,0.3) {فقط خطای خاص};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

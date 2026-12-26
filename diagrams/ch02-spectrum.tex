@@ -1,0 +1,21 @@
+% Chapter 2: measured energy of photons that did not interact and of photons
+% scattered once, energy resolution 9.55 %. Window 435-585 keV.
+% Data: diagrams/data/ch02-spectrum.csv (companion/ch02/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=125mm, height=64mm, xmin=100, xmax=640, ymin=0, ymax=21,
+      xlabel={انرژی خوانده‌شده ($\mathrm{keV}$)}, ylabel={کسر فوتون‌ها در هر $\mathrm{keV}$},
+      xtick={100,200,300,435,511,585}, ytick=\empty, scaled y ticks=false]
+    \addplot[draw=none, fill=cGridline, forget plot] coordinates {(435,0) (585,0) (585,21) (435,21)} -- cycle;
+    \addplot[draw=none, fill=c2!45, restrict x to domain=435:586] table[x=e, y=sc, col sep=comma] {data/ch02-spectrum.csv} -- (axis cs:586,0) -- (axis cs:435,0) -- cycle;
+    \addplot[s2] table[x=e, y=sc, col sep=comma] {data/ch02-spectrum.csv};
+    \addplot[s1] table[x=e, y=dir, col sep=comma] {data/ch02-spectrum.csv};
+    \node[text=cInk, font=\small, anchor=west] at (axis cs:532,16.5) {بی‌برخورد};
+    \node[text=cInk, font=\small, anchor=south] at (axis cs:270,5.2) {یک بار پراکنده};
+    \node[text=cInk, font=\small, anchor=east] (g) at (axis cs:425,10.5) {پراکنده درون پنجره};
+    \draw[flow, draw=cInkB, line width=0.5pt] (axis cs:400,9.2) -- (axis cs:455,1.6);
+    \node[text=cInkB, font=\footnotesize, anchor=north] at (axis cs:470,20.8) {پنجره انرژی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

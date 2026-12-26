@@ -1,0 +1,47 @@
+Puzzle: 2000 MBq at the first injection, 8 patients, 250 MBq each, every 30
+  min
+  patient 1: share 1.000  sum 1.000  needs   250.0 MBq at the start
+  patient 2: share 1.209  sum 2.209  needs   552.1 MBq at the start
+  patient 3: share 1.461  sum 3.669  needs   917.3 MBq at the start
+  patient 4: share 1.765  sum 5.434  needs  1358.6 MBq at the start
+  patient 5: share 2.133  sum 7.568  needs  1892.0 MBq at the start
+  patient 6: share 2.578  sum 10.146  needs  2536.6 MBq at the start
+  patient 7: share 3.116  sum 13.263  needs  3315.6 MBq at the start
+  patient 8: share 3.766  sum 17.029  needs  4257.2 MBq at the start
+full amounts: 5; walking through the day: 5, left at the sixth turn 41.9 MBq =
+  0.168 of one amount
+needed for all eight 4257 MBq = 2.129 times; 30 min earlier 5145
+five for intervals from 17.14 to 33.67 min; interval/half-life 0.1562 to
+  0.3067; half-life 97.8 to 192.1 min
+  interval   1 min: 7 full, needed 2045
+  interval   5 min: 7 full, needed 2240
+  interval  10 min: 6 full, needed 2521
+  interval  15 min: 6 full, needed 2852
+  interval  20 min: 5 full, needed 3244
+  interval  30 min: 5 full, needed 4257
+  interval  45 min: 4 full, needed 6626
+  interval  60 min: 4 full, needed 10701
+seven up to 6.85 min, from 0.00
+  C-11: 2 full, needed 496683 MBq (248.341 times)
+  F-18: 5 full, needed 4257 MBq (2.129 times)
+  Zr-89: 7 full, needed 2031 MBq (1.016 times)
+  sheet for 2 patients, 2 x 250 MBq: 1 full
+  sheet for 4 patients, 4 x 250 MBq: 3 full
+  sheet for 6 patients, 6 x 250 MBq: 4 full
+  sheet for 8 patients, 8 x 250 MBq: 5 full
+  sheet for 10 patients, 10 x 250 MBq: 5 full
+  sheet for 12 patients, 12 x 250 MBq: 6 full
+  sheet for 16 patients, 16 x 250 MBq: 7 full
+needed for five 1891.99 MBq = 0.9460 of the vial; F-18 falls to that in 8.79
+  min; spare 108.0
+Zr-89: 7 full; left for the next 219.7 MBq, 12.1 % short; three days
+  unnoticed: factor 0.529
+  interval 0.1: 5:1.000
+  interval 0.25: 4:0.260  5:0.740
+  each 0.25: 4:0.060  5:0.940
+  dose 0.2: 4:0.150  5:0.850
+  loss 0.1: 4:0.463  5:0.537
+  late 30.0: 4:0.708  5:0.292
+  all 0.1: 4:0.028  5:0.972
+  all 0.25: 4:0.229  5:0.771  6:0.000
+  together 0.25: 4:0.379  5:0.518  6:0.103

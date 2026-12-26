@@ -1,0 +1,19 @@
+Shielding factors G = shielded / thin of capture per atom
+flux: Maxwellian at 311.15 K + joined 1/E (Chapter 6), 0.5 eV cut
+position                       body  G below  G above  epi share  G total
+--------  -------------------------  -------  -------  ---------  -------
+trap                  Au foil 25 um   0.9619   0.3717      0.398   0.7272
+trap                 Au foil 100 um   0.8897   0.2065      0.398   0.6181
+trap              Au wire R 0.25 mm   0.8381   0.1442      0.398   0.5623
+trap               Co wire R 0.5 mm   0.8172   0.4818      0.080   0.7904
+trap       Lu2O3 pellet, natural Lu   0.8909   0.9574      0.009   0.8915
+trap      Lu2O3 pellet, 80 % Lu-176   0.2440   0.5353      0.009   0.2466
+in-core               Au foil 25 um   0.9632   0.3717      0.725   0.5341
+in-core              Au foil 100 um   0.8934   0.2065      0.725   0.3951
+in-core           Au wire R 0.25 mm   0.8440   0.1442      0.725   0.3364
+in-core            Co wire R 0.5 mm   0.8235   0.4818      0.259   0.7350
+in-core    Lu2O3 pellet, natural Lu   0.8855   0.9574      0.034   0.8879
+in-core   Lu2O3 pellet, 80 % Lu-176   0.2365   0.5353      0.034   0.2466
+below / above: 0.5 eV cut; epi share = thin epithermal / thin total
+Lu-176: its 0.14 eV resonance lies below the cut (counted in 'below')
+Co: levels up to 10 keV only; above that G is taken as 1 (not counted)

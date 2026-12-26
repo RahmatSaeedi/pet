@@ -1,0 +1,7 @@
+sd.fail_per_demand                 1.300998e-04 1
+dhr.fail_given_loop                8.104654e-07 1
+dhr.fail_given_no_loop             4.691916e-07 1
+ie.total_per_a                     7.200000e-01 1/a
+end_state.LH_per_a                 4.060199e-07 1/a
+end_state.UT_per_a                 9.367187e-05 1/a
+standby.test_interval_opt_h        1.414214e+03 h

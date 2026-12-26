@@ -1,0 +1,30 @@
+net area, 2 scanners, 6 rooms .... 265.0 m2
+gross (circulation x1.4) ......... 371.0 m2
+gross per scanner ................ 185.5 m2
+net area, 3 scanners, 9 rooms .... 344.0 m2
+gross ............................ 481.6 m2
+added gross for the third scanner .. 110.6 m2
+added gross if rooms stay at 6 ... 81.2 m2
+Chapter 43 expansion per scanner .. 280 m2
+Chapter 43 PET/CT centre net ..... 1300 m2
+Chapter 43 net-to-gross .......... 0.65
+this suite net / Chapter 43 net .. 0.204
+net share of gross (1/1.4) ....... 0.714
+volume of the suite (gross x 3 m) .. 1113 m3
+
+item               net m2
+-----------------  ------
+scan_room x 2        80.0
+control x 2          24.0
+technical x 2        12.0
+uptake x 6           42.0
+injection_prep       10.0
+hot_lab              16.0
+waste_store           6.0
+active WC x 2         8.0
+reception_waiting    15.0
+recovery             10.0
+reporting            14.0
+staff_change         10.0
+office               12.0
+store_clean           6.0

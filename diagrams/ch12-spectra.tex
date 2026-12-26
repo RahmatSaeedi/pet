@@ -1,0 +1,19 @@
+% Chapter 12: prompt (U-235 thermal PFNS, Ch 6) and delayed (sum of the six
+% ENDF/B-VIII.0 group spectra weighted by their abundances) neutron spectra
+% per unit lethargy, E chi(E). Data: diagrams/data/ch12-spectra.csv
+% (companion/ch12/l_spectra.py); E in MeV.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, log basis x=10, xmin=0.01, xmax=10, ymin=0, ymax=0.82,
+      xlabel={انرژی نوترون ($\mathrm{MeV}$)}, ylabel={$E\,\chi(E)$ (به ازای واحد لتارژی)},
+      xtick={0.01,0.1,1,10}, xticklabels={$0.01$,$0.1$,$1$,$10$},
+      legend style={at={(0.03,0.97)}, anchor=north west}, legend cell align=right]
+    \addplot[s2, const plot] table[x=E, y=delayed, col sep=comma] {data/ch12-spectra.csv};
+    \addplot[s1] table[x=E, y=prompt, col sep=comma] {data/ch12-spectra.csv};
+    \legend{{نوترون‌های تأخیری}, {نوترون‌های آنی}}
+    \node[note, anchor=east] at (axis cs:0.2,0.28) {تأخیری};
+    \node[note, anchor=west] at (axis cs:4.2,0.40) {آنی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

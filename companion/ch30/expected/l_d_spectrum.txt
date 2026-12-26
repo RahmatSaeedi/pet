@@ -1,0 +1,31 @@
+Compton edge E^2/(E + mc2/2) and backscatter peak, keV
+line           E   E_edge  E - E_edge
+------  --------  -------  ----------
+Tc-99m   140.511    49.86       90.66
+Lu-177   208.366    93.60      114.77
+Cs-137   661.657   477.33      184.32
+Na-22   1274.537  1061.70      212.83
+Co-60   1332.492  1118.10      214.39
+
+Pair production, Na-22 1274.537 keV: escape peaks, keV
+single escape  E - mc2 ........... 763.5 keV
+double escape  E - 2 mc2 ......... 252.5 keV
+pair threshold 2 mc2 ............. 1022.0 keV
+
+KN integral (numerical) cm2 ...... 2.5616e-25
+KN total (closed form) cm2 ....... 2.5620e-25
+
+Teaching HPGe, Cs-137 20 kBq, 600 s: spectrum regions
+eps_p at 662 keV ................. 0.00546
+P/T at 662 keV ................... 0.2738
+expected peak counts n_peak ...... 55776
+FWHM at 662 keV .................. 1.444 keV
+region               keV  chan  counts  per chan
+---------------  -------  ----  ------  --------
+continuum         20-150   130   39026     300.2
+backscatter      160-210    50   17626     352.5
+continuum        220-440   220   61663     280.3
+edge             440-500    60   19309     321.8
+valley           500-640   140     187       1.3
+peak +-2.5 FWHM  658-665     7   55889    7984.1
+above peak       690-800   110      93       0.8

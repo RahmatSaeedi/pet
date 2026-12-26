@@ -1,0 +1,35 @@
+Critical path method for the package of A-1220 (days)
+activity       d   ES   EF   LS   LF   TF   FF
+-----------  ---  ---  ---  ---  ---  ---  ---
+spec          30    0   30    0   30    0    0
+tender        45   30   75   30   75    0    0
+eval          20   75   95   75   95    0    0
+award         25   95  120   95  120    0    0
+vdesign       60  120  180  120  180    0    0
+vdata_ok      30  180  210  180  210    0    0
+manufacture  120  210  330  210  330    0    0
+fat           10  330  340  330  340    0    0
+ship          30  340  370  340  370    0    0
+receive        7  370  377  370  377    0    0
+excavate      60    0   60  227  287  227    0
+foundation    90   60  150  287  377  227  227
+embeds        25  210  235  352  377  142  142
+b_design      50  120  170  130  180   10    0
+b_make       150  170  320  180  330   10    0
+b_ship        40  320  360  330  370   10    0
+b_receive      7  360  367  370  377   10   10
+install       45  377  422  377  422    0    0
+
+project length ................... 422 d
+number of activities ............. 18
+critical activities .............. 11
+sum of their durations ........... 422 d
+critical path:
+  spec > tender > eval > award > vdesign > vdata_ok
+  manufacture > fat > ship > receive > install
+
+The four routes into install: length of the chain that ends at each
+  route ending at receive ........ 377 d
+  route ending at foundation ..... 150 d
+  route ending at embeds ......... 235 d
+  route ending at b_receive ...... 367 d

@@ -1,0 +1,162 @@
+[
+ {
+  "key": "cycles.loop",
+  "r1": 1.0,
+  "r2": 1.0000000000000073,
+  "label": "rerun",
+  "diff": 7.327471962526033e-15,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "cobalt.used",
+  "r1": 0.07017993848418813,
+  "r2": 0.07017993848418315,
+  "label": "same",
+  "diff": -7.09432512735475e-14,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "cycles.duty",
+  "r1": 0.0033390987087834447,
+  "r2": 0.003313667819143976,
+  "label": "same",
+  "diff": -0.007616093999429641,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "concrete.ch59",
+  "r1": 14862.30031098714,
+  "r2": 14881.19335348292,
+  "label": "same",
+  "diff": 0.001271205809360021,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "ni59.ode",
+  "r1": 0.021800179133641382,
+  "r2": 0.021800179133629617,
+  "label": "same",
+  "diff": -5.396794122702886e-13,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "ni59.depletion",
+  "r1": 0.021454090535235244,
+  "r2": 0.021800179133641382,
+  "label": "same",
+  "diff": 0.016131590282875807,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "fund.sum",
+  "r1": 1.0,
+  "r2": 0.9999999999999982,
+  "label": "rerun",
+  "diff": -1.7763568394002505e-15,
+  "unit": "abs",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "pool.integral",
+  "r1": 113682.62570357596,
+  "r2": 113684.26413070573,
+  "label": "same",
+  "diff": 1.4412291408971711e-05,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "pool.count",
+  "r1": 193.70000000000002,
+  "r2": 194.0,
+  "label": "consistency",
+  "diff": -0.001546391752577203,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "records.p95",
+  "r1": 2.968547062147312,
+  "r2": 3.152539182473484,
+  "label": "same",
+  "diff": 0.06198053002841086,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "currie.closed",
+  "r1": 76.27266145974308,
+  "r2": 76.23295559891481,
+  "label": "consistency",
+  "diff": -0.000520577885553708,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "cut.scan",
+  "r1": 1.8500014865506635,
+  "r2": 1.8510000000000013,
+  "label": "rerun",
+  "diff": 0.0009985134493377679,
+  "unit": "m",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "waste.mass",
+  "r1": 72470.32576974024,
+  "r2": 72470.32576974024,
+  "label": "consistency",
+  "diff": 0.0,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "report.fe55",
+  "r1": 1.737289423552641,
+  "r2": 1.6153846153846152,
+  "label": "independent",
+  "diff": 0.07546488124687323,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "report.ni63",
+  "r1": 0.20566289498467008,
+  "r2": 0.13846153846153844,
+  "label": "independent",
+  "diff": 0.4853431304448397,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ },
+ {
+  "key": "report.ni59",
+  "r1": 0.0072839125893346054,
+  "r2": 0.006111111111111111,
+  "label": "independent",
+  "diff": 0.19191296916384437,
+  "unit": "rel",
+  "se": null,
+  "n": null
+ }
+]

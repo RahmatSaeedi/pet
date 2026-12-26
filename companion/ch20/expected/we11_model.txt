@@ -1,0 +1,10 @@
+WE 20-10: friction law and inlet loss vs the network results
+case                         dp kPa    v std    v ctl   bypass
+--------------------------  -------  -------  -------  -------
+Blasius, Weisbach (base)     25.628   3.0641   2.8864   0.0229
+Colebrook smooth             25.198   3.0674   2.8924   0.0227
+laminar-equivalent D         26.720   3.0607   2.8891   0.0234
+Blasius, K_in = 0.5          27.435   3.0724   2.9278   0.0238
+  Colebrook smooth: dp, v std change .. -0.0168 +0.0011
+  laminar-equivalent D: dp, v std change .. +0.0426 -0.0011
+  Blasius, K_in = 0.5: dp, v std change .. +0.0705 +0.0027

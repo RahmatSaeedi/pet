@@ -1,0 +1,25 @@
+small tree, every basic-event probability multiplied by a scale s
+scale       exact  rare-event  RE rel.err  MCUB rel.err
+-----  ----------  ----------  ----------  ------------
+1      4.1363e-04  4.1369e-04    1.34e-04      4.81e-05
+10     5.3407e-03  5.3690e-03    5.30e-03      3.60e-03
+30     2.3619e-02  2.4321e-02    2.97e-02      2.03e-02
+100    1.5268e-01  1.7690e-01    1.59e-01      8.44e-02
+200    4.4675e-01  6.2760e-01    4.05e-01      1.23e-01
+
+inclusion-exclusion terms S_r (sum over r-fold cut-set unions)
+S_1 .............................. 4.1369e-04
+S_2 .............................. 5.5471e-08
+S_3 .............................. 3.7569e-11
+S_4 .............................. 7.3023e-12
+S_5 .............................. 2.9169e-15
+S_6 .............................. 2.1870e-19
+alternating sum .................. 4.1363455969e-04
+Shannon on the cut sets .......... 4.1363455969e-04
+gate-level enumeration ........... 4.1363455969e-04
+rare-event sum = S_1 ............. 4.1369000000e-04
+
+repeated event: A = X or S, B = Y or S, TOP = A and B
+naive product P(A)P(B) ........... 1.5976e-05
+exact (cut sets {S}, {X,Y}) ...... 1.0090e-03
+naive / exact .................... 0.0158

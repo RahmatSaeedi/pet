@@ -1,0 +1,64 @@
+1. Medical isotopes in the trap: read from Chapter 26
+isotope  capacity GBq/cyc  demand GBq/cyc  share of trap %
+-------  ----------------  --------------  ---------------
+Lu-177          8.232e+04           354.5            0.431
+I-131           1.433e+04           155.7            1.087
+Cu-64           2.369e+05           24.91            0.011
+sum of shares (Ch 5 demand basis), percent .. 1.528
+trap share left for others, percent .. 98.472
+
+2. What one graphite-row position gives in one cycle (phi_th 6.00e+13, f 60)
+NTD irradiation time per ingot at rho = 30 ohm cm (h) .. 4.264
+cycle time per ingot incl. turnaround (h) .. 5.264
+ingots per position-cycle ........ 183.03
+NTD silicon per position-cycle (kg) .. 3019.9
+NAA batches per position-cycle ... 137.62
+NTD demand per cycle (kg) ........ 19357.3
+NAA demand per cycle (batches) ... 51.62
+positions needed for NTD demand .. 6.4099
+positions needed for NAA demand .. 0.3751
+positions available (8 - reserve) .. 7.0
+
+user  value per position-cycle  cap (positions)
+----  ------------------------  ---------------
+NTD                     3019.9           6.4099
+NAA                     5504.9           0.3751
+beam                    2800.0           2.0000
+
+3. The linear programme: maximise value, sum x <= available
+LP optimum value ................. 22024.2
+user  positions
+----  ---------
+NTD      6.4099
+NAA      0.3751
+beam     0.2150
+shadow price of one position-cycle .. 2800.00
+reduced cost: NTD cap, NAA cap (value per extra position) .. 219.91
+  NAA cap ........................ 2704.91
+
+beam tubes  NTD pos  NAA pos    value
+----------  -------  -------  -------
+0            6.4099   0.3751  21422.1
+1            5.6249   0.3751  21851.6
+2            4.6249   0.3751  21631.6
+best integer number of beam tubes .. 1
+relaxation gap (LP - integer)/LP .. 0.00784
+vertex enumeration value + beam value .. 21851.6
+vertex enumeration NTD, NAA ...... 5.6249
+  NAA ............................ 0.3751
+
+NTD+NAA value with 0 / 1 / 2 tubes (beam value excluded) .. 21422.1
+  with 1 tube .................... 19051.6
+  with 2 tubes ................... 16031.6
+break-even weight of the first tube (value per tube) .. 2370.6
+break-even weight of the second tube .. 3019.9
+value of one NTD position (not capped) .. 3019.9
+unused positions with no tube: available - needed .. 0.2150
+
+NTD t/yr  pos needed  NTD pos  NAA pos    value  shadow
+--------  ----------  -------  -------  -------  ------
+50             2.137    2.137    0.375  11317.2     0.0
+100            4.273    4.273    0.375  17769.7     0.0
+150            6.410    5.625    0.375  21851.6  3019.9
+200            8.547    5.625    0.375  21851.6  3019.9
+300           12.820    5.625    0.375  21851.6  3019.9

@@ -1,0 +1,24 @@
+1 From availability to lost slots (a year of 4500 slots)
+case           days  product  scanner  both  total
+-------------  ----  -------  -------  ----  -----
+now            7.50    135.0     82.0  2.46  214.5
+second source  0.51      9.2     82.0  0.17   91.0
+faster repair  7.50    135.0     56.0  1.68  189.3
+
+2 Two series of monthly waits with the same two means
+A: mean before 17.50, after 11.50, slope -1.000, mean distance from the
+  continued line +0.00; two lines at the change +0.00
+B: mean before 17.50, after 11.50, slope +0.111, mean distance from the
+  continued line -6.67; two lines at the change -6.00
+
+3 Four districts and two plans
+plan    mean  lowest   gap    Gini
+----  ------  ------  ----  ------
+now   0.8226    0.62  0.28  0.0590
+X     0.8538    0.56  0.40  0.0815
+Y     0.8490    0.75  0.15  0.0336
+
+4 Bounds: 500 referrals each year
+before ........................... 0.800 ... 0.860
+before, 70 missing ............... 0.800 ... 0.940
+after ............................ 0.880 ... 0.900

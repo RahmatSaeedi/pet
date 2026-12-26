@@ -1,0 +1,94 @@
+# کاربردهای چندمنظوره رآکتور: تحلیل فعال‌سازی نوترونی، آلایش سیلیکون و باریکه‌ها {#sec-ch31}
+
+<!--
+  Chapter 31, readability rewrite (v5). Companion: companion/ch31/.
+  Ledger ids of this chapter: A-600...A-613, U-300...U-309, U-905...U-909.
+-->
+
+{{< include /chapters/31/_31-a-goals.qmd >}}
+
+## نظریه {#sec-ch31-theory}
+
+{{< include /chapters/31/_31-b-map.qmd >}}
+
+{{< include /chapters/31/_31-c-naa.qmd >}}
+
+{{< include /chapters/31/_31-c4-counting.qmd >}}
+
+{{< include /chapters/31/_31-c2-k0.qmd >}}
+
+{{< include /chapters/31/_31-c3-westcott.qmd >}}
+
+{{< include /chapters/31/_31-c5-epi.qmd >}}
+
+{{< include /chapters/31/_31-c6-interf.qmd >}}
+
+{{< include /chapters/31/_31-c7-self.qmd >}}
+
+{{< include /chapters/31/_31-d-ntd.qmd >}}
+
+{{< include /chapters/31/_31-d2-lag.qmd >}}
+
+{{< include /chapters/31/_31-d3-uniform.qmd >}}
+
+{{< include /chapters/31/_31-d4-rotate.qmd >}}
+
+{{< include /chapters/31/_31-d5-damage.qmd >}}
+
+{{< include /chapters/31/_31-e-radiography.qmd >}}
+
+{{< include /chapters/31/_31-e2-flux.qmd >}}
+
+{{< include /chapters/31/_31-e3-unsharp.qmd >}}
+
+{{< include /chapters/31/_31-e4-xray.qmd >}}
+
+{{< include /chapters/31/_31-f-beam.qmd >}}
+
+{{< include /chapters/31/_31-f2-quality.qmd >}}
+
+{{< include /chapters/31/_31-g-alloc.qmd >}}
+
+{{< include /chapters/31/_31-g2-lp.qmd >}}
+
+{{< include /chapters/31/_31-g3-price.qmd >}}
+
+{{< include /chapters/31/_31-g4-range.qmd >}}
+
+{{< include /chapters/31/_31-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch31-examples}
+
+{{< include /chapters/31/_31-m-we1.qmd >}}
+
+{{< include /chapters/31/_31-m-we2.qmd >}}
+
+{{< include /chapters/31/_31-m-we3.qmd >}}
+
+{{< include /chapters/31/_31-n-we4.qmd >}}
+
+{{< include /chapters/31/_31-n-we5.qmd >}}
+
+{{< include /chapters/31/_31-o-record.qmd >}}
+
+{{< include /chapters/31/_31-o-we7.qmd >}}
+
+{{< include /chapters/31/_31-o-we8.qmd >}}
+
+{{< include /chapters/31/_31-u-homayoun.qmd >}}
+
+{{< include /chapters/31/_31-w-pitfalls.qmd >}}
+
+{{< include /chapters/31/_31-w2-summary.qmd >}}
+
+{{< include /chapters/31/_31-x-exercises.qmd >}}
+
+{{< include /chapters/31/_31-v1-data.qmd >}}
+
+{{< include /chapters/31/_31-v-tools.qmd >}}
+
+{{< include /chapters/31/_31-y-references.qmd >}}
+
+{{< include /chapters/31/_31-z-scope.qmd >}}
+
+{{< include /chapters/31/_31-zz-ds4.qmd >}}

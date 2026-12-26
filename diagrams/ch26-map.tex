@@ -1,0 +1,19 @@
+% Chapter 26: the chain of factors from the empty place to the activity (right to left)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+
+  \tikzset{c/.style={minimum width=30mm, minimum height=15mm, text width=28mm, align=center}, f/.style={note, text=cInk, font=\small}}
+  \node[blkA, c] (a) at (13.4,0) {شار جایگاه خالی\\ $\phi_0$};
+  \node[blkA, c] (b) at (8.6,0) {شار رسنده به هدف\\ $\phi_\mathrm{inc}$};
+  \node[blkB, c] (c) at (3.8,0) {میانگین شار درون هدف\\ $\bar\phi$};
+  \node[blkC, c, minimum width=26mm, text width=24mm] (d) at (-1.1,-1.25) {آهنگ گیراندازی};
+  \draw[flow] (a) -- node[above, f] {$F_\mathrm{inc}$} node[below, note] {افت شار در آب} (b);
+  \draw[flow] (b) -- node[above, f] {$G_\mathrm{th}$} node[below, note] {خودحفاظی} (c);
+  \node[blkD, c] (e) at (13.4,-2.5) {شار اپی‌ترمال جایگاه خالی\\ $\phi_0/f$};
+  \node[blkB, c] (g) at (3.8,-2.5) {میانگین شار اپی‌ترمال درون هدف};
+  \draw[flow] (e) -- node[above, f, pos=0.5] {$G_\mathrm{epi}$} node[below, note] {خودحفاظی تشدیدی} (g);
+  \draw[flow] (c.west) -| (d.north);
+  \draw[flow] (g.west) -| (d.south);
+\end{tikzpicture}}
+\end{document}

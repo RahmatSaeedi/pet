@@ -1,0 +1,31 @@
+% Chapter 12: neutrons at equilibrium in a subcritical core with a fixed
+% source, and the inverse of that number, against k: five calculated states
+% with equal steps of k. Data: diagrams/data/ch12-approach5.csv
+% (companion/ch12/lessons.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=A, width=64mm, height=64mm, xmin=0.895, xmax=1.003, ymin=0, ymax=66, clip=true,
+      xlabel={ضریب تکثیر $k$}, ylabel={تعداد نسبی نوترون‌ها، $1/(1-k)$},
+      xtick={0.90,0.92,0.94,0.96,0.98,1.00}, xticklabels={$0.90$,$0.92$,$0.94$,$0.96$,$0.98$,$1.00$}, ytick={0,10,20,30,40,50,60}]
+    \addplot[s1, domain=0.895:0.9848, samples=160] {1/(1-x)};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c1] table[x=k, y=M, col sep=comma] {data/ch12-approach5.csv};
+    \draw[sLimit] (axis cs:1,0) -- (axis cs:1,66);
+    \node[note, anchor=south] at (axis cs:0.9,10.8) {$10$};
+    \node[note, anchor=south] at (axis cs:0.92,13.3) {$12.5$};
+    \node[note, anchor=south] at (axis cs:0.94,17.5) {$16.7$};
+    \node[note, anchor=south east] at (axis cs:0.9595,25) {$25$};
+    \node[note, anchor=east] at (axis cs:0.9785,50) {$50$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(A.east)}, anchor=west, xshift=17mm, width=64mm, height=64mm,
+      xmin=0.895, xmax=1.003, ymin=0, ymax=0.112,
+      xlabel={ضریب تکثیر $k$}, ylabel={وارون همان تعداد، $1-k$},
+      xtick={0.90,0.92,0.94,0.96,0.98,1.00}, xticklabels={$0.90$,$0.92$,$0.94$,$0.96$,$0.98$,$1.00$},
+      ytick={0,0.02,0.04,0.06,0.08,0.1}, yticklabels={$0$,$0.02$,$0.04$,$0.06$,$0.08$,$0.10$}]
+    \addplot[s2, solid] coordinates {(0.9,0.1) (1,0)};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c2] table[x=k, y=invM, col sep=comma] {data/ch12-approach5.csv};
+    \draw[sLimit] (axis cs:1,0) -- (axis cs:1,0.112);
+    \node[note, anchor=east] at (axis cs:0.996,0.101) {بحرانی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 27: fissions behind one curie of Mo-99, in units of 1e18, for four meanings of the word curie. 5 d irradiation, 12 h to EOP. Data: data/ch27-ladder.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=15mm, ymin=0, ymax=2.25, xmin=0.4, xmax=4.6,
+      xtick={1,2,3,4}, xticklabels={{فقط اتم‌های\\ یک کوری}, {یک کوری در\\ پایان تابش}, {یک کوری در\\ پایان فرآوری}, {یک کوری\\ شش‌روزه}},
+      xticklabel style={align=center, font=\footnotesize, text=cInk},
+      ytick={0,0.5,1,1.5,2}, ylabel={شکافت ($10^{18}$)}]
+    \addplot[draw=c1, fill=c1!30] table[x=step, y=fis, col sep=comma] {data/ch27-ladder.csv};
+    \node[note, anchor=south] at (axis cs:1,0.2074) {$0.207$};
+    \node[note, anchor=south] at (axis cs:2,0.365) {$0.365$\\ $\times1.76$};
+    \node[note, anchor=south] at (axis cs:3,0.4141) {$0.414$\\ $\times1.13$};
+    \node[note, anchor=south] at (axis cs:4,1.8822) {$1.88$\\ $\times4.55$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

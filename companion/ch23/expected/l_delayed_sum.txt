@@ -1,0 +1,33 @@
+Delayed gamma after shutdown, 30 d history: Way-Wigner vs summation
+(fractions of the power-on photon heating; summation = Ch 22;
+ percentages: both as fractions of the same P0; last column: the
+ summation on MeV per fission, x 201.34/198.92)
+t s        WW  summation  WW below, %sum  sum above, %WW  sum, MeV base
+-----  ------  ---------  --------------  --------------  -------------
+1      0.3539     0.3397            -4.2            -4.0         0.3438
+10     0.2161     0.2769            22.0            28.2         0.2803
+60     0.1451     0.2091            30.6            44.1         0.2117
+600    0.0844     0.1296            34.8            53.5         0.1311
+3600   0.0532     0.0754            29.5            41.9         0.0763
+86400  0.0191     0.0218            12.3            14.0         0.0220
+TOTAL decay power (beta + gamma), same history
+t s    WW P/P0  sum P/P0  WW below, %sum
+-----  -------  --------  --------------
+1      0.05896   0.05561            -6.0
+10     0.03600   0.04299            16.3
+60     0.02418   0.03115            22.4
+600    0.01406   0.01893            25.7
+3600   0.00885   0.01091            18.9
+86400  0.00318   0.00302            -5.3
+at 60 s: total sum/WW ............ 1.288
+  coefficient part 0.0661/0.0622 .. 1.063
+  shape part ..................... 1.212
+  gamma share: summation 0.552 / 0.4934 .. 1.119
+  gamma share: summation / law's 0.526 .. 1.049
+start-up, photon heating after 1 min .. 0.778
+start-up, photon heating after 1 h .. 0.913
+equilibrium delayed gamma / photons .. 0.378
+energy base: benchmark 201.34 / deposited MeV per fission .. 1.0122
+summation at 60 s with P0 as the base (no factor) .. 0.2091
+equilibrium delayed gamma, MeV per fission (summation) .. 6.19 MeV
+EGD, ENDF/B-VIII.0 MT458 (inside the 16.35) .. 6.33 MeV

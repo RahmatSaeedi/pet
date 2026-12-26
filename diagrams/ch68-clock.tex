@@ -1,0 +1,10 @@
+% Chapter 68: lesson c-clock: nuclides of the grid plate against waiting time (data/ch68-clock.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, height=72mm, ymode=log, xmin=0, xmax=100, ymin=1e3, ymax=2e10, ytick={1e3,1e5,1e7,1e9}, xlabel={سال پس از پایان کار}, ylabel={غلظت فعالیت (بکرل بر گرم)}, clip=true]
+    \addplot[s2] table[x=t, y=co60, col sep=comma] {data/ch68-clock.csv}; \addplot[s3] table[x=t, y=fe55, col sep=comma] {data/ch68-clock.csv}; \addplot[s1] table[x=t, y=ni63, col sep=comma] {data/ch68-clock.csv}; \addplot[s4] table[x=t, y=ni59, col sep=comma] {data/ch68-clock.csv};
+    \node[note, text=cInk, anchor=south] at (axis cs:80,5.5e8) {نیکل ۶۳}; \node[note, text=cInk, anchor=south] at (axis cs:85,5e6) {نیکل ۵۹}; \node[note, text=cInk, anchor=west] at (axis cs:62,6e5) {کبالت ۶۰}; \node[note, text=cInk, anchor=east] at (axis cs:39,1.2e5) {آهن ۵۵};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

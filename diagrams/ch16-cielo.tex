@@ -1,0 +1,27 @@
+% Chapter 16, lesson c-libraries: who led the two evaluation sets of the CIELO
+% project (set 1 for ENDF/B, set 2 for JEFF); green = the same analysis group
+% in both sets. Chadwick et al. 2017, Table 1.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1mm, y=1mm]
+  \tikzset{cl/.style={minimum width=36mm, minimum height=7mm, rounded corners=1.5pt, draw=white, line width=0.8pt, text=cInk, inner sep=0.5mm}}
+  \node[text=cInk, font=\small\bfseries] at (78,8.5) {هسته و ناحیه انرژی};
+  \node[text=cInk, font=\small\bfseries] at (38,8.5) {مجموعه یک: \foreignlanguage{english}{ENDF/B}};
+  \node[text=cInk, font=\small\bfseries] at (0,8.5) {مجموعه دو: \foreignlanguage{english}{JEFF}};
+  \foreach \i/\n/\a/\b/\s in {
+     0/{$^{16}\mathrm{O}$ تشدیدها}/{LANL, IRMM}/{IRSN, IRMM}/c2,
+     1/{$^{16}\mathrm{O}$ سریع}/{LANL}/{LANL}/c3,
+     2/{$^{56}\mathrm{Fe}$ تشدیدها}/{IRSN}/{IRSN}/c3,
+     3/{$^{56}\mathrm{Fe}$ سریع}/{BNL, IAEA, CIEA}/{JEFF}/c2,
+     4/{$^{235}\mathrm{U}$ تشدیدها}/{ORNL, IRSN}/{IRSN, ORNL}/c3,
+     5/{$^{235}\mathrm{U}$ سریع}/{IAEA, LANL}/{CEA}/c2,
+     6/{$^{238}\mathrm{U}$ تشدیدها}/{IRMM}/{IRMM}/c3,
+     7/{$^{238}\mathrm{U}$ سریع}/{IAEA, LANL}/{CEA}/c2,
+     8/{$^{239}\mathrm{Pu}$ تشدیدها}/{ORNL, CEA}/{ORNL, CEA}/c3,
+     9/{$^{239}\mathrm{Pu}$ سریع}/{LANL}/{CEA}/c2} {
+    \node[cl, fill=cFill, minimum width=38mm] at (78,-7.6*\i) {\n};
+    \node[cl, fill=\s!22] at (38,-7.6*\i) {\foreignlanguage{english}{\a}};
+    \node[cl, fill=\s!22] at (0,-7.6*\i) {\foreignlanguage{english}{\b}};}
+  \node[note, text=cInk] at (38,-77.6) {سبز: تیم تحلیل‌گر در هر دو مجموعه یکی است. نارنجی: متفاوت است.};
+\end{tikzpicture}}
+\end{document}

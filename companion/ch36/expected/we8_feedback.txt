@@ -1,0 +1,9 @@
+scale  peak MW
+-----  -------
+0.50     611.9
+1.00     306.0
+1.50     204.0
+
+fitted exponent p (peak ~ scale^-p) .. 1.000
+local exponent 0.5 to 1.0 ........ 1.000
+local exponent 1.0 to 1.5 ........ 1.000

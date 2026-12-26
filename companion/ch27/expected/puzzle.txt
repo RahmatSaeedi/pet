@@ -1,0 +1,13 @@
+Puzzle: 1000 Ci shipped at EOP
+moment   h after EOP      Ci    GBq
+-------  -----------  ------  -----
+EOB              -12  1134.5  41976
+EOP                0  1000.0  37000
+arrival           48   603.7  22337
+six              144   220.0   8141
+six-day curies paid for .......... 220.0
+fissions behind the shipment ..... 4.1411e+20
+same from 1000 Ci at EOP ......... 4.1411e+20
+U-235 fissioned .................. 162 mg
+fission power over 5 d ........... 30.9 kW
+fission energy ................... 13.4 GJ

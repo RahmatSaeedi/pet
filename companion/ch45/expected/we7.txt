@@ -1,0 +1,5 @@
+2 L^2 - 5 L + 2 = 0:  L = 0.5, 2;  w = sqrt(L k / m)
+ w   6.283 T 1.000 s phi1 +0.5 Gamma +1.3333  top +0.2040 m  V +40.27 kN
+ w  12.566 T 0.500 s phi1 -1.0 Gamma -0.3333  top -0.0215 m  V +8.48 kN
+root of sum of squares: top 0.2051 m  V 41.15 kN
+printed, step by step:  top 0.202 m  V 40.72 kN

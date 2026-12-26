@@ -1,0 +1,39 @@
+% Chapter 50: map: six heads, supplementary lessons dashed
+% Numbers and data: companion/ch50/none.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=26mm, text width=24.5mm, minimum height=9mm, font=\footnotesize, inner sep=0.8mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}, head/.style={minimum width=26mm, text width=24mm, font=\footnotesize\bfseries}}
+  \node[blkA, head] (a) at (15,0) {آب و یون‌هایش};
+  \node[lesson, draw=c1] (a0) at (15,-1.6) {یون‌های آب خالص}; \draw[cInkB, line width=0.5pt] (a) -- (a0);
+  \node[lesson, draw=c1] (a1) at (15,-2.8) {رسانندگی}; \draw[cInkB, line width=0.5pt] (a0) -- (a1);
+  \node[extra, draw=c1] (a2) at (15,-4.0) {دو دستگاه}; \draw[cInkB, line width=0.5pt] (a1) -- (a2);
+  \node[blkB, head] (b) at (12,0) {آلومینیم در آب};
+  \node[lesson, draw=c2] (b0) at (12,-1.6) {لایه اکسید}; \draw[cInkB, line width=0.5pt] (b) -- (b0);
+  \node[lesson, draw=c2] (b1) at (12,-2.8) {جریان و فلز}; \draw[cInkB, line width=0.5pt] (b0) -- (b1);
+  \node[lesson, draw=c2] (b2) at (12,-4.0) {حفره}; \draw[cInkB, line width=0.5pt] (b1) -- (b2);
+  \node[lesson, draw=c2] (b3) at (12,-5.2) {ذره در آب}; \draw[cInkB, line width=0.5pt] (b2) -- (b3);
+  \node[extra, draw=c2] (b4) at (12,-6.4) {ضخامت اکسید}; \draw[cInkB, line width=0.5pt] (b3) -- (b4);
+  \node[extra, draw=c2] (b5) at (12,-7.6) {رابطه گریس}; \draw[cInkB, line width=0.5pt] (b4) -- (b5);
+  \node[blkC, head] (c) at (9,0) {رزین و حلقه};
+  \node[lesson, draw=c3] (c0) at (9,-1.6) {تعویض یونی}; \draw[cInkB, line width=0.5pt] (c) -- (c0);
+  \node[lesson, draw=c3] (c1) at (9,-2.8) {جبهه در بستر}; \draw[cInkB, line width=0.5pt] (c0) -- (c1);
+  \node[lesson, draw=c3] (c2) at (9,-4.0) {حلقه تصفیه}; \draw[cInkB, line width=0.5pt] (c1) -- (c2);
+  \node[lesson, draw=c3] (c3) at (9,-5.2) {بار یونی}; \draw[cInkB, line width=0.5pt] (c2) -- (c3);
+  \node[extra, draw=c3] (c4) at (9,-6.4) {پهنای بازه}; \draw[cInkB, line width=0.5pt] (c3) -- (c4);
+  \node[extra, draw=c3] (c5) at (9,-7.6) {دو عمر بستر}; \draw[cInkB, line width=0.5pt] (c4) -- (c5);
+  \node[blkD, head] (d) at (6,0) {فیلتر};
+  \node[lesson, draw=c4] (d0) at (6,-1.6) {لایه به لایه}; \draw[cInkB, line width=0.5pt] (d) -- (d0);
+  \node[extra, draw=c4] (d1) at (6,-2.8) {افت فشار}; \draw[cInkB, line width=0.5pt] (d0) -- (d1);
+  \node[blkWarn, head] (e) at (3,0) {آب پرتوزا};
+  \node[lesson, draw=c5] (e0) at (3,-1.6) {عبور از قلب}; \draw[cInkB, line width=0.5pt] (e) -- (e0);
+  \node[lesson, draw=c5] (e1) at (3,-2.8) {رزین یا واپاشی}; \draw[cInkB, line width=0.5pt] (e0) -- (e1);
+  \node[lesson, draw=c5] (e2) at (3,-4.0) {تریتیم}; \draw[cInkB, line width=0.5pt] (e1) -- (e2);
+  \node[extra, draw=c5] (e3) at (3,-5.2) {چشمه لازم}; \draw[cInkB, line width=0.5pt] (e2) -- (e3);
+  \node[blkA, head] (f) at (0,0) {آنچه می‌ماند};
+  \node[lesson, draw=c1] (f0) at (0,-1.6) {تبخیر}; \draw[cInkB, line width=0.5pt] (f) -- (f0);
+  \node[extra, draw=c1] (f1) at (0,-2.8) {هیدروژن رزین}; \draw[cInkB, line width=0.5pt] (f0) -- (f1);
+  \foreach \u/\v in {a/b,b/c,c/d,d/e,e/f} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (15,-5.6) {کادر خط‌چین:\\درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,38 @@
+k of the 2D model (target) ....... 1.05821
+transverse buckling .............. 6.22803e-03 1/cm2
+equivalent height ................ 76.0 cm
+full insertion, exact ............ -0.1737
+full insertion, first order ...... -0.1706
+depth is measured from the upper extrapolated boundary; the
+active fuel is 8 to 68 cm (0-8 and 68-76 cm: reflector
+savings zones, which a real rod does not travel)
+sin^2 law, first 10 cm of active core .. 0.0707
+sin^2 law, whole active core ..... 0.9850
+
+depth cm  active cm  exact drho  fraction  sin^2 law  first order
+--------  ---------  ----------  --------  ---------  -----------
+0              refl      0.0000    -0.000      0.000        0.000
+4              refl     -0.0002     0.001      0.001        0.001
+8                 0     -0.0011     0.006      0.008        0.008
+12                4     -0.0033     0.019      0.025        0.025
+16                8     -0.0068     0.039      0.056        0.056
+20               12     -0.0119     0.068      0.105        0.105
+24               16     -0.0184     0.106      0.170        0.170
+28               20     -0.0267     0.153      0.251        0.251
+32               24     -0.0367     0.211      0.345        0.345
+36               28     -0.0489     0.282      0.447        0.447
+38               30     -0.0559     0.322      0.500        0.500
+40               32     -0.0636     0.366      0.553        0.553
+44               36     -0.0809     0.466      0.655        0.655
+48               40     -0.1008     0.580      0.749        0.749
+52               44     -0.1223     0.704      0.830        0.830
+56               48     -0.1427     0.821      0.895        0.895
+60               52     -0.1584     0.912      0.944        0.944
+64               56     -0.1678     0.966      0.975        0.975
+68               60     -0.1721     0.991      0.992        0.992
+72             refl     -0.1736     0.999      0.999        0.999
+76             refl     -0.1737     1.000      1.000        1.000
+
+model, half of the active fuel ........... 0.322
+ANL 3D, bank of four rods ................ 13.74 %
+ANL 3D, half inserted, share of the worth .. 0.387

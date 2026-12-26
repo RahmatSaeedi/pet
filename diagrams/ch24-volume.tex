@@ -1,0 +1,19 @@
+% Chapter 24: 1 um of metal makes 1.99 um of boehmite; about 30 percent goes to the
+% water and 1.4 um stays (Griess). Heights to scale: 15 mm per um.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \def\s{1.5}
+  \fill[cRule!60, draw=cInkB] (9.6,0) rectangle (11.8,1*\s);
+  \node at (10.7,0.5*\s) {فلز}; \draw[dimline] (12.05,0) -- node[note, right] {$1\ \mathrm{\mu m}$} (12.05,1*\s);
+  \draw[flow] (9.2,0.75) -- node[note, above] {با آب} (7.7,0.75);
+  \fill[c4!30, draw=c4] (5.0,0) rectangle (7.2,1.99*\s);
+  \node at (6.1,1*\s) {اکسید}; \draw[dimline] (7.4,0) -- node[note, right, yshift=8mm] {$1.99\ \mathrm{\mu m}$} (7.4,1.99*\s);
+  \draw[flow] (4.6,0.75) -- (3.1,0.75);
+  \fill[c4!30, draw=c4] (0.4,0) rectangle (2.6,1.4*\s);
+  \draw[densely dashed, draw=c1, line width=0.7pt] (0.4,1.4*\s) -- (0.4,1.99*\s) -- (2.6,1.99*\s) -- (2.6,1.4*\s);
+  \node at (1.5,0.7*\s) {می‌ماند}; \node[text=cInkB, font=\footnotesize] at (1.5,1.7*\s) {به آب می‌رود};
+  \draw[dimline] (0.15,0) -- node[note, left] {$1.4\ \mathrm{\mu m}$} (0.15,1.4*\s);
+  \draw[draw=cInkB, line width=0.6pt] (-0.9,0) -- (12.6,0);
+\end{tikzpicture}}
+\end{document}

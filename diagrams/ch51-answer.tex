@@ -1,0 +1,16 @@
+% Chapter 51: the answer: pressures of cell and laboratory before and after, and the duct.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=120mm, height=78mm, xmin=0, xmax=10, ymin=-23, ymax=5, xtick={2.5,7.5}, xticklabels={پس از بادزن نو, پیش از بادزن نو}, ylabel={فشار نسبت به بیرون ($\mathrm{Pa}$)}]
+    \addplot[sLimit] coordinates {(0,0) (10,0)};
+    \foreach \x/\c/\l/\h in {7.5/2.9/-5.4/-10.1, 2.5/-0.04/-19.97/-19.83} {
+      \edef\t{\noexpand\draw[c3, line width=2.4pt] (axis cs:\x-0.2,\c) -- (axis cs:\x+1.5,\c); \noexpand\draw[c1, line width=2.4pt] (axis cs:\x-1.0,\l) -- (axis cs:\x+0.6,\l); \noexpand\draw[c2, line width=2.4pt] (axis cs:\x-2.0,\h) -- (axis cs:\x-0.5,\h);}\t }
+    \draw[flow, draw=c1, line width=1.2pt] (axis cs:7.0,-5.9) -- (axis cs:6.4,-9.6);
+    \draw[flow, draw=c5, line width=1.4pt] (axis cs:1.2,-18.6) .. controls (axis cs:1.6,-17.0) and (axis cs:2.4,-17.0) .. (axis cs:2.8,-18.9);
+    \node[note, text=cInk, anchor=south] at (axis cs:8.2,3.0) {راهرو $+2.9$}; \node[note, text=cInk, anchor=west] at (axis cs:8.2,-5.4) {آزمایشگاه $-5.4$}; \node[note, text=cInk, anchor=north] at (axis cs:6.3,-10.4) {سلول $-10.1$};
+    \node[note, text=cInk, anchor=south] at (axis cs:3.2,0.2) {راهرو $-0.04$}; \node[note, text=cInk, anchor=north] at (axis cs:3.0,-20.3) {آزمایشگاه $-19.97$}; \node[note, text=cInk, anchor=north] at (axis cs:0.95,-20.1) {سلول $-19.83$};
+    \node[note, text=cInk, anchor=south] at (axis cs:2.0,-17.0) {هوای سلول به آزمایشگاه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

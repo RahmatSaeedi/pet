@@ -1,0 +1,18 @@
+Two equal cylinders at centre distance d in infinite water
+(1 + P r) x + P r12 x = 1,  r12 = R K0(d/L)/(4 D); Lu2O3 80 %, R = 6 mm
+P, r of the single rod ........... 0.9991, 1.3426
+d cm  K0(d/L)     r12  F pair  change %  MC change %
+----  -------  ------  ------  --------  -----------
+1.5    0.9373  0.8508  0.3133     -26.6        -28.4
+2.2    0.6379  0.5790  0.3425     -19.8        -21.3
+3.0    0.4304  0.3907  0.3661     -14.3        -15.4
+4.5    0.2203  0.2000  0.3935      -7.9         -8.6
+7.0    0.0794  0.0721  0.4143      -3.0         -3.3
+12.0   0.0120  0.0109  0.4251      -0.5         -0.5
+change: base = the single rod. Monte Carlo: histories start on the side of
+the rod and count if they never come back; the shadow is the share of them
+that crossed the place of the neighbour (600000 histories; error 0.09)
+F_inc of the single rod: chain ... 0.4271
+F_inc of the single rod: Monte Carlo (black) .. 0.4274
+four rods, 2 x 2, 2.2 cm, over one: system .. 0.6052
+four rods, 2 x 2, 2.2 cm, over one: Monte Carlo .. 0.5793

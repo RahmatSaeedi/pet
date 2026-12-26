@@ -1,0 +1,155 @@
+DS-IV tasks 1, 2, 3, 4, 7
+
+Task 1: need at the end of bombardment, and routes
+F-18 at dispatch 11:30, GBq ...... 17.42
+factor of the decay in 90 min .... 0.5665
+factor of the whole chain ........ 0.3824
+F-18 at end of bombardment, GBq .. 45.55
+  decay alone would give, GBq .... 30.75
+  atoms .......................... 4.328e+14
+Cu-64 per week at delivery, GBq .. 3.700
+Cu-64 at end of bombardment, 6 h before, GBq .. 5.134
+Lu-177 per year at delivery, GBq .. 2747.2
+Lu-177 per week at delivery, GBq .. 52.65
+Cu-64 SA over carrier free, cyclotron .. 0.99514
+Cu-64 SA over carrier free, reactor .. 3.1875e-05
+  ratio .......................... 31220
+
+Task 2: beam time for the hospital batch, 50 uA
+Ch 29: A_sat, GBq ................ 404.87
+  after 1 h, GBq ................. 127.68
+  minutes for 45.5 GBq ........... 18.88
+Ch 28 foil: A_sat, GBq ........... 410.03
+  after 1 h, GBq ................. 129.31
+  minutes for 45.5 GBq ........... 18.63
+Ch 28 no foil: A_sat, GBq ........ 415.84
+  after 1 h, GBq ................. 131.14
+  minutes for 45.5 GBq ........... 18.35
+guide: A_sat, GBq ................ 527.96
+  after 1 h, GBq ................. 166.50
+  minutes for 45.5 GBq ........... 14.27
+A/A_sat (Ch 29) .................. 0.11238
+linear estimate, min ............. 17.80
+Ch 28 programme on the Ch 29 window: F-18 .. 127.683
+Ch 28 programme on the Ch 29 window: Cu-64 .. 9.6856
+Cu-64 run of 2 h: Ch 28, Ch 29, GBq .. 8.7953
+  Ch 29 .......................... 9.6856
+Cu-64 A_sat at 20 uA, GBq ........ 93.67
+Cu-64 A/A_sat .................... 0.05481
+Cu-64 minutes at 20 uA ........... 62.0
+
+Task 3: the beam day
+campus 1: 9.0 GBq, 3.56 min, 06:36 to 06:40; guide yield 2.72 min
+campus 2: 7.2 GBq, 2.84 min, 09:37 to 09:40; guide yield 2.17 min
+hospitals: 45.5 GBq, 18.88 min, 09:41 to 10:00; guide yield 14.27 min
+wait between campus 2 and hospitals, min .. 1.12
+  with the guide yield, min ...... 5.73
+hospital C with 6 patients, batch, GBq .. 56.3
+  beam, min ...................... 23.71
+  overlap with campus 2, min ..... 3.71
+gap between campus 1 and campus 2, min .. 177.2
+  left after the Cu-64 run, min .. 115.2
+beam power in the water, W ....... 863.0
+beam power in the foils, W ....... 37.0
+heat of the hospital run, kJ ..... 978
+Ni layer, W ...................... 80.0
+Cu-64 beam, W .................... 218.0
+
+Task 4: one lutetium capsule in the flux trap (on paper)
+Lu-176 atoms ..................... 2.0651e+19
+rate, thin, 1/s .................. 5.9415e-07
+S x a4 ........................... 0.3024
+rate, real, 1/s .................. 1.7966e-07
+burn-out, real, 1/s .............. 4.8041e-08
+decay constant, 1/s .............. 1.20743e-06
+thin: end of irradiation, GBq .... 4997.9
+thin: delivery, GBq .............. 3850.5
+real: end of irradiation, GBq .... 1786.7
+real: delivery, GBq .............. 1376.5
+Ch 26 value at delivery, GBq ..... 1372.0
+thin value times S a4, GBq ....... 1164.4
+Lu-176 used, thin ................ 0.3019
+Lu-176 used, real ................ 0.1030
+need per hot cycle, GBq .......... 301.0
+capsules per hot cycle ........... 0.2194
+capsules of need per week ........ 0.0384
+left after one hot cycle ......... 0.0319
+batches per hot cycle ............ 4
+capacity of 12 places, GBq per hot cycle .. 65857
+share by activity, percent ....... 0.4570
+share by place-days, percent ..... 9.524
+ratio of the two shares .......... 20.84
+Lu-177: batches step/hot 5/4
+  share by activity, step, percent .. 0.4307
+  share by activity, hot, percent .. 0.4570
+  share by place-days, percent ... 9.524
+I-131: batches step/hot 6/5
+  share by activity, step, percent .. 1.0866
+  share by activity, hot, percent .. 1.1070
+  share by place-days, percent ... 7.143
+Cu-64: batches step/hot 13/11
+  share by activity, step, percent .. 0.0105
+  share by activity, hot, percent .. 0.0106
+  share by place-days, percent ... 3.571
+sum of shares, step, percent ..... 1.5278
+  Ch 31 key, percent ............. 1.5278
+sum of shares, hot, percent ...... 1.5745
+sum of place-days, percent ....... 20.238
+  over the hot sum ............... 12.85
+
+Task 4: the irradiation time, and what the shares are shares of
+real capsule, 3 d, delivery, GBq .. 745.2
+  weeks of need .................. 14.2
+  share by place-days, percent ... 4.76
+activity per place-day, 3 d over 7 d: thin, percent .. +19.4
+  real capsule, percent .......... +8.3
+  best time of the real capsule, d .. 3.63
+  its gain over 7 d, percent ..... +9.0
+weeks in one hot cycle with its stop .. 5.72
+calendar weeks over running weeks .. 1.2122
+  Lu-177 share, all weeks, percent .. 11.5
+  three isotopes, all weeks, percent .. 24.5
+real over (thin x S a4) .......... 1.182
+  smaller use of the target alone .. 1.145
+burn-out cross section -50 %, percent .. +0.65
+  +50 %, percent ................. -0.65
+isomer ratio at end, real over thin .. 0.9542
+
+Task 7: seven graphite-row positions
+step: cycle 40.14 d, 7.749 per year, tube value 2800
+  silicon per position-cycle, kg .. 3019.9
+  analysis batches per position-cycle .. 137.6
+  positions for silicon .......... 6.4099
+  positions for analysis ......... 0.3751
+  left over ...................... 0.2150
+  silicon, value per position-day .. 75.23
+  tube, value per position-day ... 69.76
+  value 0/1/2 tubes, programme 21422.1/21851.6/21631.6
+  value 0/1/2 tubes, by hand   21422.1/21851.6/21631.6
+hot: cycle 33.01 d, 9.128 per year, tube value 2800
+  silicon per position-cycle, kg .. 2483.5
+  analysis batches per position-cycle .. 113.2
+  positions for silicon .......... 6.6169
+  positions for analysis ......... 0.3872
+  left over ...................... -0.0041
+  silicon, value per position-day .. 75.23
+  tube, value per position-day ... 84.82
+  value 0/1/2 tubes, programme 18175.7/18492.2/18808.7
+  value 0/1/2 tubes, by hand   18175.7/18492.2/18808.7
+hot_w: cycle 33.01 d, 9.128 per year, tube value 2303
+  silicon per position-cycle, kg .. 2483.5
+  analysis batches per position-cycle .. 113.2
+  positions for silicon .......... 6.6169
+  positions for analysis ......... 0.3872
+  left over ...................... -0.0041
+  silicon, value per position-day .. 75.23
+  tube, value per position-day ... 69.76
+  value 0/1/2 tubes, programme 18175.7/17994.9/17814.0
+  value 0/1/2 tubes, by hand   18175.7/17994.9/17814.0
+pitch 4: phi2 over graphite row .. 1.4406
+  positions for silicon, hot ..... 4.978
+graphite row: phi2 over graphite row .. 1.0000
+  positions for silicon, hot ..... 6.617
+pitch 5: phi2 over graphite row .. 0.4082
+  positions for silicon, hot ..... 14.386
+largest over smallest phi2 ....... 3.529

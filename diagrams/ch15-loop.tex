@@ -1,0 +1,16 @@
+% Chapter 15: the design loop, right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, node distance=9mm and 10mm,
+    bx/.style={blk, minimum height=13mm, minimum width=26mm, align=center}]
+  \node[bx] (a) {خواسته‌ها\\ $g_1,g_2,g_3\ge0$};
+  \node[bx, left=19mm of a] (b) {قلب نامزد $x$\\ \footnotesize نقشه و سوختگی};
+  \node[bx, left=of b] (c) {محاسبه\\ \footnotesize $k$، شار، $F_RF_L$};
+  \node[bx, below=12mm of c] (d) {تصحیح با محک\\ \footnotesize سوگیری $b$};
+  \node[bx, right=of d] (e) {مقایسه\\ \footnotesize علامت هر $g$};
+  \node[bx, right=19mm of e] (f) {سند تصمیم\\ \footnotesize با شرط‌ها};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \draw[flow] (e) -- node[above, font=\footnotesize] {هیچ‌کدام} node[below, font=\footnotesize] {منفی نیست} (f);
+  \draw[flow] (e) -- node[right, font=\footnotesize, align=center] {یکی منفی:\\ یک تغییر، با دلیل} (b);
+\end{tikzpicture}}
+\end{document}

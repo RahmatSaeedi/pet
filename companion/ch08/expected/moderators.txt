@@ -1,0 +1,18 @@
+Slowing-down power xi*Sigma_s (1 eV, 1/cm), thermal Sigma_a (1/cm),
+moderating ratio MR; L = Lamarsh Table 5.2, C6 = Ch 6 data, 293.6 K
+
+moderator     xiSs      Sa(L)  MR(L)     Sa(C6)  MR(C6)
+---------  -------  ---------  -----  ---------  ------
+H2O          1.382  1.970e-02     70  1.971e-02      70
+D2O         0.1783  9.300e-05   1917  3.535e-05    5043
+Be          0.1582  1.040e-03    152  9.301e-04     170
+graphite   0.06053  2.400e-04    252  2.488e-04     243
+
+Time scales (microseconds)
+moderator  t 2MeV>1eV  t_diff thermal
+---------  ----------  --------------
+H2O              1.05           204.5
+D2O              8.11       4.331e+04
+Be               9.15            3873
+graphite         23.9       1.678e+04
+HRR prompt generation time (LEU) .. 43.74 us

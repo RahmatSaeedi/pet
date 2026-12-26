@@ -1,0 +1,17 @@
+Example 6.6: U-235 + water, 0.0145 g/cm3     this code  Lamarsh
+  k_inf                                          1.0882   1.0862
+  M^2 cm2                                          30.8     30.8
+  R (H = 1.82 R) cm                                55.4     55.9
+  H (H = 1.82 R) cm                               100.7    101.7
+  critical mass kg                                14.06    14.50
+  R with Lamarsh's rounded k_inf .. 56.0 cm
+  B^2 ............................ 2.8602e-03 1/cm2
+  exact least-volume H/R ......... 1.8475
+  R, H at H/R exact .............. 55.1 cm, 101.7 cm
+  critical mass at H/R exact ..... 14.057 kg
+
+Example 6.5: U-235 + graphite sphere, R = 100 cm  code  Lamarsh
+  Z                                                6.86     6.87
+  f                                               0.873    0.873
+  k_inf                                           1.802    1.803
+  L_T^2 = (1-f) L_M^2 ............ 445 cm2

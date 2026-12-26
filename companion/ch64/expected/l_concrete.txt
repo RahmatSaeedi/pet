@@ -1,0 +1,40 @@
+LESSON f-sigma: two mixes, share of results below a strength
+strength  mean 40, sd 8  mean 37, sd 3
+--------  -------------  -------------
+25.0             0.0304         0.0000
+30.0             0.1056         0.0098
+33.0             0.1908         0.0912
+35.2             0.2743         0.2743
+37.0             0.3538         0.5000
+40.0             0.5000         0.8413
+equal shares at .................. 35.2 MPa
+5 % value ........................ 26.8, 32.1
+mean needed for 5 % below 30 ..... 43.2, 34.9
+the stronger mean has the lower 5 % value, inputs by 10% .. 0.76
+the stronger mean has the lower 5 % value, inputs by 25% .. 0.37
+the stronger mean has the lower 5 % value, inputs by 50% .. 0.20
+
+LESSON f-fck: six results
+mean, sd ......................... 39.833, 2.286
+  squares: 2.67, 1.36, 11.11, 10.67, 0.00, 0.32; sum 26.13
+limit with k, 1.645 .............. 1.645: 36.1
+limit with k, sd known ........... 2.316: 34.5
+limit with k, sd from the six .... 3.708: 31.4
+n    k, sd known  k, sd from n  wrong with 1.645  wrong with k known
+---  -----------  ------------  ----------------  ------------------
+3           2.59          7.66             0.598               0.338
+6           2.32          3.71             0.560               0.256
+10          2.17          2.91             0.544               0.222
+15          2.07          2.57             0.535               0.204
+30          1.95          2.22             0.524               0.183
+100         1.81          1.93             0.513               0.163
+sd of six results: median, relative scatter .. 0.933, 0.32
+sd of ten results 4.1: as far or farther to the same side, if the true sd is
+  3.0 ............................ 0.052
+  3.5 ............................ 0.194
+  5.0 ............................ 0.265
+  5.5 ............................ 0.166
+steps from 1.645: mean unknown, nine times in ten .. 0.67, 0.52
+mean above 30, in sd, to pass nine times in ten (sd known, n = 6) .. 2.840
+  sd 3, 6 ........................ 38.5, 47.0
+  planned for sd 4, true sd 6: share below 30 .. 0.0023, 0.0292

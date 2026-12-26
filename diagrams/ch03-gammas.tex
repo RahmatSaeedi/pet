@@ -1,0 +1,28 @@
+% Chapter 3: three decays and what they let out as gamma rays (ENSDF values).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \tikzset{lev/.style={line width=1.2pt, draw=cInk}, gam/.style={-{Stealth[length=2mm]}, line width=1pt, draw=c4, decorate=false}}
+  % F-18 (right)
+  \draw[lev] (9.9,3.2) -- (11.5,3.2) node[midway, above] {$^{18}\mathrm{F}$};
+  \draw[lev] (8.4,0) -- (10.0,0) node[midway, below] {$^{18}\mathrm{O}$};
+  \draw[flow, draw=c2] (10.1,3.2) -- (9.3,0.05) node[pos=0.5, right, text=cInk] {$100\,\%$};
+  \node[text=cInkB] at (9.95,-1.0) {بدون گاما};
+  % Zr-89 (middle)
+  \draw[lev] (5.9,3.2) -- (7.5,3.2) node[midway, above] {$^{89}\mathrm{Zr}$};
+  \draw[lev] (4.2,1.6) -- (5.8,1.6);
+  \node[anchor=east] at (4.15,1.6) {$909$};
+  \draw[lev] (4.2,0) -- (5.8,0) node[midway, below] {$^{89}\mathrm{Y}$};
+  \draw[flow, draw=c2] (6.1,3.2) -- (5.4,1.65) node[pos=0.5, right, text=cInk] {$99\,\%$};
+  \draw[gam] (5.0,1.6) -- (5.0,0.05) node[midway, right, text=c4] {$\gamma\ 909$};
+  \node[text=cInkB] at (5.4,-1.0) {گامای شناسایی $^{89}\mathrm{Zr}$};
+  % Tc-99m (left)
+  \draw[lev] (0.2,2.2) -- (1.9,2.2) node[midway, above] {$^{99m}\mathrm{Tc}$};
+  \node[anchor=east] at (0.15,2.2) {$142.7$};
+  \draw[lev] (0.2,1.95) -- (1.9,1.95); \node[anchor=west] at (1.95,1.9) {$140.5$};
+  \draw[lev] (0.2,0) -- (1.9,0) node[midway, below] {$^{99}\mathrm{Tc}$};
+  \draw[gam] (1.05,1.95) -- (1.05,0.05) node[midway, right, text=c4] {$\gamma\ 140.5$};
+  \node[text=cInkB] at (1.05,-1.0) {نیمه‌عمر شش ساعت};
+  \node[note, anchor=east] at (11.9,-1.65) {انرژی ترازها و گاماها به کیلوالکترون‌ولت};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 53: chance of acceptance against the true share of faulty records.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=20, ymin=0, ymax=1.03, xlabel={سهم واقعی پرونده‌های ایراددار (درصد)}, ylabel={احتمال پذیرفته شدن}, legend cell align=right]
+    \addplot[s1] table[x=p, y=n20, col sep=comma] {data/ch53-oc.csv};
+    \addplot[s2] table[x=p, y=n59, col sep=comma] {data/ch53-oc.csv};
+    \legend{$20$ پرونده, $59$ پرونده}
+    \filldraw[cInk] (axis cs:5,0.0485) circle (1.3pt); \node[note, anchor=south west] at (axis cs:5.0,0.05) {$0.05$};
+    \filldraw[cInk] (axis cs:5,0.358) circle (1.3pt); \node[note, anchor=south west] at (axis cs:5.0,0.36) {$0.36$};
+    \filldraw[cInk] (axis cs:1,0.553) circle (1.3pt); \node[note, anchor=east] at (axis cs:0.9,0.5) {$0.55$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

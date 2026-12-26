@@ -1,0 +1,6 @@
+enrichment 0.95: EOB 0.99797, 3 h 0.98956, Ga-66 9.34e-03, Ga-67 1.20e-03
+enrichment 0.98: EOB 0.99911, 3 h 0.99533, Ga-66 3.62e-03, Ga-67 1.07e-03
+enrichment 0.99: EOB 0.99948, 3 h 0.99719, Ga-66 1.79e-03, Ga-67 1.02e-03
+enrichment 0.999: EOB 0.99980, 3 h 0.99884, Ga-66 1.78e-04, Ga-67 9.84e-04
+enrichment 1.0: EOB 0.99984, 3 h 0.99902, Ga-66 0.00e+00, Ga-67 9.80e-04
+below threshold, 12.1->7.8: el 0.99648  R66 3.44e-03 R67 9.07e-05 EOB 62.4

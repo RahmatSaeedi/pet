@@ -1,0 +1,39 @@
+Six items with lognormal lead times, due date T = 260 d (A-1222)
+item  median d  log-sd  z at T  P(in by T)  mean d
+----  --------  ------  ------  ----------  ------
+A          100    0.20   4.778     1.00000   102.0
+B          130    0.15   4.621     1.00000   131.5
+C          150    0.25   2.200     0.98610   154.8
+D          170    0.20   2.124     0.98318   173.4
+E          190    0.30   1.046     0.85211   198.7
+F          210    0.18   1.187     0.88229   213.4
+
+P(all six by T), independent ..... 0.72889
+lowest single item probability ... 0.85211
+1 - sum of the failure probabilities .. 0.70368
+
+Package probability against the date (independent items)
+T d       D       E       F  all six
+---  ------  ------  ------  -------
+220  0.9013  0.6875  0.6020   0.3495
+240  0.9577  0.7819  0.7709   0.5599
+260  0.9832  0.8521  0.8823   0.7289
+280  0.9937  0.9019  0.9450   0.8416
+300  0.9977  0.9361  0.9762   0.9092
+330  0.9995  0.9671  0.9940   0.9601
+
+date for P = 0.90, whole package .. 296.5 d
+  slowest single item alone at 0.90 .. 279.1 d
+date for P = 0.95, whole package .. 321.6 d
+  slowest single item alone at 0.95 .. 311.2 d
+
+Two parallel items, both median 180 d, log-sd 0.25 (merge effect)
+histories n ...................... 100000
+mean of item 1 ................... 185.73 d
+standard error of that mean ...... 0.15 d
+exact mean of one item ........... 185.71 d
+mean of the later of the two ..... 211.92 d
+standard error of that mean ...... 0.14 d
+exact: 2 d e^(s^2/2) Phi(s/sqrt 2) .. 211.77 d
+difference in standard errors .... 1.04
+later minus one item, exact ...... 26.06 d

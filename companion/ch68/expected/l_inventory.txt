@@ -1,0 +1,40 @@
+Lesson d-inventory: Bq/g of each component at final shutdown
+Co-59 sigma0 (book, a) ........... 37.18 b
+Co-59 I0 (book, a) ............... 74.0 b
+Fe-54(n,p) fission-averaged (Ch 18) .. 78.09 mb
+Fe-54 abundance (ENSDF) .......... 5.845 %
+Ni-62 abundance (CIAAW) .......... 3.6345 %
+304L Co mass fraction ............ 500 wppm
+304L Fe mass fraction (balance) .. 0.6893
+
+part       nuclide    phi_th       Bq/g   TBq part
+---------  -------  --------  ---------  ---------
+grid         Co-60  6.20e+12  1.039e+09  1.247e+03
+grid         Fe-55  6.20e+12  5.104e+09  6.124e+03
+grid         Mn-54  6.20e+12  5.450e+08  6.541e+02
+grid         Ni-63  6.20e+12  6.042e+08  7.250e+02
+grid         Ni-59  6.20e+12  4.401e+06  5.281e+00
+tubes        Co-60  6.00e+12  8.169e+08  4.084e+02
+tubes        Fe-55  6.00e+12  4.941e+09  2.471e+03
+tubes        Mn-54  6.00e+12  2.726e+08  1.363e+02
+tubes        Ni-63  6.00e+12  5.871e+08  2.936e+02
+tubes        Ni-59  6.00e+12  4.297e+06  2.148e+00
+reflbox      Co-60  6.00e+13  2.988e+07  1.793e+01
+graphite      C-14  6.00e+13  5.472e+05  7.442e-01
+beryllium      H-3  6.00e+13  5.518e+10  2.042e+04
+
+nuclide  TBq total   share
+-------  ---------  ------
+H-3      2.042e+04  0.6282
+Fe-55    8.595e+03  0.2644
+Co-60    1.673e+03  0.0515
+Ni-63    1.019e+03  0.0313
+Mn-54    7.904e+02  0.0243
+Ni-59    7.429e+00  0.0002
+C-14     7.442e-01  0.0000
+total activity at shutdown ....... 3.250e+04 TBq
+
+grid thermal fluence in the life .. 6.666e+21 n/cm2
+sigma Ni-58 x fluence (depletion) .. 0.0291
+Ni-63: sigma x fluence ........... 0.0967
+Ni-59 burn-out: sigma_abs x fluence .. 0.610

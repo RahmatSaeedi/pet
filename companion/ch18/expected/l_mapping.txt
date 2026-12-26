@@ -1,0 +1,49 @@
+Synthetic traverse: H_true = 76 cm, z0_true = 1.5 cm, noise 2 % (A-353)
+z cm   y measured  y true
+-----  ----------  ------
+-27.0      0.3874  0.3827
+-21.0      0.5719  0.5978
+-15.0      0.7378  0.7763
+-9.0       0.9325  0.9073
+-3.0       0.9742  0.9827
+3.0        0.9769  0.9981
+9.0        0.9300  0.9523
+15.0       0.8288  0.8483
+21.0       0.6919  0.6923
+27.0       0.5045  0.4940
+
+Hand estimate of the shift from the pair z = +/-21 cm (eq-ch18-z0)
+ratio y(+21)/y(-21) .............. 1.2098
+z0 from the pair ................. 1.95 cm
+
+Least-squares fit over H (eq-ch18-cosine)
+fitted amplitude phi0 (relative) .. 0.9844
+fitted centre z0 ................. 1.65 cm
+fitted extrapolated height H ..... 76.45 cm
+rms residual (relative) .......... 0.0174
+H cm     rms
+----  ------
+66.0  0.0802
+71.0  0.0400
+76.0  0.0176
+81.0  0.0296
+86.0  0.0487
+(each row: H fixed, amplitude and z0 free)
+symmetric shape (z0 = 0, H = 76): amplitude .. 0.9846
+symmetric shape: rms residual .... 0.0443
+symmetric rms / noise ............ 2.22
+
+Axial average over the active height / peak value
+Chapter 10 shape (H = 76, centred) .. 0.7627
+fitted shape ..................... 0.7635
+fitted shape, midplane value / peak .. 0.9977
+fitted average / midplane value .. 0.7653
+
+C/E of the symmetric Chapter 10 shape against the fitted one
+z cm   C (rel. z=0)  E (rel. z=0)     C/E
+-----  ------------  ------------  ------
+-27.0        0.4392        0.3843  1.1429
+-15.0        0.8138        0.7767  1.0478
+0.0          1.0000        1.0000  1.0000
+15.0         0.8138        0.8552  0.9516
+27.0         0.4392        0.5059  0.8681

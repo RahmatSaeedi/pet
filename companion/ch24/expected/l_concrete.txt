@@ -1,0 +1,14 @@
+Lesson i-concrete: fast fluence reaching the pool wall (teaching)
+phi(E > 0.1 MeV) at the core edge .. 9.4984e+13 n/(cm2 s)
+water Sigma_R (ANL-6000 H, O) .... 0.0998 1/cm
+relaxation length 1/Sigma_R ...... 10.02 cm
+seconds at power in 40 years ..... 1.0416e+09 s
+water cm  phi >0.1 MeV  fluence 40 a    / 1e19
+--------  ------------  ------------  --------
+50           6.472e+11     6.742e+20  6.74e+01
+100          4.410e+09     4.594e+18  4.59e-01
+150          3.005e+07     3.130e+16  3.13e-03
+200          2.048e+05     2.133e+14  2.13e-05
+water that brings 40 a to 1e19 ... 92.2 cm
+concrete: one decade per ......... 12-15 cm
+water: one decade per ............ 23.1 cm

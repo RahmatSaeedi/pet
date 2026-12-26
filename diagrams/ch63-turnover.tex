@@ -1,0 +1,9 @@
+% Chapter 63: lesson j-turnover: five packages and what each needs.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{n/.style={blkA, minimum width=24mm, minimum height=9mm, font=\footnotesize}}
+  \node[n] (e) at (8,0.9) {برق}; \node[n] (s) at (8,-0.9) {حفاظ}; \node[n] (v) at (4.6,0.9) {تهویه}; \node[n] (h) at (0.6,0.9) {سلول داغ}; \node[n] (p) at (0.6,-0.9) {آزمون دز};
+  \draw[flow] (e) -- (v); \draw[flow] (v) -- (h); \draw[flow] (v) -- (p); \draw[flow] (s) -- (h); \draw[flow] (s) -- (p);
+\end{tikzpicture}}
+\end{document}

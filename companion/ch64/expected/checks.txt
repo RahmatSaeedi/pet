@@ -1,0 +1,24 @@
+difference = first route minus second; seed 64
+east15   +3.40e-05  z = +0.07, n = 200000, se = 5.0e-04  method yes, model no
+west9    -4.66e-04  z = -0.76, n = 200000, se = 6.1e-04  method yes, model no
+rule     +5.00e-02  method yes, model no
+accept   +1.28e-05  z = +0.06, n = 200000, se = 2.3e-04  method yes, model no
+risk     +4.34e-02  z = +0.78, n = 200000, se = 5.6e-02  method yes, model no
+same3    +1.77e-04  z = +0.39, n = 200000, se = 4.6e-04  method yes, model no
+allleft  +9.90e-04  z = +1.21, n = 200000, se = 8.2e-04  method yes, model no
+k6       -1.13e-03  z = -2.35, n = 200000, se = 4.8e-04  method yes, model no
+k1645    -1.28e-04  z = -0.12, n = 200000, se = 1.1e-03  method yes, model no
+nist     -4.64e-05  yes
+chart    +5.49e-03  no: approximation of the same model
+every sampled row again, 4000000 draws, seeds 6500 to 6506 (k6 and k1645 share
+  one set)
+east15   -1.29e-04  z = -1.14, se = 1.1e-04
+west9    +2.45e-04  z = +1.79, se = 1.4e-04
+accept   +1.66e-05  z = +0.32, se = 5.2e-05
+risk     +1.66e-02  z = +1.32, se = 1.3e-02
+same3    -3.58e-05  z = -0.35, se = 1.0e-04
+allleft  -2.49e-05  z = -0.14, se = 1.8e-04
+k6       -9.88e-05  z = -0.91, se = 1.1e-04
+k1645    -7.47e-05  z = -0.30, se = 2.5e-04
+largest difference of the first eight, chance of one so large .. 2.35, 0.14
+factor k, 95/95, for 10, 30, 100 results: 2.911, 2.220, 1.927

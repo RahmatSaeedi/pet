@@ -1,0 +1,26 @@
+share of 400000 draws in which each statement is true (seed 5361)
+statement                                           +-10 %    +-25 %    +-50 %
+------------------------------------------------  --------  --------  --------
+all four together pass the limit                     100.0     100.0      91.8
+standard and drift together are sufficient           100.0      96.4      80.2
+neither of the two is sufficient alone               100.0      90.5      68.5
+standard is necessary                                 99.8      79.8      57.5
+drift is necessary                                    65.9      56.5      45.1
+supply and position not sufficient together          100.0     100.0     100.0
+exactly the same four subsets pass                    65.9      49.9      27.1
+largest standard error of a share .. 0.08 points
+limit fixed, only the shares varied: drift is necessary
+  71.7 %, 58.7 %, 52.9 %
+without drift .................... 3.871 %
+  below the limit by ............. 0.129 points
+share of the standard above which drift is not needed .. 3.130 %
+spread with no shared cause at all .. 0.400 %
+spread with all four ............. 0.400 %
+opposite drift: common error ..... 1.47 %
+without supply; without position .. 5.80, 5.90
+
+one chamber made different (chamber 2): spread
+nothing                            93.91, 93.54, 93.73  spread 0.40 %
+own supply                         93.91, 94.01, 93.73  spread 0.30 %
+calibrated today, same standard    93.91, 96.42, 93.73  spread 2.87 %
+own standard                       93.91, 96.43, 93.73  spread 2.88 %

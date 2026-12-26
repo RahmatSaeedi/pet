@@ -1,0 +1,36 @@
+need per working day (Ch 1) ...... 20.06 patients
+FDG share of the need (Ch 1) ..... 0.859
+long over short scanner, patients .. 9.85 (counts), 8.8 (signal to noise)
+
+case                         A MBq  t min  slot  places/d  served  FDG/d
+---------------------------  -----  -----  ----  --------  ------  -----
+S0 today                     250.0  20.00  45.0        18      18     15
+S1 long, same A              250.0   2.03  27.0        30      20     17
+S2 long, same t               25.4  20.00  45.0        18      18     15
+S3 long, half A              125.0   4.06  29.1        28      20     17
+S4 long, half A, 2 x counts  125.0   8.12  33.1        24      20     17
+M1 today, half A, same t     125.0  20.00  45.0        18      18     15
+M2 today, half A, 40 min     125.0  40.00  65.0        12      12     10
+places/d = what the scanners allow; the Chapter 1 staff serve 28
+
+case                         A_EOB GBq  / S0  A_EOB@18  E mSv
+---------------------------  ---------  ----  --------  -----
+S0 today                          16.2  1.00      16.2   4.75
+S1 long, same A                   15.5  0.96      13.0   4.75
+S2 long, same t                    1.6  0.10       1.6   0.48
+S3 long, half A                    8.0  0.49       6.7   2.38
+S4 long, half A, 2 x counts        8.4  0.52       7.0   2.38
+M1 today, half A, same t           8.1  0.50       8.1   2.38
+M2 today, half A, 40 min           5.1  0.31       5.1   2.38
+A_EOB = two batches, Chapter 1 chain; A_EOB@18 = same 18 patients
+
+Half the syringe on today's scanner: minutes for the same counts
+rule s A t ....................... 40.0 min
+decay during the scan included ... 42.9 min
+decay and fewer randoms (HS-1 NECR curve) .. 41.2 min
+noise-equivalent counts of today's scan .. 52.2 million
+these counts per 4-mm cube, whole body .. 45
+the same with the bed fixed (26 of 170 cm) .. 290
+half syringe, 40 min: share of these counts .. 0.975
+
+S3 with the signal-to-noise gain: t / places .. 4.5 min / 26

@@ -1,0 +1,18 @@
+% Chapter 24: head-on elastic collision of a neutron with Be, Al and Fe: the largest
+% share of the neutron energy that the nucleus can take, 4A/(1+A)^2.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \y/\r/\n/\p/\w/\e in {0/0.34/بریلیم/۳۶/3.6/{}, -1.5/0.5/آلومینیم/۱۴/1.4/{}, -3.0/0.64/آهن/۷/0.7/{}} {
+    \fill[cInk] (11.6,\y) circle (1.3mm);
+    \draw[flow] (11.35,\y) -- (9.9,\y);
+    \fill[c1!30, draw=c1, line width=0.8pt] (9.0,\y) circle (\r);
+    \node[anchor=east] at (8.15,\y) {\n};
+    \fill[c2!55, draw=c2] (6.1-\w,\y-0.2) rectangle (6.1,\y+0.2);
+    \draw[draw=cRule] (6.1,\y-0.2) rectangle (-3.9,\y+0.2);
+    \node[note, anchor=east] at (6.0-\w,\y) {\p\ درصد}; }
+  \node[note] at (11.6,0.95) {نوترون};
+  \node[note] at (9.0,0.95) {هسته ساکن};
+  \node[note] at (1.1,0.95) {بیشترین سهم هسته از انرژی نوترون (طول کل میله: ۱۰۰ درصد)};
+\end{tikzpicture}}
+\end{document}

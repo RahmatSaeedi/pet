@@ -1,0 +1,122 @@
+{
+ "supply.full_patients_sheet_2000_MBq": {
+  "value": 5.0,
+  "unit": "patients",
+  "note": "patients of 8 who get 250 MBq at their own injection, 2000 MBq at the first, every 30 min, F-18 (A-1420, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "supply.factor_eight_patients_thirty_minutes": {
+  "value": 2.1285919670495415,
+  "unit": "-",
+  "note": "sum of shares over 8: activity needed at the first injection over the sum of the amounts (A-1420, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "owner.exactly_one_share": {
+  "value": 0.42000000000000004,
+  "unit": "fraction",
+  "note": "2a(1-a), a = 0.7, two independent sides (A-1421, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "vendor.mean_rework_days": {
+  "value": 2.884820996488746,
+  "unit": "days",
+  "note": "sum of R(1-Phi(m/sd)), margins [0.1, 0.15, 0.25], days [8, 20, 45], sd 10 of 100 kW (A-1422, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "scope.confidence_after_five_requests": {
+  "value": 0.6630533107760167,
+  "unit": "fraction",
+  "note": "Phi((C-g)/sd), C = 20, g = 10, budget set for 0.8 (A-1423, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "change.late_days_three_requests": {
+  "value": 2.0,
+  "unit": "days",
+  "note": "[4, 5, 3] against a shared float of 10 (A-1423, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "site.sd_after_halving_ground": {
+  "value": 6.0,
+  "unit": "units",
+  "note": "root-sum-square of [4, 2, 8] with the last one halved (A-1425, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "capacity.scanned_over_mean_capacity": {
+  "value": 0.9,
+  "unit": "fraction",
+  "note": "sum of daily minima over the smaller sum; 20 doses on good days, 1 bad day of 10, 18 slots (A-1426, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "commission.weeks_six_people": {
+  "value": 6.5,
+  "unit": "weeks",
+  "note": "weekly need [4, 7, 10, 10, 3, 3], 6 people; bound, reached (A-1427, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "commission.delay_one_test_crew": {
+  "value": 24.0,
+  "unit": "days",
+  "note": "140 - 116: Chapter 65's network laid out by its chain rule with one and two crews (not proved best)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "commission.break_even_crew_day_over_delay_day": {
+  "value": 0.2608695652173913,
+  "unit": "-",
+  "note": "days saved over extra crew days, both crews paid to the end; one crew by the chain rule, 140 d (Chapter 65's network)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "commission.break_even_at_lower_bound": {
+  "value": 0.10476190476190476,
+  "unit": "-",
+  "note": "the same limit if a plan of 127 d exists for one crew, Chapter 65's lower bound; the true limit lies between the two keys",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "turnover.condition_kept_after_four_copies": {
+  "value": 0.4096000000000001,
+  "unit": "fraction",
+  "note": "0.8^4 (A-1429, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "detect.posterior_four_who_ask": {
+  "value": 0.0028363765289842234,
+  "unit": "fraction",
+  "note": "prior 0.1, 4 independent readers, each asks with chance 0.6 (A-1430, c); readers with one and the same reading leave 0.1",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "assume.sigma_ratio_reading_090_over_080": {
+  "value": 0.7791280297200638,
+  "unit": "-",
+  "note": "z(0.90)/z(0.95): any band, lognormal shape assumed (A-1431, c)",
+  "tag": "m",
+  "source": "Chapter 72 teaching models (register group coord72, A-1420 ... A-1431, tag c; no project record was opened)",
+  "retrieved": "2026-12-24"
+ }
+}

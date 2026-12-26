@@ -1,0 +1,13 @@
+night of the puzzle in r and z; k ratio: backfill over sand
+cells 0.10 m high, 0.19 m wide in the ring; step 60 s; 8 h of rain
+base level: pressure under the tank as the depth of a still water table
+  ratio  ring level m  base level m   rise m  afloat at h  spilled m3
+      1      0.000         1.193       0.000        nan       53.2
+      2      0.000         0.946       0.000        nan       20.4
+      5      0.034         0.865       0.058       5.88        0.0
+     10      0.320         0.865       0.112       5.22        0.0
+     30      0.532         0.865       0.175       4.70        0.0
+    100      0.612         0.865       0.204       4.50        0.0
+half the cell height (0.05 m) and half the time step
+     10      0.306         0.865       0.102       5.19        0.0
+    100      0.610         0.865       0.201       4.48        0.0

@@ -1,0 +1,43 @@
+Chapter 36 hand-over: every key tag m; source and date in JSON
+graded.power_ratio.reference_over_hrr
+   300 - (m)
+graded.i131_inventory.hrr
+   8.6814e+15 Bq (m)
+graded.source_ratio.hrr_i131_over_cyclotron_yardstick
+   1.6171e+05 - (m)
+hazard.stored_energy.seconds_of_full_power
+   0.19409 s (m)
+hazard.decay_energy_first_minute.over_stored
+   11.831 - (m)
+hazard.bare_element.air_kerma_rate_1m_1d
+   717.7 Gy/h (m)
+did.barrier_chain.escape_fraction
+   0.0003 - (m)
+did.levels.failure_with_shared_cause_largest_beta
+   0.020001 - (m)
+single_failure.three_rods_left.largest_rod_fails
+   12.745 $ (m)
+single_failure.subtraction_excess.largest_rod_fails
+   0.28738 - (m)
+redundancy.one_oo_two.largest_beta
+   0.002064 - (m)
+redundancy.two_oo_three.largest_beta
+   0.002191 - (m)
+grace.time_to_boiling_adiabatic
+   121.34 d (m)
+grace.time_to_boiling_adiabatic.equilibrium_core
+   38.003 d (m)
+grace.time_to_boiling_adiabatic.equilibrium_core_and_rack
+   23.638 d (m)
+grace.pool_heat_capacity.seconds_of_full_power
+   5145.7 s (m)
+grace.boiloff_depth_from_leftover_energy
+   0.35877 m (m)
+selflimit.peak_power.model
+   305.95 MW (m)
+selflimit.peak_over_anl
+   1.0811 - (m)
+margin.onb_model_over_anl
+   0.93924 - (m)
+surveillance.unavailability_exact.longest_interval
+   0.0087091 - (m)

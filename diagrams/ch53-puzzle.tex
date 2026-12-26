@@ -1,0 +1,18 @@
+% Chapter 53: three chambers agree; the imaging centre differs; the true value is known in the model only.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[cInkB, line width=0.6pt] (0,0) -- (13,0);
+  \foreach \v/\x in {245/0.5,250/3,255/5.5,260/8,265/10.5,270/13} {\draw[cInkB] (\x,0) -- (\x,-0.12); \node[note] at (\x,-0.4) {$\v$};}
+  \node[note] at (6.5,-0.95) {اکتیویته نشان‌داده‌شده در زمان مرجع (مگابکرل)};
+  \foreach \x/\h in {2.75/1.0,3.25/1.0,3.0/1.45} \filldraw[draw=c1, fill=c1!30, line width=0.8pt] (\x,0.35) circle (1.7mm);
+  \node[blkA, text width=38mm] at (3,1.75) {سه اتاقک سلول تقسیم دز\\$249.5$، $250.0$ و $250.5$};
+  \draw[c1, line width=0.6pt] (3,1.2) -- (3,0.65);
+  \filldraw[draw=c2, fill=c2!30, line width=0.8pt] (11.35,0.35) circle (1.7mm);
+  \node[blkB, text width=38mm] at (11.35,1.75) {دستگاه مرکز تصویربرداری\\$266.7$};
+  \draw[c2, line width=0.6pt] (11.35,1.2) -- (11.35,0.65);
+  \draw[cInk, line width=1.1pt, dash pattern=on 4pt off 2pt] (11.35,-1.25) -- (11.35,0.1);
+  \node[note, text=cInk] at (11.35,-1.55) {مقدار واقعی (فقط در مدل می‌دانیم)};
+\end{tikzpicture}}
+\end{document}

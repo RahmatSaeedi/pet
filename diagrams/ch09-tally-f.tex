@@ -1,0 +1,29 @@
+% Chapter 9: the road of 1000 neutrons, third gate (sharing). Below: share of
+% each layer in the volume of the cell and in the thermal absorption
+% (companion/ch09/expected/lesson_f.txt, cell.txt).
+\input{_preamble}
+\input{_ch09-road}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \road{3}
+  \draw[c2, line width=0.8pt, densely dotted] (b3.south) -- (33.5mm,-14mm);
+  \begin{scope}[shift={(-11.5mm,-27mm)}, x=1.3mm, y=1mm]
+    % right to left: meat first
+    \foreach \y/\a/\b/\c/\d/\lab in {0/11.8/17.7/51.8/18.7/{درصد حجم}, -16/91.4/1.2/5.9/1.5/{درصد جذب حرارتی}} {
+      \fill[c2!55] (100,\y) rectangle (100-\a,\y+10);
+      \fill[c4!22] (100-\a,\y) rectangle (100-\a-\b,\y+10);
+      \fill[c1!28] (100-\a-\b,\y) rectangle (100-\a-\b-\c,\y+10);
+      \fill[cRule!55] (100-\a-\b-\c,\y) rectangle (0,\y+10);
+      \draw[cInkB] (0,\y) rectangle (100,\y+10);
+      \node[anchor=west, text=cInk] at (101.5,\y+5) {\lab};
+    }
+    \node[text=cInk] at (94.1,5) {۱۲};
+    \node[text=cInk] at (79.3,5) {غلاف ۱۸};
+    \node[text=cInk] at (44.6,5) {آب ۵۲};
+    \node[text=cInk, font=\scriptsize, align=center] at (9.35,5) {ناحیه\\[-1mm] اضافی ۱۹};
+    \node[text=cInk] at (54.3,-11) {مغز ۹۱، تقریباً همه در اورانیم};
+    \node[text=cInk] at (4.45,-11) {۶};
+    \node[note, anchor=north] at (4.45,-17) {آب};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

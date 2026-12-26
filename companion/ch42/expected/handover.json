@@ -1,0 +1,106 @@
+{
+ "aircraft.impact_frequency_total": {
+  "note": "sum of three classes of N P f A with invented traffic and crash rates (tag c, A-825), effective area with skid by the DOE-STD-3014 form; the site is taken in line with the runway (crash density three times the mean over all directions); a frequency of impact, not of damage",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "1/a",
+  "value": 7.044891016674181e-07
+ },
+ "blast.Ps_at_site": {
+  "note": "incident overpressure at 400 m from an accidental burst ON THE GROUND at the nearest point of the road: the TNT mass is doubled (ideal rigid ground), then the Kinney-Graham relation for free air as printed in arXiv:2408.04078, Eq. 5 (the 1985 book not opened: U-413); in free air it would be 6.893 kPa",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "kPa",
+  "value": 9.169488527550719
+ },
+ "blast.TNT_equivalent": {
+  "note": "fuel 25000 kg x 44.0 MJ/kg x yield 0.1 / 4.184 MJ/kg (all tag c, A-826)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "kg",
+  "value": 26290.630975143402
+ },
+ "flood.level_100a_ML": {
+  "note": "Gumbel ML return level from a synthetic record of 30 annual maxima (tag c, A-823), standard error 0.392 m; truth of the generator 7.058 m",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "m",
+  "value": 6.430559590917175
+ },
+ "flood.level_1e4a_ML": {
+  "note": "same fit; standard error 0.735 m; shape uncertainty makes the true band much wider (lesson e-tail); truth 11.489 m",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "m",
+  "value": 8.878898216829306
+ },
+ "risk.annual_PF_generic": {
+  "note": "convolution of the PGA hazard curve with a lognormal fragility, median 1.0 g, beta 0.4 (tag c, A-830); a generic component, not a facility",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "1/a",
+  "value": 4.813947835305692e-05
+ },
+ "seismic.P_exceed_life_1e4": {
+  "note": "1 - exp(-t/T) for t = 60 a, T = 1e4 a; life tag c (A-830)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "1",
+  "value": 0.005982035946064735
+ },
+ "seismic.pga_10000_a": {
+  "note": "PGA with annual exceedance rate 1/10000, quadrature 32 x 32 nodes (error estimate below 1e-8, lesson d-hazint); two teaching sources (line, rate 0.15/a above M 4.5; disk, rate 0.45/a) and the teaching ground-motion model sigma 0.6 (all tag c, A-821, A-822, A-832)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "g",
+  "value": 0.6266846437976425
+ },
+ "seismic.pga_2475_a": {
+  "note": "PGA with annual exceedance rate 1/2475, quadrature 32 x 32 nodes (error estimate below 1e-8, lesson d-hazint); two teaching sources (line, rate 0.15/a above M 4.5; disk, rate 0.45/a) and the teaching ground-motion model sigma 0.6 (all tag c, A-821, A-822, A-832)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "g",
+  "value": 0.420942952496186
+ },
+ "seismic.pga_475_a": {
+  "note": "PGA with annual exceedance rate 1/475, quadrature 32 x 32 nodes (error estimate below 1e-8, lesson d-hazint); two teaching sources (line, rate 0.15/a above M 4.5; disk, rate 0.45/a) and the teaching ground-motion model sigma 0.6 (all tag c, A-821, A-822, A-832)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "g",
+  "value": 0.24216698706387887
+ },
+ "seismic.pga_uhs_2475.T0p2": {
+  "note": "uniform hazard spectrum ordinate at 0.2 s for annual rate 1/2475; two teaching sources (line, rate 0.15/a above M 4.5; disk, rate 0.45/a) and the teaching ground-motion model sigma 0.6 (all tag c, A-821, A-822, A-832)",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "g",
+  "value": 0.8311722446940207
+ },
+ "wind.V10min_50a": {
+  "note": "Gumbel ML 10-min mean wind from 40 synthetic annual maxima (tag c, A-824), return period 50 a, se 1.65 m/s",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "m/s",
+  "value": 33.09554539715169
+ },
+ "wind.gust_factor_3s": {
+  "note": "G = 1 + g I sqrt(variance ratio) with I = 0.15 and L = 100 m (tag c, A-824); g for 54.5 up-crossings of the mean in ten minutes; a simulation of the process gives 1.378",
+  "retrieved": "2026-12-24",
+  "source": "Chapter 42 teaching site model (register ch42, tag c inputs)",
+  "tag": "m",
+  "unit": "1",
+  "value": 1.4044228563745695
+ }
+}

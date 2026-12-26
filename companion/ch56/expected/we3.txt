@@ -1,0 +1,13 @@
+Example 3: another ring
+factor ........................... 6.922
+actuators ........................ 34.6 L/min
+bleeds ........................... 24.0 L/min
+tools ............................ 15.0 L/min
+use .............................. 73.6 L/min
+capacity ......................... 103.9 L/min
+leak in the first reading ........ 15.6 L/min
+capacity, second reading ......... 101.6 L/min
+store for the starts ............. 329 L
+the same store without the compressor .. 8.8 min
+actuators at 5 bar(g): use ....... 68.7 L/min
+the same, leak share counted ..... 7.3 min

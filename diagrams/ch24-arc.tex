@@ -1,0 +1,15 @@
+% Chapter 24: arc-dpa efficiency against damage energy for iron and aluminium.
+% Data: diagrams/data/ch24-arc.csv (lessons_j.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, xmode=log, xmin=0.05, xmax=300, ymin=0, ymax=1.1, xlabel={انرژی آسیب $T_\mathrm{dam}$ (keV)}, ylabel={کارایی $\xi$}, legend columns=2,
+      xtick={0.1,1,10,100}, xticklabels={$0.1$,$1$,$10$,$100$}]
+    \addplot[s2] table[x=T_keV, y=fe, col sep=comma] {data/ch24-arc.csv};
+    \addplot[s1] table[x=T_keV, y=al, col sep=comma] {data/ch24-arc.csv};
+    \legend{آهن, آلومینیم}
+    \addplot[only marks, mark=*, mark size=2.2pt, c5] coordinates {(10,0.338)};
+    \node[note, anchor=north] at (axis cs:10,0.31) {$0.34$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+WE 37-4: two trains, supports separated: enumeration of all states
+failed components  states  function lost
+-----------------  ------  -------------
+0                       1              0
+1                      10              0
+2                      45             25
+3                     120            100
+4                     210            200
+5                     252            250
+6                     210            210
+7                     120            120
+8                      45             45
+9                      10             10
+10                      1              1
+states total ..................... 1024
+states with the function lost .... 961
+states with the function kept .... 63
+single failures that defeat it ... 0
+minimal cut sets of order 2 ...... 25
+(hand: a cut set must hit both trains: 5 x 5 = 25 pairs)
+hand count of pairs .............. 25
+hand count of states kept: both intact + exactly one train intact .. 63

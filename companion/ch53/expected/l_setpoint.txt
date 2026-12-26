@@ -1,0 +1,138 @@
+invented variable, arbitrary units; AL = 100.0 a.u. (A-1043, tag c)
+
+independent terms, each a 2-sigma value
+term                     2 sigma    square
+----------------------  --------  --------
+reference accuracy          0.80     0.640
+calibration                 0.50     0.250
+drift (one interval)        1.00     1.000
+temperature effect          0.40     0.160
+process effect              0.60     0.360
+rack and electronics        0.50     0.250
+as-left tolerance           0.40     0.160
+sum of squares ................... 2.8200
+SRSS (2 sigma) ................... 1.6793 a.u.
+linear sum of the same terms ..... 4.2000 a.u.
+linear / SRSS .................... 2.5011
+sigma of the channel ............. 0.8396 a.u.
+known bias (one-sided) ........... 0.30 a.u.
+channel statistical allowance .... 1.9793 a.u.
+
+sampling check: one-sided exceedance of the SRSS value
+normal   terms: P(sum > SRSS) = 0.02276  se 3.3e-05  histories 20000000
+uniform  terms: P(sum > SRSS) = 0.02117  se 3.2e-05  histories 20000000
+exact normal tail Q(2) ........... 0.02275
+same model: the exact tail of the normal sum against a sampled one
+sum of squares with bias inside .. 2.9100
+SRSS with bias inside the squares .. 1.7059 a.u.
+bias wrongly squared: added effect .. 0.0266 a.u.
+SRSS, reference+calibration fully correlated .. 1.9026 a.u.
+  relative to independent SRSS ... 0.1330
+SRSS with drift term halved ...... 1.4387 a.u.
+  relative to base SRSS .......... -0.1432
+SRSS without temperature and as-left .. 1.5811 a.u.
+  relative to base SRSS .......... -0.0584
+trip level if the linear sum is used .. 95.1500 a.u.
+
+dynamic allowance r D (sum) ...... 0.3500 a.u.
+trip level = AL - CSA - r D ...... 97.6707 a.u.
+window to normal maximum ......... 1.6707 a.u.
+
+what the dynamic allowance protects against
+worst actual level when the trip fires .. 99.6500 a.u.
+level when the action completes, design ramp .. 100.0000 a.u.
+overshoot of AL if the ramp is x2 (worst error) .. 0.3500 a.u.
+overshoot of AL if the ramp is x4 (worst error) .. 1.0500 a.u.
+largest ramp factor with a nominal channel .. 6.655
+trip level if the delays were combined by RSS .. 97.8176 a.u.
+  AL overshoot with the true delay and worst error .. 0.1469 a.u.
+sensor lag r tau (already inside r D) .. 0.1500 a.u.
+  lost window if it were charged a second time .. 0.0898
+
+as-found tolerance (terms visible in a bench check) and allowable value
+SRSS of 4 bench-visible terms .... 1.4318 a.u.
+allowable value = trip level + tolerance .. 99.1025 a.u.
+  left to the analytical limit ... 0.8975 a.u.
+
+drift allowance against proof-test interval (random-walk model)
+T (h)      drift 2s        CSA  trip level
+--------  ---------  ---------  ----------
+1095         0.5000     1.7387     97.9113
+2190         0.7071     1.8232     97.8268
+4380         1.0000     1.9793     97.6707
+8760         1.4142     2.2545     97.3955
+17520        2.0000     2.7125     96.9375
+
+same table if the drift were linear in T (systematic ageing)
+T (h)      drift 2s        CSA  trip level
+--------  ---------  ---------  ----------
+1095         0.2500     1.6720     97.9780
+2190         0.5000     1.7387     97.9113
+4380         1.0000     1.9793     97.6707
+8760         2.0000     2.7125     96.9375
+17520        4.0000     4.5214     95.1286
+sum of squares without drift ..... 1.8200
+interval where trip level meets normal max (sqrt T) .. 41183 h
+  in years ....................... 4.70
+linear model: drift 2s at which window closes .. 3.0663 a.u.
+linear model: interval where window closes .. 13431 h
+interval of a quarter of T_proof: gain in trip level .. 0.2405 a.u.
+
+coverage: k sigma channel allowance against its exceedance probability
+k        CSA_k   trip lvl    P(exceed)    window
+----  --------  ---------  -----------  --------
+1.0     1.1396    98.5104   1.5866e-01    2.5104
+2.0     1.9793    97.6707   2.2750e-02    1.6707
+3.0     2.8189    96.8311   1.3499e-03    0.8311
+P(exceed) = P(channel error beyond k sigma) on one side
+
+two-sided window: the late side against the spurious side
+tolerated spurious rate per channel .. 0.10 1/a
+readings per year ................ 3.1558e+07
+per-reading probability .......... 3.1688e-09
+z with Q(z) = that probability ... 5.8076
+lowest acceptable actual level L_s .. 98.0327 a.u.
+highest acceptable actual level U .. 99.6500 a.u.
+width of the window U - L_s ...... 1.6173 a.u.
+channel sigma .................... 0.8396 a.u.
+width / channel sigma ............ 1.9262
+
+set level     P(late)    P(prone)         sum
+---------  ----------  ----------  ----------
+97.00       2.565e-03   8.086e-01   8.111e-01
+97.25       6.191e-03   7.173e-01   7.235e-01
+97.50       1.379e-02   6.091e-01   6.229e-01
+97.75       2.835e-02   4.918e-01   5.201e-01
+98.00       5.394e-02   3.751e-01   4.290e-01
+98.25       9.508e-02   2.689e-01   3.640e-01
+98.50       1.557e-01   1.804e-01   3.361e-01
+98.75       2.374e-01   1.128e-01   3.503e-01
+99.00       3.384e-01   6.560e-02   4.040e-01
+best set level in the table ...... 98.50 a.u.
+smallest sum ..................... 0.3361
+P(late): actual level above U;  P(prone): actual level below L_s
+design level (2-sigma CSA): P(late) .. 0.0228
+design level (2-sigma CSA): P(prone) .. 0.5294
+at set level 98.50: fraction of channels spurious-prone .. 0.1804
+  2oo3 group with at least two such channels .. 0.0859
+  1oo2 group with at least one such channel .. 0.3282
+sensitivity of L_s to the tolerated spurious rate per channel
+rate 1/a          z        L_s   width/sig
+---------  --------  ---------  ----------
+0.01         6.1818    98.1636       1.770
+0.10         5.8076    98.0327       1.926
+1.00         5.4090    97.8932       2.092
+10.00        4.9806    97.7432       2.271
+closed form, set mid-window: 2 Q(w/2) .. 0.3355
+mid-window actual trip level (L_s + U)/2 .. 98.8413 a.u.
+  the set level that puts it there .. 98.5413 a.u.
+width needed for a sum of 5 percent, in sigma .. 3.920
+  in a.u. at the present sigma ... 3.2913 a.u.
+
+what closes the window (set level re-optimised on a fine grid)
+change           sigma_ch    noise     best sum
+--------------  ---------  -------  -----------
+as given           0.8396    0.350   3.3549e-01
+interval / 4       0.7194    0.350   2.6096e-01
+noise / 2          0.8396    0.175   1.1681e-01
+both               0.7194    0.175   6.7172e-02

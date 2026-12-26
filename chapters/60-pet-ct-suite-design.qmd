@@ -1,0 +1,68 @@
+# طراحی بخش PET/CT {#sec-ch60}
+
+<!--
+  Chapter 60 (v5, readability standard). Companion: companion/ch60/. Log: outline/plans/ch60-rewrite.md.
+  Ids (ledger only, never in reader text): A-1180...A-1194 (register group pet60), U-590...U-599.
+  Scope: arithmetic of one teaching department; no advice for patients or staff, no protocol, limit or statement
+  that a number of rooms, people or a shield is good enough.
+-->
+
+{{< include /chapters/60/_60-a-goals.qmd >}}
+
+## نظریه {#sec-ch60-theory}
+
+{{< include /chapters/60/_60-b-map.qmd >}}
+
+{{< include /chapters/60/_60-c-slot.qmd >}}
+
+{{< include /chapters/60/_60-c-little.qmd >}}
+
+{{< include /chapters/60/_60-c-day.qmd >}}
+
+{{< include /chapters/60/_60-c-des.qmd >}}
+
+{{< include /chapters/60/_60-c-sens.qmd >}}
+
+{{< include /chapters/60/_60-c-erlang.qmd >}}
+
+{{< include /chapters/60/_60-d-flow.qmd >}}
+
+{{< include /chapters/60/_60-d-hot.qmd >}}
+
+{{< include /chapters/60/_60-e-rotation.qmd >}}
+
+{{< include /chapters/60/_60-e-staff.qmd >}}
+
+{{< include /chapters/60/_60-g-avail.qmd >}}
+
+{{< include /chapters/60/_60-i-expand.qmd >}}
+
+{{< include /chapters/60/_60-d-area.qmd >}}
+
+{{< include /chapters/60/_60-d-rooms.qmd >}}
+
+{{< include /chapters/60/_60-f-services.qmd >}}
+
+{{< include /chapters/60/_60-g-maint.qmd >}}
+
+{{< include /chapters/60/_60-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch60-examples}
+
+{{< include /chapters/60/_60-m-examples.qmd >}}
+
+{{< include /chapters/60/_60-u-homayoun.qmd >}}
+
+{{< include /chapters/60/_60-w-pitfalls.qmd >}}
+
+{{< include /chapters/60/_60-w2-summary.qmd >}}
+
+{{< include /chapters/60/_60-x-exercises.qmd >}}
+
+{{< include /chapters/60/_60-v1-data.qmd >}}
+
+{{< include /chapters/60/_60-v-tools.qmd >}}
+
+{{< include /chapters/60/_60-y-references.qmd >}}
+
+{{< include /chapters/60/_60-z-scope.qmd >}}

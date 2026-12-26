@@ -1,0 +1,9 @@
+q_n water, trap centre (neutron_mc) .. 2.567 W/g
+Heat sources of the teaching capsules (trap centre, midplane)
+target   gamma W/g  neutron    local  total W/g
+-------  ---------  -------  -------  ---------
+TeO2         3.631   0.0619   0.0058      3.698
+MoO3         3.533   0.0998   0.3997      4.033
+Lu2O3        8.482   0.0370  13.0608     21.580
+Cu           3.325   0.0787   1.0163      4.420
+Al wall      2.547   0.0817   0.2906      2.919

@@ -1,0 +1,32 @@
+WE 66-1: availability of reactor, cyclotron, synthesis, transport (A-1301)
+Step 1: two units, R and T, one crew, R first: the four states by hand
+lambda_R ......................... 0.016667 per d
+mu_R ............................. 0.4000 per d
+lambda_T ......................... 0.050000 per d
+mu_T ............................. 5.0000 per d
+state        one crew  two crews  product of A
+-----------  --------  ---------  ------------
+both up      0.950147   0.950495      0.950495
+R failed     0.035191   0.039604      0.039604
+T failed     0.009853   0.009505      0.009505
+both failed  0.004809   0.000396      0.000396
+sum of the one-crew probabilities .. 1.000000
+
+Step 2: the full 16-state chain for each line
+crews        FDG  reactor product  all four up
+-------  -------  ---------------  -----------
+1        0.95268          0.93012      0.90485
+2        0.96123          0.93490      0.90768
+product  0.96126          0.93491      0.90768
+
+Step 3: the cost of sharing one crew, in days per 365.25-day year
+FDG (C,T): one crew vs independent .. 3.13 d
+reactor product (R,S,T): one crew vs independent .. 1.75 d
+
+Step 4: event simulation, one crew, R first, 20 batches of 40000 d
+line                     simulated       se  16-state  diff/se
+-----------------------  ---------  -------  --------  -------
+FDG (C,T)                  0.95271  0.00038   0.95268     0.08
+reactor product (R,S,T)    0.92966  0.00061   0.93012    -0.74
+batches .......................... 20
+total simulated days ............. 800000

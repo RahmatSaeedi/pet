@@ -1,0 +1,20 @@
+frames in the series ............. 27
+concentration range .............. 0.663 to 60 kBq/mL
+
+parameter                  true   fitted
+-----------------------  ------  -------
+c_T kcps/(kBq/mL)            35       35
+kappa 1/(kBq/mL), T fit  0.0224   0.0224
+kappa 1/(kBq/mL), R fit  0.0224  0.02238
+c_R cps/(kBq/mL)^2        526.4    526.1
+(c_T, kappa, c_R are alpha, gamma, beta in the code)
+first frame: a, ln(T/a) .......... 60.000, 9.1192
+last frame: a, ln(T/a) ........... 0.663, 10.4487
+two-frame slope -> kappa ......... 0.0224
+two-frame intercept -> c_T ....... 35.01 kcps/(kBq/mL)
+
+NECR peak, true model ............ 33.92 kBq/mL
+NECR peak, fitted (this series) .. 33.92 kBq/mL
+fitted peak P5 / P50 / P95 ....... 33.90 / 33.92 / 33.93 kBq/mL
+fitted peak, calibrator x 1.05 ... 35.62 kBq/mL
+shift of the reported peak ....... 5.0 %

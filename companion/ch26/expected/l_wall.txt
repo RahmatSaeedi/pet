@@ -1,0 +1,31 @@
+Aluminium wall of the teaching capsules (Chapter 23), 2200 m/s
+Sigma_a .......................... 0.01392 1/cm
+Sigma_s .......................... 0.09057 1/cm
+tau = Sigma_a t .................. 1.3921e-03
+absorbed, straight crossing ...... 1.3911e-03
+absorbed, cosine law 1 - 2 E3 .... 2.7696e-03
+G of the wall .................... 0.9948
+scattered, straight crossing ..... 9.0166e-03
+
+target   R cm  outer cm  wall area       wall     target  wall/target %
+------  -----  --------  ---------  ---------  ---------  -------------
+Lu      0.040     0.145     0.0597  8.266e-04  4.832e-02            1.7
+Cu      0.150     0.255     0.1288  1.784e-03  2.135e-02            8.4
+Te      0.600     0.705     0.4115  5.699e-03  7.836e-02            7.3
+wall, target: absorption per cm of length and unit incident flux (cm)
+Lu with its real cross section, wall/target .. 1.35 %
+  Lu-176: flux mean of sigma (below 0.5 eV) / sigma at 2200 m/s .. 1.626
+
+Loss of the target captures by the absorption of the wall, percent
+target  first crossing  all crossings  hand
+------  --------------  -------------  ----
+Lu                0.19           0.31  0.37
+Cu                0.23           0.55  0.57
+Te                0.24           0.90  1.00
+Monte Carlo of the reversed problem, 200000 histories, long cylinder in water,
+scattering in the wall left out; hand: first crossing + P r of the wall
+
+TeO2 if only Te-130 were counted (a bound that is not a value):
+Sigma_a from Te-130 alone ........ 1.036e-03 1/cm
+the real Sigma_a over it ......... 70.7
+wall/target from it .............. 4.87

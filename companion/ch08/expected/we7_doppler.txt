@@ -1,0 +1,26 @@
+U-238 resonances below 1 keV; fuel at 293.6 K and 600 K
+method   I cold   I hot   p cold    p hot     dlnp/dT
+-------  ------  ------  -------  -------  ----------
+inf      269.98  269.99  0.69696  0.69695  -4.417e-08
+NR        62.13   69.48  0.92028  0.91128  -3.192e-05
+WR        76.05   84.90  0.90331  0.89268  -3.840e-05
+numeric   67.97   76.73  0.91312  0.90249  -3.800e-05
+published LEU Doppler coefficient .. -2.580e-05 dk/k per K
+numeric dlnp/dT / published ...... 1.47
+
+the same quantity, one change at a time (10^-5 per K)
+case     sigma_d b   method  293.6-600 K  38-50 C
+-------  ---------  -------  -----------  -------
+mixture        837  numeric        -3.80    -4.43
+mixture        837       NR        -3.19    -3.73
+plates         522  numeric        -2.78    -3.18
+plates         522       NR        -2.30    -2.65
+report, printed, 38-50 C ......... -2.58
+report's k(20-200 C) carried to our range with sqrt(T) .. -2.31
+largest misfit of ln k ........... 2.1e-05
+mixture numeric / report, as printed (two ranges) .. 1.47
+mixture numeric / report, one range (293.6-600 K) .. 1.64
+mixture numeric / report, one range (38-50 C) .. 1.72
+plates numeric / report, 38-50 C .. 1.23
+plates NR / plates numeric, 293.6-600 K .. 0.83
+part of the difference removed by the plates, 38-50 C .. 0.68

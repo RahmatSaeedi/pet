@@ -1,0 +1,986 @@
+{
+ "buildup.water.0p5MeV.at_1mfp": {
+  "value": 2.4517189108515822,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.0p5MeV.at_2mfp": {
+  "value": 4.912334928852087,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.0p5MeV.at_4mfp": {
+  "value": 13.076255075655137,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.0p5MeV.at_7mfp": {
+  "value": 33.8360084927778,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.0p5MeV.at_10mfp": {
+  "value": 66.19537914797553,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.1MeV.at_1mfp": {
+  "value": 2.079169113418167,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.1MeV.at_2mfp": {
+  "value": 3.638946664167191,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.1MeV.at_4mfp": {
+  "value": 7.7721698236820504,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.1MeV.at_7mfp": {
+  "value": 16.15202309403809,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.1MeV.at_10mfp": {
+  "value": 26.482655601592523,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.2MeV.at_1mfp": {
+  "value": 1.8293188379183765,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.2MeV.at_2mfp": {
+  "value": 2.82893349024627,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.2MeV.at_4mfp": {
+  "value": 5.045397060768605,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.2MeV.at_7mfp": {
+  "value": 8.68615939705745,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.water.2MeV.at_10mfp": {
+  "value": 13.363609034091192,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite water, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.0p5MeV.at_1mfp": {
+  "value": 2.293219723583254,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.0p5MeV.at_2mfp": {
+  "value": 4.165579959088157,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.0p5MeV.at_4mfp": {
+  "value": 9.590108610383648,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.0p5MeV.at_7mfp": {
+  "value": 22.00634508651192,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.0p5MeV.at_10mfp": {
+  "value": 41.28808805750439,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 0.5 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.1MeV.at_1mfp": {
+  "value": 1.9930573074955138,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.1MeV.at_2mfp": {
+  "value": 3.3023090601054768,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.1MeV.at_4mfp": {
+  "value": 6.63406434724185,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.1MeV.at_7mfp": {
+  "value": 13.236562666619553,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.1MeV.at_10mfp": {
+  "value": 21.758343646519524,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.2MeV.at_1mfp": {
+  "value": 1.7806815994167855,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.2MeV.at_2mfp": {
+  "value": 2.6810090099882724,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.2MeV.at_4mfp": {
+  "value": 4.697798814801208,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.2MeV.at_7mfp": {
+  "value": 8.057115532006058,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.concrete.2MeV.at_10mfp": {
+  "value": 11.800498209592288,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite concrete, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.iron.1MeV.at_1mfp": {
+  "value": 1.850092609114704,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite iron, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.iron.1MeV.at_2mfp": {
+  "value": 2.870610496023548,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite iron, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.iron.1MeV.at_4mfp": {
+  "value": 5.386647839126006,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite iron, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.iron.1MeV.at_7mfp": {
+  "value": 10.134459606935115,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite iron, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.iron.1MeV.at_10mfp": {
+  "value": 15.84507090029919,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite iron, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.1MeV.at_1mfp": {
+  "value": 1.36639852647333,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.1MeV.at_2mfp": {
+  "value": 1.6751112293300099,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.1MeV.at_4mfp": {
+  "value": 2.2127855170337805,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.1MeV.at_7mfp": {
+  "value": 2.9004796400785433,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.1MeV.at_10mfp": {
+  "value": 3.533018150750007,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 1 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.2MeV.at_1mfp": {
+  "value": 1.4329003482602074,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.2MeV.at_2mfp": {
+  "value": 1.8150441938885566,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.2MeV.at_4mfp": {
+  "value": 2.604117262542147,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.2MeV.at_7mfp": {
+  "value": 3.928435662228714,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "buildup.lead.2MeV.at_10mfp": {
+  "value": 5.055290828944823,
+  "unit": "-",
+  "note": "air-kerma buildup factor, isotropic point source, infinite lead, 2 MeV; Monte Carlo (shell track-length estimator, settings A-647 tag c); photon cross sections: NIST XCOM element tables (tag a, retrieved 2026-12-03), mixture rule; physics list: Klein-Nishina free-electron Compton, photoelectric absorbed on the spot, pair production re-born as one 0.511 MeV photon of weight 2, no coherent scattering, no fluorescence, no bremsstrahlung (U-328); statistical error a few percent (see the CSV, not a bound on the physics-list error)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.0p5MeV.b": {
+  "value": 2.4632591320420727,
+  "unit": "-",
+  "note": "G-P parameter b fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.7%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.0p5MeV.c": {
+  "value": 1.8904943336534334,
+  "unit": "-",
+  "note": "G-P parameter c fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.7%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.0p5MeV.a": {
+  "value": -0.1631662331069572,
+  "unit": "-",
+  "note": "G-P parameter a fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.7%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.0p5MeV.Xk": {
+  "value": 6.335635063370227,
+  "unit": "-",
+  "note": "G-P parameter Xk fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.7%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.0p5MeV.d": {
+  "value": 0.0362621196900247,
+  "unit": "-",
+  "note": "G-P parameter d fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.7%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.1MeV.b": {
+  "value": 2.0852173049653286,
+  "unit": "-",
+  "note": "G-P parameter b fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is +3% to +6% against the published 47.7 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.1MeV.c": {
+  "value": 1.5546970858391644,
+  "unit": "-",
+  "note": "G-P parameter c fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is +3% to +6% against the published 47.7 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.1MeV.a": {
+  "value": -0.13051575451932226,
+  "unit": "-",
+  "note": "G-P parameter a fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is +3% to +6% against the published 47.7 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.1MeV.Xk": {
+  "value": 33.809436806979015,
+  "unit": "-",
+  "note": "G-P parameter Xk fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is +3% to +6% against the published 47.7 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.1MeV.d": {
+  "value": 1.999999999999927,
+  "unit": "-",
+  "note": "G-P parameter d fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; THIS parameter (d) is pinned at its upper fit bound 2: a bound, not a fitted value; extrapolation to 15 mfp is +3% to +6% against the published 47.7 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.2MeV.b": {
+  "value": 1.8282124224805862,
+  "unit": "-",
+  "note": "G-P parameter b fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.3%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.2MeV.c": {
+  "value": 1.2800146430949035,
+  "unit": "-",
+  "note": "G-P parameter c fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.3%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.2MeV.a": {
+  "value": -0.09176226370623876,
+  "unit": "-",
+  "note": "G-P parameter a fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.3%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.2MeV.Xk": {
+  "value": 7.068834396313167,
+  "unit": "-",
+  "note": "G-P parameter Xk fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.3%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.water.2MeV.d": {
+  "value": 0.224669781502693,
+  "unit": "-",
+  "note": "G-P parameter d fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.3%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.0p5MeV.b": {
+  "value": 2.2956249933422086,
+  "unit": "-",
+  "note": "G-P parameter b fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.0p5MeV.c": {
+  "value": 1.5665377788286992,
+  "unit": "-",
+  "note": "G-P parameter c fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.0p5MeV.a": {
+  "value": -0.10923569759123129,
+  "unit": "-",
+  "note": "G-P parameter a fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.0p5MeV.Xk": {
+  "value": 6.554127947943643,
+  "unit": "-",
+  "note": "G-P parameter Xk fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.0p5MeV.d": {
+  "value": 0.0684890151091793,
+  "unit": "-",
+  "note": "G-P parameter d fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.4%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.1MeV.b": {
+  "value": 1.9941375522350182,
+  "unit": "-",
+  "note": "G-P parameter b fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is +12% to +18% against the published 37.2 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.1MeV.c": {
+  "value": 1.3938884500220592,
+  "unit": "-",
+  "note": "G-P parameter c fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is +12% to +18% against the published 37.2 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.1MeV.a": {
+  "value": -0.08678268500990409,
+  "unit": "-",
+  "note": "G-P parameter a fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is +12% to +18% against the published 37.2 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.1MeV.Xk": {
+  "value": 9.829018829517587,
+  "unit": "-",
+  "note": "G-P parameter Xk fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is +12% to +18% against the published 37.2 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.1MeV.d": {
+  "value": 0.1339385462398673,
+  "unit": "-",
+  "note": "G-P parameter d fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is +12% to +18% against the published 37.2 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.2MeV.b": {
+  "value": 1.7786514410804104,
+  "unit": "-",
+  "note": "G-P parameter b fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.2MeV.c": {
+  "value": 1.2017934581311709,
+  "unit": "-",
+  "note": "G-P parameter c fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.2MeV.a": {
+  "value": -0.05584763949968433,
+  "unit": "-",
+  "note": "G-P parameter a fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.2MeV.Xk": {
+  "value": 10.407431697540359,
+  "unit": "-",
+  "note": "G-P parameter Xk fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.concrete.2MeV.d": {
+  "value": 0.14796004912794944,
+  "unit": "-",
+  "note": "G-P parameter d fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.iron.1MeV.b": {
+  "value": 1.8497575312021446,
+  "unit": "-",
+  "note": "G-P parameter b fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is -7% to -6% against the published 27.5 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.iron.1MeV.c": {
+  "value": 1.244647767500085,
+  "unit": "-",
+  "note": "G-P parameter c fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is -7% to -6% against the published 27.5 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.iron.1MeV.a": {
+  "value": -0.03975364533939248,
+  "unit": "-",
+  "note": "G-P parameter a fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is -7% to -6% against the published 27.5 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.iron.1MeV.Xk": {
+  "value": 51.931949537576706,
+  "unit": "-",
+  "note": "G-P parameter Xk fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; extrapolation to 15 mfp is -7% to -6% against the published 27.5 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.iron.1MeV.d": {
+  "value": -1.9999999999999998,
+  "unit": "-",
+  "note": "G-P parameter d fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.2%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; THIS parameter (d) is pinned at its lower fit bound -2: a bound, not a fitted value; extrapolation to 15 mfp is -7% to -6% against the published 27.5 of NUREG/CR-5740 for the equivalent fits; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.1MeV.b": {
+  "value": 1.366014846710738,
+  "unit": "-",
+  "note": "G-P parameter b fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.1MeV.c": {
+  "value": 0.8186794607082734,
+  "unit": "-",
+  "note": "G-P parameter c fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.1MeV.a": {
+  "value": 0.04766535227621341,
+  "unit": "-",
+  "note": "G-P parameter a fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.1MeV.Xk": {
+  "value": 6.7948976794540075,
+  "unit": "-",
+  "note": "G-P parameter Xk fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.1MeV.d": {
+  "value": 0.004683444603631534,
+  "unit": "-",
+  "note": "G-P parameter d fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 0.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.2MeV.b": {
+  "value": 1.43336705035865,
+  "unit": "-",
+  "note": "G-P parameter b fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 1.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.2MeV.c": {
+  "value": 0.8126617318342758,
+  "unit": "-",
+  "note": "G-P parameter c fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 1.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.2MeV.a": {
+  "value": 0.11811270738434247,
+  "unit": "-",
+  "note": "G-P parameter a fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 1.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.2MeV.Xk": {
+  "value": 6.975655810092191,
+  "unit": "-",
+  "note": "G-P parameter Xk fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 1.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "gp.lead.2MeV.d": {
+  "value": -0.35385987238122674,
+  "unit": "-",
+  "note": "G-P parameter d fitted by least squares on ln B to the book's own Monte Carlo points at 0.5-10 mfp (max fit error 1.1%); the coefficients published with ANS-6.4.3 (withdrawn) are not used; valid only inside 0.5-10 mfp; the five coefficients are not independently determined by buildup data over this range",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "kernel.water.1p25MeV.bratio.r_4cm": {
+  "value": 1.0612616654695362,
+  "unit": "-",
+  "note": "ratio of the point kernel mu_a exp(-mu r)/(4 pi r^2) B to Chapter 23's mu_a exp(-mu_a r)/(4 pi r^2); B interpolated in ln E between the 1 and 2 MeV water runs (tag m); mu_a from NIST water table (tag a)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "kernel.water.1p25MeV.bratio.r_10cm": {
+  "value": 1.1308494450949045,
+  "unit": "-",
+  "note": "ratio of the point kernel mu_a exp(-mu r)/(4 pi r^2) B to Chapter 23's mu_a exp(-mu_a r)/(4 pi r^2); B interpolated in ln E between the 1 and 2 MeV water runs (tag m); mu_a from NIST water table (tag a)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "kernel.water.1p25MeV.bratio.r_20cm": {
+  "value": 1.1937017940362087,
+  "unit": "-",
+  "note": "ratio of the point kernel mu_a exp(-mu r)/(4 pi r^2) B to Chapter 23's mu_a exp(-mu_a r)/(4 pi r^2); B interpolated in ln E between the 1 and 2 MeV water runs (tag m); mu_a from NIST water table (tag a)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "kernel.water.1p25MeV.bratio.r_40cm": {
+  "value": 1.0912397666688085,
+  "unit": "-",
+  "note": "ratio of the point kernel mu_a exp(-mu r)/(4 pi r^2) B to Chapter 23's mu_a exp(-mu_a r)/(4 pi r^2); B interpolated in ln E between the 1 and 2 MeV water runs (tag m); mu_a from NIST water table (tag a)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.water.0p511MeV.mu_per_cm_no_coherent": {
+  "value": 0.09577041587197771,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 1 g/cm3; energy 0.511 MeV: the buildup keys are at 0.5, 1 and 2 MeV, so a consumer pairing this 0.511 MeV coefficient with the 0.5 MeV buildup keys must name the 0.011 MeV step",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.water.1MeV.mu_per_cm_no_coherent": {
+  "value": 0.070661504412822,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 1 g/cm3",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.water.2MeV.mu_per_cm_no_coherent": {
+  "value": 0.04939747566778206,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 1 g/cm3",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.concrete.0p511MeV.mu_per_cm_no_coherent": {
+  "value": 0.2021746586010072,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 2.3 g/cm3; energy 0.511 MeV: the buildup keys are at 0.5, 1 and 2 MeV, so a consumer pairing this 0.511 MeV coefficient with the 0.5 MeV buildup keys must name the 0.011 MeV step",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.concrete.1MeV.mu_per_cm_no_coherent": {
+  "value": 0.14911555388383166,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 2.3 g/cm3",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.concrete.2MeV.mu_per_cm_no_coherent": {
+  "value": 0.10472944737592582,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 2.3 g/cm3",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.iron.0p511MeV.mu_per_cm_no_coherent": {
+  "value": 0.6424709823373163,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 7.874 g/cm3; energy 0.511 MeV: the buildup keys are at 0.5, 1 and 2 MeV, so a consumer pairing this 0.511 MeV coefficient with the 0.5 MeV buildup keys must name the 0.011 MeV step",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.iron.1MeV.mu_per_cm_no_coherent": {
+  "value": 0.46856885260682546,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 7.874 g/cm3",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.iron.2MeV.mu_per_cm_no_coherent": {
+  "value": 0.3349255953918862,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 7.874 g/cm3",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.lead.0p511MeV.mu_per_cm_no_coherent": {
+  "value": 1.6482066563005489,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 11.35 g/cm3; energy 0.511 MeV: the buildup keys are at 0.5, 1 and 2 MeV, so a consumer pairing this 0.511 MeV coefficient with the 0.5 MeV buildup keys must name the 0.011 MeV step",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.lead.1MeV.mu_per_cm_no_coherent": {
+  "value": 0.7722003624617951,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 11.35 g/cm3",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "attenuation.lead.2MeV.mu_per_cm_no_coherent": {
+  "value": 0.5142224918234284,
+  "unit": "1/cm",
+  "note": "narrow-beam linear coefficient WITHOUT coherent scattering, element sum of NIST XCOM partials (tag a), mixture rule; density 11.35 g/cm3",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.total_response": {
+  "value": 0.07522854862112195,
+  "unit": "-",
+  "note": "total reflected air-kerma response per incident photon, dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p05": {
+  "value": 0.0013712346968196727,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.05; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p15": {
+  "value": 0.00444421161134836,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.15; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p25": {
+  "value": 0.0067349895474961554,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.25; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p35": {
+  "value": 0.009428485359365598,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.35; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p45": {
+  "value": 0.011604346818050521,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.45; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p55": {
+  "value": 0.013817932874624458,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.55; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p65": {
+  "value": 0.01570506728658027,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.65; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p75": {
+  "value": 0.0173190445825639,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.75; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p85": {
+  "value": 0.01895079741245895,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.85; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "albedo.concrete.0p511MeV.alpha_cos_0p95": {
+  "value": 0.020353843557497576,
+  "unit": "1/sr",
+  "note": "differential dose albedo per steradian at exit cosine 0.95; dose albedo of a semi-infinite concrete wall for a normal 0.511 MeV beam, the book's own Monte Carlo (400000 histories, settings A-647 tag c; physics list as for the buildup keys); NO published albedo table was retrieved (U-325), so this is a computed value",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "removal.H.per_mass": {
+  "value": 0.5990443886396539,
+  "unit": "cm2/g",
+  "note": "hydrogen removal cross section per unit mass INFERRED from a water value of 0.1030 /cm (Lamarsh and Baratta 2001, Table 10.4, tag b) and the oxygen row of ORNL-RSIC-26 Table A-1 (tag b); measured value 0.598 +- 0.03 (AECD-3978, Table 2, tag b)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "removal.concrete.sigma_R.H_0.005wt": {
+  "value": 0.08747668080489168,
+  "unit": "1/cm",
+  "note": "removal cross section of NIST concrete composition with the hydrogen mass fraction replaced; element values from ORNL-RSIC-26 Table A-1 (tag b); hydrogen from removal.H.per_mass (tag m); density 2.30 g/cm3 (tag a)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "removal.concrete.sigma_R.H_0.01wt": {
+  "value": 0.09396072810673246,
+  "unit": "1/cm",
+  "note": "removal cross section of NIST concrete composition with the hydrogen mass fraction replaced; element values from ORNL-RSIC-26 Table A-1 (tag b); hydrogen from removal.H.per_mass (tag m); density 2.30 g/cm3 (tag a)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "removal.concrete.sigma_R.H_0.015wt": {
+  "value": 0.10044477540857322,
+  "unit": "1/cm",
+  "note": "removal cross section of NIST concrete composition with the hydrogen mass fraction replaced; element values from ORNL-RSIC-26 Table A-1 (tag b); hydrogen from removal.H.per_mass (tag m); density 2.30 g/cm3 (tag a)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "removal.concrete.sigma_R.H_0.022wt": {
+  "value": 0.10952244163115027,
+  "unit": "1/cm",
+  "note": "removal cross section of NIST concrete composition with the hydrogen mass fraction replaced; element values from ORNL-RSIC-26 Table A-1 (tag b); hydrogen from removal.H.per_mass (tag m); density 2.30 g/cm3 (tag a)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ },
+ "removal.concrete.sigma_R.H_0.03wt": {
+  "value": 0.11989691731409552,
+  "unit": "1/cm",
+  "note": "removal cross section of NIST concrete composition with the hydrogen mass fraction replaced; element values from ORNL-RSIC-26 Table A-1 (tag b); hydrogen from removal.H.per_mass (tag m); density 2.30 g/cm3 (tag a)",
+  "tag": "m",
+  "source": "Chapter 33 model",
+  "retrieved": "2026-12-03"
+ }
+}

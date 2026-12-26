@@ -1,0 +1,68 @@
+# رادیوداروسازی، GMP و آزمایشگاه‌های کنترل کیفیت {#sec-ch58}
+
+<!--
+  Chapter 58 (v5, readability standard). Companion: companion/ch58/. Log: outline/plans/ch58-rewrite.md.
+  Ids (ledger only, never in reader text): A-1140...A-1159, A-1620...A-1624 (register group rpharm58), U-570...U-579.
+  Scope: arithmetic of one teaching batch; no recipe, procedure, pharmacopoeial or clean-room limit, medical advice
+  or statement that anything is good enough. EU GMP Annex 1 (2022) and Annex 3 (2008) opened in part.
+-->
+
+{{< include /chapters/58/_58-a-goals.qmd >}}
+
+## نظریه {#sec-ch58-theory}
+
+{{< include /chapters/58/_58-b-map.qmd >}}
+
+{{< include /chapters/58/_58-c-line.qmd >}}
+
+{{< include /chapters/58/_58-d-people.qmd >}}
+
+{{< include /chapters/58/_58-d-transfer.qmd >}}
+
+{{< include /chapters/58/_58-d-conflict.qmd >}}
+
+{{< include /chapters/58/_58-e-iso.qmd >}}
+
+{{< include /chapters/58/_58-e-filter.qmd >}}
+
+{{< include /chapters/58/_58-e-test.qmd >}}
+
+{{< include /chapters/58/_58-f-qual.qmd >}}
+
+{{< include /chapters/58/_58-g-qcflow.qmd >}}
+
+{{< include /chapters/58/_58-g-qcdecay.qmd >}}
+
+{{< include /chapters/58/_58-h-release.qmd >}}
+
+{{< include /chapters/58/_58-h-dispense.qmd >}}
+
+{{< include /chapters/58/_58-i-area.qmd >}}
+
+{{< include /chapters/58/_58-e-em.qmd >}}
+
+{{< include /chapters/58/_58-f-frame.qmd >}}
+
+{{< include /chapters/58/_58-g-lab.qmd >}}
+
+{{< include /chapters/58/_58-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch58-examples}
+
+{{< include /chapters/58/_58-m-examples.qmd >}}
+
+{{< include /chapters/58/_58-u-homayoun.qmd >}}
+
+{{< include /chapters/58/_58-w-pitfalls.qmd >}}
+
+{{< include /chapters/58/_58-w2-summary.qmd >}}
+
+{{< include /chapters/58/_58-x-exercises.qmd >}}
+
+{{< include /chapters/58/_58-v1-data.qmd >}}
+
+{{< include /chapters/58/_58-v-tools.qmd >}}
+
+{{< include /chapters/58/_58-y-references.qmd >}}
+
+{{< include /chapters/58/_58-z-scope.qmd >}}

@@ -1,0 +1,19 @@
+% Chapter 13: the slowest pole (magnitude of its real part, 1/s) of the HRR
+% with feedback against power, log-log: hand second-order model (prompt
+% jump, one group, one node), full one-node and full two-node models.
+% Data: diagrams/data/ch13-poles.csv (l_poles.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1e-3, xmax=100,
+      ymin=5e-7, ymax=0.1, xlabel={توان ($\mathrm{MW}$)},
+      ylabel={قدر مطلق کندترین قطب ($\mathrm{s^{-1}}$)}]
+    \addplot[s1, mark=*] table[x=P, y=hand, col sep=comma] {data/ch13-poles.csv};
+    \addplot[s2, mark=square*] table[x=P, y=one, col sep=comma] {data/ch13-poles.csv};
+    \addplot[s3, mark=triangle*] table[x=P, y=two, col sep=comma] {data/ch13-poles.csv};
+    \legend{{مدل ساده درجه دو}, {یک گره، شش گروه}, {دو گره، شش گروه}}
+    \draw[sLimit] (axis cs:10,5e-7) -- (axis cs:10,0.1);
+    \node[note, anchor=east] at (axis cs:9,2e-6) {توان کامل، ده مگاوات};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

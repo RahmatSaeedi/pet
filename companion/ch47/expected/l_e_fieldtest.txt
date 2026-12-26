@@ -1,0 +1,30 @@
+square footings, D = 0.76 m, gamma = 15.5 kN/m3, phi = 32 deg
+Nq 23.2, Ngamma 30.2 (table); shape factors sq 1.625, sg 0.6
+  B m    qu kPa   Q calc kN   Q(150 mm)   calc/meas   Q(25 mm)   Q25/Q150
+  1.0       585        585        1740        0.34        850       0.49
+  1.5       655       1473        3400        0.43       1500       0.44
+  2.5       795       4970        7100        0.70       3600       0.51
+  3.0       865       7788        9625        0.81       4850       0.50
+friction angle that would match the 1 m footing .. 39.5 deg
+
+strip of the chapter: the same equation with three values of N_gamma
+  exact, rough base      N  14.75  weight  197.9  qu  516.5 kPa  qu/p  3.44
+  our upper bound        N  21.71  weight  291.2  qu  609.8 kPa  qu/p  4.07
+  table of the manual    N  22.40  weight  300.5  qu  619.1 kPa  qu/p  4.13
+upper bound over exact, both without surcharge .. 1.472
+
+the surcharge changes the zone: N_gamma depends on lambda = q/(gamma B)
+  lambda   0.1   formula  17.98   table of the paper  18.02
+  lambda   1.0   formula  24.04   table of the paper  23.89
+  lambda  10.0   formula  28.69   table of the paper  28.94
+lambda of our strip .............. 0.645
+N_gamma for it ................... 22.78
+qu ............................... 624 kPa
+qu/p ............................. 4.16
+true upper bound of the pair, 4 blocks: qu .. 675 kPa
+  qu/p ........................... 4.50
+surcharge ratio of the field footings, D/B: 0.76, 0.51, 0.30, 0.25
+three terms with the angles 27, 30, 33 deg (upper bound, 4 blocks; 8 at 30)
+   27  Nq  13.20  Ngamma  13.96  qu  415.7
+   30  Nq  18.40  Ngamma  21.71  qu  609.8
+   33  Nq  26.09  Ngamma  36.87  qu  946.4

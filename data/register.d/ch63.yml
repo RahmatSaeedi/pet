@@ -1,0 +1,82 @@
+# Chapter 63 overlay of the Homayoun register (adds keys only). Group da63 (design assurance, configuration
+# management and digital engineering). Ledger ids A-1240 ... A-1259 (this file uses A-1240 ... A-1258).
+#
+# PROVENANCE, stated once and plainly. NO standard, guide or regulation was OPENED while this chapter was
+# written: ISO 9001, ISO 10007, the ISO 19650 series, IEEE 828, ISO/IEC/IEEE 12207, IEC 61508 and the IAEA
+# management-system requirements (GSR Part 2) are NAMED as pointers and every statement about their
+# structure is RECALLED, hence (c) (D-937). Every defect probability, review effectiveness, revision rate,
+# fix-induced fraction, completeness fraction and cost below is INVENTED; none is an industry figure.
+# The ONE exception is group reviews_read (A-1242, tag b): counts read from the book's own reader-review
+# files in outline/plans, where the overlap m is the writer's judgement of "the same defect" (U-623).
+# Chapter 41 already teaches the arithmetic of margin stacks, the two-reviewer estimate with unequal
+# difficulty, escape through stages, traceability coverage, the stale-copy probability and the N2 matrix;
+# this chapter reads their register values by name where needed and does not redefine them.
+# Nothing here is a design value, an operating limit, a setpoint or an adequacy claim.
+#
+# Open items of this chapter (U-620 ... U-629, whole block; one overflow id, U-1080, documented below):
+#   U-620  ISO 9001 and ISO 10007 (quality management; configuration management guidelines) were NOT
+#          opened; named only, edition not stated because none was read
+#   U-621  IAEA GSR Part 2 (Leadership and Management for Safety, 2016) is in the source register on
+#          catalogue-page evidence; the document itself was NOT opened and no requirement text is used
+#   U-622  ISO 19650 (information management with BIM), IEEE 828, ISO/IEC/IEEE 12207 and the IFC data
+#          schema were NOT opened; named only
+#   U-623  the review counts of A-1242 come from outline/plans/*-review-*.md; the two reviewers of each
+#          chapter had DIFFERENT assignments by design, and the overlap m is the writer's reading
+#   U-624  every defect, detection, revision, completeness and fix-induced figure is invented; no
+#          measured rate of any facility or industry was read
+#   U-625  no BIM, CAD, version-control or clash-detection tool was run or read; the chapter models the
+#          arithmetic of such tools, not any tool's behaviour
+#   U-626  Chapter 62 (rewrite) was read, Chapter 64 was not yet rewritten; procurement, contracts, lot
+#          acceptance, construction quality, NDT and quality records are theirs
+#   U-627  the dependency graph, the configuration index and the turnover packages are invented for
+#          teaching and are not the Homayoun campus's documents
+#   U-628  the book holds no measured fix-induced defect rate; the only datum, 4 of 7 findings in one
+#          chapter's next review (the project record), is quoted as a pointer and not as a rate
+#   U-629  the effect of tool-to-tool exchange rounding on real coordinate sets was not measured; the
+#          lesson computes the arithmetic of rounding and truncation only
+#
+# Overflow id (block U-620 ... U-629 is full), taken from the overflow pool the coordinator named:
+#   U-1080 closed in the rewrite (2026-12-24): the common-cause lesson of Chapter 38 was read and is linked;
+#          Chapter 58 is no longer used
+
+da63:
+  title_fa:
+    "مقدارهای آموزشی فصل ۶۳ (تضمین طراحی، مدیریت پیکربندی و مهندسی دیجیتال)"
+  escape:
+    {value: {p_check: 0.60, q_common: 0.10, p_blind: 0.10, n_max: 8, target: 0.02}, unit: "-", tag: c, name_fa: "احتمال یافتن یک عیب در هر بازبینی، سهم عیب‌هایی که همه بازبینی‌ها با یک علت مشترک کم‌بین می‌شوند، احتمال یافتن در آن حالت، بیشترین شمار بازبینی جدول و فرار هدف", ledger: A-1240, note: "invented; the pair (q_common, p_blind) is the mixture of Chapter 58 and p_blind = 0 is the beta-factor limit of Chapter 38; no review effectiveness of any real organisation is claimed"}
+  capture_demo:
+    {value: {n1: 30, n2: 24, m: 12, e1: 0.50, e2: 0.40, N_true: 60}, unit: "count, -", tag: c, name_fa: "یافته‌های دو بازبین فرضی و همپوشانی آن‌ها برای نشان‌دادن خطای معیار، و ورودی‌های شبیه‌سازی درست‌نمایی (اثربخشی هر بازبین و شمار واقعی عیب)", ledger: A-1241, note: "invented; the true N and the effectiveness are used only to check the delta-method standard error by sampling"}
+  reviews_read:
+    {value: {ch57: [4, 6, 2], ch58: [1, 7, 0], ch59: [7, 8, 3], ds9: [5, 6, 2]}, unit: "count", tag: b, name_fa: "شمار یافته‌های «باید اصلاح شود» بازبین ۱ و بازبین ۲ و شمار یافته‌های مشترک، برای فصل‌های ۵۷ و ۵۸ و ۵۹ و کارگاه ۹، به ترتیب [n1، n2، m]", ledger: A-1242, source: "outline/plans/ch57-review-1.md and ch57-review-2.md; ch58-review-1.md and ch58-review-2.md; ch59-review-1.md and ch59-review-2.md; ds9-review-1.md and ds9-review-2.md (sections MUST FIX); read 2026-12-04", note: "n1 and n2 are the numbered MUST items of each file; m is the number of items the writer judged to be the same defect found twice (U-623); the reviewers had different assignments by design"}
+  closure:
+    {value: {R0: 40.0, p_find: 0.55, q_fix: 0.15, series_open: [40, 25, 17, 11, 7, 5, 3], c_round: 1.0, c_escape: 25.0, target_open: 2.0}, unit: "count, -, cost units", tag: c, name_fa: "عیب‌های آغازین، احتمال یافتن هر دور، کسر عیب تازه ناشی از هر اصلاح، شمار عیب باز پس از هر دور در یک سری فرضی، هزینه یک دور و هزینه فرار یک عیب و هدف شمار باز", ledger: A-1243, note: "invented; the cost units carry no currency and Chapter 69 owns cost; series_open is a made-up burn-down used to practise the log-linear fit"}
+  verif:
+    {value: {n_req: 24, seed_note: "instance found by a seeded search and then fixed here", activities: [[4, 18, 21, 23], [8, 9, 10, 13, 16, 18, 24], [1, 6, 13, 14, 16, 17], [2, 5, 6, 8, 10, 13, 18, 19, 20], [5, 8, 9, 23], [4, 6, 8, 11, 14, 17, 21], [3, 7, 12, 15, 20, 22], [3, 7, 8, 10, 11, 12, 14, 17], [5, 6, 12, 14], [9, 11, 18, 20, 24]], kinds: [I, T, A, T, D, A, T, T, I, D], cost_units: [2.0, 5.0, 4.0, 7.0, 2.0, 6.0, 5.0, 8.0, 2.0, 4.0]}, unit: "-", tag: c, name_fa: "ماتریس راستی‌آزمایی آموزشی: ۲۴ الزام و ۱۰ فعالیت نامزد با فهرست الزام‌هایی که هر یک می‌بندد، نوع فعالیت (آزمون، تحلیل، بازرسی، نمایش) و هزینه فرضی", ledger: A-1244, note: "invented; a classroom instance with no real requirement behind any index"}
+  trace:
+    {value: {n_req: 30, n_design: 24, n_test: 20, links_per_req: 1.6, links_per_design: 1.3, seed: 63, q_break: 0.02, n_changes: [0, 10, 20, 50]}, unit: "count, -", tag: c, name_fa: "اندازه سه سطح الزام و طراحی و آزمون، میانگین پیوند هر سطر، دانه تولید ماتریس‌ها، احتمال شکستن یک پیوند در هر تغییر و شمار تغییرهای جدول", ledger: A-1245, note: "invented; the matrices are generated from the seed by the chapter program and are not the book's own trace matrices (those are Chapter 41's)"}
+  docs:
+    {value: {r_per_week: 0.05, tau_weeks: 2.0, T_stop_weeks: 1.0, holders: 40, decisions_per_week: 3.0, horizon_weeks: 52}, unit: "1/week, week, count", tag: c, name_fa: "آهنگ بازنگری یک سند، میانگین تأخیر هر دارنده در به‌روزکردن، سقف اجباری، شمار دارندگان، شمار تصمیم هفتگی هر دارنده و افق", ledger: A-1246, note: "invented; the stale-copy probability of Chapter 41 (A-809) is read by name and explained here as 1 - exp(-r tau)"}
+  baseline:
+    {value: {items: [SRC, SHD, WALL, STRM, FND, DOOR, DUCT, BIMG, TEST], n_rev: [3, 3, 3, 3, 2, 2, 3, 4, 2], fits: {SHD: {1: {SRC: [1]}, 2: {SRC: [2]}, 3: {SRC: [3]}}, WALL: {1: {SHD: [1]}, 2: {SHD: [2]}, 3: {SHD: [3]}}, STRM: {1: {WALL: [1]}, 2: {WALL: [2]}, 3: {WALL: [3]}}, FND: {1: {STRM: [1, 2]}, 2: {STRM: [3]}}, DOOR: {1: {WALL: [1]}, 2: {WALL: [2]}}, DUCT: {1: {WALL: [1]}, 2: {WALL: [2]}, 3: {WALL: [2]}}, BIMG: {1: {WALL: [1], STRM: [1], DUCT: [1]}, 2: {WALL: [2], STRM: [2], DUCT: [2]}, 3: {WALL: [2], STRM: [2], DUCT: [3]}, 4: {WALL: [3], STRM: [3], DUCT: [3]}}, TEST: {1: {BIMG: [1, 2, 3], DOOR: [1, 2]}, 2: {BIMG: [4], DOOR: [2]}}}, small: [SHD, WALL, DUCT, DOOR]}, unit: "-", tag: c, name_fa: "نُه سند، تعداد ویرایش هر کدام، و این‌که هر ویرایش با کدام ویرایش‌های سندهای دیگر جور است؛ و چهار سند درس", ledger: A-1247, note: "invented; edition r of a document fits ONLY the listed editions of the documents it was made from (replaces the 'at least' rule of the first draft, under which an old wall drawing passed with a new shield calculation)"}
+  merge:
+    {value: {N_files: 400, n_edit: 12, branches: 5, zipf_s: [0.0, 0.5, 0.8, 1.0], mc_n: 40000, mc_seed: 6301}, unit: "count, -", tag: c, name_fa: "شمار پرونده‌های یک مخزن، شمار ویرایش هر شاخه، شمار شاخه‌های هم‌زمان، نمای بخت‌گیری ویرایش‌ها (۰ یکنواخت) و پارامترهای شبیه‌سازی", ledger: A-1248, note: "invented; the Zipf-like popularity of files is a modelling choice, not a measurement of any repository"}
+  variants:
+    {value: {k_list: [10, 20, 30], seed: 6302, candidates: 40}, unit: "count", tag: c, name_fa: "شمار گزینه‌های دودویی پیکربندی در جدول، دانه ساخت مجموعه آزمون زوجی و شمار نامزدهای هر گام حریصانه", ledger: A-1249, note: "invented; the greedy covering construction is the chapter's own and is not a published tool's output"}
+  graph:
+    {value: {nodes: [SRC, SHD, WALL, STRM, FND, DOOR, DUCT, FAN, ELEC, BIMG, TEST, AB], edges: [[SRC, SHD], [SHD, WALL], [WALL, STRM], [WALL, DOOR], [WALL, DUCT], [WALL, BIMG], [STRM, FND], [STRM, BIMG], [DUCT, FAN], [DUCT, BIMG], [FAN, ELEC], [ELEC, BIMG], [DOOR, ELEC], [BIMG, DUCT], [BIMG, TEST], [TEST, AB], [BIMG, AB]], p_affect: 0.30, p_common: [0.15, 0.60], q_common: 0.3333333333333333, mc_n: 200000, mc_seed: 6303}, unit: "-", tag: c, name_fa: "گراف وابستگی دوازده سند (پیکان از سند به سندی که از آن ساخته می‌شود)، احتمال اثر هر پیکان، و دو جور تغییر کوچک و بزرگ با همان میانگین", ledger: A-1250, note: "invented; the edges are a teaching construction and are not the campus's documents (U-627)"}
+  chain:
+    {value: {A0_MBq: 6000.0, t_irr_h: 2.0, x_mm: 25.0, r_m: 0.09, u_A0: 0.05, u_t: 0.10, u_gamma: 0.02, u_mu: 0.03, u_x: 0.04, u_r: 0.02, m1: 0.03, m2: 0.10, mc_n: 200000, mc_seed: 6304}, unit: "MBq, h, mm, m, -", tag: c, name_fa: "ورودی‌های زنجیره سه مدل (فعالیت، آهنگ در پشت سرب، ضخامت لازم): فعالیت اشباع، زمان تابش، ضخامت و فاصله، نااطمینانی نسبی هر ورودی و خطای صورت مدل دو مرحله", ledger: A-1251, note: "invented; the gamma constant and the lead attenuation coefficient are read by name from Chapters 32 and 34, the half-life from the nuclear data"}
+  exchange:
+    {value: {digits: [0, 1, 2, 3], handoffs: [1, 3, 5, 10, 20], origin_km: [1.0, 10.0, 100.0], mc_n: 200000, mc_seed: 6305}, unit: "-, km", tag: c, name_fa: "شمار رقم اعشاری ذخیره در هر تبادل، شمار تبادل پشت‌سرهم، فاصله مبدأ مختصات و پارامترهای شبیه‌سازی", ledger: A-1252, note: "invented; a classroom model of repeated rounding and truncation"}
+  clash:
+    {value: {pairs_per_mm: 2.0, gap_from_mm: -30.0, gap_to_mm: 100.0, sigma_mm: 7.0, margins_mm: [0.0, 5.0, 10.0, 20.0, 30.0], we_hits: 90, we_same_cause: 48, we_false: 20}, unit: "1/mm, mm, count", tag: c, name_fa: "تعداد جفت شیء در هر میلی‌متر فاصله، بازه فاصله‌ها، پراکندگی جای هر شیء هنگام ساخت، حاشیه‌های جدول، و فهرست مثال حل‌شده", ledger: A-1253, note: "invented; gaps between neighbouring objects of the model are taken evenly spread, which is a counting model and not any tool's behaviour"}
+  tolerance:
+    {value: {contributors_mm: [1.5, 2.0, 2.0, 3.0, 1.0, 2.5, 1.5, 4.0], equal_t_mm: 2.0, n_list: [2, 3, 4, 6, 8, 12], mc_n: 400000, mc_seed: 6307, rho_list: [0.0, 0.25, 0.5, 1.0], offset_mm: 4.0, gaps_mm: [8.0, 12.0, 18.0]}, unit: "mm, count, -", tag: c, name_fa: "نیم‌پهنای رواداری هشت سهم یک زنجیره ابعادی، نیم‌پهنای سهم‌های برابر جدول، شمار سهم‌های جدول و همبستگی‌های نمونه", ledger: A-1254, note: "invented; each contributor is uniform on its band and the bands have no real part behind them"}
+  asbuilt:
+    {value: {c_doc: 0.999, m_docs: [100, 500, 2000], list_a: 1840, list_b: 1795, both: 1760, changes_per_week: 3.0, weeks: 40, capture: 0.85}, unit: "count, -, 1/week", tag: c, name_fa: "کامل‌بودن هر سند، شمار سندهای بسته، شمار اقلام دو فهرست مستقل و اشتراکشان، شمار تغییر میدانی در هفته، شمار هفته و احتمال ثبت هر تغییر در نقشه چون‌ساخت", ledger: A-1255, note: "invented; the two inventories are two lists of the same dossier compiled by two offices"}
+  turnover:
+    {value: {packages: [EL, CW, SD, VN, IN, WT, CV, HC, RP, PT], needs: {VN: [EL], IN: [EL], WT: [EL], CV: [EL, CW, SD], HC: [VN, EL, SD], RP: [VN, IN, WT], PT: [EL, VN, SD]}, c_pkg: [0.98, 0.95, 0.97, 0.92, 0.96, 0.99, 0.90, 0.93, 0.94, 0.97], punch_open: [60, 31, 17, 9, 5]}, unit: "-", tag: c, name_fa: "ده بسته تحویل و پیش‌نیاز هر یک، کامل‌بودن پرونده هر بسته و شمار اقلام باز فهرست نقص در پنج دور", ledger: A-1256, note: "invented; the packages are generic and carry no real sequence of the campus; commissioning readiness belongs to Chapter 65"}
+  opening:
+    {value: {n_faults: 100, n: 5, p_in: 0.60, q_between: 0.10, p_between: 0.10, other_between: 0.60, other_in: 0.10, better: 0.10, better_between: 0.10, vary: [0.10, 0.25, 0.50], vary_n: 20000, vary_seed: 6310, shape_rho: [0.1, 0.3]}, unit: "count, -", tag: c, name_fa: "معمای فصل: صد نقص، پنج بررسی، احتمال کشف نقص درون نقشه و نقص میان دو نقشه در بررسی تک‌به‌تک و در بررسی دوبه‌دو، اثر آموزش، و دامنه تغییر ورودی‌ها", ledger: A-1257, note: "invented; p_in, q_between and p_between equal p_check, q_common and p_blind of A-1240"}
+  wall:
+    {value: {old_cm: 203.0, new_cm: 216.0, duct_gap_mm: 100.0, lambda_new_cm: 15.0}, unit: "cm, mm", tag: c, name_fa: "ضخامت دیوار پیش و پس از تغییر (فصل‌های ۳۴ و ۴۱)، فاصله کانال هوا از دیوار پیشین و طول تضعیف تازه", ledger: A-1258, note: "203 cm and the 13 cm for lambda = 15 cm are Chapter 34's and Chapter 41's; the duct distance is invented"}

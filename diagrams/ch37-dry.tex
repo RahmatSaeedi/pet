@@ -1,0 +1,16 @@
+% Chapter 37: mean plate temperature of the core without water: adiabatic bound
+% and a case with heat loss. Data: data/ch37-dry.csv (figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=8, ymin=0, ymax=800, unbounded coords=discard,
+      xlabel={زمان پس از بی‌آب شدن ($\mathrm{min}$)}, ylabel={دمای میانگین صفحه‌ها ($^\circ\mathrm{C}$)}]
+    \addplot[s1, restrict y to domain=0:780] table[x=t_min, y=adiabatic, col sep=comma] {data/ch37-dry.csv};
+    \addplot[s2, restrict x to domain=0:8] table[x=t_min, y=lossy, col sep=comma] {data/ch37-dry.csv};
+    \draw[sLimit] (axis cs:0,582) -- (axis cs:8,582);
+    \node[note, anchor=south west] at (axis cs:0.1,588) {ذوب غلاف: $582$};
+    \node[note, anchor=east] at (axis cs:3.3,430) {کران بالا، بی‌دررو};
+    \node[note, anchor=north west] at (axis cs:4.6,240) {با اتلاف فرضی به هوا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

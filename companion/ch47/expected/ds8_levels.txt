@@ -1,0 +1,29 @@
+DS-VIII tasks 1 and 2: one ground motion, four invented classes
+class   per year   PGA g   P(once in 60 a)
+SC-A   2.0e-03   0.2464   0.1131
+SC-B   1.0e-03   0.3107   0.0582
+SC-C   4.0e-04   0.4222   0.0237
+SC-D   1.0e-04   0.6267   0.0060
+PGA of SC-D over SC-A ............ 2.544
+
+roof over ground, record of Ch 45 .. 2.497
+roof over ground, mean of 400 records .. 3.307
+4 Hz box over ground, same record .. 10.126
+4 Hz box over ground, mean of 400 .. 10.899
+tension starts at box acceleration .. 0.80 g
+same, on the ground; return period .. 0.320 g; 1096 a
+with the roof going down at half .. 0.571; on the ground 0.229 g
+SC-A tension then ................ 0.80 kN
+
+class  stiff: a g    T kN    V kN   4 Hz: a g    T kN    V kN   T(mean)
+SC-A      0.615     0.00    6.03      2.495   22.17   24.47     0.19
+SC-B      0.776     0.00    7.61      3.147   30.69   30.87     2.98
+SC-C      1.054     3.32   10.34      4.275   45.45   41.93     7.79
+SC-D      1.565    10.00   15.35      6.346   72.54   62.25    16.64
+
+building frequency scaled: 4 Hz box over ground
+  x 0.85      5.18
+  x 0.90      7.04
+  x 1.00     10.13
+  x 1.10     15.01
+  x 1.15     17.54

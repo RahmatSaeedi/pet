@@ -1,0 +1,14 @@
+Road 60 km/h; wait before injection 30 min; radius in km (0 = impossible)
+
+nuclide  T1/2 min  proc min  R F=2  R F=3  R F=5
+-------  --------  --------  -----  -----  -----
+N-13        9.958        25      0      0      0
+C-11        20.36        40      0      0      0
+Ga-68       67.71        60      0     17     67
+F-18        109.8        90      0     54    135
+Cu-64         762       360    372    818   1379
+Zr-89        4705       480   4195   6947  10414
+I-124        6013       480   5503   9021  13453
+
+radius at the 4 h road limit ..... 240 km
+F-18: transport time allowed, F=3 .. 54 min

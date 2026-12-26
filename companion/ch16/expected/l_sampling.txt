@@ -1,0 +1,22 @@
+Sampling: distance, event, group, direction, energy
+distance, xi = 0.5, meat G3 ...... 0.5798 cm
+distance, xi = 0.5, water G3 ..... 0.3569 cm
+mean free path meat G3 ........... 0.8364 cm
+
+Collision in water, group G2 (Sigma_t = 0.58582 1/cm):
+outcome            p  cumulative  freq 1e5
+-----------  -------  ----------  --------
+absorbed     0.00171     0.00171   0.00181
+stays in G2  0.75207     0.75378   0.75363
+to G3        0.24622     1.00000   0.24456
+outcome for xi = 0.3 ............. stays in G2
+outcome for xi = 0.9 ............. to G3
+
+isotropic mu: mean (exact 0) ..... +0.0000
+isotropic mu: mean mu^2 (exact 1/3) .. 0.3326
+
+Maxwellian energies (kT = 0.0253 eV) by rejection from e^(-E/1.5kT):
+envelope constant c (hand) ....... 1.2573
+efficiency 1/c (hand) ............ 0.7953
+efficiency observed .............. 0.7968
+mean energy / kT (exact 1.5) ..... 1.5033

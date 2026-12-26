@@ -1,0 +1,66 @@
+# معادله فعال‌سازی و بهینه‌سازی پرتودهی {#sec-ch25}
+
+<!--
+  Chapter 25 (v5, readability rewrite). Plan and status:
+  outline/plans/ch25-rewrite.md. Companion: companion/ch25/.
+  Ids of this chapter (ledger only, never in reader text): A-480...A-499,
+  U-240...U-249, D-250...D-259.
+-->
+
+{{< include /chapters/25/_25-a-goals.qmd >}}
+
+## نظریه {#sec-ch25-theory}
+
+{{< include /chapters/25/_25-b-map.qmd >}}
+
+{{< include /chapters/25/_25-c-rate.qmd >}}
+
+{{< include /chapters/25/_25-d-burnout.qmd >}}
+
+{{< include /chapters/25/_25-e-indirect.qmd >}}
+
+{{< include /chapters/25/_25-f-sa.qmd >}}
+
+{{< include /chapters/25/_25-g-impurity.qmd >}}
+
+{{< include /chapters/25/_25-h-optimum.qmd >}}
+
+{{< include /chapters/25/_25-i-routes.qmd >}}
+
+{{< include /chapters/25/_25-i2-extra.qmd >}}
+
+{{< include /chapters/25/_25-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch25-examples}
+
+{{< include /chapters/25/_25-m-we1.qmd >}}
+
+{{< include /chapters/25/_25-m-we2.qmd >}}
+
+{{< include /chapters/25/_25-m-we3.qmd >}}
+
+{{< include /chapters/25/_25-n-we4.qmd >}}
+
+{{< include /chapters/25/_25-n-we5.qmd >}}
+
+{{< include /chapters/25/_25-n-we6.qmd >}}
+
+{{< include /chapters/25/_25-n-we7.qmd >}}
+
+{{< include /chapters/25/_25-o-mc.qmd >}}
+
+{{< include /chapters/25/_25-o-record.qmd >}}
+
+{{< include /chapters/25/_25-u-homayoun.qmd >}}
+
+{{< include /chapters/25/_25-v-tools.qmd >}}
+
+{{< include /chapters/25/_25-w-pitfalls.qmd >}}
+
+{{< include /chapters/25/_25-w2-summary.qmd >}}
+
+{{< include /chapters/25/_25-x-exercises.qmd >}}
+
+{{< include /chapters/25/_25-y-references.qmd >}}
+
+{{< include /chapters/25/_25-z-scope.qmd >}}

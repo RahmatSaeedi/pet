@@ -1,0 +1,22 @@
+WE 24-4: Be block replacement planning (illustrative fluence)
+illustrative planning fluence .... 4.00e+22 n/cm2 (E > 1 MeV)
+front-face fluence per CDR year .. 1.307e+21 n/cm2
+relative fast flux of three rows .. 0.875 / 0.624 / 0.438
+A: front-row life, no row swap ... 30.6 a
+B: life with row swap (mean) ..... 41.5 a
+  B is an idealised limit: every block sees the three-row mean,
+  which only many swaps approach; one swap is modelled below (C)
+C: one swap at half the front-row life .. 15.3 a
+C: life with that swap ........... 38.3 a
+C: best single swap year ......... 20.4 a
+C: life with the best single swap .. 40.8 a
+C: middle-row life (never swapped) .. 43.0 a
+C: best-swap life beyond the horizon .. 0.8 a
+share  life A a  life B a  PV all  PV front  PV swap half  PV swap best
+-----  --------  --------  ------  --------  ------------  ------------
+1.0        30.6      41.5    27.0      12.0          22.5          11.1
+0.7        43.7      59.3     0.0       0.0           0.0           0.0
+0.5        61.2      83.0     0.0       0.0           0.0           0.0
+present values in relative units, rate 0.05, horizon 40 a;
+0 = no cost inside the horizon; methods compared, no plan chosen
+reported only: Petten / BR2 ...... 5.0e+22 / 6.4e+22 n/cm2

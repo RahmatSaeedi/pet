@@ -1,0 +1,21 @@
+Whole-core water density change, LEU (Table 5), void from 0.993
+rho g/cm3  void %  drho pcm  pcm per % void  $ per % void
+---------  ------  --------  --------------  ------------
+0.988        0.50    -147.5         -292.93       -0.4027
+0.975        1.81    -542.7         -299.39       -0.4115
+0.958        3.52   -1076.0         -305.28       -0.4196
+0.900        9.37   -3072.0         -328.01       -0.4509
+0.800       19.44   -7265.0         -373.79       -0.5138
+
+Local void of one element (Table 8, 5-group), per % void
+element  pcm/% at 0.95  pcm/% at 0.90
+-------  -------------  -------------
+SFE-2            12.63          12.71
+SFE-3            12.63          12.81
+SFE-4             9.08           9.01
+
+whole core at 0.90 (5-group) ..... -3025.0 pcm
+  per % void ..................... -322.99 pcm/%
+fuel elements in the core ........ 25
+mean local worth x elements ...... -2695.0 pcm
+  ratio to whole-core worth ...... 0.891

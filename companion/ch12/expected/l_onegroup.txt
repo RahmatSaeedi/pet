@@ -1,0 +1,18 @@
+lambda, mean-life weight ......... 0.07920 1/s
+lambda, yield weight ............. 0.44233 1/s
+
+rho $               model     T s  n(1 s)    n(10 s)    n(60 s)
+-----  ------------------  ------  ------  ---------  ---------
+0.1            six groups   94.28    1.15      1.355      2.431
+0.1    1 group, mean-life   113.7   1.121      1.213      1.883
+0.1        1 group, yield   20.41   1.166      1.812      20.99
+0.5            six groups   5.371   2.734      17.23  1.929e+05
+0.5    1 group, mean-life   12.65    2.16      4.401      229.2
+0.5        1 group, yield   2.285   3.066      157.5  5.034e+11
+0.9            six groups  0.3829   120.6  1.957e+12  9.974e+68
+0.9    1 group, mean-life   1.467   18.28       8439   5.35e+18
+0.9        1 group, yield  0.3071   187.1  1.003e+15  5.244e+85
+
+precursors per neutron, importance counted .. 2100
+mean delay, measured (U-235) ..... 12.96 s
+precursors per neutron, plain number .. 1932

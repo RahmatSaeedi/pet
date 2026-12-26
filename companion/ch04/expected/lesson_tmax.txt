@@ -1,0 +1,13 @@
+t_max, pure parent ............... 22.84 h
+A1(t_max), b A1(t_max) ........... 0.7865, 0.6893
+A2(t_max) ........................ 0.6893
+
+After an elution with efficiency 0.85, 24 h after the first
+A1 at this elution ............... 0.7770
+residual A2(0) = (1 - eta) A2(24 h) .. 0.1033
+K A1 = b A1 l2 / (l2 - l1) ....... 0.7492
+A2(0) / (K A1) ................... 0.1379
+t_max < 0 if A2(0)/A1 > b ........ 0.8764
+Mo/Tc: residual stays below b A1 if eta > .. 0.0911
+t_max, closed form ............... 21.43 h
+t_max, 1 ms grid search .......... 21.43 h

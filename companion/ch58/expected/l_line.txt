@@ -1,0 +1,30 @@
+One batch from the end of bombardment (10:00) to the campus door
+stage      min  clock  GBq at end  loss % stage  loss % start
+---------  ---  -----  ----------  ------------  ------------
+transfer     5  10:05       44.09          3.11          3.11
+synthesis   30  10:35       26.45         17.26         16.72
+dispense    14  10:49       24.21          8.46          6.78
+tests       26  11:15       20.55         15.14         11.11
+pack        15  11:30       18.69          9.04          5.63
+lambda ........................... 0.006315 1/min
+half-life ........................ 109.77 min
+cost of the next minute .......... 0.6295 %
+decay to the door ................ 0.5665
+yield without decay .............. 0.7251
+GBq at the end of synthesis ...... 26.45
+GBq at the door .................. 18.69
+MBq of one minute at the door .... 118
+gain at the door if 4 min are saved .. 2.56 %
+gain at the door if 10 min are saved .. 6.52 %
+gain at the door if 26 min are saved .. 17.84 %
+cost of one minute, C-11 ......... 3.3465 %
+cost of one minute, Ga-68 ........ 1.0185 %
+cost of one minute, F-18 ......... 0.6295 %
+cost of one minute, Cu-64 ........ 0.0909 %
+cost of one minute, Lu-177 ....... 0.0072 %
+14 days in half-lives ............ 183.7
+share left after 14 days ......... 5.17e-56
+atoms in 400 MBq ................. 3.801e+12
+longer chain of the exercise (A-1140):
+minutes, survival ................ 118, 0.4747
+start for 400 MBq, efficiency 0.55 .. 1532 MBq

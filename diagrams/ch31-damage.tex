@@ -1,0 +1,19 @@
+% Chapter 31: energies given to a silicon atom, log scale. Data: expected/l_h_extra.txt section 5.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, axis y line=none, ymajorgrids=false, xmajorgrids=true, height=44mm, width=130mm,
+      xmin=0.0005, xmax=1000000, ymin=0, ymax=3, xlabel={انرژی داده‌شده به یک اتم سیلیکون (الکترون‌ولت)},
+      xtick={0.001,1,1000,1000000}, xticklabels={$10^{-3}$,$1$,$10^{3}$,$10^{6}$}]
+    \addplot[draw=none, fill=c5!10] coordinates {(36,0)(36,2.9)(1000000,2.9)(1000000,0)} \closedcycle;
+    \draw[sLimit] (axis cs:36,0) -- (axis cs:36,2.9);
+    \fill[c3] (axis cs:0.00169,0.8) circle (2.4pt);
+    \fill[c1] (axis cs:752,0.8) circle (2.4pt);
+    \fill[c2] (axis cs:66900,0.8) circle (2.4pt);
+    \node[note, anchor=south] at (axis cs:0.02,1.0) {برخورد نوترون حرارتی\\ $0.0017$};
+    \node[note, anchor=south] at (axis cs:752,1.0) {پس‌زنی گیراندازی\\ تا $752$};
+    \node[note, anchor=south] at (axis cs:95000,1.0) {نوترون $1$\\ مگاالکترون‌ولت\\ $67\,000$};
+    \node[note, anchor=east] at (axis cs:30,2.45) {آستانه جابه‌جایی اتم، $36$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

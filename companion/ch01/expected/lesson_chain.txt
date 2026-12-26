@@ -1,0 +1,16 @@
+One injection of 250 MBq in the campus PET centre
+
+stage             t_i min   eta_i
+----------------  -------  ------
+transfer                5  0.9500
+synthesis              30  0.7251
+dispense+QC            40  0.9800
+on-site transfer        5  1.0000
+syringe residual        0  0.9500
+
+total time T ..................... 80 min
+lambda T ......................... 0.5052
+exp(-lambda T) ................... 0.6034
+product of yields ................ 0.6414
+chain factor Phi ................. 0.3870
+required A_EOB ................... 646 MBq

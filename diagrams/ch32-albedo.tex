@@ -1,0 +1,14 @@
+% Chapter 32: room coefficient c = phi A / S: measured, calculated, our balance (l_h_cyc.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=64mm, width=120mm, xmode=log, xmin=0.4, xmax=20, ymin=0, ymax=6.4, xtick={0.5,1,2,5,10}, xticklabels={$0.5$,$1$,$2$,$5$,$10$}, xlabel={انرژی نوترون چشمه ($\mathrm{MeV}$)}, ylabel={ضریب $c$}]
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c1] coordinates {(0.52,2.80) (2.8,2.09) (2.8,2.54) (3.35,1.72) (14.1,1.33)};
+    \addplot[only marks, mark=square*, mark size=2.2pt, color=c2] coordinates {(0.52,3.95) (2.8,3.24) (2.8,3.38) (3.35,2.87) (14.1,1.76)};
+    \draw[c4, line width=1pt, dash pattern=on 6pt off 2pt] (axis cs:0.4,5.36) -- (axis cs:20,5.36);
+    \node[note, anchor=south west] at (axis cs:0.45,5.42) {بیلان این فصل: $5.4$};
+    \node[note, anchor=north] at (axis cs:0.62,2.6) {اندازه‌گیری};
+    \node[note, anchor=south] at (axis cs:0.66,4.1) {حساب ترابرد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

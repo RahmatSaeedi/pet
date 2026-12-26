@@ -1,0 +1,47 @@
+Lesson e-griess: oxide on the HRR plates (final thermal state, Ch 19-21)
+mean heat flux q'' (Ch 19 plates) .. 22.93 W/cm2
+hot-spot flux q'' (Ch 21, 1.4 x 1.5 x 1.2) .. 57.78 W/cm2
+film coefficient h (Ch 20/21 mean) .. 17011 W/(m2 K)
+mean plate: T_b mid-height ....... 42.81 C
+mean plate: T_s = T_b + q''/h .... 56.29 C
+hot spot: T_b (half the hot rise) .. 46.08 C
+hot spot: T_s (Ch 21 wall maximum) .. 79.50 C
+hot spot, mixed method: T_s ...... 89.04 C
+Griess validity: q'' from ........ 3.15 MW/m2
+HRR hot-spot q'' ................. 0.578 MW/m2
+  Griess extrapolated in flux by .. 5.45 x
+hot cycle at power (DS-II) ....... 792.2 h
+fuel residence at power .......... 9631 h
+plate       pH  1 cycle um  residence um
+-----  -------  ----------  ------------
+mean       5.0        1.75         12.20
+mean   5.7-7.0        4.73         33.05
+hot        5.0        4.38         30.59
+hot    5.7-7.0       11.87         82.86
+mixed      5.0        6.18         43.13
+mixed  5.7-7.0       16.73        116.83
+Pawel, mean: residence ........... 0.505 um
+Pawel, hot: residence ............ 0.729 um
+Pawel validity: velocity from .... 25 m/s
+HRR channel velocity (Ch 20/21) .. 3.064 m/s
+  Pawel extrapolated in velocity by .. 8.16 x
+HRR channel velocity (Ch 13) ..... 3.40 m/s
+10 K: Griess, T_s 79.5 -> 89.5 C, life ratio .. 1.433
+10 K: Pawel, water +10 K at hot-spot flux, ratio .. 1.675
+Griess / Pawel, hot spot, 1 cycle .. 103
+Griess / Pawel, hot spot, life ... 114
+Comparison with the provisional state (Ch 13), base provisional
+provisional hot spot: T_s ........ 76.81 C
+provisional hot spot: Griess life .. 74.95 um
+final Griess life vs provisional .. +10.56 %
+provisional Griess life vs final, base final .. -9.55 %
+mixed Griess life vs provisional .. +55.9 %
+mixed Griess life vs final spec .. +41.0 %
+slope d ln x / dT = b / T^2 (provisional T) .. 0.0376 1/K
+  wall change, final - provisional .. +2.69 K
+  linear estimate slope x wall change .. +10.12 %
+  exponential estimate exp(...) - 1 .. +10.65 %
+Reference method (mixed, D-913c) at the hot spot, Griess pH 5.7-7
+reference method: Griess one cycle .. 16.73 um
+reference method: Griess life .... 116.83 um
+hand check: hot spot after 24 h .. 0.781 um

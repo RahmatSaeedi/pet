@@ -1,0 +1,18 @@
+EIR fresh LEU cell: D1 D2 Sa1 Sa2 nuSf1 nuSf2 S12
+  1.448  0.3069  0.006935  0.1241  0.006448  0.2287  0.02374
+L1^2 = D1/(Sa1 + S12) ............ 47.20 cm2
+L2^2 = D2/Sa2 .................... 2.473 cm2
+M^2 = L1^2 + L2^2 ................ 49.68 cm2
+fast share L1^2/M^2 .............. 0.950
+p = S12/(Sa1 + S12) .............. 0.7739
+k_inf from the two groups ........ 1.6364
+k_inf published (EIR) ............ 1.635652
+
+B^2 bare (R 22.72, H 60, d = 0) .. 1.3945e-02 1/cm2
+B^2 with 8 cm savings (ANL) ...... 7.8367e-03 1/cm2
+k, thermal L2 only, bare ......... 1.5811
+k, M2, bare ...................... 0.9663
+k, M2, 8 cm savings .............. 1.1773
+k, two-group, bare ............... 0.9582
+k, two-group, 8 cm savings ....... 1.1747
+ANL k_eff, fresh LEU core ........ 1.16830

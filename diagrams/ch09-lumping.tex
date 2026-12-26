@@ -1,0 +1,21 @@
+% Chapter 9: what the plate thickness does at fixed volume fractions: ln of
+% p, f and k_inf relative to the benchmark plate, in percent.
+% Data: data/ch09-lumping.csv (companion/ch09/lumping.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, xmin=0.11, xmax=4.6, ymin=-7, ymax=4.5, height=70mm,
+      xlabel={ضخامت مغز (mm)}, ylabel={تغییر نسبت به صفحه محک (درصد)},
+      xtick={0.1275,0.255,0.51,1.02,2.04,4.08},
+      xticklabels={$0.13$,$0.26$,$0.51$,$1.0$,$2.0$,$4.1$}, ytick={-6,-4,-2,0,2,4}]
+    \addplot[s1, mark=*, mark size=1.3pt, mark options={solid}] table[x=t_mm, y expr=100*ln(\thisrow{p}/0.93295), col sep=comma] {data/ch09-lumping.csv};
+    \addplot[s2, mark=square*, mark size=1.3pt, mark options={solid}] table[x=t_mm, y expr=100*ln(\thisrow{f}/0.90362), col sep=comma] {data/ch09-lumping.csv};
+    \addplot[sInk, line width=1.8pt] table[x=t_mm, y expr=100*ln(\thisrow{k}/1.72637), col sep=comma] {data/ch09-lumping.csv};
+    \draw[sLimit] (axis cs:0.51,-7) -- (axis cs:0.51,4.3);
+    \node[note, anchor=east, text=cInk] at (axis cs:0.49,3.6) {صفحه محک};
+    \node[note, anchor=south, text=cInk] at (axis cs:2.2,2.6) {گریز از تشدید، $p$};
+    \node[note, anchor=north east, text=cInk] at (axis cs:2.9,-3.7) {بهره‌گیری حرارتی، $f$};
+    \node[note, anchor=west, text=cInk] at (axis cs:2.5,0.55) {$k_\infty$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

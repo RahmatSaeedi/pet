@@ -1,0 +1,19 @@
+1. Chopped cosine, H = 60 cm, H_ext = 76 cm
+axial average / midplane (model) .. 0.7627
+ANL trap centre avg/midplane BOL .. 0.7627
+ANL trap centre avg/midplane EOL .. 0.7627
+midplane / axial average ......... 1.3111
+
+2. Cell buckling of the ANL calculation
+recomputed (pi/H)^2 + (j0/R)^2 ... 7.83681e-03 cm^-2
+published ........................ 7.83670e-03 cm^-2
+relative difference .............. +1.4e-05
+
+3. Two-group k of the bare cylinder with that buckling
+k (EIR constants, fresh) ......... 1.17474
+ANL x-y keff, fresh core ......... 1.16830
+difference (pcm) ................. +644
+
+4. Axial savings convention against two-group water savings
+benchmark convention ............. 8.0 cm
+two-group water savings (WE 10-1) .. 8.96 cm

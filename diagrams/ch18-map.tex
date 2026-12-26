@@ -1,0 +1,20 @@
+% Chapter 18 map: six stations, right to left, two rows; the optional lesson
+% on a dashed line.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{st/.style={draw=#1, fill=#1!9, rounded corners=2pt, line width=0.8pt, minimum width=42mm, minimum height=19mm, align=center, inner sep=1.5mm},
+           dp/.style={draw=cInkB, densely dashed, fill=white, rounded corners=2pt, line width=0.6pt, minimum width=42mm, align=center, inner sep=1.2mm, font=\footnotesize, text=cInk}}
+  \node[st=c4] (a) at (10.4,0) {\textbf{از نوترون تا تپ}\\[0.5mm] \footnotesize واکنش تبدیل، تکثیر گازی،\\ \footnotesize بازده شمارنده};
+  \node[st=c4] (b) at (5.2,0) {\textbf{رآکتور پرتوان}\\[0.5mm] \footnotesize محفظه شکافت، حالت جریان،\\ \footnotesize حالت کمپبل، پنجره شار};
+  \node[st=c3] (c) at (0,0) {\textbf{از شمارش تا نتیجه}\\[0.5mm] \footnotesize زمان مرده، زمینه،\\ \footnotesize حد آشکارسازی};
+  \node[st=c2] (d) at (0,-3.2) {\textbf{ورقه‌های فعال‌سازی}\\[0.5mm] \footnotesize آهنگ واکنش، نسبت کادمیم،\\ \footnotesize بازسازی طیف};
+  \node[st=c1] (e) at (5.2,-3.2) {\textbf{در همه قلب}\\[0.5mm] \footnotesize پیمایش، تله شار،\\ \footnotesize آشکارساز خودتوان};
+  \node[st=c5] (f) at (10.4,-3.2) {\textbf{عدد و اعتماد به آن}\\[0.5mm] \footnotesize بودجه، خطای مشترک،\\ \footnotesize گزارش یک شار};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+  \node[dp] (e1) at (5.2,-5.1) {گرمایش گاما};
+  \draw[cInkB, densely dashed] (e) -- (e1);
+  \node[note, anchor=east] at (12.5,-5.1) {خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

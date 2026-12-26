@@ -1,0 +1,22 @@
+Order statistics: runs needed so that the r-th largest of n runs
+bounds the gamma-quantile of the output with confidence beta
+gamma  beta  n (r=1)  n (r=2)  n (r=3)
+-----  ----  -------  -------  -------
+0.95   0.95       59       93      124
+0.95   0.90       45       77      105
+0.99   0.95      299      473      628
+0.90   0.90       22       38       52
+0.95   0.99       90      130      165
+
+Confidence that the maximum of n runs bounds the 95th percentile
+n    binomial sum  1 - gamma^n
+---  ------------  -----------
+10        0.40126      0.40126
+20        0.64151      0.64151
+30        0.78536      0.78536
+45        0.90056      0.90056
+58        0.94895      0.94895
+59        0.95151      0.95151
+60        0.95393      0.95393
+100       0.99408      0.99408
+(the two columns are the same formula for r = 1: consistency)

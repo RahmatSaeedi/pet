@@ -1,0 +1,43 @@
+1500 random sets for each range, seed 5151; shares in percent of the sets
+--- every input within +-10 %
+  wrong direction already before                 0     0.0
+  both: cell air to the laboratory            1229    81.9
+  both, and neither of the two alone          1198    79.9
+  new fan on its own duct: reversed              0     0.0
+  common duct alone: reversed                   31     2.1
+  cell flow held: reversed                       0     0.0
+  common duct alone: cell above outside       1358    90.5
+  margin laboratory minus cell smaller        1500   100.0
+  cell fan delivers less                      1500   100.0
+  cell lower against outside than before      1500   100.0
+  the same, and reversed                      1229    81.9
+  reversed sets, share to the laboratory: 5 % 9, median 74, 95 % 100
+  reversed sets, cell fan blown backwards: 37 %
+--- every input within +-25 %
+  wrong direction already before                 0     0.0
+  both: cell air to the laboratory             922    61.5
+  both, and neither of the two alone           618    41.2
+  new fan on its own duct: reversed              1     0.1
+  common duct alone: reversed                  304    20.3
+  cell flow held: reversed                       0     0.0
+  common duct alone: cell above outside       1043    69.5
+  margin laboratory minus cell smaller        1500   100.0
+  cell fan delivers less                      1500   100.0
+  cell lower against outside than before      1500   100.0
+  the same, and reversed                       922    61.5
+  reversed sets, share to the laboratory: 5 % 13, median 100, 95 % 100
+  reversed sets, cell fan blown backwards: 62 %
+--- every input within +-50 %
+  wrong direction already before                 1     0.1
+  both: cell air to the laboratory             785    52.3
+  both, and neither of the two alone           356    23.7
+  new fan on its own duct: reversed            160    10.7
+  common duct alone: reversed                  416    27.7
+  cell flow held: reversed                      11     0.7
+  common duct alone: cell above outside        895    59.7
+  margin laboratory minus cell smaller        1500   100.0
+  cell fan delivers less                      1500   100.0
+  cell lower against outside than before      1371    91.4
+  the same, and reversed                       714    47.6
+  reversed sets, share to the laboratory: 5 % 15, median 100, 95 % 100
+  reversed sets, cell fan blown backwards: 74 %

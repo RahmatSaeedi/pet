@@ -1,0 +1,24 @@
+The puzzle: same quantity for both curves
+heat capacity of the plates Cf ... 60.17 kJ/K
+plate time constant Cf/hA ........ 0.0836 s
+
+Curve 1: 1.50 $ insertion with the benchmark shutdown
+peak power ....................... 148.5 MW
+full width at half maximum ....... 33.2 ms
+energy to the peak ............... 2.98 MJ
+energy to 1.2 s .................. 5.97 MJ
+mean plate rise if none escaped .. 95 K
+mean plate rise, model ........... 64 K
+hottest clad, hot channel ........ 157.8 C
+time the hot clad is above saturation .. 86 ms
+
+Curve 2: core without water, 5 minutes after it is bare
+time after shutdown .............. 1.198 h
+decay power ...................... 0.1069 MW
+power ratio curve 1 / curve 2 .... 1389
+energy in 5 minutes .............. 31.7 MJ
+energy ratio curve 2 / curve 1 ... 5.3
+energy given to the plates, curve 1 .. 5.70 MJ
+energy ratio, given to the plates .. 5.6
+curve 2 has released as much as curve 1 after .. 56 s
+mean plate rise if none escaped .. 527 K

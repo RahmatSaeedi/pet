@@ -1,0 +1,17 @@
+LEU slow ramp 0.09 $/s from 1 W, no feedback (HRR families)
+quantity                          this model  ANL (feedback)
+--------------------------------  ----------  --------------
+time to 12 MW (problem level), s       11.51           11.87
+minimum period, s                    0.08249            0.11
+peak power, MW                         16.54            12.4
+time of peak, s                        11.54           11.89
+energy to 12 MW level, MJ              1.098           4.239
+energy to peak, MJ                     1.525           4.549
+inserted reactivity at 12 MW ..... 1.0360 $
+net reactivity at peak ........... 0.966 $
+
+Same problem with the U-235 data sets
+set                  t 12 MW s  peak MW  E peak MJ
+-------------------  ---------  -------  ---------
+U-235 ENDF/B-VIII.0      11.49    16.21      1.599
+U-235 Keepin             11.62    16.52      1.533

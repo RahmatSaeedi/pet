@@ -1,0 +1,46 @@
+Lesson c: band and rod
+band stress (MPa) ................ 0.250
+band strain ...................... 0.250
+band modulus (MPa) ............... 1.000
+rod area (mm2) ................... 78.54
+rod stress (MPa) ................. 124.9
+rod strain ....................... 6.243e-04
+concrete strain at f_ct (1e-6) ... 89.3
+cooling that gives it when fully held (K) .. 8.93
+Lesson c-bend: plank, 1.0 m cantilever, 200 x 50 mm, 1 kN at the end
+sigma = 6 M/(b t^2) (MPa) ........ 12.00
+Lesson c2: pool wall
+  h  3.5 m: p   34.32 kPa F   60.07 kN/m M   70.08 s  0.187
+  h  7.0 m: p   68.65 kPa F  240.26 kN/m M  560.61 s  1.495
+same water on the vault-thick wall (MPa) .. 0.817
+Lesson d2: bathtub 1.5 m long, 0.3 m deep; pool
+T1 bathtub (s) ................... 1.858
+T1 bathtub shallow 2l/sqrt(gh) (s) .. 1.749
+T1 pool (s) ...................... 3.624
+T1 pool deep-water rule 2 pi/sqrt(g k) (s) .. 3.580
+Lesson e: times
+  t 0.300 m: t2/a    1.24 d   t2/(pi2 a)   0.126 d
+  t 1.000 m: t2/a   13.78 d   t2/(pi2 a)   1.396 d
+  t 1.500 m: t2/a   31.00 d   t2/(pi2 a)   3.141 d
+  t 2.029 m: t2/a   56.71 d   t2/(pi2 a)   5.746 d
+Lesson e: slice of 10 cm, one hour
+Fo = a dt/dx2 .................... 0.302
+heat stored per K in the slice (kJ/m2) .. 202.4
+Lesson e: heat leaving the outer face, share of the steady 20.4 W/m2
+  day  1.0: 0.003
+  day  2.0: 0.092
+  day  4.3: 0.500
+  day  9.4: 0.900
+Lesson e2: free wall, 18 K across 1.5 m, 7 m tall
+curvature (1/m) .................. 1.20e-04
+lean of the free top, kappa h^2/2 (mm) .. 2.94
+moment that keeps it straight (kN m/m) .. 590.6
+own weight at the base (MPa) ..... 0.158
+pendulum with the period of the pool (m) .. 3.26
+Lesson i5: vault wall, stress added step by step, R 0.4
+largest compression while heating (MPa) .. -0.839
+tension added while cooling (MPa) .. 2.070
+final (MPa) ...................... 1.231
+heat made per m2 of wall (MJ/m2) .. 249
+still in the wall at the mean peak (MJ/m2) .. 154
+free shortening of a 10 m wall, mean peak (mm) .. 3.75

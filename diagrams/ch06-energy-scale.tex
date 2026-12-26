@@ -1,0 +1,45 @@
+% Chapter 6: the energy scale of reactor neutrons (log axis, 1 meV to 10 MeV)
+% as the ruler of one neutron's life: born at the right, slowed to the left.
+% Range limits: the IAEA benchmark groups (0.625 eV and 5.531 keV). Under the
+% axis: speed and wavelength of the same energy from v = sqrt(2E/m) and
+% lambda = h/(mv) (lesson b-energy, companion/ch06/lesson_energy.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1.22cm, y=1cm]
+  % x = log10(E/eV): -3 ... 7
+  \fill[c1!13] (-3,0) rectangle (-0.204,2.3);
+  \fill[c3!13] (-0.204,0) rectangle (3.743,2.3);
+  \fill[c2!13] (3.743,0) rectangle (7,2.3);
+  \node[font=\small\bfseries, text=cInk] at (-1.6,1.95) {حرارتی};
+  \node[font=\small\bfseries, text=cInk] at (1.77,1.95) {اپی‌ترمال};
+  \node[font=\small\bfseries, text=cInk] at (5.37,1.95) {سریع};
+  \draw[sLimit] (-0.204,0) -- (-0.204,2.3);
+  \draw[sLimit] (3.743,0) -- (3.743,2.3);
+  \node[note, anchor=south] at (-0.204,2.3) {$0.625\ \mathrm{eV}$};
+  \node[note, anchor=south] at (3.743,2.3) {$5.53\ \mathrm{keV}$};
+  % the road
+  \draw[flow, line width=1.6pt, draw=c2] (6.1,0.75) -- (-1.35,0.75);
+  \fill[c2] (6.30,0.75) circle (1.6mm);
+  \fill[c1] (-1.60,0.75) circle (1.6mm);
+  \node[note, anchor=south] at (6.18,0.92) {شکافت};
+  \node[note, anchor=south] at (-1.75,0.92) {هم‌دما با آب};
+  \node[note, anchor=north] at (1.77,0.68) {کند شدن};
+  % axis
+  \draw[cInkB, line width=0.7pt] (-3,0) -- (7,0);
+  \foreach \x in {-3,...,7} \draw[cInkB, line width=0.5pt] (\x,0) -- (\x,-0.12);
+  \foreach \x/\l in {-3/10^{-3},-2/10^{-2},-1/0.1,0/1,1/10,2/10^{2},3/10^{3},4/10^{4},5/10^{5},6/10^{6},7/10^{7}}
+    \node[font=\footnotesize, text=cInkB, anchor=north] at (\x,-0.12) {$\l$};
+  \node[note, anchor=west] at (7.15,-0.35) {انرژی ($\mathrm{eV}$)};
+  % speed and wavelength at four energies
+  \foreach \x/\v/\w in {-1.597/{2.2\ \mathrm{km/s}}/{0.18\ \mathrm{nm}},
+                         0/{13.8\ \mathrm{km/s}}/{29\ \mathrm{pm}},
+                         3/{437\ \mathrm{km/s}}/{0.90\ \mathrm{pm}},
+                         6.301/{19600\ \mathrm{km/s}}/{20\ \mathrm{fm}}}{
+    \draw[cRule, line width=0.5pt] (\x,-0.62) -- (\x,-0.92);
+    \node[font=\footnotesize, text=cInk] at (\x,-1.15) {$\v$};
+    \node[font=\footnotesize, text=cInk] at (\x,-1.72) {$\w$};
+  }
+  \node[note, anchor=west] at (7.15,-1.15) {سرعت};
+  \node[note, anchor=west] at (7.15,-1.72) {طول موج};
+\end{tikzpicture}}
+\end{document}

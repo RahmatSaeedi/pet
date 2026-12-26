@@ -1,0 +1,10 @@
+Start-up step: radial finite volumes against the lumped model
+centre steady (this model) ....... 163.84 C
+time to 63.2 % of the centre rise .. 12.3 s
+lumped tau ....................... 11.1 s
+diffusion time R^2 rho cp / kappa .. 52.9 s
+centre at 10 s ................... 108.01 C
+centre at 30 s ................... 154.43 C
+centre at 60 s ................... 163.26 C
+centre at 120 s .................. 163.92 C
+centre at 300 s .................. 163.93 C

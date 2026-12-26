@@ -1,0 +1,13 @@
+Q ................................ 3.8561e+04 Bq/s
+busiest-sector frequency f ....... 0.10
+sector width 2 pi x / 16 ......... 196.35 m
+
+class  share  u m/s  H eff   sz m  chi_sec s/m3  C_class Bq/m3
+-----  -----  -----  -----  -----  ------------  -------------
+B       0.08  2.160  46.38  60.00     2.326e-05      7.002e-03
+C       0.17  4.464  36.38  38.14     1.514e-05      9.811e-03
+D       0.45  5.896  34.10  22.68     9.813e-06      1.688e-02
+E       0.15  4.407  36.50  13.04     1.410e-06      8.056e-04
+F       0.15  3.660  38.44   6.96     3.745e-11      2.135e-08
+annual mean concentration, sum over classes .. 3.4495e-02 Bq/m3
+largest single class contribution: D, share of the sum 0.489

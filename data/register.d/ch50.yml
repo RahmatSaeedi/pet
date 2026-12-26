@@ -1,0 +1,64 @@
+# Chapter 50 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group ch50: values of Chapter 50 (water chemistry and purification of
+# the pool and the primary loop). Ledger ids A-980 ... A-994 (A-995 ... A-999 unused).
+# Rewritten 2026-12-24: the equilibrium constants, diffusion coefficients, the ionic product
+# of water, the deuterium abundance, the lake transfer velocity and G(H2) were read in opened
+# free sources (tag b, source named); what was not found in an opened source stays tag c.
+# Nothing here is a water-chemistry specification, a limit, a set point, a changeout
+# criterion, a filter rating or a release figure.
+# Open items: U-490 ... U-499 (ledger only).
+
+ch50:
+  title_fa: "ورودی‌های فصل ۵۰ (شیمی آب و تصفیه)"
+  kw_iapws:
+    {value: {n: 6, alpha0: -0.702132, alpha1: 8681.05, alpha2: -24145.1, beta0: 0.813876, beta1: -51.4471, beta2: -0.469920, g0: 0.61415, g1: 48251.33, g2: -67707.93, g3: 10102100.0, Mw: 18.015268, test_T_K: 300.0, test_rho: 1.0, test_pKw: 13.906672}, unit: "see release", tag: b, name_fa: "ثابت یونش آب: ضریب‌های رابطه IAPWS", ledger: A-980, source: "IAPWS R11-24 (2024), Revised Release on the Ionization Constant of H2O, Eqs. (2)-(4), Table 1; check value of Table 2", retrieved: "2026-12-24"}
+  water_ion:
+    {value: {dH_kJ_mol: 56.4, T_ref_C: 25.0}, unit: "kJ/mol, C", tag: b, name_fa: "آنتالپی یونش آب برای رابطه وانت‌هوف", ledger: A-980, source: "PHREEQC database phreeqc.dat (USGS), H2O = OH- + H+", retrieved: "2026-12-24", note: "used only for the constant-enthalpy derivation; the lessons use the IAPWS equation"}
+  diffusion:
+    {value: {H: [9.31e-9, 838.0, 1], Na: [1.33e-9, -180.0, 1], Ca: [7.92e-10, 34.0, 2], OH: [5.27e-9, 487.0, 1], HCO3: [1.18e-9, -291.0, 1], Cl: [2.033e-9, 216.0, 1], SO4: [1.07e-9, 94.6, 2], CO2: [1.92e-9, -120.0, 0], O2: [2.35e-9, 0.0, 0]}, unit: "m2/s at 25 C; K; charge number", tag: b, name_fa: "ضریب پخش یون‌ها در ۲۵ درجه و پارامتر دمایی آن", ledger: A-981, source: "PHREEQC database phreeqc.dat (USGS), -dw entries; temperature form of its header: Dw(TK) = Dw exp(a/TK - a/298.15) x viscosity ratio", retrieved: "2026-12-24"}
+  ion_cond:
+    {value: {M_Na_g_mol: 22.99, M_Cl_g_mol: 35.45, temp_coeff_per_K: 0.02}, unit: "g/mol; 1/K", tag: c, name_fa: "جرم مولی سدیم و کلر و ضریب دمایی دستگاه", ledger: A-981, note: "molar masses and the usual 2 % per degree of the meter, recalled"}
+  co2_air:
+    {value: {logKH: [10.5624, -2.3547e-2, -3972.8, 0.0, 5.8746e+5, 1.9194e-5], logK_CO3_CO2: [464.1965, 0.09344813, -26986.16, -165.75951, 2248628.9, 0.0], logK_CO3_HCO3: [107.8871, 0.03252849, -5151.79, -38.92561, 563713.9, 0.0]}, unit: "log10 K = A1 + A2 T + A3/T + A4 log10 T + A5/T^2 + A6 T^2", tag: b, name_fa: "کربن دی‌اکسید در آب: ثابت هنری و ثابت‌های یونش", ledger: A-982, source: "PHREEQC database phreeqc.dat (USGS), CO2(g) and the CO3-2 reactions", retrieved: "2026-12-24"}
+  co2_partial:
+    {value: 4.2e-4, unit: atm, tag: c, name_fa: "فشار جزئی کربن دی‌اکسید هوا", ledger: A-982, note: "rounded present-day outdoor air; a closed hall can hold more"}
+  al_species:
+    {value: {Al3: 0.0, AlOH: -5.0, AlOH2: -10.1, AlOH3: -16.9, AlOH4: -22.7, gibbsite: 8.11, amorphous: 10.8, dH_AlOH: 11.49, dH_AlOH2: 26.9, dH_AlOH3: 39.89, dH_AlOH4: 42.3, dH_gibbsite: -22.8, dH_amorphous: -26.5}, unit: "log10 K at 25 C; kcal/mol", tag: b, name_fa: "گونه‌های آلومینیم در آب و حلالیت دو هیدروکسید آن", ledger: A-983, source: "PHREEQC database phreeqc.dat (USGS), Al species and phases Gibbsite and Al(OH)3(a)", retrieved: "2026-12-24"}
+  al_level:
+    {value: 1.0e-6, unit: "mol/L", tag: c, name_fa: "سطح آموزشی مقایسه برای غلظت آلومینیم", ledger: A-983, note: "only a drawing level for the key al.window_width_at_threshold; not a limit"}
+  pit:
+    {value: {dV_V: 0.3, Cl_bulk_ueq_L: 0.5, O2_mol_cm3: 2.0e-7, delta_cm: 0.05}, unit: "V, ueq/L, mol/cm3, cm", tag: c, name_fa: "حفره آموزشی: ولتاژ در آب، کلرید آب، اکسیژن آب و ضخامت لایه ساکن", ledger: A-984, note: "teaching values; no measurement"}
+  corrosion:
+    {value: {j_uniform_uA_cm2: 0.1}, unit: "uA/cm2", tag: c, name_fa: "چگالی جریان خوردگی یکنواخت آلومینیم برای حساب بار یونی", ledger: A-985, note: "chosen so that the penetration is about one micrometre per year; not a measured corrosion rate"}
+  resin_eq:
+    {value: {K_Na_H: 1.5, y_end: 0.05, C0_cation_only_eq_L: 1.0e-3, resin_to_solution_ratio: 0.01}, unit: "-, -, eq/L, -", tag: c, name_fa: "تعادل تعویض یونی آموزشی: ضریب گزینش‌پذیری، کسر سدیم رزین، غلظت آب ورودی و نسبت حجم رزین به آب", ledger: A-986, note: "teaching values; selectivity coefficients of real resins vary with loading and concentration"}
+  mtz:
+    {value: {t_mt_s: 3.0}, unit: s, tag: c, name_fa: "زمان انتقال جرم ناحیه جبهه در بستر رزین آموزشی", ledger: A-987, note: "teaching value; sets the width of the front as mass-transfer time times superficial velocity"}
+  co2_lake:
+    {value: {k600_cm_h: 2.07}, unit: "cm/h", tag: b, name_fa: "ضریب انتقال گاز در سطح دریاچه بی‌باد (عدد اشمیت ۶۰۰)", ledger: A-988, source: "Cole and Caraco (1998), Limnol. Oceanogr. 43:647-656, Eq. (5): k600 = 2.07 + 0.215 U10^1.7 cm/h", retrieved: "2026-12-24", note: "lakes, not an indoor pool"}
+  co2_transfer:
+    {value: {kL_low_m_s: 1.0e-6, kL_high_m_s: 2.0e-5}, unit: "m/s", tag: c, name_fa: "ضریب انتقال جرم سطح استخر برای کربن دی‌اکسید: دو سر گستره آموزشی", ledger: A-988, note: "teaching range around the lake value"}
+  makeup:
+    {value: {makeup_uS_cm: 1.0, lam_mean_S_cm2_eq: 100.0}, unit: "uS/cm, S cm2/eq", tag: c, name_fa: "آب جبرانی: رسانندگی و رسانندگی هم‌ارز میانگین", ledger: A-989, note: "teaching make-up water of 1 uS/cm"}
+  filter:
+    {value: {lam_f_per_cm: 3.0, depth_cm: 1.0, area_m2: 0.5, bed_mm: 10.0, k_clean_m2: 1.0e-12, alpha_cake_m_kg: 5.0e+11}, unit: "1/cm, cm, m2, mm, m2, m/kg", tag: c, name_fa: "فیلتر آموزشی: ضریب جذب، ضخامت، سطح، تراوایی و مقاومت کیک", ledger: A-990, note: "teaching values"}
+  activation:
+    {value: {Co_wt_frac_steel: 1.0e-3}, unit: "-", tag: c, name_fa: "کسر وزنی کبالت در فولاد زنگ‌نزن", ledger: A-991, note: "recalled impurity level, used only in the inverse chain of lesson g4"}
+  hydrogen:
+    {value: {G_H2_per_100eV: 0.45, G_low: 0.3, G_high: 0.8}, unit: "molecules per 100 eV", tag: b, name_fa: "بازده تولید هیدروژن در پرتوکافت آب و رزین", ledger: A-992, source: "Radiation Studies with Argentine Ion Exchange Material, OSTI 799404: water 0.45, resin mixtures 0.3 to 0.8", retrieved: "2026-12-24"}
+  resin_dose:
+    {value: {absorbed_gamma_fraction: 0.1, bulk_density_kg_L: 0.7}, unit: "-, kg/L", tag: c, name_fa: "سهم جذب‌شده گاما در رزین و چگالی انبوه رزین", ledger: A-992, note: "teaching values"}
+  deuterium:
+    {value: 1.5574e-4, unit: "mole fraction of 2H in hydrogen", tag: b, name_fa: "کسر دوتریوم در هیدروژن آب", ledger: A-992, source: "USGS WRI 01-4222 (2002), Table 1, VSMOW reference water", retrieved: "2026-12-24", note: "inland tap water holds a few per cent less"}
+  pool_flux:
+    {value: 1.0e+10, unit: "n/(cm2 s)", tag: c, name_fa: "شار نوترون حرارتی میانگین آب بیرون قلب، برای آزمون حساسیت", ledger: A-992, note: "teaching order of magnitude"}
+  puzzle:
+    {value: {kappa_uS_cm: 2.5, days: 450.0, depth_still_m: 5.0, dust_mg_L: 1.0, grain_um: 10.0, rho_grain: 3000.0, soluble_fraction: 0.02, lam_soluble: 120.0, M_eq_soluble: 37.0}, unit: "uS/cm, d, m, mg/L, um, kg/m3, -, S cm2/eq, g/eq", tag: c, name_fa: "استخر معما: رسانندگی، زمان، عمق، غبار و ذره", ledger: A-993, note: "teaching numbers for a paper exercise built on IAEA TRS-418 Table 5.8 (conductivity 1.8 to 4.5 uS/cm on most days, racks immersed 1998-07-29)"}
+  resin_sites:
+    {value: {cation_eq_L: 1.85, anion_eq_L: 1.2}, unit: "eq/L", tag: b, name_fa: "ظرفیت رزین کاتیونی و آنیونی قوی", ledger: A-986, source: "IAEA NP-T-5.2 (2011), Tables 4 and 5: strong-acid resin in H form 1.85 eq/L, strong-base resins in OH form 1.0 to 1.3 eq/L", retrieved: "2026-12-24", note: "1.2 is chosen inside the printed range"}
+  contact:
+    {value: {C0_mmol_L: 1.0, sites_meq_L: 10.0}, unit: "mmol/L, meq/L", tag: c, name_fa: "یک تماس رزین با آب نمک: غلظت نمک و جای رزین برای هر لیتر آب", ledger: A-986, note: "teaching values"}
+  hanger:
+    {value: {plate_width_m: 0.10, gap_m: 0.02, lift_stress_Pa: 0.04, reflector_water_m3: 0.1}, unit: "m, m, Pa, m3", tag: c, name_fa: "آویز معما: پهنای ورق، فاصله دو ورق، تنش لازم برای بردن ذره ده میکرومتری؛ و حجم آب کنار قلب", ledger: A-993, note: "plate diameter 100 mm as the RA6 coupons (IAEA NP-T-5.2 Fig. 60); the other three are orders of magnitude, no measurement"}
+  we_pool:
+    {value: {V_m3: 60.0, A_m2: 12.0, T_C: 30.0, Q_p_m3_h: 2.0, eta: 0.85, kappa_eq_L: 1.9, V_bed_L: 10.0, load_eq_d: 0.03, t_mt_s: 4.0, steel_g_d: 0.2, Co_frac: 1.0e-3, V_core_m3: 0.02, phi: 2.0e+13, E_mm_d: 6.0, kappa_mk: 1.0, lam_mk: 100.0, j_uA_cm2: 0.05, A_al_m2: 15.0, K: 1.5, y: 0.10, C0: 2.0e-4}, unit: "mixed, see the worked examples", tag: c, name_fa: "استخر آموزشی مثال‌های حل‌شده", ledger: A-994, note: "teaching values of the worked examples; phi is a 2200 m/s flux"}

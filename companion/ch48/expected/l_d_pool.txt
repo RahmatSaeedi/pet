@@ -1,0 +1,26 @@
+The pool temperature the exchanger sets (hot side is C_min)
+effectiveness .................... 0.5202
+steady approach T_in - T_sec = dT_h (1-eps)/eps .. 8.000 K
+lumped conductance G = eps C_h /(1-eps) .. 1.2500 MW/K
+pool M cp (Chapter 22) ........... 830.0 MJ/K
+time constant tau = M cp / G ..... 664 s
+tau in minutes ................... 11.07 min
+
+Secondary inlet temperature against the pool inlet temperature
+T_sec C   pool inlet C   hot out vs benchmark 38 C
+   20.0         28.00     -10.00 K
+   25.0         33.00      -5.00 K
+   30.0         38.00      +0.00 K
+   35.0         43.00      +5.00 K
+   40.0         48.00     +10.00 K
+
+Step of +10 K in the secondary inlet: pool inlet against time
+t min   T_in C   fraction of the step
+    0    38.00    0.000
+    5    41.64    0.364
+   10    43.95    0.595
+   20    46.36    0.836
+   30    47.34    0.934
+   60    47.96    0.996
+Euler 1 s, T at 10 min ........... 43.9519 C
+closed form, T at 10 min ......... 43.9492 C

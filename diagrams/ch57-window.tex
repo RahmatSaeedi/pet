@@ -1,0 +1,19 @@
+% Chapter 57: lead wall and glass window of equal transmission, and the field of view of an eye
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % top view, 1 m = 9 cm; glass 56 mm thick, 0.6 m wide; eye 0.5 m from outer face
+  \def\k{9}
+  \fill[c3!14] (0,0) -- ({0.539*0.74*\k},{0.74*\k}) -- ({-0.539*0.74*\k},{0.74*\k}) -- cycle;
+  \fill[c1!40, draw=c1] ({-0.3*\k},{0.5*\k}) rectangle ({0.3*\k},{0.5561*\k});
+  \fill[cInkB!70] ({0.3*\k},{0.528*\k}) rectangle ({0.62*\k},{0.5562*\k}); \fill[cInkB!70] ({-0.62*\k},{0.528*\k}) rectangle ({-0.3*\k},{0.5562*\k});
+  \draw[s3] (0,0) -- ({0.539*0.74*\k},{0.74*\k}); \draw[s3] (0,0) -- ({-0.539*0.74*\k},{0.74*\k});
+  \draw[densely dotted, cInkB] (0,0) -- (0,{0.74*\k});
+  \draw[fill=white, draw=cInk, line width=0.8pt] (0,0) ellipse (0.24 and 0.14); \fill[cInk] (0,0.03) circle (1.6pt);
+  \node[text=cInk, anchor=north] at (0,-0.2) {چشم روی محور پنجره};
+  \draw[draw=cInk] (0,1.7) arc[start angle=90, end angle=61.65, radius=1.7]; \node[text=cInk] at (0.55,2.05) {$28^\circ$};
+  \node[text=cInk] at (0,{0.528*\k}) {شیشه سرب‌دار: $56\ \mathrm{mm}$};
+  \node[text=cInk, anchor=west] at ({0.635*\k},{0.54*\k}) {سرب: $28\ \mathrm{mm}$};
+  \node[text=cInk] at (0,{0.65*\k}) {آنچه از یک جای چشم دیده می‌شود};
+\end{tikzpicture}}
+\end{document}

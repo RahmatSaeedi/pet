@@ -1,0 +1,89 @@
+# ارزیابی ساختگاه و مخاطرات خارجی {#sec-ch42}
+
+<!--
+  Chapter 42 (v5, readability rewrite). Plan and log:
+  outline/plans/ch42-rewrite.md. Companion: companion/ch42/.
+  Ids of this chapter (ledger only, never in reader text): A-820...A-835, U-410...U-413.
+-->
+
+{{< include /chapters/42/_42-a-goals.qmd >}}
+
+## نظریه {#sec-ch42-theory}
+
+{{< include /chapters/42/_42-b-map.qmd >}}
+
+### از رکورد تا منحنی {#sec-ch42-c}
+
+{{< include /chapters/42/_42-c-frame.qmd >}}
+
+{{< include /chapters/42/_42-c-poisson.qmd >}}
+
+{{< include /chapters/42/_42-c-known.qmd >}}
+
+{{< include /chapters/42/_42-c-shaking.qmd >}}
+
+{{< include /chapters/42/_42-d-gr.qmd >}}
+
+{{< include /chapters/42/_42-d-trunc.qmd >}}
+
+{{< include /chapters/42/_42-d-gmpe.qmd >}}
+
+{{< include /chapters/42/_42-d-geom.qmd >}}
+
+{{< include /chapters/42/_42-d-hazint.qmd >}}
+
+{{< include /chapters/42/_42-d-curve.qmd >}}
+
+{{< include /chapters/42/_42-d-uhs.qmd >}}
+
+{{< include /chapters/42/_42-d-risk.qmd >}}
+
+{{< include /chapters/42/_42-e-gumbel.qmd >}}
+
+{{< include /chapters/42/_42-e-fit.qmd >}}
+
+{{< include /chapters/42/_42-e-extrap.qmd >}}
+
+{{< include /chapters/42/_42-e-tail.qmd >}}
+
+### باد {#sec-ch42-f}
+
+{{< include /chapters/42/_42-f-wind.qmd >}}
+
+### آنچه از همسایگی می‌آید {#sec-ch42-g}
+
+{{< include /chapters/42/_42-g-aircraft.qmd >}}
+
+{{< include /chapters/42/_42-g-blast.qmd >}}
+
+{{< include /chapters/42/_42-g-met.qmd >}}
+
+{{< include /chapters/42/_42-g-screen.qmd >}}
+
+### داده و مقایسه {#sec-ch42-h}
+
+{{< include /chapters/42/_42-h-data.qmd >}}
+
+{{< include /chapters/42/_42-h-mcda.qmd >}}
+
+{{< include /chapters/42/_42-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch42-examples}
+
+{{< include /chapters/42/_42-m-examples.qmd >}}
+
+{{< include /chapters/42/_42-u-homayoun.qmd >}}
+
+{{< include /chapters/42/_42-w-pitfalls.qmd >}}
+
+{{< include /chapters/42/_42-w2-summary.qmd >}}
+
+{{< include /chapters/42/_42-x-exercises.qmd >}}
+
+{{< include /chapters/42/_42-v1-data.qmd >}}
+
+{{< include /chapters/42/_42-v-tools.qmd >}}
+
+{{< include /chapters/42/_42-y-references.qmd >}}
+
+{{< include /chapters/42/_42-z-scope.qmd >}}

@@ -1,0 +1,29 @@
+% Chapter 11, v5 map: eight questions, two rows, each row from right to left.
+% Dashed frames are supplementary lessons, under the question they belong to.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{q/.style={minimum width=33mm, minimum height=19mm, text width=30mm, align=center},
+           s/.style={note, draw=cInkB, densely dashed, rounded corners=2pt, text=cInk,
+                     minimum width=33mm, minimum height=6.5mm, text width=30mm, align=center}}
+  % ---------------- row 1 ----------------
+  \node[blkA, q] (a) at (12.6,0) {\textbf{۱. ارزش}\\ چرا تفریق دو $k$ برای هدف کوچک کافی نیست؟};
+  \node[blkC, q] (b) at (8.4,0) {\textbf{۲. اهمیت نوترون}\\ از کدام نوترون، نوترون‌های بیشتری حاصل می‌شود؟};
+  \node[blkB, q] (c) at (4.2,0) {\textbf{۳. عملگر الحاقی}\\ کدام وزن، تغییر ناشناخته شار را حذف می‌کند؟};
+  \node[blkD, q] (d) at (0,0) {\textbf{۴. نظریه اختلال}\\ رابطه دقیق و رابطه مرتبه اول چه فرقی دارند؟};
+  \node[s] at (8.4,-1.45) {پاسخ یک آشکارساز};
+  \node[s] at (4.2,-1.45) {ترانهاده در برنامه};
+  % ---------------- row 2 ----------------
+  \node[blkA, q] (e) at (12.6,-4.1) {\textbf{۵. ارزش هدف}\\ ارزش از چه عامل‌هایی ساخته می‌شود؟};
+  \node[blkC, q] (f) at (8.4,-4.1) {\textbf{۶. انتخاب جایگاه تابش}\\ بیشترین تولید برای هر واحد واکنش‌پذیری کجاست؟};
+  \node[blkB, q] (g) at (4.2,-4.1) {\textbf{۷. میله کنترل}\\ چرا ارزش میله‌ها جمع‌پذیر نیست؟};
+  \node[blkWarn, q] (h) at (0,-4.1) {\textbf{۸. حدود اعتبار}\\ کجا به رابطه مرتبه اول اعتماد نکنیم؟};
+  \node[s] at (4.2,-5.55) {اندازه‌گیری ارزش};
+  \node[s] at (0,-5.55) {کج‌شدن شار};
+  \node[s] at (0,-6.35) {قاعده مربع شار};
+  \node[s] at (0,-7.15) {ضریب حساسیت};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g); \draw[flow] (g) -- (h);
+  \draw[flow] (d.south) -- ++(0,-1.35) -| (e.north);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 8: 100 fission neutrons through two groups, endless fresh HRR cell.
+% Values from the published two-group constants (TECDOC-233 App. F-3):
+% Sa1 0.006935, S12 0.02374, nuSf1 0.006448, Sa2 0.1241, nuSf2 0.2287.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{bx/.style={draw=#1, fill=#1!9, rounded corners=2pt, line width=0.8pt, minimum width=36mm, minimum height=17mm, align=center}}
+  \node[bx=c2] (f) at (0,0) {\textbf{گروه سریع}\\ $\phi_1=3260\ \mathrm{cm}$};
+  \node[bx=c1] (t) at (0,-3.6) {\textbf{گروه حرارتی}\\ $\phi_2=624\ \mathrm{cm}$};
+  \draw[flow] (0,1.9) -- node[right, text=cInk] {۱۰۰ نوترون شکافت} (f);
+  \draw[flow] (f) -- node[right, text=cInk] {۷۷ کند می‌شوند} (t);
+  \draw[flow, draw=c5] (f) -- node[above, text=cInk] {۲۳ جذب} (-4.6,0);
+  \draw[flow, draw=c5] (t) -- node[above, text=cInk] {۷۷ جذب} (-4.6,-3.6);
+  \node[bx=c3, minimum width=32mm] (n) at (6.6,-1.8) {\textbf{نسل بعد}\\ ۱۶۴ نوترون};
+  \draw[flow, draw=c3] (f.east) -- node[above, sloped, text=cInk] {۲۱} (n.north west);
+  \draw[flow, draw=c3] (t.east) -- node[below, sloped, text=cInk] {۱۴۳} (n.south west);
+\end{tikzpicture}}
+\end{document}

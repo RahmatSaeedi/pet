@@ -1,0 +1,114 @@
+{
+ "air.use_free_L_min": {
+  "value": 128.33892944231692,
+  "unit": "L/min",
+  "note": "sum of five classroom consumers at 7.0 bar(g) (A-1102, A-1103, c); free air at 101325 Pa and 293.15 K (A-1100, c)",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "air.capacity_free_L_min": {
+  "value": 200.5295772536202,
+  "unit": "L/min",
+  "note": "use x (1+0.25) / (1-0.2); leak as share of output, growth (A-1103, c)",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "air.receiver_for_starts_m3": {
+  "value": 0.304779891228346,
+  "unit": "m3",
+  "note": "V = t_cycle Qc p_ref/(4 dp), 10.0 starts/h, window 1.0 bar (A-1103, c)",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "air.ride_through_s": {
+  "value": 2936.172593374608,
+  "unit": "s",
+  "note": "leakage not counted; receiver plus pipe 1.40 m3 down to 4.5 bar(g) at 0.55 of use (A-1103, c)",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "air.ride_through_with_leak_s": {
+  "value": 1872.3419436011993,
+  "unit": "s",
+  "note": "the same with an assumed leak of 40 L/min that does not stop with the compressor (0.2 of the capacity, A-1103, c); a measured leak decides between the two",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "air.condensate_g_per_m3_intake": {
+  "value": 13.217384707931595,
+  "unit": "g/m3",
+  "note": "intake 30.0 C, RH 0.6, cooler outlet 35.0 C (A-1104, c); psat from IF97 (tag b, Chapter 21)",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "pneumatic.steady_speed_m_s": {
+  "value": 31.11520198201817,
+  "unit": "m/s",
+  "note": "tube 60 m, bore 25 mm (Chapter 26), dp 0.35 bar (A-1106, c); Blasius from Chapter 20",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "pneumatic.transit_s": {
+  "value": 2.0141759739966942,
+  "unit": "s",
+  "note": "closed form with the air column mass included; same inputs; the model is not Chapter 26's assumed 4 s",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "gas.fills_per_cylinder": {
+  "value": 1958.3086157077878,
+  "unit": "1",
+  "note": "usable moles (Z = 1, A-1107, c; about 6 % fewer with NIST densities) over chamber plus dead volume at the Chapter 29 fill condition (tag c there)",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "gas.purge_litres_flow_through": {
+  "value": 7.959915140280227,
+  "unit": "L",
+  "note": "V ln(C0/C), perfectly mixed (A-1109, c)",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "gas.hole_release_m3_s": {
+  "value": 0.05635994090236859,
+  "unit": "m3/s",
+  "note": "choked N2, 3.0 mm at 50 bar, Cd 0.8 (A-1108, A-1110, c); gamma 1.4, within 0.1 % of NIST",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "gas.room_o2_steady_unlimited": {
+  "value": 0.12823078731361948,
+  "unit": "1",
+  "note": "well-mixed room 80 m3 at 4.0 ach (A-1110, c); an unlimited source: the lowest value the fraction tends to",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "lab.inert_cell_cylinders_per_year": {
+  "value": 121.81233599999999,
+  "unit": "1",
+  "note": "continuous purge over 8766 h (A-1111, c)",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ },
+ "crane.snatch_factor_2_m_min": {
+  "value": 1.1505335852505958,
+  "unit": "1",
+  "note": "1 + v/sqrt(g delta), delta 5.0 mm (A-1114, c); Chapter 44 assumes 1.15 on its own",
+  "tag": "m",
+  "source": "Chapter 56 teaching models (register group aux56, A-1100 ... A-1119, tag c; constants tag a)",
+  "retrieved": "2026-12-24"
+ }
+}

@@ -1,0 +1,24 @@
+Whittle-Forgan onset of flow instability, HRR hot channel
+heated diameter D_he ............. 4.708 mm
+heated length L_h ................ 600 mm
+L_h / D_he ....................... 127.4
+eta    diam.       R
+-----  -----  ------
+24.93   D_he  0.8364
+24.93    D_h  0.8480
+32.50   D_he  0.7968
+32.50    D_h  0.8105
+hot-channel rise at 10 MW ........ 16.168 K
+T_sat at outlet - T_in ........... 74.325 K
+OFI power ratio, eta 24.93 ....... 3.845
+  flow fraction at OFI (1/ratio) .. 0.2601
+  velocity at OFI ................ 0.797 m/s
+OFI power ratio, eta 32.50 ....... 3.663
+  flow fraction at OFI (1/ratio) .. 0.2730
+  velocity at OFI ................ 0.836 m/s
+eta D_he / L_h (eta 32.5), 1 - R .. 0.2550  0.2032
+  dR/R per d(eta)/eta = -(1-R) ... -0.2032
+Peclet G D c_p / k, D_he / D_h ... 94133 / 86285
+  at the OFI flow (eta 32.5) ..... 25698 / 23556
+Bowring eta = V dT_sub / q'' (min) .. 354 cm3 K/(W s)
+  ANL published (its own factors) .. 234

@@ -1,0 +1,13 @@
+% Chapter 34: lead against the goal (data/ch34-goal.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, xmin=0.009, xmax=2.5, ymin=0, ymax=40, xtick={0.0125,0.025,0.05,0.1,0.2,0.4,0.8}, xticklabels={$0.0125$,$0.025$,$0.05$,$0.1$,$0.2$,$0.4$,$0.8$}, xlabel={هدف $P$ ($\mathrm{mSv/a}$)، هر خط دو برابر خط قبل}, ylabel={سرب (میلی‌متر)}, xmajorgrids=true]
+    \addplot[s1] table[x=p, y=mc, col sep=comma] {data/ch34-goal.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(0.1,21.06) (0.05,25.56)};
+    \draw[c5, line width=0.8pt] (axis cs:0.1,21.06) -- (axis cs:0.05,21.06) -- (axis cs:0.05,25.56);
+    \node[note, anchor=east] at (axis cs:0.048,22.4) {$4.5\ \mathrm{mm}$};
+    \node[note, anchor=south west] at (axis cs:0.105,21.3) {$21.1\ \mathrm{mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

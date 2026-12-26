@@ -1,0 +1,250 @@
+{
+ "sample.upper_bound_zero_defects": {
+  "value": 0.13910834066826522,
+  "unit": "fraction",
+  "note": "exact binomial one-sided 95% upper bound on the defect fraction after 0 defects in n = 20 independent items (A-1265, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "sample.n_for_bound_zero_defects": {
+  "value": 59.0,
+  "unit": "count",
+  "note": "smallest n with 0 defects bounding the fraction by 0.05 at 95% (A-1265, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "sample.finite_population_upper_defects": {
+  "value": 15.0,
+  "unit": "count",
+  "note": "largest number of out-of-tolerance items among N = 120 not rejected at 95% after 0 found in n = 20, hypergeometric (A-1265, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "qual.posterior_competent_after_pass": {
+  "value": 0.7410146872260388,
+  "unit": "fraction",
+  "note": "Bayes: prior competent 0.6, coupon failure 0.02 and 0.12, all 6 coupons passed (A-1260, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "qual.passers_mean_defect_rate": {
+  "value": 0.04589853127739612,
+  "unit": "fraction",
+  "note": "posterior-weighted mean per-item failure rate of people who passed 6 coupons (A-1260, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "wp.units_at_risk_one_hold_per_package": {
+  "value": 111.92857142857144,
+  "unit": "units",
+  "note": "(h+1)/2 + h(1-p)/p with h = 120 units and hold catch probability 0.7 (A-1261, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "wp.units_at_risk_finest_hold": {
+  "value": 14.42857142857143,
+  "unit": "units",
+  "note": "same expression with h = 15 units (A-1261, c); 8 holds per 120-unit package",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "hold.escape_independent": {
+  "value": 0.06000000000000001,
+  "unit": "fraction",
+  "note": "product of (1-p_i), p_i = [0.6, 0.5, 0.7] (A-1262, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "hold.escape_common_cause": {
+  "value": 0.11535937500000001,
+  "unit": "fraction",
+  "note": "mixture, common condition probability 0.1 cutting each p_i to 0.25 of its value (A-1262, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "hold.stages_needed_common_cause": {
+  "value": 35.0,
+  "unit": "count",
+  "note": "equal stages of p = 0.5 needed for escape <= 1e-3 with the common-cause mixture (q = 0.1, factor 0.25; A-1262, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "pod.survivor_fraction_one_look": {
+  "value": 0.8408303796364052,
+  "unit": "fraction",
+  "note": "1 - Phi((ln median - ln a50)/sqrt(s_x^2 + s^2)): flaw median 1.0 mm, s_x 0.6, a50 2.0 mm, s 0.35 (A-1263, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "pod.critical_survivors_per_10000_flaws": {
+  "value": 0.9622156094485572,
+  "unit": "count",
+  "note": "flaws above 4.0 mm (classroom value) that survive one look, per 10000 flaws; Simpson integral (A-1263, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "pod.critical_escape_repeat_over_naive": {
+  "value": 10.221503447773088,
+  "unit": "ratio",
+  "note": "critical flaws escaping two looks of one method with a shared hidden factor (s_h = 0.25) over the naive independent product (A-1263, A-1264, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "pod.critical_escape_repeat_over_second_method": {
+  "value": 1.7458805271955251,
+  "unit": "ratio",
+  "note": "same repeat over a second method of other physics (a50 2.5 mm, s 0.4) with its own hidden factor (A-1264, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "fck.k_known_sigma": {
+  "value": 2.3163623082176947,
+  "unit": "ratio",
+  "note": "z_(1-p) + z_conf/sqrt(n), p = 0.05, confidence 0.95, n = 6 results, sigma known (A-1267, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "fck.k_unknown_sigma": {
+  "value": 3.7076836806886857,
+  "unit": "ratio",
+  "note": "noncentral-t tolerance factor, p = 0.05, confidence 0.95, n = 6 results, sigma estimated (A-1267, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "fck.required_mean_margin_sigmas": {
+  "value": 2.839553543992565,
+  "unit": "ratio",
+  "note": "(required mean - f_ck)/sigma = z_(1-p) + (z_conf + z_power)/sqrt(n); p = 0.05, confidence 0.95, power 0.9, n = 6 (A-1267, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "fck.mean_saved_when_sigma_halves": {
+  "value": 8.518660631977696,
+  "unit": "MPa",
+  "note": "required-mean margin saved when sigma falls from 6.0 MPa to 3 MPa at the multiplier above (A-1267, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "fck.fraction_below_when_sigma_underestimated": {
+  "value": 0.029176561290281153,
+  "unit": "fraction",
+  "note": "mean chosen for sigma = 4.0 MPa, true sigma = 6.0 MPa; fraction below f_ck = Phi(-margin/sigma_true) (A-1267, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "meas.false_accept_no_guard_band": {
+  "value": 0.010927818662618735,
+  "unit": "fraction",
+  "note": "probability a part is accepted and truly outside +-3.0 mm; process sd 1.5 mm, measurement sd 0.6 mm (A-1266, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "records.p_file_complete": {
+  "value": 0.9133082548301406,
+  "unit": "fraction",
+  "note": "q^m with q = 0.985 per record and m = 6 types (A-1269, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "records.p_dossier_complete_clustered": {
+  "value": 0.18964840463167792,
+  "unit": "fraction",
+  "note": "beta-binomial, N = 400 files, intra-class correlation 0.2, same marginal as the independent case (A-1269, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "records.audit_n_95_independent": {
+  "value": 34.0,
+  "unit": "count",
+  "note": "files to open at random for a 95 % chance to see one incomplete file, every file incomplete with the same chance (A-1269, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "records.audit_n_95_clustered": {
+  "value": 92.0,
+  "unit": "count",
+  "note": "the same, averaged over many lots that differ from each other with correlation 0.05; it says nothing on a random sample of one given lot (A-1269, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "trace.p_chain_intact": {
+  "value": 0.9684444338627706,
+  "unit": "fraction",
+  "note": "(1-e)^L with L = 8 links and e = 0.004 per link (A-1268, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "chart.arl0_exact": {
+  "value": 146.1035900320141,
+  "unit": "periods",
+  "note": "1/alpha, exact binomial, p0 = 0.04, n = 100 per period, 3-sigma limits (A-1270, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "chart.arl_after_shift": {
+  "value": 2.4242772197280127,
+  "unit": "periods",
+  "note": "1/P(signal) when the rate steps to 0.09 (A-1270, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "rework.retests_per_lot_all_repaired": {
+  "value": 42.35294117647059,
+  "unit": "count",
+  "note": "N p (1+adj)/(1-s): N = 200, p = 0.06, adj = 2, s = 0.15 (A-1271, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "rework.weld_metal_per_lot_all_repaired": {
+  "value": 4.941176470588235,
+  "unit": "kg",
+  "note": "repair attempts x 0.35 kg per attempt for the lot above (A-1271, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "rework.residual_defects_gate_over_screen_all": {
+  "value": 1.6549036786742986,
+  "unit": "ratio",
+  "note": "defects left per lot when a sample of 32 gates the screening, over screening every lot (POD 0.85); A-1271, c",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ },
+ "oversight.p_detect_review_sample": {
+  "value": 0.8781360281523302,
+  "unit": "fraction",
+  "note": "P(a review of n = 40 of N = 800 records draws at least one of 40 bad ones), hypergeometric (A-1273, c)",
+  "tag": "m",
+  "source": "Chapter 64 teaching models (register group build64, A-1260 ... A-1275, tag c; no code or standard was opened)",
+  "retrieved": "2026-12-24"
+ }
+}

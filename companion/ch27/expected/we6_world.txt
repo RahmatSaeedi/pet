@@ -1,0 +1,21 @@
+WE 27-6: world demand, 10 000 six-day Ci per week, ideal recovery
+T d  delay h  EOB Ci      F 1/s   P MW  U-235 g
+---  -------  ------  ---------  -----  -------
+3          0   45452  5.185e+16  1.673     5.25
+3         12   51564  5.882e+16  1.898     5.95
+3         24   58498  6.673e+16  2.153     6.75
+5          0   45452  3.840e+16  1.239     6.48
+5         12   51564  4.357e+16  1.405     7.35
+5         24   58498  4.943e+16  1.594     8.33
+7          0   45452  3.321e+16  1.071     7.84
+7         12   51564  3.767e+16  1.215     8.89
+7         24   58498  4.274e+16  1.379    10.09
+P = fission power in the targets during their irradiation;
+U-235 = fissioned in one weekly batch of that irradiation length
+
+reference case: P (T 5 d, delay 12 h) .. 1.405 MW
+reactor power (HRR benchmark) .... 10 MW
+P as a share of HRR power ........ 14.1 %
+energy of one batch .............. 7.03 MWd
+U-235 fissioned per MWd (Ch 14 basis) .. 1.0454 g
+check: batch energy x 1.0454 ..... 7.35 g

@@ -1,0 +1,19 @@
+meat Sigma_a, 2200 m/s (Ch 6) .... 1.579 1/cm
+meat half-thickness .............. 0.0255 cm
+Sigma_a a (optical half-thickness) .. 0.0403
+1 - exp(-Sigma_a a) .............. 0.0395
+centre/surface, two normal beams .. 0.9992
+centre/surface, isotropic, both faces .. 0.9692
+eps = surface/centre - 1, isotropic .. 0.0318
+ANL LEU BOL peaking (radial, local, R x L), separate regions
+case   radial  local  R x L
+-----  ------  -----  -----
+None    1.015  1.558  1.581
+CFE-1   1.314  1.332  1.750
+SFE-1   1.101  1.552  1.709
+SFE-3   1.440  1.427  2.055
+homogenized model, limiting SFE-1 .. 1.560
+q''' at the hot spot, meat basis .. 1862 W/cm3
+Ch 15 model: hottest element ..... r3c3
+  its burnup (% U-235) ........... 45
+  its R x L ...................... 1.876

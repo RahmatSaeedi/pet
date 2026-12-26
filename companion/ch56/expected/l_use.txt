@@ -1,0 +1,16 @@
+Annual laboratory gas and cylinders (A-1111)
+hours of instrument work per year .. 2000 h
+usable gas per cylinder .......... 8636 L
+
+use                    L/year  cylinders/y
+------------------  ---------  -----------
+carrier (N2 or He)       7200         0.83
+FID fuel (H2)            7200         0.83
+FID air               7.2e+04         8.34
+inert cell purge    1.052e+06       121.81
+
+total ............................ 1.138e+06 L/year
+inert-cell share of the volume ... 92.41 %
+inert-cell share without FID air .. 98.65 %
+instrument carrier / cell purge .. 0.00684
+cell purge at 0.2 L/min instead .. 12.18 cyl/y

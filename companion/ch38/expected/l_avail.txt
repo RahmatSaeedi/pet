@@ -1,0 +1,22 @@
+Chapter 5 on-site chain read by name (ram.cyclotron_*)
+MTBF ............................. 40 working days
+MTTR (central) ................... 1.2 working days
+A = MTBF/(MTBF+MTTR) ............. 0.97087
+Chapter 5 model availability_from_mtbf .. 0.97087
+days lost per 250 working days ... 7.28
+
+t d     u(t)  mean u over [0,t]
+---  -------  -----------------
+1    0.01678            0.00958
+5    0.02873            0.02243
+20   0.02913            0.02743
+40   0.02913            0.02828
+100  0.02913            0.02879
+250  0.02913            0.02899
+limit lam/(lam+mu) ............... 0.02913
+
+simulation of 4000 units, alternating exponential up/down, 250 d
+simulated mean down fraction ..... 0.02914
+standard error of that mean ...... 0.00026
+analytic time-average (same model) .. 0.02899
+difference in standard errors .... 0.60

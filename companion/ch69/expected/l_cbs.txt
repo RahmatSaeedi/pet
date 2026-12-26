@@ -1,0 +1,35 @@
+Cost breakdown of the cyclotron facility (A-1360; Mcu; constant money)
+line                     direct   epcm  owner    base
+-----------------------  ------  -----  -----  ------
+building_shell            3.600  0.540  0.331   4.471
+cyclotron_targets         4.800  0.720  0.442   5.962
+radiochemistry_hotcells   2.900  0.435  0.267   3.602
+services                  1.400  0.210  0.129   1.739
+qc_lab                    0.700  0.105  0.064   0.869
+install_commissioning     0.600  0.090  0.055   0.745
+total                    14.000  2.100  1.288  17.388
+
+direct ........................... 14.000 Mcu
+Chapter 5 capex of option B ...... 14.000 Mcu
+epcm on direct ................... 2.100 Mcu
+owner on direct + epcm ........... 1.288 Mcu
+base estimate (constant money) ... 17.388 Mcu
+base over direct ................. 1.2420
+check (1+f_epcm)(1+f_owner) ...... 1.2420
+
+Escalation of the three-year spend profile, mid-year convention
+year  share  factor  constant  of the day
+----  -----  ------  --------  ----------
+1      0.20  1.0149     3.478       3.529
+2      0.50  1.0453     8.694       9.088
+3      0.30  1.0767     5.216       5.616
+escalation factor ................ 1.04865
+base in money of the day ......... 18.234 Mcu
+escalation amount ................ 0.846 Mcu
+
+WBS groups against cost types (Mcu, base)
+WBS group  direct   epcm  owner    base   share
+---------  ------  -----  -----  ------  ------
+facility    5.000  0.750  0.460   6.210  0.3571
+process     8.400  1.260  0.773  10.433  0.6000
+project     0.600  0.090  0.055   0.745  0.0429

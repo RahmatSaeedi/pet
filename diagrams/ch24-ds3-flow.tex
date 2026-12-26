@@ -1,0 +1,28 @@
+% Chapter 24, design studio DS-III: eight tasks in order (right) fill four
+% sheets (left); the first measurement sends the reader back to the sheets.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{tk/.style={draw=c1, fill=c1!8, rounded corners=2pt, text width=60mm, align=center, minimum height=7.2mm},
+           sh/.style={draw=c2, fill=c2!9, rounded corners=2pt, text width=46mm, align=center}}
+  \foreach \k/\t in {
+    0/{۱. گرمای ده مگاوات را کدام دبی می‌برد؟},
+    1/{۲. داغ‌ترین نقطه دیواره کجاست؟},
+    2/{۳. تا هر آستانه چند برابر توان؟},
+    3/{۴. پس از خاموشی چه گرمایی می‌ماند؟},
+    4/{۵. کپسول تلوریم چقدر داغ می‌شود؟},
+    5/{۶. اکسید چقدر ضخیم می‌شود؟},
+    6/{۷. کدام قطعه‌ها در قلب می‌مانند؟},
+    7/{۸. کدام عددها با هم نمی‌خوانند؟}} {
+    \node[tk] (t\k) at (9.4,-1.0*\k) {\t};}
+  \foreach \u/\v in {t0/t1, t1/t2, t2/t3, t3/t4, t4/t5, t5/t6, t6/t7} \draw[flow] (\u) -- (\v);
+  \node[sh, minimum height=27mm] (s1) at (1.6,-1.0) {\textbf{برگه ۱}\\ گرما و آب};
+  \node[sh, minimum height=17mm] (s2) at (1.6,-3.5) {\textbf{برگه ۲}\\ پس از خاموشی، و هدف‌ها};
+  \node[sh, minimum height=27mm] (s3) at (1.6,-6.0) {\textbf{برگه ۳}\\ ماده‌ها پس از چند سال};
+  \node[sh, minimum height=8.5mm] (s4) at (1.6,-8.35) {\textbf{برگه ۴:} تصمیم و پرسش‌های باز};
+  \foreach \t/\y in {t0/0, t1/-1, t2/-2, t3/-3, t4/-4, t5/-5, t6/-6, t7/-7}
+    \draw[flow] (\t.west) -- (4.05,\y);
+  \draw[flow] (s3) -- (s4);
+  \draw[flowinfo] (s4.west) -- (-1.5,-8.35) -- node[left, text width=21mm, align=center] {وقتی اولین اندازه‌گیری رسید} (-1.5,-6.0) -- (s3.west);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+true L (Table 5.2 scaled to 1.7) .. 55.68 cm
+extrapolated side a~ ............. 123.37 cm
+transverse buckling 2(pi/a~)^2 ... 1.2969e-03 1/cm2
+1/L^2 (true) ..................... 3.225e-04 1/cm2
+true relaxation constant g ....... 0.04024 1/cm
+extrapolated height H~ ........... 201.69 cm
+readings ......................... 13
+
+Synthetic readings, phi(z)/phi(30 cm), 2 % noise
+z cm      30      40      50      60      70      80      90
+----  ------  ------  ------  ------  ------  ------  ------
+phi   1.0000  0.6864  0.4578  0.2958  0.1986  0.1322  0.0904
+z cm     100     110     120     130     140     150
+----  ------  ------  ------  ------  ------  ------
+phi   0.0597  0.0405  0.0257  0.0184  0.0118  0.0080
+
+g, pure exponential fit .......... 0.04036 1/cm
+g, sinh fit ...................... 0.04029 +/- 0.00015 1/cm
+
+L, exponential fit + buckling .... 54.9 cm
+L, sinh fit + buckling ........... 55.4 +/- 1.0 cm
+L if transverse leakage ignored .. 24.8 cm
+L if extrapolation ignored ....... 63.0 cm

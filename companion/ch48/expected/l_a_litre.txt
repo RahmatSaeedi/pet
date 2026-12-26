@@ -1,0 +1,19 @@
+Head along the loop (m of water, zero at the pool surface)
+   after core                       change   -2.632   head   -2.632
+   after suction pipe               change   -3.867   head   -6.499
+   after pump                       change  +25.000   head  +18.501
+   after exchanger                  change   -5.058   head  +13.442
+   after throttle valve             change   -6.162   head   +7.280
+   after return pipe and fittings   change   -7.280   head   +0.000
+suction pipe loss ................ 3.867 m
+pump below the surface ........... 11.5 m
+total pressure at the pump inlet .. 150.0 kPa abs
+velocity head in the pipe ........ 0.787 m
+static pressure at the pump inlet (what a wall gauge reads) .. 142.4 kPa abs
+total pressure at the pump outlet .. 393.5 kPa abs
+
+water in 100 m of pipe ........... 7.07 m3
+time in the pipe ................. 25.4 s
+time in a 60 s delay tank, volume .. 16.67 m3
+mean time in the pool V/Q ........ 720 s
+pipe water / pool water .......... 0.035

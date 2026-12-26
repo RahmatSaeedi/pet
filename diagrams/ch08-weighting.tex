@@ -1,0 +1,20 @@
+% Chapter 8: errors made by a 1/E weighting spectrum in a two-group set of the
+% HRR-like mixture. Light bars (err): 1/E only between the fine groups, the
+% resonances already averaged with the true flux. Dark bars (full): 1/E at every
+% energy, so no self-shielding.
+% Data: diagrams/data/ch08-weighting.csv (companion/ch08/figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=62mm, width=104mm, xbar, bar width=5mm, xmin=-80, xmax=375, ymin=-0.6, ymax=2.6,
+      ymajorgrids=false, xmajorgrids=true, y dir=reverse,
+      ytick={0,1,2}, yticklabels={جذب گروه سریع,انتقال به گروه حرارتی,$k_\infty$},
+      yticklabel style={text=cInk, font=\small}, xtick={0,100,200,300},
+      nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, /pgf/number format/fixed, /pgf/number format/precision=1},
+      xlabel={خطا با طیف وزن‌دهی $1/E$ (درصد)}]
+    \addplot[fill=c5!25, draw=c5] table[y=k, x=err, col sep=comma] {data/ch08-weighting.csv};
+    \addplot[fill=c5!80, draw=c5] table[y=k, x=full, col sep=comma] {data/ch08-weighting.csv};
+    \legend{$1/E$ فقط میان گروه‌های ریز, $1/E$ در همه انرژی‌ها}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

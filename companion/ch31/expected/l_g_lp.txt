@@ -1,0 +1,27 @@
+Teaching LP: silicon batches x, analysis batches y
+x        y  value
+----  ----  -----
+0.0    0.0    0.0
+0.0   12.0   48.0
+8.0    8.0   72.0
+12.0   0.0   60.0
+best corner x .................... 8.0
+best corner y .................... 8.0
+best value ....................... 72.0
+one more place hour: new value ... 73.000
+one more people hour: new value .. 73.000
+HiGHS dual of the place row ...... 1.000
+HiGHS dual of the people row ..... 1.000
+place hours against value (people hours fixed)
+place h  value
+-------  -----
+0          0.0
+12        24.0
+24        48.0
+36        60.0
+48        72.0
+60        84.0
+72        96.0
+84       108.0
+96       120.0
+108      120.0

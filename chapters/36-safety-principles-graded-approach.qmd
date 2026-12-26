@@ -1,0 +1,85 @@
+# اصول ایمنی رآکتورهای پژوهشی و رویکرد درجه‌بندی‌شده {#sec-ch36}
+
+<!--
+  Chapter 36 (v5, readability rewrite). Plan and log:
+  outline/plans/ch36-rewrite.md. Companion: companion/ch36/.
+  Ids of this chapter (ledger only, never in reader text): A-701...A-718, U-350...U-359.
+-->
+
+{{< include /chapters/36/_36-a-goals.qmd >}}
+
+## نظریه {#sec-ch36-theory}
+
+{{< include /chapters/36/_36-b-map.qmd >}}
+
+### چه باید کار کند، و چه در قلب هست؟ {#sec-ch36-c}
+
+{{< include /chapters/36/_36-c-functions.qmd >}}
+
+{{< include /chapters/36/_36-c-hazard.qmd >}}
+
+{{< include /chapters/36/_36-c-objective.qmd >}}
+
+### رویکرد درجه‌بندی‌شده: شدت کار متناسب با خطر {#sec-ch36-d}
+
+{{< include /chapters/36/_36-d-graded.qmd >}}
+
+{{< include /chapters/36/_36-d-index.qmd >}}
+
+### دفاع در عمق {#sec-ch36-e}
+
+{{< include /chapters/36/_36-e-did.qmd >}}
+
+{{< include /chapters/36/_36-e-states.qmd >}}
+
+### وقتی چیزی خراب می‌شود {#sec-ch36-f}
+
+{{< include /chapters/36/_36-f-single.qmd >}}
+
+{{< include /chapters/36/_36-f-redundancy.qmd >}}
+
+{{< include /chapters/36/_36-f-class.qmd >}}
+
+{{< include /chapters/36/_36-f-selflimit.qmd >}}
+
+### زمان، حاشیه و تحلیل {#sec-ch36-g}
+
+{{< include /chapters/36/_36-f-passive.qmd >}}
+
+{{< include /chapters/36/_36-e-dec.qmd >}}
+
+{{< include /chapters/36/_36-e-history.qmd >}}
+
+{{< include /chapters/36/_36-e-power.qmd >}}
+
+{{< include /chapters/36/_36-g-margin.qmd >}}
+
+{{< include /chapters/36/_36-g-analysis.qmd >}}
+
+### انسان، سازمان و آزمون {#sec-ch36-h}
+
+{{< include /chapters/36/_36-h-culture.qmd >}}
+
+{{< include /chapters/36/_36-h-surveil.qmd >}}
+
+{{< include /chapters/36/_36-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch36-examples}
+
+{{< include /chapters/36/_36-m-examples.qmd >}}
+
+{{< include /chapters/36/_36-u-homayoun.qmd >}}
+
+{{< include /chapters/36/_36-w-pitfalls.qmd >}}
+
+{{< include /chapters/36/_36-w2-summary.qmd >}}
+
+{{< include /chapters/36/_36-x-exercises.qmd >}}
+
+{{< include /chapters/36/_36-v1-data.qmd >}}
+
+{{< include /chapters/36/_36-v-tools.qmd >}}
+
+{{< include /chapters/36/_36-y-references.qmd >}}
+
+{{< include /chapters/36/_36-z-scope.qmd >}}

@@ -1,0 +1,22 @@
+The cell as a box: shell mass, footprint and floor load (A-1123)
+inner box 1.0 x 0.8 x 0.9 m; shell = four walls, roof, no floor
+case          material     mm  kg/m2  shell kg  foot m2  avg kPa  ring kPa
+------------  --------  -----  -----  --------  -------  -------  --------
+I-131 batch       lead   28.2    320      1359     0.90     14.7     127.3
+I-131 batch       iron   74.4    586      2694     1.09     24.2      91.1
+I-131 batch   concrete  243.9    561      3385     1.92     17.3      29.7
+F-18 100 GBq      lead   43.2    490      2135     0.96     21.7     128.6
+F-18 100 GBq      iron  116.7    919      4535     1.27     34.9      93.7
+F-18 100 GBq  concrete  376.6    866      6339     2.72     22.8      32.3
+
+I-131 lead: x1.00 thick, x1.00 mass, x1.00 foot (lead=1)
+I-131 iron: x2.64 thick, x1.98 mass, x1.20 foot (lead=1)
+I-131 concrete: x8.65 thick, x2.49 mass, x2.12 foot (lead=1)
+F-18 lead: x1.00 thick, x1.00 mass, x1.00 foot (lead=1)
+F-18 iron: x2.70 thick, x2.12 mass, x1.32 foot (lead=1)
+F-18 concrete: x8.73 thick, x2.97 mass, x2.83 foot (lead=1)
+floor-load scale (invented, a ratio base only) .. 20.0 kN/m2
+I-131 batch lead: average / scale .. 0.737
+I-131 batch lead: ring / scale ... 6.365
+F-18 100 GBq lead: average / scale .. 1.087
+F-18 100 GBq lead: ring / scale .. 6.429

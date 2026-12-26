@@ -1,0 +1,26 @@
+mode  T s    Sd mm    Sa g   Gamma   eff. mass kg
+  1  0.3142   21.182  0.8637   695.61   4.8387e+05
+  2  0.1252    2.748  0.7058  -224.88   5.0571e+04
+  3  0.0881    1.124  0.5823   124.73   1.5558e+04
+
+modal equivalent static forces F_ji = m_j phi_ji Gamma_i Sa_i (kN)
+floor    mode 1     mode 2     mode 3
+    1     819.93     441.11     225.76
+    2    1639.86     297.92    -208.92
+    3    1639.86    -388.86      72.03
+base shear per mode (kN): 4099.66 350.17 88.87
+Gamma^2 Sa (kN):          4099.66 350.17 88.87
+
+combination of the three modes
+quantity            mode1      mode2      mode3     ABS    SRSS    CQC
+top disp.          27.331     -1.029      0.095   28.455  27.351  27.341 mm
+base shear       4099.658    350.173     88.871 4538.702 4115.546 4119.923 kN
+
+time history, top displacement ... 27.014 mm
+time history, base shear ......... 4210.35 kN
+CQC / history, base shear ........ 0.9785
+SRSS / history, base shear ....... 0.9775
+mode 1 alone / history ........... 0.9737
+total weight x Sa(T1) ............ 4659.94 kN
+total mass x PGA ................. 2271.20 kN
+sum of modal base shears ......... 4538.70 kN

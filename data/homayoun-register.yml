@@ -1,0 +1,217 @@
+# =====================================================================
+#  HOMAYOUN DATA REGISTER (Appendix D) - single source of truth for every
+#  fictional (tag c) or benchmark/reference (tag b) value of the campus.
+#  No chapter may use a facility value that is not here (brief §4).
+#  Entry fields: value, unit, tag (b|c), name_fa, source (for b) or
+#  ledger (A-nnn for c, see CLAUDE.md), optional note.
+#  Change -> bump meta.release, list dependent results in data/RELEASES.md,
+#  run tools/gen_data_appendices.py.
+# =====================================================================
+meta:
+  release: "HR-2026.2"
+  date: "2026-12-25"
+
+hrr:
+  title_fa: "رآکتور پژوهشی همایون (HRR) — قلب محک ۱۰ مگاواتی IAEA، حالت LEU"
+  power:
+    {value: 10, unit: MW, tag: b, name_fa: "توان گرمایی قلب", source: "IAEA-TECDOC-233 App. F-0 Table 1"}
+  grid:
+    {value: "6 x 5", unit: "", tag: b, name_fa: "شبکه جایگاه‌های قلب", source: "TECDOC-233 F-1 Fig. 1; TECDOC-643 G-0"}
+  pitch:
+    {value: "77 x 81", unit: mm, tag: b, name_fa: "گام شبکه", source: "TECDOC-233 F-0"}
+  n_standard:
+    {value: 21, unit: "", tag: b, name_fa: "تعداد مجموعه سوخت استاندارد", source: "TECDOC-643 G-1 Table 35; G-0 map"}
+  n_control:
+    {value: 4, unit: "", tag: b, name_fa: "تعداد مجموعه سوخت کنترل", source: "TECDOC-643 G-1 Table 35; G-0 map"}
+  flux_trap:
+    {value: "central, water-filled (static benchmark); Al block with 50x50 mm water hole (safety benchmark)", unit: "", tag: b, name_fa: "تله شار مرکزی", source: "TECDOC-233 Fig. 1; TECDOC-643 G-0", note: "D-010: static problems use the water trap"}
+  reflector:
+    {value: "graphite on two opposite faces, water elsewhere", unit: "", tag: b, name_fa: "بازتابنده", source: "TECDOC-233 F-1 Fig. 1"}
+  graphite_density:
+    {value: 1.7, unit: "g/cm3", tag: b, name_fa: "چگالی گرافیت بازتابنده", source: "TECDOC-233 Fig. 1"}
+  active_height:
+    {value: 600, unit: mm, tag: b, name_fa: "ارتفاع فعال", source: "TECDOC-233 F-0"}
+  element_size:
+    {value: "76 x 80.5", unit: mm, tag: b, name_fa: "ابعاد بیرونی مجموعه سوخت", source: "TECDOC-233 F-0; TECDOC-643 Fig. 2"}
+  plates_standard:
+    {value: 23, unit: "", tag: b, name_fa: "صفحه‌های سوخت در مجموعه استاندارد", source: "TECDOC-233 F-0"}
+  plates_control:
+    {value: 17, unit: "", tag: b, name_fa: "صفحه‌های سوخت در مجموعه کنترل (به‌علاوه ۴ صفحه آلومینیمی)", source: "TECDOC-233 F-0"}
+  plate_thickness:
+    {value: 1.27, unit: mm, tag: b, name_fa: "ضخامت صفحه", source: "TECDOC-233 F-0"}
+  meat:
+    {value: "0.51 x 63 x 600", unit: mm, tag: b, name_fa: "ابعاد مغز سوخت", source: "TECDOC-233 F-0"}
+  clad_thickness:
+    {value: 0.38, unit: mm, tag: b, name_fa: "ضخامت غلاف", source: "TECDOC-643 Fig. 2"}
+  water_channel:
+    {value: 2.23, unit: mm, tag: b, name_fa: "پهنای کانال آب", source: "TECDOC-643 Fig. 2; TECDOC-233 F-1", note: "2.188 mm in TECDOC-233 Fig. 2-12 (other reactor)"}
+  side_plate:
+    {value: 4.75, unit: mm, tag: b, name_fa: "ضخامت صفحه کناری", source: "TECDOC-233 F-0"}
+  enrichment:
+    {value: 20, unit: "wt% U-235", tag: b, name_fa: "غنای سوخت LEU", source: "TECDOC-233 F-0"}
+  u235_per_standard:
+    {value: 390, unit: g, tag: b, name_fa: "جرم U-235 در هر مجموعه استاندارد", source: "TECDOC-233 F-0"}
+  meat_composition:
+    {value: "UAlx-Al, 72 wt% U", unit: "", tag: b, name_fa: "ترکیب مغز سوخت", source: "TECDOC-233 F-0"}
+  coolant_flow:
+    {value: 1000, unit: "m3/h", tag: b, name_fa: "دبی کل خنک‌کننده", source: "TECDOC-643 G-0"}
+  inlet_temperature:
+    {value: 38, unit: "C", tag: b, name_fa: "دمای ورودی خنک‌کننده", source: "TECDOC-643 G-0"}
+  inlet_pressure:
+    {value: 1.7, unit: "bar abs", tag: b, name_fa: "فشار در ورودی قلب", source: "TECDOC-643 G-0"}
+  flow_direction:
+    {value: downward, unit: "", tag: b, name_fa: "جهت جریان در قلب", source: "Almachi et al., Energies 15:1554 (2022)"}
+  meat_conductivity:
+    {value: 0.5, unit: "W/(cm K)", tag: b, name_fa: "رسانندگی گرمایی مغز LEU", source: "TECDOC-643 G-0"}
+  hcf_radial_local:
+    {value: 1.4, unit: "", tag: b, name_fa: "ضریب کانال داغ شعاعی×محلی", source: "TECDOC-643 G-0"}
+  hcf_axial:
+    {value: 1.5, unit: "", tag: b, name_fa: "ضریب کانال داغ محوری", source: "TECDOC-643 G-0"}
+  hcf_engineering:
+    {value: 1.2, unit: "", tag: b, name_fa: "ضریب کانال داغ مهندسی", source: "TECDOC-643 G-0"}
+  beta_eff:
+    {value: 0.007275, unit: "", tag: b, name_fa: "کسر مؤثر نوترون‌های تأخیری (LEU، ANL)", source: "TECDOC-643 G-1 Tables 2-3"}
+  generation_time:
+    {value: 43.74, unit: "us", tag: b, name_fa: "زمان نسل نوترون‌های آنی (LEU، ANL)", source: "TECDOC-643 G-1 Tables 2-3"}
+  alpha_water_temperature:
+    {value: -0.0807e-3, unit: "dk/k per C", tag: b, name_fa: "ضریب دمایی آب ۳۸ تا ۵۰ درجه (LEU، ANL)", source: "TECDOC-643 G-1 Table 7"}
+  alpha_water_density:
+    {value: -0.1229e-3, unit: "dk/k per C", tag: b, name_fa: "ضریب چگالی آب ۳۸ تا ۵۰ درجه (LEU، ANL)", source: "TECDOC-643 G-1 Table 7"}
+  alpha_doppler:
+    {value: -0.0258e-3, unit: "dk/k per C", tag: b, name_fa: "ضریب دمایی سوخت (LEU، ANL)", source: "TECDOC-643 G-1 Table 7"}
+
+cyclotron:
+  title_fa: "تأسیسات سیکلوترون"
+  energy:
+    {value: 18, unit: MeV, tag: c, name_fa: "انرژی پروتون استخراج‌شده", ledger: A-001, note: "brief: generic negative-ion medical cyclotron ~16-18 MeV"}
+  beams:
+    {value: 2, unit: "", tag: c, name_fa: "تعداد باریکه هم‌زمان", ledger: A-001}
+  options:
+    {value: "self-shielded; vault", unit: "", tag: c, name_fa: "گزینه‌های حفاظ برای مقایسه", ledger: A-001}
+  f18_max_eob_GBq:
+    {value: 333, unit: GBq, tag: b, name_fa: "بیشینه فعالیت F-18 در پایان بمباران در یک نوبت یک‌ساعته با دو هدف", source: "IAEA RRS No. 3 (2012) sec. 5.2.1: about 167 GBq per target in 1 h at 50 uA, 14-19 MeV; doubled with dual targets (sec. 4.2.6)", note: "derived 2 x 166.5 GBq; Ch 28 recomputes it from cross sections"}
+  f18_runs_per_day_max:
+    {value: 2, unit: "", tag: c, name_fa: "بیشینه نوبت تابش F-18 در روز", ledger: A-011}
+
+campus:
+  title_fa: "حوزه خدمت و تقویم"
+  catchment_population:
+    {value: 3.0e+6, unit: persons, tag: c, name_fa: "جمعیت حوزه خدمت", ledger: A-004}
+  population_growth:
+    {value: 0.012, unit: "1/a", tag: c, name_fa: "رشد سالانه جمعیت", ledger: A-004}
+  work_days:
+    {value: 250, unit: "d/a", tag: c, name_fa: "روزهای کاری سال", ledger: A-005}
+
+epi:
+  title_fa: "نیاز همه‌گیرشناختی (جمعیت فرضی)"
+  # incidence per 1e5 per year, fraction with a PET indication, scans per patient
+  lung:
+    {value: [15, 0.85, 3.0], unit: "I, f, n", tag: c, name_fa: "سرطان ریه ([18F]FDG)", ledger: A-006}
+  lymphoma:
+    {value: [7, 0.95, 4.0], unit: "I, f, n", tag: c, name_fa: "لنفوم ([18F]FDG)", ledger: A-006}
+  colorectal:
+    {value: [20, 0.40, 2.0], unit: "I, f, n", tag: c, name_fa: "سرطان روده بزرگ ([18F]FDG)", ledger: A-006}
+  breast:
+    {value: [22, 0.35, 2.0], unit: "I, f, n", tag: c, name_fa: "سرطان پستان ([18F]FDG)", ledger: A-006}
+  head_neck:
+    {value: [8, 0.75, 3.0], unit: "I, f, n", tag: c, name_fa: "سرطان سر و گردن ([18F]FDG)", ledger: A-006}
+  upper_gi:
+    {value: [12, 0.60, 2.0], unit: "I, f, n", tag: c, name_fa: "سرطان مری و معده ([18F]FDG)", ledger: A-006}
+  other_onc:
+    {value: [25, 0.30, 2.0], unit: "I, f, n", tag: c, name_fa: "سایر سرطان‌ها ([18F]FDG)", ledger: A-006}
+  prostate:
+    {value: [15, 0.50, 2.0], unit: "I, f, n", tag: c, name_fa: "سرطان پروستات (PSMA)", ledger: A-006}
+  net:
+    {value: [3, 0.80, 2.5], unit: "I, f, n", tag: c, name_fa: "تومور نورواندوکرین (گیرنده سوماتوستاتین)", ledger: A-006}
+  dementia:
+    {value: [25, 0.10, 1.0], unit: "I, f, n", tag: c, name_fa: "زوال عقل (آمیلوئید و تاو)", ledger: A-006}
+  fdg_indications:
+    {value: [lung, lymphoma, colorectal, breast, head_neck, upper_gi, other_onc], unit: "", tag: c, name_fa: "اندیکاسیون‌های [18F]FDG", ledger: A-006}
+  scanners_per_million:
+    {value: [1.0, 2.0, 2.5], unit: "scanners per 1e6 (initial, developed low, developed high)", tag: b, name_fa: "اسکنر به ازای هر میلیون نفر", source: "IAEA HHS No. 11 (2010) App. V pp. 130-131"}
+  scans_per_scanner:
+    {value: 2000, unit: "scans per scanner per a", tag: b, name_fa: "بار کاری برنامه‌ریزی هر اسکنر", source: "IAEA HHS No. 11 (2010) App. V pp. 129-130"}
+  oecd_exams_per_1000:
+    {value: [1.2, 7.3, 15.9, 31.1], unit: "PET exams per 1000 persons per a (Romania, Spain, France, Denmark; 2024)", tag: b, name_fa: "بهره‌برداری مشاهده‌شده PET در چهار کشور OECD", source: "OECD Data Explorer, DSD_HEALTH_PROC@DF_DIAG_EXAM, PET_SCAN, EXM_10P3PS, accessed 2026-11-19"}
+  mc_incidence_mult:
+    {value: [0.85, 1.0, 1.20], unit: "triangular a, c, b", tag: c, name_fa: "ضریب عدم قطعیت نرخ بروز", ledger: A-016}
+  mc_fraction_mult:
+    {value: [0.70, 1.0, 1.30], unit: "triangular a, c, b", tag: c, name_fa: "ضریب عدم قطعیت کسر اندیکاسیون PET", ledger: A-016}
+  mc_scans_mult:
+    {value: [0.80, 1.0, 1.25], unit: "triangular a, c, b", tag: c, name_fa: "ضریب عدم قطعیت تعداد اسکن هر بیمار", ledger: A-016}
+  mc_population_growth:
+    {value: [0.005, 0.012, 0.020], unit: "triangular a, c, b (1/a)", tag: c, name_fa: "رشد سالانه جمعیت (توزیع)", ledger: A-016}
+  mc_start_fraction:
+    {value: [0.25, 0.35, 0.50], unit: "triangular a, c, b", tag: c, name_fa: "نسبت تقاضای سال اول به نیاز (توزیع)", ledger: A-016}
+  mc_adoption_rate:
+    {value: [0.25, 0.45, 0.70], unit: "triangular a, c, b (1/a)", tag: c, name_fa: "نرخ رشد لجستیک (توزیع)", ledger: A-016}
+  start_fraction:
+    {value: 0.35, unit: "", tag: c, name_fa: "نسبت تقاضای سال اول به نیاز", ledger: A-013}
+  adoption_rate:
+    {value: 0.45, unit: "1/a", tag: c, name_fa: "نرخ رشد لجستیک تقاضا", ledger: A-013}
+
+pet:
+  title_fa: "مرکز PET/CT"
+  scanners:
+    {value: 2, unit: "", tag: c, name_fa: "تعداد اسکنر PET/CT در آغاز", ledger: A-002, note: "brief §4"}
+  scanners_expansion:
+    {value: 3, unit: "", tag: c, name_fa: "تعداد اسکنر پس از توسعه", ledger: A-002, note: "brief §4"}
+  day_hours:
+    {value: 8, unit: h, tag: c, name_fa: "ساعت کاری روزانه اسکنرها", ledger: A-007}
+  availability:
+    {value: 0.85, unit: "", tag: c, name_fa: "کسر زمان در دسترس اسکنر برای بیمار", ledger: A-007}
+  slot_min:
+    {value: 45, unit: min, tag: c, name_fa: "مدت هر نوبت اسکن", ledger: A-007, note: "8 h x 0.85 / 45 min = 9 patients per scanner per day = 2250 per year, between the IAEA HHS No. 11 planning figure (2000) and well-tuned centres (2500 or more)"}
+  first_injection:
+    {value: "08:00", unit: "", tag: c, name_fa: "زمان نخستین تزریق در مرکز همایون", ledger: A-007}
+  technologists:
+    {value: 4, unit: persons, tag: c, name_fa: "کارشناسان فناوری پرتو در هر شیفت", ledger: A-014}
+  patients_per_technologist:
+    {value: 7, unit: "patients/d", tag: c, name_fa: "بیمار در روز برای هر کارشناس", ledger: A-014}
+  cancellation_rate:
+    {value: 0.05, unit: "", tag: c, name_fa: "نرخ لغو یا عدم حضور بیمار", ledger: A-015}
+
+fdg:
+  title_fa: "زنجیره تولید [18F]FDG"
+  admin_activity_MBq:
+    {value: 250, unit: MBq, tag: c, name_fa: "فعالیت تجویزی میانگین [18F]FDG", ledger: A-008, note: "planning mean only; patient dosing by guideline (out of scope)"}
+  uptake_min:
+    {value: 60, unit: min, tag: b, name_fa: "زمان جذب", source: "EANM FDG guideline v2.0 (Boellaard et al. 2015): 60 min recommended, 55-75 acceptable"}
+  transfer_min:
+    {value: 5, unit: min, tag: c, name_fa: "انتقال از هدف به ماژول سنتز", ledger: A-009}
+  transfer_eff:
+    {value: 0.95, unit: "", tag: c, name_fa: "بازده انتقال (تصحیح‌شده)", ledger: A-009}
+  synthesis_min:
+    {value: 30, unit: min, tag: c, name_fa: "مدت سنتز", ledger: A-009, note: "within IAEA RRS No. 3 sec. 5.2: 25-45 min"}
+  synthesis_yield_ndc:
+    {value: 0.60, unit: "", tag: c, name_fa: "بازده سنتز تصحیح‌نشده برای واپاشی", ledger: A-009, note: "decay-corrected 0.725 (Ch 1 WE 1-7) vs IAEA RRS No. 3: typically above 0.65 decay-corrected"}
+  qc_min:
+    {value: 40, unit: min, tag: c, name_fa: "تقسیم و کنترل کیفیت تا آزادسازی", ledger: A-009}
+  qc_eff:
+    {value: 0.98, unit: "", tag: c, name_fa: "کسر باقی‌مانده پس از نمونه کنترل کیفیت", ledger: A-009}
+  dispatch_min:
+    {value: 15, unit: min, tag: c, name_fa: "بسته‌بندی و ارسال", ledger: A-009}
+  syringe_eff:
+    {value: 0.95, unit: "", tag: c, name_fa: "کسر سرنگ که به بیمار می‌رسد", ledger: A-009}
+  onsite_transfer_min:
+    {value: 5, unit: min, tag: c, name_fa: "انتقال درون پردیس به مرکز PET", ledger: A-009}
+
+hospitals:
+  title_fa: "بیمارستان‌های مقصد (فرضی)"
+  h_a:
+    {value: [30, 40, 8], unit: "km, min, patients", tag: c, name_fa: "بیمارستان الف", ledger: A-010}
+  h_b:
+    {value: [100, 90, 6], unit: "km, min, patients", tag: c, name_fa: "بیمارستان ب", ledger: A-010}
+  h_c:
+    {value: [200, 160, 4], unit: "km, min, patients", tag: c, name_fa: "بیمارستان ج", ledger: A-010}
+  first_injection_after_arrival_min:
+    {value: 30, unit: min, tag: c, name_fa: "فاصله رسیدن تا نخستین تزریق در مقصد", ledger: A-010}
+  injection_interval_min:
+    {value: 30, unit: min, tag: c, name_fa: "فاصله تزریق‌ها در هر مقصد (یک اسکنر)", ledger: A-010}
+
+products:
+  title_fa: "محصولات (موقت)"
+  pet:
+    {value: ["F-18", "C-11", "Ga-68 (generator)", "Ga-68 (cyclotron)", "Cu-64", "Zr-89"], unit: "", tag: c, name_fa: "محصولات PET", ledger: A-003, note: "brief §4"}
+  reactor:
+    {value: ["Lu-177", "I-131", "Cu-64 (option)", "Mo-99 (conceptual chapter only)"], unit: "", tag: c, name_fa: "محصولات رآکتوری", ledger: A-003, note: "brief §4"}

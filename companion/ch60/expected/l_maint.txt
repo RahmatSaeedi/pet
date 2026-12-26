@@ -1,0 +1,12 @@
+window d  displaced  left after OT  days to clear
+--------  ---------  -------------  -------------
+1.0             9.0           6.33           1.19
+1.5            13.5           9.50           1.78
+3.0            27.0          19.00           3.56
+5.0            45.0          31.67           5.94
+
+overtime per scanner ............. 2.0 h
+patients per overtime hour ....... 1.333
+clearing rate, both scanners ..... 5.333 patients/day
+one 1-day PM window, patients displaced .. 9
+two PM windows a year, per scanner .. 18.0 patients

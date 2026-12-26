@@ -1,0 +1,20 @@
+% Chapter 57: all I-131 gamma lines along the best ray through the hole, and
+% along the same direction in a wall without a hole.
+% Data: diagrams/data/ch57-pen.csv (companion/ch57/fig_pen.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=66mm,
+      xmin=0, xmax=60, ymin=-11.6, ymax=0.9,
+      xlabel={زاویه پرتو با محور سوراخ (درجه)}, ylabel={کسر عبوری},
+      xtick={0,10,20,31,45,60}, ytick={0,-2,-4,-6,-8,-10},
+      yticklabels={$1$,$10^{-2}$,$10^{-4}$,$10^{-6}$,$10^{-8}$,$10^{-10}$}]
+    \fill[c5!10] (axis cs:0,-11.6) rectangle (axis cs:30.96,0.9);
+    \addplot[s1] table[x=deg, y=hole, col sep=comma] {data/ch57-pen.csv};
+    \addplot[sLimit] table[x=deg, y=wall, col sep=comma] {data/ch57-pen.csv};
+    \node[text=cInk, font=\small] at (axis cs:15.5,-2.4) {راه مستقیم باز است};
+    \node[text=c1, font=\small, anchor=west] at (axis cs:45,-2.9) {از سوراخ};
+    \node[text=cInkB, font=\small, anchor=south] at (axis cs:15.5,-8.4) {همان جهت، دیوار بدون سوراخ};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

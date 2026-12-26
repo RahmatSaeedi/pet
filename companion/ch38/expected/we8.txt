@@ -1,0 +1,9 @@
+swing = result at the high end / result at the low end of the range
+assumption (range)            swing LH  swing UT
+----------------------------  --------  --------
+operator error probabilities      25.0       1.0
+initiating-event frequencies       9.0       9.0
+common-cause fraction beta         4.9       8.2
+
+base: f(LH) 4.060e-07 /a, f(UT) 9.367e-05 /a
+ranges: beta 0.02 to 0.20; IE x 1/3 to x 3; HEP x 1/5 to x 5

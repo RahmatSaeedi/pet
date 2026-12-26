@@ -1,0 +1,22 @@
+% Chapter 24: schematic stress-strain curves of a ductile metal before and after
+% irradiation (illustrative shapes, no data).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[draw=cRule, line width=0.7pt, -{Stealth[length=2mm]}] (0,0) -- (9.6,0) node[note, anchor=north, pos=0.97, yshift=-1mm] {کرنش $\varepsilon$};
+  \draw[draw=cRule, line width=0.7pt, -{Stealth[length=2mm]}] (0,0) -- (0,5.6) node[note, anchor=south] {تنش $\sigma$};
+  \draw[s1] (0,0) -- (0.4,2.4) .. controls (1.5,3.0) and (3.5,3.6) .. (5.2,3.7) .. controls (6.4,3.65) and (7.2,3.3) .. (7.8,2.9);
+  \draw[s2] (0,0) -- (0.68,4.2) .. controls (1.0,4.55) and (1.4,4.6) .. (2.0,4.4);
+  \fill[c1] (0.4,2.4) circle (1.8pt); \fill[c1] (5.2,3.7) circle (1.8pt);
+  \draw[c1, line width=1.1pt] (7.65,2.75) -- (7.95,3.05) (7.65,3.05) -- (7.95,2.75);
+  \draw[c2, line width=1.1pt] (1.85,4.25) -- (2.15,4.55) (1.85,4.55) -- (2.15,4.25);
+  \node[note, anchor=west] at (0.55,2.25) {استحکام تسلیم};
+  \node[note, anchor=south] at (5.2,3.75) {استحکام کششی نهایی};
+  \node[note, anchor=west] at (8.0,2.9) {شکست};
+  \node[note, anchor=west] at (2.3,4.5) {پس از تابش};
+  \node[note, anchor=north] at (6.2,3.3) {پیش از تابش};
+  \draw[flowinfo] (1.6,1.0) -- (0.25,1.2); \node[note, anchor=west] at (1.6,1.0) {خط راست، با شیب $E$};
+  \draw[dimline] (0,-0.75) -- node[note, below] {ازدیاد طول پیش از تابش} (7.8,-0.75);
+  \draw[dimline] (0,-0.3) -- (2.0,-0.3); \node[note, anchor=west] at (2.05,-0.32) {پس از تابش};
+\end{tikzpicture}}
+\end{document}

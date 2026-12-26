@@ -1,0 +1,24 @@
+A series barrier: the weakest rated time and the demand hold
+element  rated min  p not closed
+-------  ---------  ------------
+wall           120         0.000
+door            60         0.030
+damper          90         0.010
+seal            90         0.005
+
+composite time = min ............. 60 min
+probability that all elements hold .. 0.95550
+wall alone ....................... 1.00000
+1 - hold ......................... 0.04450
+sum of the p (rare-event bound) .. 0.04500
+hold if the door is kept shut (p=0) .. 0.98505
+hold if the door doubles to 0.06 .. 0.92595
+
+two dampers in series, both must close: beta-factor (as Chapter 47)
+independent product p1 p2 ........ 1.0000e-04
+with beta = 0.10 ................. 1.0810e-03
+ratio ............................ 10.81
+both close (independent) ......... 0.999900
+both close (beta) ................ 0.998919
+single damper closes ............. 0.9900
+Chapter 47 key isolation_both_fail_beta .. 0.001162

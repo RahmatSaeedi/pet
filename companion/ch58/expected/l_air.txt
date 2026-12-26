@@ -1,0 +1,12 @@
+Air monitoring as counting
+sampled volume ................... 1.00 m3
+    0.1 per m3: zero with chance 0.9048
+    0.5 per m3: zero with chance 0.6065
+    1.0 per m3: zero with chance 0.3679
+    5.0 per m3: zero with chance 0.0067
+   10.0 per m3: zero with chance 0.0000
+volume for 95 % at one per m3 .... 2.996 m3
+time at 100 L/min ................ 30 min
+plate: air volume it stands for .. 0.184 m3
+mean 0.2: chance of 1 or more, 2 or more .. 0.181, 0.0175
+30 samples: some sample has 2 or more .. 0.412

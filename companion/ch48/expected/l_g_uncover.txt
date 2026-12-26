@@ -1,0 +1,33 @@
+Boil-off after a loss of level of 2 m (fictional), no cooling at all
+latent heat at 100 C (water22 rows, h_v - h_l) .. 2.2564 MJ/kg
+operating history: cycles of Chapter 22 .. 10
+water left ....................... 152.0 m3
+mass of water left ............... 150.9 t
+sensible heat, 38 C to 100 C ..... 39.11 GJ
+free area beside the structures (below 2 m) .. 19.0 m2
+water above the core top ......... 123.5 m3
+mass to boil away ................ 123.6 t
+latent heat of that water at 100 C .. 278.9 GJ
+total energy ..................... 318.0 GJ
+decay energy of the history in 317 a .. 398.5 GJ
+time by summation energy, to 100 C .. 19.5 d
+time by summation energy, to uncover .. 16966.7 d
+
+decay power and the boil-off rate it drives (all heat boils water)
+t        P/P0       P kW     boil kg/s   level mm/h
+1 h      0.01227     122.7     0.0544       8.21
+1 d      0.00424      42.4     0.0188       2.84
+1 wk     0.00223      22.3     0.0099       1.49
+1 mo     0.00114      11.4     0.0050       0.76
+
+sensitivity to the break depth zb (water above the core top = 8.5 - zb):
+zb m   cover m   total GJ    time to uncover d
+ 0.5     8.00      408.0  not in 317 a
+ 2.0     6.50      318.0       16966.7
+ 4.0     4.50      223.1        2905.3
+ 6.0     2.50      128.2         201.4
+
+total energy if no water stays below the core top .. 379.7 GJ
+margin (available - needed) ...... 80.5 GJ
+(adiabatic; the time bounds BOIL-OFF BY DECAY HEAT only.  Evaporation fed by
+ the hall air lowers the level sooner: l_a_three.txt)

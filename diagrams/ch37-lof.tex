@@ -1,0 +1,21 @@
+% Chapter 37: the fast benchmark loss of flow, first 1.9 s. Data:
+% data/ch37-lof-first.csv (l_hot.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=top, height=50mm, xmin=0, xmax=1.9, ymin=0, ymax=1.1,
+      xticklabels={}, ylabel={کسری از مقدار آغاز}]
+    \addplot[s1] table[x=t, y=flow, col sep=comma] {data/ch37-lof-first.csv};
+    \addplot[s2] table[x=t, y=P, col sep=comma] {data/ch37-lof-first.csv};
+    \draw[sLimit] (axis cs:0.163,0) -- (axis cs:0.163,1.05);
+    \node[note, anchor=west] at (axis cs:0.72,0.6) {دبی قلب};
+    \node[note, anchor=west] at (axis cs:0.62,0.27) {توان شکافت};
+    \node[note, anchor=south west] at (axis cs:0.17,1.0) {فرمان، $0.16\ \mathrm{s}$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.south)}, anchor=north, yshift=-6mm, height=50mm, xmin=0, xmax=1.9,
+      ymin=40, ymax=95, xlabel={زمان ($\mathrm{s}$)}, ylabel={دمای غلاف کانال داغ ($^\circ\mathrm{C}$)}]
+    \addplot[s5] table[x=t, y=clad, col sep=comma] {data/ch37-lof-first.csv};
+    \node[note, anchor=south west] at (axis cs:0.42,86) {قله: $88.3$ در $0.37\ \mathrm{s}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

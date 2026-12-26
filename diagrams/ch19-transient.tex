@@ -1,0 +1,15 @@
+% Chapter 19: meat centre after a 10 per cent step of the power, as share of the
+% final change. Data: data/ch19-transient.csv (finite volumes, 16 + 16 cells).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=0.4, ymin=0, ymax=1.08, width=112mm, height=62mm,
+      xtick={0,0.087,0.174,0.261,0.35}, xticklabels={$0$,$\tau$,$2\tau$,$3\tau$,$0.35$},
+      ytick={0,0.632,0.865,0.950}, yticklabels={$0$,$0.63$,$0.86$,$0.95$},
+      xlabel={زمان پس از افزایش توان ($\mathrm{s}$)؛ $\tau=0.087\ \mathrm{s}$}, ylabel={کسری از تغییر نهایی دما}]
+    \addplot[s1, restrict x to domain=0:0.4] table[x=t_s, y=centre, col sep=comma] {data/ch19-transient.csv};
+    \draw[cRule] (axis cs:0.087,0) -- (axis cs:0.087,0.632) (axis cs:0.174,0) -- (axis cs:0.174,0.865) (axis cs:0.261,0) -- (axis cs:0.261,0.95);
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.11,0.62) {مرکز مغز، پس از $10$ درصد افزایش توان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

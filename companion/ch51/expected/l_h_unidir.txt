@@ -1,0 +1,14 @@
+room height ...................... 3.00 m
+floor or section area V / H ...... 20.00 m2
+sweep time H / v ................. 6.667 s
+sweep time in mixed-room time constants .. 0.03704
+unidirectional flow v A .......... 9.000 m3/s
+equivalent air changes per hour .. 540.0 1/h
+ratio to the mixed room (20 /h) .. 27.00
+100-fold drop by sweeping (about 2 H / v after the source) .. 13.33 s
+100-fold drop by dilution ........ 828.9 s
+ratio dilution / sweep ........... 62.2
+fan power ratio at equal pressure rise (flow ratio) .. 27.00
+velocity pressure of the sweep rho v^2/2 .. 0.1215 Pa
+downstream concentration of a source S in the sweep .. 2.2222e+04 1/m3
+same source in the mixed room (steady) .. 6.0000e+05 1/m3

@@ -1,0 +1,14 @@
+% Chapter 57: kerma of the remaining activity against waiting time for four nuclides
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=0, xmax=3.4, ymin=-0.3, ymax=3.1, xlabel={زمان صبر (ساعت)}, ylabel={آهنگ کرما در $0.6$ متر ($\mathrm{\mu Gy/h}$)}, restrict y to domain=-0.35:3.2,
+     xtick={0,1,2,3}, xticklabels={$1$,$10$,$100$,$1000$}, ytick={0,1,2,3}, yticklabels={$1$,$10$,$100$,$1000$}]
+    \addplot[s2] table[x=lgh, y=f, col sep=comma] {data/ch57-wait.csv}; \addplot[s4] table[x=lgh, y=cu, col sep=comma] {data/ch57-wait.csv};
+    \addplot[s3] table[x=lgh, y=lu, col sep=comma] {data/ch57-wait.csv}; \addplot[s1] table[x=lgh, y=i, col sep=comma] {data/ch57-wait.csv};
+    \draw[sLimit] (axis cs:0,0.699) -- (axis cs:3.4,0.699);
+    \node[text=cInk, anchor=west] at (axis cs:0.02,3.02) {فلوئور ۱۸}; \node[text=cInk, anchor=west] at (axis cs:0.05,1.82) {مس ۶۴}; \node[text=cInk, anchor=west] at (axis cs:0.05,1.15) {لوتسیم ۱۷۷}; \node[text=cInk, anchor=west] at (axis cs:2.05,2.42) {ید ۱۳۱};
+    \node[text=cInk, anchor=south east] at (axis cs:3.4,0.7) {$5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

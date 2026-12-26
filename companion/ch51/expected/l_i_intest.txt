@@ -1,0 +1,32 @@
+sample flow ...................... 471.667 cm3/s
+sample volume in one count ....... 141500.0 cm3
+upstream counts in one count time .. 1.4150e+09
+background counts in one count time .. 6.00
+
+rating comparator, P = 1 - 0.995:
+  P 5.0000e-03, counts 7.0750e+06, relative sd 3.76e-04
+nominal stage 1/DF:
+  P 1.0000e-03, counts 1.4150e+06, relative sd 8.41e-04
+stage with bypass:
+  P 1.9990e-03, counts 2.8286e+06, relative sd 5.95e-04
+
+detection limit (Currie): background B counts, L_D = 2.71 + 4.65 sqrt(B)
+critical level 2.33 sqrt(B) ...... 5.707
+detection limit L_D .............. 14.100
+smallest measurable penetration L_D / N_up .. 9.965e-09
+largest measurable DF ............ 1.004e+08
+
+time for 10 % statistics on the net rate, background counted as long:
+  P   1e-04: net 4.7167e+02/s, time        0.2 s =     0.00 min
+  P   1e-06: net 4.7167e+00/s, time       21.4 s =     0.36 min
+  P   1e-08: net 4.7167e-02/s, time     3918.1 s =    65.30 min
+  P   1e-09: net 4.7167e-03/s, time   201001.4 s =  3350.02 min
+
+localised leak, area fraction phi, local penetration 1:
+  phi   1e-05: P 1.0100e-03, DF     990.1, P/Pn    1.010
+  phi   1e-04: P 1.0999e-03, DF     909.2, P/Pn    1.100
+  phi   1e-03: P 1.9990e-03, DF     500.3, P/Pn    1.999
+  phi   1e-02: P 1.0990e-02, DF      91.0, P/Pn   10.990
+bypass equal to the nominal penetration: phi .. 1.0e-03
+
+statistical sd at P = 1e-3 (one count) .. 8.41e-04

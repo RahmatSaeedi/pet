@@ -1,0 +1,24 @@
+WE 28-7: Bethe for a metal with no PSTAR table (nickel)
+ratio = PSTAR / Bethe of the neighbours, interpolated in Z
+T MeV  ratio Fe  ratio Cu  ratio Ni  Bethe Ni   S Ni  Cu route
+-----  --------  --------  --------  --------  -----  --------
+6        0.9607    0.9537    0.9560     43.11  41.22     41.12
+9        0.9686    0.9638    0.9654     31.98  30.88     30.83
+12       0.9741    0.9700    0.9714     25.75  25.02     24.98
+Z weights for Ni (Fe 26, Cu 29) .. 0.6667 of the copper ratio
+
+Leave one out: copper predicted from iron and germanium
+T MeV  PSTAR Cu  predicted  diff % (base PSTAR)
+-----  --------  ---------  -------------------
+3         61.99      62.20                +0.33
+6         38.97      39.02                +0.13
+9         29.24      29.26                +0.07
+12        23.71      23.73                +0.07
+18        17.53      17.54                +0.08
+
+Zinc and yttrium: interpolated against the copper route
+T MeV   S Zn  Cu route Zn    S Y  Cu route Y  Y: Cu route %
+-----  -----  -----------  -----  ----------  -------------
+6      38.86        38.92  35.29       35.81          +1.47
+9      29.19        29.22  26.65       26.99          +1.26
+12     23.68        23.71  21.71       21.94          +1.06

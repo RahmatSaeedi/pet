@@ -1,0 +1,23 @@
+kerma: 370 MBq at 2 m (uGy/h) .... 12.44
+integral: share after 6 h ........ 0.103
+integral: hours 3-5 over hours 1-3 .. 0.469
+levers: 2/3 time, 40 to 60 cm .... 0.296
+levers: T 0.1, time x2, 40 to 30 cm .. 0.356
+release: reference dose after 3 h (uSv) .. 29.3
+release: delay for a factor 2 (min) .. 109.8
+mird: T_eff with T_b 3 h (min) ... 68.2
+bladder: first void 3 h over 1 h .. 2.32
+coeff: 200 MBq x 0.017 (mSv) ..... 3.40
+patient: counts with start at 90 min over 60 min .. 0.827
+intake: 2e5 Bq/m3, 0.5 h (kBq) ... 120
+intake: 100 kBq after 2 h, back to t = 0 (kBq) .. 213
+workflow: 5 patients a day (mSv/a) .. 11.2
+workflow: syringe transmission 0.01 (uGy/patient) .. 1.10
+workflow: rate injecting, rate positioning (uGy/h), ratio .. 374  41  9.1
+sens: alpha x10, c x2 (mm) ....... 1.61
+robust: standard error, P 0.62, N 1e4 .. 0.0049
+monitor: L_C and L_D with half sigma (mSv) .. 0.023 0.047
+zeros: six zeros with no dose .... 0.735
+zeros: sum 0.25 in units of its sigma .. 2.55
+zeros: sum 0.10 as effective dose, front (mSv) .. 0.082
+programme: 30 persons, expected above 3 .. 2.45

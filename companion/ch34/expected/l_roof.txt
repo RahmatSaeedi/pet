@@ -1,0 +1,30 @@
+Lesson j3: roof, storey above, site boundary
+Roof concrete (cm), lambda 14 cm, source and method of the walls
+case                       goal   T   dist m   t (cm)
+storey above, occupied      0.1 1.000    3.0    228.0
+storey above, occupied      1.0 1.000    3.0    197.3
+roof, maintenance only      0.1 0.025    3.0    178.9
+roof, maintenance only      1.0 0.025    3.0    148.4
+roof, P_B, occupancy sweep: T and thickness (cm)
+  T=1.000    228.0
+  T=0.500    218.8
+  T=0.200    206.6
+  T=0.050    188.1
+  T=0.025    178.9
+roof (occupied above) minus wall, same goal (cm) .. -5.2
+
+Site boundary: photons escaping upward (Chapter 33 skyshine table)
+escaping photon rate S (1/s), placeholder .. 1.0e+09
+public hours per year ............ 1000
+Ch 33 tally: 200000 histories per distance; se = relative error
+d m   response/photon   uGy/h      mSv/a   share of P_B   se
+  100      2.353e-12  1.357e-03  1.357e-03  1.36e-02  0.005
+  200      6.217e-13  3.586e-04  3.586e-04  3.59e-03  0.035
+  300      1.792e-13  1.034e-04  1.034e-04  1.03e-03  0.008
+S that alone reaches P_B at 100 m (1/s) .. 7.37e+10
+... as a multiple of the placeholder S .. 73.7
+R = K exp(-d/lam) / d fitted to Chapter 33's table from 100 m on:
+K, lam (m), largest miss ......... 5.906e-10, 122, 0.10
+  100 -> 200 m: falls 3.78 times; fit 4.55; 1/d2 alone 4.00
+  200 -> 300 m: falls 3.47 times; fit 3.41; 1/d2 alone 2.25
+(1 MeV photons, unbounded air, no ground or building: Chapter 33)

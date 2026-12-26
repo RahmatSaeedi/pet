@@ -1,0 +1,11 @@
+WE 37-7: pool with no heat removal, 10 MW all deposited in the water
+M cp at 38 C ..................... 830.0 MJ/K
+hand: rate P / (M cp) ............ 43.38 K/h
+hand: time 38 -> 100 C ........... 1.429 h
+table: energy 38 -> 100 C, mass fixed .. 51.615 GJ
+hand: constant cp ................ 51.457 GJ
+table route time ................. 1.434 h
+difference table - hand .......... 0.31 %
+(the table is NIST cp(T) at 1.7 bar, Ch 13 overlay; the hand route
+ uses cp at 38 C; the difference is the variation of cp)
+water above the core top lost at 10 MW boil-off (for scale) .. 12.7 h

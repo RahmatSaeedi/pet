@@ -1,0 +1,29 @@
+% Chapter 24: carbon at the grain boundaries of a weld zone takes the chromium of the
+% neighbourhood; with low carbon (L) the boundary keeps its chromium. Schematic.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \xo/\mode in {0/1, 7.4/0} {
+    \begin{scope}[xshift=\xo cm]
+      \clip (0,0) rectangle (5.8,3.8);
+      \fill[c3!16] (0,0) rectangle (5.8,3.8);
+      \ifnum\mode=1
+        \draw[c5!28, line width=7pt] (0,2.1) -- (1.9,1.7) -- (2.7,3.8) (1.9,1.7) -- (2.6,0) (2.35,0.6) -- (4.3,1.5) -- (5.8,1.0) (4.3,1.5) -- (4.0,3.8);
+      \fi
+      \draw[cInkB, line width=0.8pt] (0,2.1) -- (1.9,1.7) -- (2.7,3.8) (1.9,1.7) -- (2.6,0) (2.35,0.6) -- (4.3,1.5) -- (5.8,1.0) (4.3,1.5) -- (4.0,3.8);
+      \ifnum\mode=1
+        \foreach \x/\y in {0.5/1.99,1.2/1.85,2.06/2.1,2.35/2.9,2.06/1.3,3.0/0.9,3.75/1.25,4.22/2.2,4.1/3.1,4.95/1.28,5.45/1.12}
+          \fill[cInk] (\x,\y) ellipse (1.3mm and 0.8mm);
+      \else
+        \foreach \x/\y in {1.2/1.85,4.17/2.6}
+          \fill[cInk] (\x,\y) ellipse (1.3mm and 0.8mm);
+      \fi
+    \end{scope}
+    \draw[cInkB] (\xo,0) rectangle ++(5.8,3.8);
+  }
+  \node at (2.9,-0.45) {فولاد با کربن بیشتر};
+  \node at (10.3,-0.45) {فولاد کم‌کربن، با حرف \textsf{L}};
+  \node[note, anchor=north] at (2.9,-0.8) {کنار مرز دانه کروم کم شده است};
+  \node[note, anchor=north] at (10.3,-0.8) {کروم تقریباً همه جا مانده است};
+\end{tikzpicture}}
+\end{document}

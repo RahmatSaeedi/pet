@@ -1,0 +1,31 @@
+% Chapter 26: radius ranges where the models of the chapter work (dark: good, light: with an error, blank: do not use)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \draw[cRule] (0.00,-0.27) rectangle (10.78,0.27);
+  \fill[c1!65] (0.000,-0.27) rectangle (10.779,0.27);
+  \node[note, text=cInk, font=\small, anchor=west] at (10.93,0.0) {$G=P/x$};
+  \draw[cRule] (0.00,-1.22) rectangle (10.78,-0.68);
+  \fill[c1!65] (2.167,-1.22) rectangle (9.300,-0.68);
+  \fill[c1!18] (9.300,-1.22) rectangle (10.779,-0.68);
+  \node[note, text=cInk, font=\small, anchor=west] at (10.93,-0.95) {عدد بازگشت، آب};
+  \draw[cRule] (0.00,-2.17) rectangle (10.78,-1.63);
+  \fill[c1!65] (8.367,-2.17) rectangle (10.779,-1.63);
+  \fill[c1!18] (7.133,-2.17) rectangle (8.367,-1.63);
+  \node[note, text=cInk, font=\small, anchor=west] at (10.93,-1.9) {نظریه پخش};
+  \draw[cRule] (0.00,-3.12) rectangle (10.78,-2.58);
+  \fill[c1!65] (0.000,-3.12) rectangle (0.791,-2.58);
+  \fill[c1!18] (0.791,-3.12) rectangle (6.991,-2.58);
+  \fill[c1!65] (6.991,-3.12) rectangle (10.779,-2.58);
+  \node[note, text=cInk, font=\small, anchor=west] at (10.93,-2.8499999999999996) {تقریب گویا، لوتسیم};
+  \draw[cInkB, line width=0.6pt] (0.00,-3.3999999999999995) -- (10.78,-3.3999999999999995);
+  \draw[cInkB] (0.00,-3.3999999999999995) -- (0.00,-3.52) node[below, note] {$0.01$};
+  \draw[cInkB] (3.10,-3.3999999999999995) -- (3.10,-3.52) node[below, note] {$0.1$};
+  \draw[cInkB] (6.20,-3.3999999999999995) -- (6.20,-3.52) node[below, note] {$1$};
+  \draw[cInkB] (9.30,-3.3999999999999995) -- (9.30,-3.52) node[below, note] {$10$};
+  \node[note, font=\small] at (5.40,-4.35) {شعاع هدف ($\mathrm{mm}$)};
+  \draw[c2, line width=0.9pt, densely dashed] (4.966,-3.3999999999999995) -- (4.966,0.55) node[above, note, text=cInk] {لوتسیم};
+  \draw[c2, line width=0.9pt, densely dashed] (6.746,-3.3999999999999995) -- (6.746,0.55) node[above, note, text=cInk] {مس};
+  \draw[c2, line width=0.9pt, densely dashed] (8.612,-3.3999999999999995) -- (8.612,0.55) node[above, note, text=cInk] {تلوریم};
+\end{tikzpicture}}
+\end{document}

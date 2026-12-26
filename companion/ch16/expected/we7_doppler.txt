@@ -1,0 +1,19 @@
+WE 16-7: U-238 capture in the 3-10 eV group, from parameters to sigma(T)
+T K    points (0.1 %)   peak b
+-----  --------------  -------
+0.001             437  22760.8
+293.6             383   7195.6
+1200              339   3996.9
+(T = 0.001 K stands for the unbroadened 0 K line shape)
+
+dilution sigma0 (Chapter 9 lattice) .. 522 b
+T K     sqrt T  sigma_c,eff b       f  fit a+b sqrtT  change %
+------  ------  -------------  ------  -------------  --------
+293.6   17.135        19.1140  0.1774        19.0666     +0.00
+400.0   20.000        19.9269  0.1849        19.9457     +4.25
+600.0   24.495        21.2770  0.1975        21.3246    +11.32
+900.0   30.000        22.9984  0.2134        23.0136    +20.32
+1200.0  34.641        24.4716  0.2271        24.4374    +28.03
+fit a, b ......................... 13.8098 b, 0.306792 b/sqrt(K)
+d ln sigma_eff / dT at 600 K ..... 2.937e-04 1/K
+infinite dilution, spread over T .. 107.7411 ... 107.7610 b

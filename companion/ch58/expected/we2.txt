@@ -1,0 +1,16 @@
+WE 58-2: what a recovery and a hold cost, in activity (A-1620)
+recovery time, Chapter 51 key, tag m .. 90.884 s
+recovery time .................... 1.5147 min
+nuclide  hold 0 min %  hold 15 min %  hold 45 min %
+-------  ------------  -------------  -------------
+F-18            0.952          9.903         25.451
+C-11            5.025         43.000         79.470
+Ga-68           1.539         15.554         37.884
+fall to one tenth in the well-mixed room, V/Q = 2 min .. 4.6 min
+F-18 first-order estimate, hold 15 .. 10.428 %
+F-18 exact, hold 15 .............. 9.903 %
+first order over exact - 1 ....... 5.30 %
+recovery share of the 45 min case cost (F-18) .. 3.74 %
+minutes lost, hold 0 ............. 1.5
+minutes lost, hold 15 ............ 16.5
+minutes lost, hold 45 ............ 46.5

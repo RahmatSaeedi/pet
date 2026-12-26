@@ -1,0 +1,12 @@
+% Chapter 62: lesson f-make: cost of making and of buying against the number.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, xmin=0, xmax=30, ymin=0, ymax=145, xlabel={تعداد لازم}, ylabel={هزینه کل (واحد)}]
+    \addplot[s1, domain=0:30] {47.2+2*x}; \addplot[s2, domain=0:30] {5+4.5*x};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(16.88,80.96)};
+    \node[note, text=cInk, anchor=south] at (axis cs:6,62) {ساخت در پردیس}; \node[note, text=cInk, anchor=north west] at (axis cs:7,32) {خرید};
+    \node[note, text=cInk, anchor=north west] at (axis cs:17.2,79) {برابر در حدود $17$ عدد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

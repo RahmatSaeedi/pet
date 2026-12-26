@@ -1,0 +1,15 @@
+Fire load of the three classroom compartments (A-1061, A-1062)
+room  mass kg  load MJ  area m2  q MJ/m2
+----  -------  -------  -------  -------
+rph     442.0   9194.0     60.0   153.23
+flt     440.0  13720.0     30.0   457.33
+cab     500.0  10000.0     25.0   400.00
+
+rph wood: m H .................... 4250.0 MJ
+rph paper: m H ................... 2040.0 MJ
+rph polyethylene: m H ............ 2580.0 MJ
+rph ethanol: m H ................. 324.0 MJ
+rph density, wood doubled ........ 224.07 MJ/m2
+rph load in kWh .................. 2553.9
+wood-equivalent mass ............. 540.8 kg
+wood-equivalent per m2 ........... 9.014 kg/m2

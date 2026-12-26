@@ -1,0 +1,25 @@
+% Chapter 14: xenon worth in the core after the Friday shutdown, two days
+% before the end of the cycle; the line is equilibrium worth + excess (3469).
+% Data: diagrams/data/ch14-weekend.csv (companion/ch14/figures_v5.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=0, xmax=66, ymin=0, ymax=7000,
+      xtick={6,18,30,42,54,66}, xticklabels={شنبه ۰,شنبه ۱۲,یکشنبه ۰,یکشنبه ۱۲,دوشنبه ۰,دوشنبه ۱۲},
+      ytick={0,1000,2000,3000,4000,5000,6000,7000}, xlabel={روز و ساعت}, ylabel={قدر مطلق ارزش زنون در قلب ($\mathrm{pcm}$)}]
+    \addplot[name path=xe, s2, solid] table[x=t, y=xe, col sep=comma] {data/ch14-weekend.csv};
+    \path[name path=lim] (axis cs:0,3469) -- (axis cs:66,3469);
+    \addplot[c5!16] fill between[of=xe and lim, soft clip={domain=0.3:25.7}];
+    \draw[sInk] (axis cs:0,3469) -- (axis cs:66,3469);
+    \node[note, text=cInk, anchor=north east] at (axis cs:66,3420) {واکنش‌پذیری قلب بی‌زنون: $3470$};
+    \node[text=cInk, align=center, font=\footnotesize] at (axis cs:10.5,4550) {زمان مرده\\ زنون};
+    \fill[cInk] (axis cs:14,5790) circle (1.6pt);
+    \node[note, text=cInk, anchor=south west] at (axis cs:14.3,5830) {شنبه ساعت ۸: بحرانی نمی‌شود};
+    \fill[cInk] (axis cs:25.77,3469) circle (1.6pt);
+    \node[note, text=cInk, anchor=south west] at (axis cs:26.3,3520) {شنبه، نزدیک ساعت ۲۰};
+    \fill[cInk] (axis cs:62,334) circle (1.6pt);
+    \node[note, text=cInk, anchor=south east] at (axis cs:64,620) {دوشنبه ساعت ۸};
+    \node[note, anchor=north west] at (axis cs:0.6,3180) {جمعه ۱۸};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

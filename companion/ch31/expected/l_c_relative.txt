@@ -1,0 +1,25 @@
+Relative NAA, Mn-56 (846.8 keV), synthetic measurement
+position pneumatic_tube: phi_th 1.000e+13, f 150
+lambda Mn-56 (1/s) ............... 7.46601e-05
+Q0 = I0/sigma0 (Mn-55) ........... 1.0030
+1 + Q0/f ......................... 1.00669
+rate per Mn-55 atom (1/s) ........ 1.3449e-10
+Mn atoms per ug .................. 1.0962e+16
+
+          t_decay s         S        D         C         S D C
+--------  ---------  --------  -------  --------  ------------
+sample         1500  0.022149  0.89405  0.977933  1.936544e-02
+standard       2700  0.022149  0.81744  0.977933  1.770590e-02
+
+expected net counts, standard .... 154819.1
+expected net counts, sample ...... 1642500.6
+measured (Poisson, seed fixed) standard .. 155017
+measured (Poisson, seed fixed) sample .. 1644478
+relative-method Mn content (ug/g) .. 24.25
+true content (ug/g) .............. 25.00
+estimate / true  (flux ratio 0.97 and noise) .. 0.9699
+noise-free estimate / true ....... 0.97000
+relative counting uncertainty 1 sd (quadrature) .. 0.00266
+estimate if decay times are ignored (ug/g) .. 26.52
+ratio of the two decay factors D_std/D_sample .. 0.91430
+A_std at start of counting (Bq, peak counting rate / eps gamma) .. 1.3346e+04

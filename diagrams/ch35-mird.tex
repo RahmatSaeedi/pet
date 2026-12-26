@@ -1,0 +1,13 @@
+% Chapter 35: activity in the body with and without biological removal; the areas are cumulated activities. Data: ch35-mird.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=12, ymin=0, ymax=1.05, xlabel={زمان (ساعت)}, ylabel={فعالیت، نسبت به آغاز}]
+    \addplot[draw=none, fill=c2!25] table[x=t_h, y=eff, col sep=comma] {data/ch35-mird.csv} \closedcycle;
+    \addplot[s1] table[x=t_h, y=phys, col sep=comma] {data/ch35-mird.csv};
+    \addplot[s2] table[x=t_h, y=eff, col sep=comma] {data/ch35-mird.csv};
+    \node[note, anchor=west] at (axis cs:3.2,0.42) {فقط واپاشی};
+    \node[note, text=cInk] at (axis cs:1.25,0.1) {واپاشی و دفع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

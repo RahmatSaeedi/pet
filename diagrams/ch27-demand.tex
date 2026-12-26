@@ -1,0 +1,18 @@
+% Chapter 27: weekly Mo-99 demand, two-rate model (0.5 % and 5 % a year) anchored at 9 000 at end-2014, with the shares published for end-2022. Data: data/ch27-demand.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=2014, xmax=2030, ymin=0, ymax=12500,
+      xtick={2014,2018,2022,2026,2030}, xticklabels={2014,2018,2022,2026,2030},
+      ytick={0,2500,5000,7500,10000,12500},
+      xlabel={پایان سال}, ylabel={کوری شش‌روزه در هفته}, clip=true]
+    \addplot[s1, mark=none] table[x=year, y=total, col sep=comma] {data/ch27-demand.csv};
+    \addplot[s2, mark=none] table[x=year, y=mature, col sep=comma] {data/ch27-demand.csv};
+    \addplot[s3, mark=none] table[x=year, y=emerging, col sep=comma] {data/ch27-demand.csv};
+    \legend{جمع, بازارهای بالغ, بازارهای نوظهور}
+    \draw[sLimit] (axis cs:2022,0) -- (axis cs:2022,10000);
+    \node[note, anchor=south east] at (axis cs:2021.8,10300) {پایان ۲۰۲۲: حدود $10\,000$};
+    \node[note, anchor=south west] at (axis cs:2022.3,3300) {سهم نوظهور: $21.4\%$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

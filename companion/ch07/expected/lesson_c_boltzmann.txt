@@ -1,0 +1,17 @@
+Brute-force grid: 100^3 cells, 100 energies, 200 directions
+unknowns per time step ........... 2e+10
+memory at 8 bytes each ........... 160 GB
+
+Trap water, isotropic thermal flux (ANL BOL trap average)
+Sigma_s (Table II.3) ............. 3.4433 1/cm
+Sigma_a (Table II.3) ............. 0.0222 1/cm
+phi .............................. 1.9017e+14 1/(cm2 s)
+psi = phi/(4 pi) ................. 1.5133e+13 1/(cm2 s sr)
+collision loss Sigma_t psi ....... 5.2444e+13 1/(cm3 s sr)
+in-scattering Sigma_s psi ........ 5.2108e+13 1/(cm3 s sr)
+difference = Sigma_a psi ......... 3.3592e+11 1/(cm3 s sr)
+difference / collision loss ...... 0.00641
+
+Directional derivative of x^2 + y at (1,0,0), Omega=(1,1,0)/r2
+Omega . grad f ................... 2.121320
+difference quotient, step 1e-4 ... 2.121370

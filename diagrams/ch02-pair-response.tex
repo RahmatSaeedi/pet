@@ -1,0 +1,21 @@
+% Chapter 2: response of two facing detectors of width d = 3.2 mm to a point
+% source moved across the mid-plane: closed form (triangle, FWHM d/2) and a
+% Monte Carlo check. Data: diagrams/data/ch02-pair-response.csv
+% (companion/ch02/response.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-3.2, xmax=3.2, ymin=0, ymax=1.1,
+      xlabel={جابه‌جایی جانبی چشمه $\xi$ ($\mathrm{mm}$)},
+      ylabel={پاسخ نسبی},
+      xtick={-3,-2,-1,0,1,2,3}, ytick={0,0.25,0.5,0.75,1}]
+    \addplot[s1] table[x=u, y=exact, col sep=comma] {data/ch02-pair-response.csv};
+    \addplot[only marks, mark=o, mark size=1.3pt, color=c2, mark repeat=4] table[x=u, y=mc, col sep=comma] {data/ch02-pair-response.csv};
+    \legend{رابطه, شبیه‌سازی مونت‌کارلو}
+    \draw[sLimit] (axis cs:-0.8,0.5) -- (axis cs:0.8,0.5);
+    \node[note, anchor=west] at (axis cs:1.0,0.62) {$\mathrm{FWHM}=d/2=1.6\ \mathrm{mm}$};
+    \draw[dimline] (axis cs:-1.6,0.08) -- (axis cs:1.6,0.08);
+    \node[note, anchor=south] at (axis cs:0,0.09) {$d=3.2\ \mathrm{mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

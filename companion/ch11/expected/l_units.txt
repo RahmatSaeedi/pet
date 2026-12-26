@@ -1,0 +1,11 @@
+beta_eff (ANL, LEU) .............. 0.007275
+one dollar ....................... 727.5 pcm
+one cent ......................... 7.275 pcm
+one pcm .......................... 0.1375 cents
+
+Four Ag-In-Cd rods, LEU BOL (ANL diffusion, TECDOC-643):
+k without / with rods ............ 1.02353 / 0.89149
+delta rho = 1/k0 - 1/k1 .......... -0.14471
+delta k = k1 - k0 ................ -0.13204
+delta rho in dollars ............. -19.89 $
+ANL printed (% and $) ............ 14.47 %, 19.89 $

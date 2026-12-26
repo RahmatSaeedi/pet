@@ -1,0 +1,13 @@
+% Chapter 53: three architectures; bold parts are those whose single failure stops the command.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \tikzset{p/.style={blk, minimum width=11mm, minimum height=7mm, inner sep=0.5mm, font=\footnotesize}, w/.style={p, draw=c5, fill=c5!18, line width=1.4pt}, l/.style={draw=cInkB, line width=0.5pt}}
+  \foreach \o/\k in {10.2/a,5.1/b,0/c} { \foreach \i/\y in {1/2.4,2/1.4,3/0.4} { \node[p] (s\k\i) at (\o+3.2,\y) {حسگر}; \node[p] (m\k\i) at (\o+1.75,\y) {مقایسه}; \draw[l] (s\k\i) -- (m\k\i); } }
+  \node[w] (va) at (10.4,1.4) {رأی}; \node[w] (ra) at (10.4,0.1) {محرک}; \draw[l] (va) -- (ra); \foreach \i in {1,2,3} \draw[l] (ma\i.west) -- (va.east);
+  \foreach \k/\o in {b/5.1,c/0} { \node[p] (v1\k) at (\o+0.2,2.1) {رأی ۱}; \node[p] (v2\k) at (\o+0.2,0.7) {رأی ۲}; \node[p] (r1\k) at (\o+0.2,3.1) {محرک ۱}; \node[p] (r2\k) at (\o+0.2,-0.3) {محرک ۲}; \draw[l] (v1\k) -- (r1\k) (v2\k) -- (r2\k); \foreach \i in {1,2,3} {\draw[l] (m\k\i.west) -- (v1\k.east); \draw[l] (m\k\i.west) -- (v2\k.east);} }
+  \node[w, minimum width=42mm] (pw) at (1.6,-1.4) {تغذیه مشترک}; \draw[l, draw=c5] (r2c) -- (0.2,-1.05); \foreach \x in {1.75,3.2} \draw[l, draw=c5] (\x,-1.05) -- (\x,0.05);
+  \node[note, text=cInk] at (11.9,4.0) {یک رأی، یک محرک}; \node[note, text=cInk] at (6.7,4.0) {دو رأی، دو محرک}; \node[note, text=cInk] at (1.6,4.0) {همان، با تغذیه مشترک};
+\end{tikzpicture}}
+\end{document}

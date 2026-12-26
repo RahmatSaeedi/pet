@@ -1,0 +1,5 @@
+Benchmark check: energy deposited directly in the moderator
+f_d (ANL assumption) ............. 0.0450
+neutron share (all in water) ..... 0.0249
+photon share left for water ...... 0.0201
+as a fraction of fission photons .. 0.286

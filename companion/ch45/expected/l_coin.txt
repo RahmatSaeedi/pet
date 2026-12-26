@@ -1,0 +1,14 @@
+rate of one process nu1 and mean duration d1 of an episode
+seismic nu_E, 1/2475 a ........... 4.0404e-04 1/a
+strong-shaking duration d_E ...... 15.0 s
+fraction of time shaking nu d / year .. 1.920e-10
+
+coincidences per year: nu1 nu2 (d1 + d2) / year  (independent)
+partner                          nu2 1/a   d2 s      coincid. 1/a
+long-lasting operating load       1.0e+00   3.0e+06    3.841e-05
+accident transient, independent   1.0e-02   3.6e+03    4.628e-10
+accident transient, 1e-3 per a    1.0e-03   3.6e+03    4.628e-11
+
+dependent: P(accident | earthquake) .. 0.10
+dependent coincidences nu_E * pc .. 4.040e-05 1/a
+ratio dependent / independent .... 8.730e+04

@@ -1,0 +1,14 @@
+% Chapter 32: mu_en/rho of air and where the main lines lie (data/ch32-muen.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=66mm, width=125mm, xmode=log, ymode=log, xmin=0.03, xmax=10, ymin=0.012, ymax=0.2, xtick={0.05,0.1,0.2,0.5,1,2,5}, xticklabels={$0.05$,$0.1$,$0.2$,$0.5$,$1$,$2$,$5$}, ytick={0.02,0.05,0.1,0.2}, yticklabels={$0.02$,$0.05$,$0.1$,$0.2$}, xlabel={انرژی فوتون ($\mathrm{MeV}$)}, ylabel={$\mu_\mathrm{en}/\rho$ هوا ($\mathrm{cm^2/g}$)}]
+    \addplot[s1] table[x=E, y=mu, col sep=comma] {data/ch32-muen.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(0.2084,0.02692) (0.511,0.02964) (1.25,0.02662) (6.129,0.01638)};
+    \node[note, anchor=south] at (axis cs:0.2084,0.0295) {لوتسیم ۱۷۷};
+    \node[note, anchor=south] at (axis cs:0.56,0.034) {فلوئور ۱۸};
+    \node[note, anchor=south west] at (axis cs:1.25,0.028) {کبالت ۶۰};
+    \node[note, anchor=south] at (axis cs:6.2,0.0185) {نیتروژن ۱۶};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

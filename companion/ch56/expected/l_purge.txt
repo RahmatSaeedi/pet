@@ -1,0 +1,20 @@
+Purging the chamber and line of air (A-1109): flowing against cycling
+system volume V .................. 0.80 L
+dilution needed C0/C ............. 20950.0
+ln(C0/C) ......................... 9.9499
+flow-through: volumes of gas ..... 9.950 x V
+flow-through: litres ............. 7.960 L
+flow-through: minutes at 2 L/min .. 3.98 min
+
+p bar       r  cycles  gas L   C after
+-----  ------  ------  -----  --------
+2.0     1.974      15  11.69  7.79e-06
+5.0     4.935       7  22.03  2.94e-06
+17.0   16.778       4  50.49  2.64e-06
+
+ln r/(r-1) at r = 1.974 .......... 0.6982 per V of gas
+ln r/(r-1) at r = 4.935 .......... 0.4057 per V of gas
+ln r/(r-1) at r = 16.778 ......... 0.1787 per V of gas
+flow-through, per V of gas ....... 1.0000
+one fill to 17 bar leaves ........ 0.0125
+two fills to 17 bar leave ........ 7.443e-04

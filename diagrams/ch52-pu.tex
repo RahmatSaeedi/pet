@@ -1,0 +1,13 @@
+% Chapter 52: Per unit: one chain, one base.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blkD, minimum width=30mm] (g) at (10,1.2) {شبکه\\$0.0010$};
+  \node[blkA, minimum width=30mm] (t) at (6,1.2) {ترانسفورماتور\\$0.0094$};
+  \node[blkC, minimum width=30mm] (d) at (6,-1.0) {دیزل‌ژنراتور\\$0.15$};
+  \node[blk, minimum width=30mm] (b) at (1.6,0.1) {شین\\ولتاژ: $1$};
+  \draw[flow] (g) -- (t); \draw[flow] (t.west) -- (b.east); \draw[flow] (d.west) -- (b.east);
+  \node[note] at (6,-2.2) {همه عددها بر پایه $250\ \mathrm{kVA}$};
+\end{tikzpicture}}
+\end{document}

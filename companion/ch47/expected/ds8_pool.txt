@@ -1,0 +1,49 @@
+DS-VIII task 3: wet face at the foot of the pool wall (MPa, tension +)
+r*: heat = earthquake, both from zero
+still water, cantilever .......... 1.495 MPa
+temperature, wall that cannot bend .. 1.575 MPa (sign: which face)
+earthquake, cantilever, per g .... 3.842 MPa/g
+ground acceleration at f_ct ...... 0.262 g
+same with the weight of the wall .. 0.303 g
+same if the wall is not rigid .... 0.175 g
+return period of the first ....... 598 a
+
+class    a g   F water kN/m   M water   M own   push   own   total  r*
+SC-A   0.246        52.5      150.7    204.2  0.402  0.545  2.441  0.375
+SC-B   0.311        66.3      190.1    257.6  0.507  0.687  2.689  0.431
+SC-C   0.422        90.0      258.2    349.9  0.689  0.933  3.117  0.507
+SC-D   0.627       133.6      383.4    519.5  1.022  1.385  3.903  0.605
+
+SC-D, one thing changed at a time
+as above ......................... 3.903 MPa
+without the wall's own mass ...... 2.517 MPa
+with the self weight of the wall .. 3.745 MPa
+water heavier by 0.5 a_d ......... 4.371 MPa
+first frequency, uncracked, no water .. 17.3 Hz
+record there over PGA, 5 percent .. 1.493
+seismic part times that ratio .... 5.089 MPa
+first frequency with the water ... 14.4 Hz
+record there; stress ............. 1.361; 4.771 MPa
+wall 7.5 m high instead of 7 m ... 4.107 MPa
+
+middle wall, r = 0.3: total at the wet face, water colder / warmer
+no earthquake  1.519  0.574
+SC-A           2.181  1.236
+SC-B           2.355  1.410
+SC-C           2.654  1.709
+SC-D           3.204  2.259
+
+slow wave: rise of the water at the wall (m)
+class   record at 3.62 s   PGA used by mistake
+SC-A          0.067               1.00
+SC-B          0.084               1.26
+SC-C          0.115               1.71
+SC-D          0.170               2.54
+Chapter 46 with its assumed 0.1 g .. 0.405 m
+
+mass of the wave / mass moving with the wall .. 0.58
+force with the wave / without it .. 1.018
+
+60 records at the period of the wave, by their lowest frequency
+  0.4 Hz   mean, least, most   0.097  0.059  0.188
+  0.1 Hz   mean, least, most   0.497  0.229  0.833

@@ -1,0 +1,19 @@
+% Chapter 11, lesson e-exact: which solutions the exact relation and the
+% first-order relation use.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{w/.style={minimum width=40mm, minimum height=11mm, text width=38mm, align=center}}
+  \node[font=\small\bfseries] at (10,2.5) {قلب پیش از تغییر};
+  \node[font=\small\bfseries] at (0,2.5) {قلب پس از تغییر};
+  \node[blkC, w] (a) at (10,1.4) {اهمیت $\boldsymbol\phi^\dagger$};
+  \node[blkA, w] (f) at (10,-0.2) {شار $\boldsymbol\phi$};
+  \node[blkB, w] (p) at (0,1.4) {شار $\tilde{\boldsymbol\phi}$\\ برای هر تغییر یک حل تازه};
+  \node[blk, w, draw=cInk, line width=0.9pt] (E) at (3.4,-2.6) {\textbf{رابطه دقیق}\\ $\boldsymbol\phi^\dagger$ و $\tilde{\boldsymbol\phi}$};
+  \node[blk, w, draw=cInk, line width=0.9pt] (O) at (10,-2.6) {\textbf{رابطه مرتبه اول}\\ $\boldsymbol\phi^\dagger$ و $\boldsymbol\phi$};
+  \draw[flow] (p.south) |- (E.west);
+  \draw[flow] (a.west) -| (E.north);
+  \draw[flow] (f.south) -- (O.north);
+  \draw[flow] (a.east) -- ++(0.7,0) |- (O.east);
+\end{tikzpicture}}
+\end{document}

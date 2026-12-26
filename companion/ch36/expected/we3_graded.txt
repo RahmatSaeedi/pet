@@ -1,0 +1,7 @@
+comparison                                ratio  decades
+------------------------------------  ---------  -------
+HRR over low (power)                  1.000e+02     2.00
+reference over HRR (power)            3.000e+02     2.48
+HRR I-131 over cyclotron (activity)   1.207e+05     5.08
+HRR I-131 over cyclotron (yardstick)  1.617e+05     5.21
+HRR Mo-99 over cyclotron (yardstick)  1.356e+05     5.13

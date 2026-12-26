@@ -1,0 +1,38 @@
+Rayleigh a0 (mass part) .......... 1.50796 1/s
+Rayleigh a1 (stiffness part) ..... 0.001061 s
+minimum at f = sqrt(a0/a1)/2pi ... 6.0000 Hz
+minimum damping ratio ............ 0.04000
+
+  f Hz   a0/(2w)    a1 w/2     Rayleigh   hysteretic   (zeta)
+   1.0      0.1200       0.0033     0.1233       0.0500
+   2.0      0.0600       0.0067     0.0667       0.0500
+   3.0      0.0400       0.0100     0.0500       0.0500
+   5.0      0.0240       0.0167     0.0407       0.0500
+   8.0      0.0150       0.0267     0.0417       0.0500
+  12.0      0.0100       0.0400     0.0500       0.0500
+  20.0      0.0060       0.0667     0.0727       0.0500
+  40.0      0.0030       0.1333     0.1363       0.0500
+
+damping the Rayleigh pair gives to the three modes of the building
+  mode 1: f  3.1831 Hz  zeta 0.04831
+  mode 2: f  7.9885 Hz  zeta 0.04165
+  mode 3: f 11.3443 Hz  zeta 0.04839
+phi^T C phi off-diagonal max ..... 1.09e-15
+2 zeta w from diagonal, mode 1 ... 1.932378
+2 zeta w from formula, mode 1 .... 1.932378
+
+loop area by shoelace ............ 2.010619e+03 J
+pi c w u0^2 ...................... 2.010619e+03 J
+peak strain energy ............... 4.000000e+03 J
+dE / (4 pi Es) ................... 0.040000
+c w_f / (2 k) = zeta w_f / w_n ... 0.040000
+zeta at resonance (w_f = w_n) .... 0.0500
+
+equivalent viscous ratio of an elastic-plastic loop, 2(mu-1)/(pi mu)
+  mu 1.0: 0.0000
+  mu 1.5: 0.2122
+  mu 2.0: 0.3183
+  mu 4.0: 0.4775
+  mu 8.0: 0.5570
+limit mu -> infinity: 2/pi
+2/pi ............................. 0.6366

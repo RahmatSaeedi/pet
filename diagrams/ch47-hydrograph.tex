@@ -1,0 +1,12 @@
+% Chapter 47: triangular inflow and constant outflow (l_h_store).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\begin{axis}[bookplot, width=105mm, height=60mm, xmin=0, xmax=42, ymin=0, ymax=30, xlabel={زمان (دقیقه)}, ylabel={دبی ($\mathrm{L/s}$)}]
+ \fill[c3!25] (axis cs:7.64,10) -- (axis cs:20,26.17) -- (axis cs:32.36,10) -- cycle;
+ \addplot[s1] coordinates {(0,0) (20,26.17) (40,0)}; \addplot[s2] coordinates {(0,10) (42,10)};
+ \node[note, text=cInk] at (axis cs:20,14.5) {$12.0\ \mathrm{m^3}$}; \node[note, text=cInk, anchor=west] at (axis cs:25,22) {ورودی}; \node[note, text=cInk, anchor=south] at (axis cs:38,10.2) {خروجی $10$};
+ \draw[dimline] (axis cs:7.64,7.6) -- (axis cs:32.36,7.6); \node[note, text=cInk, anchor=north] at (axis cs:20,7.3) {$24.7$ دقیقه};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Chapter 36: peak power of the 1.50 dollar ramp against the scram delay. Numbers: l_g_analysis.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=12mm, width=100mm, height=60mm, xmin=0.4, xmax=3.6, ymin=0, ymax=350,
+      xtick={1,2,3}, xticklabels={$12.5$,$25$,$50$}, xlabel={تأخیر فرمان (میلی‌ثانیه)}, ylabel={قله توان ($\mathrm{MW}$)}]
+    \addplot[draw=c1, fill=c1!30, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}] coordinates {(1,74) (2,148) (3,300)};
+    \draw[c5, line width=1pt, dash pattern=on 3pt off 2pt] (axis cs:0.4,306) -- (axis cs:3.6,306);
+    \node[note, anchor=south west] at (axis cs:0.45,308) {بدون خاموشی: $306$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,6 @@
+t* = ln(a/b)/(a-b) ............... 12.482 d
+N(t*) from the two-step formula .. 0.22838
+N(t*) from (p/a) rho^(rho/(1-rho)) .. 0.22838
+saturation level p/a (target constant) .. 0.43345
+level without burn-out p/lambda .. 0.49048
+N(7 d) / N(t*) ................... 0.8748

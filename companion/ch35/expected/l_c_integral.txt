@@ -1,0 +1,29 @@
+Gamma F-18 (uGy m2/(MBq h)) ...... 0.1345
+half-life (h) .................... 1.8295
+mean life tau (h) ................ 2.6394
+total dose 0 -> infinity, 250 MBq, 1 m (uGy) .. 88.76
+check Gamma A tau / r2 (uGy) ..... 88.76
+
+fraction of the total delivered before t (physical decay only)
+t (h)  fraction
+-----  --------
+0.5      0.1726
+1.0      0.3154
+2.0      0.5313
+4.0      0.7803
+6.0      0.8970
+12.0     0.9894
+
+window 1 h -> 3 h, closed form (uGy) .. 32.2838
+window 1 h -> 3 h, trapezoid (uGy) .. 32.2838
+relative difference .............. 1.20e-10
+
+dose from 1 h on, 250 MBq at t=0, by distance (uGy)
+r (m)  dose (uGy)
+-----  ----------
+0.5        243.06
+1.0         60.77
+2.0         15.19
+
+same dose from a 109.77 min half-life vs a 6.65 d half-life
+ratio tau(Lu-177)/tau(F-18) ...... 87.2

@@ -1,0 +1,16 @@
+Fresh LEU fuel (EIR row 0 %), bare reactor, k = 1
+mu^2 (critical buckling) ......... 0.012572 cm^-2
+nu^2 (exponential root) .......... 0.43367 cm^-2
+1/nu (decay length) .............. 1.519 cm
+phi2/phi1 of the mu mode ......... 0.1855
+phi2/phi1 of the nu mode ......... -2.6398
+
+Bare critical sizes (zero flux at the surface)
+slab thickness ................... 28.02 cm
+sphere radius .................... 28.02 cm
+cylinder H = D, radius ........... 25.62 cm
+cylinder, H_ext .................. 76.0 cm
+  its critical radius ............ 23.07 cm
+
+bare cylinder R = 22.72 cm: B^2 .. 0.012912 cm^-2
+  k (two-group) .................. 0.98931

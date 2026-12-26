@@ -1,0 +1,15 @@
+% Chapter 32: hot-cell week: activity and air kerma rate (data/ch32-hotcell.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=46mm, width=125mm, xmin=0, xmax=168, xtick={0,24,48,72,96,120,144,168}, xticklabels={,,,,,,,}, ylabel={فعالیت ($\mathrm{GBq}$)}, ymin=0, ymax=90, ytick={0,40,80}]
+    \addplot[s1] table[x=hour, y=total_GBq, col sep=comma] {data/ch32-hotcell.csv};
+    \node[note, anchor=south west] at (axis cs:58,74) {لوتسیم ۱۷۷};
+  \end{axis}
+  \begin{axis}[bookplot, at={(0,-40mm)}, height=46mm, width=125mm, xmin=0, xmax=168, xtick={12,36,60,84,108,132,156}, xticklabels={{روز ۱},{روز ۲},{روز ۳},{روز ۴},{روز ۵},{روز ۶},{روز ۷}}, x tick label style={font=\footnotesize, text=cInkB}, ylabel={آهنگ کرما ($\mathrm{mGy/h}$)}, ymin=0, ymax=3.6, ytick={0,1,2,3}]
+    \addplot[s2, solid] table[x=hour, y expr=\thisrow{Gy_per_h_1m}*1000, col sep=comma] {data/ch32-hotcell.csv};
+    \node[note, anchor=south west] at (axis cs:9,2.3) {فلوئور ۱۸};
+    \node[note, anchor=south west] at (axis cs:106,2.6) {ید ۱۳۱ و فلوئور ۱۸};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

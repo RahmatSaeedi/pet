@@ -1,0 +1,14 @@
+Lesson b-geometry: one HRR coolant channel and the 551-channel estimate
+channel width w (mm) ............. 66.50
+channel gap g (mm) ............... 2.230
+flow area A = w g (mm2) .......... 148.30
+wetted perimeter 2(w+g) (mm) ..... 137.46
+D_h = 4A/P (mm) .................. 4.3153
+channels (one per fuel plate) .... 551
+total channel area (m2) .......... 0.08171
+water at 38 C: rho (kg/m3) ....... 992.97
+mass flow W (kg/s) ............... 275.83
+flow per channel (m3/h) .......... 1.8149
+v0 = Q/(n A) (m/s) ............... 3.3995
+Re0 at 38 C ...................... 21444
+transit time L/v0 (s) ............ 0.1838

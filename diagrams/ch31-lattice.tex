@@ -1,0 +1,21 @@
+% Chapter 31: the silicon lattice drawn flat, with one phosphorus atom and its fifth electron. Schematic.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[bond/.style={draw=cInkB, line width=0.6pt},
+    si/.style={draw=cInkB, fill=cFill, circle, minimum size=9mm, inner sep=0pt},
+    ph/.style={draw=c3, fill=c3!18, circle, minimum size=9mm, inner sep=0pt, line width=1pt}]
+  \foreach \y in {0,1.7,3.4} {
+    \draw[bond] (-0.9,\y+0.07) -- (7.7,\y+0.07) (-0.9,\y-0.07) -- (7.7,\y-0.07);
+  }
+  \foreach \x in {0,1.7,3.4,5.1,6.8} {
+    \draw[bond] (\x+0.07,-0.9) -- (\x+0.07,4.3) (\x-0.07,-0.9) -- (\x-0.07,4.3);
+  }
+  \foreach \x in {0,1.7,3.4,5.1,6.8} \foreach \y in {0,1.7,3.4} \node[si] at (\x,\y) {$\mathrm{Si}$};
+  \node[ph] at (3.4,1.7) {$\mathrm{P}$};
+  \fill[c1] (4.25,2.55) circle (2.6pt);
+  \draw[flow, draw=c1] (4.4,2.62) -- (8.3,3.0);
+  \node[note, anchor=west, align=center] at (8.4,3.0) {الکترون پنجم\\ آزاد می‌شود};
+  \node[note, anchor=west, align=center] at (8.4,0.9) {هر دو خط:\\ یک پیوند};
+  \draw[cRule, line width=0.4pt] (8.35,0.9) -- (5.95,1.6);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,31 @@
+D, kappa, Sigma_R of the concrete .. 0.2998 cm, 0.2120 /cm, 0.1097 /cm
+fast neutrons per cm2 of inner surface .. 6.5084e+05 1/(cm2 s)
+with the slow neutrons of the room: over one exponential in 0-10, 10-20,
+    20-40, 40-100 cm .. [1.11, 0.98, 0.62, 0.23]
+with the slow neutrons of the room: at the face, peak, depth of the peak ..
+    1.000, 1.000 x the room flux, 0.00 cm
+  integral over depth / room flux (one exponential: 15 cm) .. 13.84 cm
+  halving depth between 20 and 30 cm .. 6.59 cm
+no slow neutrons from the room: over one exponential in 0-10, 10-20, 20-40,
+    40-100 cm .. [0.61, 0.86, 0.6, 0.23]
+no slow neutrons from the room: at the face, peak, depth of the peak .. 0.113,
+    0.524 x the room flux, 6.00 cm
+  integral over depth / room flux (one exponential: 15 cm) .. 9.65 cm
+  halving depth between 20 and 30 cm .. 6.86 cm
+wall facing the target: fast share, face, peak, depth, peak over face ..
+    2.507, 1.170, 1.626, 4.000, 0.390
+sum rule, base flux .............. scale 1.000, co 0.702, eu 1.427, tot 2.129,
+    depth 11.333, two 12.000, m3 5.440, t 12.512, t_eu 5.884, wait 10.650,
+    area 48.000
+Eu-152, base flux: surface; depth to 1 Bq/g, one exponential; two groups ..
+    1.43 Bq/g; 5.3; 7.2 cm
+sum rule, flux x 2 ............... scale 2.000, co 1.404, eu 2.853, tot 4.258,
+    depth 21.731, two 19.000, m3 10.431, t 23.991, t_eu 17.362, wait 22.048,
+    area 48.000
+Eu-152, flux x 2: surface; depth to 1 Bq/g, one exponential; two groups ..
+    2.85 Bq/g; 15.7; 15.0 cm
+sum rule, flux x max ............. scale 3.914, co 2.749, eu 5.584, tot 8.333,
+    depth 31.803, two 25.500, m3 15.265, t 35.111, t_eu 28.482, wait 34.198,
+    area 48.000
+Eu-152, flux x max: surface; depth to 1 Bq/g, one exponential; two groups ..
+    5.58 Bq/g; 25.8; 21.8 cm

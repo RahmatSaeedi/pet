@@ -1,0 +1,20 @@
+% Chapter 19: highest wall temperature of the mean plate, two parts, in five
+% states. Data: companion/ch19/expected/l_scalebars.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1.65mm, y=9mm]
+  \foreach \y/\w/\f/\T/\n in {4/6.22/16.98/61.2/{ده مگاوات، دبی کامل}, 3/3.11/8.49/49.6/{نصف توان},
+      2/12.44/33.96/84.4/{دو برابر توان}, 1/12.82/29.21/80.0/{نصف دبی}, 0/6.05/19.69/63.7/{توان و دبی هر دو دو برابر}}{
+    \fill[c1!45] (0,\y-0.3) rectangle (\w,\y+0.3);
+    \fill[c3!50] (\w,\y-0.3) rectangle (\w+\f,\y+0.3);
+    \node[font=\footnotesize, text=cInk, anchor=east] at (-1,\y) {\n};
+    \node[font=\footnotesize, text=cInk, anchor=west] at (\w+\f+0.5,\y) {$\T$};}
+  \draw[cInkB] (0,-0.55) -- (0,4.55);
+  \draw[cRule] (0,-0.55) -- (50,-0.55);
+  \foreach \x in {0,10,20,30,40} {\draw[cRule] (\x,-0.55) -- (\x,-0.68); \node[font=\footnotesize, text=cMuted, anchor=north] at (\x,-0.68) {$\x$};}
+  \node[note, anchor=north] at (22,-1.2) {اختلاف دمای گرم‌ترین نقطه دیواره با آب ورودی ($\mathrm{K}$)};
+  \node[font=\footnotesize, text=cInk, anchor=south] at (3.1,4.3) {آب};
+  \node[font=\footnotesize, text=cInk, anchor=south] at (14.7,4.3) {لایه مرزی};
+  \node[font=\footnotesize, text=cInk, anchor=south] at (31,4.3) {دما (${}^\circ\mathrm{C}$)};
+\end{tikzpicture}}
+\end{document}

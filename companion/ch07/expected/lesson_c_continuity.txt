@@ -1,0 +1,13 @@
+HRR at full power: neutron economy of the whole core
+thermal power .................... 1e+07 W
+fissions per joule (benchmark) ... 3.1e+10 1/J
+fission rate ..................... 3.1e+17 1/s
+nu-bar, U-235 thermal ............ 2.4298
+neutrons born per second ......... 7.532e+17 1/s
+leakage fraction (WE 7-10, 8 cm) .. 0.280
+neutrons leaking per second ...... 2.111e+17 1/s
+neutrons absorbed in the core .... 5.422e+17 1/s
+
+Divergence theorem, J = (x^2, x y, 0), unit cube
+volume integral of div J ......... 1.500000
+outward surface integral ......... 1.500000

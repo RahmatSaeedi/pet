@@ -1,0 +1,13 @@
+% Chapter 31: self-shielding factor of an iron plate. Data: data/ch31-self.csv (figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=6, ymin=0.78, ymax=1.0, xlabel={ضخامت صفحه آهن (میلی‌متر)},
+      ylabel={ضریب خودحفاظی $G$}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2}]
+    \addplot[s1] table[x=t, y=gabs, col sep=comma] {data/ch31-self.csv};
+    \addplot[s2] table[x=t, y=gsc, col sep=comma] {data/ch31-self.csv};
+    \node[note, anchor=north] at (axis cs:3.0,0.862) {فقط جذب};
+    \node[note, anchor=south] at (axis cs:4.4,0.892) {جذب و پراکندگی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

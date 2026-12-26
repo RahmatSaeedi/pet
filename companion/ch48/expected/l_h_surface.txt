@@ -1,0 +1,35 @@
+Kerma rate at the surface of water that carries N-16 (semi-infinite)
+E MeV    yield    mu cm-1   psi MeV/cm2/s  mu_en_air  kerma part
+ 1.755   0.0012   0.05296    2.0048e-02    0.02435   2.815e-10
+ 1.955   0.0004   0.05002    7.4245e-03    0.02360   1.011e-10
+ 2.741   0.0082   0.04167    2.6973e-01    0.02118   3.295e-09
+ 2.822   0.0013   0.04102    4.4717e-02    0.02098   5.411e-10
+ 6.129   0.6700   0.02743    7.4840e+01    0.01638   7.069e-07
+ 6.915   0.0004   0.02596    5.0613e-02    0.01586   4.629e-10
+ 7.115   0.0490   0.02563    6.8026e+00    0.01574   6.174e-08
+ 8.869   0.0008   0.02330    1.4468e-01    0.01490   1.243e-09
+kerma rate per Bq/cm3 at the surface .. 7.7460e-07 Gy/h
+6.129 MeV: S/(2 mu) analytic ..... 18.22673 cm
+6.129 MeV: kernel integral, cylinders .. 18.22673 cm
+  in uGy/h per (Bq/cm3) .......... 0.7746
+point-source constant (Chapter 32 key) .. 0.3373 uGy m2/(MBq h)
+(uncollided only: no buildup, so a LOWER bound; the book holds water
+ buildup only to 2 MeV)
+
+concentration reaching the surface and the kerma it would give if NOT diluted
+route                 time s  exp(-lam t)   Bq/cm3       uGy/h
+upward jet 1 m/s          8.5   4.377e-01   9.708e+05   7.520e+05
+upward plume 0.1 m/s     85.0   2.578e-04   5.719e+02   4.430e+02
+plume + 60 s decay tank  145.0   7.552e-07   1.675e+00   1.298e+00
+
+dilution needed for the surface water to stay below 1 uGy/h:
+   upward jet     dilution factor    7.520e+05
+   upward plume   dilution factor    4.430e+02
+(1 uGy/h is a yardstick for the arithmetic only, not a limit)
+
+depth of water that makes the 6.129 MeV line negligible (uncollided):
+   0.5 m of water   exp(-mu z) 2.537e-01
+   1.0 m of water   exp(-mu z) 6.436e-02
+   2.0 m of water   exp(-mu z) 4.143e-03
+   3.0 m of water   exp(-mu z) 2.666e-04
+   5.0 m of water   exp(-mu z) 1.105e-06

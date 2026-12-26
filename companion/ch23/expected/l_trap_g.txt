@@ -1,0 +1,8 @@
+Geometry factor G of the straight-line kernel (midplane, trap centre)
+extrapolated height H_ext ........ 76.0 cm
+fuel ring of the uniform core .... 4.51 - 22.67 cm
+E MeV  mu_w 1/cm  mu_mix  sphere  no hole  hole, uniform  real map
+-----  ---------  ------  ------  -------  -------------  --------
+0.50      0.0328  0.1089  0.8642   1.1994         0.8770    1.0376
+1.25      0.0294  0.0613  0.8770   1.0042         0.7087    0.8026
+3.00      0.0226  0.0469  0.9040   0.8857         0.6353    0.7102

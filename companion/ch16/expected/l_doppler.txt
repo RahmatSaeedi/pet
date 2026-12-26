@@ -1,0 +1,15 @@
+U-238 6.674 eV capture: exact free-gas kernel vs psi approximation
+T K     peak exact b  peak psi b  at E0 b  Delta meV  area b eV
+------  ------------  ----------  -------  ---------  ---------
+293.6         7193.5      7193.9   7193.5      53.50   861.7009
+600.0         5386.2      5386.5   5386.2      76.48   861.7062
+1200.0        3996.0      3996.2   3996.0     108.16   861.7167
+0 K peak at E0 (this level only) .. 22763.4 b
+0 K area 5-8.5 eV ................ 861.6887 b eV
+
+1/v invariance of the exact kernel (H-1 capture, 293.6 K, A = 0.99917)
+E eV    sigma 0 K b  broadened b
+------  -----------  -----------
+0.0010     1.672869     1.672869
+0.0253     0.332584     0.332584
+1.0000     0.052901     0.052901

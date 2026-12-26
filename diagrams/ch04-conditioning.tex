@@ -1,0 +1,21 @@
+% Chapter 4: relative error of analytic Bateman forms for nearly equal decay
+% constants, l2 = l1 (1 + d), against a 50-digit reference.
+% Data: diagrams/data/ch04-conditioning.csv (companion/ch04/we9_numerics.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=1e-15, xmax=0.1, ymin=1e-17, ymax=1e16, clip=true,
+      xlabel={اختلاف نسبی ثابت‌های واپاشی $d$}, ylabel={خطای نسبی},
+      xtick={1e-14,1e-12,1e-10,1e-8,1e-6,1e-4,1e-2},
+      ytick={1e-16,1e-12,1e-8,1e-4,1,1e4,1e8,1e12,1e16}]
+    \addplot[s5] table[x=d, y=naive, col sep=comma] {data/ch04-conditioning.csv};
+    \addplot[s1] table[x=d, y=stable, col sep=comma] {data/ch04-conditioning.csv};
+    \addplot[s4] table[x=d, y=gen3, col sep=comma] {data/ch04-conditioning.csv};
+    \legend{دو عضوی، شکل مستقیم, دو عضوی با $\mathrm{expm1}$, عضو سوم، فرمول عمومی}
+    \node[note, anchor=north west] at (axis cs:1e-11,1e-9) {شکل مستقیم};
+    \node[note, anchor=south west, fill=white] at (axis cs:1e-14,1e-15) {$\mathrm{expm1}$};
+    \node[note, anchor=south west] at (axis cs:3e-6,1e2) {فرمول عمومی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

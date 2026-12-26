@@ -1,0 +1,15 @@
+% Chapter 45: 400 records
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, xlabel={شتاب مطلق جعبه ($g$)}, ylabel={سهم رکوردها با شتاب کمتر}, xmin=0, xmax=4.2, ymin=0, ymax=1.03]
+\addplot[s2] table[x=g4,y=x,col sep=comma]{data/ch45-records.csv};
+\addlegendentry{هم‌کف، $4\ \mathrm{Hz}$}
+\addplot[s3] table[x=r0,y=x,col sep=comma]{data/ch45-records.csv};
+\addlegendentry{بام، سفت}
+\addplot[s1] table[x=r4,y=x,col sep=comma]{data/ch45-records.csv};
+\addlegendentry{بام، $4\ \mathrm{Hz}$}
+\draw[sLimit] (axis cs:1.63,0) -- (axis cs:1.63,1.0);
+\end{axis}
+\end{tikzpicture}}
+\end{document}

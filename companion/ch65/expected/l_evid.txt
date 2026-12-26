@@ -1,0 +1,31 @@
+ten requirements, six evidence items (A-1282)
+req     items  n  P(not ver.)  with shared
+---  --------  -  -----------  -----------
+R1         T1  1     0.040000     0.088000
+R2      T1 T2  2     0.002400     0.052280
+R3      T2 T3  2     0.003000     0.052850
+R4         T3  1     0.050000     0.097500
+R5      T3 T4  2     0.004000     0.053800
+R6      T4 T5  2     0.008000     0.057600
+R7         T5  1     0.100000     0.145000
+R8      T5 T6  2     0.007000     0.056650
+R9         T6  1     0.070000     0.116500
+R10  T1 T3 T6  3     0.000140     0.050133
+
+requirements resting on one item .. 4
+expected unverified (independent) .. 0.28454
+expected unverified with shared cause q .. 0.77031
+P(all verified), product of marginals .. 0.74479
+P(all verified), exact over item states .. 0.76334
+P(all verified) exact, with shared cause .. 0.72518
+naive minus exact ................ -0.01856
+
+importance: expected unverified requirements if one item is certainly invalid
+item     e  E[unver]  increase  sole of  used by
+----  ----  --------  --------  -------  -------
+T1    0.04   1.30550   1.02096        1        3
+T2    0.06   0.36914   0.08460        0        2
+T3    0.05   1.37020   1.08566        1        4
+T4    0.08   0.42254   0.13800        0        2
+T5    0.10   1.31954   1.03500        1        3
+T6    0.07   1.30940   1.02486        1        3

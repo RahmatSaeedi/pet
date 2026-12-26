@@ -1,0 +1,12 @@
+Annual cost, million currency units; 4310 FDG doses per year
+
+option  capital  fixed  variable  total  capital %
+------  -------  -----  --------  -----  ---------
+A          0.23   0.60      1.38   2.21       10.6
+B          1.43   2.20      0.19   3.82       37.3
+
+The fixed cost, illustrative split
+option  people  service  other   sum
+------  ------  -------  -----  ----
+A         0.42     0.10   0.08  0.60
+B         1.26     0.70   0.24  2.20

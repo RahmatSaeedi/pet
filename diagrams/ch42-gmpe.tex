@@ -1,0 +1,16 @@
+% Chapter 42: lesson d-gmpe: median, 16-84 % band, published median. Data: ch42-gm2.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=68mm, xmode=log, ymode=log, xmin=2, xmax=100, ymin=5e-3, ymax=1.5, xtick={2,5,10,20,50,100}, log ticks with fixed point, xlabel={فاصله (کیلومتر)}, ylabel={شتاب بیشینه زمین ($g$)}]
+    \addplot[name path=lo, draw=none] table[x=r, y=lo, col sep=comma] {data/ch42-gm2.csv};
+    \addplot[name path=hi, draw=none] table[x=r, y=hi, col sep=comma] {data/ch42-gm2.csv};
+    \addplot[c1!16] fill between[of=lo and hi];
+    \addplot[s1] table[x=r, y=own, col sep=comma] {data/ch42-gm2.csv};
+    \addplot[s2] table[x=r, y=pub, col sep=comma] {data/ch42-gm2.csv};
+    \fill[c5] (axis cs:15,0.18) circle (1.8pt);
+    \node[note, text=cInk, anchor=south west] at (axis cs:15.5,0.185) {$0.18\,g$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.1,0.06) {نوار: از $16$ تا $84$ درصد\\خط پر: میانه مدل آموزشی\\خط‌چین: میانه مدل منتشرشده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

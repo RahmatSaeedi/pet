@@ -1,0 +1,12 @@
+% Chapter 48: head along the loop, metres of water
+% Numbers and data: companion/ch48/l_a.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=72mm, x dir=reverse, axis y line=right, xmin=0, xmax=6, ymin=-10, ymax=22, xtick={0,1,2,3,4,5,6}, xticklabels={استخر,پس از قلب,ورود پمپ,خروج پمپ,پس از مبدل,پس از شیر,استخر}, xticklabel style={font=\footnotesize, text=cInk}, ylabel={هد کل نسبت به سطح استخر (متر)}]
+    \addplot[s1, mark=*, mark size=1.8pt] coordinates {(0,0) (1,-2.63) (2,-6.50) (3,18.50) (4,13.44) (5,7.28) (6,0)};
+    \addplot[sLimit] coordinates {(0,0) (6,0)};
+    \node[note, text=cInk, anchor=north] at (axis cs:1,-3.2) {$-2.6$}; \node[note, text=cInk, anchor=north] at (axis cs:2,-7) {$-6.5$}; \node[note, text=cInk, anchor=south] at (axis cs:3,18.9) {$+18.5$}; \node[note, text=cInk, anchor=south east] at (axis cs:4,13.7) {$+13.4$}; \node[note, text=cInk, anchor=south east] at (axis cs:5,7.6) {$+7.3$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

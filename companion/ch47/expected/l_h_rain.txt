@@ -1,0 +1,48 @@
+i = a/(t+b)^c, a = 1100 mm/h, b = 10 min, c = 0.75
+  t min   i mm/h   depth mm = i t/60
+      5   144.32      12.03
+     10   116.31      19.39
+     15    98.39      24.60
+     30    69.16      34.58
+     60    45.45      45.45
+    120    28.57      57.14
+    240    17.50      69.98
+
+overland flow on 60 m of hardstanding, n = 0.015, S = 0.010
+  i mm/h   t_e closed form min   FD (nx=200) min   difference
+    30.0           6.6999              6.7868      +0.0869
+    60.0           5.0776              5.1439      +0.0663
+   120.0           3.8481              3.8965      +0.0484
+
+FD time to 98 % of equilibrium outflow against nx (i = 60 mm/h)
+  nx      t98 min    minus closed form
+    50     5.5500     +0.4724
+   100     5.2773     +0.1998
+   200     5.1439     +0.0663
+   400     5.0761     -0.0014
+Richardson estimate of the nx -> infinity time (order 1) .. 5.0084 min
+fixed point t = t_e(i(t)) ........ 3.4600 min
+i at the fixed point ............. 156.534 mm/h
+pipe travel time 350 m at 1.5 m/s .. 3.8889 min
+site tc = sheet(i(tc)) + pipe (iterated) .. 7.6414 min
+i at the site tc ................. 127.789 mm/h
+
+site area read from Chapter 43 ... 4.2093 ha
+area-weighted C .................. 0.6090
+Q = C i A / 360 .................. 0.9100 m3/s
+
+time-area: storm of duration d, area fully contributing after tc
+  d min   i(d)     fraction contributing   Q m3/s
+      2   170.611         0.2617             0.3180
+      4   151.984         0.5235             0.5665
+      6   137.500         0.7852             0.7688
+      8   125.875         1.0000             0.8963
+     10   116.311         1.0000             0.8282
+     12   108.287         1.0000             0.7711
+     15    98.387         1.0000             0.7006
+     20    85.813         1.0000             0.6111
+     30    69.159         1.0000             0.4925
+     60    45.454         1.0000             0.3237
+peak over a fine grid of durations: d .. 7.643 min
+peak Q ........................... 0.90988 m3/s
+tc ............................... 7.641 min

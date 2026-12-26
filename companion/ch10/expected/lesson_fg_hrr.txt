@@ -1,0 +1,17 @@
+Equivalent cylinder: areas and reactivity steps
+area of one position (7.7 x 8.1) .. 62.37 cm^2
+fuel positions (standard + control) .. 25
+radius of 26 positions ........... 22.720 cm
+trap radius (one position) ....... 4.456 cm
+beta_eff (ANL, LEU) .............. 0.007275
+
+k, 25 fuel without a trap (R smaller) .. 1.19458
+k, 25 fuel + trap ................ 1.18055
+trap vs no trap, same fuel: pcm .. -995
+trap vs no trap, same fuel: $ .... -1.367
+trap vs fuel in the position: pcm .. -1477
+trap vs fuel in the position: $ .. -2.031
+
+k, 26 fuel + water 24.3 cm ....... 1.20151
+bare radius giving that k ........ 32.37 cm
+equivalent radial savings ........ 9.65 cm

@@ -1,0 +1,27 @@
+Low-flow regimes in a 2.23 mm x 66.5 mm channel
+hydraulic diameter Dh (Ch 20 hand-over) .. 4.3153 mm
+  own geometry minus Ch 20 ....... 8.7e-16 mm
+551-channel velocity at 1000 m3/h .. 3.3995 m/s
+  Ch 20 v_551_estimate ........... 3.3995 m/s
+  Ch 20 inner standard channel ... 3.064 m/s
+  Ch 20 channel friction loss .... 17.73 kPa
+  Ch 20 Darcy f (Blasius) ........ 0.02630
+friction length L from those three .. 0.6250 m
+friction loss of the 551-channel bundle .. 21.30 kPa
+  bundle velocity at the Ch 20 property temperature .. 3.405 m/s
+  ratio (v_bundle / v_inner)^1.75 .. 1.2029
+lumped form losses K_form (rest of Ch 20 core loss) .. 0.753
+aspect ratio gap/width ........... 0.0335
+laminar f Re (Darcy, Shah-London) .. 91.84
+laminar Nu (parallel plates, 2 sides) .. 8.235
+  h = Nu k / (2 g) at 40 C ....... 1161 W/(m2 K)
+  same Nu on D_h (Ch 21 form) .... 7.968
+W/W0     Re   f lam  f Blasius   h DB  h used
+----  -----  ------  ---------  -----  ------
+1.00  22317  0.0041     0.0259  18153   18153
+0.30   6695  0.0137     0.0349   6929    6929
+0.10   2232  0.0412     0.0460   2877    2877
+0.05   1116  0.0823     0.0547   1652    1652
+0.02    446  0.2058     0.0688    794    1161
+0.01    223  0.4115     0.0818    456    1161
+(h used = larger of Dittus-Boelter and the laminar value)

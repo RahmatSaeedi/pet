@@ -1,0 +1,19 @@
+k-inf of mixture A (base) ........ 1.70178
+k-inf of mixture B (water 0.45) .. 1.69204
+
+Mixture B collapsed with its own spectrum and with A's spectrum
+structure   groups    k own  k with A  dk (1e-5)    dSa_1
+----------  ------  -------  --------  ---------  -------
+every 1         34  1.69204   1.69204         +0  +0.0000
+every 2         18  1.69204   1.69205         +1  -0.0000
+every 4         10  1.69204   1.69258        +54  -0.0021
+every 8          6  1.69204   1.69352       +148  -0.0050
+every 16         4  1.69204   1.69411       +207  -0.0085
+four-group       4  1.69204   1.69486       +281  -0.0045
+two-group        2  1.69204   1.69484       +280  +0.0108
+
+reactivity: drho = dk/(k1 k2); dollars with beta_eff 0.007275
+structure   dk/k 1e-5  drho 1e-5  $ (drho)  $ (dk/k)
+----------  ---------  ---------  --------  --------
+four-group       +166        +98    +0.135    +0.229
+two-group        +166        +98    +0.134    +0.228

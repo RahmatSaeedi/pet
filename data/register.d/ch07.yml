@@ -1,0 +1,41 @@
+# Chapter 7 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Teaching values (tag c) carry a ledger id A-120..A-139 (CLAUDE.md
+# "Parallel chapter writing"). HRR benchmark values used by Chapter 7 come
+# from the hrr group and from the Chapter 10 overlay (hrr.fuel_trap_radius_cm,
+# hrr.axial_reflector_savings_cm, hrr.anl_buckling_cm2, hrr_xs2g, hrr_anl).
+
+diffusion07:
+  title_fa: "نظریه ترابرد و پخش (فصل ۷)"
+  albedo_slab:
+    {value: {thickness_cm: 30, source_per_cm3_s: 1.0e+6, medium: H2O}, unit: "", tag: c,
+     name_fa: "تیغه آب با چشمه یکنواخت و مرز آلبدو (مثال ۷-۴)", ledger: A-120}
+  one_group_collapse:
+    {value: "M2 = D1/(Sa1 + S12) + D2/Sa2; k_inf from the two-group cell", unit: "", tag: c,
+     name_fa: "جمع کردن ثابت‌های دوگروهی محک به یک گروه اصلاح‌شده (مثال ۷-۱۰)", ledger: A-121,
+     note: "method assumption; two-group constants are hrr_xs2g (Ch 10 overlay, IAEA-TECDOC-233 App. F-3)"}
+  mc_walk:
+    {value: {histories: 20000, seed: 7}, unit: "", tag: c, name_fa: "تعداد تاریخچه و بذر مونت‌کارلوی گام تصادفی", ledger: A-122}
+  column_experiment:
+    {value: {side_cm: 120, height_cm: 200, z_first_cm: 30, z_last_cm: 150, dz_cm: 10, noise_rel: 0.02, seed: 11},
+     unit: "", tag: c, name_fa: "ستون نمایی گرافیت مصنوعی برای اندازه‌گیری طول پخش (مثال ۷-۱۲)", ledger: A-123,
+     note: "synthetic measurement; true parameters = Lamarsh graphite scaled to 1.7 g/cm3"}
+  absorber_plate:
+    {value: {half_width_cm: 10, plate_cm: 0.1, source_per_cm3_s: 1.0e+6}, unit: "", tag: c,
+     name_fa: "صفحه جاذب کادمیمی در آب با چشمه یکنواخت (مثال ۷-۶)", ledger: A-124}
+  method_weights:
+    {value: {screen: {accuracy: 0.15, cost: 0.30, transparency: 0.30, geometry: 0.10, data: 0.15},
+             design: {accuracy: 0.40, cost: 0.10, transparency: 0.15, geometry: 0.25, data: 0.10}}, unit: "", tag: c,
+     name_fa: "وزن معیارهای انتخاب روش محاسبه نوترونی برای غربال و برای طراحی (مثال ۷-۱۴)", ledger: A-125}
+  method_scores:
+    {value: {diffusion_1g: [4, 10, 10, 3, 6], diffusion_fewgroup_3d: [7, 7, 7, 7, 7], sn_transport: [8, 4, 5, 7, 8], monte_carlo: [10, 2, 4, 10, 9]},
+     unit: "0-10 per criterion, order as method_weights", tag: c, name_fa: "امتیاز آموزشی روش‌ها", ledger: A-125}
+  test_problems:
+    {value: {we4_graphite_cm: 30, we5_slab_half_cm: 160, we5_reflector_cm: 400, we11_slab_cm: 2400,
+             we7_grid: [[50, 8], [100, 8], [100, 16], [200, 16], [400, 16]], we13_cells: [10, 20, 40, 80, 160],
+             we9_shares: [0.90, 0.95, 0.99]},
+     unit: "cm; cells and S_N order; fractions", tag: c,
+     name_fa: "اندازه‌ها و شبکه‌بندی مسئله‌های آزمون عددی مثال‌های ۷-۴، ۷-۵، ۷-۷، ۷-۹، ۷-۱۱ و ۷-۱۳", ledger: A-135,
+     note: "method choices for verification problems, not facility data"}
+  forward_peak_eps:
+    {value: 0.03, unit: "", tag: c, name_fa: "پارامتر شکل شار زاویه‌ای کمی رو به جلو در درس جریان", ledger: A-126,
+     note: "psi = phi/(4 pi) (1 + eps mu); illustrative shape only"}

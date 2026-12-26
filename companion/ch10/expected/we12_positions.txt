@@ -1,0 +1,33 @@
+Fluxes relative to the fuel-average thermal flux (fixed power)
+
+water reflector:
+position             r cm   phi1   phi2  phi1/phi2
+------------------  -----  -----  -----  ---------
+trap centre          0.00  4.397  6.756      0.651
+trap average            -  4.929  4.891      1.008
+fuel, inner edge     4.51  5.504  2.656      2.072
+fuel average            -  4.382  1.000      4.382
+fuel, outer edge    22.67  2.484  1.358      1.830
+reflector th. peak  25.13  1.378  2.270      0.607
+
+graphite row + water:
+position             r cm   phi1   phi2  phi1/phi2
+------------------  -----  -----  -----  ---------
+trap centre          0.00  4.445  6.832      0.651
+trap average            -  4.983  4.947      1.007
+fuel, inner edge     4.51  5.564  2.688      2.070
+fuel average            -  4.739  1.000      4.739
+fuel, outer edge    22.67  3.196  0.992      3.223
+reflector th. peak  31.50  0.870  1.425      0.611
+
+Anchor: ANL BOL fuel-region average phi2 4.4719e+13 n/cm2/s;
+model ratios for fresh fuel (state effect: lesson i-limits)
+axial average = 0.7627 x midplane
+position (water refl.)  phi2 axial avg  phi2 midplane
+----------------------  --------------  -------------
+trap centre                  3.021e+14      3.961e+14
+trap average                 2.187e+14      2.868e+14
+fuel, inner edge             1.188e+14      1.557e+14
+fuel average                 4.472e+13      5.863e+13
+fuel, outer edge             6.072e+13      7.961e+13
+reflector th. peak           1.015e+14      1.331e+14

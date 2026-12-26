@@ -1,0 +1,40 @@
+% Chapter 22: picture of flow reversal in a downward-flow core, read right
+% to left: (a) normal forced flow, (b) stagnation, pump push = buoyancy,
+% (c) flapper open and upward natural circulation. Functional sketch only
+% (L0/L1), no dimensions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \foreach \x/\cap in {9.2/{الف) جریان اجباری رو به پایین}, 4.6/{ب) ایستایی: فشار پمپ = شناوری}, 0/{پ) دریچه باز، گردش طبیعی رو به بالا}} {
+    \draw[cRule, line width=0.8pt] (\x-0.2,4.6) -- (\x-0.2,-0.6) -- (\x+3.2,-0.6) -- (\x+3.2,4.6);
+    \fill[c1!15] (\x+1.1,1.2) rectangle (\x+1.9,2.8);
+    \draw[c1, line width=0.8pt] (\x+1.1,1.2) rectangle (\x+1.9,2.8);
+    \draw[cInkB] (\x+1.1,0.9) -- (\x+1.1,0.4) -- (\x+0.6,0.4);
+    \draw[cInkB] (\x+1.9,0.9) -- (\x+1.9,0.4);
+    \draw[cInkB] (\x+1.1,0.9) -- (\x+1.9,0.9);
+    \draw[cInkB, line width=1.2pt] (\x+1.5,0.4) -- (\x+1.5,-0.6);
+    \node[note, text width=33mm] at (\x+1.5,-1.2) {\cap};
+    \node[note] at (\x+1.5,2.0) {قلب};
+  }
+  % (a) downward arrows, right panel
+  \begin{scope}[xshift=9.2cm]
+    \draw[flow, c1] (1.5,3.9) -- (1.5,3.0);
+    \draw[flow, c1] (1.5,1.0) -- (1.5,0.2);
+    \node[note, anchor=west] at (1.7,3.5) {پمپ};
+  \end{scope}
+  % (b) opposing arrows, middle panel
+  \begin{scope}[xshift=4.6cm]
+    \draw[flow, c2] (1.5,3.9) -- (1.5,3.0);
+    \draw[flow, c5] (1.9,2.0) -- (1.9,3.3);
+    \node[note, anchor=west] at (2.0,3.5) {شناوری};
+    \node[note, anchor=east] at (1.4,3.5) {پمپ};
+  \end{scope}
+  % (c) flapper and upward flow, left panel
+  \draw[c3, line width=1.0pt] (0.6,0.4) -- (0.2,0.75);
+  \node[note, anchor=east] at (0.2,0.75) {دریچه};
+  \draw[flow, c3] (-0.2,0.6) -- (0.5,0.6);
+  \draw[flow, c3] (1.5,1.0) -- (1.5,3.2);
+  \draw[flow, c3] (1.7,3.6) .. controls (2.6,4.2) and (3.1,2.5) .. (3.0,0.2);
+  \node[note, anchor=west] at (2.1,4.1) {آب گرم};
+\end{tikzpicture}}
+\end{document}

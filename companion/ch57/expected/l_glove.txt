@@ -1,0 +1,18 @@
+Gloves: failures, hole inflow, age replacement (A-1128)
+glove mean life 1/lambda ......... 50.0 months
+Weibull scale eta (same mean, shape 3.0) .. 55.99 months
+T mo  P(none in set)  const /yr  wear-out /yr  swaps /yr
+----  --------------  ---------  ------------  ---------
+1.0           0.9231      0.960        0.0003       48.0
+3.0           0.7866      0.960        0.0025       16.0
+6.0           0.6188      0.960        0.0098        8.0
+12.0          0.3829      0.960        0.0393        4.0
+24.0          0.1466      0.960        0.1544        2.0
+
+cell pressure from Chapter 51 (A-1002) .. -10.08 Pa
+speed through the hole sqrt(2 dp/rho) .. 4.10 m/s
+flow through one 1 mm2 hole ...... 8.86 L/h
+exhaust of the 0.72 m3 cell at 60 per hour .. 43.2 m3/h
+hole flow as a share of the exhaust .. 0.0205 %
+same hole, isolator at +50 Pa, outflow .. 19.72 L/h
+expected failures per year, whole set (const) .. 0.960

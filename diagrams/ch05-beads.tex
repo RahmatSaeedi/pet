@@ -1,0 +1,30 @@
+% Chapter 5: two Lu-177 vials with the same activity: 12 active atoms alone,
+% and the same 12 among 48 stable lutetium atoms (atom fraction 0.20).
+% Data: diagrams/data/ch05-beads.csv (companion/ch05/figures.py).
+\input{_preamble}
+\usepackage{pgfplotstable}
+\begin{document}
+\pgfplotstableread[col sep=comma]{data/ch05-beads.csv}\btab
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=0.52cm, y=0.52cm]
+  \foreach \ox in {0,12.5} {
+    \draw[cInkB, line width=0.9pt, rounded corners=5pt, fill=white] (\ox-0.3,-0.3) rectangle (\ox+10.3,6.3);
+    \draw[cInkB, line width=0.9pt, fill=cRule!60] (\ox+3.4,6.3) rectangle (\ox+6.6,7.0);}
+  \pgfplotsinvokeforeach{0,...,59}{
+    \pgfplotstablegetelem{#1}{x}\of\btab \edef\xx{\pgfplotsretval}
+    \pgfplotstablegetelem{#1}{y}\of\btab \edef\yy{\pgfplotsretval}
+    \pgfplotstablegetelem{#1}{active}\of\btab \edef\ac{\pgfplotsretval}
+    \ifnum\ac=1
+      \fill[c2] (\xx,\yy) circle (1.15mm);
+      \fill[c2] (\xx+12.5,\yy) circle (1.15mm);
+    \else
+      \draw[cMuted, line width=0.5pt, fill=cRule!55] (\xx,\yy) circle (1.15mm);
+    \fi}
+  \node[font=\small\bfseries, text=cInk] at (17.5,8.0) {پیشنهاد اول};
+  \node[font=\small\bfseries, text=cInk] at (5,8.0) {پیشنهاد دوم، نصف قیمت};
+  \node[text=cInkB] at (17.5,-1.1) {$7.4\ \mathrm{GBq}$ در $1.8\ \mu\mathrm{g}$ لوتسیم};
+  \node[text=cInkB] at (5,-1.1) {$7.4\ \mathrm{GBq}$ در $9.0\ \mu\mathrm{g}$ لوتسیم};
+  \fill[c2] (17.2,-2.3) circle (1.15mm); \node[anchor=east] at (17.0,-2.3) {$^{177}\mathrm{Lu}$ پرتوزا};
+  \draw[cMuted, line width=0.5pt, fill=cRule!55] (7.9,-2.3) circle (1.15mm);
+  \node[anchor=east] at (7.7,-2.3) {لوتسیم پایدار (حامل)};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,29 @@
+Six uncertain lines: independence is the optimistic assumption (A-1363)
+histories n = 200000; quantile standard errors from 20 batches
+rho    mean  se mean     sd     P50     P80  se P80  sum of P80  overstate
+---  ------  -------  -----  ------  ------  ------  ----------  ---------
+0.0  14.279   0.0031  1.397  14.192  15.421  0.0055      16.501     0.0654
+0.3  14.281   0.0043  1.924  14.146  15.835  0.0072      16.501     0.0403
+0.6  14.271   0.0052  2.342  14.079  16.143  0.0085      16.501     0.0217
+1.0  14.275   0.0063  2.803  14.004  16.495  0.0090      16.501     0.0004
+
+sum of the line medians .......... 14.000 Mcu
+sum of the line means ............ 14.279 Mcu
+sum of the line P80 .............. 16.501 Mcu
+rho = 1: P80 of the sum - sum of P80 .. -0.0060 Mcu
+   its standard error ............ 0.0090 Mcu
+   in standard errors ............ -0.67
+
+Sd of the sum at each rho: closed form against the sample
+rho  closed form  sample  difference
+---  -----------  ------  ----------
+0.0       1.3960  1.3967      0.0007
+0.3       1.9266  1.9242     -0.0024
+0.6       2.3444  2.3415     -0.0029
+1.0       2.8123  2.8025     -0.0098
+sum of the line sds (a bound on the sd of the sum) .. 2.8134 Mcu
+
+Two lines by hand: medians 3.6 and 4.8, log-sd 0.15 and 0.25
+P80 of line 1 .................... 4.0844
+P80 of line 2 .................... 5.9241
+sum of the two P80 ............... 10.0085

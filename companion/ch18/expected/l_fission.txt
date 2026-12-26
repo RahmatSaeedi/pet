@@ -1,0 +1,27 @@
+Fission chamber: U-235 coating of the teaching chamber
+U-235 mass ....................... 1.00 mg
+U-235 nuclei N235 ................ 2.5621e+18
+sigma_f (2200 m/s) ............... 586.7 b
+fissions per unit flux N sigma_f .. 1.5032e-03 1/s per nv
+eps_c (fragment reaches gas) ..... 0.85
+sensitivity s = N sigma_f eps_c .. 1.2777e-03 cps per nv
+
+where                     phi nv  count rate cps
+------------------------  ------  --------------
+source level                   5        0.006389
+1 W level (1e-7 of full)   1e+03           1.278
+full power, ex-core        1e+10       1.278e+07
+in-core position           1e+14       1.278e+11
+
+Coating burnup N/N0 = exp(-sigma_a phi t), sigma_a = 680.9 b
+flux          N/N0 1 a   lost 1 a  days to -1 %
+------------  --------  ---------  ------------
+ex-core 1e10   0.99979  0.0002147     1.708e+04
+in-core 1e14   0.11680     0.8832         1.708
+
+Energy deposited in argon behind the teaching pulse charges
+pulse           q fC  ion pairs  E keV
+-------------  -----  ---------  -----
+fission pulse  30.00  1.872e+05   4923
+gamma pulse     0.05      312.1  8.204
+charge ratio fission/gamma ....... 600

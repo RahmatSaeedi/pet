@@ -1,0 +1,11 @@
+% Chapter 48: level lost below the hole against hole diameter: experiment and model
+% Numbers and data: companion/ch48/l_a.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=25, xmax=60, ymin=0, ymax=2.5, xlabel={قطر سوراخ (میلی‌متر)}, ylabel={افت تراز زیر سوراخ (متر)}, legend cell align=right]
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] table[x=D, y=exp, col sep=comma] {data/ch48-break.csv}; \addplot[s2] table[x=D, y=theirs, col sep=comma] {data/ch48-break.csv}; \addplot[s1] table[x=D, y=ours, col sep=comma] {data/ch48-break.csv};
+    \legend{آزمایش, مدل مقاله, حل ما از همان معادله‌ها}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

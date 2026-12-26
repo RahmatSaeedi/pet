@@ -1,0 +1,26 @@
+Energy feedback coefficients (adiabatic)
+C_f (meat + clad) ................ 60.17 kJ/K
+C_f + C_c ........................ 263.30 kJ/K
+gamma_D = |a_f|/C_f .............. 4.2880e-10 1/J
+gamma_M = |a_f + a_c|/(C_f + C_c) .. 8.7126e-10 1/J
+
+Closed forms; D: Doppler, fuel only; M: fuel and water mixed
+step $  a0 1/s  FWHM ms  E_tot D MJ  P_max D MW  E_tot M MJ  P_max M MW
+------  ------  -------  ----------  ----------  ----------  ----------
+1.10     16.63   211.95       3.393        14.1       1.670         6.9
+1.20     33.27   105.98       6.787        56.4       3.340        27.8
+1.35     58.22    60.56      11.877       172.9       5.845        85.1
+1.50     83.17    42.39      16.967       352.8       8.350       173.6
+2.00    166.33    21.20      33.934      1411.1      16.701       694.5
+2.50    249.50    14.13      50.901      3174.9      25.051      1562.6
+3.00    332.66    10.60      67.867      5644.3      33.402      2777.9
+
+Numerical adiabatic burst from 1 W with gamma_D
+step $         model  P_max MW  E at peak MJ  E end MJ  FWHM ms
+------  ------------  --------  ------------  --------  -------
+1.50     closed form    352.77         8.483    16.967    42.39
+1.50     prompt only    352.76         8.513    16.967    42.00
+1.50    six families    362.91         8.699    21.682    42.04
+2.00     closed form   1411.07        16.967    33.934    21.20
+2.00     prompt only   1411.07        16.970    33.934    21.04
+2.00    six families   1421.35        17.065    36.909    21.04

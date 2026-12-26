@@ -1,0 +1,12 @@
+check                                            route 1     route 2  rel diff
+--------------------------------------------  ----------  ----------  --------
+J(A): per-flow sum vs merged matrix               1440.7      1440.7   1.6e-16
+min J: 9! enumeration vs swap descent             841.42      841.42   0.0e+00
+mean weighted crossings: sumK/3 vs enumerati           4           4   0.0e+00
+gate overlaps/h: formula vs simulation            4.7895      4.7557   7.1e-03
+DISP-RADC min drop: hand 4s vs Floyd-Warshal          50          50   0.0e+00
+r_sup at 20 cm: closed form vs root of D(r)       1.5153      1.5153   1.5e-16
+tau for 0.1 mSv/a at 2.5 m: here vs Chapter     0.046518    0.046518   0.0e+00
+concrete for 1 mSv/a at 1.5 m: slab MC vs po      15.982      20.158   2.6e-01
+gross total: sum of net/eta vs net total/eta       13860       13860   0.0e+00
+one retrofit at year 8, PV: hand vs term-by-  3.0774e+06  3.0774e+06   0.0e+00

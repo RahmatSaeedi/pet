@@ -1,0 +1,10 @@
+WE 34-17: syringe shield, lead against tungsten, B = 0.05
+material  mu 1/cm  rho   x mm    kg/m2
+Pb         1.7765  11.35   16.86    191.4
+W          2.5870  19.30   11.58    223.5
+W thickness / Pb thickness ....... 0.687
+W mass / Pb mass ................. 1.168
+tube round a syringe, inner radius r: grams per cm of length, Pb / W
+r = 0.5 cm:   161.5   151.5
+r = 1.0 cm:   221.7   221.7
+r = 2.0 cm:   341.9   362.2

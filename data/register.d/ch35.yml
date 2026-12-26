@@ -1,0 +1,87 @@
+# Chapter 35 overlay of the Homayoun register (adds keys only).
+# Group icrp103 (tag b): numbers PRINTED in ICRP Publication 103 (2007), read
+# in the full text hosted by the US NRC (ML12338A682), accessed 2026-12-03.
+# Group ch35 (tag c): teaching values, ledger A-680 ... A-694; group ds5 (design studio DS-V) A-695 ... A-700 plus A-901 (classified-worker threshold, from the A-900+ overflow pool because A-701 ... A-713 belong to Chapter 36). Nothing here is a limit the book endorses, a procedure, a setpoint or
+# a claim of adequacy: a dose LIMIT is a regulatory input named with its source
+# and jurisdiction; constraints and design goals are planning choices (teaching).
+# Open items: U-340 ... U-349 (see chapters/35/_35-u-homayoun.qmd comments).
+
+icrp103:
+  title_fa: "مقدارهای منتشرشده در ICRP 103 (فصل ۳۵)"
+  w_T:
+    {value: {red_bone_marrow: 0.12, colon: 0.12, lung: 0.12, stomach: 0.12, breast: 0.12, remainder: 0.12, gonads: 0.08, bladder: 0.04, oesophagus: 0.04, liver: 0.04, thyroid: 0.04, bone_surface: 0.01, brain: 0.01, salivary_glands: 0.01, skin: 0.01}, unit: "", tag: b, name_fa: "ضریب‌های وزنی بافت ICRP 103", source: "ICRP Publication 103 (2007), Table 3, Ann. ICRP 37(2-4); full text hosted by US NRC ML12338A682; accessed 2026-12-03", note: "sum = 1.00 (checked in the chapter program); 'remainder' is one entry of 0.12 shared by 14 listed tissues"}
+  w_R:
+    {value: {photons: 1, electrons_muons: 1, protons_charged_pions: 2, alpha_fission_fragments_heavy_ions: 20}, unit: "", tag: b, name_fa: "ضریب‌های وزنی پرتو ICRP 103 (نوترون تابعی پیوسته از انرژی است)", source: "ICRP Publication 103 (2007), Table 2; accessed 2026-12-03", note: "neutron w_R is a continuous function of energy (ICRP 103 Fig. 1 and Eq. 4.3), not stored here"}
+  limits_planned:
+    {value: {occupational_effective_mSv_per_a_avg5: 20, occupational_effective_mSv_any_single_year: 50, occupational_lens_mSv_per_a: 150, occupational_skin_mSv_per_a: 500, occupational_hands_feet_mSv_per_a: 500, public_effective_mSv_per_a: 1, public_lens_mSv_per_a: 15, public_skin_mSv_per_a: 50}, unit: mSv, tag: b, name_fa: "حدهای دز ICRP 103 در وضعیت‌های تابش برنامه‌ریزی‌شده (توصیه ICRP؛ حد قانونی را هر حوزه قضایی تعیین می‌کند)", source: "ICRP Publication 103 (2007), paras 244-245 and Table 6; accessed 2026-12-03", note: "ICRP 103 prints 150 mSv for the occupational lens; ICRP 118 (2012) lowered it (not read this session, U-347); the legal limit is a jurisdiction input (GSR Part 3 and national law), never derived here"}
+  constraint_bands:
+    {value: {band_upper_mSv: [1, 20, 100]}, unit: mSv, tag: b, name_fa: "نوارهای قید و سطح مرجع در ICRP 103", source: "ICRP Publication 103 (2007), Table 5: <=1 mSv; >1 to 20 mSv; >20 to 100 mSv; accessed 2026-12-03", note: "occupational constraints and carers sit in the 1-20 mSv band; public constraints in the <=1 mSv band"}
+  carer_constraint:
+    {value: 5, unit: "mSv per episode", tag: b, name_fa: "قید دز برای مراقب و همراه بیمار پس از ترخیص", source: "ICRP Publication 103 (2007), para 351 (quoting ICRP 94): 5 mSv per episode is reasonable, to be used flexibly; infants, young children and visitors are treated as the public", note: "released patients; applies to carers and comforters, not to the patient"}
+  alara_wording:
+    {value: "dose constraint: prospective source-related restriction, upper bound in optimisation", unit: "", tag: b, name_fa: "تعریف قید دز", source: "ICRP Publication 103 (2007), glossary, 'Dose constraint'", note: "for patients ICRP 103 para 195 recommends no limits or constraints, only justification, optimisation and diagnostic reference levels"}
+
+ch35pub:
+  title_fa: "مقدارهای منتشرشده دیگر که فصل ۳۵ به کار می‌برد"
+  effective_per_kerma_511keV:
+    {value: {AP: 1.03, PA: 0.836, ROT: 0.808, ISO: 0.685, LLAT: 0.661, RLAT: 0.610}, unit: "Sv/Gy", tag: b, name_fa: "دز مؤثر به کرمای هوای آزاد برای فوتون ۵۱۱ کیلوالکترون‌ولت: از جلو، از پشت، چرخان، از همه سو، از پهلوی چپ، از پهلوی راست", source: "ICRP Publication 116 (2010) as tabulated in the OpenMC data files openmc/data/dose/icrp116/photons_kerma.txt; accessed 2026-12-24; ICRP 103 weights", note: "ICRP 116 itself was not opened"}
+  effective_per_fluence_511keV:
+    {value: 2.52, unit: "pSv cm2", tag: b, name_fa: "دز مؤثر به شار انتگرالی فوتون ۵۱۱ کیلوالکترون‌ولت از جلو", source: "ICRP Publication 116 (2010) as tabulated in openmc/data/dose/icrp116/photons.txt; accessed 2026-12-24"}
+  hp10_per_kerma:
+    {value: {energies_MeV: [0.5, 0.6], Sv_per_Gy: [1.256, 1.226]}, unit: "Sv/Gy", tag: b, name_fa: "معادل دز فردی در عمق ۱۰ میلی‌متر به کرمای هوا، تابش عمود", source: "IAEA GSR Part 3 (2014), Table III.1A; accessed 2026-12-24"}
+  f18_worker_intake:
+    {value: {inhalation_5um: {F: 5.4e-11, M: 8.9e-11, S: 9.3e-11}, inhalation_1um: {F: 3.0e-11, M: 5.7e-11, S: 6.0e-11}, ingestion: 4.9e-11}, unit: "Sv/Bq", tag: b, name_fa: "ضریب دز مؤثر متعهد ورود فلوئور ۱۸ برای کارکنان: تنفس با ذره پنج و یک میکرونی، و خوردن", source: "IAEA GSR Part 3 (2014), Table III.2A; accessed 2026-12-24", note: "older ICRP models; the newer ICRP OIR coefficients were not read (U-340)"}
+  lens_limit_gsr3:
+    {value: 20, unit: "mSv/a", tag: b, name_fa: "حد دز معادل عدسی چشم کارکنان در GSR Part 3", source: "IAEA GSR Part 3 (2014), Schedule III, III.1(b): average over 5 consecutive years, 50 mSv in any single year; accessed 2026-12-24", note: "international standard; the national regulator decides"}
+  alpha_nrc_2014usd:
+    {value: 5200, unit: "USD(2014) per person-rem", tag: b, name_fa: "ارزش پولی دز جمعی در تحلیل‌های NRC آمریکا", source: "NUREG-1530 Rev. 1 (2022), abstract page; accessed 2026-12-24", note: "1 person-Sv = 100 person-rem; a choice of one agency in one country"}
+
+ch35:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۳۵ (دزیمتری، ALARA، دز بیمار و پایش)"
+  conversion_sv_per_gy:
+    {value: 1.0, unit: "Sv/Gy", tag: c, name_fa: "تبدیل کرمای هوا به دز فردی یا مؤثر (کران ساده)", ledger: A-680, note: "superseded 2026-12-24 for the chapter itself: effective dose is now air kerma times E/K of ICRP 116 (group ch35pub, 1.03 from the front). Kept because older programs may name it; it is a labelled convention, not a measured factor"}
+  alara_value:
+    {value: {alpha_per_person_Sv: 1.0e+5, sweep_per_person_Sv: [1.0e+3, 1.0e+4, 1.0e+5, 1.0e+6], discount_rate: 0.05, life_years: 30}, unit: "currency units per person-Sv; 1/a; a", tag: c, name_fa: "ارزش پولی دز جمعی (α) و نرخ تنزیل برای سالانه‌کردن هزینه سرمایه", ledger: A-681, note: "no jurisdictional alpha was verified (U-342): the value is a teaching value inside a sweep of three decades"}
+  shield_options:
+    {value: {persons: 6, unshielded_mSv_per_person_a: 12.0, options: {none: {transmission: 1.0, capital: 0}, A: {transmission: 0.20, capital: 60000}, B: {transmission: 0.05, capital: 105000}, C: {transmission: 0.02, capital: 190000}}}, unit: "mSv; currency units", tag: c, name_fa: "گزینه‌های حفاظ دیوار اتاق جذب برای اتاق مجاور: تعداد افراد، دز سالانه بدون حفاظ، قید فردی، عبور و هزینه سرمایه", ledger: A-682, note: "transmissions are teaching inputs standing in for the Chapter 34 barrier method (U-343); capital costs are illustrative, not prices; the individual constraint is read from constraint_budget"}
+  workflow:
+    {value: {patients_per_technologist_per_day: 7, work_days: 250, self_attenuation: 0.621, syringe_shield_transmission: 0.1, tasks: [{id: assay, label_fa: "سنجش و کشیدن سرنگ", seconds: 45, distance_m: 0.40, source: syringe, delay_min: 0}, {id: inject, label_fa: "تزریق", seconds: 30, distance_m: 0.30, source: syringe, delay_min: 0}, {id: escort, label_fa: "همراهی به اتاق جذب", seconds: 60, distance_m: 0.50, source: patient, delay_min: 0}, {id: position, label_fa: "خواباندن روی تخت اسکنر", seconds: 150, distance_m: 0.50, source: patient, delay_min: 60}, {id: release, label_fa: "پایان اسکن و کمک به بیمار", seconds: 30, distance_m: 0.50, source: patient, delay_min: 85}]}, unit: "s; m; min", tag: c, name_fa: "گردش کار آموزشی یک کارشناس PET: کارها با زمان، فاصله و تأخیر پس از تزریق", ledger: A-683, note: "times and distances are teaching values; self_attenuation is a rounded copy of Chapter 32 patient.self_shield_factor.mc_at_1m for readers outside the chapter (the chapter reads the key by name); it holds at 1 m only: at 0.5 m the same body model gives 0.445 (companion/ch35/near_body.py), which the chapter uses for every task at half a metre; a syringe-shield transmission 0.1 are teaching values, not a vendor figure (U-344)"}
+  finger_handling:
+    {value: {liquid_column_cm: 4.0, finger_distance_cm: 1.5, seconds_per_syringe: 8, activity_per_syringe_MBq: 250, ring_limit_basis_mSv_per_a: 500, shield_transmission: 0.01}, unit: "cm; s; MBq; mSv", tag: c, name_fa: "دستکاری سرنگ بدون حفاظ و با حفاظ: ستون مایع، فاصله انگشت، زمان تماس، فعالیت سرنگ", ledger: A-684, note: "photon term only; the beta (positron) skin dose of unshielded handling is NOT computed (U-346)"}
+  intake:
+    {value: {intake_MBq: 2.0, breathing_m3_per_h: 1.2, occupancy_h: 0.25, body_mass_kg: 75.0, horizon_years: 50}, unit: "MBq; m3/h; h; kg; a", tag: c, name_fa: "ورود فرضی F-18 به بدن یک کارگر: مقدار ورود، آهنگ تنفس، زمان حضور، جرم بدن", ledger: A-685, note: "illustrative intake after a hot-cell breach; the ICRP OIR coefficient for F-18 was not read (U-340); body mass 75 kg as in Chapter 2"}
+  family:
+    {value: {release_after_min: 100, distance_m: 1.0, occupancy: 0.25, self_attenuation: 0.621, carer_per_episode_mSv: 5.0, public_per_a_mSv: 1.0}, unit: "min; m; mSv", tag: c, name_fa: "ترخیص بیمار و دز عضو خانواده: زمان ترخیص پس از تزریق، فاصله، کسر حضور، خودتضعیفی", ledger: A-686, note: "occupancy is a teaching value; self_attenuation is a rounded copy of the Chapter 32 key at 1 m; the 5 and 1 mSv comparators are ICRP 103 numbers (group icrp103)"}
+  bladder:
+    {value: {urinary_fraction: 0.20, rate_per_min: 0.030, first_void_h: [1.0, 2.0, 3.0, 4.0], later_void_interval_h: 3.0, wall_mass_kg: 0.050, horizon_h: 24.0}, unit: "-; 1/min; h; kg", tag: c, name_fa: "مدل آموزشی مثانه برای [18F]FDG: کسر ادراری، آهنگ زیستی، زمان‌های تخلیه، جرم دیواره", ledger: A-687, note: "urinary fraction and rate are teaching values (not ICRP 128 biokinetics); wall mass of order the ICRP reference adult, not re-read (U-341)"}
+  monitoring:
+    {value: {monitored_persons: 12, median_mSv_per_a: 1.0, gsd: 2.2, investigation_fraction_of_constraint: 0.3, badge_reading_sigma_mSv: 0.02, badges_per_year: 12}, unit: "mSv; -", tag: c, name_fa: "گروه تحت پایش: تعداد، میانه و انحراف هندسی دز سالانه، سطح بررسی، نویز خواندن دزیمتر", ledger: A-688, note: "a lognormal annual-dose distribution is a standard description of occupational data; the parameters are teaching values (U-348)"}
+  constraint_budget:
+    {value: {worker_constraint_mSv_per_a: 3.0, public_constraint_mSv_per_a: 0.3, shares: {cyclotron_vault: 0.3, hot_lab: 0.3, pet_uptake_scanner: 0.3, other: 0.1}}, unit: "mSv; -", tag: c, name_fa: "بودجه قید دز: قید کارگر و عموم و سهم هر چشمه از آن", ledger: A-689, note: "constraints are the planning choice of the operator or authority (ICRP 103: a constraint is source-related and lies in a band); 3 mSv is 15 percent of the ICRP 103 average 20 mSv and 0.3 mSv is 30 percent of the public 1 mSv; the shares are a teaching split (U-348)"}
+  lever_task:
+    {value: {activity_MBq: 250.0, distance_m: 0.40, seconds: 45, tongs_distance_m: 0.30, tongs_baseline_m: 0.10, line_length_cm: 4.0}, unit: "MBq; m; s; cm", tag: c, name_fa: "کار نمونه برای درس سه اهرم: فعالیت، فاصله، مدت، فاصله با انبرک و طول ستون مایع", ledger: A-690, note: "teaching values for the time-distance-shielding lesson; the tongs distances are illustrative, not a procedure"}
+  uncertainty:
+    {value: {f_median: 0.20, f_gsd: 1.3, k_median: 0.030, k_gsd: 1.3, first_void_h_range: [1.5, 2.5], samples: 20000, seed: 35}, unit: "-; 1/min; h", tag: c, name_fa: "گستره عدم قطعیت مدل مثانه برای انتشار خطا: میانه و انحراف هندسی f و k، بازه زمان نخستین تخلیه", ledger: A-691, note: "ranges are teaching values (not ICRP 128 uncertainties); f and k are sampled lognormal and independent, the first void uniform"}
+  robust_alara:
+    {value: {alpha_gsd: 3.0, capital_gsd: 1.2, dose_gsd: 1.3, samples: 100000, seed: 36}, unit: "-", tag: c, name_fa: "عدم قطعیت تصمیم ALARA: انحراف هندسی ارزش آلفا، هزینه سرمایه و دز بدون دیوار", ledger: A-692, note: "lognormal and independent; the alpha spread of GSD 3 is a factor 9 each way at 2 sigma and about three decades at 3 sigma; teaching values (U-342)"}
+  patient_protocol:
+    {value: {uptake_min: 60.0, acquisition_min: 20.0, overhead_min: 25.0, day_min: 480.0, availability: 0.85, activities_MBq: [125.0, 187.5, 250.0, 312.5]}, unit: "min; MBq", tag: c, name_fa: "پروتکل آموزشی بیمار برای مبادله فعالیت و زمان: جذب، جمع‌آوری مرجع، سربار، روز کاری، دسترس‌پذیری و فعالیت‌های مقایسه", ledger: A-693, note: "values follow Chapter 2 and Chapter 1 teaching values; counts are taken proportional to injected activity times the decay-weighted scan time (no TOF or reconstruction change)"}
+  release_targets:
+    {value: {targets_uSv: [5000.0, 1000.0, 100.0, 10.0], distances_m: [0.5, 1.0, 2.0]}, unit: "uSv; m", tag: c, name_fa: "هدف‌های دز مراقب برای درس ترخیص و فاصله‌ها", ledger: A-694, note: "5000 and 1000 uSv are the ICRP 103 carer episode constraint and the public annual limit used as comparators; 100 and 10 uSv are teaching targets (U-349)"}
+
+ds5:
+  title_fa: "مقدارهای فرضی آموزشی کارگاه طراحی DS-V (مبنای حفاظت پرتویی پردیس)"
+  build_rules:
+    {value: {concrete_step_cm: 1.0, lead_sheet_source: "A-671 (1.6 mm, Chapter 34)", envelope_rule: "build to the larger of the slab-MC-with-coherent-edge and the Archer thickness, rounded up to a sheet"}, unit: "cm; text", tag: c, name_fa: "قاعده گردکردن ضخامت و قاعده پوششی در DS-V: گام بتن ۱ سانتی‌متر، ورقه سرب ۱٫۶ میلی‌متر (فصل ۳۴)، پوشش بیشینه دو راه آخر", ledger: A-695, note: "a convention of this studio, not a rule of any code; the lead sheet is Chapter 34's A-671, read there"}
+  rebase_rule:
+    {value: {rule: "technologist annual dose is proportional to patients per technologist per day", flow_source: "Chapter 34 patient flow divided by A-014 technologists"}, unit: "text", tag: c, name_fa: "قاعده بازپایه‌کردن دز کارشناس بر جریان بیمار فصل ۳۴: دز سالانه با شمار بیمار برای هر کارشناس متناسب است", ledger: A-696, note: "linear scaling of the per-task doses of Chapter 35; the arrival and queue structure is not modelled"}
+  patient_factor_span:
+    {value: {read_as_gray_and_sievert: ["TG-108 value read as tissue Gy", "TG-108 value read as Sv equal to Gy"], bare_point_source_factor: 1.0}, unit: "text; -", tag: c, name_fa: "دو خوانش واحد برای مقدار TG-108 و حد بالای چشمه برهنه در پل ضریب بیمار", ledger: A-697, note: "TG-108 was not opened (U-310), so its unit is read two ways and both are shown; neither is a claim about the report"}
+  badge_groups:
+    {value: {groups: ["technologist bare", "technologist three measures", "neighbour at the goal", "neighbour expected from the conservatism stack", "corridor person fixed at 1 m"]}, unit: "text", tag: c, name_fa: "گروه‌های مقایسه برای پایش دزیمتر شخصی در DS-V", ledger: A-698, note: "a choice of five comparison groups for the badge lesson; none is a real person or a job description"}
+  vault_lambda_scan:
+    {value: {lambda_cm: [12.0, 18.0]}, unit: cm, tag: c, name_fa: "دو مقدار کمکی طول آسایش نوترون در بتن برای مقایسه با ۱۵ سانتی‌متر فصل ۳۴ و 1/Σ_R فصل ۳۳", ledger: A-699, note: "scan points only, no claim about the real relaxation length of the concrete"}
+  rebase_f_task_split:
+    {value: {tasks_scaled_by_f: ["escort", "position", "release"], rule: "a task is scaled by f when its source is the patient (the syringe tasks, assay and inject, are not)"}, unit: "text", tag: c, name_fa: "کدام کارهای کارشناس با ضریب خودحفاظی f تغییر می‌کنند: فقط همراهی، قراردادن و ترخیص (چشمه بیمار)", ledger: A-700, note: "a modelling choice of DS-V; it follows the source column of the Chapter 35 workflow table, and it is the reason the dose factor for f is 1.03 to 1.06 and not f itself"}
+  classified_worker_threshold:
+    {value: {fraction_of_limit: 0.3, limit_mSv_per_a: 20.0, threshold_mSv_per_a: 6.0}, unit: "mSv/a", tag: c, name_fa: "آستانه کارکنان رده‌بندی‌شده: سه‌دهم حد سالانه (۶ از ۲۰)، که از حافظه می‌آید و در کتاب خوانده نشده است", ledger: A-901, note: "recalled from memory, no document read (D-937 category 2), hence tag c; the number is derived as 0.3 x the ICRP 103 limit of 20 mSv/a (tag b) and is shown beside the two other lines, never typed alone; marked data-needing-verification and opened as U-934; the conclusion that the technologist dose is far above any such threshold does not depend on it; ledger A-901 is the overflow pool of the A-id space because A-701 to A-713 belong to Chapter 36"}

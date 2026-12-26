@@ -1,0 +1,32 @@
+% Chapter 6: four ways to multiply a flux by a cross section (per neutron, so
+% the axes are speed and cross section). Two pairs have their corner on the
+% 1/v curve: area = true rate. The two crossed pairs miss it. Drawn with
+% vbar = 1.5 v0 to make the difference visible (in water at 20 C it is 1.128;
+% the percentages quoted are for 20 C). Analytic, no data file.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1.95cm, y=1.95cm]
+  \newcommand{\panel}[6]{% x shift, y shift, width, height, colour, title
+    \begin{scope}[shift={(#1,#2)}]
+      \fill[#5!24] (0,0) rectangle (#3,#4);
+      \draw[#5, line width=1.1pt] (0,0) rectangle (#3,#4);
+      \draw[cInk, line width=1.1pt, domain=0.66:2.35, samples=50] plot (\x,{1/\x});
+      \draw[flow, draw=cInkB] (0,0) -- (2.5,0);
+      \draw[flow, draw=cInkB] (0,0) -- (0,1.85);
+      \fill[#5] (#3,#4) circle (0.085cm);
+      \draw[cInkB, line width=0.5pt] (1,0) -- (1,-0.05) (1.5,0) -- (1.5,-0.05)
+           (0,1) -- (-0.05,1) (0,0.667) -- (-0.05,0.667);
+      \node[font=\footnotesize, text=cInkB, anchor=north] at (1,-0.04) {$v_0$};
+      \node[font=\footnotesize, text=cInkB, anchor=north] at (1.5,-0.04) {$\bar v$};
+      \node[font=\footnotesize, text=cInkB, anchor=east] at (-0.05,1) {$\sigma_0$};
+      \node[font=\footnotesize, text=cInkB, anchor=east] at (-0.05,0.667) {$\bar\sigma$};
+      \node[font=\small, text=cInk, anchor=south, align=center] at (1.35,1.62) {#6};
+    \end{scope}}
+  \panel{3.45}{2.75}{1}{1}{c1}{$\phi_\mathrm{th}\,\sigma_0$: درست}
+  \panel{0}{2.75}{1.5}{0.667}{c1}{$\phi_\mathrm{M}\,\bar\sigma$: درست}
+  \panel{3.45}{0}{1.5}{1}{c5}{$\phi_\mathrm{M}\,\sigma_0$: ۱۳ درصد زیاد}
+  \panel{0}{0}{1}{0.667}{c5}{$\phi_\mathrm{th}\,\bar\sigma$: ۱۱ درصد کم}
+  \node[note, anchor=west, align=right] at (5.05,1.12) {بزرگ‌تر از\\سطح درست};
+  \node[note, anchor=west, align=right] at (1.08,0.30) {کوچک‌تر از\\سطح درست};
+\end{tikzpicture}}
+\end{document}

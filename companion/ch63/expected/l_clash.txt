@@ -1,0 +1,28 @@
+h-clash: pairs that come nearer than a margin (A-1253)
+standard deviation of a distance, mm .. 9.90
+gap in the model  touch when built
+----------------  ----------------
+-30                         0.9988
+-10                         0.8438
+0                           0.5000
+5                           0.3068
+10                          0.1562
+20                          0.0217
+30                          0.0012
+100                         0.0000
+margin  listed  real  false  false/listed  missed  missed/real
+------  ------  ----  -----  ------------  ------  -----------
+0           60  52.1    7.9         0.132    7.90        0.132
+5           70  56.1   13.9         0.198    3.89        0.065
+10          80  58.4   21.6         0.270    1.62        0.027
+20         100  59.8   40.2         0.402    0.16        0.003
+30         120  60.0   60.0         0.500    0.01        0.000
+share of false alarms if the pairs begin elsewhere (missed ones as before)
+from, mm  margin 0     10     20
+--------  --------  -----  -----
+-60          0.066  0.154  0.251
+-30          0.132  0.270  0.402
+-10          0.314  0.500  0.642
+
+spacing of 32-bit numbers at 100 km, mm .. 7.81
+  at 100 m ....................... 0.0076

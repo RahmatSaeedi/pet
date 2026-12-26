@@ -1,0 +1,19 @@
+Subcritical states: multiplication and the slowest decay (HRR)
+k       rho pcm    rho $  M = 1/(1-k)     1/M  -1/w1 s
+-----  --------  -------  -----------  ------  -------
+0.900  -11111.1  -15.273           10  0.1000     78.9
+0.950   -5263.2   -7.235           20  0.0500     79.2
+0.980   -2040.8   -2.805           50  0.0200     79.9
+0.990   -1010.1   -1.388          100  0.0100     81.2
+0.995    -502.5   -0.691          200  0.0050     84.5
+0.999    -100.1   -0.138         1000  0.0010    136.9
+-1/w1: e-folding time of the slowest mode after a small change
+
+Five calculated states with equal steps of k (the puzzle of the lesson)
+state     M   1/M
+-----  ----  ----
+1      10.0  0.10
+2      12.5  0.08
+3      16.7  0.06
+4      25.0  0.04
+5      50.0  0.02

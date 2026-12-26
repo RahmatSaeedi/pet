@@ -1,0 +1,25 @@
+thermal flux in the fuel (Ch 26) .. 3.142e+13 n/(cm2 s)
+Cs-133 atoms per fission (sum of the chain of mass 133) .. 0.0672
+Gamma_K of Cs-134 ................ 0.2074 uGy m2/(MBq h)
+
+low: sigma_0 29.06 b, I_0 405.4 b, f 16.2
+  capture rate per Cs-133 atom, low .. 1.70e-09 1/s
+  share of Cs-133 turned into Cs-134, low .. 0.025
+  Cs-134 activity at discharge, low .. 8.079e+12 Bq
+  photon power at 1 a, low ....... 1.44 W
+
+high: sigma_0 30.3 b, I_0 437.0 b, f 5.4
+  capture rate per Cs-133 atom, high .. 3.50e-09 1/s
+  share of Cs-133 turned into Cs-134, high .. 0.051
+  Cs-134 activity at discharge, high .. 1.627e+13 Bq
+  photon power at 1 a, high ...... 2.90 W
+
+Cs-137 activity at discharge ..... 1.989e+13 Bq
+cooling  low Gy/h  low share  high Gy/h  high share
+-------  --------  ---------  ---------  ----------
+30 d         1.63     0.0083       3.28      0.0167
+1 a           1.2     0.1558       2.41      0.3137
+10 a       0.0585     0.0479      0.118      0.0964
+30 a     7.15e-05     0.0001   0.000144      0.0002
+share: of the rate printed by l_g_spent, which has no Cs-134;
+capture of Cs-134 itself and Eu-154 are not counted

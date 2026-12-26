@@ -1,0 +1,50 @@
+# نظریه دوگروهی، بازتابنده و تله شار {#sec-ch10}
+
+<!--
+  Chapter 10 (v5, readability rewrite). Plan and status: outline/plans/ch10-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch10/.
+-->
+
+{{< include /chapters/10/_10-a-goals.qmd >}}
+
+## نظریه {#sec-ch10-theory}
+
+{{< include /chapters/10/_10-b-twogroup.qmd >}}
+
+{{< include /chapters/10/_10-c-bare.qmd >}}
+
+{{< include /chapters/10/_10-d-slab.qmd >}}
+
+{{< include /chapters/10/_10-e-savings.qmd >}}
+
+{{< include /chapters/10/_10-f-cylinder.qmd >}}
+
+{{< include /chapters/10/_10-g-peaking.qmd >}}
+
+{{< include /chapters/10/_10-h-trap.qmd >}}
+
+{{< include /chapters/10/_10-i-limits.qmd >}}
+
+{{< include /chapters/10/_10-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch10-examples}
+
+{{< include /chapters/10/_10-m-examples.qmd >}}
+
+{{< include /chapters/10/_10-n-examples-extra.qmd >}}
+
+{{< include /chapters/10/_10-u-homayoun.qmd >}}
+
+{{< include /chapters/10/_10-w-pitfalls.qmd >}}
+
+{{< include /chapters/10/_10-w2-summary.qmd >}}
+
+{{< include /chapters/10/_10-x-exercises.qmd >}}
+
+{{< include /chapters/10/_10-v1-data.qmd >}}
+
+{{< include /chapters/10/_10-v-tools.qmd >}}
+
+{{< include /chapters/10/_10-y-references.qmd >}}
+
+{{< include /chapters/10/_10-z-scope.qmd >}}

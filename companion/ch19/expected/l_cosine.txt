@@ -1,0 +1,17 @@
+active height H .................. 60.0 cm
+axial savings delta (Ch 10) ...... 8.0 cm
+extrapolated height H_e = H + 2 delta .. 76.0 cm
+peak / mean, chopped cosine ...... 1.3111
+edge / peak, cos(pi H / 2H_e) .... 0.3247
+JAERI delta 15 mm: peak / mean ... 1.5002
+delta that gives 1.5 exactly ..... 15.05 mm
+delta cm  peak/mean  edge/peak
+--------  ---------  ---------
+0.0          1.5708     0.0000
+1.5          1.5002     0.0747
+4.0          1.4100     0.1837
+8.0          1.3111     0.3247
+15.0         1.2092     0.5000
+30.0         1.1107     0.7071
+inf          1.0000     1.0000
+limit delta = 0: pi/2 ............ 1.5708

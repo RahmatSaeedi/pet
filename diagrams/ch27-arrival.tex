@@ -1,0 +1,17 @@
+% Chapter 27: arrival fraction of Mo-99 and I-131 at constant fission rate. Data: data/ch27-arrival.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=7, ymin=0, ymax=1.05,
+      xtick={0,1,2,3,4,5,6,7}, ytick={0,0.25,0.5,0.75,1},
+      xlabel={زمان از آغاز تابش (روز)}, ylabel={کسر رسیدن}, clip=true]
+    \addplot[s1, mark=none] table[x=day, y=mo99, col sep=comma] {data/ch27-arrival.csv};
+    \addplot[s2, mark=none] table[x=day, y=i131, col sep=comma] {data/ch27-arrival.csv};
+    \legend{مولیبدن ۹۹, ید ۱۳۱}
+    \draw[sLimit] (axis cs:5,0) -- (axis cs:5,0.9472);
+    \node[note, anchor=north west] at (axis cs:5.1,0.9) {ید در پنج روز: $0.947$};
+    \draw[sLimit] (axis cs:1,0) -- (axis cs:1,0.8535);
+    \node[note, anchor=north west] at (axis cs:1.1,0.8) {ید در یک روز: $0.854$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

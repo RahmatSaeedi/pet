@@ -1,0 +1,28 @@
+# =====================================================================
+#  Chapter 13 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Data for the xenon-oscillation concept lesson.
+#  * nuclides I-135, Xe-135: half-lives from ENSDF via the IAEA LiveChart
+#    ground-state API, https://nds.iaea.org/relnsd/v1/data?fields=ground_states
+#    (accessed 2026-11-19; evaluators listed in the source field).
+#  * neutron_xs.fission.U-235.yields_thermal: thermal-neutron fission yields of
+#    U-235 from the IAEA LiveChart API, fields=cumulative_fy and
+#    independent_fy, parents=235u (accessed 2026-11-19). The evaluated library
+#    behind the LiveChart yields is not named in the API output (U-122).
+#  Xe-135 capture cross section and nu-bar are Chapter 6's (key neutron_xs).
+# =====================================================================
+nuclides:
+  I-135:
+    half_life: {value: 6.58, unc: 0.03, unit: h, source: "ENSDF via LiveChart ground_states (Balraj Singh, A.A. Rodionov and Yu.L. Khazov; cut-off 22-Jan-2008)"}
+    decay: [{mode: "B-", br: 100}]
+  Xe-135:
+    half_life: {value: 9.14, unc: 0.02, unit: h, source: "ENSDF via LiveChart ground_states (Balraj Singh, A.A. Rodionov and Yu.L. Khazov; cut-off 22-Jan-2008)"}
+    decay: [{mode: "B-", br: 100}]
+neutron_xs:
+  fission:
+    U-235:
+      yields_thermal:
+        source: "IAEA LiveChart API relnsd v1, cumulative_fy and independent_fy for parent U-235, thermal column; accessed 2026-11-19"
+        I-135_cumulative: {value: 0.063853, unc: 0.0021926, unit: "per fission"}
+        Xe-135_independent: {value: 0.00069118, unc: 0.00023815, unit: "per fission", note: "ground state"}
+        Xe-135m_independent: {value: 0.0016686, unc: 0.00057494, unit: "per fission", note: "isomer (level index 2); decays mostly to the ground state"}
+        Xe-135_cumulative: {value: 0.06614, unc: 0.002249, unit: "per fission", note: "ground state; check of the sum"}

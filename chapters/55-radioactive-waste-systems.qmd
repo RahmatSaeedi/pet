@@ -1,0 +1,97 @@
+# سامانه‌های پسماند پرتوزا {#sec-ch55}
+
+<!--
+  Chapter 55 (v5, readability rewrite). Plan and log: outline/plans/ch55-rewrite.md.
+  Companion: companion/ch55/. Ids of this chapter (ledger only, never in reader text):
+  A-1080...A-1099 (data/register.d/ch55.yml), U-540...U-549 (U-540, U-542, U-544 closed).
+-->
+
+{{< include /chapters/55/_55-a-goals.qmd >}}
+
+## نظریه {#sec-ch55-theory}
+
+{{< include /chapters/55/_55-b-map.qmd >}}
+
+### پسماند پرتوزا چیست؟ {#sec-ch55-c}
+
+{{< include /chapters/55/_55-c-why.qmd >}}
+
+{{< include /chapters/55/_55-c-conc.qmd >}}
+
+{{< include /chapters/55/_55-c-classes.qmd >}}
+
+{{< include /chapters/55/_55-c-streams.qmd >}}
+
+### نگهداری برای واپاشی {#sec-ch55-d}
+
+{{< include /chapters/55/_55-d-law.qmd >}}
+
+{{< include /chapters/55/_55-d-rule.qmd >}}
+
+{{< include /chapters/55/_55-d-mix.qmd >}}
+
+{{< include /chapters/55/_55-f-gen.qmd >}}
+
+### پسماند مایع {#sec-ch55-e}
+
+{{< include /chapters/55/_55-e-fill.qmd >}}
+
+{{< include /chapters/55/_55-e-tank.qmd >}}
+
+{{< include /chapters/55/_55-e-seg.qmd >}}
+
+### پسماند جامد {#sec-ch55-f}
+
+{{< include /chapters/55/_55-f-solid.qmd >}}
+
+{{< include /chapters/55/_55-f-target.qmd >}}
+
+{{< include /chapters/55/_55-f-resin.qmd >}}
+
+{{< include /chapters/55/_55-f-fuel.qmd >}}
+
+### سطح، و اندازه‌گیری در برابر آن {#sec-ch55-g}
+
+{{< include /chapters/55/_55-g-clear.qmd >}}
+
+{{< include /chapters/55/_55-g-meas.qmd >}}
+
+{{< include /chapters/55/_55-g2-turn.qmd >}}
+
+{{< include /chapters/55/_55-g-sens.qmd >}}
+
+### انبار پس از ده سال {#sec-ch55-h}
+
+{{< include /chapters/55/_55-h-budget.qmd >}}
+
+{{< include /chapters/55/_55-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch55-examples}
+
+{{< include /chapters/55/_55-m-we1.qmd >}}
+
+{{< include /chapters/55/_55-m-we2.qmd >}}
+
+{{< include /chapters/55/_55-m-we3.qmd >}}
+
+{{< include /chapters/55/_55-m-we4.qmd >}}
+
+{{< include /chapters/55/_55-m-we5.qmd >}}
+
+{{< include /chapters/55/_55-m-we6.qmd >}}
+
+{{< include /chapters/55/_55-u-homayoun.qmd >}}
+
+{{< include /chapters/55/_55-w-pitfalls.qmd >}}
+
+{{< include /chapters/55/_55-w2-summary.qmd >}}
+
+{{< include /chapters/55/_55-x-exercises.qmd >}}
+
+{{< include /chapters/55/_55-v1-data.qmd >}}
+
+{{< include /chapters/55/_55-v-tools.qmd >}}
+
+{{< include /chapters/55/_55-y-references.qmd >}}
+
+{{< include /chapters/55/_55-z-scope.qmd >}}

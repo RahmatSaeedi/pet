@@ -1,0 +1,10 @@
+Lead walls with the photons scattered in the wall (Monte Carlo B per line)
+batch   narrow  no-coh  scatter  extra mm  extra %  behind
+------  ------  ------  -------  --------  -------  ------
+I-131    28.20   30.05    34.56      6.36     22.5    2.05
+F-18     36.62   39.39    42.72      6.10     16.7    2.66
+Lu-177    3.47    3.71     3.82      0.35     10.2    1.32
+behind = kerma behind the narrow-beam wall over the target
+35 mm wall, all I-131 lines with scatter .. 0.439 %
+B of 637 keV at 30 mm ............ 1.662
+B of 364 keV at 30 mm ............ 1.386

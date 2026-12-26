@@ -1,0 +1,10 @@
+% Chapter 53: strictness rises with the consequence of a wrong function.
+% Numbers and data: companion/ch53/ (l_*.py, figures.py). All inputs are teaching values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \x/\h/\c/\t/\e in {9.9/3.6/c5/درجه ۱/توقف انتقال,6.6/2.6/c2/درجه ۲/پرونده و برچسب دز,3.3/1.7/c1/درجه ۳/تهویه دفترها,0/0.8/c3/درجه ۴/نمایشگر غذاخوری} {\draw[draw=\c, fill=\c!22, line width=0.8pt] (\x,0) rectangle (\x+2.7,\h); \node[note, text=cInk] at (\x+1.35,\h/2) {\t}; \node[note] at (\x+1.35,-0.4) {\e};}
+  \draw[flow] (0,-1.0) -- (12.6,-1.0); \node[note] at (6.3,-1.35) {پیامد نادرست شدن کارکرد};
+  \draw[flow] (-0.4,0) -- (-0.4,3.8); \node[note, rotate=90] at (-0.8,1.9) {سخت‌گیری};
+\end{tikzpicture}}
+\end{document}

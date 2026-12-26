@@ -1,0 +1,13 @@
+% Chapter 48: one litre round the loop: stations
+% Numbers and data: companion/ch48/l_a.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={blkA, minimum width=25mm, text width=24mm, font=\footnotesize}}
+  \node[st] (p) at (11,0) {استخر\\$38$ درجه}; \node[blkB, minimum width=25mm, text width=24mm, font=\footnotesize] (c) at (11,-2.4) {قلب\\$10$ مگاوات};
+  \node[st] (l) at (7,-2.4) {لوله مکش\\$46.7$ درجه}; \node[st, dash pattern=on 3pt off 2pt] (t) at (3.2,-2.4) {مخزن تأخیر};
+  \node[blkD, minimum width=25mm, text width=24mm, font=\footnotesize] (m) at (-0.6,-2.4) {پمپ\\$25$ متر هد}; \node[blkC, minimum width=25mm, text width=24mm, font=\footnotesize] (x) at (-0.6,0) {مبدل گرما}; \node[st] (r) at (5.2,0) {لوله برگشت\\$38$ درجه};
+  \draw[flow, draw=c1, line width=1.2pt] (p) -- (c); \draw[flow, draw=c2, line width=1.2pt] (c) -- (l); \draw[flow, draw=c2, line width=1.2pt] (l) -- (t); \draw[flow, draw=c2, line width=1.2pt] (t) -- (m); \draw[flow, draw=c2, line width=1.2pt] (m) -- (x); \draw[flow, draw=c1, line width=1.2pt] (x) -- (r); \draw[flow, draw=c1, line width=1.2pt] (r) -- (p);
+  \draw[flowinfo] (-0.6,1.7) node[note, above] {آب مدار دوم، $30$ درجه} -- (x.north);
+\end{tikzpicture}}
+\end{document}

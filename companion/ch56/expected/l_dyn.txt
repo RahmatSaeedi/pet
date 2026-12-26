@@ -1,0 +1,16 @@
+Dynamic factor of a taut rope: three ways to take up the load (A-1114)
+static stretch under the load .... 5.0 mm
+natural angular frequency sqrt(g/delta) .. 44.287 1/s
+speed scale sqrt(g delta) ........ 0.2214 m/s
+hoist m/min  hoist mm/s  factor
+-----------  ----------  ------
+0.5                8.33  1.0376
+2.0               33.33  1.1505
+5.0               83.33  1.3763
+
+hoist speed that gives Chapter 44's 1.15 .. 1.993 m/min
+Chapter 44 dynamic factor (hf.crane) .. 1.15
+sudden application, no slack ..... 2.000
+slack 0.05 m ..................... 5.583
+stiffer rope, delta 2.5 mm, at 2 m/min .. 1.2129
+softer rope, delta 10 mm, at 2 m/min .. 1.1064

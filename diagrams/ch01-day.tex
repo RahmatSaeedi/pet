@@ -1,0 +1,36 @@
+% Chapter 1: the FDG day of the campus centre, 15 patients, two scanners.
+% Data: diagrams/data/ch01-day.csv (companion/ch01/figures.py).
+\input{_preamble}
+\usepackage{pgfplotstable}
+\begin{document}
+\pgfplotstableread[col sep=comma]{data/ch01-day.csv}\day
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1.72cm, y=0.36cm]
+  \foreach \h in {8,...,15} {
+    \draw[cGridline, line width=0.4pt] (\h,-0.6) -- (\h,-15.7);
+    \node[text=cInkB] at (\h,-16.5) {$\h{:}00$};}
+  \foreach \i in {0,...,14} {
+    \pgfplotstablegetelem{\i}{p}\of\day \edef\pp{\pgfplotsretval}
+    \pgfplotstablegetelem{\i}{inj}\of\day \edef\inj{\pgfplotsretval}
+    \pgfplotstablegetelem{\i}{start}\of\day \edef\st{\pgfplotsretval}
+    \pgfplotstablegetelem{\i}{end}\of\day \edef\en{\pgfplotsretval}
+    \pgfplotstablegetelem{\i}{scanner}\of\day \edef\sc{\pgfplotsretval}
+    \fill[cRule!55] (\inj,-\pp-0.3) rectangle (\st,-\pp+0.3);
+    \ifnum\sc=1
+      \fill[c1] (\st,-\pp-0.36) rectangle (\en,-\pp+0.36);
+    \else
+      \fill[c2] (\st,-\pp-0.36) rectangle (\en,-\pp+0.36);
+      \fill[pattern=north east lines, pattern color=white] (\st,-\pp-0.36) rectangle (\en,-\pp+0.36);
+    \fi
+    \fill[cInk] (\inj,-\pp) circle (1.1mm);
+  }
+  \node[text=cInkB, anchor=east] at (7.9,-1) {بیمار ۱};
+  \node[text=cInkB, anchor=east] at (7.9,-15) {بیمار ۱۵};
+  % legend inside the empty corner
+  \fill[cInk] (12.75,-2) circle (1.1mm); \node[anchor=west, text=cInk] at (12.9,-2) {تزریق};
+  \fill[cRule!55] (12.62,-3.8) rectangle (12.86,-3.2); \node[anchor=west, text=cInk] at (12.9,-3.5) {جذب، ۶۰ دقیقه};
+  \fill[c1] (12.62,-5.3) rectangle (12.86,-4.7); \node[anchor=west, text=cInk] at (12.9,-5) {اسکنر ۱، ۴۵ دقیقه};
+  \fill[c2] (12.62,-6.8) rectangle (12.86,-6.2);
+  \fill[pattern=north east lines, pattern color=white] (12.62,-6.8) rectangle (12.86,-6.2);
+  \node[anchor=west, text=cInk] at (12.9,-6.5) {اسکنر ۲، ۴۵ دقیقه};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+% Chapter 5: one simulated year of 250 working days of a supplier with
+% availability 0.95. Data: diagrams/data/ch05-calendar.csv (figures.py).
+\input{_preamble}
+\usepackage{pgfplotstable}
+\begin{document}
+\pgfplotstableread[col sep=comma]{data/ch05-calendar.csv}\ctab
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=0.5cm, y=0.5cm]
+  \pgfplotsinvokeforeach{0,...,249}{
+    \pgfplotstablegetelem{#1}{col}\of\ctab \edef\cc{\pgfplotsretval}
+    \pgfplotstablegetelem{#1}{row}\of\ctab \edef\rr{\pgfplotsretval}
+    \pgfplotstablegetelem{#1}{ok}\of\ctab \edef\kk{\pgfplotsretval}
+    \ifnum\kk=1
+      \fill[c1!22] (24-\cc+0.07,-\rr+0.07) rectangle (24-\cc+0.93,-\rr+0.93);
+    \else
+      \fill[c5!85] (24-\cc+0.07,-\rr+0.07) rectangle (24-\cc+0.93,-\rr+0.93);
+    \fi}
+  \fill[c1!22] (24.07,-10.6) rectangle (24.93,-9.74); \node[anchor=east] at (24.0,-10.17) {روزی که محموله رسید};
+  \fill[c5!85] (13.07,-10.6) rectangle (13.93,-9.74); \node[anchor=east] at (13.0,-10.17) {روزی که نرسید};
+\end{tikzpicture}}
+\end{document}

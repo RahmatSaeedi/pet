@@ -1,0 +1,14 @@
+% Chapter 50: solubility of aluminium hydroxide, two solids
+% Numbers and data: companion/ch50/l_p.py (figdata).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ymode=log, xmin=4, xmax=9.5, ymin=0.1, ymax=1e7, xlabel={$\mathrm{pH}$ آب}, ylabel={آلومینیم حل‌شده ($\mathrm{\mu g/L}$)}, ytick={1e-1,1e1,1e3,1e5,1e7}]
+    \addplot[s1] table[x=pH, y=gib, col sep=comma] {data/ch50-solub.csv}; \addplot[s2] table[x=pH, y=amo, col sep=comma] {data/ch50-solub.csv};
+    \draw[sLimit] (axis cs:6.33,0.1) -- (axis cs:6.33,1e6);
+    \node[note, anchor=south] at (axis cs:6.33,1e6) {کمینه هر دو: $6.3$};
+    \node[note, text=cInk] at (axis cs:7.6,1.1e5) {هیدروکسید تازه}; \node[note, text=cInk] at (axis cs:7.9,0.7) {گیبسیت};
+    \draw[dimline] (axis cs:5.6,1.05) -- (axis cs:5.6,520); \node[note, anchor=east] at (axis cs:5.58,40) {$490$ برابر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

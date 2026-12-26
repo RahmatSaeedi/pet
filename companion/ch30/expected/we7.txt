@@ -1,0 +1,8 @@
+point 1 (E, eps) ................. 661.7, 0.00545
+point 2 (E, eps) ................. 1173.2, 0.00327
+log-log interpolation at 898 keV .. 0.00415
+fitted curve at 898 keV .......... 0.00416
+u(eps) from the fit (relative) ... 0.0059
+true value of the teaching detector .. 0.00415
+interpolation / true - 1 ......... -0.0011
+fit / true - 1 ................... +0.0018

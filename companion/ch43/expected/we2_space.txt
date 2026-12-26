@@ -1,0 +1,12 @@
+case                    gross m2  footprint m2  site m2
+----------------------  --------  ------------  -------
+base                       13860         12027    42093
+high growth added to T     15260         13427    46993
+eta - 0.05 everywhere      15058         13063    45719
+eta + 0.05 everywhere      12840         11144    39004
+
+added gross, high growth ......... 1400 m2
+site growth ...................... 0.1164
+gross spread for eta +-0.05 ...... 0.1600
+site area, base .................. 4.21 ha
+T gross / T net .................. 1.5385

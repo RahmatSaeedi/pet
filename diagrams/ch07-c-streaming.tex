@@ -1,0 +1,40 @@
+% Chapter 7, lesson c-boltzmann: building the transport equation by
+% following a packet of neutrons that share one energy E and one direction
+% Omega. At time t the packet sits around r (dashed); after dt it sits around
+% r + Omega v dt (solid) if nothing happens. Collisions remove neutrons from
+% the packet (Sigma_t psi); in-scattering from other (E', Omega'), fission
+% births and the external source add neutrons to it. Schematic, not to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % packet at time t (dashed) and at t + dt (solid), axis along Omega
+  \begin{scope}[rotate=20]
+    \draw[dashed, line width=0.7pt, draw=cInkB, fill=c1!5]
+      (0,-0.55) -- (1.2,-0.55) arc[start angle=-90, end angle=90, x radius=0.22, y radius=0.55]
+      -- (0,0.55) arc[start angle=90, end angle=270, x radius=0.22, y radius=0.55];
+    \draw[dashed, line width=0.5pt, draw=cInkB] (1.2,0) ellipse[x radius=0.22, y radius=0.55];
+    \fill[c1] (0.6,0) circle (1.6pt);
+    \draw[line width=0.8pt, draw=c1, fill=c1!12]
+      (4.2,-0.55) -- (5.4,-0.55) arc[start angle=-90, end angle=90, x radius=0.22, y radius=0.55]
+      -- (4.2,0.55) arc[start angle=90, end angle=270, x radius=0.22, y radius=0.55];
+    \draw[line width=0.5pt, draw=c1] (5.4,0) ellipse[x radius=0.22, y radius=0.55];
+    \fill[c1] (4.8,0) circle (1.6pt);
+    % displacement v dt along Omega
+    \draw[flow, draw=c1] (0.75,0) -- (4.65,0);
+    \node[note, anchor=south] at (2.7,0.05) {$v\,dt$};
+    % direction arrow
+    \draw[flow, draw=c2] (5.8,0) -- (6.9,0);
+    \node[note, anchor=west] at (6.9,0) {$\boldsymbol{\Omega}$};
+    % collision loss: arrows leaving the packet sideways
+    \draw[-{Stealth[length=1.8mm]}, line width=0.7pt, draw=c5] (3.2,-0.15) -- (3.0,-1.5);
+    \draw[-{Stealth[length=1.8mm]}, line width=0.7pt, draw=c5] (3.6,0.15) -- (3.9,1.4);
+    % gains: arrows entering the packet
+    \draw[-{Stealth[length=1.8mm]}, line width=0.7pt, draw=c3] (1.9,1.6) -- (2.3,0.2);
+    \draw[-{Stealth[length=1.8mm]}, line width=0.7pt, draw=c3] (2.0,-1.6) -- (2.4,-0.2);
+  \end{scope}
+  \node[note, anchor=north] at (0.75,-0.65) {زمان $t$، مکان $\mathbf{r}$};
+  \node[note, anchor=north west] at (5.2,1.05) {زمان $t+dt$\\ مکان $\mathbf{r}+\boldsymbol{\Omega}v\,dt$};
+  \node[note, text=c5, anchor=south] at (3.25,2.70) {کاهش: برخورد با هسته، $\Sigma_t\psi$};
+  \node[note, text=c3, anchor=south] at (-0.15,2.15) {افزایش: پراکندگی به درون\\ از $(E',\boldsymbol{\Omega}')$، شکافت و چشمه};
+\end{tikzpicture}}
+\end{document}

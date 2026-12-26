@@ -1,0 +1,114 @@
+{
+ "vote.channel_unavailability": {
+  "value": 0.0035231999999999998,
+  "unit": "1",
+  "note": "lam_DU 1.60e-06/h times T/2 with T = 4380 h, plus lam_DD 2.40e-06/h times repair 8 h (A-1040, A-1041)",
+  "tag": "m",
+  "source": "Chapter 53 mean channel unavailability from invented failure rates and a test interval (A-1040, A-1041, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "vote.miss_1oo2_beta": {
+  "value": 0.0003623744799744,
+  "unit": "1",
+  "note": "probability that a 1oo2 vote gives no command on demand, on that channel with beta = 0.1 (Chapter 5, tag c); floor beta q = 3.523e-04",
+  "tag": "m",
+  "source": "Chapter 53 beta-factor form on the channel q (A-1040, A-1041 tag c; beta read from Chapter 5, tag c there)",
+  "retrieved": "2026-12-04"
+ },
+ "vote.miss_2oo3_beta": {
+  "value": 0.00038241967682427756,
+  "unit": "1",
+  "note": "same for 2oo3 with beta = 0.1; independent value 3.715e-05",
+  "tag": "m",
+  "source": "Chapter 53 beta-factor form on the channel q (A-1040, A-1041 tag c; beta read from Chapter 5, tag c there)",
+  "retrieved": "2026-12-04"
+ },
+ "spurious.rate_1oo2_per_a": {
+  "value": 0.175291952165785,
+  "unit": "1/a",
+  "note": "exact rate of entering the state 'command given', lam_S = 1.0e-05/h, repair 8 h, 8766 h per year",
+  "tag": "m",
+  "source": "Chapter 53 exact rate of spurious commands of an invented channel (A-1040, A-1041, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "spurious.rate_2oo3_per_a": {
+  "value": 4.206670318353372e-05,
+  "unit": "1/a",
+  "note": "same inputs for 2oo3; 1oo2 / 2oo3 = 4167",
+  "tag": "m",
+  "source": "Chapter 53 exact rate of spurious commands of an invented channel (A-1040, A-1041, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "setpoint.srss_2sigma_au": {
+  "value": 1.6792855623746665,
+  "unit": "a.u.",
+  "note": "SRSS of seven independent 2-sigma terms; linear sum 4.2 a.u.; AL = 100.0 a.u. (invented variable)",
+  "tag": "m",
+  "source": "Chapter 53 square root of the sum of squares of seven invented terms (A-1043, tag c); arbitrary units, no facility",
+  "retrieved": "2026-12-04"
+ },
+ "setpoint.linear_over_srss": {
+  "value": 2.5010636035367373,
+  "unit": "1",
+  "note": "linear sum over SRSS of the same seven terms",
+  "tag": "m",
+  "source": "Chapter 53 ratio of two sums of the same invented terms (A-1043, tag c); no facility",
+  "retrieved": "2026-12-04"
+ },
+ "setpoint.window_au": {
+  "value": 1.6707144376253353,
+  "unit": "a.u.",
+  "note": "level AL - CSA - r D = 97.6707 a.u. minus normal maximum 96.0 a.u.; invented variable, no setpoint of any facility",
+  "tag": "m",
+  "source": "Chapter 53 margin on an invented variable in arbitrary units (A-1043, A-1044, tag c); NOT a setpoint of any facility",
+  "retrieved": "2026-12-04"
+ },
+ "software.failure_free_demands": {
+  "value": 2995.0,
+  "unit": "1",
+  "note": "ceil(ln(1-C)/ln(1-p)) with p = 0.001 and C = 0.95",
+  "tag": "m",
+  "source": "Chapter 53 zero-failure demand count for an invented target and confidence (A-1045, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "software.joint_over_independent": {
+  "value": 16.298126951092616,
+  "unit": "1",
+  "note": "E[theta^2] / E[theta]^2 for a hard-region mass 0.04; Monte Carlo 1.0181e-04, standard error 7.13e-07",
+  "tag": "m",
+  "source": "Chapter 53 toy difficulty function (A-1045, tag c); no software was measured",
+  "retrieved": "2026-12-04"
+ },
+ "data.decay_error_per_2min_clock": {
+  "value": 0.012549670066212926,
+  "unit": "1",
+  "note": "1 - exp(-ln2 dt/T_half) for dt = 2.0 min and F-18 from the book data; first order is 0.63 percent higher",
+  "tag": "m",
+  "source": "Chapter 53 decay-correction error for an invented clock error and the F-18 half-life from the book data (A-1046, tag c; half-life tag a)",
+  "retrieved": "2026-12-04"
+ },
+ "audit.zero_acceptance_n": {
+  "value": 59.0,
+  "unit": "1",
+  "note": "smallest n with (1-p)^n <= 1-C, p = 0.05, C = 0.95; Chapter 37 key value 59",
+  "tag": "m",
+  "source": "Chapter 53 sample size for an invented defect rate and confidence (A-1047, tag c); equals Chapter 37 wilks.n_95_95_first_order, a consistency, not a check",
+  "retrieved": "2026-12-04"
+ },
+ "trace.recall_share_one_raw_lot": {
+  "value": 0.75,
+  "unit": "1",
+  "note": "fraction of the 8 vials reached from raw lot WL1 on the invented genealogy graph; RUN2 alone reaches 0.500",
+  "tag": "m",
+  "source": "Chapter 53 reachability on an invented genealogy graph (A-1046, tag c)",
+  "retrieved": "2026-12-04"
+ },
+ "shared.unmitigated_ratio": {
+  "value": 16.61614589442053,
+  "unit": "1",
+  "note": "shared control and protection sensor against separate sensors, unmitigated demand probability 1.8589e-02 against 1.1187e-03",
+  "tag": "m",
+  "source": "Chapter 53 conditional-probability arithmetic on invented demand mix and channel q (A-1040, A-1041, tag c)",
+  "retrieved": "2026-12-04"
+ }
+}

@@ -1,0 +1,89 @@
+# ابزار دقیق، کنترل، سامانه‌های داده و حاکمیت امنیت سایبری {#sec-ch53}
+
+<!--
+  Chapter 53 (v5, readability rewrite). Plan and log: outline/plans/ch53-rewrite.md. Companion: companion/ch53/.
+  Ids of this chapter (ledger only, never in reader text): A-1040...A-1048 (register group ictl), U-520...U-529.
+  Scope: method only. No setpoint of any facility; security is governance only (see the z box).
+-->
+
+{{< include /chapters/53/_53-a-goals.qmd >}}
+
+## نظریه {#sec-ch53-theory}
+
+{{< include /chapters/53/_53-b-map.qmd >}}
+
+### از کمیت تا سیگنال {#sec-ch53-c}
+
+{{< include /chapters/53/_53-c-two.qmd >}}
+
+{{< include /chapters/53/_53-c-ctl.qmd >}}
+
+{{< include /chapters/53/_53-c-loop.qmd >}}
+
+{{< include /chapters/53/_53-c-fail.qmd >}}
+
+{{< include /chapters/53/_53-c-resp.qmd >}}
+
+### سه کانال و یک رأی {#sec-ch53-d}
+
+{{< include /chapters/53/_53-d-vote.qmd >}}
+
+{{< include /chapters/53/_53-d-sfc.qmd >}}
+
+### آزمون، و راه‌های جدای خطا {#sec-ch53-e}
+
+{{< include /chapters/53/_53-e-test.qmd >}}
+
+{{< include /chapters/53/_53-e-div.qmd >}}
+
+### خطاها و سطح فرمان {#sec-ch53-f}
+
+{{< include /chapters/53/_53-f-srss.qmd >}}
+
+{{< include /chapters/53/_53-f-terms.qmd >}}
+
+{{< include /chapters/53/_53-f-drift.qmd >}}
+
+{{< include /chapters/53/_53-f-window.qmd >}}
+
+### نرم‌افزار {#sec-ch53-g}
+
+{{< include /chapters/53/_53-g-sys.qmd >}}
+
+{{< include /chapters/53/_53-g-stat.qmd >}}
+
+### از سیگنال تا پرونده یک دز {#sec-ch53-h}
+
+{{< include /chapters/53/_53-h-land.qmd >}}
+
+{{< include /chapters/53/_53-h-integ.qmd >}}
+
+{{< include /chapters/53/_53-h-trace.qmd >}}
+
+### حاکمیت: چه کسی پاسخ‌گوست؟ {#sec-ch53-i}
+
+{{< include /chapters/53/_53-i-why.qmd >}}
+
+{{< include /chapters/53/_53-i-review.qmd >}}
+
+{{< include /chapters/53/_53-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch53-examples}
+
+{{< include /chapters/53/_53-m-examples.qmd >}}
+
+{{< include /chapters/53/_53-u-homayoun.qmd >}}
+
+{{< include /chapters/53/_53-w-pitfalls.qmd >}}
+
+{{< include /chapters/53/_53-w2-summary.qmd >}}
+
+{{< include /chapters/53/_53-x-exercises.qmd >}}
+
+{{< include /chapters/53/_53-v1-data.qmd >}}
+
+{{< include /chapters/53/_53-v-tools.qmd >}}
+
+{{< include /chapters/53/_53-y-references.qmd >}}
+
+{{< include /chapters/53/_53-z-scope.qmd >}}

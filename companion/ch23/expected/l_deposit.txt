@@ -1,0 +1,8 @@
+One line of 1.25 MeV photons in water (hand calculation)
+photon flux phi_gamma ............ 1.000e+13 1/(cm2 s)
+energy fluence rate psi .......... 1.250e+13 MeV/(cm2 s)
+mu/rho (water) ................... 0.06323 cm2/g
+mu_en/rho (water) ................ 0.02965 cm2/g
+mu_en/mu (kept fraction) ......... 0.4689
+q = psi mu_en/rho ................ 0.05938 W/g
+q with mu/rho (wrong) ............ 0.12663 W/g

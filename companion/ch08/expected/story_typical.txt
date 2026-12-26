@@ -1,0 +1,11 @@
+18 collisions on hydrogen from 2 MeV: ln(E0/E) is gamma distributed
+mean energy E0/2^18 .............. 7.63 eV
+median energy .................... 0.0425 eV
+exp(mean of ln E) ................ 0.0305 eV
+share of neutrons above the mean energy .. 0.0831
+share above 1 eV ................. 0.21096
+share above 10 eV ................ 0.07121
+share above 100 eV ............... 0.01309
+share above 1000 eV .............. 0.00092
+energy carried by the fastest 1% .. 0.641
+energy carried by the fastest 5% .. 0.888

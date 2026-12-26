@@ -1,0 +1,42 @@
+% Chapter 23: map of the chapter, right to left. Five groups of lessons make
+% the main path; the two dashed lessons (numerical solution, radiation and
+% contact) are supplementary. The hot-gap lesson is on the main path.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, node distance=2.2mm]
+  \tikzset{c/.style={minimum width=27mm, minimum height=7mm, text width=25mm, align=center},
+           sup/.style={c, blk, fill=white, draw=cInkB, dash pattern=on 3pt off 2pt},
+           hd/.style={font=\small\bfseries, text=cInk, align=center, text width=28mm}}
+  \node[hd] at (16.4,1.1) {از شکافت\\ تا فوتون};
+  \node[hd] at (12.3,1.1) {از فوتون\\ تا وات بر گرم};
+  \node[hd] at (8.2,1.1) {راه گرما\\ تا آب};
+  \node[hd] at (4.1,1.1) {زمان و ماده};
+  \node[hd] at (0,1.1) {تحویل};
+  \node[blkA, c] (b1) at (16.4,0) {انرژی شکافت};
+  \node[blkA, c, below=of b1] (b2) {گیراندازی};
+  \node[blkA, c, below=of b2] (b3) {گامای تأخیری};
+  \node[blkB, c] (c1) at (12.3,0) {گرمایش از شار انرژی};
+  \node[blkB, c, below=of c1] (c2) {وابستگی به ماده};
+  \node[blkB, c, below=of c2] (c3) {محیط بی‌نهایت};
+  \node[blkB, c, below=of c3] (c4) {تله شار};
+  \node[blkB, c, below=of c4] (c5) {گرمایش نوترونی};
+  \node[blkB, c, below=of c5] (c6) {توان خطی};
+  \node[blkC, c] (e1) at (8.2,0) {استوانه توپر};
+  \node[blkC, c, below=of e1] (e2) {لایه‌ها};
+  \node[blkC, c, below=of e2] (e3) {رسانندگی پودر};
+  \node[sup, below=of e3] (e4) {حل عددی شعاعی};
+  \node[blkC, c, below=of e4] (f1) {شکاف گازی};
+  \node[sup, below=of f1] (f2) {تابش و تماس};
+  \node[blkC, c, below=of f2] (f3) {شکاف گرم};
+  \node[blkC, c, below=of f3] (g1) {لایه مرزی آب};
+  \node[blkC, c, below=of g1] (g2) {زنجیره کامل};
+  \node[blkD, c] (h1) at (4.1,0) {گذرا و خاموشی};
+  \node[blkD, c, below=of h1] (i1) {دماهای ماده};
+  \node[blkD, c, below=of i1] (i2) {غربالگری};
+  \node[blkWarn, c] (j1) at (0,0) {بازنگری ایمنی آزمایش};
+  \draw[flow] (b1.west) -- (c1.east);
+  \draw[flow] (c6.west) -- ++(-0.5,0) |- (e1.east);
+  \draw[flow] (g2.west) -- ++(-0.5,0) |- (h1.east);
+  \draw[flow] (i2.west) -- ++(-0.5,0) |- (j1.east);
+\end{tikzpicture}}
+\end{document}

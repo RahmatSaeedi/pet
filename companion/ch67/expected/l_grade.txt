@@ -1,0 +1,26 @@
+weights [1000.0, 30.0, 1.0], numbers [2, 10, 60], tau 10.0; what remains = n w
+  exp(-e/tau)
+E 300: best [54.2, 19.2, 0.0], left 113.0; equal 4.17 each, left 1555.8; ratio
+  13.77; share of work on grade one 0.361, two 0.639, three 0.000
+E 1500: best [83.3, 48.2, 14.2], left 17.4; equal 20.83 each, left 293.9;
+  ratio 16.87; share of work on grade one 0.111, two 0.321, three 0.568
+halving form: a step of work h = tau ln 2 halves what remains; h = 6.93
+hand example 64, 8, 1; six hours: steps [(1, 32.0), (1, 16.0), (1, 8.0), (1,
+  4.0), (2, 4.0), (1, 2.0)], hours [5, 1, 0], left 7.0, equal split left
+  18.25, all on the first left 10.0
+1000 cases: three laws, weights (5 to 100 times between neighbours), numbers,
+  budget varied; wrong weights NOT sorted
+equal / best, smallest and largest .. 1.8 215.2
+equal / best, 5, 50, 95 per cent .. 3.4 10.2 71.0
+weights wrong by a factor 3: better than equal .. 1.0
+share of the gain kept, 5 and 50 per cent .. 0.91 0.99
+work in proportion to weight better than equal .. 0.968
+neighbouring grades 2 to 5 times apart, 4000 cases: wrong weights better than
+  equal 0.744, gain kept 5 per cent -2.14
+neighbouring grades 1.2 to 5 times apart, 4000 cases: wrong weights better
+  than equal 0.636, gain kept 5 per cent -5.30
+5 to 100 times apart, 20000 cases: better than equal 0.9997, gain kept 5 per
+  cent 0.883
+
+lists of [8, 6, 4] duties, items [2, 10, 60]: 316 of 576, share 0.5486; faulty
+  draft: [(1, 2, [6])]

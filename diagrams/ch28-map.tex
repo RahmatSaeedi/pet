@@ -1,0 +1,34 @@
+% Chapter 28: the thread of the chapter. Three particle quantities and what
+% each decides; below each, the lessons that use it. Supplementary lessons
+% («درس تکمیلی») in dashed boxes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=34mm, text width=32mm, align=center, font=\footnotesize},
+           extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}}
+  % three heads, right to left
+  \node[blkA, minimum width=34mm, text width=32mm] (qm) at (10,0) {$q/m$\\بسامد گردش\\شرط تشدید};
+  \node[blkB, minimum width=34mm, text width=32mm] (pq) at (5,0) {$p/q$\\شعاع مدار\\جای ورقه};
+  \node[blkC, minimum width=34mm, text width=32mm] (v)  at (0,0) {$v$\\توان توقف\\برد و بازده};
+  % lessons under q/m
+  \node[lesson, draw=c1] (l1) at (10,-1.9) {نیروی لورنتس، دایره، ولتاژ شکاف};
+  \node[lesson, draw=c1] (l2) at (10,-3.1) {لغزش فاز، میدان هم‌زمان‌گرد};
+  \node[extra,  draw=c1] (l3) at (10,-4.3) {تمرکز عمودی با تپه و دره};
+  % lessons under p/q
+  \node[lesson, draw=c2] (m1) at (5,-1.9) {یون منفی و لایه‌کنی};
+  \node[lesson, draw=c2] (m2) at (5,-3.1) {شعاع ورقه، انرژی باریکه};
+  \node[extra,  draw=c2] (m3) at (5,-4.3) {دو ورقه، دو باریکه};
+  % lessons under v
+  \node[lesson, draw=c3] (n1) at (0,-1.9) {توان باریکه و شار توان باریکه};
+  \node[lesson, draw=c3] (n2) at (0,-3.1) {توان توقف، بته، برد، براگ};
+  \node[lesson, draw=c3] (n3) at (0,-4.3) {بازده و فعالیت};
+  \node[extra,  draw=c3] (n4) at (0,-5.5) {عدم قطعیت بازده};
+  \foreach \h/\a in {qm/l1, pq/m1, v/n1} \draw[flow, draw=cInkB] (\h) -- (\a);
+  \foreach \a/\b in {l1/l2, l2/l3, m1/m2, m2/m3, n1/n2, n2/n3, n3/n4} \draw[cInkB, line width=0.5pt] (\a) -- (\b);
+  \draw[flow, draw=c5] (qm.west) -- (pq.east);
+  \draw[flow, draw=c5] (pq.west) -- (v.east);
+  \node[note, anchor=south] at (7.5,0.12) {خارج‌سازی};
+  \node[note, anchor=south] at (2.5,0.12) {هدف};
+  \node[note, anchor=west] at (7.6,-5.5) {کادر خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

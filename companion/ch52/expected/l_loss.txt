@@ -1,0 +1,26 @@
+loss of supply ................... 0.20 /a
+diesel does not start ............ 2.000e-03 /a
+dark at any time ................. 2.789e-03 /a, once in 359 a
+P(dark | loss) ................... 0.01394
+dark longer than the battery (2 h) .. 1.692e-03 /a, once in 591 a
+dark at 24 h ..................... 1.660e-05 /a, once in 60254 a
+ratio any time / at 24 h ......... 168
+grid still off at 24 h, model .... 0.00248
+P(diesel out at 24 h) ............ 0.0335
+with 1 per year (Ch 37 event list) .. 1.39e-02 /a
+two diesels, both fail to start .. 1.081e-03; independent 1e-04; f 2.16e-04 /a
+
+simulated ever ................... 2.787e-03; -0.32 se, n 20000000
+simulated battery ................ 1.694e-03; +0.51 se, n 20000000
+
+published events, rate ........... 87, 0.0466 per reactor-year
+still off after 2 h: model, published .. 0.6065, 0.5609, x 0.9
+still off after 4 h: model, published .. 0.3679, 0.3990, x 1.1
+still off after 8 h: model, published .. 0.1353, 0.2579, x 1.9
+still off after 24 h: model, published .. 0.0025, 0.1096, x 44.2
+  grid: median, mean, >24 h ...... 2.10, 4.64 h, 0.026
+  plant: median, mean, >24 h ..... 1.13, 11.37 h, 0.077
+  switchyard: median, mean, >24 h .. 2.36, 9.37 h, 0.081
+  weather: median, mean, >24 h ... 8.41, 60.95 h, 0.299
+dark at 24 h: 0.2 /a, published tail .. 7.39e-04 /a
+dark at 24 h: published rate and tail .. 1.72e-04 /a

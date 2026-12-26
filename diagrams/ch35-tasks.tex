@@ -1,0 +1,11 @@
+% Chapter 35: kerma per patient by task, bare and with syringe shield and doubled distance. Numbers: workflow.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=115mm, height=66mm, ybar=1pt, bar width=9pt, xmin=0.4, xmax=5.6, ymin=0, ymax=3.6, xtick={1,2,3,4,5}, xticklabels={سنجش سرنگ,تزریق,همراهی,خواباندن,پایان کار}, ylabel={کرمای هوا، هر بیمار ($\mathrm{\mu Gy}$)}, legend image code/.code={\draw[#1] (0cm,-0.09cm) rectangle (0.28cm,0.13cm);}]
+    \addplot[fill=c2!40, draw=c2] coordinates {(1,2.63) (2,3.11) (3,1.00) (4,1.71) (5,0.29)};
+    \addplot[fill=c1!40, draw=c1] coordinates {(1,0.26) (2,0.31) (3,0.35) (4,0.60) (5,0.10)};
+    \legend{بی‌حفاظ, با حفاظ سرنگ و یک متر فاصله از بیمار}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

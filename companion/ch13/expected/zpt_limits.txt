@@ -1,0 +1,20 @@
+Zero-power transfer function of the LEU core, |G0| in units of 1/$
+beta (sum of six families) ....... 0.007275
+Lambda ........................... 43.74 us
+sum beta_i/lambda_i .............. 0.09186 s
+mean delay sum(beta_i/lam_i)/beta .. 12.625 s
+one-group lambda = beta/sum ...... 0.07920 1/s
+high break beta/Lambda ........... 166.33 rad/s
+  as a frequency ................. 26.473 Hz
+
+omega rad/s  |G0| 6-gr  |G0| 1-gr  asymptote  phase deg
+-----------  ---------  ---------  ---------  ---------
+1e-04            791.7      791.7        792     -89.79
+1e-03            79.27      79.17       79.2     -87.90
+1e-02            8.751       7.98       7.92     -71.97
+1e-01            2.225      1.275          1     -39.69
+1e+00             1.14      1.003          1     -14.43
+1e+01            1.001     0.9978          1      -5.90
+1e+02           0.8554     0.8567          1     -31.20
+1e+03           0.1641     0.1641     0.1663     -80.56
+1e+04          0.01663    0.01663    0.01663     -89.05

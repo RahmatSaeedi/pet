@@ -1,0 +1,20 @@
+% Chapter 72: the derived rule and the need, for calls (3 units = 1 h from 2:00) and lead times (1 unit = 30 min from 180)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{scope}
+  \clip (0,0) rectangle (9,6);
+  \fill[c3!12] (0,0) rectangle (9,6);
+  \fill[c5!11] (0,5.5) -- (9,-0.5) -- (9,6) -- (0,6) -- cycle;
+  \draw[c1, line width=1.2pt] (0,5.5) -- (9,-0.5);
+  \end{scope}
+  \draw[cRule, line width=0.6pt] (0,0) rectangle (9,6);
+  \draw[c2, line width=1.2pt, dash pattern=on 6pt off 2.5pt] (3.75,0) -- (3.75,6);
+  \foreach \x/\y/\l/\s in {3/3/الف/east, 6/1/ب/east, 3.5/4/ج/east, 5/3/د/west} {\fill[cInk] (\x,\y) circle (0.09); \node[anchor=\s, text=cInk, font=\small\bfseries] at (\x,\y) {\l};}
+  \foreach \x/\t in {0/{2{:}00},3/{3{:}00},6/{4{:}00},9/{5{:}00}} {\draw[cRule] (\x,0) -- (\x,-0.1); \node[note, anchor=north] at (\x,-0.1) {$\t$};}
+  \foreach \y/\t in {0/180,2/240,4/300,6/360} {\draw[cRule] (0,\y) -- (-0.1,\y); \node[note, anchor=east] at (-0.1,\y) {$\t$};}
+  \node[note] at (4.5,-0.85) {ساعت تماس}; \node[note, rotate=90] at (-1.15,3) {آماده‌سازی و راه (دقیقه)};
+  \node[anchor=west, text=cInk] at (3.85,5.6) {فهرست: تماس تا $3{:}15$};
+  \node[text=cInk] at (1.5,1.0) {به‌موقع می‌رسد}; \node[text=cInk] at (7.2,4.2) {دیر می‌رسد};
+\end{tikzpicture}}
+\end{document}

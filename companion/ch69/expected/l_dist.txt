@@ -1,0 +1,55 @@
+Three duration families on Chapter 62's chain (A-1371)
+planned chain length (Chapter 62, deterministic) .. 422.0 d
+Chapter 62 key chain.length_days .. 422.0 d
+tasks ............................ 18
+
+One task, three families: the same planned 100 d, class 'vendor'
+min 85, mode 100, max 160 d
+family             mean d    sd d  mean/mode - 1
+----------------  -------  ------  -------------
+triangular        115.000  16.202         0.1500
+PERT              107.500  12.500         0.0750
+lognormal s=0.25  103.174  26.202         0.0317
+
+histories n = 200000; quantile standard errors from 20 batches
+family       mean     se    P50    P80    se    P90    se  P(<=422)
+---------  ------  -----  -----  -----  ----  -----  ----  --------
+lognormal  453.16  0.093  450.1  486.2  0.13  507.5  0.17    0.2326
+tri        486.73  0.052  486.0  507.0  0.06  517.6  0.07    0.0003
+pert       456.31  0.042  455.3  472.2  0.07  481.3  0.07    0.0218
+
+What actually decides P(on time): the plan's distance from the chain mean
+in units of the chain's OWN spread.  Both the shift and the width matter,
+and the three families disagree about which one dominates.
+lognormal: chain mean, chain sd .. 453.16 d, 41.74 d
+   plan 422 is this many chain sd below the mean .. 0.747
+   mean shift over plan .......... 7.38 %
+   chain sd over chain mean (coefficient of variation) .. 0.0921
+   P(<= 422) measured ............ 0.2326
+   P(<= 422) if the chain were NORMAL with this mean and sd .. 0.2277
+tri: chain mean, chain sd ........ 486.73 d, 23.20 d
+   plan 422 is this many chain sd below the mean .. 2.790
+   mean shift over plan .......... 15.34 %
+   chain sd over chain mean (coefficient of variation) .. 0.0477
+   P(<= 422) measured ............ 0.0003
+   P(<= 422) if the chain were NORMAL with this mean and sd .. 0.0026
+pert: chain mean, chain sd ....... 456.31 d, 18.70 d
+   plan 422 is this many chain sd below the mean .. 1.835
+   mean shift over plan .......... 8.13 %
+   chain sd over chain mean (coefficient of variation) .. 0.0410
+   P(<= 422) measured ............ 0.0218
+   P(<= 422) if the chain were NORMAL with this mean and sd .. 0.0332
+The normal approximation is good for the lognormal chain (0.2277 against
+0.2326, within 2 %) and BAD for the two bounded families, which it
+overstates by 8.7 x (tri) and 1.5 x (pert): a sum of bounded-below tasks
+has a THINNER left tail than normal.  The approximation fails exactly
+where the answer is small, which is where a schedule promise lives.
+
+Agreement with Chapter 62's own Monte Carlo (python loop, its seed and n)
+this chapter, re-run of Chapter 62's loop .. 452.90707 d
+   standard error ................ 0.2948 d
+Chapter 62 chain_mc_mean ......... 452.90707 d
+   difference .................... 0.00e+00 d
+   history count ................. 20000
+   this chapter's lognormal, 200000 histories .. 453.161 d
+   difference in standard errors (two samples) .. 0.82

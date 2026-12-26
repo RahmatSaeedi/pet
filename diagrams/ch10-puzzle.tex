@@ -1,0 +1,36 @@
+% Chapter 10, opening: plan of the published benchmark core (6 x 5 positions)
+% with the two thermal-group fluxes of the ANL core calculation: average of
+% the fuel 4.472e13 and average of the central flux trap 1.902e14.
+% Layout: TECDOC-233 p. 445 (quarter core: both symmetry axes pass through the
+% middle of the trap, so half an element stands on each side of it; four
+% graphite positions on each long side); fluxes: hrr_anl.flux_leu_bol.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=10.1mm, y=9.6mm, font=\small]
+  \fill[c1!9] (-1,-0.9) rectangle (7,7.9);
+  % graphite rows
+  \foreach \c in {1,2,3,4} {
+    \filldraw[fill=cInkB!22, draw=white, line width=0.8pt] (\c,0) rectangle ++(1,1);
+    \filldraw[fill=cInkB!22, draw=white, line width=0.8pt] (\c,6) rectangle ++(1,1);}
+  % fuel positions
+  \foreach \c in {1,2,3,4} {
+    \filldraw[fill=c4!20, draw=white, line width=0.8pt] (\c,1) rectangle ++(1,1);
+    \filldraw[fill=c4!20, draw=white, line width=0.8pt] (\c,5) rectangle ++(1,1);}
+  \foreach \c in {0,...,5} \foreach \r in {2,3,4}
+    \filldraw[fill=c4!20, draw=white, line width=0.8pt] (\c,\r) rectangle ++(1,1);
+  % control elements
+  \foreach \c/\r in {1/2,4/2,1/4,4/4} \node[note] at (\c+0.5,\r+0.5) {کنترل};
+  % central water hole, on both symmetry axes; half an element on each side
+  \filldraw[fill=c1!34, draw=c1, line width=1.2pt] (2.5,3) rectangle ++(1,1);
+  % callouts
+  \draw[cInkB, line width=0.5pt] (3.5,3.5) -- (7.6,3.5);
+  \node[anchor=west, align=right, text width=43mm] at (7.7,3.5)
+     {تله شار: آب، بدون سوخت\\ شار گروه حرارتی $1.902\times10^{14}$};
+  \draw[cInkB, line width=0.5pt] (4.7,5.5) -- (7.6,6.0);
+  \node[anchor=west, align=right, text width=43mm] at (7.7,6.0)
+     {بیست‌وپنج مجموعه سوخت\\ شار گروه حرارتی $0.447\times10^{14}$};
+  \draw[cInkB, line width=0.5pt] (4.7,0.5) -- (7.6,1.0);
+  \node[anchor=west, align=right, text width=43mm] at (7.7,1.0)
+     {ردیف گرافیت؛ دورتر از آن آب};
+\end{tikzpicture}}
+\end{document}

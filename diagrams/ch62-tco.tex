@@ -1,0 +1,13 @@
+% Chapter 62: lesson f-tco: cost over 20 years against the discount rate.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=68mm, xmin=0, xmax=15, ymin=110, ymax=300, xlabel={نرخ تنزیل (درصد در سال)}, ylabel={ارزش حال هزینه بیست سال (واحد)}, legend style={at={(0.5,1.03)}, anchor=south, legend columns=4}]
+    \addplot[s5] table[col sep=comma, x=r, y=R] {data/ch62-tco.csv}; \addplot[s3] table[col sep=comma, x=r, y=P] {data/ch62-tco.csv};
+    \addplot[s1] table[col sep=comma, x=r, y=Q] {data/ch62-tco.csv}; \addplot[s2] table[col sep=comma, x=r, y=S] {data/ch62-tco.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(9.8,144.6)};
+    \legend{پیشنهاد پ,پیشنهاد الف,پیشنهاد ب,پیشنهاد ت}
+    \node[note, text=cInk, anchor=north] at (axis cs:9.8,141) {برابر در $9.8$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

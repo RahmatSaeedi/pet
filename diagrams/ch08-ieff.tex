@@ -1,0 +1,25 @@
+% Chapter 8: effective resonance integral of U-238 (s-wave resonances
+% below 1 keV) versus dilution. Data: diagrams/data/ch08-ieff.csv
+% (companion/ch08/ieff_curve.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=10, xmax=1e5, ymin=5, ymax=300, clip=true,
+      xtick={10,100,1000,10000,100000},
+      xticklabels={$10$,$10^{2}$,$10^{3}$,$10^{4}$,$10^{5}$},
+      ytick={5,10,20,50,100,200}, yticklabels={5,10,20,50,100,200},
+      xlabel={رقت $\sigma_d$: پراکندگی هسته‌های دیگر به ازای هر اتم $^{238}\mathrm{U}$ ($\mathrm{b}$)},
+      ylabel={انتگرال تشدید مؤثر ($\mathrm{b}$)}]
+    \addplot[s1, mark=*, mark size=1.2pt] table[x=sd, y=nr, col sep=comma] {data/ch08-ieff.csv};
+    \addplot[s2, mark=square*, mark size=1.2pt] table[x=sd, y=wr, col sep=comma] {data/ch08-ieff.csv};
+    \addplot[s3, mark=triangle*, mark size=1.4pt] table[x=sd, y=nrh, col sep=comma] {data/ch08-ieff.csv};
+    \addplot[s4] table[x=sd, y=nr0, col sep=comma] {data/ch08-ieff.csv};
+    \addplot[sLimit, forget plot] table[x=hx, y=hy, col sep=comma] {data/ch08-ieff-marks.csv};
+    \addplot[sLimit, forget plot] table[x=vx, y=vy, col sep=comma] {data/ch08-ieff-marks.csv};
+    \legend{$\mathrm{NR}~(293.6~\mathrm{K})$, $\mathrm{WR}~(293.6~\mathrm{K})$, $\mathrm{NR}~(600~\mathrm{K})$, $\mathrm{NR}~(0~\mathrm{K})$}
+    \node[note, anchor=north west] at (axis cs:12,265) {رقت بی‌نهایت};
+    \node[note, anchor=north west] at (axis cs:870,9) {مخلوط همایون};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

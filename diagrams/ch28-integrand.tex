@@ -1,0 +1,24 @@
+% Chapter 28: fluorine-18 atoms made per 18 MeV proton and per millimetre of
+% water, (N_A theta/M) rho sigma, against depth. The area under the solid line
+% in each band is that band's share of the yield: 27, 33 and 40 % (computed and
+% tested in companion/ch28). Solid: IAEA recommended sigma; dashed: TENDL-2019.
+% Data: diagrams/data/ch28-permm.csv (companion/ch28/p_figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=3.6, ymin=0, ymax=22,
+      xlabel={عمق در آب (mm)}, ylabel={اتم بر پروتون بر میلی‌متر ($\times10^{-4}$)},
+      xtick={0,0.5,1,1.5,2,2.5,3,3.5}, ytick={0,5,10,15,20},
+      legend style={at={(0.03,0.72)}, anchor=north west}]
+    \fill[c1!8]  (axis cs:0,0) rectangle (axis cs:1.820,22);
+    \fill[c3!10] (axis cs:1.820,0) rectangle (axis cs:2.694,22);
+    \fill[c2!10] (axis cs:2.694,0) rectangle (axis cs:3.369,22);
+    \addplot[s1] table[x=x_mm, y=per_mm_1e4, col sep=comma] {data/ch28-permm.csv};
+    \addplot[s2] table[x=x_mm, y=tendl_1e4, col sep=comma] {data/ch28-permm.csv};
+    \node[note, anchor=north, align=center] at (axis cs:0.91,21.7) {$18\to12\ \mathrm{MeV}$\\$27\%$};
+    \node[note, anchor=north, align=center] at (axis cs:2.257,21.7) {$12\to8$\\$33\%$};
+    \node[note, anchor=north, align=center] at (axis cs:3.03,21.7) {$8\to3$\\$40\%$};
+    \legend{{جدول آژانس},{داده مدلی}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

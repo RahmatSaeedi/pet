@@ -1,0 +1,27 @@
+sum of the four classroom loads .. 40.00 kW
+beam power on both targets (Chapter 28 key) .. 1.800 kW
+beam power as share of the input .. 4.50 %
+heat to the cooling water (teaching share) .. 34.00 kW
+heat left to the vault air ....... 6.00 kW
+cooling-water flow for the stated dT .. 97.80 L/min
+  dT used ........................ 5.0 K
+  flow at dT = 3 K ............... 163.01 L/min
+  flow at dT = 5 K ............... 97.80 L/min
+  flow at dT = 8 K ............... 61.13 L/min
+  flow at dT = 10 K .............. 48.90 L/min
+beam power per target, Chapter 28 key (18 MeV x 50 uA) .. 900.0 W
+vault air flow that removes the heat at a 5 K rise .. 3582.1 m3/h
+  as air changes of the vault volume .. 39.80 1/h
+  Ar-41 consequence: share exhausted at that ACH .. 0.9906
+Ar-41 room activity, base exhaust, 3 per hour .. 5.404e+06 Bq
+  atoms exhausted per second, base exhaust, 3 per hour .. 4.273e+07 1/s
+Ar-41 room activity, heat-removal flow as exhaust .. 4.545e+05 Bq
+  atoms exhausted per second, heat-removal flow as exhaust .. 4.768e+07 1/s
+room activity ratio (heat flow as exhaust / base) .. 0.0841
+exhausted-atom ratio (heat flow as exhaust / base) .. 1.1158
+annual electrical energy at full load, beam hours only .. 20000 kWh
+published: water temperature rise for 80 kW at 200 L/min .. 5.75 K
+published: share of heat to the water, 80 of 100 kW .. 0.80
+published: air flow for 20 kW at a 10 K rise .. 5970 m3/h
+heat per m3 and kelvin, water over air .. 3459
+volume flow of air over water, same rise .. 610.4

@@ -1,0 +1,18 @@
+% Chapter 2: activity of three equal syringes against time, with the 60-80 min
+% acquisition window shaded; weights W = 12.9 (F-18), 18.8 (Cu-64), 9.8 min (Ga-68).
+% Numbers: companion/ch02/expected/we10_photons.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \foreach \k/\l/\n/\w/\c in {0/0.010237/{^{68}\mathrm{Ga}}/9.8/c3, 1/0.0063145/{^{18}\mathrm{F}}/12.9/c1, 2/0.00090960/{^{64}\mathrm{Cu}}/18.8/c2} {
+    \begin{axis}[at={({4.9cm*\k},0)}, scale only axis, width=41mm, height=36mm, xmin=0, xmax=110, ymin=0, ymax=1.12,
+        axis lines=left, axis line style={cRule}, xtick={0,60,80}, ytick={0,1}, yticklabels={$0$,$A_0$},
+        tick label style={font=\footnotesize, text=cInkB}, tick style={draw=none}, clip=false]
+      \addplot[draw=none, fill=\c!40, domain=60:80, samples=20] {exp(-\l*x)} \closedcycle;
+      \addplot[\c, line width=1.2pt, domain=0:108, samples=40] {exp(-\l*x)};
+      \node[text=cInk, font=\small] at (axis cs:55,1.22) {$\n$};
+      \node[text=cInk, font=\small, anchor=north] at (axis cs:55,-0.2) {$W=\w\,\mathrm{min}$};
+    \end{axis}
+  }
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+U-238 capture RI (b), 0.5 eV - 1 keV, stored l = 0 levels, NR form
+weight (sigma_p + sigma_d)/(sigma_t + sigma_d); sigma_t holds
+sigma_p = 4 pi R^2 = 11.29 b
+
+sigma_d b   I 293.6 K  I 600 K  Doppler %
+----------  ---------  -------  ---------
+1e+06           268.8    269.1      +0.13
+3000              117    130.3     +11.37
+1000            68.37    76.59     +12.01
+300             36.78    40.23      +9.40
+100             21.84    23.24      +6.42
+30              13.89    14.45      +4.02
+10              10.94    11.23      +2.63
+753.8 cell      59.06    65.93     +11.62
+9.62 meat       10.89    11.17      +2.59
+
+self-shielding factor, cell ...... 0.220
+self-shielding factor, meat only .. 0.041

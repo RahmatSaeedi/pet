@@ -1,0 +1,10 @@
+% Chapter 39: effective dose per becquerel inhaled.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, bar width=5mm, xmode=log, log origin=infty, xmin=1e-12, xmax=1e-6, ymin=0.4, ymax=7.6, width=110mm, height=78mm, ymajorgrids=false, xmajorgrids=true,
+     ytick={1,...,7}, yticklabels={{C-11، دی‌اکسید},{F-18، ذره},{I-135، بخار},{I-133، بخار},{I-131، ذره},{I-131، متیل},{I-131، بخار}}, xlabel={دز مؤثر متعهد ($\mathrm{Sv/Bq}$)}]
+    \addplot[draw=c4, fill=c4!35] coordinates {(2.2e-12,1) (5.9e-11,2) (9.2e-10,3) (4.0e-9,4) (7.4e-9,5) (1.5e-8,6) (2.0e-8,7)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,39 @@
+design
+  p corridor, lab, cell    2.897   -5.425  -10.085 Pa
+  residual 1.4e-17 m3/s
+  corridor>lab   0.1341  lab>cell   0.0502  m3/s
+  cell>out  -0.0098 lab>out  -0.0361 corr>out   0.0659
+both extract fans lost, supply continues
+  p corridor, lab, cell   12.769   11.012   10.820 Pa
+  residual 5.6e-17 m3/s
+  corridor>lab   0.0616  lab>cell   0.0102  m3/s
+  cell>out   0.0102 lab>out   0.0514 corr>out   0.1384
+supply lost, extract continues
+  p corridor, lab, cell   -8.037  -13.618  -17.702 Pa
+  residual 1.4e-17 m3/s
+  corridor>lab   0.1098  lab>cell   0.0470  m3/s
+  cell>out  -0.0130 lab>out  -0.0572 corr>out  -0.1098
+only the cell extract lost
+  p corridor, lab, cell    5.362   -0.272   -0.267 Pa
+  residual 4.0e-17 m3/s
+  corridor>lab   0.1103  lab>cell  -0.0016  m3/s
+  cell>out  -0.0016 lab>out  -0.0081 corr>out   0.0897
+
+partial loss: both extract flows multiplied by f, supply unchanged:
+  f 1.00: p lab   -5.425 cell  -10.085 Pa, cell>out  -0.0098
+  f 0.95: p lab   -4.415 cell   -8.660 Pa, cell>out  -0.0091
+  f 0.90: p lab   -3.451 cell   -7.306 Pa, cell>out  -0.0084
+  f 0.80: p lab   -1.717 cell   -4.856 Pa, cell>out  -0.0068
+  f 0.60: p lab    0.096 cell   -1.784 Pa, cell>out  -0.0041
+  f 0.40: p lab    2.330 cell    0.974 Pa, cell>out   0.0031
+  f 0.20: p lab    6.203 cell    5.515 Pa, cell>out   0.0073
+  f 0.00: p lab   11.012 cell   10.820 Pa, cell>out   0.0102
+extract fraction at which the cell pressure crosses zero .. 0.46638
+same fraction expressed as total extract over supply .. 0.41974
+design total extract over supply .. 0.90000
+
+cell pressure change on loss of extract .. 20.905 Pa
+cell outflow to outside on loss of extract .. 0.0102 m3/s
+lab to cell flow on loss of extract (negative = reversed) .. 0.0102 m3/s
+cell outflow to outside, design .. -0.0098 m3/s
+sign of the cell pressure when supply is lost .. -17.702 Pa

@@ -1,0 +1,218 @@
+{
+ "ria.fast_1p50.peak_MW": {
+  "value": 148.5011040476133,
+  "unit": "MW",
+  "note": "peak power; 1.5 $ linearly in 0.5 s from 1 W (b), shutdown definition (b): 12 MW trip, 25 ms delay, 10 $ in 0.5 s; feedback (b) ANL alpha_doppler, alpha_water_temperature, alpha_water_density (hrr.*); kinetics (b) ANL LEU six groups; book dollar beta_eff = 0.007275 (b); two-node core (c, Ch 13); no boiling (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "ria.fast_1p50.t_peak_s": {
+  "value": 0.6123454731894538,
+  "unit": "s",
+  "note": "time of the peak; 1.5 $ linearly in 0.5 s from 1 W (b), shutdown definition (b): 12 MW trip, 25 ms delay, 10 $ in 0.5 s; feedback (b) ANL alpha_doppler, alpha_water_temperature, alpha_water_density (hrr.*); kinetics (b) ANL LEU six groups; book dollar beta_eff = 0.007275 (b); two-node core (c, Ch 13); no boiling (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "ria.fast_1p50.trip_s": {
+  "value": 0.5723243003797042,
+  "unit": "s",
+  "note": "time the power reaches 12 MW; 1.5 $ linearly in 0.5 s from 1 W (b), shutdown definition (b): 12 MW trip, 25 ms delay, 10 $ in 0.5 s; feedback (b) ANL alpha_doppler, alpha_water_temperature, alpha_water_density (hrr.*); kinetics (b) ANL LEU six groups; book dollar beta_eff = 0.007275 (b); two-node core (c, Ch 13); no boiling (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "ria.fast_1p35.peak_MW": {
+  "value": 63.370978646825485,
+  "unit": "MW",
+  "note": "peak power; 1.35 $ linearly in 0.5 s from 1 W (b), shutdown definition (b): 12 MW trip, 25 ms delay, 10 $ in 0.5 s; feedback (b) ANL alpha_doppler, alpha_water_temperature, alpha_water_density (hrr.*); kinetics (b) ANL LEU six groups; book dollar beta_eff = 0.007275 (b); two-node core (c, Ch 13); no boiling (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "ria.fast_1p35.t_peak_s": {
+  "value": 0.6924078002612334,
+  "unit": "s",
+  "note": "time of the peak; 1.35 $ linearly in 0.5 s from 1 W (b), shutdown definition (b): 12 MW trip, 25 ms delay, 10 $ in 0.5 s; feedback (b) ANL alpha_doppler, alpha_water_temperature, alpha_water_density (hrr.*); kinetics (b) ANL LEU six groups; book dollar beta_eff = 0.007275 (b); two-node core (c, Ch 13); no boiling (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "ria.fast_1p35.trip_s": {
+  "value": 0.6549289264434958,
+  "unit": "s",
+  "note": "time the power reaches 12 MW; 1.35 $ linearly in 0.5 s from 1 W (b), shutdown definition (b): 12 MW trip, 25 ms delay, 10 $ in 0.5 s; feedback (b) ANL alpha_doppler, alpha_water_temperature, alpha_water_density (hrr.*); kinetics (b) ANL LEU six groups; book dollar beta_eff = 0.007275 (b); two-node core (c, Ch 13); no boiling (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "ria.slow_0p09.peak_MW": {
+  "value": 12.28167314510909,
+  "unit": "MW",
+  "note": "0.09 $/s ramp from 1 W (b), same shutdown definition and feedback as the fast ramps; feedback (b) ANL alpha_doppler, alpha_water_temperature, alpha_water_density (hrr.*); kinetics (b) ANL LEU six groups; two-node core (c, Ch 13)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "ria.fast_1p50.peak_MW_delay_0125e-4s": {
+  "value": 74.27933488718851,
+  "unit": "MW",
+  "note": "1.50 $ in 0.5 s; shutdown delay changed to 12.5 ms from the benchmark 25 ms (b); feedback (b) ANL alpha_doppler, alpha_water_temperature, alpha_water_density (hrr.*); kinetics (b) ANL LEU six groups; two-node core (c, Ch 13)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "ria.fast_1p50.peak_MW_delay_1000e-4s": {
+  "value": 305.9511141572977,
+  "unit": "MW",
+  "note": "1.50 $ in 0.5 s; shutdown delay changed to 100 ms from the benchmark 25 ms (b); feedback (b) ANL alpha_doppler, alpha_water_temperature, alpha_water_density (hrr.*); kinetics (b) ANL LEU six groups; two-node core (c, Ch 13)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "lof.exp_1s.trip_s": {
+  "value": 0.16251892949769767,
+  "unit": "s",
+  "note": "time of the trip; exponential flow decay tau = 1 s (b), start 12 MW (b), trip at 85 % flow (b); Chapter 22 teaching model: equal-share 551-channel core (U-210), no valve logic (U-216), no boiling or real hot channel (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "lof.exp_1s.hot_spot_first_peak_C": {
+  "value": 100.86214696385798,
+  "unit": "C",
+  "note": "hot-spot clad estimate of Ch 13 (hot-channel factors (b) 1.4 x 1.2 x 1.5) on the first peak; exponential flow decay tau = 1 s (b), start 12 MW (b), trip at 85 % flow (b); Chapter 22 teaching model: equal-share 551-channel core (U-210), no valve logic (U-216), no boiling or real hot channel (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "lof.exp_25s.trip_s": {
+  "value": 4.062973237444375,
+  "unit": "s",
+  "note": "time of the trip; exponential flow decay tau = 25 s (b), start 12 MW (b), trip at 85 % flow (b); Chapter 22 teaching model: equal-share 551-channel core (U-210), no valve logic (U-216), no boiling or real hot channel (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "lof.exp_25s.hot_spot_first_peak_C": {
+  "value": 101.45259888782314,
+  "unit": "C",
+  "note": "hot-spot clad estimate of Ch 13 (hot-channel factors (b) 1.4 x 1.2 x 1.5) on the first peak; exponential flow decay tau = 25 s (b), start 12 MW (b), trip at 85 % flow (b); Chapter 22 teaching model: equal-share 551-channel core (U-210), no valve logic (U-216), no boiling or real hot channel (U-217)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "ria.fast_1p50.hot_channel_clad_peak_C": {
+  "value": 157.84295293375988,
+  "unit": "C",
+  "note": "explicit hot channel (hot.py): factors 1.4 x 1.2 and axial 1.5 (b), Dittus-Boelter, McAdams boiling above saturation (b, secondary), no critical heat flux and no void feedback; 1.50 $ in 0.5 s with the benchmark shutdown definition (b)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "lof.exp_1s.hot_channel_clad_peak_C": {
+  "value": 88.31585541970233,
+  "unit": "C",
+  "note": "explicit hot channel (hot.py): factors 1.4 x 1.2 and axial 1.5 (b), Dittus-Boelter, McAdams boiling above saturation (b, secondary), no critical heat flux and no void feedback; flow decay tau = 1 s (b) from 12 MW (b), first peak only",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "lof.exp_25s.hot_channel_clad_peak_C": {
+  "value": 88.07297300619386,
+  "unit": "C",
+  "note": "explicit hot channel (hot.py): factors 1.4 x 1.2 and axial 1.5 (b), Dittus-Boelter, McAdams boiling above saturation (b, secondary), no critical heat flux and no void feedback; flow decay tau = 25 s (b) from 12 MW (b), first peak only",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "lof.flywheel_10MW.reversal_s": {
+  "value": 354.81213243071966,
+  "unit": "s",
+  "note": "time the core flow passes zero; flywheel coastdown (c, A-422) tau = 14.78 s, start 10 MW (b); Chapter 22 teaching model",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "lof.flywheel_10MW.second_peak_fuel_C": {
+  "value": 60.67832550420824,
+  "unit": "C",
+  "note": "second fuel-node maximum after the reversal; same basis as the reversal key",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "loca.drain_time_to_core_top_h": {
+  "value": 1.19792848218657,
+  "unit": "h",
+  "note": "Torricelli: A = 24 m2, H = 10 m (c, A-421), opening 10 cm at the floor, Cd 0.62 (c, A-723), core top 1.5 m; no siphon",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "loca.dry_core_adiabatic_rate_K_s": {
+  "value": 1.7779670441958868,
+  "unit": "K/s",
+  "note": "decay power at uncovery 107.0 kW (Ch 22 summation, tag m) over Cf = 60.2 kJ/K of fuel and clad (Ch 13 geometry, b); upper bound with no loss and no stored water: its looseness is stated in the lesson",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "sink.pool_heating_rate_10MW_K_h": {
+  "value": 43.37561340411445,
+  "unit": "K/h",
+  "note": "all of 10 MW (b) into 200 m3 (c, A-421) of water at 38 C; no loss, no shutdown",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "bepu.sample_p95_MW": {
+  "value": 328.0,
+  "unit": "MW",
+  "note": "95th percentile of the peak over the sampled runs (A-725 independent uniform inputs, tag c; n and standard error are printed in the lesson output)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "bepu.conservative_peak_MW": {
+  "value": 418.4,
+  "unit": "MW",
+  "note": "every sampled input at its adverse end (A-725, tag c); a bound with its own looseness",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "wilks.n_95_95_first_order": {
+  "value": 59.0,
+  "unit": "",
+  "note": "smallest n with 1 - 0.95^n >= 0.95",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "wilks.n_95_95_second_order": {
+  "value": 93.0,
+  "unit": "",
+  "note": "smallest n for which the second largest run bounds the 95th percentile with 95 % confidence",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "pie.catalogue_events": {
+  "value": 26.0,
+  "unit": "",
+  "note": "teaching catalogue of A-728 (tag c)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ },
+ "pie.catalogue_aoo": {
+  "value": 13.0,
+  "unit": "",
+  "note": "events at or above the AOO cut-off of A-720 (c)",
+  "tag": "m",
+  "source": "Chapter 37 companion (companion/ch37), teaching model of Chapters 12/13/22",
+  "retrieved": "2026-12-24"
+ }
+}

@@ -1,0 +1,43 @@
+Chapter 27 hand-over (name, value, unit, tag); six fields in handover.json
+name                                              value           unit  tag
+-------------------------------------------  ----------  -------------  ---
+yield.u235.thermal.mo99.cumulative             0.061087    per fission    a
+yield.pu239.thermal.mo99.cumulative            0.062117    per fission    a
+yield.u235.thermal.i131.cumulative             0.028907    per fission    a
+yield.pu239.thermal.i131.cumulative            0.038564    per fission    a
+yield.u235.thermal.cs137.cumulative            0.061883    per fission    a
+yield.pu239.thermal.cs137.cumulative           0.066074    per fission    a
+yield.u235.thermal.sr90.cumulative             0.057819    per fission    a
+yield.pu239.thermal.sr90.cumulative            0.021041    per fission    a
+yield.u235.thermal.mo99.independent          0.00042814    per fission    a
+yield.u235.thermal.mo99.relative_unc_1sigma       0.014       fraction    a
+chain.mo99.arrival_fraction.5d                  0.99988              1    m
+chain.i131.arrival_fraction.5d                  0.94725              1    m
+fission.rate_per_MW                             3.1e+16            1/s    m
+mo99.activity.eob.per_MW.5d                       36688          Ci/MW    m
+mo99.activity.saturation.per_MW                   51181          Ci/MW    m
+sixday.half_life_used                            65.924              h    a
+sixday.factor.eop_to_6day                       0.22001              1    m
+sixday.factor.6day_to_eop                        4.5452              1    m
+sixday.loss_per_hour                           0.010459     fraction/h    m
+sixday.loss_per_day                             0.22302   fraction/day    m
+sixday.extra_day_increase                       0.28704       fraction    m
+sixday.factor.eob_to_6day.delay_0h              0.22001              1    m
+sixday.factor.eob_to_6day.delay_6h              0.20656              1    m
+sixday.factor.eob_to_6day.delay_12h             0.19393              1    m
+sixday.factor.eob_to_6day.delay_24h             0.17095              1    m
+sixday.factor.eob_to_6day.delay_36h             0.15068              1    m
+sixday.factor.eob_to_6day.delay_48h             0.13282              1    m
+capacity.weekly_nameplate_sum                     30590  6-day Ci/week    m
+capacity.yearly_sum                          1.1485e+06  6-day Ci/year    m
+capacity.average_weekly                           22087  6-day Ci/week    m
+demand.weekly.end_2022                            10000  6-day Ci/week    b
+demand.weekly.with_orc                            13500  6-day Ci/week    m
+capacity.n_minus_1.rest_weekly                    21990  6-day Ci/week    m
+capacity.n_minus_1.rest_over_demand               2.199              1    m
+world.demand.activity_at_eop                      45452             Ci    m
+world.fission_power_lower_bound                  1.4055             MW    m
+world.u235_fissioned_per_week                    7.3462              g    m
+ng.rate_per_atom.trap                        6.6933e-11            1/s    m
+ng.specific_activity.5d_natural                  1.9771        Ci/g Mo    m
+ng.specific_activity.carrier_free            4.8062e+05           Ci/g    m

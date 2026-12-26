@@ -1,0 +1,28 @@
+% Chapter 1: the rehearsal day of the cyclotron. Two runs, three batches.
+% Dark bar: EOB to release (synthesis, QC); light bar: release to last use.
+% Data: diagrams/data/ch01-run.csv (companion/ch01/beam_day.py).
+\input{_preamble}
+\usepackage{pgfplotstable}
+\begin{document}
+\pgfplotstableread[col sep=comma]{data/ch01-run.csv}\run
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, x=1.12cm, y=1.05cm]
+  \foreach \h in {7,...,16} {
+    \draw[cGridline, line width=0.4pt] (\h,0.55) -- (\h,-2.6);
+    \node[text=cInkB] at (\h,-2.95) {$\h{:}00$};}
+  \foreach \i/\col in {0/c1,1/c1,2/c2} {
+    \pgfplotstablegetelem{\i}{eob}\of\run \edef\eob{\pgfplotsretval}
+    \pgfplotstablegetelem{\i}{qc}\of\run \edef\qc{\pgfplotsretval}
+    \pgfplotstablegetelem{\i}{last}\of\run \edef\last{\pgfplotsretval}
+    \fill[\col!75] (\eob,-\i-0.22) rectangle (\qc,-\i+0.22);
+    \fill[\col!22] (\qc,-\i-0.22) rectangle (\last,-\i+0.22);
+    \draw[cInk, line width=1.1pt] (\eob,-\i-0.22) -- (\eob,-\i+0.46);
+    \fill[c5] (\eob,-\i+0.46) -- (\eob+0.2,-\i+0.36) -- (\eob,-\i+0.26) -- cycle;
+  }
+  \node[anchor=east, text=cInk, align=center] at (6.45,0) {مرکز، ۸ نفر};
+  \node[anchor=east, text=cInk, align=center] at (9.45,-1) {مرکز، ۷ نفر};
+  \node[anchor=east, text=cInk, align=center] at (9.78,-2) {سه بیمارستان، ۱۸ نفر};
+  \node[anchor=west, text=c5] at (6.85,0.36) {$6{:}40$};
+  \node[anchor=west, text=c5] at (9.85,-0.64) {$9{:}40$};
+  \node[anchor=west, text=c5] at (10.2,-1.64) {$10{:}00$};
+\end{tikzpicture}}
+\end{document}

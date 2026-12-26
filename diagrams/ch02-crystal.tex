@@ -1,0 +1,45 @@
+% Chapter 2: from one 511 keV photon to one number. Numbers: companion/ch02/expected/quanta.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{q/.style={font=\footnotesize, text=cInkB, align=center}, h/.style={font=\small\bfseries, text=cInk, align=center}}
+  % crystal block
+  \draw[cInkB, fill=c1!10, line width=0.7pt] (3.6,-1.1) rectangle (9.0,1.1);
+  \draw[s1, ->, line width=1.2pt] (12.2,0.25) -- (7.62,0.25);
+  \fill[c2] (7.55,0.25) circle (2.2pt);
+  \draw[c2, line width=0.8pt] (7.55,0.25) -- (7.4,0.05) -- (7.5,-0.15) -- (7.25,-0.2) -- (7.2,-0.4);
+  \pgfmathsetseed{4}
+  \foreach \i in {1,...,70} {
+    \pgfmathsetmacro\a{rnd*360}\pgfmathsetmacro\r{0.35+rnd*0.75}\pgfmathsetmacro\x{7.3+2.4*\r*cos(\a)}\pgfmathsetmacro\y{\r*sin(\a)}
+    \pgfmathparse{(\x<8.9 && \x>3.75) ? 1 : 0}
+    \ifnum\pgfmathresult=1 \fill[c4!75] (\x,\y) circle (0.9pt); \fi
+  }
+  \foreach \i in {1,...,30} {
+    \pgfmathsetmacro\x{3.75+rnd*1.6}\pgfmathsetmacro\y{-0.95+rnd*1.9}
+    \fill[c4!75] (\x,\y) circle (0.9pt);
+  }
+  % sensor
+  \draw[cInkB, line width=0.7pt] (2.9,-1.1) rectangle (3.6,1.1);
+  \foreach \i in {0,...,3} \foreach \j in {0,...,12} {
+    \pgfmathparse{rnd<0.2 ? 1 : 0}
+    \ifnum\pgfmathresult=1 \def\fc{c3!80}\else\def\fc{white}\fi
+    \draw[cRule, fill=\fc, line width=0.3pt] ({2.91+0.1725*\i},{-1.095+0.1685*\j}) rectangle ++(0.1725,0.1685);
+  }
+  % peak
+  \draw[flow] (2.75,0) -- (1.9,0);
+  \begin{scope}[shift={(0,-0.9)}]
+    \draw[cRule, line width=0.6pt] (-1.5,0) -- (1.6,0);
+    \draw[s1, domain=-1.4:1.5, samples=60, smooth] plot (\x,{1.75*exp(-(\x)^2/0.18)});
+    \draw[<->, cInkB, line width=0.5pt] (-0.353,0.875) -- (0.353,0.875);
+    \node[text=cInk, font=\footnotesize, anchor=north] at (0,-0.05) {$511$};
+  \end{scope}
+  \node[h] at (10.8,1.55) {فوتون نابودی};
+  \node[h] at (6.3,1.55) {بلور سوسوزن};
+  \node[h] at (3.25,1.55) {حسگر نور};
+  \node[h] at (0,1.55) {انرژی خوانده‌شده};
+  \node[q] at (10.8,-1.7) {$511\ \mathrm{keV}$};
+  \node[q] at (6.3,-1.7) {$13\,800$ فوتون نوری\\($8$ درصد انرژی)};
+  \node[q] at (3.25,-1.7) {حدود $600$ فوتون\\شمرده می‌شود};
+  \node[q] at (0,-1.7) {پهنای کامل در نیمه\\بیشینه: $49\ \mathrm{keV}$};
+\end{tikzpicture}}
+\end{document}

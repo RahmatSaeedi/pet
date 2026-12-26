@@ -1,0 +1,18 @@
+% Chapter 17: three independent components feed two measured quantities; the
+% shared one makes them correlated.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=34mm] (a) at (10.5,1.7) {خطای تصادفی ۱\\ $u_o=1\%$};
+  \node[blkB, minimum width=34mm] (s) at (10.5,0) {خطای مشترک\\ $u_{sh}=2\%$};
+  \node[blkA, minimum width=34mm] (b) at (10.5,-1.7) {خطای تصادفی ۲\\ $u_o=1\%$};
+  \node[blk, minimum width=34mm] (x) at (5.2,0.95) {کمیت ۱\\ $u=2.24\%$};
+  \node[blk, minimum width=34mm] (y) at (5.2,-0.95) {کمیت ۲\\ $u=2.24\%$};
+  \draw[flow, draw=c1] (a.west) -- (x.east);
+  \draw[flow, draw=c2, line width=1.3pt] (s.west) -- (x.east);
+  \draw[flow, draw=c2, line width=1.3pt] (s.west) -- (y.east);
+  \draw[flow, draw=c1] (b.west) -- (y.east);
+  \node[blk, draw=c2, minimum width=30mm] (r) at (0.6,0) {ضریب همبستگی\\ $r=0.8$};
+  \draw[flow] (x.west) -- (r.east); \draw[flow] (y.west) -- (r.east);
+\end{tikzpicture}}
+\end{document}

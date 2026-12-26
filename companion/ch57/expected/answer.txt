@@ -1,0 +1,56 @@
+Answer of the puzzle: mean over the 40 cm width of the body, with scatter
+Monte Carlo  front dir   scat   s.e.  desk dir   scat    s.e.
+-----------  ---------  -----  -----  --------  -----  ------
+drawn            3.179  2.830  0.021    96.728  0.206  0.0017
+closed           3.179  2.522  0.011     0.187  0.172  0.0006
+double           0.040  0.422  0.013    23.876  0.026  0.0010
+facing         597.733  4.590  0.031     0.187  0.184  0.0008
+desk+50 cm along the wall ........ 0.159 uGy/h
+desk-50 cm along the wall ........ 0.859 uGy/h
+desk / front: mean over the width .. 16.1
+desk / front: mean over a trunk 40 x 60 cm .. 5.3 (27.9 over 5.3)
+desk / front: middle of the body .. 42.0 (249.6 over 5.94)
+hole's share at the front ........ 5.4 %
+
+Kernel with build-up factors, used below (nothing scattered in the hole)
+front, desk ...................... 5.641, 99.271 uGy/h
+
+wall mm    front     desk  spot at desk cm   ratio
+-------  -------  -------  ---------------  ------
+5.0      526.998  181.525             24.9    0.34
+6.0      417.921  175.536             24.5    0.42
+7.0      334.434  170.510             24.1    0.51
+8.0      270.092  166.214             23.6    0.62
+9.0      220.041  162.432             23.2    0.74
+10.0     180.534  159.067             22.8    0.88
+12.0     124.503  153.205             22.0    1.23
+15.0      75.447  145.136             20.8    1.92
+17.5      51.775  138.986             19.8    2.68
+35.0       5.641   99.271             13.2   17.60
+50.0       0.951   67.226              8.0   70.73
+70.0       0.090   26.121              1.5  288.97
+74.0       0.057   18.007              0.3  317.04
+76.0       0.045   14.059              0.0  311.62
+100.0      0.004    0.666              0.0  176.10
+front gets more below a wall of .. 10.7 mm
+no open line is left from a wall of .. 75.0 mm
+spot at the desk, wall single and double .. 13.2, 1.5 cm
+
+desk / front when one input alone is multiplied by:
+input              0.5   0.75    0.9    1.1   1.25     1.5
+---------------  -----  -----  -----  -----  -----  ------
+source to wall    0.06   0.06  11.94  17.38   0.01    0.00
+wall              2.68   7.27  12.45  24.73  40.37   87.40
+hole radius       3.26  10.41  14.73  20.47  24.75   31.92
+hole offset       0.00   0.02  15.32  13.19   0.08    0.11
+front depth        nan   0.32  14.78  19.68  23.25   30.29
+desk depth        0.01   0.04  17.31  12.12   0.08    0.06
+desk side         0.21   0.12  13.85  14.91   0.03    0.01
+body half width  34.67  23.48  19.56  15.99  13.90    1.67
+mu                2.22   6.40  11.75  26.35  48.23  132.64
+
+all inputs within  desk more %  condition true %  desk more, if true %
+-----------------  -----------  ----------------  --------------------
+10 %                      86.1              83.6                  99.9
+25 %                      34.9              32.5                  99.5
+50 %                      15.1              13.2                  93.6

@@ -1,0 +1,12 @@
+% Chapter 57: kerma along the depth of the desk, with the hole and without
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=68mm, xmin=0, xmax=2.5, ymin=-2, ymax=3, xlabel={فاصله به پهلو از روبه‌روی چشمه (متر)}, ylabel={آهنگ کرما ($\mathrm{\mu Gy/h}$)}, ytick={-1,0,1,2}, yticklabels={$0.1$,$1$,$10$,$100$}]
+    \fill[c1!12] (axis cs:1.30,-2) rectangle (axis cs:1.70,3);
+    \addplot[sLimit] table[x=x, y=wall, col sep=comma] {data/ch57-puzzle.csv};
+    \addplot[s5, solid] table[x=x, y=hole, col sep=comma] {data/ch57-puzzle.csv};
+    \node[text=cInk, anchor=south] at (axis cs:1.5,3.0) {پهنای بدن پشت میز}; \node[text=cInk, anchor=east] at (axis cs:1.25,1.8) {با سوراخ}; \node[text=cInk, anchor=west] at (axis cs:0.05,0.35) {دیوار بدون سوراخ};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

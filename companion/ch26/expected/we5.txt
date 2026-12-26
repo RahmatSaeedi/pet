@@ -1,0 +1,19 @@
+WE 26-5: clinical demand (Ch 5 basis) on the trap; (c) = illustrative
+weekly input of the Chapter 25 scheduling exercise, a sensitivity test only
+demand                    GBq/cyc   capacity  % trap  need  avail
+----------------------  ---------  ---------  ------  ----  -----
+Lu (Ch 5 basis)             354.5  8.232e+04   0.431   0.3     60
+Lu (Ch 25 week) (c)     2.525e+04  8.232e+04  30.674  18.4     60
+I-131 (Ch 5 basis)          155.7  1.433e+04   1.087   0.8     72
+I-131 (Ch 25 week) (c)       3367  1.433e+04  23.495  16.9     72
+Cu-64 (Ch 5 basis)          24.91  2.369e+05   0.011   0.0    156
+Cu-64 (Ch 25 week) (c)       5050  2.369e+05   2.132   3.3    156
+need = demand / yield per capsule (capsule-batches); avail = 12 sites x n_b
+sum of the three Ch 5 shares ..... 1.53 % of the whole-trap capacity
+sum of the three (c) shares ...... 56.30 % of the whole-trap capacity
+shares add because one capsule slot serves one isotope per batch
+
+One lateral site (3 axial slots) given to I-131 for a whole cycle
+turnaround 1 d: 6 batches, 3582 GBq at delivery, 775 doses of 3.7 GBq
+turnaround 3 d: 5 batches, 2985 GBq at delivery, 645 doses of 3.7 GBq
+check: Lu annual dose activity / (capacity x cycles x 0.80) .. 0.431 %

@@ -1,0 +1,12 @@
+% Chapter 51: sink air lock between a clean active room and the corridor.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[draw=c3, fill=c3!8, line width=0.8pt] (8.6,0) rectangle (12.2,2.8); \draw[draw=cInkB, fill=cFill, line width=0.8pt] (5.1,0) rectangle (7.9,2.8); \draw[draw=c1, fill=c1!7, line width=0.8pt] (0,0) rectangle (4.4,2.8);
+  \node[note, text=cInk] at (10.4,2.4) {راهرو}; \node[note, text=cInk] at (6.5,2.4) {اتاقک}; \node[note, text=cInk] at (2.2,2.4) {اتاق دارو};
+  \node[note, text=cInk] at (10.4,1.7) {$0\ \mathrm{Pa}$}; \node[note, text=cInk] at (6.5,1.7) {$-10\ \mathrm{Pa}$}; \node[note, text=cInk] at (2.2,1.7) {$+5\ \mathrm{Pa}$};
+  \draw[flow, draw=c5, line width=1.4pt] (9.4,0.6) -- (7.2,0.6); \draw[flow, draw=c1, line width=1.4pt] (3.6,0.6) -- (5.8,0.6);
+  \node[note, text=cInk, anchor=west] at (9.5,0.6) {گرد راهرو}; \node[note, text=cInk, anchor=east] at (3.5,0.6) {هوای پرتوزا};
+  \draw[flow, line width=1.6pt] (6.5,2.8) -- (6.5,4.0) node[midway, right, note, text=cInk] {فیلتر و خروج};
+\end{tikzpicture}}
+\end{document}

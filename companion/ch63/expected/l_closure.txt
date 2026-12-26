@@ -1,0 +1,27 @@
+c-closure: rounds of review and correction (A-1243)
+rounds done   open  next finds  next net  open, no new
+-----------  -----  ----------  --------  ------------
+0            40.00       22.00     18.70         40.00
+1            21.30       11.71      9.96         18.00
+2            11.34        6.24      5.30          8.10
+3             6.04        3.32      2.82          3.64
+4             3.22        1.77      1.50          1.64
+5             1.71        0.94      0.80          0.74
+6             0.91        0.50      0.43          0.33
+factor per round ................. 0.5325
+rounds to at most 2 .............. 5
+  without new faults ............. 4
+found in all per first fault ..... 1.1765
+p that gives the same factor without new faults .. 0.4675
+new faults all between drawings, seen with 0.1 per round: open after k
+k     in  between    all
+-  -----  -------  -----
+0  40.00     0.00  40.00
+1  18.00     3.30  21.30
+2   8.10     4.50  12.60
+3   3.64     4.79   8.43
+4   1.64     4.68   6.32
+5   0.74     4.42   5.16
+6   0.33     4.11   4.44
+7   0.15     3.78   3.93
+8   0.07     3.47   3.54

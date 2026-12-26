@@ -1,0 +1,22 @@
+% Chapter 3: F-18 in the target as a share of the ceiling, and what each hour
+% of beam adds. Data: ch03-growth18.csv, ch03-hours.csv (story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=72mm, xmin=0, xmax=8.3, ymin=0, ymax=1.12,
+      xlabel={مدت تابش (ساعت)}, ylabel={فعالیت نسبت به فعالیت اشباع}, xtick={0,1,...,8}, ytick={0,0.25,0.5,0.75,1},
+      yticklabels={{$0$},{$25\,\%$},{$50\,\%$},{$75\,\%$},{$100\,\%$}}]
+    \addplot[ybar interval, draw=c3, fill=c3!30] coordinates {(0,0.315) (1,0.216) (2,0.148) (3,0.101) (4,0.069) (5,0.047) (6,0.032) (7,0.022) (8,0)};
+    \draw[cInkB, dashed, line width=0.8pt] (axis cs:0,1) -- (axis cs:8.3,1);
+    \addplot[s1, line width=1.8pt] table[x=h, y=share, col sep=comma] {data/ch03-growth18.csv};
+    \addplot[s5, dashed, restrict y to domain=0:1.02] table[x=h, y=line, col sep=comma] {data/ch03-growth18.csv};
+    \node[anchor=west, font=\footnotesize, text=c5] at (axis cs:2.72,1.06) {اگر هیچ هسته‌ای واپاشی نمی‌کرد};
+    \node[anchor=north, font=\footnotesize, text=c1] at (axis cs:5.6,0.86) {فعالیت در هدف};
+    \node[anchor=south, font=\footnotesize, text=cInk] at (axis cs:5.6,0.1) {ستون‌ها: افزایش در هر ساعت};
+    \fill[c1] (axis cs:1,0.315) circle (2pt) (axis cs:2,0.531) circle (2pt) (axis cs:4,0.780) circle (2pt);
+    \node[anchor=north west, font=\footnotesize, text=c1] at (axis cs:1,0.315) {$32$};
+    \node[anchor=north west, font=\footnotesize, text=c1] at (axis cs:2,0.531) {$53$};
+    \node[anchor=north west, font=\footnotesize, text=c1] at (axis cs:4,0.780) {$78$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

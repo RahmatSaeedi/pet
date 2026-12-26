@@ -1,0 +1,18 @@
+% Chapter 23: fixed-point map of the hot gap width for argon, F(d), with the
+% diagonal and the first hand turns as steps. Data: ch23-hotgap.csv (l_gap.py)
+% and companion/ch23/expected/l_iteration.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=95mm, height=72mm, xmin=38, xmax=52, ymin=38, ymax=52, clip=true,
+      xlabel={پهنای ورودی $\delta_k$ ($\mu\mathrm m$)}, ylabel={پهنای خروجی $\delta_{k+1}$ ($\mu\mathrm m$)}]
+    \addplot[sLimit, domain=38:52] {x};
+    \addplot[s1] table[x=d, y=F, col sep=comma] {data/ch23-hotgap.csv};
+    \addplot[color=c5, line width=0.8pt, mark=*, mark size=1.4pt] coordinates
+      {(50,50) (50,41.71) (41.71,41.71) (41.71,42.76) (42.76,42.76) (42.76,42.62)};
+    \node[font=\footnotesize, text=c5, anchor=west] at (axis cs:50.2,49.4) {آغاز};
+    \node[font=\footnotesize, text=cInk, anchor=north west] at (axis cs:42.7,42.4) {$42.64$};
+    \legend{{$\delta_{k+1}=\delta_k$}, {$F(\delta)$}, {دورهای دستی}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

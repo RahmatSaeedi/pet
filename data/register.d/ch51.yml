@@ -1,0 +1,138 @@
+# Chapter 51 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group vent51 (tag c throughout): TEACHING values of Chapter 51
+# (confinement, ventilation zoning, filtration, decontamination factors, GMP air).
+# Ledger ids A-1000 ... A-1019 (U-507 fan and duct round values, U-508 worked-example inputs).
+#
+# PROVENANCE (2026-12-24). The inputs are teaching values (tag c). Documents that WERE opened and read in part:
+# EU GMP Annex 1 (2022), FDA aseptic processing guidance (2004), IAEA Technical Reports Series 471 (2009),
+# DOE-HDBK-1169-2003 chapter 2 and DOE-HDBK-1169-2022, and Wang, KONA 30 (2013) for the fibre model.
+# The class law 10^N (0.1/D)^2.08 is not printed in the two GMP texts, but it reproduces the numbers of their
+# tables (3520, 352 000, 3 520 000, 29, 2930, 29 300 per cubic metre). ISO 14644-1, ISO 17873, ISO 26802 and
+# ASME AG-1 are paid texts and were not read. Nothing here is a limit, a set point, a procedure or an adequacy claim.
+
+vent51:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۵۱ (تهویه، محصورسازی و سامانه‌های هوای GMP)"
+  hall:
+    {value: {volume_m3: 4000.0, height_m: 12.0, leak_exponent: 0.65, Q_ref_m3_h: 1600.0,
+             dP_ref_Pa: 50.0, dP_example_Pa: 20.0, containment_comparator_pct_per_day: 0.1},
+     unit: "m3, m, m3/h, Pa", tag: c,
+     name_fa: "تالار رآکتور فرضی: حجم، ارتفاع، توان نشتی، دبی نشتی در فشار مرجع و رقم آموزشی مقایسه برای محفظه فشارنگه‌دار",
+     ledger: A-1000, note: "the leak-law exponent lies between laminar (1) and turbulent (0.5) flow through cracks; the comparator percentage is recalled, not read (U-500)"}
+  stored_energy:
+    {value: {gamma_air: 1.4, cp_water_kJ_kgK: 4.18, T_loop_C: 300.0,
+             mass_loop_kg: 20000.0, V_analogue_m3: 50000.0, T_pool_C: 40.0, T_boil_C: 100.0},
+     unit: "kJ/kg, C, kg, m3", tag: c,
+     name_fa: "مقایسه انرژی ذخیره: حلقه آب داغ تحت فشار فرضی در برابر استخر نزدیک فشار جو",
+     ledger: A-1001, note: "the specific heat is a recalled round value; the latent heat is read from the Chapter 22 saturation table (water22, tag b), not typed here; the loop is a generic analogue and no real plant (U-500)"}
+  opening:
+    {value: {Cd: 0.6, rho_air_kg_m3: 1.2, gap_area_m2: 0.02, dP_gap_Pa: 15.0, door_area_m2: 2.0,
+             door_height_m: 2.0, dT_door_K: 3.0, T_air_K: 293.15, g: 9.80665},
+     unit: "m2, Pa, K", tag: c,
+     name_fa: "روزنه و در: ضریب تخلیه، چگالی هوا، سطح شکاف زیر در، اختلاف فشار نمونه و اختلاف دما دو سوی در",
+     ledger: A-1002, note: "the discharge coefficient 0.6 is the usual sharp-edge value recalled from fluid mechanics (U-500)"}
+  network:
+    {value: {supply_corridor_m3_s: 0.20, extract_lab_m3_s: 0.12, extract_cell_m3_s: 0.06,
+             A_corr_lab_m2: 0.06, A_lab_cell_m2: 0.03, A_corr_out_m2: 0.05,
+             A_lab_out_m2: 0.02, A_cell_out_m2: 0.004},
+     unit: "m3/s, m2", tag: c,
+     name_fa: "شبکه سه اتاق (راهرو، آزمایشگاه، سلول داغ): دبی‌های تأمین و استخراج و سطح روزنه‌ها",
+     ledger: A-1003, note: "areas are effective leakage and transfer areas chosen so the pressures come out of order 1-10 Pa (U-501)"}
+  shared:
+    {value: {k_duct_Pa_per_m3s2: 1500.0, lab_dp0_Pa: 200.0, lab_q0_m3_s: 0.20, cell_dp0_Pa: 150.0, cell_q0_m3_s: 0.10,
+             new_dp0_Pa: 500.0, new_q0_m3_s: 0.30, new_a_Pa_per_m3s: 300.0, wide_duct_share: 0.25, seal_share: 0.1,
+             fan_tau_s: 4.0, lab_volume_m3: 120.0, p_atm_Pa: 101325.0, gamma: 1.4, sheet_g_m2: 80.0},
+     unit: "Pa, m3/s, Pa s2/m6, Pa s/m3, s, m3", tag: c,
+     name_fa: "بادزن‌های سه اتاق روی یک کانال مشترک: منحنی بادزن آزمایشگاه، سلول و بادزن دوم؛ ثابت کانال؛ زمان کند شدن بادزن",
+     ledger: A-1003, note: "invented curves; the filters of the two old fans are fitted so that the base state is the three-room network; the slowing time 4 s is that of Chapter 52 (U-507)"}
+  mixing:
+    {value: {room_volume_m3: 120.0, ach_per_h: 12.0, source_Bq_s: 5000.0, C0_Bq_m3: 0.0},
+     unit: "m3, 1/h, Bq/s", tag: c,
+     name_fa: "اتاق خوب‌مخلوط: حجم، تعویض هوا در ساعت و چشمه نمونه",
+     ledger: A-1004, note: "perfect mixing is the assumption of the lesson; where it fails is part of the lesson"}
+  weather:
+    {value: {height_m: 12.0, T_in_K: 293.15, T_out_K: 278.15, wind_m_s: 5.0, Cp_wind: 0.6},
+     unit: "m, K, m/s", tag: c,
+     name_fa: "اثر دودکش ساختمان و باد: ارتفاع، دماهای درون و بیرون، سرعت باد و ضریب فشار",
+     ledger: A-1005, note: "a winter day and a moderate wind; wind pressure coefficient 0.6 on the windward wall is a round figure (U-501)"}
+  ar41_hall:
+    {value: {V_hall_m3: 4000.0, ach_per_h: 2.0},
+     unit: "m3, 1/h", tag: c,
+     name_fa: "تالار برای ‏Ar-41‏: حجم و نرخ تعویض هوای تهویه عادی",
+     ledger: A-1006, note: "the whole production of the open beam tube is assumed to enter the hall (isotropic, no recirculation); Chapter 32 supplies the production (tag m)"}
+  ar41_vault:
+    {value: {V_vault_m3: 300.0, ach_per_h: 6.0},
+     unit: "m3, 1/h", tag: c,
+     name_fa: "خزانه سیکلوترون برای ‏Ar-41‏: حجم و نرخ تعویض هوا",
+     ledger: A-1007, note: "vault volume and air-change rate are teaching values; Chapter 32 supplies the production (tag m)"}
+  n16_pipe:
+    {value: {D_m: 0.20, v_m_s: 2.0, L_m: 60.0},
+     unit: "m, m/s", tag: c,
+     name_fa: "لوله تأخیر ‏N-16‏: قطر، سرعت و طول",
+     ledger: A-1008, note: "plug flow in a straight pipe; Chapter 32 supplies the half-life-based hold time (tag m)"}
+  hotcell:
+    {value: {V_cell_m3: 3.6, ach_per_h: 60.0, airborne_fraction: 1.0e-3, F18_decay_hold_min: 20.0},
+     unit: "m3, 1/h", tag: c,
+     name_fa: "سلول داغ: حجم، تعویض هوا، کسر هوابرد شدن و مدت نگه‌داشت کانال",
+     ledger: A-1009, note: "the volume is the whole row of hot cells, so 60 changes per hour is the 0.06 m3/s of A-1003; the airborne fraction of a handled volatile activity is an invented round number (U-502); since 2026-12-24 the activity is the daily fluorine-18 batch of Chapter 32 on arrival, not the sum of all nuclides of its week"}
+  filter:
+    {value: {d_fibre_um: 0.8, solidity: 0.05, thickness_mm: 0.4, face_velocity_cm_s: 2.5,
+             T_K: 293.15, mean_free_path_um: 0.066, particle_density_kg_m3: 1000.0},
+     unit: "um, mm, cm/s", tag: c,
+     name_fa: "فیلتر ذره (مدل فیبر): قطر لیف، کسر جامد، ضخامت، سرعت سطحی",
+     ledger: A-1010, note: "invented medium, chosen so that its worst penetration is near that of a high-efficiency filter; the single-fibre formulas are those printed in Wang, KONA 30 (2013) 256-266 (U-503)"}
+  iodine:
+    {value: {bed_depth_cm: 5.0, superficial_velocity_cm_s: 25.0, k_rate_per_s: 40.0,
+             bed_area_m2: 0.3, density_g_cm3: 0.5},
+     unit: "cm, cm/s, 1/s", tag: c,
+     name_fa: "بستر جاذب ید: ژرفا، سرعت سطحی، ثابت سرعت جذب و سطح",
+     ledger: A-1011, note: "first-order capture with one rate constant for the whole bed; the rate constant is invented (U-503)"}
+  chain:
+    {value: {DF_cell_prefilter: 10.0, DF_hepa_nominal: 1000.0, bypass_fraction: 1.0e-3,
+             DF_iodine_nominal: 100.0, p_ccf_beta: 0.10, stack_dilution: 1.0},
+     unit: "-", tag: c,
+     name_fa: "ضریب پالایش هر مرحله و کسر دورزن در زنجیره فیلتر",
+     ledger: A-1012, note: "stage factors are teaching round numbers, not ratings of any product (U-504)"}
+  gmp:
+    {value: {room_V_m3: 60.0, ach_per_h: 20.0, source_per_s: 2.0e+5, iso5_limit_per_m3: 3520.0,
+             D_ref_um: 0.5, class_exponent: 2.08, sample_volume_L: 28.3},
+     unit: "m3, 1/h, 1/s", tag: c,
+     name_fa: "اتاق تمیز فرضی: حجم، تعویض هوا، آهنگ تولید ذره و رقم آموزشی رده‌بندی ذره",
+     ledger: A-1013, note: "the class law reproduces the tables of EU GMP Annex 1 (2022), which were read; ISO 14644-1 itself was not read (U-505)"}
+  interface:
+    {value: {dP_clean_to_cell_Pa: 10.0, v_unidir_m_s: 0.45, A_door_m2: 2.0, unidir_height_m: 3.0},
+     unit: "Pa, m/s, m2", tag: c,
+     name_fa: "مرز هوای پاک و محصورسازی: اختلاف فشار آموزشی، سرعت جریان یک‌سویه و سطح در",
+     ledger: A-1014, note: "a classroom pressure step; 0.45 m/s is the speed of the unidirectional lesson only (EU GMP Annex 1 gives a guidance range); the speed that stops the exchange in an open door is computed in l_hand.py; no value is a requirement"}
+  isolation:
+    {value: {p_close_fail: 1.0e-2, leak_closed_m3_h: 5.0, ccf_beta: 0.10, n_dampers: 2},
+     unit: "-, m3/h", tag: c,
+     name_fa: "دریچه جداسازی: احتمال بسته نشدن، نشتی دریچه بسته و بتای علت مشترک",
+     ledger: A-1015, note: "teaching values; beta 0.10 and the diverse-pair beta 0.02 equal the book's own A-083 (Chapter 5 common_cause_beta and diverse_beta) but are typed here, not read from it; the beta-factor model is the one of Chapter 38, quoted; the closed-damper leak is taken at the hall reference pressure of A-1000 (U-504)"}
+  intest:
+    {value: {upstream_per_cm3: 1.0e+4, count_time_s: 300.0, flow_L_min: 28.3, background_per_s: 0.02,
+             efficiency_ref: 0.995},
+     unit: "1/cm3, s, L/min", tag: c,
+     name_fa: "آزمون درجا: غلظت چالش بالادست، زمان شمارش و جریان نمونه",
+     ledger: A-1016, note: "the counting statistics are Poisson; the challenge level is invented (U-506)"}
+  fan:
+    {value: {dp0_Pa: 900.0, q0_m3_s: 1.2, k_sys_Pa_per_m3s2: 220.0, dp_filters_clean_Pa: 250.0,
+             q_filter_ref_m3_s: 1.0, duct_D_m: 0.5, duct_L_m: 30.0, duct_f: 0.02, K_fittings: 1.5,
+             loaded_factor: 2.0},
+     unit: "Pa, m3/s, m", tag: c,
+     name_fa: "بادزن و مقاومت شبکه: منحنی مشخصه دوجمله‌ای و مقاومت درجه دوم، افت کانال و فیلتر",
+     ledger: A-1017, note: "a quadratic fan curve and a quadratic system curve, both invented; the filter drop is taken linear in flow and is given at q_filter_ref; duct friction factor and fitting loss coefficient are round classroom values (U-507)"}
+  stack:
+    {value: {height_m: 25.0, flow_m3_s: 1.2, diameter_m: 0.5, wind_m_s: 5.0},
+     unit: "m, m3/s", tag: c,
+     name_fa: "دودکش: ارتفاع، دبی و قطر خروجی",
+     ledger: A-1018, note: "exit velocity against wind is the only quantity the lesson takes from the stack"}
+  we51:
+    {value: {fan_dp0_Pa: 1100.0, fan_q0_m3_s: 1.5, fan_k_Pa_per_m3s2: 180.0, fan_filter_dp_Pa: 300.0,
+             fan_loaded_factor: 2.5, net_supply_m3_s: 0.25, net_extract_lab_m3_s: 0.15,
+             net_extract_cell_m3_s: 0.07, chain_bypass: 5.0e-4, chain_beta: 0.20, chain_DF_prefilter: 8.0,
+             chain_DF_hepa: 800.0, chain_DF_iodine: 60.0, room_V_m3: 80.0, room_ach_per_h: 30.0,
+             room_source_per_s: 5.0e+5, damper_Q: 2.0e-2, damper_beta: 0.15, test_upstream_per_cm3: 2.0e+3,
+             test_time_s: 600.0, test_background_per_s: 0.05, test_flow_L_min: 28.3},
+     unit: "Pa, m3/s, 1/h, 1/s", tag: c,
+     name_fa: "ورودی‌های شش مثال حل‌شده فصل ۵۱: بادزن، شبکه سه اتاق، زنجیره فیلتر، اتاق تمیز، دریچه‌ها و آزمون درجا",
+     ledger: A-1019, note: "invented round values for the worked examples only, chosen to differ from the lesson inputs so the example is a new calculation; no document was read (U-508)"}

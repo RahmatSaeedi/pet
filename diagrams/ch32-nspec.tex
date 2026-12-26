@@ -1,0 +1,12 @@
+% Chapter 32: neutron energies, cyclotron target and fission (data/ch32-nspec.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=60mm, width=118mm, xmin=0, xmax=16, ymin=0, ymax=0.4, xlabel={انرژی نوترون ($\mathrm{MeV}$)}, ylabel={سهم نوترون‌ها در هر $\mathrm{MeV}$}]
+    \addplot[s1] table[x=E, y=cyc, col sep=comma] {data/ch32-nspec.csv};
+    \addplot[s2] table[x=E, y=chi, col sep=comma] {data/ch32-nspec.csv};
+    \node[note, anchor=west] at (axis cs:2.2,0.30) {شکافت، میانگین $2.0$};
+    \node[note, anchor=west] at (axis cs:7.2,0.15) {واکنش اصلی هدف، حالت پایه، میانگین $6.0$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

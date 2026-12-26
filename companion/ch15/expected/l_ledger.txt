@@ -1,0 +1,17 @@
+ANL k of the LEU benchmark core (TECDOC-233 F-1 Table 10)
+state        k  rho = 1 - 1/k  rho pcm
+-----  -------  -------------  -------
+fresh  1.16830        0.14406    14406
+BOL    1.02127        0.02083     2083
+EOL    1.00142        0.00142      142
+
+step fresh -> BOL, 1/k1 - 1/k2 ... -0.12323
+step BOL -> EOL, 1/k1 - 1/k2 ..... -0.01941
+sum of the two steps ............. -0.14264
+direct fresh -> EOL .............. -0.14264
+same steps, book dollar (BOL core) .. -16.94, -2.67
+
+dk steps (k2 - k1) ............... -0.14703, -0.01985
+dk/k1 steps ...................... -0.12585, -0.01944
+sum of dk/k1 steps ............... -0.14529
+direct dk/k0 fresh -> EOL ........ -0.14284

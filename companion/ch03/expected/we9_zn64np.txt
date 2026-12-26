@@ -1,0 +1,36 @@
+Zn-64(n,p)Cu-64: Q = +202.7 keV, exit barrier 6.96 MeV (CM, r0 1.2 fm)
+E_n MeV  E_p,cm MeV  WKB exit   TENDL mb
+-------  ----------  --------  ---------
+0.5           0.695  9.98e-10  1.904e-05
+1.0           1.187  2.65e-06  6.766e-02
+2.0           2.172  1.74e-03  6.959e+00
+3.0           3.156  3.26e-02  8.081e+01
+4.0           4.141  1.69e-01  1.465e+02
+6.0           6.110  8.04e-01  1.982e+02
+8.0           8.078  1.00e+00  2.350e+02
+10.0         10.047  1.00e+00  2.533e+02
+14.0         13.985  1.00e+00  1.777e+02
+peak of the TENDL table .......... 259.9 mb at 11.5 MeV
+energy where sigma reaches 10 % of peak .. 2.42 MeV
+thermal neutron: E_p,cm .......... 202.7 keV
+thermal neutron: WKB exit ........ 2.47e-22
+thermal neutron: exp(-2 pi eta) .. 2.70e-28
+
+Ni-58(n,p)Co-58: Q = +400.8 keV, exit barrier 6.65 MeV (CM, r0 1.2 fm)
+E_n MeV  E_p,cm MeV  WKB exit   TENDL mb
+-------  ----------  --------  ---------
+0.5           0.892  2.21e-07  7.834e-04
+1.0           1.384  4.78e-05  7.987e-01
+2.0           2.367  6.85e-03  4.261e+01
+3.0           3.349  7.37e-02  1.903e+02
+4.0           4.332  2.83e-01  3.602e+02
+6.0           6.298  9.46e-01  5.869e+02
+8.0           8.264  1.00e+00  6.459e+02
+10.0         10.230  1.00e+00  6.313e+02
+14.0         14.161  1.00e+00  3.632e+02
+peak of the TENDL table .......... 645.9 mb at 8 MeV
+energy where sigma reaches 10 % of peak .. 2.20 MeV
+thermal neutron: E_p,cm .......... 400.8 keV
+thermal neutron: WKB exit ........ 2.52e-13
+thermal neutron: exp(-2 pi eta) .. 5.73e-19
+

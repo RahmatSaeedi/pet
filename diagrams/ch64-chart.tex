@@ -1,0 +1,11 @@
+% Chapter 64: lesson g-ncr: 24 weeks of counts and the upper limit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{axis}[bookplot, height=66mm, xmin=0, xmax=25, ymin=0, ymax=15, xtick={2,6,...,24}, xlabel={هفته}, ylabel={معیوب از $100$ قطعه}]
+    \addplot[s1, mark=*, mark size=1.7pt] table[col sep=comma, x=t, y=x] {data/ch64-pchart.csv};
+    \draw[sLimit] (axis cs:0,9.88) -- (axis cs:25,9.88); \node[text=cInk, anchor=south west] at (axis cs:0.3,9.9) {حد بالا: $9.9$};
+    \draw[densely dotted, cInkB] (axis cs:0,4) -- (axis cs:25,4); \node[text=cInk, anchor=south west] at (axis cs:7.3,6.4) {میانگین عادی: $4$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

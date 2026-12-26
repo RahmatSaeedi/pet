@@ -1,0 +1,24 @@
+WE 28-8: solid targets, windows of Chapter 3
+target    Y/proton  A_sat 20uA  A_EOB GBq  Bethe diff %
+------  ----------  ----------  ---------  ------------
+Ni64    6.8138e-04        85.1       8.80          -3.0
+Zn68    1.4644e-03       182.8      83.89          -3.1
+Y89     1.0305e-03       128.6       2.25          -4.0
+
+Ni-64(p,n), 12 -> 9 MeV: the integrand by hand
+E MeV  sigma mb  S MeVcm2/g  sigma/S
+-----  --------  ----------  -------
+9         615.9       30.88    19.95
+10        657.1       28.60    22.98
+11        659.6       26.67    24.73
+12        589.6       25.02    23.57
+trapezoid, 1 MeV, mb g/cm2 ....... 69.46
+Ni64: integral sigma/S, step 0.01, mb g/cm2 .. 69.90
+Zn68: integral sigma/S, step 0.01, mb g/cm2 .. 162.23
+Y89: integral sigma/S, step 0.01, mb g/cm2 .. 152.14
+
+natural Ni molar mass (CIAAW) .... 58.69 g/mol
+enriched Ni molar mass (0.95 Ni-64, mass numbers) .. 63.73 g/mol
+N_A theta / A_nat (the factor used) .. 9.747e+21 1/g
+Ni-64 atoms per gram of the enriched metal .. 8.977e+21 1/g
+Y = (N_A theta/A) integral, A_nat both factors .. 6.8138e-04

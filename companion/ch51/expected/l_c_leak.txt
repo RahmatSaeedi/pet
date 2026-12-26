@@ -1,0 +1,15 @@
+coefficient C = Q_ref / dP_ref^n .. 125.83153 m3/h/Pa^n
+Q at 20 Pa ....................... 881.980 m3/h
+fractional rate Q/V at 20 Pa ..... 0.22050 1/h
+fraction leaving in 24 h at constant 20 Pa .. 0.99497
+pressure-retaining comparator (0.1 % per day) as rate .. 4.1688e-05 1/h
+ratio of the two rates ........... 5289
+
+dP  10.0 Pa   Q exact   562.069   Q 'measured'   552.454 m3/h
+dP  20.0 Pa   Q exact   881.980   Q 'measured'   865.673 m3/h
+dP  30.0 Pa   Q exact  1147.938   Q 'measured'  1150.705 m3/h
+dP  40.0 Pa   Q exact  1383.976   Q 'measured'  1436.967 m3/h
+dP  50.0 Pa   Q exact  1600.000   Q 'measured'  1584.528 m3/h
+fitted exponent n (true 0.65) .... 0.6695
+fitted C ......................... 117.93157
+Q(20 Pa) from the fit ............ 876.445 m3/h

@@ -1,0 +1,57 @@
+% Chapter 8: one elastic collision. Left: head-on collision of a neutron
+% (mass m, speed v) with a nucleus of mass Am at rest, before and after.
+% Right: the flat probability density of the energy after one collision,
+% P(E -> E') = 1/((1-alpha)E) on [alpha E, E], for hydrogen (alpha = 0) and
+% carbon (alpha = 0.716). Exact schematic shapes, no data file needed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{ml/.style={font=\small, text=cInk, inner sep=2pt},
+           sn/.style={font=\footnotesize, text=cInkB, align=center},
+           neu/.style={circle, draw=c1, fill=c1!20, line width=0.8pt, minimum size=5mm, inner sep=0pt},
+           nuc/.style={circle, draw=cInkB, fill=cFill, line width=0.8pt, minimum size=15mm, inner sep=0pt},
+           mv/.style={-{Stealth[length=2.4mm]}, line width=1.0pt}}
+  % ================= left panel: head-on collision =================
+  \node[font=\small\bfseries, text=cInk] at (2.9,4.35) {برخورد رودررو};
+  % before
+  \node[sn, anchor=east] at (6.2,3.35) {پیش از برخورد};
+  \node[neu] (n0) at (0.4,2.55) {$m$};
+  \draw[mv, draw=c1] (n0.east) -- ++(1.3,0) node[midway, above, ml] {$v$};
+  \node[nuc] (A0) at (4.0,2.55) {$Am$};
+  \node[sn, below=1mm of A0] {ساکن};
+  \draw[cRule, line width=0.6pt] (-0.2,1.15) -- (6.2,1.15);
+  % after
+  \node[sn, anchor=east] at (6.2,0.75) {پس از برخورد};
+  \node[neu] (n1) at (2.4,-0.05) {$m$};
+  \draw[mv, draw=c1] (n1.west) -- ++(-1.5,0)
+    node[midway, below=1.5mm, ml] {\mbox{$v'=\dfrac{A-1}{A+1}\,v$}};
+  \node[nuc] (A1) at (4.0,-0.05) {$Am$};
+  \draw[mv, draw=cInk] (A1.east) -- ++(1.0,0) node[midway, above, ml] {$V'$};
+  \node[sn] at (2.9,-1.45) {نوترون به عقب برمی‌گردد و کمترین انرژی را دارد};
+  % ================= right panel: density of E' =================
+  \begin{scope}[xshift=8.0cm, yshift=-1.0cm]
+    \node[font=\small\bfseries, text=cInk] at (2.75,5.35) {انرژی پس از یک برخورد};
+    % hydrogen: height 1/E on [0, E]  (E -> 5.5 cm, 1/E -> 0.6 cm)
+    \fill[c1!14] (0,0) rectangle (5.5,0.6);
+    \draw[s1] (0,0) -- (0,0.6) -- (5.5,0.6) -- (5.5,0);
+    % carbon: height 1/((1-alpha)E) on [alpha E, E], alpha = 0.716
+    \fill[c2!16] (3.938,0) rectangle (5.5,2.113);
+    \draw[s2] (3.938,0) -- (3.938,2.113) -- (5.5,2.113) -- (5.5,0);
+    % axes
+    \draw[cRule, line width=0.6pt, -{Stealth[length=2mm]}] (0,0) -- (6.2,0);
+    \draw[cRule, line width=0.6pt, -{Stealth[length=2mm]}] (0,0) -- (0,3.0);
+    \node[ml, anchor=west] at (6.25,0) {$E'$};
+    \node[ml, anchor=south] at (0,3.05) {$P(E\to E')$};
+    % ticks
+    \foreach \x/\t in {0/0, 3.938/\alpha E, 5.5/E}
+      \draw[cRule, line width=0.4pt] (\x,0) -- (\x,-0.1) node[below, font=\footnotesize, text=cInkB] {$\t$};
+    \draw[cRule, line width=0.4pt] (0,0.6) -- (-0.1,0.6) node[left, font=\footnotesize, text=cInkB] {$\dfrac{1}{E}$};
+    \draw[cRule, line width=0.4pt] (0,2.113) -- (-0.1,2.113) node[left, font=\footnotesize, text=cInkB] {$\dfrac{1}{(1-\alpha)E}$};
+    \draw[cGridline, line width=0.4pt] (0,2.113) -- (3.938,2.113);
+    % direct labels
+    \node[ml, anchor=south] at (1.9,0.65) {هیدروژن، \mbox{$\alpha=0$}};
+    \node[ml, anchor=east] at (3.85,1.55) {کربن، \mbox{$\alpha=0.716$}};
+    \node[sn] at (2.75,-1.15) {مساحت زیر هر دو منحنی برابر $1$ است};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

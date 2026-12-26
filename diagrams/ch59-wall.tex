@@ -1,0 +1,15 @@
+% Chapter 59: wall of zone a against the strength of the source (data/ch59-wall.csv)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, height=72mm, xmin=0.1, xmax=10, ymin=160, ymax=240, xtick={0.1,0.25,0.5,1,2,4,10}, xticklabels={$0.1$,$0.25$,$0.5$,$1$,$2$,$4$,$10$},
+      xlabel={چشمه یا ساعت کار، نسبت به حالت پایه}, ylabel={ضخامت دیوار (سانتی‌متر)}]
+    \addplot[s1] table[x=f, y=t, col sep=comma] {data/ch59-wall.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(0.25,184.65) (0.5,193.75) (1,202.86) (2,211.98) (4,221.1)};
+    \draw[c5, line width=0.9pt] (axis cs:1,202.86) -- (axis cs:2,202.86) -- (axis cs:2,211.98);
+    \node[note, text=cInk, anchor=north] at (axis cs:1.5,202) {دو برابر}; \node[note, text=cInk, anchor=west] at (axis cs:2.08,206.5) {$9\ \mathrm{cm}$};
+    \draw[c5, line width=0.9pt] (axis cs:0.25,184.65) -- (axis cs:0.5,184.65) -- (axis cs:0.5,193.75);
+    \node[note, text=cInk, anchor=north] at (axis cs:0.36,183.6) {دو برابر}; \node[note, text=cInk, anchor=west] at (axis cs:0.52,188.5) {$9\ \mathrm{cm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,40 @@
+threshold (first ENDF point) ..... 10.2445 MeV
+sigma_np at 14 MeV (ENDF/B-VIII.0) .. 42.12 mb
+fission-spectrum average, E>5.531 keV .. 0.0303 mb
+fission-spectrum average, all E .. 0.0303 mb
+ANL core-average flux, E>5.531 keV .. 1.1292e+14 n/(cm2 s)
+rate per O-16 atom R ............. 3.4188e-15 1/s
+water density, ANL property T (48 C) .. 0.99804 g/cm3
+O atoms per cm3 .................. 3.3362e+22
+N-16 production per cm3 of water .. 1.1406e+08 1/(cm3 s)
+half-life N-16 (ENDF/B-VIII.0) ... 7.13 s
+decay constant ................... 0.09722 1/s
+core transit time = height / v ... 0.2020 s
+lam t_core ....................... 0.01964
+activity per cm3 leaving the core .. 2.2182e+06 Bq/cm3
+flow through the channels ........ 2.3775e+05 cm3/s
+  as m3/h (benchmark total 1000) .. 855.9
+activity in the water passing in 1 s .. 5.2738e+11 Bq
+photons per decay (all lines) .... 0.7312
+6.129 MeV line per decay ......... 0.670
+photons per s from that water .... 3.8564e+11 1/s
+
+water passing in one second (238 L) carries the activity below
+delay s  exp(-lam t)     Bq/cm3  Bq in 1 s  uGy/h at 1 m
+-------  -----------  ---------  ---------  ------------
+0         1.0000e+00  2.218e+06  5.274e+11     1.779e+05
+10        3.7827e-01  8.391e+05  1.995e+11     6.730e+04
+30        5.4125e-02  1.201e+05  2.854e+10     9.629e+03
+60        2.9295e-03  6.498e+03  1.545e+09     5.212e+02
+120       8.5818e-06  1.904e+01  4.526e+06     1.527e+00
+kerma = activity (MBq) x Gamma_K, unshielded point source, 1 m
+
+Watt fit: fraction above 10.2445 MeV .. 9.3947e-04
+PFNS table: fraction above 10.2445 MeV .. 1.1561e-03
+Watt fit: spectrum average ....... 0.0236 mb
+Watt / table ..................... 0.778
+
+flux above the threshold, shape route .. 1.306e+11 n/(cm2 s)
+removal cross section of the core, no U .. 0.0892 1/cm
+flux above the threshold, removal route .. 1.044e+11 n/(cm2 s)
+removal route / shape route ...... 0.800

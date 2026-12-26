@@ -1,0 +1,20 @@
+LRM prediction of the benchmark EOL core (leakage fitted at BOL)
+ANL keff BOL, EOL ................ 1.02127, 1.00142
+ANL swing ........................ 1941 pcm
+variant               <k>BOL     P_NL    k_EOL  dk 1e-5  swing
+-------------------  -------  -------  -------  -------  -----
+a table, equal       1.47653  0.69167  1.00390     +248   1694
+b line, equal        1.47765  0.69114  1.00416     +274   1669
+c table, ctrl 17/23  1.47640  0.69173  1.00388     +246   1697
+d table, importance  1.45913  0.69992  1.00288     +146   1796
+rho form (a): predicted k_EOL .... 1.00883
+rho form (a): swing .............. 1207 pcm
+
+Does P_NL stay constant? Two-group core of Chapter 10
+B %    k_inf   k core     P_NL
+---  -------  -------  -------
+10   1.52618  1.10047  0.72106
+29   1.44111  1.03657  0.71929
+48   1.33881  0.95867  0.71606
+change of P_NL per 5 % burnup .... -0.065, -0.118 %
+needed by ANL (BOL to EOL) ....... -0.247 %

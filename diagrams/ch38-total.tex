@@ -1,0 +1,13 @@
+% Chapter 38: sampled distribution of the total frequency. Data: ch38-total.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, xmode=log, xmin=1e-6, xmax=1e-3, ymin=0, ymax=0.09, yticklabel style={/pgf/number format/fixed}, xlabel={بسامد کل دو حالت ناموفق (در سال)}, ylabel={سهم نمونه‌ها}]
+    \addplot[const plot, draw=c1, fill=c1!18, line width=0.7pt] table[x=f, y=share, col sep=comma] {data/ch38-total.csv} \closedcycle;
+    \draw[sLimit] (axis cs:1.07e-5,0) -- (axis cs:1.07e-5,0.05); \draw[sLimit] (axis cs:3.07e-4,0) -- (axis cs:3.07e-4,0.05);
+    \draw[c5, line width=1pt] (axis cs:9.41e-5,0) -- (axis cs:9.41e-5,0.078);
+    \node[note, text=cInk, anchor=south] at (axis cs:7e-6,0.05) {$5$ درصد}; \node[note, text=cInk, anchor=south] at (axis cs:3.9e-4,0.05) {$95$ درصد};
+    \node[note, text=cInk, anchor=south] at (axis cs:1.4e-4,0.078) {میانگین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

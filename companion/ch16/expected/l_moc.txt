@@ -1,0 +1,35 @@
+MOC (step characteristic) of the reflective half cell, 3 groups
+k-infinity ....................... 1.67363
+outer iterations ................. 181
+ANL EPRI-CELL k-infinity ......... 1.65475
+EIR WIMS-D1 k-infinity ........... 1.63565
+
+Region-average flux (normalised to meat G3 = 1)
+region      G1      G2      G3
+------  ------  ------  ------
+meat    3.8596  1.6244  1.0000
+clad    3.8276  1.6292  1.0179
+water   3.7749  1.6391  1.0657
+extra   3.7637  1.6418  1.0805
+thermal disadvantage water/meat .. 1.0657
+fast flux ratio water/meat G1 .... 0.9781
+production / absorption .......... 1.67363
+
+Share of all absorptions by region and group
+region      G1      G2      G3
+------  ------  ------  ------
+meat    0.0200  0.1614  0.7311
+clad    0.0022  0.0011  0.0102
+water   0.0027  0.0051  0.0499
+extra   0.0019  0.0013  0.0132
+
+study   mu/half     cells  k-infinity  meat G1/G3
+------  -------  --------  ----------  ----------
+angles        2  4,4,10,4    1.677302      3.7729
+angles        4  4,4,10,4    1.674062      3.7924
+angles        8  4,4,10,4    1.673486      3.8283
+angles       16  4,4,10,4    1.673632      3.8596
+angles       32  4,4,10,4    1.673626      3.8601
+mesh         16   1,1,3,1    1.673668      3.8595
+mesh         16   2,2,6,2    1.673639      3.8596
+mesh         16  4,4,12,4    1.673631      3.8596

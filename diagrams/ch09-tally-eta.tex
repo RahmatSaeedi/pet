@@ -1,0 +1,21 @@
+% Chapter 9: the road of 1000 neutrons, fourth gate (births). Below: what 1000
+% thermal absorptions in the uranium of the LEU meat become
+% (838.0 fissions, 145.6 captures in U-235, 16.4 in U-238; lesson c-eta).
+\input{_preamble}
+\input{_ch09-road}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \road{4}
+  \draw[c2, line width=0.8pt, densely dotted] (b4.south) -- (0mm,-15mm);
+  \begin{scope}[shift={(0mm,-32mm)}]
+    \node[full] (a) at (134mm,0) {\textbf{۱۰۰۰}\\[-0.6mm]\footnotesize جذب در اورانیم};
+    \node[full, draw=c3, fill=c3!14, minimum width=30mm] (s) at (78mm,10mm) {\textbf{۸۳۸}\\[-0.6mm]\footnotesize شکافت};
+    \node[full, draw=c5, fill=c5!10, minimum width=30mm] (g) at (78mm,-8mm) {\textbf{۱۴۶ و ۱۶}\\[-0.6mm]\footnotesize گیراندازی};
+    \node[now, minimum width=30mm] (n) at (8mm,10mm) {\textbf{۲۰۳۶}\\[-0.6mm]\footnotesize نوترون تازه};
+    \draw[gate] (a.west) -- (s.east);
+    \draw[gate] (a.west) -- (g.east);
+    \draw[gate] (s.west) -- node[above, text=cInk, font=\footnotesize] {هر شکافت $2.43$ نوترون} (n.east);
+    \node[note, anchor=east, align=right] at (60mm,-8mm) {۱۴۶ تا در اورانیم ۲۳۵،\\ ۱۶ تا در اورانیم ۲۳۸};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

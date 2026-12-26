@@ -1,0 +1,26 @@
+Sensitivities of the TeO2 capsule temperatures, dT/d(ln x), K
+input   centre  wall in  wall out  u (1 sd)
+-----  -------  -------  --------  --------
+q       130.39    4.443     4.169      0.25
+hgap    -16.48    0.000     0.000      0.40
+h        -4.46   -4.179    -4.179      0.15
+kappa  -104.20    0.000     0.000      0.25
+tb        1.00    1.000     1.000      2.00
+(tb row: K per K; its u is in K)
+u_T centre ....................... 42.30 K
+u_T wall, water side ............. 2.341 K
+
+Nonlinearity: full chain at scaled heating against the linear estimate
+q x 0.6: full chain T_c .......... 112.8 C
+q x 0.6: linear b0 + S_q ln(f) ... 97.2 C
+q x 0.6: proportional T_b + f rise .. 114.3 C
+q x 0.6: linear b0 + S_q (f - 1), the form of u_T .. 111.7 C
+q x 1.4: full chain T_c .......... 217.2 C
+q x 1.4: linear b0 + S_q ln(f) ... 207.7 C
+q x 1.4: proportional T_b + f rise .. 213.4 C
+q x 1.4: linear b0 + S_q (f - 1), the form of u_T .. 216.0 C
+Nonlinearity in kappa: inner drop scales as 1/kappa
+kappa x 0.75: change of the inner drop, 1/kappa .. +34.7 K
+kappa x 0.75: linear S_kappa (f - 1) .. +26.1 K
+kappa x 1.25: change of the inner drop, 1/kappa .. -20.8 K
+kappa x 1.25: linear S_kappa (f - 1) .. -26.1 K

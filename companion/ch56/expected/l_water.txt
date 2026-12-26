@@ -1,0 +1,29 @@
+Drop into the pool: quadratic drag (A-1115; depths from Chapter 22)
+yoke mass ........................ 9000 kg
+envelope volume .................. 3.696 m3
+mean density of the envelope ..... 2435.1 kg/m3
+flat face area ................... 2.640 m2
+end face area .................... 1.540 m2
+pool depth (Chapter 22 ch22.pool) .. 10.0 m
+core-top depth (same) ............ 8.5 m
+k, flat face ..................... 0.14667 1/m
+terminal speed, flat face ........ 6.277 m/s
+k, end-on ........................ 0.08556 1/m
+terminal speed, end-on ........... 8.219 m/s
+drag length 1/(2k), flat ......... 3.409 m
+
+h m  v0 m/s  v flat  E flat kJ  v end  E end kJ
+---  ------  ------  ---------  -----  --------
+1.0   4.429   6.146      170.0  7.507     253.6
+3.0   7.671   6.404      184.5  8.094     294.8
+5.0   9.903   6.652      199.1  8.642     336.0
+
+closed form, 5 m release, flat, at core top .. 6.6522 m/s
+RK4 in depth (dz 1 mm) ........... 6.6522 m/s
+energy at core top, wet .......... 199.14 kJ
+dry floor, same release height 5 m .. 441.30 kJ
+potential energy released, 5 m plus 8.5 m .. 1191.51 kJ
+share of that energy that arrives .. 16.71 %
+no-drag speed at core top ........ 16.272 m/s
+no-drag with buoyancy only ....... 14.011 m/s
+g_eff / g ........................ 0.5893

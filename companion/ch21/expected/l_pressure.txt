@@ -1,0 +1,20 @@
+Pressure along the downward hot channel
+Ch 20: channel inlet / midplane / outlet .. 1.6665 / 1.6083 / 1.5500 bar
+own estimate: hydrostatic gain rho g .. 9.706 kPa/m
+own estimate: friction (f/D_h) rho v^2/2 .. 27.821 kPa/m
+  Blasius f ...................... 0.02584
+  at T_b (hot-channel midplane) .. 46.08 C
+own estimate from 1.7 bar: outlet .. 1.5913 bar
+inlet step 1.7 bar -> channel inlet .. 3.346 kPa
+  v box, v channel (Ch 20) ....... 1.9854  3.0641 m/s
+  reversible acceleration rho(v^2-vb^2)/2 .. 2.704 kPa
+  remainder = contraction loss ... 0.642 kPa
+  as K_c on rho v^2/2 ............ 0.138
+T_sat, Ch 20 inlet / outlet ...... 114.53 / 112.33 C
+Ch 20 profile: net fall, friction = net + rho g .. 19.42  29.13 kPa/m
+  flow fraction where friction = rho g, (rho g / friction)^(1/1.75) .. 0.534
+pressure model             gap K  z cm  ONB ratio
+-------------------------  -----  ----  ---------
+constant 1.7 bar           43.49  34.2      2.294
+Ch 20 profile (base)       41.86  34.8      2.248
+own estimate from 1.7 bar  42.48  34.5      2.266

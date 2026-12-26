@@ -1,0 +1,161 @@
+# Chapter 9 additions to the Homayoun register (Appendix D).
+# Benchmark values (tag b) were read from the PDF page images of
+#   IAEA-TECDOC-233 (1980) https://www-pub.iaea.org/MTCD/Publications/PDF/te_233_web.pdf
+#   IAEA-TECDOC-643 Vol. 1 and Vol. 3 (1992), te_643v3_prn.pdf
+# on 2026-11-19 (research/ch09-notes.md). Values already registered by
+# Chapter 10 (hrr.anl_buckling_cm2, hrr_xs2g.*, hrr_anl.*) are reused, not
+# repeated. Teaching values (tag c) carry ledger ids A-160 ... A-179.
+
+hrr_lattice:
+  title_fa: "داده‌های شبکه سوخت محک ۱۰ مگاواتی (ANL، پیوست F-1 سند TECDOC-233) برای فصل ۹"
+  heu_spec:
+    {value: [93, 280, 21], unit: "wt% U-235, g U-235 per SFE, wt% U in meat", tag: b, name_fa: "مشخصات سوخت HEU محک (غنا، جرم U-235 هر مجموعه، درصد وزنی اورانیم مغز)", source: "IAEA-TECDOC-233 App. F-0 Table 1"}
+  meu_spec:
+    {value: [45, 320, 40], unit: "wt% U-235, g U-235 per SFE, wt% U in meat", tag: b, name_fa: "مشخصات سوخت MEU محک", source: "IAEA-TECDOC-233 App. F-0 Table 1"}
+  clad_al_density:
+    {value: 2.7, unit: "g/cm3", tag: b, name_fa: "چگالی آلومینیم غلاف و صفحه کناری", source: "IAEA-TECDOC-233 App. F-0 Table 1"}
+  cell_half_widths_cm:
+    {value: [0.0255, 0.038, 0.1115, 0.0402], unit: cm, tag: b, name_fa: "نیم‌سلول تیغه‌ای ANL: نیم‌مغز، غلاف، آب، ناحیه اضافی", source: "IAEA-TECDOC-233 App. F-1 Fig. 2", note: "XTRA holds the plate Al beyond the meat width, the side plates, the water beyond the meat width and the gaps between elements"}
+  extra_region_vf:
+    {value: [0.2561, 0.7439], unit: "volume fraction H2O, Al", tag: b, name_fa: "ترکیب حجمی ناحیه اضافی سلول ANL", source: "IAEA-TECDOC-233 App. F-1 Fig. 2"}
+  cfe_layout:
+    {value: [17, 4, 2], unit: "fuel plates, pure Al plates, water positions", tag: b, name_fa: "چیدمان مجموعه سوخت کنترل: صفحه سوخت، صفحه آلومینیم خالص، جایگاه آب (شکاف جاذب)", source: "IAEA-TECDOC-233 App. F-0 Table 1", note: "Al plates at standard positions 1, 3, 21, 23; water gaps between the two sets of Al plates"}
+  cfe_al_density:
+    {value: 1.7, unit: "g/cm3", tag: b, name_fa: "چگالی صفحه‌های آلومینیمی مجموعه کنترل (همان‌گونه که مشخصه چاپ کرده است)", source: "IAEA-TECDOC-233 App. F-0 Table 1"}
+  dancoff_anl:
+    {value: 0.5349, unit: "", tag: b, name_fa: "ضریب دانکوف ورودی EPRI-CELL", source: "IAEA-TECDOC-233 App. F-1 p. F-1.2", note: "C = 2 E3(Sigma_p t) over clad, H2O and XTRA"}
+  group5_bounds_eV:
+    {value: [1.0e+7, 8.21e+5, 5.53e+3, 1.855, 0.625, 0.0], unit: eV, tag: b, name_fa: "مرزهای پنج گروه انرژی ANL", source: "IAEA-TECDOC-233 App. F-1 Table 1", note: "3-group set: groups 1+2, 3+4, 5"}
+  meat_heu_N:
+    {value: [1.61790e-3, 1.20200e-4, 5.70110e-2], unit: "1e24/cm3 (U-235, U-238, Al)", tag: b, name_fa: "چگالی عددی مغز سوخت تازه HEU", source: "IAEA-TECDOC-233 App. F-1 Table 2"}
+  meat_meu_N:
+    {value: [1.84900e-3, 2.23140e-3, 5.36910e-2], unit: "1e24/cm3 (U-235, U-238, Al)", tag: b, name_fa: "چگالی عددی مغز سوخت تازه MEU", source: "IAEA-TECDOC-233 App. F-1 Table 3"}
+  meat_leu_N:
+    {value: [2.25360e-3, 8.90050e-3, 3.81710e-2], unit: "1e24/cm3 (U-235, U-238, Al)", tag: b, name_fa: "چگالی عددی مغز سوخت تازه LEU", source: "IAEA-TECDOC-233 App. F-1 Tables 4 and 13"}
+  other_N:
+    {value: [0.060260, 0.066856, 0.033428, 0.085234], unit: "1e24/cm3 (clad Al, H, O, graphite C)", tag: b, name_fa: "چگالی عددی غلاف، آب و گرافیت", source: "IAEA-TECDOC-233 App. F-1 Table 13"}
+  xs3g_columns:
+    {value: "group 1 (>5.53 keV), group 2 (0.625 eV-5.53 keV), group 3 (<0.625 eV); per group: sa235, sf235, sa238, sf238 (barn)", unit: "", tag: b, name_fa: "ترتیب داده‌های سطح مقطع سه‌گروهی", source: "IAEA-TECDOC-233 App. F-1 Tables 5-7"}
+  xs3g_heu:
+    {value: [[1.72709, 1.45346, 0.345260, 0.179966], [39.2357, 25.9938, 27.1369, 6.17835e-5], [422.841, 360.532, 1.76920, 0.0]], unit: b, tag: b, name_fa: "سطح مقطع‌های سه‌گروهی سلول HEU تازه (EPRI-CELL)", source: "IAEA-TECDOC-233 App. F-1 Table 5, burnup 0"}
+  xs3g_meu:
+    {value: [[1.72774, 1.45376, 0.344980, 0.179501], [38.6792, 25.6777, 11.1510, 6.27663e-5], [411.051, 350.372, 1.72511, 0.0]], unit: b, tag: b, name_fa: "سطح مقطع‌های سه‌گروهی سلول MEU تازه", source: "IAEA-TECDOC-233 App. F-1 Table 6, burnup 0"}
+  xs3g_leu:
+    {value: [[1.72920, 1.45441, 0.343615, 0.178505], [37.8447, 25.2009, 6.09503, 6.38103e-5], [392.606, 334.476, 1.65603, 0.0]], unit: b, tag: b, name_fa: "سطح مقطع‌های سه‌گروهی سلول LEU تازه", source: "IAEA-TECDOC-233 App. F-1 Table 7, burnup 0"}
+  kinf_heu_fresh:
+    {value: 1.73698, unit: "", tag: b, name_fa: "ضریب تکثیر بی‌نهایت سلول HEU تازه (EPRI-CELL)", source: "IAEA-TECDOC-233 App. F-1 Table 8"}
+  kinf_meu_fresh:
+    {value: 1.70442, unit: "", tag: b, name_fa: "ضریب تکثیر بی‌نهایت سلول MEU تازه", source: "IAEA-TECDOC-233 App. F-1 Table 8"}
+  kinf_burnup:
+    {value: [[0, 1.73698, 1.70442, 1.65475], [5, 1.63697, 1.60817, 1.56410], [10, 1.61653, 1.58845, 1.54447], [15, 1.59534, 1.56803, 1.52413], [20, 1.57275, 1.54633, 1.50257], [25, 1.54853, 1.52312, 1.47972], [30, 1.52227, 1.49812, 1.45544], [35, 1.49358, 1.47106, 1.42957], [40, 1.46199, 1.44153, 1.40183], [45, 1.42692, 1.40907, 1.37191], [50, 1.38761, 1.37305, 1.33935]], unit: "% U-235 burnup; k_inf HEU, MEU, LEU", tag: b, name_fa: "ضریب تکثیر بی‌نهایت سلول بر حسب سوختگی اورانیم ۲۳۵ (EPRI-CELL)", source: "IAEA-TECDOC-233 App. F-1 Table 8", note: "with equilibrium Xe and Sm and lumped fission products"}
+  kinf_bu50:
+    {value: [1.38761, 1.37305, 1.33935], unit: "", tag: b, name_fa: "ضریب تکثیر بی‌نهایت در سوختگی ۵۰ درصد (HEU، MEU، LEU)", source: "IAEA-TECDOC-233 App. F-1 Table 8"}
+  time_to_50pct_burnup:
+    {value: [1.0, 1.165, 1.467], unit: "HEU, MEU, LEU relative to HEU", tag: b, name_fa: "نسبت زمان رسیدن به سوختگی ۵۰ درصد در توان برابر", source: "IAEA-TECDOC-233 App. F-1 sec. 1.2, p. 450 (page read 2026-12-11)", note: "equal power; the mass ratios of U-235 are 1.143 and 1.393"}
+  sigma_a8_epi_jaeri_leu:
+    {value: 4.6925, unit: b, tag: b, name_fa: "سطح مقطع جذب اپی‌ترمال اورانیم ۲۳۸ در سلول ۲۰ درصدی، محاسبه JAERI", source: "IAEA-TECDOC-233 App. F-6 Table F.6.3, p. 590 (page read 2026-12-11)", note: "same table gives 6.0950 b for ANL; group limits not restated there"}
+  keff_heu_fresh:
+    {value: 1.18343, unit: "", tag: b, name_fa: "ضریب تکثیر مؤثر قلب با سوخت تازه HEU (پخش x-y)", source: "IAEA-TECDOC-233 App. F-1 Table 10"}
+  keff_meu_fresh:
+    {value: 1.17817, unit: "", tag: b, name_fa: "ضریب تکثیر مؤثر قلب با سوخت تازه MEU", source: "IAEA-TECDOC-233 App. F-1 Table 10"}
+  keff_mc_fresh:
+    {value: [1.189, 1.168, 0.0033], unit: "HEU, LEU, sigma", tag: b, name_fa: "ضریب تکثیر قلب تازه با مونت‌کارلو VIM (HEU، LEU، انحراف معیار)", source: "IAEA-TECDOC-233 App. F-1 Table 15", note: "100000 histories"}
+  flux_heu_bol:
+    {value: [1.1279e+14, 5.4807e+13, 1.6759e+14, 6.3296e+13, 2.1345e+14, 2.7518e+14, 3.6080e+14], unit: "n/(cm2 s)", tag: b, name_fa: "شارهای قلب و تله آغاز چرخه (HEU)", source: "IAEA-TECDOC-233 App. F-1 Table 11", note: "same columns as hrr_anl.flux_leu_bol"}
+  flux_meu_bol:
+    {value: [1.1272e+14, 5.3932e+13, 1.6665e+14, 5.5091e+13, 2.0341e+14, 2.6793e+14, 3.5129e+14], unit: "n/(cm2 s)", tag: b, name_fa: "شارهای قلب و تله آغاز چرخه (MEU)", source: "IAEA-TECDOC-233 App. F-1 Table 11"}
+  inventory_rows:
+    {value: "Al, Xe-135, Sm-149, U-235, U-236, U-238, Pu-239, Pu-240, Pu-241, Pu-242, FPE, FPT, H, O, non-fuel H2O, graphite, leakage", unit: "", tag: b, name_fa: "ترتیب ردیف‌های موازنه نوترون", source: "IAEA-TECDOC-233 App. F-1 Table 12"}
+  inventory_leu_eol_abs:
+    {value: [2.32547e-2, 2.27450e-2, 4.68630e-3, 4.54620e-1, 3.16149e-3, 5.45721e-2, 3.69074e-2, 5.31994e-3, 2.61142e-3, 3.83182e-5, 8.45247e-3, 1.47525e-2, 5.32968e-2, 1.30355e-3, 0.228791, 0.000589, 0.084896], unit: "per absorbed-plus-leaked neutron", tag: b, name_fa: "موازنه جذب و نشت قلب LEU پایان چرخه", source: "IAEA-TECDOC-233 App. F-1 Table 12"}
+  inventory_leu_eol_fis:
+    {value: [3.79214e-1, 6.55205e-5, 2.47287e-3, 2.46079e-2, 1.31389e-5, 1.95116e-3, 5.22235e-7], unit: "U-235, U-236, U-238, Pu-239, Pu-240, Pu-241, Pu-242", tag: b, name_fa: "شکافت‌ها در موازنه قلب LEU پایان چرخه", source: "IAEA-TECDOC-233 App. F-1 Table 12"}
+  inventory_heu_eol_abs:
+    {value: [3.73687e-2, 2.46285e-2, 4.65275e-3, 4.90298e-1, 2.52904e-3, 2.73423e-3, 1.93913e-3, 2.55588e-4, 1.19989e-4, 1.30515e-6, 6.10702e-3, 1.50246e-2, 7.98324e-2, 1.32246e-3, 0.243356, 0.000700, 0.089127], unit: "per absorbed-plus-leaked neutron", tag: b, name_fa: "موازنه جذب و نشت قلب HEU پایان چرخه", source: "IAEA-TECDOC-233 App. F-1 Table 12"}
+  inventory_heu_eol_fis:
+    {value: [4.11683e-1, 4.60684e-5, 3.33384e-5, 1.31079e-3, 5.00559e-7, 8.94871e-5, 1.58080e-8], unit: "U-235, U-236, U-238, Pu-239, Pu-240, Pu-241, Pu-242", tag: b, name_fa: "شکافت‌ها در موازنه قلب HEU پایان چرخه", source: "IAEA-TECDOC-233 App. F-1 Table 12"}
+  keff_heu_eol:
+    {value: 1.00038, unit: "", tag: b, name_fa: "ضریب تکثیر مؤثر قلب HEU پایان چرخه", source: "IAEA-TECDOC-233 App. F-1 Table 10"}
+  water_density_leu:
+    {value: [[0.993, 1.01585], [0.958, 1.00487], [0.900, 0.98511], [0.800, 0.94603]], unit: "g/cm3, keff", tag: b, name_fa: "اثر چگالی آب بر ضریب تکثیر قلب LEU آغاز چرخه (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 5", note: "water density changed alone, at 23 C"}
+  water_density_heu:
+    {value: [[0.993, 1.02659], [0.958, 1.01709], [0.900, 0.99965], [0.800, 0.96387]], unit: "g/cm3, keff", tag: b, name_fa: "اثر چگالی آب بر ضریب تکثیر قلب HEU آغاز چرخه (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 5"}
+  fuel_temp_leu:
+    {value: [[20, 1.01797], [38, 1.01748], [50, 1.01716], [75, 1.01650], [100, 1.01586], [200, 1.01345]], unit: "C, keff", tag: b, name_fa: "اثر دمای سوخت بر ضریب تکثیر قلب LEU آغاز چرخه (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 6"}
+  fuel_temp_heu:
+    {value: [[20, 1.028400], [38, 1.028389], [50, 1.028382], [75, 1.028371], [100, 1.028364], [200, 1.028343]], unit: "C, keff", tag: b, name_fa: "اثر دمای سوخت بر ضریب تکثیر قلب HEU آغاز چرخه (ANL)", source: "IAEA-TECDOC-643 Vol. 3 App. G-1 Table 6"}
+
+astra_g30:
+  title_fa: "ضریب‌های چهارگانه منتشرشده رآکتور ASTRA برای ۹۳ و ۴۵ درصد (برای مقایسه)"
+  columns:
+    {value: "93% 280 g; 45% 280 g; 45% 320 g; 45% 360 g", unit: "", tag: b, name_fa: "ستون‌های جدول ASTRA (غنا و جرم U-235 هر مجموعه)", source: "IAEA-TECDOC-233 App. G (Seibersdorf ASTRA) p. G-30"}
+  u_total_g:
+    {value: [302, 622, 711, 800], unit: g, tag: b, name_fa: "جرم کل اورانیم هر مجموعه ASTRA", source: "IAEA-TECDOC-233 App. G p. G-30"}
+  eta:
+    {value: [2.072, 2.072, 2.072, 2.072], unit: "", tag: b, name_fa: "ضریب تولید نوترون η (ASTRA)", source: "IAEA-TECDOC-233 App. G p. G-30"}
+  f:
+    {value: [0.869, 0.8650, 0.8794, 0.8910], unit: "", tag: b, name_fa: "ضریب بهره‌گیری حرارتی f (ASTRA)", source: "IAEA-TECDOC-233 App. G p. G-30"}
+  p:
+    {value: [0.988, 0.9580, 0.9545, 0.9510], unit: "", tag: b, name_fa: "احتمال گریز از تشدید p (ASTRA)", source: "IAEA-TECDOC-233 App. G p. G-30"}
+  eps:
+    {value: [1.000, 1.0015, 1.0017, 1.0020], unit: "", tag: b, name_fa: "ضریب شکافت سریع ε (ASTRA)", source: "IAEA-TECDOC-233 App. G p. G-30"}
+  kinf:
+    {value: [1.780, 1.720, 1.742, 1.759], unit: "", tag: b, name_fa: "ضریب تکثیر بی‌نهایت (ASTRA)", source: "IAEA-TECDOC-233 App. G p. G-30"}
+
+leu_fuels:
+  title_fa: "چگالی اورانیم سوخت‌های صفحه‌ای پژوهشی (وضعیت در تاریخ هر منبع)"
+  qualified_1980:
+    {value: [1.1, 1.7, 1.7], unit: "gU/cm3 (U-Al alloy, UAlx-Al, U3O8-Al)", tag: b, name_fa: "بیشینه چگالی اورانیم سوخت‌های تأییدشده در ۱۹۸۰", source: "IAEA-TECDOC-233 sec. 1.4.2"}
+  u3o8_1992:
+    {value: 3.1, unit: "gU/cm3", tag: b, name_fa: "بیشینه عملی چگالی اورانیم U3O8-Al (۱۹۹۲)", source: "IAEA-TECDOC-643 Vol. 1 ch. 9 p. 85"}
+  u3si2_qualified:
+    {value: 4.8, unit: "gU/cm3", tag: b, name_fa: "چگالی اورانیم تأییدشده U3Si2-Al", source: "IAEA-TECDOC-643 Vol. 1 ch. 9 p. 85; Turkoglu et al. 2019 Table 1"}
+  meat_density:
+    {value: [6.52, 9.97, 17.2], unit: "g/cm3 (U3Si2/Al, U-7Mo/Al, U-10Mo)", tag: b, name_fa: "چگالی مغز سوخت (سیلیسید، U-7Mo پراکنده، U-10Mo یکپارچه)", source: "Turkoglu et al., Ann. Nucl. Energy 128 (2019), Table 1"}
+  u_density:
+    {value: [4.80, 7.98, 15.5], unit: "gU/cm3 (U3Si2/Al, U-7Mo/Al, U-10Mo)", tag: b, name_fa: "چگالی اورانیم مغز سوخت", source: "Turkoglu et al. 2019 Table 1", note: "U-Mo fuels described there as under development for high-performance reactors"}
+
+ch09:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۹ (فیزیک شبکه و همگن‌سازی)"
+  thermal_set:
+    {value: "absorption of U-235, U-238, H, O and Al averaged over the one spectrum below 0.625 eV that thermal_spectrum.py calculates for the cell; eta from the ANL thermal-group cross sections; D of water = ANL thick-water value / ratio of the water cross sections in the two spectra; bound scattering (Sears) for Al and U", unit: "", tag: c, name_fa: "انتخاب مجموعه ثابت‌های یک‌گروهی حرارتی سلول", ledger: A-160}
+  spectrum_mesh:
+    {value: [240, 1.0e-4], unit: "points (equal in ln E), lowest energy eV", tag: c, name_fa: "شبکه‌بندی انرژی محاسبه طیف حرارتی سلول (گاز پروتون آزاد، چشمه از طیف 1/E)", ledger: A-175, note: "homogeneous half cell, 0.625 eV cut, 293.15 K"}
+  thermal_source:
+    {value: "proportional to hydrogen atom density", unit: "", tag: c, name_fa: "شکل چشمه نوترون‌های کندشده در محاسبه حرارتی سلول", ledger: A-161}
+  cp_subregions:
+    {value: [4, 4, 10, 4], unit: "", tag: c, name_fa: "تعداد زیرناحیه‌های هر ناحیه در روش احتمال برخورد", ledger: A-162}
+  cp_periods:
+    {value: 200, unit: "", tag: c, name_fa: "تعداد دوره‌های تصویر در جمع احتمال برخورد", ledger: A-162}
+  res_grid:
+    {value: [400, 60.0], unit: "points per side, half-range in total widths", tag: c, name_fa: "شبکه انرژی پیرامون هر تشدید", ledger: A-163}
+  sigma_pot_u:
+    {value: "4 pi a^2 with a = 9.48 fm (ENDF U-238 scattering radius) for U-235 and U-238", unit: "", tag: c, name_fa: "سطح مقطع پراکندگی پتانسیل اورانیم در ناحیه تشدید", ledger: A-164}
+  fuel_temp_K:
+    {value: 293.15, unit: K, tag: c, name_fa: "دمای سوخت پایه در محاسبه دوپلر", ledger: A-165, note: "benchmark static problem at 20 C (TECDOC-233 F-0)"}
+  bell_factors:
+    {value: [1.0, 1.2, 1.4], unit: "", tag: c, name_fa: "ضریب‌های بل برای حساسیت نظریه هم‌ارزی", ledger: A-166}
+  water_gap_scan_cm:
+    {value: [0.02, 0.6, 40], unit: "min, max, points (half water channel)", tag: c, name_fa: "بازه نیم‌کانال آب در مطالعه نسبت آب به فلز", ledger: A-167}
+  loading_scan_g:
+    {value: [280, 700, 43], unit: "g U-235 per SFE (min, max, points)", tag: c, name_fa: "بازه جرم اورانیم ۲۳۵ هر مجموعه در مطالعه بارگذاری سوخت کم‌غنا", ledger: A-169}
+  eps_model:
+    {value: "all U-238 fissions counted as fast; nu of U-238 at 2 MeV", unit: "", tag: c, name_fa: "فرض مدل ضریب شکافت سریع", ledger: A-170}
+  sens_step:
+    {value: 0.01, unit: "", tag: c, name_fa: "گام نسبی تغییر هر ورودی در محاسبه حساسیت", ledger: A-172}
+  lump_scales:
+    {value: [0.25, 0.5, 1.0, 2.0, 4.0, 8.0], unit: "", tag: c, name_fa: "ضریب مقیاس همه لایه‌های سلول در مطالعه تجمع سوخت", ledger: A-173}
+  epi_u235:
+    {value: "epithermal absorption integral of U-235 = printed group-2 ratio sigma_a5/sigma_a8 x our U-238 integral of the nominal cell; constant in the water and loading scans", unit: "", tag: c, name_fa: "فرض شمارش جذب اپی‌ترمال اورانیم ۲۳۵", ledger: A-176}
+  water_age_scaling:
+    {value: "tau scaled by 1/s^2 and L2 by 1/s from the EIR two-group cell constants, s = hydrogen density of the cell relative to the benchmark cell; ANL buckling kept", unit: "", tag: c, name_fa: "مقیاس‌کردن طول‌های مهاجرت با چگالی هیدروژن", ledger: A-171}
+  lesson_k_values:
+    {value: [1.001, 0.95, 0.99], unit: "", tag: c, name_fa: "ضریب‌های تکثیر نمونه در درس چرخه نسل‌ها (رشد و تکثیر چشمه)", ledger: A-174}
+  lesson_box_elements:
+    {value: [5, 5], unit: "elements along x and y", tag: c, name_fa: "قلب برهنه مکعبی هم‌اندازه با ۲۵ مجموعه سوخت در درس کمانش (بدون فاصله برون‌یابی)", ledger: A-174}
+  lesson_slab_iteration:
+    {value: [40.0, 40, 15], unit: "slab width cm, mesh cells, iterations", tag: c, name_fa: "تیغه برهنه یک‌گروهی در درس تکرار توانی", ledger: A-174}
+  lesson_slab_large:
+    {value: [270.0, 270], unit: "slab width cm, mesh cells", tag: c, name_fa: "تیغه برهنه بزرگ (نسبت k3/k1 نزدیک ۰٫۹۵) در آزمون معیار توقف تکرار", ledger: A-174}
+  lesson_ch08_age:
+    {value: 39.63, unit: cm2, tag: c, name_fa: "سن فرمی مخلوط همگن همایون از نظریه سن (تحویل فصل ۸)", ledger: A-174, note: "Chapter 8 handover tbl-ch08-handover / exm-ch08-nonleak; used only to compare the Gaussian and rational fast non-leakage forms"}

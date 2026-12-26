@@ -1,0 +1,14 @@
+% Chapter 49: one thin layer of the fill
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!14] (0,0) rectangle (3.6,1.5); \draw[c1] (0,0) rectangle (3.6,1.5); \fill[c3!10] (3.8,0) rectangle (7.4,1.5); \draw[c3] (3.8,0) rectangle (7.4,1.5); \fill[c1!45] (3.6,0) rectangle (3.8,1.5);
+  \node[note, text=cInk] at (1.8,0.75) {آب\\$T_\mathrm w=30$}; \node[note, text=cInk] at (5.9,0.75) {هوا\\$T=32$};
+  \draw[flow, draw=c1] (1.8,2.3) -- (1.8,1.55); \draw[flow, draw=c1] (1.8,-0.05) -- (1.8,-0.8); \draw[flow, draw=c3] (5.6,-0.8) -- (5.6,-0.05); \draw[flow, draw=c3] (5.6,1.55) -- (5.6,2.3);
+  \draw[flow, draw=c4, line width=1.6pt] (3.3,1.15) -- (4.9,1.15); \draw[flow, draw=c2] (4.9,0.35) -- (3.3,0.35);
+  \node[note, text=cInk, anchor=west] (v) at (7.8,1.15) {بخار: $+37.7$ کیلوژول}; \node[note, text=cInk, anchor=west] (s) at (7.8,0.35) {گرمای محسوس: $-2.1$};
+  \draw[flowinfo, -] (v.west) -- (4.95,1.15); \draw[flowinfo, -] (s.west) -- (4.95,0.35);
+  \node[note] at (3.7,-1.15) {لایه نازک: هوای اشباع به آب چسبیده است};
+\end{tikzpicture}}
+\end{document}

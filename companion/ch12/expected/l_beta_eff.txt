@@ -1,0 +1,18 @@
+Fermi age to 0.625 eV, HRR-like LEU cell (Ch 8 mixture)
+tau from 2 MeV ................... 39.67 cm^2
+tau from 0.5 MeV ................. 21.32 cm^2
+prompt spectrum <tau> ............ 39.64 cm^2
+delayed group     a_i  <tau> cm^2  <exp(-B2 tau)>
+-------------  ------  ----------  --------------
+1              0.0350       19.74          0.8573
+2              0.1807       20.73          0.8507
+3              0.1725       20.35          0.8531
+4              0.3868       21.87          0.8434
+5              0.1586       21.30          0.8472
+6              0.0664       21.53          0.8459
+delayed, weighted <tau> .......... 21.21 cm^2
+
+buckling B^2 (ANL) ............... 7.8367e-03 1/cm^2
+prompt non-leakage P_p ........... 0.7403
+delayed non-leakage P_d .......... 0.8476
+leakage factor gamma = P_d/P_p ... 1.1449

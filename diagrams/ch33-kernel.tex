@@ -1,0 +1,19 @@
+% Chapter 33: the four factors of the point kernel, with the numbers of the lesson (F-18, 10 GBq, 1 m, 5 cm water-free: 20 cm concrete).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \fill[c2] (10,0) circle (3pt);
+  \draw[c1!60, line width=0.6pt, dash pattern=on 4pt off 2pt] (10,0) ++(150:3) arc (150:210:3);
+  \draw[c1!60, line width=0.6pt, dash pattern=on 4pt off 2pt] (10,0) ++(186:7) arc (186:200:7);
+  \fill[cFill] (5.4,-1.7) rectangle (6.6,1.7); \draw[cInkB] (5.4,-1.7) rectangle (6.6,1.7);
+  \draw[flow, draw=c1] (9.8,0) -- (3.2,0);
+  \draw[c5, densely dashed, line width=0.9pt] (9.8,0.1) -- (6.1,1.1);
+  \draw[flow, draw=c5, densely dashed] (6.1,1.1) -- (3.2,0.1);
+  \fill[c3] (2.8,-0.18) rectangle (3.1,0.18);
+  \node[note, anchor=south] at (10,0.25) {چشمه $S$};
+  \node[note, anchor=south] at (6.0,1.8) {حفاظ، $e^{-X}$};
+  \node[note, anchor=south] at (2.9,0.3) {آشکارساز};
+  \draw[dimline] (10,-2.2) -- (2.95,-2.2); \node[note, anchor=north] at (6.4,-2.25) {فاصله $r$، سطح کره $4\pi r^2$};
+  \node[note, anchor=north, text=c5] at (4.2,1.6) {$B$};
+\end{tikzpicture}}
+\end{document}

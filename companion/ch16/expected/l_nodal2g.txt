@@ -1,0 +1,19 @@
+Two-group analytic nodal method on the 1-D core row
+node cm  nodes     k nodal  outer its
+-------  -----  ----------  ---------
+8.100        6  1.06045382         29
+4.050       11  1.06045382         27
+2.025       22  1.06045382         27
+
+Fuel node 8.1 cm at k = 1.060454: M = D^-1 (F/k - Sigma)
+B_perp^2 (A-302, ch16.core_row) .. 5.0315e-03 1/cm2
+  Sigma diagonal = Sa1 + S12 + D1 B_perp^2, Sa2 + D2 B_perp^2
+  M = [[-2.201671e-02, +1.489381e-01], [+7.735419e-02, -4.093977e-01]] 1/cm2
+eigenvalue 1 (mu^2, cosine mode) .. +5.735774e-03 1/cm2
+eigenvalue 2 (-nu^2, hyperbolic) .. -4.371502e-01 1/cm2
+mode 1 phi2/phi1 ................. 0.18634
+mode 2 phi2/phi1 ................. -2.78729
+1/mu, 1/nu ....................... 13.204, 1.512 cm
+  A = [[3.48901e-01, 1.07638e-01], [1.18487e-02, 1.46116e-02]] (no unit)
+  B = [[3.85112e-01, -2.08572e-01], [-2.29595e-02, 1.96602e-01]] (no unit)
+FD limit 2D/h, groups 1, 2 ....... 3.57531e-01, 7.57778e-02

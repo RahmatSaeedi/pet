@@ -1,0 +1,89 @@
+Gold rods, 4 cm long, trap mean spectrum: phi_th = 1.5887e+14, f = 23
+promise: captures per atom per second .. 2.6675e-08 1/s
+promise: Au-198 of one gram after one hour .. 869.6 GBq
+resonance share of the promise ... 0.3976
+
+                            one gram  two grams
+--------------------------  --------  ---------
+mass g                        1.0000     2.0000
+radius mm                     0.6418     0.9076
+return number r               0.2739     0.3560
+G_th                          0.6721     0.5912
+F_inc                         0.8893     0.8356
+G_epi                         0.0955     0.0814
+promise                       1.0000     2.0000
+- thermal self-shielding      0.1975     0.4925
+- resonance self-shielding    0.3596     0.7304
+- flux around the target      0.0448     0.1171
+= captured                    0.3981     0.6599
+GBq after one hour          346.1605   573.9109
+lines 'promise' to 'captured' in units of the promise of one gram
+
+By hand: x at 2200 m/s, P = G_th x, F_inc = 1/(1 + P r), long rod
+rod      x   G_th      P      r  F_inc  G_epi  factor  GBq
+---  -----  -----  -----  -----  -----  -----  ------  ---
+1 g  0.748  0.672  0.503  0.274  0.879  0.096   0.394  343
+2 g  1.058  0.591  0.625  0.356  0.818  0.081   0.324  563
+1 g: thermal flux left on the axis .. 63 %; 4.9 eV peak 9e-52
+2 g: thermal flux left on the axis .. 53 %; 4.9 eV peak 1e-72
+
+two grams over one gram .......... 1.6579
+missing from twice ............... 0.1362
+  of it loss_th .................. 0.0975
+     share of the missing part ... 71.6 %
+  of it loss_epi ................. 0.0112
+     share of the missing part ... 8.2 %
+  of it loss_flux ................ 0.0275
+     share of the missing part ... 20.2 %
+
+1 g: absorption per unit flux N sigma G F .. 0.1976 cm2
+     loss of the mean flux of the whole trap .. 0.106 %
+2 g: absorption per unit flux N sigma G F .. 0.3266 cm2
+     loss of the mean flux of the whole trap .. 0.175 %
+     (added absorption over the trap volume, over Sigma_eff of Chapter 10)
+
+The same two grams as two rods, 2.2 cm apart (centres)
+mutual factor of the thermal part .. 0.9712
+captured, two rods ............... 0.7754
+two rods over one rod ............ 1.9479
+
+Monte Carlo, reversed problem, 3000000 histories (long rods: a third)
+case            chain      MC      se  MC/chain %
+-------------  ------  ------  ------  ----------
+1 g, long rod  0.3981  0.3977  0.0005        -0.1
+2 g, long rod  0.3300  0.3290  0.0005        -0.3
+1 g, 4 cm      0.3981  0.4076  0.0003        +2.4
+2 g, 4 cm      0.3300  0.3432  0.0003        +4.0
+2 x 1 g, 4 cm  0.3877  0.4028  0.0003        +3.9
+one gram, 4 cm rod, after one hour .. 354.5 GBq
+two grams, 4 cm rod, after one hour .. 596.9 GBq
+two rods of one gram, after one hour .. 700.6 GBq
+ratio two grams / one gram, 4 cm rods .. 1.6839
+ratio two rods / one rod, 4 cm rods .. 1.9765
+both routes: same data, spectrum and water constants; the chain uses closures
+and the return table, the Monte Carlo histories and (4 cm rows) the real ends
+
+Budget of the real rods, 4 cm long (Monte Carlo; the numbers of the last page)
+                            one gram  two grams  two rods
+--------------------------  --------  ---------  --------
+promise                       1.0000     2.0000    2.0000
+- thermal self-shielding      0.1960     0.4877    0.3910
+- resonance self-shielding    0.3597     0.7299    0.7193
+- flux around the target      0.0367     0.0960    0.0838
+= captured                    0.4076     0.6865    0.8059
+G_th                          0.6747     0.5952    0.6755
+G_epi                         0.0953     0.0821    0.0954
+GBq after one hour          354.5015   596.9744  700.8656
+missing from twice, 4 cm rods .... 0.1288 = 112.0 GBq
+  of it loss_th .................. 0.0958 = 83.3 GBq, 74 %
+  of it loss_epi ................. 0.0105 = 9.1 GBq, 8 %
+  of it loss_flux ................ 0.0226 = 19.6 GBq, 18 %
+order: self-shielding first, then the water. The other order, water first:
+  of it loss_flux ................ 0.0524 = 45.6 GBq, 41 %
+  of it loss_th .................. 0.0659 = 57.3 GBq, 51 %
+  of it loss_epi ................. 0.0105 = 9.1 GBq, 8 %
+
+two rods against twice one rod ... 0.0094 = 8.1 GBq
+  of it the shadow in the water .. 0.0105 = 9.1 GBq
+  of it resonance neutrons of the neighbour .. -0.0001 = -0.1 GBq
+  statistical error of the difference .. 0.0008 = 0.7 GBq

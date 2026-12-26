@@ -1,0 +1,12 @@
+nu-bar of U-235 (thermal) ........ 2.4298
+eta of pure U-235, 2200 m/s ...... 2.0778
+eta of pure U-235, Westcott ...... 2.0721
+eta of U-235, Lamarsh table (20 C) .. 2.065
+
+eta of the meat (U-235 + U-238) and the U-238 share of the
+thermal absorption in uranium (ANL thermal group)
+fuel     2200 m/s  Westcott  ANL group  U-238 share
+-------  --------  --------  ---------  -----------
+HEU 93%    2.0772    2.0715     2.0711       0.0003
+MEU 45%    2.0680    2.0622     2.0607       0.0050
+LEU 20%    2.0462    2.0399     2.0361       0.0164

@@ -1,0 +1,11 @@
+WE 58-4: QC instruments assigned to rooms (A-1155, A-1620)
+room        items  bench m  need m2  given m2  need / given
+----------  -----  -------  -------  --------  ------------
+qc_chem         6     4.40    10.56      24.0         0.440
+count_room      2     1.10     2.64      10.0         0.264
+qc_micro        3     2.40     5.76      14.0         0.411
+sum of needs ..................... 18.96 m2
+sum of the given areas ........... 48.0 m2
+every instrument assigned once ... True
+access factor .................... 3.0
+access factor 2.0 instead: sum of needs .. 12.64 m2

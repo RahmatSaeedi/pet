@@ -1,0 +1,49 @@
+A siphon: a line that rises above the pool level to a crest, then falls
+crest above the free surface ..... 1.00 m
+outlet below the free surface .... 6.00 m
+full-bore speed sqrt(2 g zd/(1+K)) .. 5.799 m/s
+flow ............................. 0.1822 m3/s
+crest pressure p_atm - rho g zc - (1+Kup) rho v^2/2 .. 58.20 kPa
+vapour pressure of the water (38 C) .. 6.63 kPa
+crest pressure / p_atm ........... 0.5744
+highest crest at which p_c = p_v .. 6.30 m
+same, water at rest (v = 0) ...... 9.72 m
+
+crest height against crest pressure (v and Kup as above)
+zc m   p_c kPa   p_atm - p_c kPa
+ 0.0     67.94      33.39
+ 1.0     58.20      43.12
+ 3.0     38.73      62.60
+ 6.0      9.51      91.81
+ 8.0     -9.96     111.29
+
+K_up before the crest against the highest crest (v as above):
+   K_up 1.0   highest crest  6.30 m
+   K_up 2.0   highest crest  4.58 m
+   K_up 3.0   highest crest  2.87 m
+
+an OPEN hole at the crest: air from the room, p_atm, into p_c
+hole diameter, area .............. 25 mm, 4.91 cm2
+pressure ratio p_c / p_atm ....... 0.5744
+critical ratio (choking) ......... 0.5283
+air mass flow, discharge coeff 0.6 .. 69.52 g/s
+choked? .......................... no
+air volume flow at crest pressure .. 0.1022 m3/s
+water volume flow, full bore ..... 0.1822 m3/s
+air / water volume ratio ......... 0.561
+hole diameter against that ratio (the question is how much is enough):
+        6 mm     0.0059 m3/s   ratio   0.032
+       12 mm     0.0236 m3/s   ratio   0.129
+       25 mm     0.1022 m3/s   ratio   0.561
+       50 mm     0.4089 m3/s   ratio   2.245
+      100 mm     1.6357 m3/s   ratio   8.979
+
+what the break decides: how far the level can fall
+siphon inlet submergence zi ...... 2.00 m
+no break: level falls to the inlet, volume lost .. 48.0 m3
+  water left above the core top .. 6.50 m
+time of that fall: the driving height runs to the OUTER opening
+speed at the end, height 6 - 2 m .. 4.734 m/s
+time from 6 m to 4 m ............. 290.1 s
+wrong: heights 2 m to 0 (inner opening) .. 912.8 s
+break works at once: water above the core top .. 8.50 m

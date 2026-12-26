@@ -1,0 +1,14 @@
+% Chapter 71: lesson e-dirichlet: the lead when the weights spread
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=108mm, height=58mm, xmin=-2.4, xmax=2.9, ymin=0, ymax=1.05, ytick=\empty, xlabel={پیشی سیکلوترون بر گزینه رآکتوردار}]
+    \addplot[draw=none, fill=c2!25, domain=0:2.9, samples=80] {exp(-0.5*((x-0.24)/0.4250)^2)} \closedcycle;
+    \addplot[s2, domain=-2.4:2.9, samples=140] {exp(-0.5*((x-0.24)/0.4250)^2)};
+    \addplot[s4, domain=-2.4:2.9, samples=140] {0.462*exp(-0.5*((x-0.24)/0.9152)^2)};
+    \draw[cInkB, line width=0.8pt] (axis cs:0,0) -- (axis cs:0,1.05);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.75,0.72) {پراکندگی کم، احتمال $0.71$};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.35,0.28) {پراکندگی زیاد، احتمال $0.61$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

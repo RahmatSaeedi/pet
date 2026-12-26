@@ -1,0 +1,34 @@
+grid 10 x 10 cells of 5 km = 100 candidates; weights [0.3, 0.25, 0.2, 0.1,
+  0.15] (sum 1.00)
+exclusion: PGA proxy <= 0.45 g and flood margin >= 2.0 m keeps 50 of 100 cells
+
+top five cells (min-max scoring, base weights)
+cell [km]     score    PGA  flood m  pop  river km  access km
+-----------  ------  -----  -------  ---  --------  ---------
+(47.5,47.5)  0.7649  0.220     6.61  161      39.0       18.5
+(37.5,47.5)  0.7481  0.202     3.91  215      27.8        8.5
+(42.5,47.5)  0.7386  0.231     5.40  179      34.0       13.5
+(42.5,42.5)  0.7074  0.238     5.06  303      33.3       13.5
+(32.5,47.5)  0.7025  0.240     2.96  231      22.8        3.5
+
+weights drawn from a Dirichlet distribution centred on the base weights
+  (concentration 50), N = 20000
+cell [km]    P(best)      se
+-----------  -------  ------
+(47.5,47.5)   0.6237  0.0034
+(37.5,47.5)   0.3434  0.0034
+(32.5,47.5)   0.0286  0.0012
+(22.5,2.5)    0.0034  0.0004
+wins of the other base top-five cells: rank 3 42.5,47.5 -> 0 of 20000; rank
+  4 42.5,42.5 -> 0 of 20000; all cells outside the four listed: 18 of 20000
+
+the best cell under three normalisations
+scheme         best   score       second
+------  -----------  ------  -----------
+minmax  (47.5,47.5)  0.7649  (37.5,47.5)
+vector  (47.5,47.5)  0.7649  (37.5,47.5)
+ratio   (47.5,47.5)  0.7734  (42.5,47.5)
+
+rank reversal: add one extra poor alternative (huge population) and recompute
+    best cell unchanged: True; order flips among the base top five: 0 of 10
+    pairs

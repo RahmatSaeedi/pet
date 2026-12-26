@@ -1,0 +1,33 @@
+Equilibrium xenon in the HRR (one-group sense)
+sigma_X = g sigma_0 .............. 3.074e+06 b
+lambda_I, lambda_X ............... 2.9262e-05, 2.1066e-05 1/s
+y_I, y_X (incl. 135mXe) .......... 0.06385, 0.00236
+in-core phi_th (teaching) ........ 3.100e+13 n/(cm2 s)
+phi_X = lambda_X/sigma_X ......... 6.8529e+12 n/(cm2 s)
+phi/phi_X ........................ 4.524
+rho_X equilibrium ................ 2232 pcm
+rho_X saturation (y/nu) .......... 2725 pcm
+
+Separation of the first harmonic (modified one-group)
+HRR R, H with 8 cm savings ....... 30.72, 76.0 cm
+M^2 (EIR fresh LEU), k_inf ....... 49.68, 1.6357
+B0^2 ............................. 7.83681e-03 1/cm2
+d azimuthal, d axial ............. 0.2864, 0.1557
+d / rho_X (HRR) .................. 6.98
+tilt mode of the HRR: growth ..... -3.629e-05 1/s
+d_crit (no power feedback), HRR phi .. 0.01397
+d_crit, large-core phi ........... 0.01372
+
+Scan at H/R = 2.176, M2 60, k_inf 1.25, phi 3.0e+13
+HRR power defect per unit n ...... -133.8 pcm
+R cm  H cm        d  growth 1/h  period h  with aP 1/h
+----  ----  -------  ----------  --------  -----------
+20      44  0.75006     -0.1096       inf      -0.1096
+30      65  0.33336     -0.1155       inf      -0.1155
+40      87  0.18752     -0.1254       inf      -0.1252
+60     131  0.08334     -0.1851       inf      -0.1808
+80     174  0.04688     -0.1815      53.5      -0.1836
+100    218  0.03000     -0.1392      36.6      -0.1442
+130    283  0.01775     -0.0582      28.2      -0.0721
+170    370  0.01038     +0.0826      27.2      +0.0439
+220    479  0.00620     +0.4709       inf      +0.2106

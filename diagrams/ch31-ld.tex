@@ -1,0 +1,20 @@
+% Chapter 31: geometry of the image: aperture D, tube length L, gap l, unsharpness U_g.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \draw[cInkB, line width=1.6pt] (0,1.7) -- (0,0.6) (0,-0.6) -- (0,-1.7);
+  \node[note, anchor=south] at (0,1.75) {دهانه};
+  \draw[dimline] (-0.35,0.6) -- node[note, left] {$D$} (-0.35,-0.6);
+  \draw[cInkB, line width=1.6pt] (9.5,-1.7) -- (9.5,1.7);
+  \node[note, anchor=south] at (9.5,1.75) {آشکارساز};
+  \fill[c3] (7.4,0) circle (2.2pt);
+  \node[note, anchor=south] at (7.2,0.25) {یک نقطه از جسم};
+  \draw[draw=c1, line width=0.8pt] (0,0.6) -- (7.4,0) -- (9.5,-0.170);
+  \draw[draw=c1, line width=0.8pt] (0,-0.6) -- (7.4,0) -- (9.5,0.170);
+  \fill[c1!30] (7.4,0) -- (9.5,0.170) -- (9.5,-0.170) -- cycle;
+  \node[note, anchor=west] at (9.7,0) {$U_\mathrm{g}$};
+  \draw[dimline] (0,-2.1) -- node[note, below] {$L$، از دهانه تا جسم} (7.4,-2.1);
+  \draw[dimline] (7.4,-2.1) -- node[note, below] {$l$} (9.5,-2.1);
+  \draw[cRule, line width=0.4pt] (7.4,-0.15) -- (7.4,-2.1);
+\end{tikzpicture}}
+\end{document}

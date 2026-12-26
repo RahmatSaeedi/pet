@@ -1,0 +1,22 @@
+Pathway doses at 300 m, class D (Gy; teaching, not design values)
+case              cloud  half space  thyroid inh  eff inh Sv  ground 24 h
+------------  ---------  ----------  -----------  ----------  -----------
+RC1 vented    1.154e-05   1.959e-05    1.080e-05   4.192e-07    2.329e-08
+RC1 isolated  1.322e-05   1.113e-04    2.396e-03   9.606e-05    3.790e-06
+RC2 vented    3.844e-04   6.529e-04    2.700e-04   1.048e-05    5.822e-07
+RC2 isolated  4.378e-04   3.686e-03    5.989e-02   2.402e-03    9.532e-05
+
+cloud gamma, RC1 vented: largest nuclides
+nuclide         Gy   share
+-------  ---------  ------
+Kr-88    1.149e-05  0.5862
+Xe-135   4.236e-06  0.2162
+Kr-87    2.082e-06  0.1063
+Xe-133   8.745e-07  0.0446
+Xe-135m  3.061e-07  0.0156
+Kr-85m   3.057e-07  0.0156
+Xe-135 share of the cloud-gamma sum .. 0.2162
+the network has no neutron capture, so its Xe-135 is an upper bound;
+the whole cloud-gamma sum cannot be over-stated by more than this share
+w_T thyroid (Chapter 35 register) .. 0.04
+thyroid contribution to effective dose (floor) .. 4.319e-07 Sv

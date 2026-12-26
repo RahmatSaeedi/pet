@@ -1,0 +1,27 @@
+% Chapter 22: total decay heat (fission products) after one Ch 14 cycle,
+% summation against Way-Wigner 0.0622; lower panel the ratio (log scale).
+% Data: diagrams/data/ch22-ww.csv (companion/ch22/figdata_v5.py from
+% ch22-history.csv of dh_core.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=top, height=56mm, clip=true, xmode=log, ymode=log, xmin=1, xmax=1e8,
+      ymin=1e-5, ymax=0.1, xticklabels={}, ylabel={$P_d/P_0$},
+      legend style={at={(0.97,0.95)}, anchor=north east, legend columns=1}]
+    \addplot[s1] table[x=t, y=summation, col sep=comma] {data/ch22-ww.csv};
+    \addplot[s2] table[x=t, y=ww, col sep=comma] {data/ch22-ww.csv};
+    \legend{{جمع‌زنی}, {وی–ویگنر، $0.0622$}}
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.south)}, anchor=north, yshift=-4mm, height=40mm,
+      clip=true, xmode=log, ymode=log, xmin=1, xmax=1e8, ymin=0.6, ymax=3.5,
+      ytick={0.6,0.8,1,1.5,2,3}, yticklabels={0.6,0.8,1,1.5,2,3}, yminorticks=false,
+      xlabel={زمان پس از خاموشی ($\mathrm{s}$)}, ylabel={وی–ویگنر / جمع‌زنی}]
+    \addplot[sInk] table[x=t, y=ratio, col sep=comma] {data/ch22-ww.csv};
+    \draw[sLimit] (axis cs:1,1) -- (axis cs:1e8,1);
+    \draw[cMuted, densely dotted] (axis cs:10,0.6) -- (axis cs:10,3.5);
+    \draw[cMuted, densely dotted] (axis cs:3600,0.6) -- (axis cs:3600,3.5);
+    \node[note, anchor=south] at (axis cs:190,1.08) {۱۶ تا ۲۶ درصد کمتر};
+    \node[note, anchor=east] at (axis cs:2e7,2.4) {پس از چند ماه بیشتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

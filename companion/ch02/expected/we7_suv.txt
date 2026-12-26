@@ -1,0 +1,22 @@
+component (1 sigma)  F-18 %  Ga-68 %
+-------------------  ------  -------
+scanner calibration    5.00     5.00
+scanner drift          3.00     3.00
+body mass              1.33     1.33
+clocks                 1.89     3.07
+dose calibrator, constant error .. 5 % (cancels in our centre)
+
+combined (1 sigma)                     F-18 %  Ga-68 %
+-------------------------------------  ------  -------
+one SUV, our centre                      6.27     6.72
+one SUV, scanner calibrated elsewhere    8.02     8.38
+change, both scans in one centre         5.36     6.36
+change, one scan in each centre         10.18    10.74
+change between two centres like ours (F-18) .. 8.9 %
+
+syringe residual fraction ........ 4.5 %
+SUV if it is not subtracted ...... -4.5 %
+SUV 4.8 with the residual subtracted .. 5.03
+ratio to the first scan (6.0) .... 0.84
+
+true change with 95 % confidence, FDG SUVmax (QIBA) .. +39 / -28 %

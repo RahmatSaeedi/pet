@@ -1,0 +1,20 @@
+Angular integrals (midpoint rule, 400 x 64)
+integral           numerical      exact
+-----------------  ---------  ---------
+int dOmega         12.566371  12.566371
+int mu dOmega       0.000000   0.000000
+int mu^2 dOmega     4.188764   4.188790
+int Om_y^2 dOmega   4.188803   4.188790
+
+Share of isotropic directions within theta0 of one axis
+theta0 deg  (1-cos)/2
+----------  ---------
+1           7.615e-05
+10          7.596e-03
+30          6.699e-02
+60          2.500e-01
+
+Isotropic angular flux in the flux trap (ANL, LEU, BOL)
+phi .............................. 1.9017e+14 1/(cm2 s)
+psi = phi/(4 pi) ................. 1.5133e+13 1/(cm2 s sr)
+slab psi(mu) = 2 pi psi = phi/2 .. 9.5085e+13 1/(cm2 s)

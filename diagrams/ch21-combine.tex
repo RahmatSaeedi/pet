@@ -1,0 +1,21 @@
+% Chapter 21: hot-channel factors F_q, F_bulk, F_film of the HRR hot channel
+% with three combination methods (teaching subfactor table) and the benchmark
+% specification value 1.2 (horizontal line).
+% Data: diagrams/data/ch21-combine.csv (companion/ch21/lessons_fghi.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ybar, bar width=9pt, ymin=1, ymax=2.0,
+      symbolic x coords={det,stat,mixed}, xtick=data,
+      xticklabels={قطعی, آماری, آمیخته},
+      ylabel={ضریب کانال داغ},
+      enlarge x limits=0.25,
+      legend style={at={(0.5,-0.22)}, anchor=north}, legend columns=3]
+    \addplot[fill=c1, draw=c1] table[x=method, y=Fq, col sep=comma] {data/ch21-combine.csv};
+    \addplot[fill=c2, draw=c2] table[x=method, y=Fbulk, col sep=comma] {data/ch21-combine.csv};
+    \addplot[fill=c3, draw=c3] table[x=method, y=Ffilm, col sep=comma] {data/ch21-combine.csv};
+    \legend{$F_q$, $F_\mathrm{bulk}$, $F_\mathrm{film}$}
+    \draw[dashed, thick, black] (rel axis cs:0,0.2) -- (rel axis cs:1,0.2) node[pos=0.97, above, font=\footnotesize] {1.2};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+% Chapter 19: cells of the finite-volume method (left) and the error of the
+% temperature at the first cell centre against the number of cells in the meat
+% (right, slope -2). Data: data/ch19-fv.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \begin{scope}[yshift=1.6cm]
+  \fill[c2!18] (0,0) rectangle (2.4,2.2); \fill[cInkB!13] (2.4,0) rectangle (4.5,2.2); \fill[c1!10] (4.5,0) rectangle (5.5,2.2);
+  \foreach \x in {0,1.2,2.4,3.45,4.5} \draw[cInkB] (\x,0) -- (\x,2.2);
+  \draw[cInkB] (0,0) rectangle (4.5,2.2);
+  \foreach \x/\n in {0.6/1,1.8/2,2.925/3,3.975/4} {\fill[cInk] (\x,1.1) circle (1.7pt); \node[text=cInk, anchor=south] at (\x,1.2) {$T_\n$};}
+  \foreach \x in {1.2,2.4,3.45,4.5} \draw[flow, draw=c5] (\x-0.28,0.5) -- (\x+0.3,0.5);
+  \node[text=cInk, anchor=north] at (1.2,-0.05) {مغز}; \node[text=cInk, anchor=north] at (3.45,-0.05) {غلاف}; \node[text=cInk, anchor=north] at (5.0,-0.05) {آب};
+  \end{scope}
+  \begin{axis}[bookplot, at={(7.6cm,0)}, anchor=south west, width=62mm, height=60mm, xmode=log, ymode=log,
+      log basis x=2, xmin=1.6, xmax=80, ymin=0.02, ymax=80, xtick={2,4,8,16,32,64}, xticklabels={$2$,$4$,$8$,$16$,$32$,$64$},
+      ytick={0.1,1,10}, yticklabels={$0.1$,$1$,$10$}, xlabel={تعداد خانه‌ها در نیم‌ضخامت مغز}, ylabel={خطا ($\mathrm{mK}$)}]
+    \addplot[s1, mark=*, mark size=2pt] table[x=cells, y=err_mK, col sep=comma] {data/ch19-fv.csv};
+    \node[note, text=cInk, anchor=south west, align=right] at (axis cs:9,3.2) {خانه نصف،\\خطا یک‌چهارم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

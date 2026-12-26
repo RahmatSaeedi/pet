@@ -1,0 +1,175 @@
+{
+ "rows": [
+  [
+   "closed",
+   "B minus C total at base",
+   "sum of w_j d_j over seven criteria",
+   "4 (W burden - W reach)",
+   "SHARED: the same scores and the same weights. What it TESTS is that the difference vector really is 0, 0, -4, +4, +4, +4, -4, so that the seven-term sum collapses to two group sums. A score that was not exactly 4 away would show here.",
+   "consistency",
+   5.551115123125783e-17,
+   "",
+   "values 0.24 and 0.24"
+  ],
+  [
+   "flip",
+   "B minus C after moving the flip weight",
+   "weights moved by D / (d max - d min)",
+   "totals recomputed from the moved weights",
+   "SHARED: the same scores; the weights are the only change. What it TESTS is the closed form for the flip distance: if the formula were wrong the totals would not tie.",
+   "consistency",
+   0.0,
+   "",
+   ""
+  ],
+  [
+   "dir_norm",
+   "P(B beats C), Dirichlet c = 50",
+   "normal approximation with the exact mean and sd of d.w",
+   "exact: 1 - I(1/2; 0.32c, 0.26c), the beta law of W_burden / (W_burden + W_reach)",
+   "SAME MODEL: both are the probability that d.W exceeds zero under the same Dirichlet. DIFFERS: the first replaces the law of d.W by a normal one of equal mean and variance; the second is the exact beta law, which holds because every B-C score difference is 0, +4 or -4. Neither is a sample, so the gap is the normal approximation alone, with no sampling noise in it.",
+   "same model, exact vs approximation",
+   -0.00045246920780916966,
+   "",
+   "sampled value 0.7149, n 200000, se 0.00101: +0.68 se from exact"
+  ],
+  [
+   "dir_seed",
+   "P(B beats C), two seeds",
+   "seed A",
+   "seed B",
+   "SHARED: the same model, the same code and the same n. Only the seed differs, so this is a noise check, not a validation.",
+   "re-run",
+   0.0003650000000000597,
+   "",
+   "difference over its se 0.26"
+  ],
+  [
+   "breakeven",
+   "break-even volume of A against B at the Chapter 5 rate",
+   "this chapter's formula",
+   "Chapter 69 published key",
+   "DIFFERS: another file and another implementation of the capital recovery factor. SHARED: Chapter 5's capex, fixed cost, variable cost and life, and the same algebra. It shows that two programs agree, not that the formula is right.",
+   "re-run",
+   3.637978807091713e-12,
+   "doses",
+   "values 10153.7158 and 10153.7158"
+  ],
+  [
+   "tie",
+   "A minus B per dose at the break-even",
+   "A at the break-even volume",
+   "B at the break-even volume",
+   "SHARED: the same inputs and the same function. What it TESTS is that the break-even solves the equation it was meant to solve, by putting it back into the two costs.",
+   "consistency",
+   0.0,
+   "cu/dose",
+   ""
+  ],
+  [
+   "lost",
+   "patients lost a year, option A",
+   "this chapter's two-source formula",
+   "Chapter 5 program (we2)",
+   "DIFFERS: the beta-factor formula is written here from the unavailability, there by Chapter 5's model function. SHARED: the availability, beta and the demand.",
+   "re-run",
+   0.0,
+   "patients/a",
+   ""
+  ],
+  [
+   "ccf",
+   "availability of two suppliers with common cause",
+   "U = ((1-b)U1)^2 + b U1",
+   "Chapter 5 model function",
+   "SHARED: one model, one beta. Two codings of the same formula; it catches a typing slip, nothing about the physics.",
+   "re-run",
+   0.0,
+   "",
+   ""
+  ],
+  [
+   "thr",
+   "availability of reactor plus one supplier at the threshold",
+   "parallel rule at the threshold",
+   "two suppliers with common cause",
+   "SHARED: the same weekly supplier availability. What it TESTS is the inverse: that the threshold put back into the parallel rule returns the pair's availability.",
+   "consistency",
+   0.0,
+   "",
+   ""
+  ],
+  [
+   "breadth",
+   "breadth score of option B",
+   "10 x routes counted / products listed",
+   "Chapter 5 judged score for B (A-084)",
+   "DIFFERS: a count over a record against a number an author wrote down. SHARED: the author's knowledge of which products belong on the list and which routes exist, so it is independent in method and not in knowledge. It reproduces B to 0.25 and C exactly.",
+   "independent",
+   0.25,
+   "score points",
+   "C: 0.00"
+  ],
+  [
+   "share",
+   "C per dose at share 0.05",
+   "B per dose plus share x (increment / volume)",
+   "all annual costs added, then divided by the volume",
+   "SHARED: the same costs. Two orders of the same additions; it TESTS that the allocation is linear in the share, which the sweep relies on.",
+   "consistency",
+   2.2737367544323206e-13,
+   "cu/dose",
+   ""
+  ],
+  [
+   "row69",
+   "C row, whole reactor on FDG, Chapter 5 rate",
+   "this chapter at Chapter 69's volume 4310",
+   "Chapter 69 printed 8816.15",
+   "DIFFERS: another file; SHARED: the increment, the variable cost and the volume 4310, so the 1 cu gap to the 4309.5 value is the volume alone.",
+   "re-run",
+   -0.003366554015883594,
+   "cu/dose",
+   "at 4309.5 the value is 8817.16"
+  ],
+  [
+   "share_exact",
+   "share of all weightings with the cyclotron first",
+   "one million sampled weightings",
+   "integration, no random numbers",
+   "SAME MODEL: every weighting equally likely, Chapter 5's scores. DIFFERS: the second route writes the two conditions as inequalities between independent exponentials and integrates them, so it also tests the two conditions themselves.",
+   "same model, exact vs approximation",
+   -2.4258517028596244e-06,
+   "",
+   "n 1000000, se 0.000090"
+  ],
+  [
+   "lead_mix",
+   "largest lead of the cyclotron over both others",
+   "linear programme over the weights",
+   "smallest worst shortfall of a mixture of the two others",
+   "DIFFERS: the first searches the weights, the second never uses a weight and searches the mixtures. SHARED: the scores. The two agree because of the theorem of the lesson on lines, so the row tests that theorem on this table.",
+   "consistency",
+   -2.743753856226938e-06,
+   "score points",
+   "mixture share of buying 0.494"
+  ]
+ ],
+ "values": {
+  "closed": 5.551115123125783e-17,
+  "flip": 0.0,
+  "dir_norm": -0.00045246920780916966,
+  "dir_seed": 0.0003650000000000597,
+  "breakeven": 3.637978807091713e-12,
+  "tie": 0.0,
+  "lost": 0.0,
+  "ccf": 0.0,
+  "thr": 0.0,
+  "breadth": 0.25,
+  "share": 2.2737367544323206e-13,
+  "row69": -0.003366554015883594,
+  "share_se": 8.962611980013043e-05,
+  "share_exact": -2.4258517028596244e-06,
+  "lead_mix": -2.743753856226938e-06
+ }
+}

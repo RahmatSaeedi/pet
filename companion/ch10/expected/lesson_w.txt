@@ -1,0 +1,129 @@
+A. Three published x-y diffusion calculations, LEU, BOL, 10 MW;
+   thermal group, axial averages, n/cm2/s
+lab   groups    fuel avg    trap avg      centre
+----  ------  ----------  ----------  ----------
+ANL        3  4.4719e+13  1.9017e+14  2.5852e+14
+EIR        5  4.0260e+13  2.0250e+14  2.4920e+14
+CNEA       3  4.1533e+13  1.7220e+14  2.3668e+14
+              trap/fuel  centre/fuel  centre/trap  phi_f/phi_2
+------------  ---------  -----------  -----------  -----------
+ANL               4.253        5.781        1.359        3.706
+EIR               5.030        6.190        1.231        4.168
+CNEA              4.146        5.699        1.374        3.948
+model 24.2 %      4.653        6.370        1.369        4.091
+   model over ANL : centre +10.2 %, trap average +9.4 %
+   model over EIR : centre +2.9 %, trap average -7.5 %
+   model over CNEA: centre +11.8 %, trap average +12.2 %
+   largest over smallest published centre ratio 8.6 %
+   ANL over EIR: fuel flux +11.1 %, trap centre +3.7 %
+
+B. Fresh core, k
+   ANL   1.16830   model - it: +888 pcm
+   EIR   1.15937   model - it: +1548 pcm
+   CNEA  1.18150   model - it: -68 pcm
+   model 1.18055;  ANL Monte Carlo 1.168 +- 0.0033
+   spread of the three: 1616 pcm
+   EIR, EOL, Be for graphite: k 1.0000 -> 1.0296 (+2881 pcm),
+   trap centre -4.3 %
+
+C. Thermal flux in the reflector of the slab a = 15 cm,
+   relative to its value on the face
+reflector            k  y max    max  5 cm  10 cm  15 cm  20 cm  30 cm  40 cm
+--------------  ------  -----  -----  ----  -----  -----  -----  -----  -----
+water 24.3      1.2659    2.7  1.738  1.51   0.74   0.29   0.09      -      -
+graphite 24.3   1.3323    2.3  1.021  0.99   0.84   0.59   0.28      -      -
+graphite 60.0   1.3635    9.1  1.188  1.16   1.19   1.14   1.04   0.79   0.52
+graphite 100.0  1.3650    9.8  1.209  1.17   1.21   1.17   1.10   0.88   0.67
+   graphite 100 cm: within 10 % of its maximum from 2.1 to 20.4 cm
+
+D. Graphite 24.3 cm over water 24.3 cm, slab a = 15 cm
+   graphite as it is: +3937 pcm
+   graphite with the Sigma_a2 of water: +2326 pcm
+
+E. Graphite with other values of Sigma_12 (savings at 24.3 cm; thickness
+   at which its savings overtake those of water)
+S12 1/cm   L1 cm  savings cm  crossing cm
+---------  -----  ----------  -----------
+2.216e-03   25.1       10.52         14.9
+3.800e-03   19.2       10.77         14.4
+2.216e-02    8.0       12.71         11.5
+
+F. Strong absorber in the benchmark trap, constant power
+   rates relative to the thermal neutrons born in the empty trap
+dSa2 1/cm   born  in targets  net out
+---------  -----  ----------  -------
+0.00       1.000       0.000   +0.653
+0.05       0.928       0.480   +0.275
+0.10       0.900       0.645   +0.138
+0.20       0.874       0.788   +0.015
+0.30       0.860       0.855   -0.047
+0.50       0.845       0.925   -0.113
+1.00       0.829       0.994   -0.183
+3.00       0.811       1.062   -0.256
+10.00      0.800       1.101   -0.302
+   net thermal current at the face changes sign at 0.22 1/cm
+
+G. Six positions beside the trap (ring), 10 % burned core, and the
+   same core with 48 % burned fuel in the ring; constant power
+              share P  share F  P ring  F1 trap  F2 face  F2 ctr
+------------  -------  -------  ------  -------  -------  ------
+ring 9.94 %     0.309    0.720   1.000    1.000    1.000   1.000
+ring 48.36 %    0.251    0.658   0.812    0.929    1.083   0.967
+   share P: of the ring in the core power; share F: of the fast
+   flux in the trap that comes from fissions in the ring; the other
+   columns (ring power, fast flux of the trap, thermal flux at the
+   face and at the centre) are relative to the first row
+
+H. Power density beside the trap over the fuel average, fresh fuel
+   first cell, 0.1 cm ............ 2.50
+   mean of the first 1 cm ........ 2.13
+   mean of the first 2 cm ........ 1.85
+   mean of the first 4 cm ........ 1.53
+   mean of the six positions ..... 1.29  (r to 11.79 cm)
+
+I. Inputs for hand calculations
+   fuel with axial leakage: k_inf 1.5087, M^2 46.14 cm^2, B 0.1050 1/cm
+   benchmark buckling 7.8367e-03: L1^2 B^2 0.3699, L2^2 B^2 0.01938
+   leakage fraction: fast 0.270, thermal 0.0190
+k         mu      nu    s_mu    s_nu       det
+----  ------  ------  ------  ------  --------
+1.25  0.0669  0.6557  0.1884  -3.249  +0.00951
+1.28  0.0622  0.6553  0.1887  -3.322  -0.00859
+   straight line through the two: k 1.2658
+   k 1.26593: row 1 of the reduced system -0.0651, -1.1987; C/A -0.0543
+   s_nu there -3.288; A 1.0000, C -0.0543, F 0.5140, G -2.2875
+   thermal albedo of water: g 0.1093, (1 - g)/(1 + g) 0.803; D2 0.1653
+   water 10 cm: critical half-thickness 6.54 cm;
+   coth(k1 T) 1.0265, coth(k2 T) 1.0027
+
+J. Water beside a face without net thermal current
+   slab: G/F -3.28, thermal over fast flux at the face 1.73 (s_r alone 5.01)
+   trap r 4.456 cm, same fast flux: first term 22.0, centre 13.8
+   with the fuel of this core: second term 15.26, centre 6.76
+
+K. Water gap 4 cm, fluxes over those of the fuel 20 cm from the face
+   face: fast 0.7838, thermal 2.2645; phi2/phi1 in the fuel 0.1904
+   centre: 1.846 + 2.017 = 3.862; solver 3.862
+   power of the first fuel cell 2.054
+
+L. B_z^2 ten per cent larger: k 1.1806 -> 1.1734, -519 pcm
+   R + 0 cm: B^2 0.01291, cross term 0.0195, error of k(M^2) +0.77 %
+   R + 8 cm: B^2 0.00784, cross term 0.0072, error of k(M^2) +0.27 %
+
+M. Net currents at the face, slab a = 15 cm (outward +), and the
+   fate of 100 net fast neutrons that enter the reflector
+reflector      J1       J2  back  rear  axial  absorbed  max p2/p1
+---------  ------  -------  ----  ----  -----  --------  ---------
+water      0.1283  -0.0329    26     2      5        68       4.58
+graphite   0.0625  -0.0026     4    61     34         1       0.49
+
+N. Benchmark burnup map as rings, most burned beside the trap:
+   7 positions 45 %, 10 positions 25 %, 8 positions 5 %
+fuel                 k  centre/fuel  trap/fuel  peak
+--------------  ------  -----------  ---------  ----
+uniform 24.2 %  1.0542         6.37       4.65  2.48
+map, 45/25/5    1.0338         5.82       4.33  2.03
+map, 45/5/25    1.0393         5.90       4.39  2.06
+   map over ANL : centre +0.7 %, trap average +1.8 %
+   map over EIR : centre -6.0 %, trap average -13.9 %
+   map over CNEA: centre +2.1 %, trap average +4.4 %

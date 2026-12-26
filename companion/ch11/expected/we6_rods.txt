@@ -1,0 +1,35 @@
+k without rods (model) ........... 1.05821
+ANL worth of four rods ........... -0.1447
+tuned rod dSa2 ................... 0.1148 1/cm
+register value (teaching) ........ 0.1148 1/cm
+
+rows counted from the top of the map (graphite row = 1),
+columns from the left; the trap is row 4, col 4
+dollars with beta_eff = 0.007275 (ANL, LEU)
+rods          first order    exact  first/exact  exact $
+------------  -----------  -------  -----------  -------
+all four          -0.2278  -0.1447        1.575   -19.89
+row 3, col 2      -0.0569  -0.0253        2.251    -3.48
+row 3, col 5      -0.0569  -0.0253        2.251    -3.48
+row 5, col 2      -0.0569  -0.0253        2.251    -3.48
+row 5, col 5      -0.0569  -0.0253        2.251    -3.48
+
+sum of single-rod exact worths ... -0.1012
+all four together (exact) ........ -0.1447
+interaction: together / sum ...... 1.429
+first order: together / sum ...... 1.000
+
+Pairs of rods (distance between the centres)
+pair         cm    exact  pair / sum
+---------  ----  -------  ----------
+same side  15.4  -0.0479       0.946
+same side  15.4  -0.0479       0.946
+same row   24.3  -0.0571       1.129
+same row   24.3  -0.0571       1.129
+diagonal   28.8  -0.0617       1.220
+diagonal   28.8  -0.0617       1.220
+four rods, a tenth of the absorber: worth .. -0.0215
+four rods, a tenth: together / sum ......... 1.063
+
+control element, rod out ......... D2 0.2489, Sa2 0.0896, L2 1.667 cm
+control element, rod in .......... D2 0.2489, Sa2 0.2044, L2 1.103 cm

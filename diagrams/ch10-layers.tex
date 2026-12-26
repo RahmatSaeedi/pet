@@ -1,0 +1,46 @@
+% Chapter 10, lesson f-hrr: the paper core built in four steps (right to
+% left, top to bottom); fast and thermal flux against the radius, fuel
+% average of phi2 = 1 in each panel.
+% Data: diagrams/data/ch10-layer1.csv ... ch10-layer4.csv
+% (companion/ch10/figures_v5.py); k from hrr_build.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \pgfplotsset{lay/.style={bookplot, width=78mm, height=58mm, xmin=0, xmax=45, ymin=0, ymax=13,
+      xtick={0,10,20,30,40}, ytick={0,4,8,12}}}
+  \begin{axis}[lay, name=A, title={۱. قلب برهنه: $k=0.989$}, xticklabels={}]
+    \fill[c4!9] (axis cs:0,0) rectangle (axis cs:22.72,13);
+    \addplot[s1] table[x=r, y=f1, col sep=comma] {data/ch10-layer1.csv};
+    \addplot[s2] table[x=r, y=f2, col sep=comma] {data/ch10-layer1.csv};
+    \node[note, anchor=west, text=cInk] at (axis cs:12.5,9.6) {$\phi_1$};
+    \node[note, anchor=south, text=cInk] at (axis cs:8,2.1) {$\phi_2$};
+  \end{axis}
+  \begin{axis}[lay, name=B, at={(A.west)}, anchor=east, xshift=-11mm, title={۲. با بازتابنده آب: $k=1.202$}, xticklabels={}, ylabel={نسبت به $\bar\phi_2$ سوخت}]
+    \fill[c4!9] (axis cs:0,0) rectangle (axis cs:22.72,13);
+    \fill[c1!11] (axis cs:22.72,0) rectangle (axis cs:45,13);
+    \addplot[s1] table[x=r, y=f1, col sep=comma] {data/ch10-layer2.csv};
+    \addplot[s2] table[x=r, y=f2, col sep=comma] {data/ch10-layer2.csv};
+    \node[note] at (axis cs:11.5,11.6) {سوخت}; \node[note] at (axis cs:34,11.6) {آب};
+  \end{axis}
+  \begin{axis}[lay, name=C, at={(A.south)}, anchor=north, yshift=-14mm, title={۳. با تله شار در مرکز: $k=1.181$}, xlabel={شعاع $r$ (cm)}]
+    \fill[c1!22] (axis cs:0,0) rectangle (axis cs:4.456,13);
+    \fill[c4!9] (axis cs:4.456,0) rectangle (axis cs:22.72,13);
+    \fill[c1!11] (axis cs:22.72,0) rectangle (axis cs:45,13);
+    \addplot[s1] table[x=r, y=f1, col sep=comma] {data/ch10-layer3.csv};
+    \addplot[s2] table[x=r, y=f2, col sep=comma] {data/ch10-layer3.csv};
+    \node[note, anchor=west] at (axis cs:5.4,9.6) {تله شار};
+    \draw[cInkB, line width=0.4pt] (axis cs:5.4,9.4) -- (axis cs:2.6,8.0);
+  \end{axis}
+  \begin{axis}[lay, name=D, at={(B.south)}, anchor=north, yshift=-14mm, title={۴. با ردیف گرافیت دورتادور: $k=1.223$}, xlabel={شعاع $r$ (cm)}, ylabel={نسبت به $\bar\phi_2$ سوخت}]
+    \fill[c1!22] (axis cs:0,0) rectangle (axis cs:4.456,13);
+    \fill[c4!9] (axis cs:4.456,0) rectangle (axis cs:22.72,13);
+    \fill[cInkB!20] (axis cs:22.72,0) rectangle (axis cs:30.42,13);
+    \fill[c1!11] (axis cs:30.42,0) rectangle (axis cs:45,13);
+    \addplot[s1] table[x=r, y=f1, col sep=comma] {data/ch10-layer4.csv};
+    \addplot[s2] table[x=r, y=f2, col sep=comma] {data/ch10-layer4.csv};
+    \node[note] at (axis cs:26.6,11.6) {گرافیت};
+  \end{axis}
+  \node[note, text=cInk, anchor=north] at ($(C.south)!0.5!(D.south)+(0,-12mm)$)
+     {\tikz[baseline=-0.6ex]{\draw[s1] (0,0)--(0.8,0);}\ شار سریع $\phi_1$ \qquad \tikz[baseline=-0.6ex]{\draw[s2] (0,0)--(0.8,0);}\ شار حرارتی $\phi_2$};
+\end{tikzpicture}}
+\end{document}

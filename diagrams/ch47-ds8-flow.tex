@@ -1,0 +1,15 @@
+% Chapter 47, design studio DS-VIII: one ground motion through the stations.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize,
+    st/.style={draw=c1, fill=c1!8, line width=0.6pt, rounded corners=2pt, text width=35mm, minimum height=16mm, align=center, text=cInk},
+    sh/.style={draw=cInkB, fill=cFill, line width=0.6pt, rounded corners=2pt, text width=35mm, minimum height=16mm, align=center, text=cInk}]
+  \node[st] (a) at (10.4,0) {\textbf{کار ۱:} کدام رده؟\\شتاب بیشینه زمین\\فصل‌های ۴۲ و ۴۵};
+  \node[st] (b) at (4.9,2.6) {\textbf{کار ۲:} جعبه روی بام\\شتاب بام\\فصل ۴۵};
+  \node[st] (c) at (4.9,0) {\textbf{کار ۳:} دیوار استخر\\شتاب زمین\\فصل ۴۶};
+  \node[st] (d) at (4.9,-2.6) {\textbf{کار ۴:} پی و مخزن\\شتاب زمین، وزن آب\\فصل ۴۷};
+  \node[sh] (e) at (-0.6,0) {\textbf{کار ۵:} هر ایستگاه\\با ورودی‌اش چه کرد؟};
+  \draw[flow] (a) -- (b.east); \draw[flow] (a) -- (c); \draw[flow] (a) -- (d.east);
+  \draw[flow] (b.west) -- (e); \draw[flow] (c) -- (e); \draw[flow] (d.west) -- (e);
+\end{tikzpicture}}
+\end{document}

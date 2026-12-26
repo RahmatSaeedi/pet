@@ -1,0 +1,21 @@
+initiator  f_IE /a      q_DHR   f(LH) /a   f(UT) /a
+---------  -------  ---------  ---------  ---------
+LOOP         0.200  8.105e-07  1.621e-07  2.602e-05
+LOF          0.500  4.692e-07  2.346e-07  6.505e-05
+RIA          0.020  4.692e-07  9.383e-09  2.602e-06
+
+total f(LH) ...................... 4.0602e-07 /a
+total f(UT) ...................... 9.3672e-05 /a
+sum of both ...................... 9.4078e-05 /a
+share of f(LH), LOOP ............. 0.399
+share of f(LH), LOF .............. 0.578
+share of f(LH), RIA .............. 0.023
+
+q_DHR, power lost (house event true) .. 8.1047e-07
+q_DHR, power available (house false) .. 4.6919e-07
+ratio ............................ 1.727
+
+a shared cause E that defeats both functions with probability 1e-5
+sequence SD fails AND DHR fails, independent .. 2.109e-11 /a
+same, with the shared cause ...... 2.000e-06 /a
+ratio ............................ 94840.4

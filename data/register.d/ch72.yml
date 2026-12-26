@@ -1,0 +1,58 @@
+# Chapter 72 overlay of the Homayoun register (adds keys only). Group coord72.
+# Coordination failures of design, and lessons. Ledger ids A-1420 ... A-1439, unknowns U-710 ... U-719.
+#
+# PROVENANCE, once.  Every entry is a teaching value (tag c), invented for the campus on paper.  No incident report,
+# lessons-learned report or record of a real project was opened (U-710); no real organisation is described.
+# Half-lives come from data/nuclear-data.yml; the amount per patient (250 MBq), the interval (30 min), the roads and the
+# delay to the first injection are those of Chapters 43 and 61 (hospital list of Chapter 1); the network of twelve systems and the rule that lays it
+# out are read from Chapter 65 through homayoun.chapters.load.
+#
+# Open items:
+#   U-710  no external report on a real failure was opened: how often each kind occurs is unknown
+#   U-711  the share of sheets that carry an unstated condition (0.10 in the last lesson) is invented
+#   U-712  the chance that a reader asks for the condition (0.6) is invented
+#   U-713  whether requests for more scope arrive evenly in time, or independently of the state of the budget, is unknown
+#   U-714  the common part of the errors of several readers is not measurable from their agreement
+# Closed or withdrawn in the rewrite of 2026-12-24: U-715, U-716, U-717 and A-1428, A-1429, A-1430 of the first draft
+# (record of the book's own production); they are not used any more.
+
+coord72:
+  title_fa:
+    "مقدارهای آموزشی فصل ۷۲ (شکست‌های هماهنگی طراحی و درس‌ها)"
+  puzzle:
+    {value: {total_MBq: 2000, patients: 8, dose_MBq: 250, interval_min: 30, signatures: 4, mc_n: 20000, seed: 72},
+     unit: "MBq; -; MBq; min; -; -; -", tag: c, name_fa: "برگه سفارش معما: فعالیت، تعداد بیمار، سهم هر بیمار، فاصله تزریق‌ها و تعداد امضا", ledger: A-1420,
+     note: "invented sheet; hospital with eight patients, first injection 12:40, as in Chapter 61"}
+  interfaces:
+    {value: {items: 12, take: 0.7, take_more: 0.9},
+     unit: "-; -; -", tag: c, name_fa: "تعداد بندهای یک واسط و احتمال این‌که یک طرف هر بند را وظیفه خود بداند", ledger: A-1421, note: "invented"}
+  vendor:
+    {value: {assumed_kW: 100, sd_kW: 10, names: ["کانال هوا", "پمپ آب", "کابل برق"], margin: [0.10, 0.15, 0.25], redo_days: [8, 20, 45], bound_kW: 115, redo_now_days: 0.5},
+     unit: "kW; kW; -; -; d; kW; d", tag: c, name_fa: "توان گرمایی دستگاه که سازنده دیر اعلام می‌کند، سه کاربر آن عدد، حاشیه و روزهای دوباره‌کاری", ledger: A-1422, note: "invented; the late value is taken as normal around the assumed one"}
+  growth:
+    {value: {base: 100, contingency: 20, confidence: 0.8, request: 2, float_days: 10, requests_days: [4, 5, 3]},
+     unit: "units; units; -; units; d; d", tag: c, name_fa: "برآورد پایه، احتیاط، سطح اطمینان، اندازه هر درخواست؛ شناوری و سه درخواست به روز", ledger: A-1423, note: "invented; the total is taken as normal with its median at the base"}
+  supplier:
+    {value: {due: "7:45", road_min: 120, prep_min: 150, offers: {"الف": ["3:00", 150, 120], "ب": ["4:00", 150, 60], "ج": ["3:10", 180, 120], "د": ["3:40", 160, 110]}},
+     unit: "h:min; min; min; h:min, min, min", tag: c, name_fa: "ساعت لازم تحویل، زمان آماده‌سازی و راه، و چهار پیشنهاد با ساعت تماس", ledger: A-1424, note: "invented"}
+  site:
+    {value: {names: ["تجهیزات", "ساختمان", "پی"], cost: [40, 40, 20], sd: [4, 2, 8]},
+     unit: "-; units; units", tag: c, name_fa: "سه قلم هزینه با انحراف معیار هر کدام، پیش از گمانه‌زنی", ledger: A-1425, note: "invented; independent items"}
+  days:
+    {value: {days: 10, good_doses: 20, bad_days: 1, slots: 18},
+     unit: "d; per d; d; per d", tag: c, name_fa: "ده روز تولید دوز و تعداد نوبت اسکن در هر روز", ledger: A-1426, note: "invented"}
+  crew:
+    {value: {people: 6, tests: [4, 4, 4, 4, 0, 0], training: [0, 3, 3, 3, 0, 0], open_items: [0, 0, 3, 3, 3, 3]},
+     unit: "-; persons per week", tag: c, name_fa: "شش کارشناس و سه برنامه که هر کدام نفر می‌خواهند، هفته به هفته", ledger: A-1427, note: "invented"}
+  delivery:
+    {value: {total_MBq: 1000, patients: 4, road_min: 160, wait_min: 30},
+     unit: "MBq; -; min; min", tag: c, name_fa: "برگه بیمارستان ج: فعالیت، تعداد بیمار، زمان راه و زمان رسیدن تا نخستین تزریق", ledger: A-1428, note: "invented; road and patients as in Chapter 61"}
+  copies:
+    {value: {keep: 0.8, copies: 4, numbers: 30, sample: 5},
+     unit: "-; -; -; -", tag: c, name_fa: "احتمال ماندن شرط عدد در هر رونویسی، تعداد رونویسی، تعداد عددها و اندازه نمونه", ledger: A-1429, note: "invented"}
+  readers:
+    {value: {prior: 0.10, find: 0.6, readers: 4, rho: 0.5},
+     unit: "-; -; -; -", tag: c, name_fa: "کسر برگه‌های دارای شرط نانوشته از همه برگه‌ها، احتمال پرسیدن درباره آن، تعداد خواننده و همبستگی خطاها", ledger: A-1430, note: "invented"}
+  band:
+    {value: {low_pct: -20, high_pct: 30, readings: [0.8, 0.9]},
+     unit: "%; %; -", tag: c, name_fa: "بازه یک برآورد و دو سطح احتمال که دو نفر برای آن فرض می‌کنند", ledger: A-1431, note: "the band is the one of Chapter 41 for class 3; the two readings are the exercise"}

@@ -1,0 +1,15 @@
+Mean chord l = 4V/S and the optical thickness x = Sigma_a l
+(2200 m/s absorption cross section summed over every absorber of the body)
+body                       shape  size   l mm  Sigma_a/cm        x
+-------------------------  -----  ----  -----  ----------  -------
+Au foil 25 um               slab    25  0.050       5.827  0.02914
+Au foil 100 um              slab   100  0.200       5.827   0.1165
+Au wire R 0.25 mm            cyl  0.25  0.500       5.827   0.2914
+Co wire R 0.5 mm             cyl   0.5  1.000       3.381   0.3381
+Cu rod R 1.5 mm              cyl   1.5  3.000       0.321  0.09629
+Lu2O3 pellet, natural Lu     cyl   0.4  0.800       1.263   0.1011
+Lu2O3 pellet, 80 % Lu-176    cyl   0.4  0.800       28.33    2.267
+size: um for a slab (thickness), 0.1 mm for the radius otherwise
+
+sphere R=1: mean chord (400000 lines) .. 1.3339
+4V/S = 4R/3 ...................... 1.3333

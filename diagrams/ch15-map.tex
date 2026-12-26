@@ -1,0 +1,55 @@
+% Chapter 15 map: six panels, right to left, two rows. Schematic; the small
+% curves are sketches, not data.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    ttl/.style={font=\small\bfseries, text=cInk, align=center},
+    sml/.style={font=\footnotesize, text=cInkB, align=center, text width=44mm}]
+  % 1 budget
+  \begin{scope}[shift={(10.6,0)}]
+    \draw[cRule] (0,0) -- (3,0);
+    \foreach \x/\a/\b/\c in {2.5/0/1.8/c1, 1.95/0.7/1.8/c4, 1.4/0.58/0.7/c5, 0.85/0.5/0.58/c3, 0.3/0/0.5/c2} \filldraw[fill=\c!40, draw=\c] (\x-0.2,\a) rectangle (\x+0.2,\b);
+    \node[ttl] at (1.5,2.45) {۱. بودجه واکنش‌پذیری};
+    \node[sml] at (1.5,-0.6) {واکنش‌پذیری اضافی چقدر است و چه چیزی آن را کم می‌کند؟};
+  \end{scope}
+  % 2 absorbers
+  \begin{scope}[shift={(5.3,0)}]
+    \foreach \x in {0.75,0.95,...,2.3} \draw[c2, line width=1pt] (\x,0.35) -- (\x,1.55);
+    \filldraw[fill=cInk!75, draw=cInk] (0.35,0.25) rectangle (0.5,1.65); \filldraw[fill=cInk!75, draw=cInk] (2.5,0.25) rectangle (2.65,1.65);
+    \node[ttl] at (1.5,2.45) {۲. جاذب‌های کنترل};
+    \node[sml] at (1.5,-0.6) {پره از چه فلزی است و کدام نوترون را جذب می‌کند؟};
+  \end{scope}
+  % 3 rod worth
+  \begin{scope}[shift={(0,0)}]
+    \draw[->, cInkB] (0.2,0) -- (3,0); \draw[->, cInkB] (0.2,0) -- (0.2,1.95);
+    \draw[c1, line width=1.2pt] plot[domain=0:1, samples=40] ({0.2+2.5*\x},{1.7*sin(90*\x)*sin(90*\x)});
+    \node[ttl] at (1.5,2.45) {۳. ارزش بانک و خاموشی};
+    \node[sml] at (1.5,-0.6) {بانک در کدام عمق قلب را بحرانی نگه می‌دارد؟ ارزش چند میله با هم چقدر است؟};
+  \end{scope}
+  % 4 power distribution
+  \begin{scope}[shift={(10.6,-4.8)}]
+    \draw[cRule] (0,0) -- (3,0);
+    \foreach \i/\h in {0/0.8,1/1.0,2/1.75,3/1.2,4/1.0,5/0.75} \filldraw[fill=c2!35, draw=c2] (0.15+0.46*\i,0) rectangle ++(0.36,\h);
+    \draw[cInkB, dashed] (0,1.08) -- (3,1.08);
+    \node[ttl] at (1.5,2.45) {۴. توزیع توان};
+    \node[sml] at (1.5,-0.6) {داغ‌ترین نقطه چقدر بالاتر از میانگین است؟};
+  \end{scope}
+  % 5 loading
+  \begin{scope}[shift={(5.3,-4.8)}]
+    \foreach \x/\y/\c in {0.45/0/c3!22, 1.0/0/c1!28, 1.55/0/c1!28, 2.1/0/c3!22, 0.45/0.6/c1!28, 1.0/0.6/c2!45, 1.55/0.6/c2!45, 2.1/0.6/c1!28, 0.45/1.2/c3!22, 1.0/1.2/c1!28, 1.55/1.2/c1!28, 2.1/1.2/c3!22}
+      \filldraw[fill=\c, draw=white, line width=0.8pt] (\x,\y) rectangle ++(0.55,0.6);
+    \draw[<->, cInk, line width=0.9pt] (0.72,1.5) to[bend left=50] (1.27,0.9);
+    \node[ttl] at (1.5,2.45) {۵. جای سوخت};
+    \node[sml] at (1.5,-0.6) {کدام مجموعه کنار تله شار باشد؟};
+  \end{scope}
+  % 6 size and design
+  \begin{scope}[shift={(0,-4.8)}]
+    \filldraw[fill=c4!22, draw=c4] (0.35,0.5) rectangle ++(0.9,0.9); \filldraw[fill=c4!10, draw=c4] (1.65,0.15) rectangle ++(1.25,1.6);
+    \fill[c1!55] (0.7,0.85) rectangle ++(0.2,0.2); \fill[c1!55] (2.17,0.85) rectangle ++(0.2,0.2);
+    \node[ttl] at (1.5,2.45) {۶. اندازه قلب و طراحی};
+    \node[sml] at (1.5,-0.6) {در قلب کوچک‌تر چه چیزی بهتر و چه چیزی بدتر می‌شود؟};
+  \end{scope}
+  \draw[flowinfo] (10.2,0.95) -- (8.7,0.95); \draw[flowinfo] (4.9,0.95) -- (3.4,0.95);
+  \draw[flowinfo] (10.2,-3.85) -- (8.7,-3.85); \draw[flowinfo] (4.9,-3.85) -- (3.4,-3.85);
+\end{tikzpicture}}
+\end{document}

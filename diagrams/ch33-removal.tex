@@ -1,0 +1,16 @@
+% Chapter 33: removal cross section of concrete against hydrogen (data/ch33-removal.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=60mm, xmin=0, xmax=4, ymin=0, ymax=0.15, ytick={0,0.05,0.1,0.15}, yticklabels={$0$,$0.05$,$0.10$,$0.15$}, xlabel={هیدروژن بتن (درصد جرمی)}, ylabel={$\Sigma_R$ ($\mathrm{cm^{-1}}$)}]
+    \fill[c3!14] (axis cs:0.5,0) rectangle (axis cs:1.0,0.15);
+    \node[note, anchor=south west] at (axis cs:1.05,0.128) {بیشتر بتن‌های معمولی};
+    \addplot[s1] table[x=H_wt_pct, y=sigma, col sep=comma] {data/ch33-removal.csv};
+    \draw[sLimit] (axis cs:0,0.0810) -- (axis cs:4,0.0810);
+    \node[note, anchor=north] at (axis cs:2,0.079) {بدون هیدروژن: $0.081$};
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] coordinates {(0.5,0.08748) (2.2,0.10952)};
+    \node[note, anchor=south east] at (axis cs:2.2,0.112) {$0.110$};
+    \node[note, anchor=south] at (axis cs:0.5,0.090) {$0.087$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 33: three G-P fits of the same data, concrete 1 MeV, inside and outside the fitted range.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=22, ymin=0, ymax=105, xlabel={عمق $X$ (پویش آزاد میانگین)}, ylabel={ضریب انباشت $B$}]
+    \addplot[s1] table[x=x, y=d2, col sep=comma] {data/ch33-gpdeg.csv};
+    \addplot[s2] table[x=x, y=free, col sep=comma] {data/ch33-gpdeg.csv};
+    \addplot[s3] table[x=x, y=dm2, col sep=comma] {data/ch33-gpdeg.csv};
+    \addplot[only marks, mark=o, mark size=1.7pt, color=cInk] table[x=x, y=B, col sep=comma] {data/ch33-gpdeg-pub.csv};
+    \draw[sLimit] (axis cs:10,0) -- (axis cs:10,100);
+    \node[note, anchor=south east] at (axis cs:9.8,85) {بازه برازش};
+    \node[note, anchor=south west] at (axis cs:10.2,85) {برون‌یابی};
+    \node[note, anchor=west] at (axis cs:20.1,96.1) {$d=0.13$};
+    \node[note, anchor=west] at (axis cs:20.1,75.1) {$d=2$};
+    \node[note, anchor=west] at (axis cs:20.1,48.7) {$d=-2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

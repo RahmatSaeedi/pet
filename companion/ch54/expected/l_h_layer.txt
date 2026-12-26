@@ -1,0 +1,21 @@
+one room, the smoke layer of a growing fire and of the small fire
+small fire: plume flow at 3.0 m .. 1.826 kg/s
+small fire: plume flow at 2.1 m .. 1.008 kg/s
+small fire: plume flow at 2.0 m .. 0.929 kg/s
+small fire: plume flow at 1.0 m .. 0.293 kg/s
+   volume of cold air per second at 2.0 m .. 0.774 m3/s
+coefficient from the dimensional form .. 0.0713
+second coefficient ............... 0.0272
+growth     closed s  zone s  closed over zone %
+---------  --------  ------  ------------------
+slow          130.4   128.9                 1.2
+medium         98.9    96.4                 2.5
+fast           75.2    72.0                 4.5
+ultrafast      56.9    52.9                 7.6
+floor twice as large ............. 106.0 s
+no expansion ..................... 75.5 s
+fast fire when the layer is at 2 m .. 244 kW
+air in the closed room ........... 230 kg
+heat that air can support ........ 691 MJ
+fast fire has used all of it after .. 353 s
+fast fire would reach the door limit at .. 304 s

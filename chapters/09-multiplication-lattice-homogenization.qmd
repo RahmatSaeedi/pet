@@ -1,0 +1,56 @@
+# تکثیر نوترون، فیزیک شبکه و همگن‌سازی {#sec-ch09}
+
+<!--
+  Chapter 9 (v5, readability rewrite). Plan and log: outline/plans/ch09-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch09/.
+-->
+
+{{< include /chapters/09/_09-a-goals.qmd >}}
+
+## نظریه {#sec-ch09-theory}
+
+{{< include /chapters/09/_09-b-cycle.qmd >}}
+
+{{< include /chapters/09/_09-c-four.qmd >}}
+
+{{< include /chapters/09/_09-e-cell.qmd >}}
+
+{{< include /chapters/09/_09-f-selfshield.qmd >}}
+
+{{< include /chapters/09/_09-g-lumping.qmd >}}
+
+{{< include /chapters/09/_09-h-homog.qmd >}}
+
+{{< include /chapters/09/_09-d-leakage.qmd >}}
+
+{{< include /chapters/09/_09-i-moderation.qmd >}}
+
+{{< include /chapters/09/_09-j-conversion.qmd >}}
+
+{{< include /chapters/09/_09-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch09-examples}
+
+{{< include /chapters/09/_09-m-examples.qmd >}}
+
+{{< include /chapters/09/_09-n-examples-extra.qmd >}}
+
+{{< include /chapters/09/_09-o-examples-extra.qmd >}}
+
+{{< include /chapters/09/_09-p-examples-extra.qmd >}}
+
+{{< include /chapters/09/_09-u-homayoun.qmd >}}
+
+{{< include /chapters/09/_09-w-pitfalls.qmd >}}
+
+{{< include /chapters/09/_09-w2-summary.qmd >}}
+
+{{< include /chapters/09/_09-x-exercises.qmd >}}
+
+{{< include /chapters/09/_09-v1-data.qmd >}}
+
+{{< include /chapters/09/_09-v-tools.qmd >}}
+
+{{< include /chapters/09/_09-y-references.qmd >}}
+
+{{< include /chapters/09/_09-z-scope.qmd >}}

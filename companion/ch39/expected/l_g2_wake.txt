@@ -1,0 +1,20 @@
+building cross-section A ......... 450 m2
+added variance c A / pi .......... 71.62 m2
+equivalent sigma floor sqrt(c A/pi) .. 8.463 m
+
+class   x m     sy    sz   sy_e  sz_e  bare/wake
+-----  ----  -----  ----  -----  ----  ---------
+C       100   10.9   7.9   13.8  11.6       1.85
+C       300   32.5  23.3   33.6  24.8       1.10
+C      1000  104.9  73.0  105.2  73.5       1.01
+D       100    8.0   5.6   11.6  10.1       2.65
+D       300   23.6  14.9   25.1  17.2       1.22
+D      1000   76.3  37.9   76.7  38.9       1.03
+E       100    6.0   2.9   10.4   9.0       5.33
+E       300   17.7   8.3   19.7  11.8       1.59
+E      1000   57.2  23.1   57.8  24.6       1.08
+F       100    4.0   1.6    9.4   8.6      13.01
+F       300   11.8   4.4   14.5   9.5       2.66
+F      1000   38.1  12.3   39.1  14.9       1.24
+bare/wake = ground chi/Q of the unmodified plume over the wake one
+(ground release, u = 5.0 m/s in both)

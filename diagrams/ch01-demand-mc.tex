@@ -1,0 +1,22 @@
+% Chapter 1: fourteen sampled worlds, the P10-P90 band and the median of
+% 20000 worlds, with the capacity of two scanners.
+% Data: diagrams/data/ch01-demand-mc.csv (we5_mc.py), ch01-worlds.csv (figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=126mm, height=74mm, xmin=1, xmax=10.2, ymin=0, ymax=8200,
+      xlabel={سال بهره‌برداری}, ylabel={اسکن در سال},
+      xtick={1,...,10}, ytick={0,2000,4000,6000,8000}]
+    \addplot[name path=lo, draw=none] table[x=year, y=p10, col sep=comma] {data/ch01-demand-mc.csv};
+    \addplot[name path=hi, draw=none] table[x=year, y=p90, col sep=comma] {data/ch01-demand-mc.csv};
+    \addplot[c1!16] fill between[of=lo and hi];
+    \foreach \j in {0,...,13}{\addplot[draw=cMuted!75, line width=0.45pt] table[x=year, y=w\j, col sep=comma] {data/ch01-worlds.csv};}
+    \addplot[s5] table[x=year, y=cap2, col sep=comma] {data/ch01-demand-mc.csv};
+    \addplot[s1, line width=1.8pt] table[x=year, y=p50, col sep=comma] {data/ch01-demand-mc.csv};
+    \node[anchor=south west, text=c5, font=\footnotesize] at (axis cs:1.05,4500) {ظرفیت دو اسکنر};
+    \node[anchor=west, text=cInkB, font=\footnotesize] at (axis cs:1.05,7700) {هر خط نازک: یک دهه ممکن};
+    \node[anchor=west, text=c1, font=\footnotesize] at (axis cs:1.05,7050) {نوار آبی: از صدک ۱۰ تا صدک ۹۰};
+    \node[anchor=west, text=c1, font=\footnotesize\bfseries] at (axis cs:1.05,6400) {خط پررنگ: میانه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,24 @@
+% Chapter 9: one square per neutron. Where 1000 neutrons of the ANL LEU core
+% end (end of cycle, TECDOC-233 F-1 Table 12): fuel nuclides 557, water outside
+% the elements and graphite 229, left 85, water inside 55, Xe/Sm/fission
+% products 51, aluminium 23. Source: companion/ch09/expected/story.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=2.35mm, y=2.35mm, font=\small]
+  \foreach \i in {0,...,999} {
+    \pgfmathtruncatemacro{\col}{\i/20}
+    \pgfmathtruncatemacro{\row}{\i-20*\col}
+    \pgfmathtruncatemacro{\g}{(\i<557) ? 0 : ((\i<786) ? 1 : ((\i<871) ? 2 : ((\i<926) ? 3 : ((\i<977) ? 4 : 5))))}
+    \ifcase\g \def\fc{c2!70}\or \def\fc{c1!55}\or \def\fc{c5!80}\or \def\fc{c1!25}\or \def\fc{c4!55}\or \def\fc{cRule}\fi
+    \fill[\fc] ({49-\col},{-\row}) rectangle ++(0.82,0.82);
+  }
+  \foreach \x/\n in {36/۵۵۷, 16.5/۲۲۹, 8.6/۸۵, 5.1/۵۵, 2.5/۵۱, 0.6/۲۳}
+    { \node[anchor=south, text=cInk, align=center, font=\small] at (\x,1.4) {\textbf{\n}}; }
+  \node[anchor=north, text=cInk, align=center] at (36,-19.6) {سوخت};
+  \node[anchor=north, text=cInk, align=center] at (16.5,-19.6) {آب و گرافیت\\ بیرون مجموعه‌ها};
+  \node[anchor=north, text=cInk, align=center] at (8.9,-19.6) {نشت};
+  \draw[cInkB, line width=0.4pt] (5.1,-19.4) -- (5.1,-23.5) ; \node[note, anchor=north] at (5.6,-23.5) {آب میان صفحه‌ها};
+  \draw[cInkB, line width=0.4pt] (2.5,-19.4) -- (2.5,-20.6) -- (-1.2,-20.6); \node[note, anchor=east] at (-1.4,-20.6) {زنون و دیگر\\ فراورده‌های شکافت};
+  \draw[cInkB, line width=0.4pt] (0.4,-10) -- (-1.2,-10); \node[note, anchor=east] at (-1.4,-10) {آلومینیم};
+\end{tikzpicture}}
+\end{document}

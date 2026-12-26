@@ -1,0 +1,22 @@
+% Chapter 9: sensitivity coefficients of k_inf of the LEU cell
+% (companion/ch09/expected/sensitivity.txt): percent in k per percent in input.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, width=108mm, height=72mm, bar width=4.4mm, xmin=-0.3, xmax=1.12, ymin=-0.6, ymax=6.6,
+      ymajorgrids=false, xmajorgrids=true, xlabel={درصد تغییر $k_\infty$ به ازای یک درصد تغییر ورودی}, xtick={-0.2,0,0.2,0.4,0.6,0.8,1.0},
+      ytick={0,1,2,3,4,5,6}, yticklabel pos=right, yticklabel style={font=\small, text=cInk, align=left},
+      yticklabels={{جذب در آلومینیم}, {جذب در آب}, {توان کندکنندگی}, {انتگرال تشدید}, {گیراندازی اورانیم ۲۳۵}, {شکافت اورانیم ۲۳۵}, {نوترون در هر شکافت}}]
+    \addplot[fill=c1!60, draw=none, bar shift=0pt] coordinates {(1.0,6) (0.241,5) (0.069,2)};
+    \addplot[fill=c5!65, draw=none, bar shift=0pt] coordinates {(-0.131,4) (-0.069,3) (-0.062,1) (-0.018,0)};
+    \draw[cInkB, line width=0.6pt] (axis cs:0,-0.6) -- (axis cs:0,6.6);
+    \node[note, anchor=west] at (axis cs:1.01,6) {$1.00$};
+    \node[note, anchor=west] at (axis cs:0.25,5) {$0.24$};
+    \node[note, anchor=west] at (axis cs:0.08,2) {$0.07$};
+    \node[note, anchor=west] at (axis cs:0.01,4) {$-0.13$};
+    \node[note, anchor=west] at (axis cs:0.01,3) {$-0.07$};
+    \node[note, anchor=west] at (axis cs:0.01,1) {$-0.06$};
+    \node[note, anchor=west] at (axis cs:0.01,0) {$-0.02$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

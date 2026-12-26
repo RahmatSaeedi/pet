@@ -1,0 +1,20 @@
+% Chapter 13: reactivity change relative to 38 C for the three separate
+% effects of the ANL LEU tables (water temperature at constant density,
+% water density as a function of temperature, fuel temperature) and their
+% sum, against temperature. Data: diagrams/data/ch13-coeffs.csv
+% (coeff_tables.py), pcm.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=20, xmax=100, ymin=-2400, ymax=500,
+      xlabel={دما ($^\circ\mathrm{C}$)}, ylabel={تغییر واکنش‌پذیری از $38^\circ\mathrm{C}$ ($\mathrm{pcm}$)},
+      xtick={20,38,50,60,75,100}, ytick={-2000,-1500,-1000,-500,0,500}]
+    \addplot[s1] table[x=T, y=wt, col sep=comma] {data/ch13-coeffs.csv};
+    \addplot[s2] table[x=T, y=wd, col sep=comma] {data/ch13-coeffs.csv};
+    \addplot[s3] table[x=T, y=dop, col sep=comma] {data/ch13-coeffs.csv};
+    \addplot[s4] table[x=T, y=sum, col sep=comma] {data/ch13-coeffs.csv};
+    \legend{{دمای آب}, {چگالی آب}, {دمای سوخت}, {جمع هم‌دما}}
+    \draw[sLimit] (axis cs:38,-2400) -- (axis cs:38,500);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

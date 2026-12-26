@@ -1,0 +1,29 @@
+% Ten events, two counters with a dead time of 2 s; scale 2.7 mm per second.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=2.7mm, y=1mm]
+  \foreach \x/\h in {3.0/1,4.1/0,9.5/1,16.0/1,17.2/0,18.8/1,25.0/1,33.5/1,35.0/0,43.0/1}
+    {\draw[c1, line width=1.6pt] (\x,32) -- (\x,38);}
+  \draw[cInkB, line width=0.6pt] (0,32) -- (48,32);
+  % non-paralyzable
+  \foreach \x in {3.0,9.5,16.0,18.8,25.0,33.5,43.0}
+    {\fill[c2!28] (\x,16) rectangle (\x+2,20); \draw[c3, line width=1.8pt] (\x,16) -- (\x,23);}
+  \foreach \x in {4.1,17.2,35.0} {\node[text=c5, font=\footnotesize] at (\x,22.5) {$\times$};}
+  \draw[cInkB, line width=0.6pt] (0,16) -- (48,16);
+  % paralyzable
+  \fill[c2!28] (3.0,0) rectangle (6.1,4); \fill[c2!28] (9.5,0) rectangle (11.5,4);
+  \fill[c2!28] (16.0,0) rectangle (20.8,4); \fill[c2!28] (25.0,0) rectangle (27,4);
+  \fill[c2!28] (33.5,0) rectangle (37,4); \fill[c2!28] (43,0) rectangle (45,4);
+  \foreach \x in {3.0,9.5,16.0,25.0,33.5,43.0} {\draw[c3, line width=1.8pt] (\x,0) -- (\x,7);}
+  \foreach \x in {4.1,17.2,18.8,35.0} {\node[text=c5, font=\footnotesize] at (\x,6.5) {$\times$};}
+  \draw[flow, draw=cInkB, line width=0.6pt] (0,0) -- (49.5,0);
+  \foreach \x in {0,10,20,30,40} {\draw[cInkB] (\x,0) -- (\x,-1.2); \node[note] at (\x,-4) {$\x$};}
+  \node[note, anchor=west] at (46,-4) {زمان ($\mathrm{s}$)};
+  \node[anchor=west, align=right] at (50,35) {\textbf{رسیده‌اند: ۱۰}};
+  \node[anchor=west, align=right] at (50,18.5) {\textbf{فلج‌نشونده: ۷}};
+  \node[anchor=west, align=right] at (50,4) {\textbf{فلج‌شونده: ۶}};
+  \fill[c2!28] (0,-13) rectangle (2,-10); \node[note, anchor=west] at (2.4,-11.5) {زمان مرده};
+  \draw[c3, line width=1.8pt] (13,-13) -- (13,-10); \node[note, anchor=west] at (13.5,-11.5) {ثبت شد};
+  \node[text=c5, font=\footnotesize] at (23,-11.5) {$\times$}; \node[note, anchor=west] at (23.6,-11.5) {ثبت نشد};
+\end{tikzpicture}}
+\end{document}

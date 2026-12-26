@@ -1,0 +1,19 @@
+% Chapter 2: synthetic sleeve measurement, ln Q against wall thickness with the
+% least-squares line extrapolated to zero thickness.
+% Data: diagrams/data/ch02-sleeves.csv (companion/ch02/sleeves.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=122mm, height=66mm, xmin=-0.35, xmax=7, ymin=7.3, ymax=7.75,
+      xlabel={ضخامت آلومینیم $X$ ($\mathrm{mm}$)}, ylabel={لگاریتم آهنگ شمارش، $\ln Q$},
+      xtick={0,1.25,2.5,3.75,5,6.25}, ytick={7.3,7.4,7.5,7.6,7.7}]
+    \draw[cInkB, line width=0.5pt] (axis cs:0,7.3) -- (axis cs:0,7.75);
+    \addplot[c1, line width=1.2pt, domain=1.25:6.6, samples=2] {7.6632-0.04734*x};
+    \addplot[c1, line width=1.2pt, densely dashed, domain=0:1.25, samples=2] {7.6632-0.04734*x};
+    \addplot[only marks, mark=*, mark size=2.6pt, c2] table[x=X, y=lnR, col sep=comma] {data/ch02-sleeves.csv};
+    \addplot[only marks, mark=o, mark size=3.4pt, line width=1pt, c5] coordinates {(0,7.6632)};
+    \node[text=cInk, font=\small, anchor=west] at (axis cs:0.25,7.712) {برون‌یابی: $Q_0=2129$};
+    \node[text=cInk, font=\small, anchor=west] at (axis cs:3.9,7.56) {شیب: $-2\mu$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+% Chapter 16, lesson h-vr: cost of a history and figure of merit of three
+% methods, 30 cm of water. Numbers: companion/ch16/expected/l_vr.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=60mm, height=58mm, name=a, ybar, bar width=7mm, ymin=0, ymax=1100, xmin=0.4, xmax=3.6,
+      xtick={1,2,3}, xticklabels={آنالوگ, گیراندازی\\ضمنی, تقسیم\\ذره}, xticklabel style={font=\scriptsize, text=cInk, text width=16mm, align=center},
+      ylabel={رویداد برای هر تاریخچه}, ytick={0,500,1000}]
+    \addplot[fill=c1!35, draw=c1] coordinates {(1,80.6) (2,133.5) (3,1018.8)};
+    \node[note, anchor=south, text=cInk] at (axis cs:1,85) {$81$}; \node[note, anchor=south, text=cInk] at (axis cs:2,140) {$134$};
+    \node[note, anchor=south, text=cInk] at (axis cs:3,1021) {$1019$};
+  \end{axis}
+  \begin{axis}[bookplot, width=60mm, height=58mm, at={(a.south east)}, anchor=south west, xshift=20mm, ybar, bar width=7mm, ymin=0, ymax=165, xmin=0.4, xmax=3.6,
+      xtick={1,2,3}, xticklabels={آنالوگ, گیراندازی\\ضمنی, تقسیم\\ذره}, xticklabel style={font=\scriptsize, text=cInk, text width=16mm, align=center},
+      ylabel={عدد شایستگی}, ytick={0,50,100,150}]
+    \addplot[fill=c3!35, draw=c3] coordinates {(1,80.7) (2,63.6) (3,141.6)};
+    \node[note, anchor=south, text=cInk] at (axis cs:1,82) {$81$}; \node[note, anchor=south, text=cInk] at (axis cs:2,65) {$64$};
+    \node[note, anchor=south, text=cInk] at (axis cs:3,143) {$142$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

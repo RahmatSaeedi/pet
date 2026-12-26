@@ -1,0 +1,22 @@
+WE 27-5: chain build-up, F = 1e15 fissions/s (U-235)
+T d  Mo-99 Ci   dev %  I-131 Ci   dev %
+---  --------  ------  --------  ------
+1       367.8  -0.104      55.2  -14.65
+3       876.4  -0.026     164.0   -8.06
+5      1183.4  -0.012     259.5   -5.28
+7      1368.7  -0.006     341.4   -3.67
+dev = atoms present against the cumulative-yield value, in %
+on the cumulative-yield base
+
+I-131 after the end of a 5 d irradiation (free decay of the chain)
+h after EOB  I-131 Ci  ratio to EOB
+-----------  --------  ------------
+0               259.5        1.0000
+6               258.7        0.9966
+12              254.9        0.9820
+24              247.0        0.9515
+48              230.4        0.8877
+72              213.7        0.8233
+120             181.9        0.7010
+maximum I-131 after EOB at ....... 1.50 h
+activity there ................... 260.9 Ci

@@ -1,0 +1,8 @@
+beta of the meat (teaching) ...... -5.0e-04 1/K
+reference temperature ............ 50.0 C
+case                     T_s C  drop k0 K  drop k(T) K  rel. change  1st order
+----------------------  ------  ---------  -----------  -----------  ---------
+mean plate               56.77     0.5846       0.5867     +0.00355   +0.00353
+spec hot spot            78.00     1.4732       1.4947     +0.01458   +0.01437
+3 x hot spot (thought)  148.36     4.4197       4.6540     +0.05301   +0.05028
+1st order = -beta [(T_s - T_r) + d/2]: k at the midpoint of the meat

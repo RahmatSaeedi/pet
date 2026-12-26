@@ -1,0 +1,20 @@
+% Chapter 33: geometry of a line source with a slab shield.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[c2, line width=2.4pt] (8,-3) -- (8,3);
+  \fill[cFill] (5.2,-3) rectangle (6.2,3); \draw[cInkB] (5.2,-3) rectangle (6.2,3);
+  \fill[c3] (0,0) circle (3pt);
+  \draw[cInkB, line width=0.6pt, dash pattern=on 4pt off 2pt] (8,0) -- (0,0);
+  \draw[flow, draw=c1] (8,2.2) -- (0.12,0.03);
+  \draw[flow, draw=c1!50] (8,-3) -- (0.12,-0.04);
+  \draw[cInk, line width=1.6pt] (8.15,2.05) -- (8.15,2.4);
+  \node[note, anchor=west] at (8.25,2.22) {$\mathrm{d}x$};
+  \node[note, anchor=south] at (8,3.1) {چشمه خطی، $S_L$ بر واحد طول};
+  \node[note, anchor=south] at (5.7,3.1) {حفاظ $t$};
+  \draw[cInkB] (2.4,0) arc (0:15.4:2.4); \node[note] at (2.85,0.36) {$\theta$};
+  \node[note, anchor=north] at (0,-0.2) {نقطه $P$};
+  \draw[dimline] (8,-3.5) -- (0,-3.5); \node[note, anchor=north] at (4,-3.55) {$a$};
+  \node[note, anchor=south, rotate=15.4] at (3.6,1.1) {$r=a/\cos\theta$};
+\end{tikzpicture}}
+\end{document}

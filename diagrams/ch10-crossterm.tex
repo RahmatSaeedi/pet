@@ -1,0 +1,20 @@
+% Chapter 10, lesson c-onevstwo: k of a bare cylinder (H_ext = 76 cm, fresh
+% fuel) from two groups, from modified one-group theory, and from a purely
+% thermal one-group theory. Data: diagrams/data/ch10-crossterm.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=9, xmax=60, ymin=0.2, ymax=1.8,
+      xtick={10,20,...,60}, ytick={0.4,0.8,1.2,1.6},
+      xlabel={شعاع قلب برهنه $R$ (cm)}, ylabel={$k$}]
+    \addplot[s4] table[x=r, y=k1, col sep=comma] {data/ch10-crossterm.csv};
+    \addplot[s5] table[x=r, y=km, col sep=comma] {data/ch10-crossterm.csv};
+    \addplot[sInk] table[x=r, y=k2, col sep=comma] {data/ch10-crossterm.csv};
+    \legend{تک‌گروهی با $L_2^2$, تک‌گروهی اصلاح‌شده با $M^2$, دوگروهی}
+    \draw[sLimit] (axis cs:22.72,0.2) -- (axis cs:22.72,1.45);
+    \node[note, anchor=west] at (axis cs:23.2,0.35) {شعاع قلب رآکتور همایون};
+    \node[note, anchor=west] at (axis cs:26.5,0.75) {خطا در $15\ \mathrm{cm}$: $+2.8\,\%$};
+    \draw[cInkB, line width=0.4pt] (axis cs:26.3,0.75) -- (axis cs:15.2,0.70);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

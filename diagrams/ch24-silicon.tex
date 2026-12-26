@@ -1,0 +1,17 @@
+% Chapter 24: silicon made from aluminium by thermal-neutron capture against years
+% at the design year (301.4 full-power days) at three Chapter 6 teaching positions; horizontal
+% line: Si at 1e23 n/cm2 thermal. Data: diagrams/data/ch24-silicon.csv (lessons_d.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=40, ymin=0, ymax=4,
+      xlabel={سال‌های کار (سال طرح مفهومی)}, ylabel={سیلیسیم (درصد جرمی)}, legend columns=3]
+    \addplot[s1] table[x=years, y=trap, col sep=comma] {data/ch24-silicon.csv};
+    \addplot[s2] table[x=years, y=reflector, col sep=comma] {data/ch24-silicon.csv};
+    \addplot[s3] table[x=years, y=incore, col sep=comma] {data/ch24-silicon.csv};
+    \addplot[sLimit, domain=0:40, forget plot] {2.375};
+    \legend{تله شار, بازتابنده گرافیتی, درون قلب}
+    \node[note, anchor=south west] at (axis cs:0.6,2.42) {شار انتگرالی $10^{23}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

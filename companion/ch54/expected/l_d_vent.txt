@@ -1,0 +1,18 @@
+Opening flow and ventilation-limited burning (A-1063)
+neutral plane height / H ......... 0.4076
+coefficient k in m_in = k W H^1.5 .. 0.5299 kg/s/m^2.5
+door W H^1.5 ..................... 2.7389 m^2.5
+air inflow ....................... 1.4515 kg/s
+ventilation-limited Q ............ 4354.4 kW
+burn-out time of the load ........ 35.19 min
+
+sensitivity to the gas temperature (one thing varies)
+T gas K    zn/H       k
+-------  ------  ------
+700      0.4280  0.5294
+900      0.4076  0.5299
+1100     0.3916  0.5204
+
+door width x0.5: Q ............... 2177.2 kW
+door width x1.0: Q ............... 4354.4 kW
+door width x2.0: Q ............... 8708.7 kW

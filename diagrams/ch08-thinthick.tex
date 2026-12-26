@@ -1,0 +1,20 @@
+% Chapter 8: the flux around the 6.67 eV resonance for the same atom in three
+% neighbourhoods (10, 837 and 1e5 b of other scattering per atom).
+% Data: diagrams/data/ch08-thinthick.csv (companion/ch08/figdata.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, height=66mm, xmin=5.6, xmax=7.8, ymin=0, ymax=1.05,
+      xtick={5.6,6.0,...,7.6}, xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1},
+      ytick={0,0.25,...,1},
+      xlabel={انرژی نوترون ($\mathrm{eV}$)}, ylabel={نسبت شار به شار دور از تشدید}]
+    \addplot[s2] table[x=E, y=thin, col sep=comma] {data/ch08-thinthick.csv};
+    \addplot[s1] table[x=E, y=mix, col sep=comma] {data/ch08-thinthick.csv};
+    \addplot[s5] table[x=E, y=thick, col sep=comma] {data/ch08-thinthick.csv};
+    \node[note, anchor=south] at (axis cs:6.05,1.0) {$124\ \mathrm{b}$};
+    \node[note, anchor=west] at (axis cs:6.80,0.55) {$29\ \mathrm{b}$};
+    \node[note, anchor=west] at (axis cs:7.15,0.30) {$3.9\ \mathrm{b}$};
+    \legend{نمونه بسیار رقیق, مخلوط قلب همایون, سوخت ضخیم}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

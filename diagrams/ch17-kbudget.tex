@@ -1,0 +1,13 @@
+% Chapter 17: budget of k of the teaching slab; squares whose area is the
+% share of the variance (expected/l_kbudget.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x/\u/\cc/\t in {11.6/1.500/c2/{مدل}, 8.2/0.873/c1/{داده هسته‌ای}, 5.4/0.657/c2/{فاصله دو صفحه}, 3.0/0.126/c2/{جرم اورانیم ۲۳۵}, 1.0/0.046/c3/{دمای آب}, -0.9/0.030/c3/{آمار}} {
+    \pgfmathsetmacro{\s}{1.75*\u}
+    \filldraw[fill=\cc!45, draw=\cc] ({\x-\s/2},0) rectangle ++(\s,\s);
+    \node[note, text=cInk, text width=19mm] at (\x,-0.5) {\t}; \node[note] at (\x,-1.15) {$\u\%$};
+  }
+  \node[anchor=east, text=cInk] at (6.9,2.35) {مساحت هر مربع با سهم آن در واریانس متناسب است};
+\end{tikzpicture}}
+\end{document}

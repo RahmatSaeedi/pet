@@ -1,0 +1,17 @@
+% Chapter 24: helium in steel in two steps: Ni-58 to Ni-59, then Ni-59 to Fe-56 and
+% helium-4. Right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{nn/.style={blk, minimum width=24mm, minimum height=13mm, align=center}}
+  \node[nn, draw=c1, fill=c1!9] (a) at (10.4,0) {$^{58}\mathrm{Ni}$\\از آغاز در فولاد};
+  \node[nn, draw=c4, fill=c4!10] (b) at (5.2,0) {$^{59}\mathrm{Ni}$\\ساخته می‌شود};
+  \node[nn] (c) at (0,0.95) {$^{56}\mathrm{Fe}$\\آهن};
+  \node[nn, draw=c2, fill=c2!14] (d) at (0,-0.95) {$^{4}\mathrm{He}$\\هلیم};
+  \draw[flow] (a) -- node[note, above] {یک نوترون} node[note, below] {$4.37\ \mathrm{b}$} (b);
+  \draw[flow] (b.west) -- ++(-0.5,0) |- (c.east);
+  \draw[flow] (b.west) -- ++(-0.5,0) |- (d.east);
+  \node[note] at (2.5,0.0) {یک نوترون دیگر}; \node[note] at (2.5,-0.48) {$12.4\ \mathrm{b}$};
+  \node[note] at (7.8,-1.25) {گام ۱}; \node[note] at (2.5,-1.5) {گام ۲};
+\end{tikzpicture}}
+\end{document}

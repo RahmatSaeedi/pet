@@ -1,0 +1,19 @@
+Ar-41 in a ventilated volume (production read from Chapter 32)
+production rate, integrated ...... 5.0469e+08 1/s
+production rate, axis disc ....... 5.9484e+08 1/s
+disc / integrated - 1 ............ 0.1786
+decay constant ................... 1.0540e-04 1/s
+ventilation v .................... 2.7778e-04 1/s
+
+steady activity in the volume .... 1.3882e+08 Bq
+concentration in the volume ...... 2.7764e+04 Bq/m3
+release rate through ventilation .. 3.8561e+04 Bq/s
+release per year (8000 h) ........ 1.1106e+12 Bq
+fraction of produced atoms that decay inside .. 0.2751
+fraction vented before decaying .. 0.7249
+
+release if the disc value were used .. 4.5449e+04 Bq/s
+hours to 95 % of saturation ...... 2.172 h
+time constant 1/(lam + v) ........ 43.5 min
+argon-41 atoms in the hall ....... 1.317e+12
+their mass ....................... 89.7 pg

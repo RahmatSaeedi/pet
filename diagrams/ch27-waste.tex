@@ -1,0 +1,20 @@
+% Chapter 27: activity of one weekly batch of the world (Ci) against time after the end of irradiation; 5 d irradiation, 12 h to EOP. Data: data/ch27-waste.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, legend columns=4, xmin=0.1, xmax=20000, ymin=0.1, ymax=200000, height=78mm,
+      xtick={0.1,1,10,100,1000,10000}, xticklabels={$0.1$,$1$,$10$,$100$,$1000$,$10\,000$},
+      ytick={0.1,1,10,100,1000,10000,100000}, yticklabels={$0.1$,$1$,$10$,$100$,$1000$,$10^4$,$10^5$},
+      xlabel={روز پس از پایان تابش}, ylabel={فعالیت (کوری)}, clip=true]
+    \addplot[s1, mark=none] table[x=day, y=mo, col sep=comma] {data/ch27-waste.csv};
+    \addplot[s2, mark=none] table[x=day, y=xe, col sep=comma] {data/ch27-waste.csv};
+    \addplot[s3, mark=none] table[x=day, y=i, col sep=comma] {data/ch27-waste.csv};
+    \addplot[s4, mark=none] table[x=day, y=sr89, col sep=comma] {data/ch27-waste.csv};
+    \addplot[draw=cInk, line width=1.1pt, mark=none] table[x=day, y=ce, col sep=comma] {data/ch27-waste.csv};
+    \addplot[draw=cInkB, line width=0.9pt, densely dotted, mark=none] table[x=day, y=pm, col sep=comma] {data/ch27-waste.csv};
+    \addplot[s5, mark=none, line width=1.4pt] table[x=day, y=long, col sep=comma] {data/ch27-waste.csv};
+    \legend{مولیبدن ۹۹, زنون ۱۳۳, ید ۱۳۱, استرانسیم ۸۹, سریم ۱۴۴, پرومتیم ۱۴۷, سزیم ۱۳۷ و استرانسیم ۹۰}
+    \node[note, anchor=south west] at (axis cs:0.13,55) {$45$ کوری، پایان تابش};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

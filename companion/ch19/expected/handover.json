@@ -1,0 +1,95 @@
+{
+ "note": "Chapter 19 hand-over; teaching results, not design values. h is Chapter 21's mean-channel value (h_mean_ch20_W_m2K) and the channel flow Chapter 20's velocity, both read by name. He_m = extrapolated height (D-909; Ht_m is an alias). s is measured from the core midplane along the (downward) flow; inlet at s = -H/2.",
+ "deposit_share_plate": 0.955,
+ "q3_mean_meat_W_m3": 899062320.3640532,
+ "q3_mean_meat_all_power_W_m3": 941426513.4702128,
+ "qpp_mean_W_m2": 229260.89169283363,
+ "qpp_mean_all_power_W_m2": 240063.7609349043,
+ "qpp_spec_hot_spot_W_m2": 577737.4470659407,
+ "spec_product": 2.52,
+ "F_RL_film_water_trap": 2.1,
+ "F_RL_water_rise_water_trap": 1.9,
+ "heated_area_m2": 41.6556,
+ "meat_half_thickness_m": 0.000255,
+ "clad_thickness_m": 0.00038,
+ "k_meat_W_mK": 50.0,
+ "k_clad_W_mK": 180.0,
+ "k_oxide_W_mK": 2.2499555,
+ "k_oxide_sigma_W_mK": 0.346147,
+ "R_meat_m2K_W": 2.55e-06,
+ "R_clad_m2K_W": 2.1111111111111114e-06,
+ "R_oxide_per_um_m2K_W": 4.4445323474175376e-07,
+ "oxide_band_source": "Ch 24 (D-912): Pawel lower, Griess upper; U-230 open",
+ "oxide_band_hot_cycle_um": [
+  0.115,
+  11.87
+ ],
+ "oxide_band_hot_life_um": [
+  0.729,
+  82.86
+ ],
+ "oxide_mixed_ref_hot_um": [
+  16.73,
+  116.83
+ ],
+ "H_m": 0.6,
+ "He_m": 0.76,
+ "Ht_m": 0.76,
+ "F_z_cosine": 1.311143748055758,
+ "h_W_m2K": 17011.17865075387,
+ "Wcp_W_K": 1038815.0996151174,
+ "v_channel_m_s": 3.064085485114426,
+ "provisional_h_W_m2K": 17011.17865075387,
+ "provisional_Wcp_W_K": 1038815.0996151174,
+ "channels": 551,
+ "W_channel_kg_s": 0.4511405462576663,
+ "cp_J_kgK": 4179.023311459958,
+ "tau_plate_s": 0.0869,
+ "Bi_plate": 0.12267,
+ "plate_heat_capacity_J_K": 60168.041789184,
+ "mean_channel_rise_K": 9.626352181158143,
+ "T_in_C": 38,
+ "plates": {
+  "mean plate": {
+   "F_RL": 1.0,
+   "F_z": 1.311143748055758,
+   "He_m": 0.76,
+   "Ht_m": 0.76,
+   "q0_W_m2": 300593.9848167471,
+   "T_out_C": 47.62635218115814,
+   "s_wall_max_m": 0.06783386259395574,
+   "T_wall_max_C": 61.20174025713861,
+   "s_meat_max_m": 0.06308140359336835,
+   "T_meat_max_C": 62.55192949579617
+  },
+  "spec hot plate": {
+   "F_RL": 1.4,
+   "F_z": 1.500191340965803,
+   "He_m": 0.63,
+   "Ht_m": 0.63,
+   "q0_W_m2": 481509.28635556286,
+   "T_out_C": 51.476893053621396,
+   "s_wall_max_m": 0.04699404235028024,
+   "T_wall_max_C": 73.8393209754145,
+   "s_meat_max_m": 0.04365367986296553,
+   "T_meat_max_C": 76.02668471868016
+  },
+  "ANL limiting plate": {
+   "F_RL": 1.581,
+   "F_z": 1.311143748055758,
+   "He_m": 0.76,
+   "Ht_m": 0.76,
+   "q0_W_m2": 475239.0899952771,
+   "T_out_C": 53.21926279841102,
+   "s_wall_max_m": 0.06783386259395575,
+   "T_wall_max_C": 74.68195134653615,
+   "s_meat_max_m": 0.06308140359336835,
+   "T_meat_max_C": 76.81660053285376
+  }
+ },
+ "axial_shapes": "diagrams/data/ch15-axial.csv (Chapter 15, columns p100 p67 p50 p33)",
+ "formulas": {
+  "T_center": "T_b + q''(1/h + R_clad + R_oxide + R_meat)",
+  "s_max": "Ht/pi atan(dT/(2 q0 R sin(pi H/(2 Ht))))"
+ }
+}

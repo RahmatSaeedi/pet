@@ -1,0 +1,23 @@
+% Chapter 52: Who carries which load, second by second.
+% Numbers and data: companion/ch52/ (l_night, l_hand, l_loss, figures).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=78mm, xmin=0, xmax=45, ymin=-0.7, ymax=7.7, y dir=reverse, ymajorgrids=false, xmajorgrids=true, xtick={0,5,10,15,20,25,30,35,40,45},
+     ytick={0,...,7}, yticklabels={{پایش و روشنایی اضطراری},{رایانه، کنترل، {PET/CT}},{دیزل},{بادزن خروجی},{بادزن ورودی},{روشنایی و یخچال},{پمپ خنک‌کاری},{سیکلوترون}}, yticklabel style={font=\footnotesize, text=cInk}, xlabel={زمان پس از قطع برق (ثانیه)}]
+    \addplot[draw=none] coordinates {(0,0)};
+    \fill[c3!60] (axis cs:0,-0.28) rectangle (axis cs:25,0.28);
+    \fill[c3!60] (axis cs:0,0.72) rectangle (axis cs:25,1.28);
+    \fill[c1!60] (axis cs:25,-0.28) rectangle (axis cs:45,0.28);
+    \fill[c1!60] (axis cs:25,0.72) rectangle (axis cs:45,1.28);
+    \fill[c1!60] (axis cs:10,1.72) rectangle (axis cs:45,2.28);
+    \fill[c1!60] (axis cs:10,2.72) rectangle (axis cs:45,3.28);
+    \fill[c1!60] (axis cs:15,3.72) rectangle (axis cs:45,4.28);
+    \fill[c1!60] (axis cs:20,4.72) rectangle (axis cs:45,5.28);
+    \fill[c1!60] (axis cs:30,5.72) rectangle (axis cs:45,6.28);
+    \fill[c1!60] (axis cs:35,6.72) rectangle (axis cs:45,7.28);
+    \draw[draw=c5, dashed] (axis cs:0,1.72) rectangle (axis cs:10,2.28); \node[note] at (axis cs:5,2) {راه افتادن};
+    \node[note] at (axis cs:12.5,0) {باتری}; \node[note] at (axis cs:12.5,1) {باتری}; \node[note] at (axis cs:28,2) {دیزل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

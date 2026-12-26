@@ -1,0 +1,90 @@
+# نظریه حفاظ‌سازی فوتون و نوترون و مباحث پیشرفته {#sec-ch33}
+
+<!--
+  Chapter 33 (v5, readability rewrite). Plan and log:
+  outline/plans/ch33-rewrite.md. Companion: companion/ch33/.
+  Ids of this chapter (ledger only, never in reader text): A-640...A-659,
+  U-320...U-329, U-914...U-922, D-330...D-339.
+-->
+
+{{< include /chapters/33/_33-a-goals.qmd >}}
+
+## نظریه {#sec-ch33-theory}
+
+{{< include /chapters/33/_33-b-map.qmd >}}
+
+### باریکه باریک و باریکه پهن {#sec-ch33-c}
+
+{{< include /chapters/33/_33-c-narrow.qmd >}}
+
+{{< include /chapters/33/_33-c2-broad.qmd >}}
+
+### ضریب انباشت را خودمان بسازیم {#sec-ch33-d}
+
+{{< include /chapters/33/_33-d-mc.qmd >}}
+
+{{< include /chapters/33/_33-d2-fit.qmd >}}
+
+{{< include /chapters/33/_33-d5-degeneracy.qmd >}}
+
+{{< include /chapters/33/_33-d3-layers.qmd >}}
+
+{{< include /chapters/33/_33-d4-materials.qmd >}}
+
+### هسته نقطه‌ای و چشمه‌های گسترده {#sec-ch33-e}
+
+{{< include /chapters/33/_33-e-kernel.qmd >}}
+
+{{< include /chapters/33/_33-e2-extended.qmd >}}
+
+{{< include /chapters/33/_33-e3-dose.qmd >}}
+
+### نوترون در حفاظ {#sec-ch33-f}
+
+{{< include /chapters/33/_33-f-removal.qmd >}}
+
+{{< include /chapters/33/_33-f2-hydro.qmd >}}
+
+{{< include /chapters/33/_33-f3-capture.qmd >}}
+
+{{< include /chapters/33/_33-f4-order.qmd >}}
+
+### راه‌هایی که از میان ماده نمی‌گذرند {#sec-ch33-g}
+
+{{< include /chapters/33/_33-g-duct.qmd >}}
+
+{{< include /chapters/33/_33-g4-voids.qmd >}}
+
+{{< include /chapters/33/_33-g2-skyshine.qmd >}}
+
+{{< include /chapters/33/_33-g3-glass.qmd >}}
+
+### چقدر به این عددها اطمینان داریم؟ {#sec-ch33-h}
+
+{{< include /chapters/33/_33-h2-uncertainty.qmd >}}
+
+{{< include /chapters/33/_33-h-vr.qmd >}}
+
+{{< include /chapters/33/_33-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch33-examples}
+
+{{< include /chapters/33/_33-m-examples.qmd >}}
+
+{{< include /chapters/33/_33-n-examples-extra.qmd >}}
+
+{{< include /chapters/33/_33-u-homayoun.qmd >}}
+
+{{< include /chapters/33/_33-w-pitfalls.qmd >}}
+
+{{< include /chapters/33/_33-w2-summary.qmd >}}
+
+{{< include /chapters/33/_33-x-exercises.qmd >}}
+
+{{< include /chapters/33/_33-v1-data.qmd >}}
+
+{{< include /chapters/33/_33-v-tools.qmd >}}
+
+{{< include /chapters/33/_33-y-references.qmd >}}
+
+{{< include /chapters/33/_33-z-scope.qmd >}}

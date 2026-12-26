@@ -1,0 +1,18 @@
+Hot channel in the benchmark loss of flow against ANL (12 MW)
+tau   clad 0  clad C   at s   ANL  centre   ANL  outlet   ANL  estimate
+----  ------  ------  -----  ----  ------  ----  ------  ----  --------
+1 s     83.4    88.3  0.370  87.5    91.3  90.3    57.5  60.3     100.9
+25 s    83.4    88.1  4.263  83.7    91.1  86.8    58.0  58.8     101.5
+(up to 15 % flow, downward; ANL peak times 0.371 and 4.29 s;
+ estimate = Ch 13 hot-spot formula, all factors at one point)
+
+Clad peak minus ANL (K), one thing changed at a time
+hot channel               tau 1 s  tau 25 s
+------------------------  -------  --------
+pump law, Dittus-Boelter     +0.8      +4.4
+ANL flow, Dittus-Boelter     +5.3      +4.0
+ANL flow, Sieder-Tate        -0.1      -1.0
+insertion  Dittus-Boelter  Sieder-Tate
+---------  --------------  -----------
+1.35 $               +2.6         -1.1
+1.5 $                +1.1         +0.8

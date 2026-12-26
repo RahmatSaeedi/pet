@@ -1,0 +1,24 @@
+Second spatial mode of an HRR-like bare cube (modified one-group)
+M^2 (EIR fresh LEU) .............. 49.68 cm^2
+B_1^2 (ANL) ...................... 7.8367e-03 1/cm^2
+B_2^2, mode (2,1,1) .............. 1.5673e-02 1/cm^2
+k_inf = 1 + M^2 B_1^2 ............ 1.38931
+k_2 .............................. 0.78112
+rho_2 = (k_2 - 1)/k_2 ............ -0.28022
+rho_2 in book dollars ............ -38.52 $
+prompt decay rate of mode 2 ...... -6573 1/s
+prompt e-folding time ............ 0.152 ms
+prompt drop beta/(beta - rho_2) .. 0.0253
+slow decay -1/w1 of mode 2 ....... 78.82 s
+
+What is left of a sudden distortion of the shape (all six groups)
+t s       left
+-----  -------
+0.005  0.02525
+3      0.01339
+10     0.00681
+100    0.00051
+600    0.00000
+rho_2 if the distance of k_2 from one were half .. -16.9 $
+left after the prompt drop then .. 0.056
+prompt e-folding time then ....... 0.34 ms

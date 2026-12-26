@@ -1,0 +1,10 @@
+slots per day .................... 10
+mean rooms ....................... 2.250
+rooms of the timetable ........... 3
+3 rooms: waiting per day, share of days % .. 0.136 +- 0.003, 7.5
+3 rooms: B, C .................... 0.2472, 0.5678
+4 rooms: waiting per day, share of days % .. 0.000 +- 0.000, 0.0
+4 rooms: B, C .................... 0.1221, 0.2412
+5 rooms: waiting per day, share of days % .. 0.000 +- 0.000, 0.0
+5 rooms: B, C .................... 0.0521, 0.0908
+days per row ..................... 40000

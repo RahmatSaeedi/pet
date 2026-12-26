@@ -1,0 +1,10 @@
+K vial 5 mL (calibration geometry) .. 11.8596 pA/MBq
+K syringe 2 mL ................... 12.0631 pA/MBq
+reading / true, syringe .......... 1.0172
+correction factor K_ref/K_syr .... 0.9831
+reading 300 MBq corrected ........ 294.9 MBq
+error if the factor is omitted ... +0.0172
+factor for syringe 0.5 mL ........ 0.9801
+factor for syringe 1.0 mL ........ 0.9839
+factor for syringe 2.0 mL ........ 0.9831
+factor for syringe 5.0 mL ........ 0.9815

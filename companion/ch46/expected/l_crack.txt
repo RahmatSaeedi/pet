@@ -1,0 +1,59 @@
+Lessons h, h2: crack width (bond-slip, constant bond stress) and leakage
+modular ratio n = Es/Ec .......... 7.1429
+transfer length l_t (mm) ......... 200.00
+steel stress just after cracking (MPa) .. 142.857
+first-crack width l_t sigma/Es (mm) .. 0.1429
+same from the general formula (mm) .. 0.1429
+
+w_max against steel stress (stabilised pattern, spacing 2 l_t)
+  sigma_s   100 MPa: w_max  0.0571 mm
+  sigma_s   150 MPa: w_max  0.1571 mm
+  sigma_s   200 MPa: w_max  0.2571 mm
+  sigma_s   250 MPa: w_max  0.3571 mm
+  sigma_s   300 MPa: w_max  0.4571 mm
+
+effect of bar diameter and steel ratio on w at sigma_s = 250 MPa
+  phi   16 mm, rho 0.020: w_max  0.3571 mm
+  phi   25 mm, rho 0.020: w_max  0.5580 mm
+  phi   16 mm, rho 0.010: w_max  0.4643 mm
+  phi   16 mm, rho 0.040: w_max  0.2098 mm
+
+numerical integral of (eps_s - eps_c) over the spacing 2 l_t
+  sigma_s 142.857 MPa: numerical  0.14286 mm, formula  0.14286 mm
+  sigma_s 250.000 MPa: numerical  0.35714 mm, formula  0.35714 mm
+
+1.5 mm of opening at the first-crack width: number of cracks .. 10.5
+flow of ten equal cracks over one, same total opening .. 0.0100
+
+leakage: cubic law, one wall of thickness t at depth h
+head pressure at the bottom (kPa) .. 68.647
+w (mm)   q' ideal (m2/s)   q' with reduction   litres/day per m of crack
+  0.10       4.2374e-06       2.1187e-07         18.306
+  0.20       3.3900e-05       1.6950e-06        146.446
+  0.30       1.1441e-04       5.7205e-06        494.255
+
+flow ratio, 0.2 mm over 0.1 mm ... 8.0000
+flow ratio, 0.3 mm over 0.1 mm ... 27.0000
+  crack width 0.1429 mm (lesson h):    53.370 L/day per m
+  crack width 0.3571 mm (lesson h):   833.899 L/day per m
+
+width ladder: L/day per m of crack and crack length for 40 L/day
+  w (mm)   L/day per m   crack length (m)
+   0.05         2.288          17.481
+   0.10        18.306           2.185
+   0.15        61.782           0.647
+   0.20       146.446           0.273
+   0.25       286.027           0.140
+   0.30       494.255           0.081
+   0.40      1171.568           0.034
+
+vertical crack along the full height h (pressure grows with depth)
+  w 0.10 mm: total     64.07 L/day, ratio to the bottom value x h  0.500
+  w 0.20 mm: total    512.56 L/day, ratio to the bottom value x h  0.500
+  w 0.30 mm: total   1729.89 L/day, ratio to the bottom value x h  0.500
+hydraulic aperture ratio zeta^(1/3) for zeta = 0.05 .. 0.3684
+Reynolds number, hydraulic diameter 2w, w = 0.2 mm .. 75.33
+crack length L_c giving one 1-mm level step in 24 h (w = 0.2 mm):
+  L_c = volume per day / (q' x 86400) (m) .. 0.273
+flow velocity in the crack, mean, w = 0.2 mm, ideal (mm/s):
+  u = w^2 dp /(12 mu t) .......... 169.498

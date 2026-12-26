@@ -1,0 +1,20 @@
+Lesson e2: the front, the empty-bed contact time and the capacity used (A-987)
+(bed, flow and load are Chapter 55's A-1085, read by name)
+bed volume ....................... 20.0 L
+bypass flow ...................... 5.0 m3/h
+bed volumes per hour ............. 250.0 1/h
+empty-bed contact time ........... 14.40 s
+mass-transfer time (A-987) ....... 3.0 s
+front width / bed length  t_mt/EBCT .. 0.208
+capacity used at breakthrough .... 0.8958
+life with the front model ........ 645.0 d
+life at Chapter 55's changeout fraction .. 504.0 d
+Chapter 55's fraction ............ 0.70
+t_mt that Chapter 55's fraction would imply .. 8.64 s
+
+flow through the same bed
+Q m3/h   EBCT s   t_mt/EBCT   used
+    2.5    28.80      0.104   0.948
+    5.0    14.40      0.208   0.896
+   10.0     7.20      0.417   0.792
+   20.0     3.60      0.833   0.583

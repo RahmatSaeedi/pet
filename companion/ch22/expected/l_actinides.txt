@@ -1,0 +1,16 @@
+U-239 and Np-239 after the cycle
+U-239 atoms per fission R (ANL EOL) .. 0.1276
+U-239 half-life .................. 23.45 min
+  energy per decay (beta+gamma) .. 0.4603 MeV
+Np-239 half-life ................. 2.3560 d
+  energy per decay (beta+gamma) .. 0.4049 MeV
+U-239 share of P0 at equilibrium .. 0.00029
+Np-239 share of P0 at equilibrium .. 0.00026
+t       U-239   Np-239  fission prod.  act./FP
+----  -------  -------  -------------  -------
+0 s   0.00029  0.00026        0.06055    0.009
+1 h   0.00005  0.00025        0.01110    0.027
+6 h   0.00000  0.00024        0.00565    0.042
+1 d   0.00000  0.00019        0.00321    0.060
+3 d   0.00000  0.00011        0.00204    0.052
+10 d  0.00000  0.00001        0.00117    0.012

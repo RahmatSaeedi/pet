@@ -1,0 +1,19 @@
+% Chapter 25: Lu-177 atoms per initial Yb-176 atom in the trap, with and
+% without Lu-177 burn-out, and the constant-target level p12/a3.
+% Data: diagrams/data/ch25-indirect2.csv, ch25-indirect-level.csv (figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=21, ymin=0, ymax=4.2e-4, xtick={0,7,14,21},
+      xlabel={زمان تابش (روز)}, ylabel={اتم لوتسیم ۱۷۷ در هر اتم ایتربیم ۱۷۶ ($10^{-4}$)},
+      scaled y ticks=manual:{}{\pgfmathparse{#1*1e4}}, ytick={0,1e-4,2e-4,3e-4,4e-4},
+      yticklabels={0,1,2,3,4}]
+    \addplot[s4] table[x=t_d, y=noburn, col sep=comma] {data/ch25-indirect2.csv};
+    \addplot[s1] table[x=t_d, y=burn, col sep=comma] {data/ch25-indirect2.csv};
+    \addplot[sLimit] table[x=t_d, y=y, col sep=comma] {data/ch25-indirect-level.csv};
+    \node[note, anchor=south east] at (axis cs:21,3.7e-4) {سطح $p_{12}/a_3$ (هدف ثابت)};
+    \node[note, anchor=south east] at (axis cs:13,3.25e-4) {بی سوختن فراورده};
+    \node[note, anchor=north west] at (axis cs:15,2.75e-4) {با سوختن فراورده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

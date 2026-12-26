@@ -1,0 +1,125 @@
+Chapter 5 score matrix (0-10), read from its program
+criterion             A     B      C
+----------------  -----  ----  -----
+reliability        8.59  9.70   9.70
+cost_per_dose     10.00  5.79   5.79
+product_breadth    4.00  6.00  10.00
+lifecycle_burden   9.00  6.00   2.00
+workforce          9.00  6.00   2.00
+regulatory         9.00  6.00   2.00
+strategic          2.00  5.00   9.00
+
+criterion           base     ahp   equal
+----------------  ------  ------  ------
+reliability       0.2200  0.2429  0.1429
+cost_per_dose     0.2000  0.2051  0.1429
+product_breadth   0.1800  0.1768  0.1429
+lifecycle_burden  0.1200  0.1081  0.1429
+workforce         0.1000  0.0913  0.1429
+regulatory        0.1000  0.0970  0.1429
+strategic         0.0800  0.0788  0.1429
+AHP lambda max ................... 7.0899
+AHP consistency index ............ 0.0150
+
+weighted totals and order, by weight family
+weights       A       B       C  order
+-------  ------  ------  ------  -----
+base     7.6509  6.6925  6.4525    ABC
+ahp      7.6707  6.7774  6.6146    ABC
+equal    7.3707  6.3561  5.7847    ABC
+
+difference vector of scores, B minus C and A minus B
+criterion            B-C     A-B     A-C
+----------------  ------  ------  ------
+reliability        0.000  -1.105  -1.105
+cost_per_dose      0.000   4.207   4.207
+product_breadth   -4.000  -2.000  -6.000
+lifecycle_burden   4.000   3.000   7.000
+workforce          4.000   3.000   7.000
+regulatory         4.000   3.000   7.000
+strategic         -4.000  -3.000  -7.000
+
+B beats C when the burden weights outweigh the reach weights
+weights  W burden  W reach    diff  B-C total
+-------  --------  -------  ------  ---------
+base       0.3200   0.2600  0.0600     0.2400
+ahp        0.2964   0.2557  0.0407     0.1628
+equal      0.4286   0.2857  0.1429     0.5714
+range of the B-C vector (d max - d min) .. 8.000
+distinct B-C values .............. 3
+
+weights  B-C margin  weight to move  of total 1
+-------  ----------  --------------  ----------
+base         0.2400          0.0300      0.0300
+ahp          0.1628          0.0203      0.0203
+equal        0.5714          0.0714      0.0714
+
+A against B and C: margin and weight to move
+weights     A-B    move     A-C    move
+-------  ------  ------  ------  ------
+base     0.9584  0.1330  1.1984  0.0856
+ahp      0.8934  0.1240  1.0561  0.0754
+equal    1.0146  0.1408  1.5861  0.1133
+
+one judged score alone, shifted by x points, ties B and C
+criterion         weight  x points
+----------------  ------  --------
+product_breadth     0.18     1.333
+lifecycle_burden    0.12     2.000
+workforce           0.10     2.400
+regulatory          0.10     2.400
+strategic           0.08     3.000
+Chapter 5 half-width of a judged score .. 1.0
+weight on the five judged criteria .. 0.58
+B-C margin, every judged score adverse by the half-width .. -0.9200
+B-C margin, every judged score favourable .. 1.4000
+a difference may move by up to 2 half-widths .. 2.0
+single shifts within 2 half-widths .. 1
+
+P(B beats C) when the weights are Dirichlet around the base weights
+conc  mean D    sd D      z  normal     exact    MC P       se  MC-ex/se
+----  ------  ------  -----  ------  --------  ------  -------  --------
+50    0.2400  0.4252  0.564  0.7138  0.714206  0.7149  0.00101      0.68
+10    0.2400  0.9156  0.262  0.6034  0.605729  0.6060  0.00109      0.29
+exact P(B beats C), concentration 20 (an exercise value) .. 0.642703
+normal minus exact, c = 50 ....... -0.000452
+normal minus exact, c = 10 ....... -0.002346
+samples .......................... 200000
+seed ............................. 7101
+
+same spread (c = 50) around each centre
+centre  mean D    sd D  normal P    MC P
+------  ------  ------  --------  ------
+base    0.2400  0.4252    0.7138  0.7149
+ahp     0.1628  0.4155    0.6524  0.6556
+equal   0.5714  0.4666    0.8897  0.8881
+
+flip distance over the half-width of that pair's OWN 90 percent interval
+pair  centre    flip    sd D  half-width   ratio  z/1.6449
+----  ------  ------  ------  ----------  ------  --------
+B-C     base  0.0300  0.4252     0.08744  0.3431    0.3431
+B-C      ahp  0.0203  0.4155     0.08544  0.2381    0.2381
+B-C    equal  0.0714  0.4666     0.09593  0.7446    0.7446
+A-C     base  0.0856  0.7469     0.08776  0.9754    0.9754
+A-B     base  0.1330  0.3760     0.08581  1.5495    1.5495
+the B-C half-width used for every pair in the earlier draft .. 0.08744
+sd of D = d.w at c = 50 .......... 0.4252
+weight-move that flips B-C at base .. 0.0300
+90 % half-width of the weight move (1.645 sd / range) .. 0.0874
+flip distance over that half-width .. 0.343
+flip distance in sd of D (the z above) .. 0.564
+
+P(B beats C): weights only, then weights and judged scores (+-1)
+conc     exact  wts seed 7102  plus noise       se    shift  shift/se
+----  --------  -------------  ----------  -------  -------  --------
+50    0.714206         0.7122      0.6924  0.00103  -0.0218     -21.1
+10    0.605729         0.6066      0.6057  0.00109   0.0000       0.0
+samples (both columns) ........... 200000
+seed of the weight draws in both columns .. 7102
+P(first among all three), Dirichlet c = 50
+                         A       B       C
+------------------  ------  ------  ------
+weights only        0.9421  0.0000  0.0579
+weights and scores  0.9305  0.0041  0.0654
+
+feasible pair B, C: P(B first) ... 0.7149

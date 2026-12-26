@@ -1,0 +1,96 @@
+# تهویه، محصورسازی و سامانه‌های هوای [GMP]{.ltr} {#sec-ch51}
+
+<!--
+  Chapter 51 (v5, readability rewrite). Plan and log: outline/plans/ch51-rewrite.md. Companion: companion/ch51/.
+  Ids of this chapter (ledger only, never in reader text): A-1000...A-1019; U-500...U-508.
+-->
+
+{{< include /chapters/51/_51-a-goals.qmd >}}
+
+## نظریه {#sec-ch51-theory}
+
+{{< include /chapters/51/_51-b-map.qmd >}}
+
+### ده پاسکال و یک درز {#sec-ch51-c}
+
+{{< include /chapters/51/_51-c-conf.qmd >}}
+
+{{< include /chapters/51/_51-d-orifice.qmd >}}
+
+{{< include /chapters/51/_51-c-leak.qmd >}}
+
+### اتاق‌ها، درها و هوای بیرون {#sec-ch51-d}
+
+{{< include /chapters/51/_51-d-network.qmd >}}
+
+{{< include /chapters/51/_51-d-stack.qmd >}}
+
+{{< include /chapters/51/_51-d-airlock.qmd >}}
+
+### بادزن: قوی، ضعیف، ایستاده {#sec-ch51-g}
+
+{{< include /chapters/51/_51-f-drop.qmd >}}
+
+{{< include /chapters/51/_51-g-shared.qmd >}}
+
+{{< include /chapters/51/_51-g-trip.qmd >}}
+
+{{< include /chapters/51/_51-g-damper.qmd >}}
+
+### آنچه هوا با خود می‌برد {#sec-ch51-e}
+
+{{< include /chapters/51/_51-d-mix.qmd >}}
+
+{{< include /chapters/51/_51-e-hot.qmd >}}
+
+{{< include /chapters/51/_51-e-ar41.qmd >}}
+
+{{< include /chapters/51/_51-e-n16.qmd >}}
+
+{{< include /chapters/51/_51-e-cloud.qmd >}}
+
+### فیلتر و زغال {#sec-ch51-f}
+
+{{< include /chapters/51/_51-f-fibre.qmd >}}
+
+{{< include /chapters/51/_51-f-model.qmd >}}
+
+{{< include /chapters/51/_51-f-df.qmd >}}
+
+{{< include /chapters/51/_51-f-iodine.qmd >}}
+
+### هوای پاک {#sec-ch51-h}
+
+{{< include /chapters/51/_51-h-clean.qmd >}}
+
+{{< include /chapters/51/_51-h-unidir.qmd >}}
+
+{{< include /chapters/51/_51-h-interface.qmd >}}
+
+### از کجا می‌دانیم؟ {#sec-ch51-i}
+
+{{< include /chapters/51/_51-i-intest.qmd >}}
+
+{{< include /chapters/51/_51-i-limit.qmd >}}
+
+{{< include /chapters/51/_51-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch51-examples}
+
+{{< include /chapters/51/_51-m-examples.qmd >}}
+
+{{< include /chapters/51/_51-u-homayoun.qmd >}}
+
+{{< include /chapters/51/_51-w-pitfalls.qmd >}}
+
+{{< include /chapters/51/_51-w2-summary.qmd >}}
+
+{{< include /chapters/51/_51-x-exercises.qmd >}}
+
+{{< include /chapters/51/_51-v1-data.qmd >}}
+
+{{< include /chapters/51/_51-v-tools.qmd >}}
+
+{{< include /chapters/51/_51-y-references.qmd >}}
+
+{{< include /chapters/51/_51-z-scope.qmd >}}

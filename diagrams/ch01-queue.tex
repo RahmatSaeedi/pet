@@ -1,0 +1,28 @@
+% Chapter 1: mean wait of the k-th patient of a day that starts empty, one
+% scanner, booked patients; 7 or 8 of the 9 places filled. Solid: the real day;
+% dotted: the same day if it did not close; dashed: Kingman (eq-ch01-kingman).
+% Data: diagrams/data/ch01-queue-day.csv, expected/queue_day.txt
+% (companion/ch01/queue_day.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=66mm, xmin=1, xmax=40, ymin=0, ymax=74,
+      xlabel={شماره بیمار در فهرست روز}, ylabel={انتظار میانگین (دقیقه)},
+      xtick={1,8,20,30,40}, ytick={0,20,40,60}]
+    \fill[c3!14] (axis cs:1,0) rectangle (axis cs:8,74);
+    \draw[cMuted, dashed, line width=0.8pt] (axis cs:8,63) -- (axis cs:40,63);
+    \draw[cMuted, dashed, line width=0.8pt] (axis cs:8,27.6) -- (axis cs:40,27.6);
+    \addplot[c2, line width=1.1pt, densely dotted] table[x=p, y=eight, col sep=comma] {data/ch01-queue-day.csv};
+    \addplot[c1, line width=1.1pt, densely dotted] table[x=p, y=seven, col sep=comma] {data/ch01-queue-day.csv};
+    \addplot[c2, line width=2pt, restrict x to domain=1:8] table[x=p, y=eight, col sep=comma] {data/ch01-queue-day.csv};
+    \addplot[c1, line width=2pt, restrict x to domain=1:7] table[x=p, y=seven, col sep=comma] {data/ch01-queue-day.csv};
+    \fill[c2] (axis cs:8,28.5) circle (1.1mm); \fill[c1] (axis cs:7,16.7) circle (1.1mm);
+    \node[anchor=south east, text=cInk, font=\footnotesize] at (axis cs:7.9,28.5) {$28$};
+    \node[anchor=north west, text=cInk, font=\footnotesize] at (axis cs:7.2,16.4) {$17$};
+    \node[anchor=south west, text=c3!70!black, font=\footnotesize\bfseries] at (axis cs:1.3,66) {روز واقعی};
+    \node[anchor=south, text=cInkB, font=\footnotesize] at (axis cs:24,63.4) {تقریب کینگمن، ۸ نوبت از ۹: $63$};
+    \node[anchor=south, text=cInkB, font=\footnotesize] at (axis cs:30,28) {تقریب کینگمن، ۷ نوبت از ۹: $28$};
+    \node[anchor=south east, text=c2!85!black, font=\footnotesize] at (axis cs:24,46) {اگر مرکز تعطیل نمی‌شد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

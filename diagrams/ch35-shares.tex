@@ -1,0 +1,16 @@
+% Chapter 35: the teaching constraint 3 mSv/a split over sources.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \foreach \a/\b/\c/\t in {0/3.6/c1/{اتاق سیکلوترون},3.6/7.2/c2/{آزمایشگاه داغ},7.2/10.8/c3/{جذب و اسکنر},10.8/12/c4/{بقیه}} {
+    \draw[draw=\c, fill=\c!25, line width=0.8pt] (\a,0) rectangle (\b,1.4);
+    \node[note, text=cInk] at ({(\a+\b)/2},0.7) {\t};
+  }
+  \draw[dimline] (0,-0.35) -- (3.6,-0.35);
+  \draw[dimline] (3.6,-0.35) -- (7.2,-0.35);
+  \draw[dimline] (7.2,-0.35) -- (10.8,-0.35);
+  \draw[dimline] (10.8,-0.35) -- (12,-0.35);
+  \foreach \x/\v in {1.8/0.9,5.4/0.9,9/0.9,11.4/0.3} \node[note] at (\x,-0.7) {$\v$};
+  \node[note] at (6,-1.25) {$\mathrm{mSv}$ در سال};
+\end{tikzpicture}}
+\end{document}

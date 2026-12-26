@@ -1,0 +1,16 @@
+input   A/B  class        c         u      c*u   share
+------  ---  -----  -------  --------  -------  ------
+repeat    A   rand  1.00000   0.00134  0.00134  0.0060
+bkg       B   rand  1.00000   0.00100  0.00100  0.0033
+ref       B   syst  1.00000   0.01000  0.01000  0.3319
+set       B   syst  1.00000   0.01200  0.01200  0.4779
+geo       B   syst  1.00000   0.00600  0.00600  0.1195
+lin       B   syst  1.00000   0.00400  0.00400  0.0531
+time      B   syst  0.00011  15.00000  0.00158  0.0083
+u_c relative ..................... 0.01736
+U (k = 2) relative ............... 0.03472
+random subtotal .................. 0.00167
+systematic subtotal .............. 0.01728
+decay factor 20 min .............. 1.13461
+A at reference time .............. 297.27 MBq
+U at reference time .............. 10.32 MBq

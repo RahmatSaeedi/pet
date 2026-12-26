@@ -1,0 +1,52 @@
+# برهم‌کنش نوترون با ماده و طیف نوترونی رآکتور {#sec-ch06}
+
+<!--
+  Chapter 6 (v5, readability rewrite). Plan and status: outline/plans/ch06-rewrite.md.
+  Standard: outline/readability-standard.md. Companion: companion/ch06/.
+-->
+
+{{< include /chapters/06/_06-a-goals.qmd >}}
+
+## نظریه {#sec-ch06-theory}
+
+{{< include /chapters/06/_06-b-meeting.qmd >}}
+
+{{< include /chapters/06/_06-b2-path.qmd >}}
+
+{{< include /chapters/06/_06-e-bounce.qmd >}}
+
+{{< include /chapters/06/_06-e2-slowing.qmd >}}
+
+{{< include /chapters/06/_06-c-traps.qmd >}}
+
+{{< include /chapters/06/_06-c2-catch.qmd >}}
+
+{{< include /chapters/06/_06-f-crowd.qmd >}}
+
+{{< include /chapters/06/_06-g-conventions.qmd >}}
+
+{{< include /chapters/06/_06-h-cadmium.qmd >}}
+
+{{< include /chapters/06/_06-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch06-examples}
+
+{{< include /chapters/06/_06-m-examples.qmd >}}
+
+{{< include /chapters/06/_06-n-examples-extra.qmd >}}
+
+{{< include /chapters/06/_06-u-homayoun.qmd >}}
+
+{{< include /chapters/06/_06-w-pitfalls.qmd >}}
+
+{{< include /chapters/06/_06-w2-summary.qmd >}}
+
+{{< include /chapters/06/_06-x-exercises.qmd >}}
+
+{{< include /chapters/06/_06-v1-data.qmd >}}
+
+{{< include /chapters/06/_06-v-tools.qmd >}}
+
+{{< include /chapters/06/_06-y-references.qmd >}}
+
+{{< include /chapters/06/_06-z-scope.qmd >}}

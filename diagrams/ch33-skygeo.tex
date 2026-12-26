@@ -1,0 +1,20 @@
+% Chapter 33: single scattering in the air above the source.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[cInkB, line width=1pt] (-0.6,0) -- (10.6,0);
+  \fill[cFill] (8.3,0) rectangle (8.7,1.2) (9.3,0) rectangle (9.7,1.2); \draw[cInkB] (8.3,0) rectangle (8.7,1.2) (9.3,0) rectangle (9.7,1.2);
+  \fill[c2] (9,0.2) circle (3pt);
+  \draw[c1, line width=1.1pt] (9,0.3) -- (9,3.2); \draw[flow, draw=c1] (9,3.2) -- (9,5.0);
+  \draw[flow, draw=c5, densely dashed] (9,3.2) -- (1.1,0.15);
+  \draw[flow, draw=c5!55, densely dashed] (9,4.6) -- (1.0,0.28);
+  \fill[cInk] (9,3.2) circle (2pt);
+  \fill[c3] (0.8,0) rectangle (1.1,0.3);
+  \node[note, anchor=south] at (0.9,0.4) {آشکارساز};
+  \node[note, anchor=west] at (9.15,3.2) {برخورد در ارتفاع $h$};
+  \draw[cInkB] (9,4.1) arc (90:201:0.9); \node[note] at (8.55,3.5) {$\theta$};
+  \node[note, anchor=north] at (9,-0.1) {چشمه در اتاق بی‌سقف};
+  \draw[dimline] (9,-0.75) -- (0.95,-0.75); \node[note, anchor=north] at (5,-0.8) {$d$};
+  \node[note, anchor=south, rotate=21] at (4.6,1.6) {$\ell=\sqrt{d^2+h^2}$};
+\end{tikzpicture}}
+\end{document}

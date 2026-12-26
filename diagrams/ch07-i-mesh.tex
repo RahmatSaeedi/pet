@@ -1,0 +1,49 @@
+% Chapter 7, lesson i-fd: a cell-centred (finite-volume) mesh on the half
+% of a slab. Cells of width h_i carry one flux value phi_i at their centre;
+% faces carry the currents J_{i-1/2}, J_{i+1/2}; the left edge is the slab
+% centre (symmetry, J = 0); the right edge is the outer surface, where the
+% half cell next to it ends at the surface flux phi_s and J = gamma phi_s.
+% Two materials (D_i, D_{i+1}) meet at face i+1/2. Schematic, not to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % cells: x positions of faces
+  \def\y{0}
+  \fill[c1!8] (0,0) rectangle (6,1.6);
+  \fill[c3!12] (6,0) rectangle (12,1.6);
+  \foreach \x in {0,2,4,6,8,10,12} \draw[cInkB, line width=0.6pt] (\x,0) -- (\x,1.6);
+  \draw[cInkB, line width=0.6pt] (0,0) -- (12,0);
+  \draw[cInkB, line width=0.6pt] (0,1.6) -- (12,1.6);
+  % symmetry line and outer surface
+  \draw[cInk, line width=1.6pt] (0,-0.3) -- (0,2.3);
+  \draw[c5, line width=1.6pt] (12,-0.3) -- (12,2.3);
+  \node[note, anchor=south] at (0,2.3) {مرکز تیغه: $J=0$};
+  \node[note, anchor=south] at (12,2.3) {سطح بیرونی: $J=\gamma\,\phi_s$};
+  % cell centres
+  \foreach \x/\lab in {1/1, 3/{i-1}, 5/i, 7/{i+1}, 11/n} {
+    \fill[cInk] (\x,0.8) circle (2.2pt);
+    \node[anchor=south] at (\x,0.85) {$\phi_{\lab}$};
+  }
+  \node at (9,0.8) {$\cdots$};
+  % surface flux
+  \fill[c5] (12,0.8) circle (2.2pt);
+  \node[anchor=west] at (12.1,0.8) {$\phi_s$};
+  % currents through the faces of cell i
+  \draw[->, line width=1.0pt, c2] (3.6,0.25) -- (4.4,0.25);
+  \node[anchor=north] at (4,0.2) {$J_{i-\frac12}$};
+  \draw[->, line width=1.0pt, c2] (5.6,0.25) -- (6.4,0.25);
+  \node[anchor=north] at (6,0.2) {$J_{i+\frac12}$};
+  % widths
+  \draw[<->, cInkB] (4,-0.85) -- (6,-0.85);
+  \node[anchor=north] at (5,-0.9) {$h_i$};
+  \draw[<->, cInkB] (6,-0.85) -- (8,-0.85);
+  \node[anchor=north] at (7,-0.9) {$h_{i+1}$};
+  \draw[<->, cInkB] (11,-0.85) -- (12,-0.85);
+  \node[anchor=north] at (11.5,-0.9) {$h_n/2$};
+  % materials
+  \node[note] at (3,1.95) {ماده با $D_i$};
+  \node[note] at (9,1.95) {ماده با $D_{i+1}$};
+  % axis
+  \draw[->, cInkB] (0,-1.7) -- (12.6,-1.7) node[anchor=west] {$x$};
+\end{tikzpicture}}
+\end{document}

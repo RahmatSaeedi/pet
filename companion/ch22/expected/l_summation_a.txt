@@ -1,0 +1,16 @@
+The summation network (ENDF/B-VIII.0)
+rows in the library table ........ 1061
+radioactive nuclides (network) ... 923
+stable end products (sinks) ...... 138
+nonzero entries of the matrix A .. 2107
+  diagonal, off-diagonal ......... 923, 1184
+  off-diagonal per nuclide (parents) .. 1.28
+largest decay constant ........... 4.621e+06 1/s (Fe-72)
+smallest decay constant .......... 7.085e-28 1/s (Cd-116)
+  stiffness ratio ................ 6.5e+33
+independent yield of products missing from the decay sublibrary:
+  U-235 .......................... 0.00802 per fission
+  Pu-239 ......................... 0.00963 per fission
+  Pu-241 ......................... 0.01012 per fission
+  U-238 .......................... 0.00724 per fission
+sum of U-235 independent yields .. 1.99198

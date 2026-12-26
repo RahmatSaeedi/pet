@@ -1,0 +1,19 @@
+% Chapter 20: Reynolds number line (log) with the flow cases of the chapter.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  % x = 3.1*(log10 Re - 2); Re 326 -> 1.591, 2300 -> 4.222, 4000 -> 4.966, 20935 -> 7.194, 5 % flow 1000 -> 3.1
+  \fill[c3!18] (0,0) rectangle (4.222,0.8);
+  \fill[c2!18] (4.222,0) rectangle (4.966,0.8);
+  \fill[c1!18] (4.966,0) rectangle (9.3,0.8);
+  \node[text=cInk, font=\small] at (2.1,0.4) {آرام};
+  \node[text=cInk] at (4.594,0.4) {گذار};
+  \node[text=cInk, font=\small] at (7.1,0.4) {آشفته};
+  \draw[draw=cInkB, line width=0.6pt] (0,0) -- (9.3,0);
+  \foreach \x/\l in {0/$10^2$,3.1/$10^3$,6.2/$10^4$,9.3/$10^5$} {\draw[draw=cInkB] (\x,0) -- (\x,-0.12); \node[anchor=north, text=cInkB] at (\x,-0.12) {\l};}
+  \node[anchor=north, text=cInk, font=\small] at (4.65,-0.65) {عدد رینولدز $\mathrm{Re}$};
+  \foreach \x/\y/\l in {1.591/1.5/{کانال در $0.05\ \mathrm{m/s}$}, 7.194/1.5/{کانال در دبی اسمی}} {
+    \draw[flowinfo] (\x,\y) -- (\x,0.85); \node[anchor=south, text=cInk] at (\x,\y) {\l};}
+  \draw[flowinfo] (4.222,2.15) -- (4.222,0.85); \node[anchor=south, text=cInk] at (4.222,2.15) {کانال در حدود یک‌دهم دبی اسمی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,24 @@
+Isotropic flux of the trap, phi = 1.9017e+14 1/(cm2 s)
+J+ (numerical) ................... 4.7542e+13 1/(cm2 s)
+J+ = phi/4 ....................... 4.7542e+13 1/(cm2 s)
+J = J+ - J- ...................... 0.0e+00 1/(cm2 s)
+
+Share of J+ within theta0 of the normal: sin^2(theta0)
+theta0 deg  directions   J+ share
+----------  ----------  ---------
+1            7.615e-05  3.046e-04
+10           7.596e-03  3.015e-02
+30           6.699e-02  2.500e-01
+60           2.500e-01  7.500e-01
+90           5.000e-01  1.000e+00
+J+ within 1 deg, 1 cm2 hole ...... 1.448e+10 1/s
+the same with the J+ of the table below .. 1.477e+10 1/s
+
+Forward excess psi = (phi/4 pi)(1 + eps mu), eps = 0.03
+J+ numerical ..................... 4.84933e+13 1/(cm2 s)
+(phi/4)(1 + 2 eps/3) ............. 4.84934e+13 1/(cm2 s)
+J- numerical ..................... 4.65917e+13 1/(cm2 s)
+J = J+ - J- ...................... 1.9017e+12 1/(cm2 s)
+eps phi/3 ........................ 1.9017e+12 1/(cm2 s)
+J / phi .......................... 0.0100
+J / J+ ........................... 0.0392

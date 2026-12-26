@@ -1,0 +1,19 @@
+% Chapter 22: fission power and decay power after a -10 $ insertion in
+% 0.5 s from 10 MW (Ch 12 reference solver); one Ch 14 cycle of history.
+% Data: diagrams/data/ch22-scram.csv (companion/ch22/lessons_c.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1e-2, xmax=600, ymin=1e-4, ymax=1.2,
+      xlabel={زمان پس از آغاز درج ($\mathrm{s}$)},
+      ylabel={توان نسبت به $P_0$}]
+    \addplot[s1] table[x=t, y=fission, col sep=comma] {data/ch22-scram.csv};
+    \addplot[s2] table[x=t, y=decay, col sep=comma] {data/ch22-scram.csv};
+    \legend{{شکافت‌های باقی‌مانده}, {گرمای واپاشی}}
+    \draw[sLimit] (axis cs:2.41,1e-4) -- (axis cs:2.41,1.2);
+    \node[note, anchor=south west] at (axis cs:2.6,2e-4) {$2.41\ \mathrm{s}$};
+    \node[note, anchor=south] at (axis cs:120,0.035) {واپاشی};
+    \node[note, anchor=north] at (axis cs:60,0.003) {شکافت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

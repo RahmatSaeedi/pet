@@ -1,0 +1,20 @@
+% Written by companion/ch44/ds7_fig.py; do not edit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\begin{axis}[bookplot, width=122mm, height=78mm, xmin=825, xmax=1005, ymin=36, ymax=72, clip=false,
+  xlabel={هزینه سفر $J$ (واحد هزینه در روز)}, ylabel={امتیاز تقاطع $N_x$},
+  legend style={at={(0.5,-0.24)}, anchor=north, legend columns=2}]
+\addplot[s1, mark=*, mark size=2pt, mark options={solid}] coordinates {(843.15,68) (843.24,65) (872.99,59) (925.83,51) (953.04,47)};
+\addplot[only marks, mark=o, mark size=2pt, color=c1] coordinates {(894.25,58) (897.54,57) (919.69,53) (948.88,49) (950.44,48)};
+\addplot[s2, mark=square*, mark size=1.6pt, mark options={solid}] coordinates {(841.42,66) (842.44,59) (851.02,51) (866.68,49) (881.69,47) (921.95,44) (985.53,41) (988.06,40)};
+\addplot[only marks, mark=triangle*, mark size=3pt, color=c4] coordinates {(965.98,54)};
+\legend{با منطقه‌بندی: برنده با یک قیمت $q$, با منطقه‌بندی: بقیه نقطه‌های جبهه, بدون منطقه‌بندی: جبهه, چیدمان طراح}
+\node[anchor=south west, font=\footnotesize, text=c1] at (axis cs:843.15,68) {$Z_1$};
+\node[anchor=north east, font=\footnotesize, text=c1] at (axis cs:843.24,65) {$Z_2$};
+\node[anchor=south west, font=\footnotesize, text=c1] at (axis cs:872.99,59) {$Z_3$};
+\node[anchor=south west, font=\footnotesize, text=c1] at (axis cs:925.83,51) {$Z_4$};
+\node[anchor=north west, font=\footnotesize, text=c1] at (axis cs:953.04,47) {$Z_5$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

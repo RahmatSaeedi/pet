@@ -1,0 +1,16 @@
+sum of squares ................... 2.8200
+SRSS (2 sigma) ................... 1.6793 a.u.
+linear sum ....................... 4.2000 a.u.
+linear / SRSS .................... 2.5011
+CSA = SRSS + known bias .......... 1.9793 a.u.
+dynamic allowance r D ............ 0.3500 a.u.
+level = AL - CSA - r D ........... 97.6707 a.u.
+window to normal maximum ......... 1.6707 a.u.
+window if terms were added linearly .. -0.8500 a.u.
+largest term share of the squares .. 0.3546
+drift halved: sum of squares, root .. 2.07, 1.439
+  gain in level .................. 0.241
+temperature and setting halved: root .. 1.606
+  gain in level .................. 0.073
+accuracy and calibration dependent: root .. 1.903
+  level .......................... 97.447

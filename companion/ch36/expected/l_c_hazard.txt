@@ -1,0 +1,30 @@
+fission rate (Ch 32) ............. 3.100e+17 1/s
+cycle length (Ch 14 via Ch 22) ... 40.14 d
+
+nuclide   yield  fraction of saturation  activity (Bq)
+-------  ------  ----------------------  -------------
+I-131    0.0289                  0.9688      8.681e+15
+Cs-137   0.0619                  0.0025      4.852e+13
+Sr-90    0.0578                  0.0026      4.717e+13
+Mo-99    0.0611                  1.0000      1.894e+16
+
+decay power at shutdown .......... 611.0 kW
+fuel node temperature ............ 55.6 C
+coolant node temperature ......... 42.3 C
+sensible energy above inlet, fuel .. 1.06 MJ
+sensible energy above inlet, coolant .. 0.88 MJ
+both as seconds of full power .... 0.194 s
+decay energy in the first 60 s ... 23.0 MJ
+that energy over the stored energy .. 11.8
+
+mean photon energy, spent element 1 d .. 0.6105 MeV
+bare element, air kerma rate at 1 m .. 717.7 Gy/h
+same at 2 m ...................... 179.4 Gy/h
+shortcut with the mean energy .... 817.8 Gy/h
+shortcut over the line sum ....... 1.139
+
+core     I-131 Bq  decay kW t=0       1 h       1 d
+-------  --------  ------------  --------  --------
+100 kW   8.68e+13          6.11      1.14      0.34
+10 MW    8.68e+15           611       114        34
+3000 MW  2.60e+18     1.833e+05  3.42e+04  1.02e+04

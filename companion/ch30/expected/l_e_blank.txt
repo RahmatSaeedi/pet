@@ -1,0 +1,22 @@
+Expected background in the peak window B = 400 counts
+blank                  ratio  sigma0    L_C    L_D
+---------------------  -----  ------  -----  -----
+blank known exactly     0.00   20.00  32.90  68.51
+sidebands n/2m = 0.25   0.25   22.36  36.78  76.27
+sidebands n/2m = 0.50   0.50   24.49  40.29  83.29
+paired, same time       1.00   28.28  46.53  95.76
+
+Monte Carlo, sidebands n/2m = 0.5, 400000 trials
+P(net > L_C | no signal) ......... 0.0508
+P(net <= L_C | signal = L_D) ..... 0.0487
+P(net > k sqrt(B) | no signal) ... 0.0907
+nominal alpha = beta ............. 0.0500
+
+Small background, blank known: Gaussian rule vs exact Poisson
+B      c_gauss  alpha(gauss)  c_exact
+-----  -------  ------------  -------
+0.5          2        0.0902        3
+2.5          6        0.0420        6
+10.0        16        0.0487       16
+50.0        62        0.0557       63
+400.0      433        0.0535      434

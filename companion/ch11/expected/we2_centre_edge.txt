@@ -1,0 +1,17 @@
+(a) one-group bare slab, a = 50 cm, k = 1.219852
+x0 from centre cm     analytic  first order        exact
+-----------------  -----------  -----------  -----------
+0.00               -2.7006e-02  -2.7005e-02  -2.5734e-02
+12.50              -1.3503e-02  -1.3503e-02  -1.2227e-02
+22.50              -6.6089e-04  -6.6248e-04  -6.3480e-04
+exact worth ratio centre/edge .... 40.54
+cos^2 ratio ...................... 40.86
+
+(b) two-group reflected slab, k = 1.278447
+    (ratios relative to the layer at the core centre)
+position           x cm       exact       first  worth   phi2  phi2 phi2+
+----------------  -----  ----------  ----------  -----  -----  ----------
+core centre        0.00  -4.816e-03  -5.123e-03  1.000  1.000       1.000
+core edge         19.50  -2.307e-03  -2.586e-03  0.479  1.115       0.514
+reflector peak    22.62  -1.695e-03  -2.085e-03  0.352  2.136       0.391
+reflector, 15 cm  35.00  -4.842e-06  -5.911e-06  0.001  0.356       0.001

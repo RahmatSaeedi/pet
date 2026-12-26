@@ -1,0 +1,13 @@
+Radiation across the gap (TeO2 eps 0.8 to Al eps 0.1)
+effective emissivity ............. 0.0983
+h_rad, 61 C -> 45 C .............. 0.773 W/(m2 K)
+h_rad, 300 C -> 50 C ............. 2.162 W/(m2 K)
+h_rad, 600 C -> 100 C ............ 6.262 W/(m2 K)
+linear 4 sigma e Tm^3 at 600/100 .. 5.394 W/(m2 K)
+h_gas (base He, chain) ........... 3013.9 W/(m2 K)
+h_rad (base, chain) .............. 0.767 W/(m2 K)
+radiation only: q'' at the target surface .. 45.82 kW/m2
+radiation only: target surface ... 1421 C
+radiation only: gap drop ......... 1376 K
+He: Eucken (9g-5)/4 mu c_v at 500 K .. 0.2209 W/(m K)
+He: NIST kappa at 500 K .......... 0.2223 W/(m K)

@@ -1,0 +1,22 @@
+WE 31-2: NTD silicon in graphite_row, target 50 ohm cm
+phosphorus needed (per cm3) ...... 9.2467e+13
+thermal fluence (n/cm2) .......... 5.5255e+17
+irradiation time (h) ............. 2.5581
+wait for Si-31 residual 1e-3 of final P (h) .. 24.910
+lambda t ......................... 0.6766
+Si-31 / final P at EOB ........... 0.7267
+ingot volume (cm3) ............... 3141.6
+ingot mass (kg) .................. 7.32
+Si-31 activity of the ingot at EOB (TBq) .. 15.51
+axis / surface flux .............. 0.9856
+forward check: resistivity from that time (ohm cm) .. 50.0000
+
+change                              t_irr h  change %
+----------------------------------  -------  --------
+mobility +10 %                       2.3256     -9.09
+mobility -10 %                       2.8424    +11.11
+Si-30 at upper CIAAW bound 3.110 %   2.5281     -1.17
+Si-30 at lower CIAAW bound 3.037 %   2.5889     +1.20
+f = 30 instead of 60                 2.5125     -1.78
+f = 120 instead of 60                2.5816     +0.92
+change % has base: the irradiation time of the base case

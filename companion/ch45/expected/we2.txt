@@ -1,0 +1,16 @@
+mode 1: f 3.1105 Hz  L 2.6180e+05  M* 3.6180e+05  Gamma 0.72361
+        m_eff 1.8944e+05 kg  (0.9472 of the mass)
+        Sa 0.8961 g  F1 636.08 kN  F2 1029.20 kN  V 1665.28 kN
+mode 2: f 8.1434 Hz  L 3.8197e+04  M* 1.3820e+05  Gamma 0.27639
+        m_eff 1.0557e+04 kg  (0.0528 of the mass)
+        Sa 0.7630 g  F1 206.88 kN  F2 -127.86 kN  V 79.02 kN
+
+combined results        mode1       mode2     SRSS      CQC     ABS
+base shear kN    1665.276     79.019  1667.150 1667.849 1744.296
+top disp. mm       26.945     -0.488    26.949   26.945   27.433
+storey 1 mm        16.653      0.790    16.671   16.678   17.443
+history: base shear .............. 1669.43 kN
+history: top displacement ........ 26.919 mm
+SRSS / history, base shear ....... 0.9986
+rho_12 ........................... 0.00886
+sum of effective mass fractions .. 1.000000

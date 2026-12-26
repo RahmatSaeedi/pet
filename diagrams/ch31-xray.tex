@@ -1,0 +1,14 @@
+% Chapter 31: mass attenuation: thermal neutrons against 100 keV photons. Data: data/ch31-xray.csv (figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar, xmode=log, width=100mm, height=72mm, bar width=2.8mm, xmin=0.01, xmax=60,
+      log origin=infty, ytick={0,...,4}, yticklabels={آب, آلومینیم, آهن, کادمیم, لوتسیم}, enlarge y limits=0.14,
+      y dir=reverse, xmajorgrids=true, ymajorgrids=false, xlabel={ضریب تضعیف جرمی ($\mathrm{cm^2/g}$)},
+      nodes near coords, point meta=explicit symbolic, nodes near coords style={font=\scriptsize, text=cInkB, anchor=west}]
+    \addplot[draw=c1, fill=c1!45] coordinates {(3.472,0)[3.47] (0.03839,1)[0.038] (0.1529,2)[0.15] (13.53,3)[13.5] (0.2795,4)[0.28]};
+    \addplot[draw=c2, fill=c2!45] coordinates {(0.1707,0)[0.17] (0.1704,1)[0.17] (0.3717,2)[0.37] (1.524,3)[1.5] (4.033,4)[4.0]};
+    \legend{نوترون حرارتی, فوتون $100$ کیلوالکترون‌ولت}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 45: two mode shapes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{scope}[shift={(0,0)}]
+    \draw[line width=0.9pt] (-1,0) -- (1,0); \draw[dash pattern=on 3pt off 2pt, draw=cRule] (0,0) -- (0,3.4);
+    \draw[draw=c1, line width=1.4pt] (0,0) -- (0.62,1.6) -- (1.0,3.2);
+    \fill[c1] (0.62,1.6) circle (0.17); \fill[c1] (1.0,3.2) circle (0.17);
+    \node[note] at (0,-0.7) {مد اول: $3.11\ \mathrm{Hz}$};
+  \end{scope}
+  \begin{scope}[shift={(5,0)}]
+    \draw[line width=0.9pt] (-1,0) -- (1,0); \draw[dash pattern=on 3pt off 2pt, draw=cRule] (0,0) -- (0,3.4);
+    \draw[draw=c2, line width=1.4pt] (0,0) -- (-1.0,1.6) -- (0.618,3.2);
+    \fill[c2] (-1.0,1.6) circle (0.17); \fill[c2] (0.618,3.2) circle (0.17);
+    \node[note] at (0,-0.7) {مد دوم: $8.14\ \mathrm{Hz}$};
+  \end{scope}
+\node[note] at (1.35,1.6) {$0.62$}; \node[note] at (1.6,3.2) {$1$}; \node[note] at (3.5,1.6) {$-1$}; \node[note] at (6.3,3.2) {$0.62$};
+\end{tikzpicture}}
+\end{document}

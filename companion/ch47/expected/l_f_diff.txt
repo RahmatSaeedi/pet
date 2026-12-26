@@ -1,0 +1,24 @@
+net pressure, raft / adjacent building .. 65.514 kPa / 22.688
+consolidation settlement of the clay (n = 6 slices), flexible loads
+  point                       raft only   raft + neighbour   mm
+  raft centre                   147.85          148.33
+  raft edge mid (x=+10)          88.07           93.36
+  raft far edge (x=-10)          88.07           88.17
+  raft corner                    48.24           49.18
+  adjacent centre                 9.48           34.26
+adjacent building under its own load alone .. 25.32 mm
+
+dishing: centre - edge mid, raft alone .. 59.78 mm
+angular distortion over the 10 m half-width .. 0.00598
+teaching threshold ............... 0.0020
+tilt of the flexible raft toward the neighbour .. 0.00026
+distortion raft centre -> adjacent centre .. -0.00570
+
+Winkler ks = qnet / S_centre ..... 443.10 kN/m3
+Q = qnet L B ..................... 39308.5 kN
+eccentricity ..................... 0.50 m
+uniform settlement w0 = Q/(ks A) .. 147.85 mm
+rotation theta = Q e / (ks I) .... 0.00222 rad
+1 / theta ........................ 450.9
+edge-to-edge difference theta B .. 44.36 mm
+edge pressure ratio 1 + 6e/B ..... 1.1500

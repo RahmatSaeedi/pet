@@ -1,0 +1,30 @@
+An experiment error as a ramp: same insertion, two initial states
+rho $ in 0.5 s  1 W: trip s  peak MW  10 MW: trip s  peak MW
+--------------  -----------  -------  -------------  -------
+0.20                    nan    10.88         0.4472    12.13
+0.50                  97.26    12.01         0.1794    12.34
+1.00                  3.054    12.15         0.0917    12.73
+(every run is followed until the shutdown has acted; shutdown
+ definition of the benchmark, trip at 12 MW + 25 ms; nan = the
+ trip level is not reached: the run goes to its steady power)
+0.20 $ from 1 W: steady power at the end .. 10.88 MW
+  95 % of it reached after ....... 14 min
+  largest power on the way ....... 10.88 MW
+  mean plate and water then ...... 57.2 C, 42.7 C
+
+Loading error: margin ratios of Chapter 21 scaled by a loading factor
+Chapter 21 ONB power ratio (spec factors) .. 2.2476
+Chapter 21 CHF ratio, Mirshak .... 7.0831
+Chapter 21 CHF ratio, Sudo-Kaminaga .. 3.2518
+error                power  factor    ONB  CHFR Mir  CHFR S-K
+-----------------  -------  ------  -----  --------  --------
+none               nominal   1.000  2.248     7.083     3.252
+none                 12 MW   1.200  1.873     5.903     2.710
+neighbour 1.10     nominal   1.100  2.043     6.439     2.956
+neighbour 1.10       12 MW   1.320  1.703     5.366     2.464
+local 1.25         nominal   1.250  1.798     5.666     2.601
+local 1.25           12 MW   1.500  1.498     4.722     2.168
+local x neighbour  nominal   1.375  1.635     5.151     2.365
+local x neighbour    12 MW   1.650  1.362     4.293     1.971
+(ratios fall as 1/factor in this scaling: all else fixed; they are
+ model margins of Chapter 21, not criteria, and prove nothing)

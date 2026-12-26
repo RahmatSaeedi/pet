@@ -1,0 +1,226 @@
+{
+ "policy.optimal_age_h": {
+  "value": 3925.4735787828677,
+  "unit": "h",
+  "note": "age-replacement optimum for Weibull eta 10000 h, k 2.5 (Chapter 38 A-747, c) at failure/preventive cost ratio 8 (A-1300, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "policy.saving_against_run_to_failure": {
+  "value": 0.5226478004566169,
+  "unit": "fraction",
+  "note": "1 - cost(T*)/cost(run to failure); base is the run-to-failure cost rate 0.9016 per 1000 h (A-1300, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "ram.availability_inherent": {
+  "value": 0.9708737864077669,
+  "unit": "fraction",
+  "note": "MTBF/(MTBF+MTTR) with MTBF 40 d and MTTR 1.2 d read from Chapter 5 (A-093, c); the MTTR holds the waiting for parts, people and permits, so this is NOT the inherent availability in the strict sense (active repair only)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "ram.availability_operational": {
+  "value": 0.9654800431499461,
+  "unit": "fraction",
+  "note": "adds preventive downtime 0.5 d every 90 d (A-1302, c) to the Chapter 5 MTTR",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "chain.fdg_available_one_crew": {
+  "value": 0.952679345552353,
+  "unit": "fraction",
+  "note": "cyclotron chain and transport both up, one repair crew, longest repair first and a short job is left for a longer one; 16-state steady state (A-1301, c; cyclotron from Chapter 5 A-093, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "chain.reactor_product_available_one_crew": {
+  "value": 0.9301187220990871,
+  "unit": "fraction",
+  "note": "reactor, processing and transport all up, one crew, longest repair first and a short job is left for a longer one (A-1301, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "chain.fdg_available_independent": {
+  "value": 0.9612611746611553,
+  "unit": "fraction",
+  "note": "product of the two availabilities: the limit of enough crews for every failed unit (A-1301, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "chain.reactor_product_available_independent": {
+  "value": 0.9349131634474922,
+  "unit": "fraction",
+  "note": "product of the three availabilities: the many-crew limit (A-1301, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "fmea.rank_flip_pairs": {
+  "value": 2.0,
+  "unit": "count",
+  "note": "pairs of modes whose order changes when D is replaced by D squared, a monotone relabelling; eight pump modes (A-1303, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "fmea.fleet_failures_per_year_four_pumps": {
+  "value": 1.0512000000000001,
+  "unit": "1/a",
+  "note": "4 pumps x failure-to-run rate 3.0e-05/h (Chapter 38 A-740, c) x 8760 h",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "cm.first_passage_mean_d": {
+  "value": 200.0,
+  "unit": "d",
+  "note": "D/nu with D 10 and drift 0.05 per d (A-1305, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "cm.first_passage_sd_d": {
+  "value": 84.85281374238569,
+  "unit": "d",
+  "note": "sqrt(D sigma^2/nu^3) with sigma 0.3 per sqrt(d) (A-1305, c); delta method, checked by 20000 paths with se of the sample sd 0.66 d",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "spares.split_stock_for_target": {
+  "value": 9.0,
+  "unit": "count",
+  "note": "3 separate pools of 4 units each at target 0.95, summed over the pools; demand mean per site 0.3600 = (n/3) x lambda 0.12/a x lead 0.75 a (number of sites A-1306, c; the 12-unit fleet, the rate, the lead time and the target are Chapter 62's A-1234, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "spares.ebo_class_stock": {
+  "value": 0.05152789781999875,
+  "unit": "count",
+  "note": "sum of expected shortages of seven items stocked to class targets, total price 510 relative units (A-1306, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "spares.ebo_greedy_stock": {
+  "value": 0.007747939302555604,
+  "unit": "count",
+  "note": "same items, greedy by reduction per price, budget 400 relative units (A-1306, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "obsolescence.last_buy_10_years": {
+  "value": 21.0,
+  "unit": "count",
+  "note": "smallest S with P(N <= S) >= 0.95, N Poisson with mean 14.4 (A-1308, c); NO-REPLENISHMENT convention, in which S spares cover exactly S failures - not the open-order convention P(K < S) that Chapter 62's published key spares.count_for_target uses, which this chapter also runs, twenty lines away, for the pipeline case",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "ageing.cladding_fraction_consumed_upper_end": {
+  "value": 0.15575187969924814,
+  "unit": "fraction",
+  "note": "UPPER end of Chapter 24's oxide band: Griess hot-spot oxide 82.86 um over one fuel residence / 1.4 um per um of metal / 380 um; Griess is extrapolated 5.45 times in heat flux in Chapter 24; a teaching trigger, not a limit (A-1309, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "ageing.cladding_fraction_consumed_lower_end": {
+  "value": 0.0013703007518796992,
+  "unit": "fraction",
+  "note": "LOWER end of the band: Pawel hot-spot oxide 0.729 um, same conversion; the two ends differ by about 114 times and Chapter 24 hands the oxide to others as a band, never one number (A-1309, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "prog.estimated_life_sd_a": {
+  "value": 5.4663748081022865,
+  "unit": "a",
+  "note": "sd of the life estimated from 5 inspections every 5 a, gauge sd 0.05 mm (A-1310, c); 20000 programmes, se of the mean 0.039 a",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "prog.coupons_for_95_percent": {
+  "value": 29.0,
+  "unit": "count",
+  "note": "ceil(ln 0.05/ln(1-f)) with defect fraction 0.1 (A-1310, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "staff.headcount_for_one_present": {
+  "value": 3.0,
+  "unit": "count",
+  "note": "smallest n with P(at least 1 present) >= 0.99, each absent with probability 0.15 (A-1311, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "staff.headcount_for_three_present": {
+  "value": 6.0,
+  "unit": "count",
+  "note": "same target for a shift of 3 (A-1311, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "records.chapman_estimate": {
+  "value": 34.714285714285715,
+  "unit": "count",
+  "note": "Chapman estimate from audits finding 24 and 19, 13 in common (A-1313, c; Chapter 41 estimator)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "skill.refresher_interval_rare_d": {
+  "value": 122.15265982047276,
+  "unit": "d",
+  "note": "tau ln(P0/floor) with tau 400 d, P0 0.95, floor 0.7 (A-1312, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "data.failure_rate_upper_90_per_h": {
+  "value": 6.627760980412563e-05,
+  "unit": "1/h",
+  "note": "chi-square upper bound for 3 failures in 100800 h (A-1315, c); coverage by 20000 simulated records 0.942, se 0.0017",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "schedule.planned_outage_days_per_year": {
+  "value": 54.242999999999995,
+  "unit": "d",
+  "note": "cycles per year x outage between cycles, both read from Chapter 14's printed output",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "schedule.weeks_without_supply_any_placement": {
+  "value": 1.5599999999999996,
+  "unit": "wk",
+  "note": "52 x P(reactor down) x partner outage probability 0.15 (Chapter 27 A-531, c); reactor weekly availability from Chapter 5 (printed output of Chapter 5 WE 5-8, c)",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ },
+ "schedule.weeks_without_supply_avoiding_partner": {
+  "value": 0.4672843551558158,
+  "unit": "wk",
+  "note": "planned outage weeks chosen where the partner is up: only unplanned reactor weeks overlap (A-1314, c); needs the partner calendar to be known",
+  "tag": "m",
+  "source": "Chapter 66 teaching models (register group ops66, A-1300 ... A-1317, tag c)",
+  "retrieved": "2026-12-05"
+ }
+}

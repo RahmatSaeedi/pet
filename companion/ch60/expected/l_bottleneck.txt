@@ -1,0 +1,12 @@
+hypothetical short acquisition: the bottleneck moves from scanner to rooms
+slot ............................. 31 min
+patients per scanner-day ......... 13
+Little mean rooms ................ 5.677
+deterministic peak (staggered) ... 6
+rooms  waits/day      se  peak  out-win %  se %
+-----  ---------  ------  ----  ---------  ----
+4        20.5703  0.0216  4.00       0.50  0.02
+6         7.7375  0.0752  6.00       9.77  0.15
+8         0.0362  0.0053  7.23      17.00  0.27
+10        0.0000  0.0000  7.25      17.00  0.27
+12        0.0000  0.0000  7.25      17.00  0.27

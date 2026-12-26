@@ -1,0 +1,9 @@
+Cross term at the bare-cylinder B^2 = 0.012912 cm^-2
+1 + M^2 B^2 ...................... 1.64144
+(1 + L1^2 B^2)(1 + L2^2 B^2) ..... 1.66091
+L1^2 L2^2 B^4 .................... 0.01946
+
+With the ANL buckling B^2 = 7.8367e-03 cm^-2 (Chapter 9)
+two-group k (exact) .............. 1.17475
+k_inf / product (textbook) ....... 1.17183
+k_inf / (1 + M^2 B^2) ............ 1.17788

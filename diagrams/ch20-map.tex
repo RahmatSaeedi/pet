@@ -1,0 +1,24 @@
+% Chapter 20 map: eight stations, right to left, two rows; supplementary
+% lessons in dashed boxes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{st/.style={draw=#1, fill=#1!9, rounded corners=2pt, line width=0.8pt, minimum width=34mm, minimum height=19mm, align=center, inner sep=1.2mm},
+           dp/.style={draw=cInkB, densely dashed, fill=white, rounded corners=2pt, line width=0.6pt, minimum width=34mm, align=center, inner sep=1.2mm, font=\footnotesize, text=cInk}}
+  \node[st=c1] (a) at (12,0) {\textbf{سرعت و فشار}\\[0.5mm] \footnotesize بقای جرم؛ برنولی؛\\ \footnotesize افت فشار و گرما};
+  \node[st=c1] (b) at (8,0) {\textbf{اصطکاک}\\[0.5mm] \footnotesize جریان آرام، عدد رینولدز،\\ \footnotesize جریان آشفته};
+  \node[st=c1] (c) at (4,0) {\textbf{افت‌های موضعی}\\[0.5mm] \footnotesize انبساط، انقباض،\\ \footnotesize زنجیره یک مجموعه};
+  \node[st=c3] (d) at (0,0) {\textbf{کانال‌های موازی}\\[0.5mm] \footnotesize معمای کانال باریک؛\\ \footnotesize شبکه قلب};
+  \node[st=c2] (e) at (0,-3.2) {\textbf{پایداری صفحه}\\[0.5mm] \footnotesize خمش؛ میلر؛\\ \footnotesize آزمایش‌ها};
+  \node[st=c2] (f) at (4,-3.2) {\textbf{ارتعاش}\\[0.5mm] \footnotesize نوسانگر، تشدید،\\ \footnotesize جرم افزوده};
+  \node[st=c4] (g) at (8,-3.2) {\textbf{عدم قطعیت}\\[0.5mm] \footnotesize کانال باریک و\\ \footnotesize صدها کانال};
+  \node[st=c4] (h) at (12,-3.2) {\textbf{فشار مطلق و پمپ}\\[0.5mm] \footnotesize دمای اشباع در کانال؛\\ \footnotesize نقطه کار};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g); \draw[flow] (g) -- (h);
+  \node[dp] (b1) at (8,1.75) {طول ورودی و اثر دما};
+  \node[dp] (d1) at (0,1.75) {جریان کنارگذر};
+  \node[dp] (f1) at (4,-4.95) {سازوکارهای ارتعاش\\ ناشی از جریان};
+  \draw[cInkB, densely dashed] (b) -- (b1); \draw[cInkB, densely dashed] (d) -- (d1); \draw[cInkB, densely dashed] (f) -- (f1);
+  \node[note, anchor=east] at (13.7,-4.95) {خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

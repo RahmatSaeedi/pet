@@ -1,0 +1,15 @@
+Manufactured solutions for -D phi'' + Sa phi = S on [0, a], phi = 0 at 0, a
+a, D, Sigma_a .................... 10.0 cm, 1.0 cm, 0.10 1/cm
+(1) cubic phi = x^2 (a - x)/a^2;  (2) phi = u (1 - u) e^u, u = x/a
+n      h cm  err (1)    err (2)  order    err bug   order
+---  ------  -------  ---------  -----  ---------  ------
+10   1.0000  6.7e-16  1.074e-03    nan  2.660e-01     nan
+20   0.5000  2.9e-15  2.695e-04  1.994  2.902e-01  -0.126
+40   0.2500  9.3e-15  6.759e-05  1.996  3.026e-01  -0.060
+80   0.1250  4.2e-14  1.690e-05  2.000  3.088e-01  -0.029
+160  0.0625  1.3e-13  4.225e-06  2.000  3.120e-01  -0.015
+phi(2) at x = a/2 (for scale) .... 0.41218
+the two meshes of the hand calculation, value and error at x = a/2:
+  h = 5.0 cm ..................... 0.3893  -0.0229
+  h = 2.5 cm ..................... 0.4060  -0.0062
+  h = 5.0 cm, with the mistake ... 0.5005  +0.0883

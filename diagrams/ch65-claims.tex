@@ -1,0 +1,12 @@
+% Chapter 65: six claims on a time axis; qualification has a free time of four weeks
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \foreach \a/\b/\y/\t/\k in {0/6/0/راستی‌آزمایی سیستم‌ها/c1, 6/16/-0.9/راه‌اندازی/c1, 16/24/-1.8/احراز صلاحیت/c2, 16/28/-2.7/مجوز/c1, 28/30/-3.6/آغاز بالینی/c1}
+    {\fill[\k!28] (0.36*\a,\y-0.3) rectangle (0.36*\b,\y+0.3); \draw[\k] (0.36*\a,\y-0.3) rectangle (0.36*\b,\y+0.3); \node[anchor=east] at (-0.25,\y) {\t};}
+  \draw[c2, dash pattern=on 3pt off 2pt] (8.64,-2.1) rectangle (10.08,-1.5); \node at (9.36,-1.8) {$4$};
+  \draw[cRule] (0,-4.2) -- (11.2,-4.2); \foreach \x in {0,6,16,24,28,30} {\draw[cRule] (0.36*\x,-4.2) -- (0.36*\x,-4.3); \node[note, anchor=north] at (0.36*\x,-4.3) {$\x$};}
+  \node[note] at (5.4,-5.1) {هفته از پایان ساخت};
+  \draw[densely dotted, cInkB] (0,-4.2) -- (0,0.5); \node[note, anchor=south] at (0,0.5) {پایان ساخت};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 40: hold points of a reactor and the teaching share of the evidence in hand.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \i/\t/\v/\p in {0/ساختگاه/0.12/12,1/درخواست ساخت/0.45/45,2/ساخت/0.70/70,3/راه‌اندازی/0.95/95,4/بهره‌برداری/1.00/100}{
+    \pgfmathsetmacro\x{12-3*\i}
+    \fill[c3!35, draw=c3] (\x-0.75,0) rectangle (\x+0.75,\p*0.032);
+    \draw[cRule] (\x-0.75,0) rectangle (\x+0.75,3.2);
+    \node[note, text=cInk] at (\x,3.5) {$\v$};
+    \node[note, text=cInk] at (\x,-0.4) {\t};}
+  \foreach \x in {10.5,7.5,4.5,1.5}{ \draw[c5, line width=1.1pt] (\x,-0.7) -- (\x,3.3); \fill[c5] (\x,-0.85) circle (1.6mm);}
+  \draw[c5, line width=1.1pt] (3,-0.05) -- (3,3.2); \fill[c5] (3,0) circle (1.6mm);
+  \draw[c5, line width=0.6pt] (3,-0.75) -- (3,-1.75); \node[note, text=cInk] at (3,-2.0) {پیش از بار کردن سوخت};
+  \draw[cInkB] (-1,0) -- (13,0); \node[note] at (8.6,-1.4) {خط قرمز: نقطه توقف. ادامه کار اجازه می‌خواهد};
+\end{tikzpicture}}
+\end{document}

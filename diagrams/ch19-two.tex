@@ -1,0 +1,16 @@
+% Chapter 19: the two parts of the wall temperature along the flow, mean plate:
+% warming of the water (rises) and drop in the boundary layer (cosine). The
+% sum is left to the reader. Data: data/ch19-stack.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-30, xmax=30, ymin=0, ymax=20, width=112mm, height=62mm,
+      xtick={-30,-15,0,15,30}, xlabel={فاصله از میانه قلب، در جهت جریان ($\mathrm{cm}$)},
+      ylabel={اختلاف دما ($\mathrm{K}$)}]
+    \addplot[s3] table[x=s_cm, y=film, col sep=comma] {data/ch19-stack.csv};
+    \addplot[s1] table[x=s_cm, y=water, col sep=comma] {data/ch19-stack.csv};
+    \node[note, text=cInk, anchor=south] at (axis cs:0,17.9) {افت دمای لایه مرزی};
+    \node[note, text=cInk, anchor=north west] at (axis cs:3,5.0) {گرم شدن آب};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

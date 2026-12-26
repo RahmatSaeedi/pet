@@ -1,0 +1,23 @@
+R_g = 25 1/s, R_b = 5 1/s, optimal split
+target %   t_g s   t_b s     T s
+--------  ------  ------  ------
+3.0        100.5    44.9   145.4
+2.0        226.1   101.1   327.3
+1.0        904.5   404.5  1309.0
+0.5       3618.0  1618.0  5236.1
+
+Plan rounded up to whole minutes
+t_g .............................. 960 s
+t_b .............................. 420 s
+expected relative uncertainty .... 0.9740 %
+Monte Carlo spread of R_n ........ 0.9725 %
+
+Decision threshold and detection limit of this plan
+background counts in t_g, B ...... 4800.0
+t_g / t_b ........................ 2.2857
+sigma0 = sqrt(B (1 + t_g/t_b)) ... 125.58 counts
+L_C .............................. 206.59 counts
+L_D .............................. 415.88 counts
+L_C as a net rate ................ 0.2152 1/s
+L_D as a net rate ................ 0.4332 1/s
+net rate of the sample / L_D rate .. 46.2

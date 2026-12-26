@@ -1,0 +1,39 @@
+% Chapter 27: chapter map; five columns read right to left. Dashed frames are the supplementary lessons.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, node distance=3mm]
+  \tikzset{c/.style={minimum width=29mm, minimum height=10mm, text width=27mm, align=center},
+           q/.style={densely dashed, line width=0.8pt},
+           hd/.style={font=\small\bfseries, text=cInk, align=center}}
+  \node[hd] at (16.8,1.4) {از شکافت\\ تا کوری};
+  \node[hd] at (12.6,1.4) {کدام کوری؟};
+  \node[hd] at (8.4,1.4) {راه بی‌شکافت};
+  \node[hd] at (4.2,1.4) {تقاضا و\\ ظرفیت};
+  \node[hd] at (0,1.4) {آنچه از شکافت\\ می‌ماند};
+  \node[blkA, c] (a1) at (16.8,0) {آهنگ شکافت و فعالیت};
+  \node[blkA, c, below=of a1] (a2) {بازده مستقل و تجمعی};
+  \node[blkA, c, q, below=of a2] (a3) {کسر رسیدن};
+  \node[blkA, c, q, below=of a3] (a4) {داده بازده};
+  \node[blkC, c] (b1) at (12.6,0) {کوری شش‌روزه};
+  \node[blkC, c, below=of b1] (b2) {افت یک روز و جبران آن};
+  \node[blkC, c, below=of b2] (b3) {چند شکافت برای یک کوری؟};
+  \node[blkB, c] (c1) at (8.4,0) {گیراندازی: چند گرم مولیبدن؟};
+  \node[blkB, c, q, below=of c1] (c2) {فعالیت ویژه و ستون ژنراتور};
+  \node[blkD, c] (d1) at (4.2,0) {تقاضا و رشد مرکب};
+  \node[blkD, c, below=of d1] (d2) {ظرفیت اسمی};
+  \node[blkD, c, below=of d2] (d3) {جمع روی همه زیرمجموعه‌ها};
+  \node[blkD, c, q, below=of d3] (d4) {علت مشترک};
+  \node[blkWarn, c, q] (e1) at (0,0) {غنا در ترازنامه};
+  \node[blkWarn, c, below=of e1] (e2) {گذار به اورانیم کم‌غنا};
+  \node[blkWarn, c, below=of e2] (e3) {پسماند: فعالیت و زمان};
+  \node[blkWarn, c, q, below=of e3] (e4) {ترازنامه مواد};
+  \foreach \u/\v in {a1/a2,a2/a3,a3/a4,b1/b2,b2/b3,c1/c2,d1/d2,d2/d3,d3/d4,e1/e2,e2/e3,e3/e4}
+    \draw[flow] (\u) -- (\v);
+  \draw[flowinfo] (a2.west) -- ++(-0.6,0) |- (b1.east);
+  \draw[flowinfo] (b3.west) -- ++(-0.6,0) |- (c1.east);
+  \draw[flowinfo] (b1.north west) ++(0.3,0) -- ++(0,0.35) -- (4.9,0.9) -- (d1.north -| 4.9,0);
+  \draw[flowinfo] (d2.west) -- ++(-0.6,0) |- (e1.east);
+  \node[blkWarn, minimum width=172mm, text width=168mm, align=center] (qq) at (8.4,-6.3)
+    {پرسش فصل: برای یک کوری مولیبدن ۹۹ چند شکافت لازم است؟ \ و هر عدد گزارش، «کی، کجای زنجیره، به ازای چه»؟};
+\end{tikzpicture}}
+\end{document}

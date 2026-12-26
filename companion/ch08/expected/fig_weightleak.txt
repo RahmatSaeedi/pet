@@ -1,0 +1,18 @@
+buckling, edge distance of fast neutrons .. 0.00989 1/cm2
+set                             k B2=0   k box
+------------------------------  ------  ------
+34 groups                       1.7018  1.0162
+2, test-buckling spectrum, <D>  1.6974  1.0121
+2, own spectrum, <D>            1.7018  1.0529
+2, own spectrum                 1.7018  1.1589
+2, 1/E between groups           1.7122  1.4120
+2, true 1/E                     1.4004  1.2007
+ultra-fine solution with the leakage D(E)B2, k box .. 1.0121
+
+set                             Sigma_R1      D1  P_FNL
+------------------------------  --------  ------  -----
+2, test-buckling spectrum, <D>   0.02654  1.7578  0.604
+2, own spectrum, <D>             0.02911  1.7507  0.627
+2, own spectrum                  0.02911  1.3212  0.690
+2, 1/E between groups            0.05454  1.0831  0.836
+2, true 1/E                      0.06679  1.0180  0.869

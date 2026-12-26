@@ -1,0 +1,13 @@
+% Chapter 63: lesson e-baseline: editions and the edition each was made from.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{v/.style={blkA, minimum width=9mm, minimum height=8mm, font=\footnotesize}}
+  \foreach \x/\t in {10.5/محاسبه حفاظ,7/نقشه دیوار,3.5/نقشه کانال هوا,0/سفارش در} \node[text=cInk] at (\x,1.35) {\t};
+  \foreach \n in {1,2,3} {\node[v] (s\n) at (10.5,{-1.5*(\n-1)}) {$\n$}; \node[v] (w\n) at (7,{-1.5*(\n-1)}) {$\n$}; \node[v] (d\n) at (3.5,{-1.5*(\n-1)}) {$\n$}; \draw[flow] (s\n) -- (w\n);}
+  \node[v] (o1) at (0,0) {$1$}; \node[v] (o2) at (0,-1.5) {$2$};
+  \draw[flow] (w1) -- (d1); \draw[flow] (w2) -- (d2); \draw[flow] (w2.south west) -- (d3);
+  \draw[flowinfo] (w1.north west) to[bend right=14] (o1.north east); \draw[flowinfo] (w2.north west) to[bend right=14] (o2.north east);
+  \node[note] at (11.9,0) {$203$ سانتی‌متر}; \node[note] at (11.9,-1.5) {$203$ سانتی‌متر}; \node[note] at (11.9,-3) {$216$ سانتی‌متر};
+\end{tikzpicture}}
+\end{document}

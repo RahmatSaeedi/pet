@@ -1,0 +1,19 @@
+% Chapter 22: t f(t) of one fission against time: summation (U-235, HRR
+% mixture), its beta and gamma parts, and the Way-Wigner law 2.66 t^-0.2.
+% Data: diagrams/data/ch22-pulse.csv (companion/ch22/dh_core.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, clip=true, xmode=log, xmin=0.1, xmax=1e9, ymin=0, ymax=2.0,
+      xlabel={زمان پس از شکافت ($\mathrm{s}$)},
+      ylabel={$t\,f(t)$ ($\mathrm{MeV}$ به ازای شکافت)}, legend columns=3]
+    \addplot[s1] table[x=t, y=tf_u235, col sep=comma] {data/ch22-pulse.csv};
+    \addplot[s2] table[x=t, y=tf_beta_u235, col sep=comma] {data/ch22-pulse.csv};
+    \addplot[s3] table[x=t, y=tf_gamma_u235, col sep=comma] {data/ch22-pulse.csv};
+    \addplot[s5] table[x=t, y=tf_ww, col sep=comma] {data/ch22-pulse.csv};
+    \legend{{جمع‌زنی، اورانیم ۲۳۵}, {بتا}, {گاما}, {وی–ویگنر}}
+    \node[note, anchor=south] at (axis cs:300,1.25) {جمع‌زنی};
+    \node[note, anchor=south] at (axis cs:30,1.72) {وی–ویگنر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,27 @@
+speed at 0.0253 eV ............... 2200.0 m/s
+temperature with kT = 0.0253 eV .. 293.59 K
+Maxwellian mean speed vbar ....... 2482.5 m/s
+HRR LEU BOL, ANL benchmark thermal flux (< 0.625 eV)
+core average ..................... 4.4719e+13 1/(cm2 s)
+  density n = phi/vbar ........... 1.801e+08 1/cm3
+flux-trap average ................ 1.9017e+14 1/(cm2 s)
+  density n = phi/vbar ........... 7.660e+08 1/cm3
+  phi_th = n v0 .................. 1.6853e+14 1/(cm2 s)
+water molecules per cm3 .......... 3.343e+22 1/cm3
+trap neutrons per molecule ....... 2.29e-14
+trap neutrons per mm3 ............ 7.66e+05
+
+Light water
+Sigma_s at 2200 m/s (Table II.3) .. 3.443 1/cm
+time between scatterings ......... 1.320e-06 s
+Sigma_a at 2200 m/s (Table II.3) .. 0.0222 1/cm
+Sigma_a thermal average (5.2) .... 0.0197 1/cm
+ratio (Maxwellian factor) ........ 0.8875
+sqrt(pi)/2 ....................... 0.8862
+absorption rate, Sa_bar phi ...... 3.746e+12 1/(cm3 s)
+absorption rate, Sa(v0) n v0 ..... 3.741e+12 1/(cm3 s)
+lifetime 1/(v0 Sa(v0)) ........... 2.048e-04 s
+lifetime 1/(vbar Sa_bar) ......... 2.045e-04 s
+scattering mean free path ........ 0.290 cm
+absorption mean free path ........ 45.1 cm
+transport mean free path 3D ...... 0.48 cm

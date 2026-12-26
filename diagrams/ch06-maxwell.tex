@@ -1,0 +1,21 @@
+% Chapter 6: the thermal crowd at 20 C. Share of the neutrons per km/s of
+% speed (blue) and share of the flux per km/s (orange), both with area 1.
+% Data: data/ch06-maxwell.csv (companion/ch06/lesson_maxwell.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=120mm, height=68mm, xmin=0, xmax=7, ymin=0, ymax=0.46,
+      xlabel={تندی نوترون (km/s)}, ylabel={کسر در هر km/s},
+      xtick={0,1,2,3,4,5,6,7}, ytick={0,0.1,0.2,0.3,0.4},
+      yticklabels={0,0.1,0.2,0.3,0.4}]
+    \addplot[s1, fill=c1, fill opacity=0.10] table[x=v, y=n, col sep=comma] {data/ch06-maxwell.csv} \closedcycle;
+    \addplot[s2] table[x=v, y=phi, col sep=comma] {data/ch06-maxwell.csv};
+    \draw[sLimit] (axis cs:2.197,0) -- (axis cs:2.197,0.405);
+    \draw[sLimit] (axis cs:2.479,0) -- (axis cs:2.479,0.405);
+    \node[note, anchor=south east] at (axis cs:2.25,0.405) {محتمل‌ترین، $2.20$};
+    \node[note, anchor=south west] at (axis cs:2.42,0.405) {میانگین، $2.48$};
+    \node[font=\small, text=cInk, anchor=east] at (axis cs:1.50,0.33) {کسر نوترون‌ها};
+    \node[font=\small, text=cInk, anchor=west] at (axis cs:3.75,0.25) {کسر شار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

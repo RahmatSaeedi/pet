@@ -1,0 +1,60 @@
+A small failure record (A-1315, invented for the lesson)
+systems .......................... 6
+years observed each .............. 2.1
+operating hours per year ......... 8000
+total exposure  T = S Y h ........ 100800 h
+failures ......................... 3
+point rate  n/T .................. 2.976e-05 per h
+one-sided 90 % upper bound ....... 6.628e-05 per h
+one-sided 90 % lower bound ....... 1.093e-05 per h
+upper bound / point .............. 2.23
+lower bound / point .............. 0.37
+
+The same record with zero failures
+n = 0: upper bound x T ........... 2.303
+n = 1: upper bound x T ........... 3.890
+n = 2: upper bound x T ........... 5.322
+n = 3: upper bound x T ........... 6.681
+n = 5: upper bound x T ........... 9.275
+n = 10: upper bound x T .......... 15.407
+
+Does the interval do what it says?  Simulated records, true rate 6.0e-05
+nominal coverage ................. 0.900
+simulated coverage ............... 0.9419
+se of the coverage  sqrt(p(1-p)/N) .. 0.0017
+records simulated ................ 20000
+
+Pooling two populations with different rates
+population  systems  true rate
+----------  -------  ---------
+1                 3    1.0e-05
+2                 3    5.0e-05
+exposure of each population ...... 50400 h
+pooled true rate (exposure weighted) .. 3.00e-05 per h
+mean of pooled estimates ......... 3.002e-05 per h
+se of that mean .................. 1.2e-07 per h
+mean of split estimate 1 (true 1.0e-05) .. 1.009e-05 per h
+se of that mean .................. 9.9e-08 per h
+mean of split estimate 2 (true 5.0e-05) .. 4.995e-05 per h
+se of that mean .................. 2.2e-07 per h
+records simulated ................ 20000
+Does the pooled 90 % upper bound cover each population's own rate?
+coverage of population 1 (true 1.0e-05) .. 1.0000
+se  sqrt(p(1-p)/N) ............... 0.0000
+coverage of population 2 (true 5.0e-05) .. 0.8032
+se  sqrt(p(1-p)/N) ............... 0.0028
+
+The Chapter 38 gamma update on the same record
+prior shape alpha (Chapter 38) ... 1.50
+prior rate beta = alpha / mean ... 50000 h
+posterior shape .................. 4.50
+posterior rate ................... 150800 h
+posterior mean ................... 2.984e-05 per h
+posterior 95th percentile ........ 5.610e-05 per h
+weight of the data  T / (T + beta) .. 0.668
+
+Like for like: the same 90 % level on both routes
+posterior 90 th percentile ....... 4.8686e-05 per h
+frequentist upper bound at the same level .. 6.6278e-05 per h
+frequentist / Bayesian at that level .. 1.361
+the frequentist bound higher by (base: Bayesian) .. 0.361

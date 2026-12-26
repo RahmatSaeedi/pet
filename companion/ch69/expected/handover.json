@@ -1,0 +1,322 @@
+{
+ "cost.base_estimate_Mcu": {
+  "value": 17.388,
+  "unit": "Mcu",
+  "note": "direct 14.0 Mcu x (1 + 0.15) x (1 + 0.08); lines, EPCM and owner fractions A-1360 (c); direct sum is Chapter 5's option B capex (A-085)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.escalated_Mcu": {
+  "value": 18.234004771960386,
+  "unit": "Mcu",
+  "note": "base estimate x escalation factor 1.04865: spend profile [0.2, 0.5, 0.3], 0.03 per a, mid-year (A-1360, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.class3.p80_contingency_Mcu": {
+  "value": 3.4090707339222384,
+  "unit": "Mcu",
+  "note": "class 3 band -0.20/+0.30 READ BY NAME from Chapter 41's ch41.estimate_class (A-813, b, a secondary summary of AACE RP 18R-97; its open item U-403, so the band itself needs confirmation), read as the 80% two-sided interval of a lognormal, which is THIS chapter's choice (A-1361, c; Chapter 41 reads the same band at 90%); contingency = P80 budget minus the base estimate; closed form",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.class3.p_actual_exceeds_estimate": {
+  "value": 0.5412278015384615,
+  "unit": "fraction",
+  "note": "Phi(A/2sigma) with A = ln[(1+l)(1+h)] for the class 3 band -0.20/+0.30 read by name from Chapter 41 (A-813, b, U-403) at this chapter's 80% interval (A-1361, c); the estimate lies below the median because the band is not log-symmetric, so this exceeds one half",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.scale.fitted_exponent": {
+  "value": 0.6124652107726958,
+  "unit": "-",
+  "note": "least-squares slope of ln cost on ln size over 6 invented quotes (A-1362, c); the generator exponent is 0.62, noise sd 0.12",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.scale.fitted_exponent_se": {
+  "value": 0.034624045390155456,
+  "unit": "-",
+  "note": "standard error of that slope from the residual variance of the six points (A-1362, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.contingency.p80_Mcu": {
+  "value": 4.0859337048709286,
+  "unit": "Mcu",
+  "note": "P80 of base estimate plus line uncertainty (rho 0.3) plus risk register, minus the base; n 200000 histories, batch se 0.0093 Mcu from 20 batches (A-1363 c, A-1364 c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.contingency.flat_rule_confidence": {
+  "value": 0.5057,
+  "unit": "fraction",
+  "note": "probability that base + 10% of base covers the cost, same n 200000 histories, se 0.0011 (A-1364, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "cost.sum.independent_p80_below_sum_of_p80_fraction": {
+  "value": 0.06543685296126087,
+  "unit": "fraction",
+  "note": "six lines at rho 0: P80 of the sum is below the sum of the six P80 by this share of the latter; n 200000; at rho 1 the two coincide to within the sampling se 0.0090 Mcu (A-1363, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.pv_factor_40a.at_rate_ch68": {
+  "value": 0.14204568230027764,
+  "unit": "-",
+  "note": "(1 + r)^-40 at r = 0.05, the rate Chapter 68 uses; the book holds three rates and names each by its owner chapter (A-1365, c); this chapter OWNS the discounting machinery; at THIS rate the factor is the same number Chapter 68 used for its fund, which now publishes no pv factor of its own and carries it in the basis of its payment key instead",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.pv_factor_40a.at_rate_ch43": {
+  "value": 0.06678038101531414,
+  "unit": "-",
+  "note": "(1 + r)^-40 at r = 0.07, the rate Chapter 43 uses; the book holds three rates and names each by its owner chapter (A-1365, c); this chapter OWNS the discounting machinery; Chapter 68's fund is at 0.05, NOT this rate, so no Chapter 68 comparison applies to this key",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.pv_factor_40a.at_rate_ch5": {
+  "value": 0.04603093330029402,
+  "unit": "-",
+  "note": "(1 + r)^-40 at r = 0.08, the rate Chapter 5 uses; the book holds three rates and names each by its owner chapter (A-1365, c); this chapter OWNS the discounting machinery; Chapter 68's fund is at 0.05, NOT this rate, so no Chapter 68 comparison applies to this key",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.cost_per_dose.B.at_rate_ch68": {
+  "value": 816.0896103641946,
+  "unit": "cu/dose",
+  "note": "option B: Chapter 5 capex, fixed, variable, life and demand (A-085 c) at the rate of Chapter 68",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.cost_per_dose.B.at_rate_ch43": {
+  "value": 862.0535871010627,
+  "unit": "cu/dose",
+  "note": "same inputs at the rate of Chapter 43",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.cost_per_dose.B.at_rate_ch5": {
+  "value": 886.283276919747,
+  "unit": "cu/dose",
+  "note": "same inputs at Chapter 5's own rate; reproduces its printed 886",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.cost_per_dose.B_with_build_and_ramp.at_rate_ch5": {
+  "value": 973.7534852599235,
+  "unit": "cu/dose",
+  "note": "ratio of PVs with build profile [0.4, 0.6] and ramp [0.4, 0.7, 1.0] (A-1366 c) at Chapter 5's rate",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.cost_per_delivered_GBq.B.at_rate_ch5": {
+  "value": 3545.1331076789866,
+  "unit": "cu/GBq",
+  "note": "cost per dose divided by 0.250 GBq at injection (Chapter 43 value, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.delivered_over_eob_fraction": {
+  "value": 0.29520048061363535,
+  "unit": "-",
+  "note": "decay-corrected yield 0.65 x decay over 35 min of synthesis and 1.5 h of transport; F-18 half-life from nuclear data (a)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.breakeven_doses_A_vs_B.at_rate_ch68": {
+  "value": 9202.587801640686,
+  "unit": "doses/a",
+  "note": "doses per a above which option B costs less per dose than option A, Chapter 5 inputs (c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.breakeven_doses_A_vs_B.at_rate_ch5": {
+  "value": 10153.71575873479,
+  "unit": "doses/a",
+  "note": "same at Chapter 5's rate; reproduces its printed 10154",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.availability_cost_one_crew_per_dose": {
+  "value": 13.013179973102865,
+  "unit": "cu/dose",
+  "note": "extra cost per dose because the facility is up with the Chapter 66 one-crew availability and the rest is bought at option A's price (Chapter 66 availability key, m; Chapter 5 inputs, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "money.tornado.demand_swing_cu": {
+  "value": 876.3367467914028,
+  "unit": "cu/dose",
+  "note": "swing of the cost per dose over the demand range [-0.4, 0.6] about the base (A-1367, c); largest of seven",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "sched.mean_length_days.lognormal": {
+  "value": 453.16129926818627,
+  "unit": "d",
+  "note": "200000 histories of Chapter 62's 18 tasks, lognormal log-sd 0.25 about the planned durations (Chapter 62 inputs c); Chapter 62's own 20000-history mean is 452.907 d",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "sched.probability_of_plan_date.lognormal": {
+  "value": 0.23257,
+  "unit": "fraction",
+  "note": "P(project length <= 422 d), same histories (A-1371, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "sched.merge_bias_days.lognormal": {
+  "value": 17.765581303564943,
+  "unit": "d",
+  "note": "Monte Carlo mean minus the length obtained from the mean durations: the bias from merging parallel paths (A-1371, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "sched.p80_length_days.common_cause": {
+  "value": 516.9228712103319,
+  "unit": "d",
+  "note": "P80 of the project length with a shared log-factor, correlation 0.6 (A-1371, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "sched.expected_delay_days.lognormal": {
+  "value": 35.82718749569127,
+  "unit": "d",
+  "note": "E[(T - 422)+], same histories; the plan itself shows zero delay (A-1372, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "sched.announce_date_days.fractile": {
+  "value": 467.98894988252846,
+  "unit": "d",
+  "note": "quantile of the project length at standby/(standby + early) = 0.6667; batch se 0.117 d (A-1372, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "fcr.full_cost_Mcu_per_a.at_rate_ch5": {
+  "value": 38.00437038818262,
+  "unit": "Mcu/a",
+  "note": "NEA elements A to E for the reactor at Chapter 5's rate: capital annuity, overhead, operations, decommissioning sinking fund (Chapter 68 basis), specific (A-1368, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "fcr.allocation_highest_over_lowest": {
+  "value": 1.6241927109032679,
+  "unit": "-",
+  "note": "therapy mission's allocated cost under the dearest key over the cheapest of five keys (A-1368, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "fcr.nea_example_new_over_old.at_rate_ch68": {
+  "value": 2.034789832061384,
+  "unit": "-",
+  "note": "annual cost of 250 over 40 a divided by 31 over 5 a, from NEA 6985 section 10 (b), at Chapter 68's rate; undiscounted this is 1.008",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "fcr.decommissioning_payment_Mcu_per_a.at_rate_ch68": {
+  "value": 0.43046438063381914,
+  "unit": "Mcu/a",
+  "note": "level sinking-fund payment for 20% of the reactor capex over 40 a; ratio to the liability is Chapter 68's key (A-1368, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "maint.pv_saving_age_policy.at_rate_ch5": {
+  "value": 2.697316353915354,
+  "unit": "Mcu",
+  "note": "annual saving of Chapter 66's age policy against run to failure for 4 pumps, times a(0.08, 40) (A-1370 c; Chapter 66 policy keys, m)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "maint.pooled_spares_net_saving_Mcu_per_a.at_rate_ch5": {
+  "value": 0.19560000000000002,
+  "unit": "Mcu/a",
+  "note": "separate stock 9 (Chapter 66) minus pooled 4 (Chapter 62), holding cost, minus assumed transfers (A-1370, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "options.staged_expected_value_Mcu": {
+  "value": 11.680252257945707,
+  "unit": "Mcu",
+  "note": "expected present value of the staged plan over three scenarios (A-1373, c); rate Chapter 5's",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "options.value_of_perfect_information_Mcu": {
+  "value": 3.2178345866143196,
+  "unit": "Mcu",
+  "note": "expected value with the best plan per scenario minus the best plan chosen now (A-1373, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "options.value_of_flexibility_Mcu": {
+  "value": 0.9385207911735094,
+  "unit": "Mcu",
+  "note": "staged minus the better of large and small, expected values (A-1373, c)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "options.value_of_waiting_Mcu": {
+  "value": 1.0430331928345038,
+  "unit": "Mcu",
+  "note": "American lattice value, 800 steps, minus the static NPV; sigma 0.3, cash-flow yield 0.1019 per a (A-1374 c; U-684)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "ds11.schedule.gap_over_plan_days": {
+  "value": 31.16129926818627,
+  "unit": "d",
+  "note": "sched.mean_length_days.lognormal (453.161 d, m) minus Chapter 62's chain.length_days (422.0 d, m)",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ },
+ "ds11.schedule.two_means_difference_over_ch62_se": {
+  "value": 0.8624165537374352,
+  "unit": "-",
+  "note": "(453.161 - 452.907) d over Chapter 62's se 0.2948 d: the two Monte Carlo means of ONE quantity (n 200000 and n 20000), both m",
+  "tag": "m",
+  "source": "Chapter 69 teaching models (register group econ69, A-1360 ... A-1376, tags c and b)",
+  "retrieved": "2026-12-05"
+ }
+}

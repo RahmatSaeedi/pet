@@ -1,0 +1,26 @@
+discount rate .................... 0.07 1/a
+retrofit multiplier .............. 1.35
+shell premium .................... 0.12
+modular surcharge ................ 0.15
+
+option      low  base   high
+---------  ----  ----  -----
+retrofit   3.54  5.98  10.72
+provision  2.90  4.71  10.58
+modular    2.75  4.64   9.17
+(present value of the incremental cost, millions of currency)
+
+retrofit   base parts: build 1.79  fitout 2.81  disruption 1.35  unmet 0.03
+provision  base parts: build 1.70  fitout 3.01  disruption 0.00  unmet 0.00
+modular    base parts: build 1.63  fitout 3.01  disruption 0.00  unmet 0.00
+
+premium paid now, one scanner's shell .. 141120
+saving at year 8, present value .. 937966
+break-even probability p* ........ 0.1505
+  p* if needed in year 4 ......... 0.1148
+  p* if needed in year 8 ......... 0.1505
+  p* if needed in year 12 ........ 0.1972
+  p* if needed in year 16 ........ 0.2585
+expected PV, retrofit (0.25/0.5/0.25) .. 6.554
+expected PV, provision (0.25/0.5/0.25) .. 5.726
+expected PV, modular (0.25/0.5/0.25) .. 5.298

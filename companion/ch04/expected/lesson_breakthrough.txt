@@ -1,0 +1,23 @@
+Growth of the breakthrough ratio after elution, e^{(l2 - l1) t}
+Ge-68/Ga-68, per hour ............ 1.848
+Sr-82/Rb-82, per minute .......... 1.735
+Sr-82/Rb-82, after 30 s transit .. 1.317
+
+Dose-equivalence ratio (adult effective dose coefficients):
+Rb-82 ............................ 1.1 uSv/MBq
+Sr-82, Sr-85 ..................... 6.3, 1.1 uSv/kBq
+Sr-82 ratio for equal dose ....... 0.175 kBq/MBq
+Sr-85 ratio for equal dose ....... 1.000 kBq/MBq
+
+Ge-68/Ga-68 eluate, teaching X at elution 2e-04:
+hours  X without regrowth  X with regrowth
+-----  ------------------  ---------------
+1               3.696e-04        3.695e-04
+3               1.262e-03        1.261e-03
+6               7.966e-03        7.905e-03
+9               5.028e-02        4.788e-02
+12              3.173e-01        2.409e-01
+24              5.035e+02        9.978e-01
+48              1.267e+09        9.998e-01
+regrowth correction reaches 1 % after .. 6.4 h
+limit of X (= 1/K) ............... 0.99983

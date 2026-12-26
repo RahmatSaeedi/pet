@@ -1,0 +1,66 @@
+Lessons i, i2: mass concrete
+heat per m3 of concrete (MJ/m3) .. 122.500
+volumetric heat capacity rho cp (MJ/m3K) .. 2.0240
+adiabatic rise at infinity (K) ... 60.524
+diffusivity (m2/day) ............. 0.07257
+
+adiabatic rise with age: dT_ad(t) = dT (1 - exp(-t/tau)), tau = 1.5 d
+  t =   0.5 d:  17.157 K
+  t =   1.0 d:  29.450 K
+  t =   1.5 d:  38.258 K
+  t =   3.0 d:  52.333 K
+  t =   7.0 d:  59.955 K
+  t =  14.0 d:  60.518 K
+
+adiabatic heating rate dT/dtau = (dT_inf/tau) exp(-t/tau) in K/day
+  t =   0.5 d:   28.911 K/d
+  t =   1.0 d:   20.716 K/d
+  t =   1.5 d:   14.844 K/d
+  t =   3.0 d:    5.461 K/d
+  t =   7.0 d:    0.379 K/d
+initial volumetric rate Q C / tau (W/m3) .. 945.22
+
+fixed-face slab (both faces at the placing temperature): lower bound
+H (m)  peak rise K  at (d)  / adiabatic   t_c=H2/(pi2 a) (d)
+  0.5      11.157    0.67     0.1843         0.349
+  1.0      26.396    1.50     0.4361         1.396
+  1.5      37.663    2.25     0.6223         3.141
+  2.0      45.293    2.94     0.7483         5.585
+  3.0      53.750    4.24     0.8881        12.566
+  4.0      57.490    5.49     0.9499        22.339
+  6.0      59.905    7.91     0.9898        50.263
+
+independent route for H = 2.0 m: explicit finite differences
+  nx  10: peak  49.1543 K at  2.836 d
+  nx  20: peak  46.2443 K at  2.917 d
+  nx  40: peak  45.5292 K at  2.935 d
+  convergence ratio r ............ 4.069
+  Richardson error estimate, finest (K) .. 2.33e-01
+  series minus finest grid (K) ... -2.37e-01
+
+film-cooled faces (hf W/m2K) and adiabatic bound, H = 2 m, FD nx = 40
+  hf   5.0: core  50.244 K at  3.64 d, face 21.299, diff 28.945
+  hf  10.0: core  48.494 K at  3.34 d, face 12.961, diff 35.533
+  hf  50.0: core  46.248 K at  3.03 d, face  3.079, diff 43.169
+  adiabatic bound (peak at 12 d) (K) .. 60.503
+  convergence of hf = 10 case at the peak:
+    nx  10:  51.3697 K
+    nx  20:  49.0601 K
+    nx  40:  48.4941 K
+    r ............................ 4.080
+    Richardson estimate (K) ...... 1.84e-01
+
+staging: one 3 m pour against lifts, each cooling through both faces
+(fixed-face model: the next lift waits until the one below has cooled)
+  lift 3.00 m: peak  53.750 K at  4.24 d, falls to 25 % at  23.55 d
+  lift 1.50 m: peak  37.663 K at  2.25 d, falls to 25 % at   8.47 d
+  lift 1.00 m: peak  26.396 K at  1.50 d, falls to 25 % at   5.40 d
+  lift 0.75 m: peak  19.162 K at  1.09 d, falls to 25 % at   4.16 d
+
+restrained cooling from the peak back to the placing temperature
+  lift 3.0 m, restraint 0.3: tension  2.257 MPa, x f_ct  0.903
+  lift 3.0 m, restraint 0.6: tension  4.515 MPa, x f_ct  1.806
+  lift 3.0 m, restraint 1.0: tension  7.525 MPa, x f_ct  3.010
+  lift 1.0 m, restraint 0.3: tension  1.109 MPa, x f_ct  0.443
+  lift 1.0 m, restraint 0.6: tension  2.217 MPa, x f_ct  0.887
+  lift 1.0 m, restraint 1.0: tension  3.695 MPa, x f_ct  1.478

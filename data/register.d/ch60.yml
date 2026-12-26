@@ -1,0 +1,68 @@
+# Chapter 60 overlay of the Homayoun register (adds keys only). Group pet60 (tag c throughout):
+# TEACHING values of Chapter 60 (PET/CT suite design: capacity, uptake rooms, flows, room data sheets,
+# area schedule, hot lab, staffing, accessibility, vendor interfaces, availability and maintenance windows).
+# Ledger ids A-1180 ... A-1194 used (the whole primary block; no overflow id used).
+#
+# PROVENANCE, stated once and plainly: NO value below was read from a document. Every number is an
+# INVENTED or RECALLED classroom value (tag c), and the prose never attributes any of them to a
+# standard, a vendor, a code or a regulator. What this chapter READS, by name, from other chapters
+# (never restated): pet.* and pet_protocol.* (Chapters 1 and 2: scanners, day hours, availability, slot,
+# acquisition and overhead, cancellation rate, uptake time), epi_benchmarks.* (IAEA HHS No. 11 planning
+# anchors and the EANM uptake range), ch34.uptake_room (the six rooms Chapter 34 assumed),
+# Chapter 32 (air-kerma-rate constants), Chapter 34 (patient dose per visit, barrier thickness), Chapter 35
+# (technologist dose per patient), Chapter 43 (pressure step A-847), Chapter 51 (air-change example A-1019),
+# Chapter 52 (scanner load A-1025 and the load classes), Chapter 57 (cell availability).
+# Nothing below is a design value, an operating limit, a setpoint, a code or standard requirement or an
+# adequacy claim.
+#
+# Open items of this chapter (U-590 ... U-599, plus U-1050 ... U-1059 if needed):
+#   U-590  no vendor document was read: scanner room size, gantry mass, table rating, heat load and the
+#          electrical and cooling interface are classroom values
+#   U-591  the IAEA HHS No. 11 text was read only through the register's own summary of it (3 to 4
+#          uptake places per scanner; 2000 scans per scanner per year; 1 to 2.5 scanners per million);
+#          what the 3 to 4 places INCLUDE (preparation, waiting, recovery) is not known to this book
+#   U-592  arrival lateness, scan-overhead variability and no-show behaviour are invented distributions;
+#          no patient-flow data of any centre was read
+#   U-593  room areas, circulation factor and the building-code side of accessibility (door widths,
+#          turning space, floor loading) are invented; no code or standard was opened
+#   U-594  staffing ratios, task minutes and the roster factor are invented; no staffing guidance
+#          (national or professional) was read
+#   U-595  scanner failure rates, repair times, preventive-maintenance days and the effect of a service
+#          contract are invented; no uptime data of any vendor or centre was read
+#   U-596  the data volume of a PET/CT study and the network and storage figures are invented
+#   U-597  the layout coordinates of the two flow layouts and the walking speed are invented
+#   U-598  the hot-lab delivery times, vial activities and overfill are invented; the pharmacy side is
+#          Chapters 57, 58 and 61
+#   U-599  nothing here was checked against any national guidance on nuclear-medicine facilities
+pet60:
+  title_fa: "مقدارهای آموزشی فصل ۶۰ (طراحی بخش PET/CT)"
+  room_times:
+    {value: {prep_min: 15.0, inject_min: 5.0, clean_min: 8.0}, unit: min, tag: c, name_fa: "زمان‌های اتاق جذب: آماده‌سازی پیش از تزریق (شرح‌حال، قند، رگ‌گیری)، تزریق و نظافت پس از رفتن بیمار", ledger: A-1180, note: "invented classroom values (U-592); the uptake time itself (60 min) is read from pet_protocol.windows_min, not assumed; Chapter 34's setup 10 min is a different quantity (its own exposure model)"}
+  variability:
+    {value: {lateness_sd_min: 8.0, overhead_cv: 0.25, acq_cv: 0.05, mean_delay_floor_min: 0.0}, unit: "min, -", tag: c, name_fa: "تغییرپذیری روز بالینی: انحراف معیار دیرکرد رسیدن، ضریب تغییر بخش غیر جمع‌آوری نوبت و ضریب تغییر جمع‌آوری", ledger: A-1181, note: "invented (U-592); the mean overhead 25 min and acquisition 20 min are read from pet_protocol; patients never arrive earlier than the planned preparation start"}
+  des_basis:
+    {value: {n_days: 4000, seed: 60, rooms_base: 6, rooms_sweep: [3, 4, 5, 6, 7, 8, 9], stagger: true, uptake_window_min: [55, 75]}, unit: "-", tag: c, name_fa: "مبنای ثابت شبیه‌سازی رویدادگسسته: شمار روزها، بذر، شمار اتاق پایه (۶ = ۳ به ازای هر اسکنر، درون بازه ۳ تا ۴)، شبکه پویش و بازه پذیرفتنی جذب", ledger: A-1182, note: "rooms_base 6 equals the 6 rooms Chapter 34 assumed and lies inside the IAEA 3 to 4 per scanner (epi_benchmarks); the 55 to 75 min window is epi/EANM (read), kept here only as the comparator"}
+  lafov:
+    {value: {acq_min: 6.0}, unit: min, tag: c, name_fa: "مدت جمع‌آوری فرضی اسکنر میدان دید بلند برای مقایسه جابه‌جایی گلوگاه", ledger: A-1183, note: "hypothetical; Chapter 2 gives the scanner's AFOV and sensitivity, not an acquisition time; used only to show the bottleneck moving from the scanner to the uptake rooms (U-590)"}
+  room_areas:
+    {value: {scan_room: 40.0, control: 12.0, technical: 6.0, uptake_each: 7.0, injection_prep: 10.0, hot_lab: 16.0, waste_store: 6.0, wc_active_each: 4.0, wc_active_n: 2, reception_waiting: 15.0, recovery: 10.0, reporting: 14.0, staff_change: 10.0, office: 12.0, store_clean: 6.0}, unit: m2, tag: c, name_fa: "مساحت خالص آموزشی اتاق‌های بخش دو اسکنری (متر مربع)", ledger: A-1184, note: "invented (U-593, U-590); uptake rooms are counted per room, the scan room, control room and technical room per scanner"}
+  area_factors:
+    {value: {circulation: 1.40, height_m: 3.0, per_scanner_rooms: [scan_room, control, technical], extra_scanner_shared: [reception_waiting, reporting, office, store_clean, staff_change]}, unit: "-, m", tag: c, name_fa: "ضریب گردش (مساحت ناخالص به خالص)، ارتفاع طبقه و دسته‌بندی اتاق‌ها در گسترش (هر اسکنر یا مشترک)", ledger: A-1185, note: "invented (U-593); a design takes the circulation share from its own plan"}
+  staffing:
+    {value: {tasks_min_per_patient: {reception: 6.0, history_cannula: 12.0, injection: 4.0, console_slot: 45.0, discharge: 5.0, dispensing: 6.0}, daily_fixed_min: {dose_calibrator_checks: 40.0, scanner_qc: 30.0, cleaning_handover: 30.0}, shift_h: 8.0, productive_fraction: 0.85, operating_days: 250, working_days_per_fte: 220, extra_absence: 0.08}, unit: "min, h, d", tag: c, name_fa: "کار کارکنان آموزشی: دقیقه هر وظیفه برای هر بیمار، کار ثابت روزانه، شیفت، سهم مولد، روز کاری سال و روز کار هر نفر و غیبت اضافی", ledger: A-1186, note: "invented (U-594); the 4 technologists and 7 patients per technologist of pet.technologists and pet.patients_per_technologist are READ and compared, not assumed"}
+  reliability:
+    {value: {failures_per_year: 5.0, mttr_days: 1.5, pm_days: 1.0, pm_per_year: 2.0, rtf_failure_factor: 1.6, contract_mttr_factor: 0.6, overtime_h: 2.0, pm_start_day: [[90, 270], [135, 315]], grid_dt_d: 0.25, n_sim_years: 20000, seed: 600}, unit: "1/a, d", tag: c, name_fa: "قابلیت اطمینان آموزشی هر اسکنر: خرابی در سال، زمان تعمیر، روز و شمار نگهداری پیشگیرانه و ضریب‌های راهبرد", ledger: A-1187, note: "invented (U-595); one failure rate and one repair time per scanner, constant in time (exponential up times), the same for the two scanners"}
+  access:
+    {value: {stretcher_w_m: 0.70, stretcher_l_m: 2.10, wheelchair_w_m: 0.70, wheelchair_turn_diam_m: 1.50, bed_w_m: 1.00, bed_l_m: 2.20, clearance_each_side_m: 0.10, passing_clear_m: 0.30, table_rating_kg: 200.0, bariatric_patient_kg: 180.0, equipment_mass_t: 2.8, equipment_footprint_m2: 2.4, lead_door_mass_kg: 220.0, lead_door_w_m: 1.2, hinge_spacing_m: 1.6}, unit: "m, kg, t", tag: c, name_fa: "ابعاد و جرم‌های آموزشی برای دسترس‌پذیری: برانکارد، ویلچر، تخت، فاصله کنار، جرم دستگاه و در سربی", ledger: A-1188, note: "invented (U-593, U-590); no code of accessibility was opened; Chapter 44 A-869 holds its own gurney 2.05 x 0.70, door hand allowance 0.10 (added once, ours is per side), chair width 0.66 +- 0.04 and ramp 1:12: related quantities, not aligned (D-916)"}
+  services:
+    {value: {scanner_heat_kW: 9.0, people_W_each: 100.0, lighting_W_per_m2: 12.0, dT_supply_K: 8.0, rho_air: 1.2, cp_air_J_kgK: 1005.0, ups_eta: 0.92, ups_dod: 0.8, scan_end_min: 20.0}, unit: "kW, W, K, kg/m3", tag: c, name_fa: "خدمات آموزشی اتاق اسکنر: گرمای دستگاه، گرمای افراد و روشنایی، اختلاف دمای هوای تغذیه، چگالی و گرمای ویژه هوا، بازده UPS و عمق تخلیه و زمان کامل‌شدن یک اسکن", ledger: A-1189, note: "invented (U-590); rho_air and cp_air are textbook round values recalled from memory, no table was opened (Chapter 48 uses c_p = 1007 J/(kg K) against our 1005, a 0.2 % difference between two recalled round values, not a typo); the 9 kW scanner heat is OUR assumption, lying between Chapter 52's idle 6 kW (A-1025) and scan-time average 12 kW (A-1039 we5); Chapter 52's load-list row A-1022 (P 18 kW, df 0.8, demand 14.4 kW) is a third, different quantity (connected assembly load); the battery reads 12 kW and 0.5 h from Chapter 52 but eta and DoD are ours"}
+  data_volume:
+    {value: {pet_gb: 0.8, ct_gb: 0.6, raw_listmode_gb: 8.0, network_gbit_s: 1.0, efficiency: 0.5, retention_years: 5, raw_retention_days: 30}, unit: "GB, Gbit/s, a, d", tag: c, name_fa: "حجم داده یک مطالعه و شبکه آموزشی: تصویر PET، CT، داده خام، شبکه، بازده و مدت نگه‌داری", ledger: A-1190, note: "invented (U-596)"}
+  layouts:
+    {value: {walk_m_per_s: 1.2, nodes: [reception, prep, uptake1, uptake2, uptake3, uptake4, scan1, scan2, hotlab, wc, recovery, exit, staffroom], A_xy: {reception: [0, 0], prep: [6, 0], uptake1: [12, 0], uptake2: [16, 0], uptake3: [20, 0], uptake4: [24, 0], scan1: [30, 0], scan2: [36, 0], hotlab: [6, 6], wc: [18, 6], recovery: [30, 6], exit: [0, 6], staffroom: [10, 12]}, B_xy: {reception: [0, 0], prep: [6, 0], uptake1: [12, 0], uptake2: [14, 4], uptake3: [16, 8], uptake4: [18, 12], scan1: [24, 6], scan2: [24, 0], hotlab: [8, 6], wc: [14, 8], recovery: [28, 6], exit: [28, 12], staffroom: [8, 12]}}, unit: "m, m/s", tag: c, name_fa: "دو چیدمان آموزشی بخش: مختصات اتاق‌ها (متر) و سرعت راه‌رفتن", ledger: A-1191, note: "invented (U-597); coordinates are room centres, distances are Manhattan; walk 1.2 m/s equals Chapter 44 A-868 (wayfinding) and differs from Chapter 34 A-669 (0.8 m/s, an injected patient): three teaching values (c), none read"}
+  hot_lab:
+    {value: {first_injection_clock_min: 480, delivery_lead_min: 30.0, deliveries_sweep: [1, 2, 3, 6], syringe_MBq_at_injection: 250.0, overfill_factor: 1.15, waste_residual_fraction: 0.10}, unit: "min, MBq", tag: c, name_fa: "برنامه آموزشی آزمایشگاه داغ بخش: ساعت نخستین تزریق (دقیقه از نیمه‌شب)، پیش‌دستی هر تحویل بر نخستین تزریق بلوک خودش، شمار تحویل‌های مقایسه‌شده، فعالیت هر سرنگ در لحظه تزریق، ضریب پرکردن اضافی و باقی‌مانده زباله", ledger: A-1192, note: "invented (U-598); 250 MBq is the book's fdg planning activity (pet_protocol, ch34.uptake_room); the calibration time of a vial and the pharmacy side are Chapters 58 and 61"}
+  expansion:
+    {value: {scanners_from: 2, scanners_to: 3, rooms_from: 6, rooms_to_sweep: [6, 7, 8, 9, 10]}, unit: "-", tag: c, name_fa: "مبنای ثابت مقایسه گسترش از دو به سه اسکنر", ledger: A-1193, note: "pet.scanners_expansion = 3 is READ; the room sweep is this chapter's"}
+  puzzle:
+    {value: {rooms_plan: 4, interval_add_min: 5.0, acq_factor: 0.5, n_random: 1000, random_days: 2000, seed: 61, n_forms: 300, long_days: 40000, common_beta: 0.10}, unit: "-, min", tag: c, name_fa: "معمای فصل: شمار اتاق پیش‌نویس نقشه، پنج دقیقه فاصله بیشتر، اسکنر دو برابر سریع‌تر، شمار آزمون‌های تصادفی و کسر علت مشترک میان دو اسکنر", ledger: A-1194, note: "invented; the four rooms are the largest number of the timetable when everybody is on time; the common-cause fraction repeats the teaching value of Chapter 5 (A-083)"}

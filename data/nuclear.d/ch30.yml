@@ -1,0 +1,63 @@
+# =====================================================================
+#  Chapter 30 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Research note: research/ch30-notes.md.
+#  * qc_ch30 (NEW top-level key; the Appendix C generator must print or
+#    skip it):
+#    - photon_tables: NIST X-ray mass attenuation / energy-absorption
+#      coefficients (Hubbell and Seltzer, NISTIR 5632) of argon (mu_en/rho),
+#      aluminium (mu/rho), lead (mu/rho) and liquid water (mu/rho, mu_en/rho),
+#      read from https://physics.nist.gov/PhysRefData/XrayMassCoef/ on
+#      2026-12-02. Energies in MeV, coefficients in cm2/g; the K and L edge
+#      rows are dropped (the listed energies lie away from the edges of the
+#      materials where an edge matters for the chapter's lines).
+#    - calib_sources: half-lives and main gamma lines of the calibration
+#      sources, ENSDF via the IAEA LiveChart API
+#      (https://nds.iaea.org/relnsd/v1/data, fields decay_rads, g), accessed
+#      2026-12-02 (server extraction date 2026-12-03). I_pct is % per decay
+#      of the parent; Cs-137 662 keV line is per decay of Cs-137 (the
+#      Ba-137m branching is already inside the evaluated intensity).
+#    - detector_physics: textbook constants (value and range as published).
+# =====================================================================
+
+qc_ch30:
+  photon_tables:
+    source: "NIST XrayMassCoef (Hubbell and Seltzer, NISTIR 5632), https://physics.nist.gov/PhysRefData/XrayMassCoef/, accessed 2026-12-02"
+    energy_MeV: [0.01, 0.015, 0.02, 0.03, 0.04, 0.05, 0.06, 0.08, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1.0, 1.25, 1.5, 2.0, 3.0]
+    argon_muen_rho: [60.38, 18.86, 8.074, 2.382, 0.9907, 0.5020, 0.2904, 0.1280, 0.07344, 0.03703, 0.02998, 0.02757, 0.02727, 0.02708, 0.02679, 0.02601, 0.02510, 0.02394, 0.02288, 0.02123, 0.01927]
+    aluminium_mu_rho: [26.23, 7.955, 3.441, 1.128, 0.5685, 0.3681, 0.2778, 0.2018, 0.1704, 0.1378, 0.1223, 0.1042, 0.09276, 0.08445, 0.07802, 0.06841, 0.06146, 0.05496, 0.05006, 0.04324, 0.03541]
+    lead_mu_rho: [130.6, 111.6, 86.36, 30.32, 14.36, 8.041, 5.021, 2.419, 5.549, 2.014, 0.9985, 0.4031, 0.2323, 0.1614, 0.1248, 0.0887, 0.07102, 0.05876, 0.05222, 0.04606, 0.04234]
+    water_mu_rho: [5.329, 1.673, 0.8096, 0.3756, 0.2683, 0.2269, 0.2059, 0.1837, 0.1707, 0.1505, 0.1370, 0.1186, 0.1061, 0.09687, 0.08956, 0.07865, 0.07072, 0.06323, 0.05754, 0.04942, 0.03969]
+    water_muen_rho: [4.944, 1.374, 0.5503, 0.1557, 0.06947, 0.04223, 0.03190, 0.02597, 0.02546, 0.02764, 0.02967, 0.03192, 0.03279, 0.03299, 0.03284, 0.03206, 0.03103, 0.02965, 0.02833, 0.02608, 0.02281]
+    note: "lead row at 0.1 MeV lies above the K edge (88.0 keV); lead values below 88 keV are on the L-edge side; used only for the 140 keV versus 740 keV filter illustration"
+  calib_sources:
+    Cs-137:
+      half_life: {value: 30.08, unc: 0.09, unit: a, source: "ENSDF (Browne and Tuli, cut-off 1-Oct-2006) via LiveChart, accessed 2026-12-02"}
+      gammas: [{E_keV: 661.657, unc_E: 0.003, I_pct: 85.1, unc_I: 0.2}]
+    Ba-133:
+      half_life: {value: 10.551, unc: 0.011, unit: a, source: "ENSDF (Khazov, Rodionov, Kondev, cut-off 31-Oct-2010) via LiveChart, accessed 2026-12-02"}
+      gammas: [{E_keV: 80.9979, unc_E: 0.0011, I_pct: 32.95, unc_I: 0.33}, {E_keV: 276.3989, unc_E: 0.0012, I_pct: 7.16, unc_I: 0.05}, {E_keV: 302.8508, unc_E: 0.0005, I_pct: 18.34, unc_I: 0.13}, {E_keV: 356.0129, unc_E: 0.0007, I_pct: 62.05, unc_I: 0.19}, {E_keV: 383.8485, unc_E: 0.0012, I_pct: 8.94, unc_I: 0.06}]
+    Co-60:
+      half_life: {value: 1925.28, unc: 0.14, unit: d, source: "ENSDF (Browne and Tuli, cut-off 31-Dec-2012) via LiveChart, accessed 2026-12-02"}
+      gammas: [{E_keV: 1173.228, unc_E: 0.003, I_pct: 99.85, unc_I: 0.03}, {E_keV: 1332.492, unc_E: 0.004, I_pct: 99.9826, unc_I: 0.0006}]
+    Am-241:
+      half_life: {value: 432.6, unc: 0.6, unit: a, source: "ENSDF (Basunia, cut-off 15-Mar-2006) via LiveChart, accessed 2026-12-02"}
+      gammas: [{E_keV: 59.5409, unc_E: 0.0001, I_pct: 35.9, unc_I: 0.4}]
+    Na-22:
+      half_life: {value: 2.6018, unc: 0.0022, unit: a, source: "ENSDF (Basunia, cut-off 1-Apr-2015) via LiveChart, accessed 2026-12-02"}
+      gammas: [{E_keV: 1274.537, unc_E: 0.007, I_pct: 99.94, unc_I: 0.014}, {E_keV: 511.0, unc_E: 0.0, I_pct: 179.91, unc_I: 0.0}]
+    note: "Co-57 (122.061 and 136.474 keV) and the campus nuclides are in data/nuclear-data.yml; the unc_I of Ba-133 are the ENSDF values rounded to two figures"
+  detector_physics:
+    w_ar_eV:
+      {value: 26.4, range: [26.3, 26.5], unit: "eV per ion pair", source: "ICRU Report 31 (1979) via Knoll, Radiation Detection and Measurement; alpha-particle measurements 26.29-26.38 eV; value read from a search summary of a data file, accessed 2026-12-02; verify before print (U-290)"}
+    w_ge_eV:
+      {value: 2.96, unit: "eV per electron-hole pair at 77 K", source: "textbook value, quoted by several arXiv detector papers (2.95 at 80 K, 2.96 at 77 K), accessed 2026-12-02; Knoll is the primary source"}
+    fano_ge:
+      {value: 0.10, range: [0.06, 0.13], unit: "-", source: "published values scatter 0.06-0.13 (arXiv detector papers, accessed 2026-12-02); the chapter uses 0.10 and shows the range"}
+  lu177_pair:
+    source: "ENSDF via IAEA LiveChart, decay_rads for 177Lu (ground state and the 160.4 d isomer), accessed 2026-12-02 (server extraction 2026-12-03); intensities in % per decay of the state named"
+    lu177: {half_life_d: 6.6443, gammas: [{E_keV: 112.9498, I_pct: 6.23, unc_I: 0.04}, {E_keV: 208.3662, I_pct: 10.41, unc_I: 0.04}]}
+    lu177m: {half_life_d: 160.4, beta_minus_pct: 77.3, it_pct: 22.7, gammas: [{E_keV: 208.3662, I_pct: 55.4, unc_I: 0.8}, {E_keV: 228.4838, I_pct: 35.9, unc_I: 0.8}, {E_keV: 378.5036, I_pct: 29.4, unc_I: 0.29}, {E_keV: 418.5388, I_pct: 21.72, unc_I: 0.18}]}
+    note: "the 208.37 keV line is shared by the product and the isomer; 378.5 and 418.5 keV belong to the isomer only"
+    lu177m_all_gammas:
+      source: "ENSDF (Kondev, cut-off 30-Aug-2019) via IAEA LiveChart, decay_rads g for 177Lu, accessed 2026-12-23 (server extraction 2026-12-24): all gamma lines of the 160.4 d isomer from 50 keV up, beta-minus and IT branches; X rays left out, as for the ground state"
+      E_keV_I_pct: [[55.15, 1.955], [69.2, 0.0099], [71.6418, 0.876], [88.4, 0.043], [105.3589, 12.68], [112.9498, 21.4], [115.8682, 0.658], [117.1442, 0.194], [121.6211, 6.29], [125.3000, 0.00022], [128.5027, 16.04], [136.7245, 1.452], [145.7693, 0.965], [147.1637, 3.59], [153.2842, 16.54], [159.7341, 0.534], [171.8574, 4.8], [174.3988, 12.47], [177.0007, 3.63], [181.9093, 0.098], [195.5602, 0.855], [203.0000, 0.124], [204.1050, 13.51], [208.3662, 55.4], [214.4341, 6.43], [218.1038, 3.37], [223.3000, 0.0129], [228.4838, 35.9], [233.8615, 4.65], [242.1000, 0.0578], [249.6742, 6.24], [268.7847, 3.49], [281.7868, 13.97], [283.6090, 0.412], [291.5429, 1.032], [292.5266, 0.81], [296.4584, 5.01], [299.0534, 1.63], [305.5033, 1.799], [313.7250, 1.312], [319.0210, 10.51], [321.3159, 1.164], [327.6829, 18.43], [333.1000, 0.0018], [334.0000, 0.001838], [341.6432, 1.76], [367.4174, 3.13], [378.5036, 29.4], [385.0304, 3.17], [413.6637, 17.62], [418.5388, 21.72], [426.4726, 0.48], [465.8416, 2.471]]

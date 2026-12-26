@@ -1,0 +1,22 @@
+% Chapter 17: five weighings of a 500 g mass. Left: trembling hand only;
+% right: the same hand on a scale that always reads 5 g too much.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \xo/\sh/\t/\cc in {0/0/{دست لرزان، ترازوی درست}/c1, 8.2/5/{همان دست، ترازویی که پنج گرم زیاد نشان می‌دهد}/c2} {
+    \begin{scope}[xshift=\xo cm]
+      \node[text=cInk] at (3,2.9) {\t};
+      \draw[cRule, line width=0.8pt] (-0.4,0) -- (6.4,0);
+      \foreach \g in {496,498,...,508} { \draw[cRule] ({(\g-496)*0.5},0) -- ++(0,-0.12); \node[font=\footnotesize, text=cInkB] at ({(\g-496)*0.5},-0.38) {$\g$}; }
+      \draw[cInk, line width=0.9pt, dash pattern=on 5pt off 2pt] (2,-0.05) -- (2,2.25);
+      \node[note] at (2,2.5) {جرم واقعی};
+      \foreach \d/\y in {1/0.4, -2/0.75, 2/1.1, 0/1.45, -1/1.8}
+        \fill[\cc] ({(500+\d+\sh-496)*0.5},\y) circle (1.1mm);
+      \draw[\cc, line width=1.4pt] ({(500+\sh-496)*0.5},0.05) -- ++(0,2.05);
+      \node[note, text=cInk] at ({(500+\sh-496)*0.5+0.02*\sh+0.85*(1-\sh/5)+0.1*\sh},-0.95) {میانگین};
+      \draw[cInkB, line width=0.5pt] ({(500+\sh-496)*0.5},-0.1) -- ({(500+\sh-496)*0.5+0.02*\sh+0.85*(1-\sh/5)+0.1*\sh},-0.78);
+    \end{scope}
+  }
+  \node[note] at (7.1,-1.5) {عدد ترازو (گرم)};
+\end{tikzpicture}}
+\end{document}

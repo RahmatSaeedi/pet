@@ -1,0 +1,36 @@
+% Chapter 49: map
+% Numbers and data: companion/ch49.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lesson/.style={blk, minimum width=26mm, text width=24.5mm, minimum height=9mm, font=\footnotesize, inner sep=0.8mm}, extra/.style={lesson, fill=white, dash pattern=on 3pt off 2pt}, head/.style={minimum width=26mm, text width=24mm, font=\footnotesize\bfseries}}
+  \node[blkA, head] (a) at (15,0) {گرما و هوا};
+  \node[lesson, draw=c1] (a0) at (15,-1.6) {زنجیره گرما و دامنه}; \draw[cInkB, line width=0.5pt] (a) -- (a0);
+  \node[lesson, draw=c1] (a1) at (15,-2.8) {تبخیر و گرمای نهان}; \draw[cInkB, line width=0.5pt] (a0) -- (a1);
+  \node[lesson, draw=c1] (a2) at (15,-4.0) {بخار در هوا}; \draw[cInkB, line width=0.5pt] (a1) -- (a2);
+  \node[lesson, draw=c1] (a3) at (15,-5.2) {آنتالپی هوا}; \draw[cInkB, line width=0.5pt] (a2) -- (a3);
+  \node[lesson, draw=c1] (a4) at (15,-6.4) {دمای تر}; \draw[cInkB, line width=0.5pt] (a3) -- (a4);
+  \node[blkB, head] (b) at (12,0) {درون برج};
+  \node[lesson, draw=c2] (b0) at (12,-1.6) {یک لایه نازک}; \draw[cInkB, line width=0.5pt] (b) -- (b0);
+  \node[lesson, draw=c2] (b1) at (12,-2.8) {چهار لایه}; \draw[cInkB, line width=0.5pt] (b0) -- (b1);
+  \node[lesson, draw=c2] (b2) at (12,-4.0) {نزدیکی}; \draw[cInkB, line width=0.5pt] (b1) -- (b2);
+  \node[extra, draw=c2] (b3) at (12,-5.2) {بهای دو فرض}; \draw[cInkB, line width=0.5pt] (b2) -- (b3);
+  \node[blkC, head] (c) at (9,0) {هوای بیرون و بادزن};
+  \node[lesson, draw=c3] (c0) at (9,-1.6) {روزهای دیگر}; \draw[cInkB, line width=0.5pt] (c) -- (c0);
+  \node[lesson, draw=c3] (c1) at (9,-2.8) {بهای یک کلوین}; \draw[cInkB, line width=0.5pt] (c0) -- (c1);
+  \node[extra, draw=c3] (c2) at (9,-4.0) {سرعت بادزن}; \draw[cInkB, line width=0.5pt] (c1) -- (c2);
+  \node[blkD, head] (d) at (6,0) {خنک کردن بی تبخیر};
+  \node[lesson, draw=c4] (d0) at (6,-1.6) {خشک و تر}; \draw[cInkB, line width=0.5pt] (d) -- (d0);
+  \node[extra, draw=c4] (d1) at (6,-2.8) {اندازه خنک‌کن خشک}; \draw[cInkB, line width=0.5pt] (d0) -- (d1);
+  \node[extra, draw=c4] (d2) at (6,-4.0) {برج ترکیبی}; \draw[cInkB, line width=0.5pt] (d1) -- (d2);
+  \node[blkWarn, head] (e) at (3,0) {آب و رسوب};
+  \node[lesson, draw=c5] (e0) at (3,-1.6) {ترازنامه آب}; \draw[cInkB, line width=0.5pt] (e) -- (e0);
+  \node[lesson, draw=c5] (e1) at (3,-2.8) {لایه رسوب}; \draw[cInkB, line width=0.5pt] (e0) -- (e1);
+  \node[blkA, head] (f) at (0,0) {آب گرم و موجود زنده};
+  \node[lesson, draw=c1] (f0) at (0,-1.6) {رشد و تخلیه}; \draw[cInkB, line width=0.5pt] (f) -- (f0);
+  \node[extra, draw=c1] (f1) at (0,-2.8) {قطره‌گیر}; \draw[cInkB, line width=0.5pt] (f0) -- (f1);
+  \node[extra, draw=c1] (f2) at (0,-4.0) {شاخه بی‌جریان}; \draw[cInkB, line width=0.5pt] (f1) -- (f2);
+  \foreach \u/\v in {a/b,b/c,c/d,d/e,e/f} \draw[flow, draw=cInkB] (\u) -- (\v);
+  \node[note] at (3,-4.6) {کادر خط‌چین:\\درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

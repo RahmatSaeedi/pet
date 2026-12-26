@@ -1,0 +1,15 @@
+Every open step is a chance
+14 steps, exact and n p .......... 0.02764, 0.02800
+3 steps, exact and n p ........... 0.005988, 0.00600
+ratio ............................ 4.62
+batches per year, 700 ............ 19.3, 4.2
+bad day p 0.02: 14 and 3 steps ... 0.2464, 0.0588
+mixture q 0.05: 14 and 3 steps ... 0.0386, 0.0086
+ratio of the mixtures ............ 4.47
+mean p of the mixture ............ 0.0029
+independent steps with that mean p .. 0.0398
+day that always contaminates, q 0.05 .. 0.0763, 0.0557, ratio 1.37
+  p 0.0002: 0.0028 0.0006 ratio 4.66
+  p 0.002: 0.0276 0.0060 ratio 4.62
+  p 0.02: 0.2464 0.0588 ratio 4.19
+  p 0.2: 0.9560 0.4880 ratio 1.96

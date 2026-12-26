@@ -1,0 +1,20 @@
+hydraulic conductivity k ......... 1.0e-04 m/s
+gradient i ....................... 0.0050
+Darcy flux k i ................... 5.000e-07 m/s
+seepage velocity k i / n ......... 1.3158e-06 m/s
+seepage velocity ................. 41.523 m/yr
+distance ......................... 120 m
+water travel time t0 = L / v ..... 2.8900 yr
+
+nuclide  Kd mL/g   R      T1/2 yr     t = R t0 yr   log10(survive)
+  F-18       0.0     1.00     0.00021        2.890     -4168.4030
+  H-3        0.0     1.00    12.32000        2.890        -0.0706
+  Co-60     10.0    44.16     5.27113      127.614        -7.2879
+  Zr-89    100.0   432.58     0.00894     1250.133    -42072.2788
+
+Jensen: mean of exp(-lam T) over a spread of travel times vs exp(-lam mean T)
+(lognormal T with the same mean R t0; CV = standard deviation / mean)
+  CV     H-3 ratio     Co-60 ratio
+  0.10        1.0001          3.3648
+  0.25        1.0008         106.874
+  0.50        1.0032         6005.14

@@ -1,0 +1,16 @@
+% Chapter 36: four invented events and a line of equal risk. Data: ch36-risk-*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=1e-4, xmax=1e4, ymin=1e-7, ymax=1,
+      xlabel={پیامد: دز به یک نفر ($\mathrm{mSv}$)}, ylabel={بسامد (در سال)}]
+    \addplot[s1] table[x=C_mSv, y=f_per_a, col sep=comma, restrict expr to domain={\thisrow{f_per_a}}{1e-7:1}] {data/ch36-risk-line.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c2] table[x=C_mSv, y=f_per_a, col sep=comma] {data/ch36-risk-points.csv};
+    \node[note, text=cInk, anchor=north] at (axis cs:1e-3,7e-2) {الف};
+    \node[note, text=cInk, anchor=south west] at (axis cs:1.2e-1,1e-2) {ب};
+    \node[note, text=cInk, anchor=south west] at (axis cs:1.2e1,1e-4) {پ};
+    \node[note, text=cInk, anchor=south west] at (axis cs:1.2e3,1e-6) {ت};
+    \node[note, anchor=north east] at (axis cs:8,3e-5) {ریسک برابر:\\$10^{-3}\ \mathrm{mSv}$ در سال};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,25 @@
+Buoyant plume above a decaying core (pumps stopped)
+beta at 45 C ..................... 4.221e-04 1/K
+pool turn-over time V / Q_loop ... 720 s
+turn-overs per hour at 1000 m3/h .. 5.00
+
+t       P kW    B m4/s3     w at 4 m   rise time 0.5 m to 8.5 m
+1 min   318.9  3.189e-04     0.172        46.5 s
+10 min  196.0  1.960e-04     0.146        54.7 s
+1 h     114.2  1.142e-04     0.122        65.5 s
+1 d      34.0  3.402e-05     0.082        98.1 s
+
+speed along the rise at 1 h (w ~ z^-1/3: slower with height):
+   z  0.5 m   w  0.244 m/s
+   z  1.0 m   w  0.194 m/s
+   z  2.0 m   w  0.154 m/s
+   z  4.0 m   w  0.122 m/s
+   z  8.0 m   w  0.097 m/s
+
+N-16 left after the plume rise (Chapter 32 half-life, 7.13 s)
+   1 min  rise    46.5 s   exp(-lam t) 1.086e-02
+   1 h    rise    65.5 s   exp(-lam t) 1.714e-03
+(plume constant 4: inside the measured range; time scales as 1/constant)
+   constant 3.4   rise at 1 min   54.7 s   w(4 m) 0.146 m/s
+   constant 4.0   rise at 1 min   46.5 s   w(4 m) 0.172 m/s
+   constant 4.7   rise at 1 min   39.6 s   w(4 m) 0.202 m/s

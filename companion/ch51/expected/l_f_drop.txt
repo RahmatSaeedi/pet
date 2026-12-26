@@ -1,0 +1,44 @@
+duct area pi D^2/4 ............... 0.19635 m2
+operating flow, clean filters .... 0.89465 m3/s
+operating pressure, clean filters .. 399.750 Pa
+check: system curve at that flow .. 399.750 Pa
+quadratic coefficient A = dp0/q0^2 + k .. 845.0000
+linear coefficient B = filter drop per unit flow .. 250.0000
+discriminant B^2 + 4 A dp0 ....... 3104500.0
+filter part of the drop .......... 223.663 Pa
+quadratic part of the drop ....... 176.088 Pa
+air power q dp ................... 357.64 W
+
+duct estimate (velocity pressure, fittings, friction):
+mean duct velocity q/A ........... 4.5564 m/s
+velocity pressure rho v^2/2 ...... 12.4566 Pa
+fittings K * velocity pressure ... 18.685 Pa
+friction number f L / D .......... 1.2000
+friction f L/D * velocity pressure .. 14.948 Pa
+duct share of the system constant .. 42.020 Pa/(m3/s)^2
+share of the system constant k ... 0.1910
+
+loaded filters (drop multiplied by f):
+  f = 1.0: flow 0.89465 m3/s (1.0000 of clean), dp 399.750 Pa
+  f = 1.5: flow 0.83372 m3/s (0.9319 of clean), dp 465.567 Pa
+  f = 2.0: flow 0.77774 m3/s (0.8693 of clean), dp 521.947 Pa
+  f = 3.0: flow 0.67962 m3/s (0.7596 of clean), dp 611.326 Pa
+  f = 5.0: flow 0.53007 m3/s (0.5925 of clean), dp 724.394 Pa
+flow fall at f = 2 ............... 0.1307
+
+fan laws: speed ratio s scales q by s and dp by s^2:
+  s = 0.8: flow 0.69084 m3/s (0.7722 of base), dp 277.709 Pa
+  s = 0.9: flow 0.79261 m3/s (0.8859 of base), dp 336.360 Pa
+  s = 1.0: flow 0.89465 m3/s (1.0000 of base), dp 399.750 Pa
+  s = 1.1: flow 0.99690 m3/s (1.1143 of base), dp 467.865 Pa
+speed 1.1 with f = 2: flow ....... 0.87730 m3/s
+flow regained against the clean base (ratio) .. 0.9806
+power ratio, loaded fast / clean base .. 1.4914
+
+room-pressure consequence (cascade of the network lesson, all flows scaled):
+scale factor on all three flows .. 0.8693
+pressures at design (corridor, lab, cell) .. 2.897 -5.425 -10.085 Pa
+pressures with flows scaled ...... 2.190 -4.100 -7.621 Pa
+ratio of the lab-to-cell step .... 0.7557
+ratio of the corridor-to-lab step .. 0.7557
+air changes per hour if the whole flow served the 120 m3 room .. 26.84 1/h

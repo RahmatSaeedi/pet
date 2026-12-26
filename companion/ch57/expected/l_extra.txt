@@ -1,0 +1,112 @@
+c-kinds: lead per doubling, activity without a wall
+F-18, doubling ................... 3.91 mm
+I-131, doubling behind the wall .. 5.40 mm
+I-131, doubling at the last line .. 6.15 mm
+F-18 that needs no wall .......... 47.6 MBq
+d-wall: lines with lead and glass; sum by hand; steps of ten; from B to
+      millimetres
+keV  share  lead 1/cm  glass 1/cm
+---  -----  ---------  ----------
+284  0.044       5.13       2.282
+364  0.781       3.13       1.441
+503  0.005       1.81       0.882
+637  0.120       1.31       0.661
+643  0.004       1.30       0.655
+723  0.033       1.13       0.578
+sum of these shares .............. 0.987
+lead with these lines ............ 28.20 mm
+glass with these lines ........... 56.10 mm
+    at 28 mm: 364, 637, 723 keV 0.00012, 0.00306, 0.00142; sum 0.00461;
+      target 0.00461
+    lead for each factor of ten: 8.9, 13.5, 17.8, 18.6, 18.8, 19.1; limit
+      20.4 mm
+B of all lines at the wall with scatter .. 1.728
+ln B / slope there ............... 4.55 mm
+added by scatter alone ........... 4.50 mm
+ln B / mu of 364 keV ............. 1.89 mm
+    I-131: coherent 1.85 mm, build-up 4.50 mm
+    F-18: coherent 2.77 mm, build-up 3.33 mm
+mean energy keV .................. 407
+mu at the mean energy ............ 2.55 1/cm
+walls with the printed build-up factors of NUREG/CR-5740 (lead, 0.5 and 1
+      MeV)
+    I-131: table 35.10 mm, own Monte Carlo 34.56 mm
+    F-18: table 43.33 mm, own Monte Carlo 42.72 mm
+d-box: ring load of three shells of equal narrow-beam transmission
+    lead: 28 mm, ring 0.105 m2, 127 kPa
+    iron: 74 mm, ring 0.290 m2, 91 kPa
+    concrete: 244 mm, ring 1.116 m2, 30 kPa
+ring area at 35 mm ............... 0.131 m2
+e-window: glass against lead
+Compton share of mu in lead at 637 keV .. 0.53
+lead in the glass by weight ...... 0.752
+    eye at 0.5 m: 28.3 deg
+    eye at 0.7 m: 21.6 deg
+    eye at 1.0 m: 15.9 deg
+e-manip: one arm at the quarter, share of the floor against length
+    0.60 m: 48.2 %, load at that length 5.00 kg
+    0.80 m: 80.0 %, load at that length 3.75 kg
+    0.90 m: 92.3 %, load at that length 3.33 kg
+    1.00 m: 97.6 %, load at that length 3.00 kg
+    1.05 m: 99.1 %, load at that length 2.86 kg
+    1.10 m: 99.9 %, load at that length 2.73 kg
+    1.13 m: 100.0 %, load at that length 2.65 kg
+    1.14 m: 100.0 %, load at that length 2.63 kg
+e-glove: hole of 1 mm2
+cell below the laboratory ........ 4.66 Pa
+speed ............................ 2.79 m/s
+flow with Cd 0.6 ................. 6.02 L/h
+median life for a mean of 50 months .. 34.7 months
+f-leak
+time from 100 to 80 Pa ........... 190.7 s
+    air lost 0.1421 L; 2.693 L/h; 0.374 %/h; at 100 Pa 0.401 %/h
+time to zero ..................... 42.3 min
+largest gap between n = 0.65 and 1, same 100 and 50 Pa .. 1.52 Pa
+same as temperature .............. 4.4 mK
+leak at 250 Pa over 100 Pa ....... 1.81
+f-exhaust, f-filter
+volume at which both flows agree .. 3.48 m3
+power at which containment governs .. 72 W
+bed after ten days of constant feed .. 58 %
+g-dpte
+exhaust through the hatch opening .. 1.00 m/s
+door area ........................ 284 cm2
+smear if only a rim 1 cm wide .... 5.7 Bq
+    as given: hatch 6000, port 88, ratio 67.9
+    air 100 times cleaner: hatch 60, port 29, ratio 2.1
+    smear 100 times larger: hatch 6000, port 2895, ratio 2.1
+    air x 3.00: 86;  smear x 3.00: 41; gap x 3.00: 29
+    air x 0.33: 41;  smear x 0.33: 86; gap x 0.33: 124
+    iodine, each centimetre: 12.5, 5.6, 3.9; limit 3.09
+distance worth of 10 mm lead from 0.3 m .. 1.06 m
+h-access: after the vial is out
+70 MBq as a point at 0.6 m ....... 9.93 uGy/h
+wait, point ...................... 7.95 d
+70 MBq as a disc at 0.6 m ........ 7.73 uGy/h
+wait, disc ....................... 5.05 d
+after cleaning steel ............. 0.016 uGy/h
+point over disc at three radii ... 5.5 %
+kerma from 5 uGy/h until all has decayed, F-18 .. 13 uGy
+kerma from 5 uGy/h until all has decayed, I-131 .. 1389 uGy
+h-avail: two clocks (failures and repairs in programme hours, decay wait in
+      calendar hours)
+    F-18: wait 13 h = 3.1 programme h; A = 0.9802 (40 h of 2000); one clock
+      0.9783 (43 h)
+    I-131: wait 1122 h = 267.2 programme h; A = 0.9317 (137 h of 2000); one
+      clock 0.7965 (407 h)
+share of the manipulator in the lost hours .. 62 %
+two of three ..................... 0.9989
+two of two ....................... 0.962
+    WE5, programme hours: wait 267, 38; arm twice 0.9494; source 1/32 0.9736
+i-cap
+    no wait: 31.4 h a cell, two 62.8; load 40.5 -> 2, 60.75 -> 2
+    iodine wait, programme clock: 29.8 h a cell, two 59.6; load 40.5 -> 2,
+      60.75 -> 3
+    one clock: 25.5 h a cell, two 51.0; load 40.5 -> 2, 60.75 -> 3
+    room left in two cells 22.3 h = 6.4 F-18 batches
+i-queue: loss of F-18 from the distribution of the wait
+    2 cells: a 1.032, P(wait) 0.351, those that wait 5.23 h, mean 1.84 h;
+      mean loss 23.4 % (at the mean wait 50 %)
+    3 cells: a 1.032, P(wait) 0.098, those that wait 2.57 h, mean 0.25 h;
+      mean loss 4.9 % (at the mean wait 9 %)
+    a = 1.8: 21.6 h

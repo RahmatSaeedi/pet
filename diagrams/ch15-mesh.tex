@@ -1,0 +1,17 @@
+% Chapter 15: radial and local factor of the limiting element against the number
+% of mesh cells per pitch. Data: diagrams/data/ch15-mesh.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=112mm, height=66mm, xmin=1, xmax=17, ymin=0.9, ymax=2.2, xtick={2,4,6,8,10,12,16}, ytick={1,1.25,1.5,1.75,2},
+      xlabel={تعداد سلول در هر گام شبکه}, ylabel={ضریب قله}]
+    \addplot[s1, mark=*, mark size=2pt] table[x=n, y=radial, col sep=comma] {data/ch15-mesh.csv};
+    \addplot[s2, mark=*, mark size=2pt] table[x=n, y=local, col sep=comma] {data/ch15-mesh.csv};
+    \draw[sLimit] (axis cs:1,2.02) -- (axis cs:17,2.02);
+    \node[anchor=south east] at (axis cs:16.8,2.03) {برون‌یابی تا اندازه سلول صفر: $2.02$};
+    \node[anchor=west] at (axis cs:7.6,1.56) {ضریب موضعی $F_L$};
+    \node[anchor=south west] at (axis cs:7.6,1.06) {ضریب شعاعی $F_R$};
+    \draw[cInkB, densely dotted] (axis cs:12,0.9) -- (axis cs:12,1.80); \node[note, anchor=south west] at (axis cs:12.1,1.30) {این فصل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

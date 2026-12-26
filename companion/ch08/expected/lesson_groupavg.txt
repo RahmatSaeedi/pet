@@ -1,0 +1,14 @@
+U-235 fission, 1/v shape, group 0.625 eV - 5.53 keV
+sigma_f at 0.0253 eV ............. 586.7 b
+sigma_f at the bottom, top ....... 118.04, 1.255 b
+group value, 1/E weight (numeric) .. 25.702 b
+group value, 1/E weight (closed) .. 25.702 b
+group value, flat weight ......... 2.483 b
+
+the flat average put into group 3 of the four-group mixture
+share of group 3 in the production of neutrons .. 0.0967
+Sigma_a3, part of U-235 .......... 0.01598, 0.00737 1/cm
+k-inf, right constants ........... 1.7018
+k-inf, only nu Sigma_f3 changed .. 1.5532
+k-inf, fission and capture of U-235 changed .. 1.6728
+relative errors of k-inf ......... -8.7 %, -1.7 %

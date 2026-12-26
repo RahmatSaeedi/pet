@@ -1,0 +1,21 @@
+One HRR cycle with and without a burnable absorber
+cycle length (5 % step) .......... 40.14 FPD
+rho BOL, EOL (ANL, rods out) ..... 2083, 142 pcm
+slope of the cycle ............... 48.36 pcm/FPD
+B-10 fraction left at EOL ........ 0.7068
+Gd areal density for burn-through = T_c .. 7.754e+19 1/cm2
+absorber              BOL   EOL   min  at FPD  swing  EOL pen.
+-------------------  ----  ----  ----  ------  -----  --------
+none                 2083   142   142    40.1   1941         0
+B-10 thin             583  -918  -918    40.1   1501     -1060
+Gd layer (register)   583   105  -470    25.4   1052       -37
+Gd layer (matched)    583  -656  -908    34.4   1491      -798
+(pcm; EOL pen. = residual worth still in the core at EOL)
+
+Largest BOL worth that keeps the rods-out excess >= 0
+absorber             worth   BOL  EOL  min at  swing
+-------------------  -----  ----  ---  ------  -----
+B-10 thin             -201  1882    0    40.1   1882
+Gd layer (register)   -948  1134  118    27.3   1134
+Gd layer (matched)    -267  1816    0    40.1   1816
+(pcm; the absorber shape of each row kept, worth scaled)

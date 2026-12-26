@@ -1,0 +1,31 @@
+threshold S_n H-2 (D) ............ 2.2246 MeV
+threshold S_n Be-9 ............... 1.6645 MeV
+threshold S_n C-13 ............... 4.9463 MeV
+
+emitter       D    Be-9    C-13
+-------  ------  ------  ------
+Ba-137m  0.0000  0.0000  0.0000
+Nb-95    0.0000  0.0000  0.0000
+Zr-95    0.0000  0.0000  0.0000
+Co-60    0.0000  0.0000  0.0000
+I-132    0.0028  0.0343  0.0000
+La-140   0.0489  0.0494  0.0000
+Na-24    0.6679  0.6679  0.0000
+Ar-41    0.0000  0.0007  0.0000
+Al-28    0.0000  1.0000  0.0000
+Mn-56    0.0340  0.5041  0.0000
+N-16     0.9994  1.0000  0.9935
+energy fraction of the photon emission in lines above the threshold
+
+1 d: share of photon power from La-140 .. 0.289
+1 d: share from I-132 ............ 0.175
+La-140 + I-132 energy above Be-9 threshold (of total power) .. 0.0203
+  power carried by these two (of total) .. 0.464
+
+whole covered inventory at 1 d (lesson g2, every nuclide with line data):
+  above Be-9 threshold, of covered power .. 0.0233
+  above Be-9 threshold, of net power .. 0.0214
+  above D threshold, of covered power .. 0.0159
+  above D threshold, of net power .. 0.0146
+  coverage by nuclides with line data .. 0.9172
+  power with no line data ........ 0.0828

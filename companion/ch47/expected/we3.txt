@@ -1,0 +1,16 @@
+catchment area ................... 1.20 ha
+runoff coefficient ............... 0.80
+pipe travel time ................. 2.0000 min
+overland time at the final intensity .. 3.9850 min
+tc = overland + pipe (fixed point) .. 5.9850 min
+intensity i(tc) .................. 137.597 mm/h
+Q = C i A / 360 .................. 0.36693 m3/s
+Q in L/s ......................... 366.93
+required full-pipe diameter ...... 0.5633 m
+chosen size ...................... 600 mm
+full-pipe capacity of that size .. 0.43417 m3/s
+peak as fraction of capacity ..... 0.8451
+Q with the curve 20 % higher ..... 0.44031 m3/s
+diameter with the curve 20 % higher .. 0.6032 m
+Q if i(5 min) were used .......... 0.38485 m3/s
+ratio to the tc-based peak ....... 1.0489

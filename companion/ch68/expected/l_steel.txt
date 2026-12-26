@@ -1,0 +1,31 @@
+Lesson d-steel: the grid plate, Bq/g and the sum of fractions against deferral
+reference concentrations are teaching values (A-1345), not limits
+
+T a     Co-60     Mn-54     Fe-55     Ni-63     Ni-59
+---  --------  --------  --------  --------  --------
+0    1.04e+09  5.45e+08  5.10e+09  6.04e+08  4.40e+06
+5    5.38e+08  9.45e+06  1.44e+09  5.84e+08  4.40e+06
+10   2.79e+08  1.64e+05  4.08e+08  5.64e+08  4.40e+06
+30   2.01e+07  1.48e-02  2.61e+06  4.92e+08  4.40e+06
+50   1.45e+06  1.34e-09  1.67e+04  4.28e+08  4.40e+06
+100  2.02e+03  3.30e-27  5.46e-02  3.04e+08  4.40e+06
+
+T a      S all    S gamma  dominant  share
+---  ---------  ---------  --------  -----
+0    1.595e+09  1.584e+09     Co-60  0.651
+5    5.550e+08  5.477e+08     Co-60  0.970
+10   2.851e+08  2.791e+08     Co-60  0.978
+30   2.506e+07  2.010e+07     Co-60  0.802
+50   5.777e+06  1.449e+06     Ni-63  0.742
+100  3.084e+06  2.021e+03     Ni-63  0.985
+
+S_gamma reaches class D/C boundary (10000) .. 87.8 a
+S_gamma reaches class C/B boundary (100) .. 122.9 a
+S_gamma reaches class B/A boundary (1) .. 157.9 a
+S (all nuclides) reaches class D/C boundary .. 1.62e+05 a
+S (all nuclides) reaches class C/B boundary .. 6.67e+05 a
+
+Ni-63 alone S at shutdown ........ 6.042e+06
+Ni-63 half-lives to reach 1e4 .... 9.24
+  = years ........................ 931 a
+Ni-59 alone S at shutdown ........ 4.401e+04

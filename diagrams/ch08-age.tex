@@ -1,0 +1,24 @@
+% Chapter 8: age-theory Fermi age from the U-235 fission spectrum down to E.
+% Data: diagrams/data/ch08-age.csv (companion/ch08/age_curves.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, log basis x=10, x dir=reverse,
+      xmin=0.625, xmax=1e6, ymin=0, ymax=320, clip=true,
+      xtick={1,100,10000,1000000},
+      xticklabels={$1$,$10^{2}$,$10^{4}$,$10^{6}$},
+      ytick={0,50,...,300},
+      xlabel={انرژی پایانی $E$ ($\mathrm{eV}$)},
+      ylabel={سن فرمی $\tau$ ($\mathrm{cm^2}$)}]
+    \addplot[s1] table[x=E, y=h2o, col sep=comma] {data/ch08-age.csv};
+    \addplot[s2] table[x=E, y=d2o, col sep=comma] {data/ch08-age.csv};
+    \addplot[s3] table[x=E, y=be, col sep=comma] {data/ch08-age.csv};
+    \addplot[s4] table[x=E, y=c, col sep=comma] {data/ch08-age.csv};
+    \legend{آب سبک, آب سنگین, بریلیم, گرافیت}
+    \node[note, anchor=south] at (axis cs:2,20) {آب سبک};
+    \node[note, anchor=south] at (axis cs:2,110) {آب سنگین};
+    \node[note, anchor=south] at (axis cs:2,67) {بریلیم};
+    \node[note, anchor=south] at (axis cs:2,292) {گرافیت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

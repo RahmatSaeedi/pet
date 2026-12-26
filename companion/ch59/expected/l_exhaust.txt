@@ -1,0 +1,22 @@
+exhaust flow at base ACH ......... 270.0 m3/h
+delay volume (teaching) .......... 60.0 m3
+plug-flow delay time ............. 800.0 s
+Ar-41 surviving a plug delay ..... 0.91914
+Ar-41 surviving a mixed tank ..... 0.92224
+  decays removed by delay: plug .. 8.086 %
+  decays removed by delay: mixed .. 7.776 %
+
+short-lived products: share surviving the same delay
+nuclide     lam 1/s     plug  4 tanks   1 tank
+-------  ----------  -------  -------  -------
+Ar-41    1.0540e-04  0.91914  0.91995  0.92224
+N-13     1.1593e-03  0.39556  0.43426  0.51882
+O-15     5.6704e-03  0.01071  0.04821  0.18063
+plug delay for a factor 10, Ar-41 .. 364.12 min
+mixed-tank tau for a factor 10, Ar-41 .. 1423.20 min
+plug delay for a factor 10, N-13 .. 33.10 min
+mixed-tank tau for a factor 10, N-13 .. 129.39 min
+plug delay for a factor 10, O-15 .. 6.77 min
+mixed-tank tau for a factor 10, O-15 .. 26.45 min
+room and duct in a row: atoms leaving the room; surviving the duct; reaching
+    the stack .. 0.888, 0.919, 0.816

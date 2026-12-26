@@ -1,0 +1,25 @@
+One-group bare slab a = 50 cm (collapsed fuel cell):
+  D = 1.2690 cm, Sa = 0.02534 1/cm, nSf = 0.03703 1/cm
+k (forward) ...................... 1.219852
+k (adjoint) ...................... 1.219852
+analytic k (cosine) .............. 1.219848
+
+Fission neutrons R per source neutron at x0 (x from the face):
+k_s    x0 cm  R forward  R from psi(x0)
+-----  -----  ---------  --------------
+0.950  25.00     23.942          23.942
+0.950  12.50     17.393          17.393
+0.950   5.00     7.9706          7.9706
+0.990  25.00     125.78          125.78
+0.990  12.50     89.995          89.995
+0.990   5.00     40.229          40.229
+0.999  25.00     1271.7          1271.7
+0.999  12.50     906.63          906.63
+0.999   5.00     402.89          402.89
+
+Shape of psi (max 1) against the adjoint flux phi+ (max 1):
+k_s    max |psi - phi+|
+-----  ----------------
+0.950          1.80e-02
+0.990          3.68e-03
+0.999          3.70e-04

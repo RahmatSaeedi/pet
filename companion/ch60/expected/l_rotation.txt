@@ -1,0 +1,24 @@
+Chapter 35 air kerma per patient, bare .. 8.7378 uGy
+effective dose per air kerma ..... 1.0300 Sv/Gy
+effective dose per patient, bare .. 8.9999 uSv
+Chapter 35 annual, bare (7 x 250) .. 15.750 mSv/a
+check d0 x 7 x 250 ............... 15.750 mSv/a
+three-measure ratio .............. 0.1553
+patients per year (this suite) ... 4275
+collective dose, bare ............ 38.47 person mSv
+collective dose, three measures .. 5.98 person mSv
+
+N sharing  bare mSv/a  3 measures mSv/a  patients/d each
+---------  ----------  ----------------  ---------------
+1               38.47             5.975            17.10
+2               19.24             2.988             8.55
+3               12.82             1.992             5.70
+4                9.62             1.494             4.27
+5                7.69             1.195             3.42
+6                6.41             0.996             2.85
+
+Chapter 35 worker constraint (teaching) .. 3.0 mSv/a
+share for uptake and scanner ..... 0.30
+budget per person ................ 0.90 mSv/a
+people for the budget, bare ...... 42.75
+people for the budget, three measures .. 6.64

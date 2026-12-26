@@ -1,0 +1,38 @@
+Flux step from 1.00 to 1.20 at t = 0 (relative units)
+prompt jump of the reading ....... 1.0140
+t s    reading  share of step
+-----  -------  -------------
+10.0    1.0399         0.1995
+30.0    1.0807         0.4035
+60.0    1.1219         0.6096
+136.1   1.1696         0.8478
+178.9   1.1800         0.9000
+300.0   1.1908         0.9539
+820.1   1.1980         0.9900
+
+Hand formula without the isomer: t_f = ln((1-p_p)/(1-f))/lambda_1
+f     hand s  no iso s  with iso s
+----  ------  --------  ----------
+0.90   136.1     136.1       178.9
+0.99   276.6     276.6       820.1
+
+Flux drops from 1 to 0 at t = 0: remaining reading
+t s  with iso   no iso
+---  --------  -------
+1     0.91609  0.91488
+60    0.39036  0.34793
+120   0.18221  0.13017
+300   0.04609  0.00682
+600   0.01801  0.00005
+900   0.00808  0.00000
+time until the reading < 1 % (with iso) .. 820.1 s
+
+Dynamic compensation i + (1/lambda_1) di/dt for a 0 -> 1 step
+t s     raw  comp. with iso  comp. no iso
+---  ------  --------------  ------------
+5    0.1374          0.9267        1.0000
+30   0.4035          0.9314        1.0000
+60   0.6096          0.9367        1.0000
+120  0.8178          0.9460        1.0000
+300  0.9539          0.9666        1.0000
+600  0.9820          0.9850        1.0000

@@ -1,0 +1,20 @@
+% Chapter 25: the tangent condition. A(T) of Lu-177 over its maximum; the line
+% from (-tau, 0) touches the curve at T*. Data: diagrams/data/ch25-tangent*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, restrict x to domain=-1.5:21, xmin=-1.5, xmax=21, ymin=0, ymax=1.12, xtick={-1,0,3,7,12.5,21},
+      xticklabels={$-\tau$,0,3,7,12.5,21},
+      xlabel={زمان تابش $T$ (روز)}, ylabel={$A(T)$ تقسیم بر بیشینه آن}]
+    \addplot[s1] table[x=T, y=A, col sep=comma] {data/ch25-tangent.csv};
+    \addplot[s2] table[x=T, y=A, col sep=comma] {data/ch25-tangent-line.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] table[x=T, y=A, col sep=comma] {data/ch25-tangent-pts.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(-1,0)};
+    \draw[cRule] (axis cs:-1.5,0) -- (axis cs:21,0);
+    \node[note, anchor=north west] at (axis cs:3.1,0.50) {$T^{*}$: نقطه تماس};
+    \node[note, anchor=south] at (axis cs:12.5,1.01) {$t^{*}$: بیشینه};
+    \node[note, anchor=south west] at (axis cs:1.0,0.01) {تخلیه و بارگذاری};
+    \node[note, anchor=north west, text width=40mm] at (axis cs:12.5,0.66) {شیب این خط همان $A/(T+\tau)$ است؛ تندترین خط از نقطه $(-\tau,0)$ که هنوز به منحنی می‌رسد، مماس است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

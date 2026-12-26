@@ -1,0 +1,28 @@
+half-life Ba-140 ................. 12.753 d
+half-life La-140 ................. 1.6785 d
+Gamma_K Ba-140 ................... 0.0240 uGy m2/(MBq h)
+Gamma_K La-140 ................... 0.2758 uGy m2/(MBq h)
+ratio of the constants La/Ba ..... 11.47
+transient-equilibrium ratio A_La/A_Ba .. 1.1516
+time of the La-140 maximum ....... 5.655 d
+La-140 activity at the maximum ... 0.7354 per Bq Ba(0)
+time of the kerma maximum ........ 5.451 d
+kerma at its maximum ............. 0.2206 uGy m2/(MBq h)
+kerma at the La-140 maximum ...... 0.2205 uGy m2/(MBq h)
+
+t d     A_Ba    A_La   La/Ba  La kerma share
+----  ------  ------  ------  --------------
+0.5   0.9732  0.1840  0.1890          0.6844
+1.0   0.9471  0.3287  0.3470          0.7992
+2.0   0.8970  0.5287  0.5895          0.8712
+4.0   0.8046  0.7058  0.8772          0.9096
+7.0   0.6835  0.7232  1.0580          0.9239
+10.0  0.5807  0.6502  1.1197          0.9278
+15.0  0.4425  0.5072  1.1463          0.9293
+30.0  0.1958  0.2255  1.1515          0.9296
+60.0  0.0383  0.0442  1.1516          0.9296
+
+activity per Bq of Ba-140 at t = 0; share = La part of the kerma
+La-140 alone decaying (no feeding), 30 d .. 4.167e-06
+La-140 with feeding, 30 d ........ 0.2255
+ratio fed / free ................. 54113.6

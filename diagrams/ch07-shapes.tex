@@ -1,0 +1,19 @@
+% Chapter 7: fundamental flux shapes of bare slab (cos), infinite cylinder
+% (J0) and sphere (sin x / x) against r over the extrapolated size.
+% Data: diagrams/data/ch07-shapes.csv (companion/ch07/shapes.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=1, ymin=0, ymax=1.05,
+      xlabel={فاصله از مرکز تقسیم بر اندازه برون‌یابی‌شده}, ylabel={$\phi/\phi(0)$}]
+    \addplot[s1] table[x=u, y=slab, col sep=comma] {data/ch07-shapes.csv};
+    \addplot[s2] table[x=u, y=cyl, col sep=comma] {data/ch07-shapes.csv};
+    \addplot[s3] table[x=u, y=sph, col sep=comma] {data/ch07-shapes.csv};
+    \node[note, anchor=south west] at (axis cs:0.62,0.62) {تیغه};
+    \node[note, anchor=west] at (axis cs:0.84,0.62) {استوانه};
+    \draw[-{Stealth[length=1.4mm]}, draw=cInkB, line width=0.4pt] (axis cs:0.86,0.58) -- (axis cs:0.75,0.345);
+    \node[note, anchor=north east] at (axis cs:0.45,0.60) {کره};
+    \legend{تیغه, استوانه, کره}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

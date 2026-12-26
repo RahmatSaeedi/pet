@@ -1,0 +1,15 @@
+% Chapter 33: 95 % band of the transmitted response against depth (data/ch33-uncert.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=11.5, ymin=0, ymax=2.5, xlabel={ضخامت $X$ (پویش آزاد میانگین)}, ylabel={پاسخ تقسیم بر مقدار اسمی}]
+    \addplot[name path=hi, s2] table[x=x, y=hi, col sep=comma] {data/ch33-uncert.csv};
+    \addplot[name path=lo, s1] table[x=x, y=lo, col sep=comma] {data/ch33-uncert.csv};
+    \addplot[c4!12] fill between[of=lo and hi];
+    \draw[sLimit] (axis cs:0,1) -- (axis cs:10,1);
+    \node[note, anchor=west] at (axis cs:10.1,2.24) {$2.24$};
+    \node[note, anchor=west] at (axis cs:10.1,0.395) {$0.40$};
+    \node[note] at (axis cs:7.6,1.25) {بازه $95$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

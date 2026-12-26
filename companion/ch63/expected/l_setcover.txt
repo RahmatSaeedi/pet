@@ -1,0 +1,18 @@
+d-setcover: the fewest tests that touch every requirement (A-1244)
+six requirements, three tests: greedy, fewest .. 3, 2
+24 requirements, 10 activities: greedy, fewest .. 6, 5
+requirements examined once only in the smallest set .. 20
+activities without which no set covers all: 3, 4, 7
+
+k two-valued options: all combinations, and the fewest trials that show
+every pair of values of every two options (Katona; Kleitman and Spencer)
+k          all  pairs
+--  ----------  -----
+3            8      4
+4           16      5
+5           32      6
+10        1024      6
+20     1048576      8
+30  1073741824      8
+five options: sets of five trials tried, that cover all pairs .. 201376, 0
+ten options: six trials built, pairs of values covered .. 6, 180 of 180

@@ -1,0 +1,27 @@
+% "The way of the heat": six stations from the fuel meat to the pool, right to
+% left. Shared body of ch19-way.tex; Chapters 20 to 24 can reuse it.
+% Before \input, define one switch per station, "on" (lit) or "off":
+%   \WA fuel meat   \WB cladding   \WC oxide layer
+%   \WD boundary layer of the water   \WE channel water   \WF pool
+\def\wayon{on}
+\tikzset{
+  way/.style    = {draw=cInkB, line width=0.6pt, rounded corners=2pt, minimum width=16.5mm,
+                   minimum height=15mm, text width=14.5mm, align=center, inner sep=1mm,
+                   font=\footnotesize, text=cInk},
+  wayoff/.style = {way, draw=cRule, fill=white, text=cMuted},
+  waynum/.style = {font=\footnotesize, text=cInkB, align=center}}
+\newcommand{\WayBox}[5]{% x, switch, colour, name, text
+  \ifx#2\wayon \node[way, fill=#3!16, draw=#3, line width=0.9pt] (#4) at (#1,0) {#5};%
+  \else \node[wayoff] (#4) at (#1,0) {#5};\fi}
+\babelsublr{\begin{tikzpicture}
+  \WayBox{11.0}{\WA}{c2}{wa}{مغز سوخت}
+  \WayBox{8.8}{\WB}{cInkB}{wb}{غلاف}
+  \WayBox{6.6}{\WC}{c4}{wc}{لایه اکسید}
+  \WayBox{4.4}{\WD}{c3}{wd}{لایه مرزی آب}
+  \WayBox{2.2}{\WE}{c1}{we}{آب کانال}
+  \WayBox{0}{\WF}{c1}{wf}{استخر}
+  \foreach \u/\v in {wa/wb, wb/wc, wc/wd, wd/we, we/wf} \draw[flow, draw=c5] (\u) -- (\v);
+  \draw[flow, draw=c5] (wf.west) -- ++(-0.65,0);
+  \draw[flow, draw=c5] (13.1,0) -- (wa.east);
+  \node[note, anchor=south] at (12.65,0.15) {شکافت};
+\end{tikzpicture}}

@@ -1,0 +1,28 @@
+% Chapter 51: the opening puzzle: three rooms' air before and after the new fan; all exhausts in one duct.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \x/\t in {8.6/{پیش از بادزن نو},0/{پس از بادزن نو}} {
+    \node[font=\small\bfseries, text=cInk] at (\x+3,5.3) {\t};
+    \draw[draw=c1, fill=c1!7, line width=0.8pt] (\x+3.1,0) rectangle (\x+6.6,2.6);
+    \draw[draw=c2, fill=c2!9, line width=0.8pt] (\x,0) rectangle (\x+2.6,2.6);
+    \node[note, text=cInk] at (\x+4.9,2.2) {آزمایشگاه};
+    \node[note, text=cInk] at (\x+1.3,2.2) {سلول داغ};
+    \draw[cInkB, line width=0.8pt] (\x+2.6,1.15) -- (\x+3.1,1.15) (\x+2.6,0.75) -- (\x+3.1,0.75);
+    \draw[draw=cInkB, fill=cFill, line width=0.7pt] (\x-0.2,4.05) rectangle (\x+6.6,4.45);
+    \draw[flow, line width=1.6pt] (\x+0.9,4.25) -- (\x-0.9,4.25);
+    \node[note, text=cInk] at (\x+3.4,4.25) {کانال مشترک};
+    \node[note, text=cInk, anchor=south] at (\x-0.6,4.5) {دودکش};
+    \draw[flow] (\x+3.8,2.6) -- (\x+3.8,4.05);
+  }
+  \node[font=\small, text=cInk] at (9.9,1.6) {$-10.1\ \mathrm{Pa}$};
+  \node[font=\small, text=cInk] at (1.3,1.6) {$-19.8\ \mathrm{Pa}$};
+  \draw[flow, draw=c1, line width=1.6pt] (12.6,0.95) -- (10.5,0.95);
+  \draw[flow, draw=c5, line width=1.6pt] (9.4,2.6) -- (9.4,4.05); \node[note, text=cInk, anchor=west] at (9.5,3.3) {$100$ از $100$};
+  \draw[flow, draw=c5, line width=1.0pt] (0.8,2.6) -- (0.8,4.05); \node[note, text=cInk, anchor=west] at (0.9,3.3) {$37$ از $100$};
+  \draw[flow, draw=c5, line width=1.6pt] (1.9,0.95) -- (4.2,0.95);
+  \node[note, text=cInk, anchor=west] at (3.5,1.4) {$63$ از $100$};
+  \node[blkWarn, minimum width=18mm, minimum height=7mm, font=\footnotesize] (n) at (5.4,3.3) {بادزن نو};
+  \draw[flow] (5.4,2.6) -- (n); \draw[flow] (n) -- (5.4,4.05);
+\end{tikzpicture}}
+\end{document}

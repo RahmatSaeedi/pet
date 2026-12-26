@@ -1,0 +1,12 @@
+Three generators: equilibrium and approach times
+pair           K/b - 1     l1/l2  unit    t50     t90     t99
+------------  --------  --------  ----  -----  ------  ------
+Ge-68/Ga-68   1.74e-04  1.74e-04   min  67.72  224.97  449.93
+Sr-82/Rb-82   3.44e-05  3.44e-05   min   1.26    4.18    8.35
+Mo-99/Tc-99m  1.00e-01  9.11e-02     h   6.61   21.96   43.91
+
+Ga-68 on a 1.85 GBq column (MBq), complete elution before:
+age d  Ge-68  Ga 1 h  Ga 3 h  Ga 7 h
+-----  -----  ------  ------  ------
+0       1850     849    1557    1825
+274      918     421     773     905

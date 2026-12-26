@@ -1,0 +1,35 @@
+Level and make-up of the teaching pool (24 m2 free surface)
+1 cm of level is ................. 0.240 m3
+= share of the 200 m3 inventory .. 0.0012
+
+evaporation against the water temperature (air 25 C, 50 % RH)
+T C   p_sat kPa  flux g/(m2 h)  kg/h   m3/day  mm/day  kW
+  30      4.25         190.8    4.58   0.110    4.58    3.10
+  38      6.63         351.1    8.43   0.202    8.43    5.66
+  45      9.59         545.2   13.08   0.314   13.08    8.73
+  55     15.76         937.5   22.50   0.540   22.50   14.88
+  65     25.04        1508.6   36.21   0.869   36.21   23.74
+
+pool at 38 C: evaporated mass .... 8.43 kg/h
+  per day ........................ 0.202 m3/day
+  level fall per day ............. 8.43 mm/day
+  heat taken away ................ 5.66 kW
+make-up volume per day (A-947 0.5 m3/h) .. 12.0 m3/day
+make-up / evaporation ............ 59.3
+
+sensitivity to the room air (the pool stays at 38 C):
+   air 25.0 C  RH  50 %    0.202 m3/day
+   air 25.0 C  RH  80 %    0.162 m3/day
+   air 25.0 C  RH  20 %    0.243 m3/day
+   air 35.0 C  RH  50 %    0.154 m3/day
+   air 15.0 C  RH  50 %    0.232 m3/day
+
+a crack in the wall (Chapter 46 leakage key, cubic law, ITS reference wall:
+ head 7 m, wall 1.5 m; not this pool's 10 m, and NOT rescaled here)
+reduction factor zeta read from the key's note (c) .. 0.05
+                       zeta 0.01   as published   zeta 1.00
+leak per metre, L/day/m     10.67         53.37       1067.4
+crack length = evaporation, m   18.9          3.79        0.189
+level fall per metre, mm/day   0.445         2.224        44.47
+level change that a 1 mm sensor resolves, in litres .. 24.0
+1 m of crack in     2.2 /   0.45 /  0.022 days gives one 1-mm step

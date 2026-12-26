@@ -1,0 +1,354 @@
+{
+ "package.lead_half_value_layer_511keV_mm": {
+  "value": 3.9017281854464168,
+  "unit": "mm",
+  "note": "ln2 / mu with mu = 1.7765 per cm (Chapter 34 total, tag m there; coherent scattering included)",
+  "tag": "m",
+  "source": "Chapter 34 atten.mu_Pb_511keV_total (tag m there); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "package.cask_surface_rate_lower_bound_mSv_h": {
+  "value": 1.443790708674284,
+  "unit": "mSv/h",
+  "note": "6000 MBq F-18 behind 25 mm of lead, 9 cm from centre to surface (A-1200, c); Chapter 34 atten.mu_Pb_511keV_total (tag m there) 1.7765 per cm, narrow beam, no build-up, so a lower bound; Chapter 32 gammaK.F-18 (tag m there) 0.134511; ambient dose equivalent over air kerma 1.23 Sv/Gy (c, U-604)",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); Chapter 34 atten.mu_Pb_511keV_total (tag m there); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "package.cask_transport_index_teaching": {
+  "value": 0.9843199007037874,
+  "unit": "1",
+  "note": "100 x the rate at 1 m from the surface, same cask as the surface key; TEACHING definition, a lower bound, never a label; Chapter 34 atten.mu_Pb_511keV_total (tag m there) 1.7765 per cm, narrow beam, no build-up, so a lower bound; Chapter 32 gammaK.F-18 (tag m there) 0.134511",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); Chapter 34 atten.mu_Pb_511keV_total (tag m there); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "package.cask_lead_mass_kg": {
+  "value": 21.60224558455291,
+  "unit": "kg",
+  "note": "spherical shell, outer radius 9 cm, wall 25 mm (A-1200, c), lead density 11.35 g/cm3 (tag a, Chapter 34 data)",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 34 lead density (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "decay.overfill_per_minute.F-18": {
+  "value": 0.0063345198815050185,
+  "unit": "fraction",
+  "note": "exp(lambda) - 1 per minute, lambda 0.006315 per min from the F-18 half-life (tag a); exact, not first order",
+  "tag": "m",
+  "source": "F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "decay.overfill_factor.F-18.hospital_b": {
+  "value": 1.8567451424055827,
+  "unit": "1",
+  "note": "exp(lambda t), t = 98 min = van loading 8 min (A-1204, c) + register travel time 90 min (A-010, c); lambda tag a",
+  "tag": "m",
+  "source": "F-18 half-life (nuclear data, tag a); register logi61.dispatch (A-1204, tag c; unloading minutes read from Chapter 43, A-849, tag c); register hospitals (A-010, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "decay.cask_ti_arrival_over_dispatch": {
+  "value": 0.5385768769021304,
+  "unit": "1",
+  "note": "exp(-lambda t) for the same 98 min: the transport index of a fixed cask falls with the activity, so the classification is fixed at dispatch (lambda tag a)",
+  "tag": "m",
+  "source": "F-18 half-life (nuclear data, tag a); register logi61.dispatch (A-1204, tag c; unloading minutes read from Chapter 43, A-849, tag c); register hospitals (A-010, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "near.point_over_disc_minus_1_at_1m": {
+  "value": 0.004991708071304446,
+  "unit": "fraction",
+  "note": "point source over a uniform disc of radius 0.10 m, on the axis at 1 m; same A and Chapter 32 gammaK.F-18 (tag m there); base: the disc value",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "ti.sum_over_exact_row_of_six_minus_1": {
+  "value": 0.1930919146581611,
+  "unit": "fraction",
+  "note": "sum of 6 single transport indices over the exact inverse-square sum at the middle of a row (pitch 0.30 m, 6000 MBq each, same cask); base: the exact sum; Chapter 34 atten.mu_Pb_511keV_total (tag m there) 1.7765 per cm, narrow beam, no build-up, so a lower bound; Chapter 32 gammaK.F-18 (tag m there) 0.134511",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); Chapter 34 atten.mu_Pb_511keV_total (tag m there); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "route.time_best_over_activity_best_minus_1_alt_demand": {
+  "value": 0.25995652161516336,
+  "unit": "fraction",
+  "note": "shipped activity of the time-minimal order over that of the activity-minimal order, demands [2, 2, 30, 2] patients (A-1212, c) x 250 MBq, 24 orders searched, service 10 min; base: the activity-minimal order",
+  "tag": "m",
+  "source": "F-18 half-life (nuclear data, tag a); register logi61.routes (A-1205, tag c); register logi61.we_inputs (A-1212, tag c); register logi61.dispatch (A-1204, tag c; unloading minutes read from Chapter 43, A-849, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "fleet.cask_pool_size_poisson_quantile": {
+  "value": 22.0,
+  "unit": "count",
+  "note": "smallest n with P(Poisson(15.00) <= n) >= 0.95 (dispatches 6.0/d x turnaround 2.5 d, A-1206, c)",
+  "tag": "m",
+  "source": "register logi61.fleet (A-1206, tag c; van count and window read from Chapter 43, A-849, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "air.breakeven_distance_km": {
+  "value": 214.56310679611647,
+  "unit": "km",
+  "note": "(f_air - f_road)/(60/v_road - 60/v_air) with fixed minutes 20 and 150, speeds 85 and 600 km/h (A-1207, c)",
+  "tag": "m",
+  "source": "register logi61.air (A-1207, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "driver.air_kerma_per_trip_uGy": {
+  "value": 3.872984660620402,
+  "unit": "uGy",
+  "note": "integral of the decaying rate over 90 min, driver 1.5 m from the package surface, cab transmission 0.9 (A-1208, c); air kerma, not an effective dose; Chapter 34 atten.mu_Pb_511keV_total (tag m there) 1.7765 per cm, narrow beam, no build-up, so a lower bound; Chapter 32 gammaK.F-18 (tag m there) 0.134511; lambda tag a",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); Chapter 34 atten.mu_Pb_511keV_total (tag m there); register logi61.driver (A-1208, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "driver.constant_rate_over_integrated_minus_1": {
+  "value": 0.31092514265065363,
+  "unit": "fraction",
+  "note": "start rate x trip time over the decay-integrated dose; base: the integrated dose; same inputs as the key above",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); Chapter 34 atten.mu_Pb_511keV_total (tag m there); register logi61.driver (A-1208, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "spill.covered_area_m2": {
+  "value": 0.03333333333333333,
+  "unit": "m2",
+  "note": "V / h with V = 10 mL and film 0.3 mm (A-1209, c); the film thickness is the least certain input",
+  "tag": "m",
+  "source": "register logi61.spill (A-1209, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "spill.axial_rate_over_cask_rate_at_1m": {
+  "value": 48.842161860069226,
+  "unit": "1",
+  "note": "rate at 1 m of the whole vial spilled as a disc over the rate at 1 m from the closed cask; base: the closed cask, scattered photons counted (shell_mc.py)",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); this chapter's photon count in a lead shell (companion/ch61/shell_mc.py; physics list of Chapter 33); register logi61.spill (A-1209, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "backup.p_both_fail_per_day_common_cause": {
+  "value": 0.0029000000000000002,
+  "unit": "fraction",
+  "note": "(1-beta) p1 p2 + beta min(p1,p2), p1 0.02, p2 0.05, beta 0.1 (A-1210, c); a beta-factor teaching model",
+  "tag": "m",
+  "source": "register logi61.backup (A-1210, tag c; beta and backup probability read from Chapter 5, A-083, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "custody.false_flag_probability_k2": {
+  "value": 0.04550026389635843,
+  "unit": "fraction",
+  "note": "erfc(2/sqrt(2)): probability a correct record shows |z| > 2 for a normal z (k = 2 is the reader's choice, A-1211, c)",
+  "tag": "m",
+  "source": "register logi61.custody (A-1211, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "package.cask_surface_rate_with_scatter_mSv_h": {
+  "value": 3.1421475885798373,
+  "unit": "mSv/h",
+  "note": "same cask as the lower-bound key; scattered photons counted: point source in the middle of a lead shell, coherent scattering, air and floor left out; ambient dose equivalent taken as 1.23 Sv/Gy x air kerma, an approximation for scattered photons",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); this chapter's photon count in a lead shell (companion/ch61/shell_mc.py; physics list of Chapter 33); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "package.cask_transport_index_with_scatter": {
+  "value": 2.0217397535092227,
+  "unit": "1",
+  "note": "100 x mSv/h at 1 m from the surface, same cask; scattered photons counted: point source in the middle of a lead shell, coherent scattering, air and floor left out; before the rounding up of the regulation; never a label",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); this chapter's photon count in a lead shell (companion/ch61/shell_mc.py; physics list of Chapter 33); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "driver.air_kerma_per_trip_with_scatter_uGy": {
+  "value": 7.95490068575179,
+  "unit": "uGy",
+  "note": "same trip as driver.air_kerma_per_trip_uGy; scattered photons counted: point source in the middle of a lead shell, coherent scattering, air and floor left out; transmission 0.02420 against 0.01178",
+  "tag": "m",
+  "source": "register logi61.package (A-1200, tag c); Chapter 32 gammaK.F-18 (tag m there); this chapter's photon count in a lead shell (companion/ch61/shell_mc.py; physics list of Chapter 33); register logi61.driver (A-1208, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.lost_appointments_per_100_trips.exact_vial": {
+  "value": 35.0,
+  "unit": "count",
+  "note": "hospital B, six patients of 250 MBq at injection, 90 min of road, all appointments slide with the delay, invented delays (A-1215, c)",
+  "tag": "m",
+  "source": "register logi61.late (A-1215, tag c); register hospitals (A-010, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.lost_appointments_per_100_trips.margin_20_min": {
+  "value": 15.000000000000002,
+  "unit": "count",
+  "note": "hospital B, six patients of 250 MBq at injection, 90 min of road, all appointments slide with the delay, invented delays (A-1215, c); the same number whether the 20 min are extra activity or an earlier departure",
+  "tag": "m",
+  "source": "register logi61.late (A-1215, tag c); register hospitals (A-010, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.lost_appointments_per_100_trips.two_vans_independent": {
+  "value": 9.250000000000004,
+  "unit": "count",
+  "note": "hospital B, six patients of 250 MBq at injection, 90 min of road, all appointments slide with the delay, invented delays (A-1215, c); half of the exact activity in each van, delays independent",
+  "tag": "m",
+  "source": "register logi61.late (A-1215, tag c); register hospitals (A-010, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.delay_that_costs_second_appointment_min": {
+  "value": 46.431736566886784,
+  "unit": "min",
+  "note": "exact vial: any delay up to this one costs exactly one appointment; hospital B, six patients of 250 MBq at injection, 90 min of road, all appointments slide with the delay, invented delays (A-1215, c)",
+  "tag": "m",
+  "source": "register hospitals (A-010, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.common_delay_share_where_two_vans_equal_margin": {
+  "value": 0.22330097087378586,
+  "unit": "fraction",
+  "note": "beta: share of ALL days on which one cause sets the state of both vans (both on time, or both with one delay); on the other days the delays are independent.  For each van the same share of its delays has a common cause; at this value both vans are late from one cause on 6.7 days in 100.  Above it two vans lose more than one van with the 20 min margin; hospital B, six patients of 250 MBq at injection, 90 min of road, all appointments slide with the delay, invented delays (A-1215, c)",
+  "tag": "m",
+  "source": "register logi61.late (A-1215, tag c); register hospitals (A-010, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "fleet.cask_pool_size_fixed_timetable": {
+  "value": 17.0,
+  "unit": "count",
+  "note": "6 casks leave every day, each is back after 2 or 3 days with probability 1/2 (mean 2.5, A-1206, c): 12 + Binomial(6, 1/2) are away in the evening; smallest pool enough on at least 95 % of days.  Assumes that every cask comes back independently and before the vans of that day leave: 18 if the casks of one day come back together, 23 if they arrive after the vans have left",
+  "tag": "m",
+  "source": "register logi61.fleet (A-1206, tag c; van count and window read from Chapter 43, A-849, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "door.injected_over_end_of_bombardment_three_hospitals": {
+  "value": 0.0989010989010989,
+  "unit": "fraction",
+  "note": "18 injections of 250 MBq over the 45.5 GBq of Chapter 58's running batch at end of bombardment",
+  "tag": "m",
+  "source": "register hospitals (A-010, tag c); Chapter 58 register, activity of the running batch at end of bombardment (A-1621, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "door.spare_minutes_three_hospitals": {
+  "value": 19.309990369990516,
+  "unit": "min",
+  "note": "log2(activity at the door / activity the three hospitals need on leaving) x half-life; 40, 90 and 160 min of road; NOTHING left in vials or syringes, see the next key",
+  "tag": "m",
+  "source": "register hospitals (A-010, tag c); F-18 half-life (nuclear data, tag a); Chapter 58 line.activity_at_door_GBq (tag m there); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "door.spare_minutes_three_hospitals_with_vial_residue": {
+  "value": -2.8233585706020095,
+  "unit": "min",
+  "note": "the same with the need multiplied by the overfill factor of Chapter 60 (A-1192, c: 15 % for what stays in vials and syringes); negative: the batch has no margin for a late van",
+  "tag": "m",
+  "source": "register hospitals (A-010, tag c); F-18 half-life (nuclear data, tag a); Chapter 58 line.activity_at_door_GBq (tag m there); Chapter 60 register pet60.hot_lab overfill_factor (A-1192, tag c); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.lost_appointments_per_100_trips.first_van_30_min_earlier_independent": {
+  "value": 1.5000000000000002,
+  "unit": "count",
+  "note": "hospital B, six patients of 250 MBq at injection, 90 min of road, all appointments slide with the delay, invented delays (A-1215, c); two vans, the first vial only for patients 1 to 3 leaves 30 min earlier, the second at the planned hour, 7.5 % more activity than the exact vial; delays independent",
+  "tag": "m",
+  "source": "register logi61.late (A-1215, tag c); register hospitals (A-010, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "delivery.lost_appointments_per_100_trips.first_van_30_min_earlier_same_delay": {
+  "value": 5.0,
+  "unit": "count",
+  "note": "hospital B, six patients of 250 MBq at injection, 90 min of road, all appointments slide with the delay, invented delays (A-1215, c); the same plan, both vans always with one delay",
+  "tag": "m",
+  "source": "register logi61.late (A-1215, tag c); register hospitals (A-010, tag c); F-18 half-life (nuclear data, tag a); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "ds10.eob_per_day_one_batch_over_twenty_batches": {
+  "value": 10.356330703778102,
+  "unit": "1",
+  "note": "EOB activity needed for 20 doses of 250 MBq given one every 30 min, served from one batch over that for twenty batches of one; the ratio shows only the DECAY WHILE THE MEDICINE WAITS for its patient (it is 1 if all are injected at once), it does not compare two plans of work: twenty batches also mean twenty syntheses and tests (A-1214, c; Chapter 58 stage minutes tag c, process efficiency tag c; Chapter 29 EOB per uA tag m there)",
+  "tag": "m",
+  "source": "register ds10.capacity (A-1214, tag c; dose per injection read from Chapter 43, A-849, tag c); F-18 half-life (nuclear data, tag a); Chapter 58 stage minutes and process efficiency (tag c); register logi61.dispatch (A-1204, tag c; unloading minutes read from Chapter 43, A-849, tag c); register hospitals (A-010, tag c); Chapter 29 liquid.F18.EOB_per_uA (tag m there); this chapter's design-studio run (companion/ch61/ds10.py); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "ds10.eob_per_day_five_batches_GBq": {
+  "value": 50.07823708575452,
+  "unit": "GBq",
+  "note": "five batches of four doses, 250 MBq each at injection, overfill to the closing time from 140 min, lab chain 65 min, efficiency and other loss (A-1214, c)",
+  "tag": "m",
+  "source": "register ds10.capacity (A-1214, tag c; dose per injection read from Chapter 43, A-849, tag c); F-18 half-life (nuclear data, tag a); Chapter 58 stage minutes and process efficiency (tag c); register logi61.dispatch (A-1204, tag c; unloading minutes read from Chapter 43, A-849, tag c); register hospitals (A-010, tag c); Chapter 29 liquid.F18.EOB_per_uA (tag m there); this chapter's design-studio run (companion/ch61/ds10.py); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "ds10.interface_rows_resolved": {
+  "value": 13.0,
+  "unit": "count",
+  "note": "interface rows of 13 whose producer key was found in a published hand-over at run time; 0 pending; the rows that read Chapter 60 are read by name from its hand-over, which are unchanged in Chapter 60's final hand-over (U-606 closed; Chapter 60 text not read, Little's law is an identity there, not validated)",
+  "tag": "m",
+  "source": "this chapter's design-studio run (companion/ch61/ds10.py); computed by this chapter (tag m)",
+  "retrieved": "2026-12-04"
+ },
+ "ds10.lost_before": {
+  "value": 0.0,
+  "unit": "count",
+  "note": "appointments lost, delay before the beam is switched on; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_beam": {
+  "value": 1.0,
+  "unit": "count",
+  "note": "appointments lost, delay middle of the bombardment, beam minutes not made up; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_cell": {
+  "value": 1.0,
+  "unit": "count",
+  "note": "appointments lost, delay synthesis, before the vials are filled; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_tests": {
+  "value": 3.0,
+  "unit": "count",
+  "note": "appointments lost, delay quality tests, after the vials are filled; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_road": {
+  "value": 1.0,
+  "unit": "count",
+  "note": "appointments lost, delay on the road, van of hospital B only; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.lost_ward": {
+  "value": 1.0,
+  "unit": "count",
+  "note": "appointments lost, delay hospital B after three injections; hospital batch filled to exactly the need of 18 patients with 15 % residue, no margin; delay 10 min; appointments slide; new division possible until the vials are filled (A-1216, c)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.exact_batch_GBq": {
+  "value": 46.31845787211724,
+  "unit": "GBq",
+  "note": "activity at end of bombardment that serves 18 patients with 15 % residue and NO margin (Chapters 58, 60, 61)",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.margin_beam_min": {
+  "value": 1.3391192500930735,
+  "unit": "min",
+  "note": "more beam time for a margin of 10 min in every vial; one target, 50 uA, beam 19.2 min; covers one delay, and only if appointments slide",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ },
+ "ds10.margin_activity": {
+  "value": 0.06518171749863222,
+  "unit": "fraction",
+  "note": "more activity for a margin of 10 min; base: the batch without margin",
+  "tag": "m",
+  "source": "companion/ch61/ds10_day.py, ds10_turn.py",
+  "retrieved": "2026-12-24"
+ }
+}

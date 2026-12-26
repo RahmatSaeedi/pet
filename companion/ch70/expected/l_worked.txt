@@ -1,0 +1,15 @@
+we1: C-11 20.36 min; x 0.4 -> 0.44; beam 15.01 -> 17.03 min (+13.5 %); gap
+  2.99 -> 0.97 min (-68 %)
+  elasticity 1.305; gap elasticity -6.55; x at a full window 0.4581, +14.5 %
+we2: factor 1.210; extra concrete 2.07 cm; spare 3.0 cm covers a factor 1.318,
+  both inputs 14.8 %
+we3: beam room 5.45 %; slots room 11.1 %; dose room 22.7 %; one more patient
+  5.56 %
+  beam with 19 of 18: 20.02 min; from 45.5 GBq 19.997 min
+we4: 30.00 and 30.00 GBq; needs +10 %, kept shares +10 %; 0.44 for both 27.3
+  and 30.0
+we5: pairs 36; all 45 h; chosen 8.5 h; capture {'seen': 18, 'lp': 21.0,
+  'left': 3.0, 'chapman': 20.666666666666668}
+review: {'seen': 23, 'lp': 27.0, 'left': 4.0, 'chapman': 26.636363636363637}
+  checks: 8 sheets 28 pairs 38 h; 12, 10, 8: {'seen': 14, 'lp': 15.0, 'left':
+  1.0, 'chapman': 14.88888888888889}

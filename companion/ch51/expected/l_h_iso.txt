@@ -1,0 +1,24 @@
+exponent of the recalled law ..... 2.08
+reference size ................... 0.50 um
+(0.1/0.5)^2.08 ................... 0.035168
+limit at N = 5, D = 0.5 um ....... 3516.8 1/m3
+figure kept in the register (rounded) .. 3520.0 1/m3
+rounding difference (base: computed) .. 0.00092
+
+limit per cubic metre by class N and size D (um):
+  N    D=0.1     D=0.3     D=0.5     D=1.0     D=5.0
+  3      1e+03       102      35.2      8.32     0.293
+  4      1e+04  1.02e+03       352      83.2      2.93
+  5      1e+05  1.02e+04  3.52e+03       832      29.3
+  6      1e+06  1.02e+05  3.52e+04  8.32e+03       293
+  7      1e+07  1.02e+06  3.52e+05  8.32e+04  2.93e+03
+  8      1e+08  1.02e+07  3.52e+06  8.32e+05  2.93e+04
+
+sample volume .................... 0.0283 m3
+  N=5: limit     3516.8/m3 ->     99.52 counts per sample, relative sd 0.1002
+  N=6: limit    35167.6/m3 ->    995.24 counts per sample, relative sd 0.0317
+  N=7: limit   351675.7/m3 ->   9952.42 counts per sample, relative sd 0.0100
+
+size dependence at fixed class: C(0.5)/C(1.0) against 2^expo:
+C(0.5)/C(1.0) at fixed N ......... 4.2281
+2^2.08 ........................... 4.2281

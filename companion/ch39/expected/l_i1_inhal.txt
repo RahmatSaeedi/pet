@@ -1,0 +1,43 @@
+breathing rate (Chapter 35 register) .. 1.20 m3/h
+thyroid w_T (ICRP 103, Chapter 35 register) .. 0.04
+
+Thyroid absorbed dose per Bq inhaled, one-organ model
+nuclide  T_phys d  T_eff d  E_beta  E_gam      Gy/Bq  w_T x Gy/Bq
+-------  --------  -------  ------  -----  ---------  -----------
+I-131       8.025    7.294   0.192  0.382  4.605e-07    1.842e-08
+I-132     0.09563  0.09551   0.494  2.263  1.736e-08    6.944e-10
+I-133      0.8667   0.8574   0.407  0.612  1.125e-07    4.499e-09
+I-134     0.03646  0.03644   0.582  2.604  7.778e-09    3.111e-10
+I-135      0.2737   0.2728   0.339  1.578  3.414e-08    1.365e-09
+E_beta: mean beta energy per decay from the network; E_gam likewise
+w_T x thyroid dose is a FLOOR on the effective dose (other organs add)
+
+published effective dose per Bq, adult, iodine vapour (GSR Part 3)
+nuclide     Sv/Bq  ours w_T x D / published
+-------  --------  ------------------------
+I-131    2.00e-08                      0.92
+I-132    3.10e-10                      2.24
+I-133    4.00e-09                      1.12
+I-134    1.50e-10                      2.07
+I-135    9.20e-10                      1.48
+
+Published coefficients rest on ICRP 60 weights; thyroid 0.05
+Like for like; the delay blood -> thyroid tested ALONE, lb/(lb+lam),
+for three ASSUMED half-times (no source opened)
+nuclide  model/published   2 h   4 h   8 h
+-------  ---------------  ----  ----  ----
+I-131               1.15  1.14  1.13  1.11
+I-132               2.80  1.50  1.02  0.62
+I-133               1.41  1.28  1.18  1.02
+I-134               2.59  0.79  0.47  0.26
+I-135               1.86  1.42  1.15  0.84
+
+I-131 by hand: f/lam_eff x E_abs x 1.602e-13 / m_T
+  T_eff .......................... 7.2935 d
+  decays in the thyroid per Bq ... 2.7274e+05
+  absorbed energy per decay ...... 0.2108 MeV
+  dose ........................... 4.6053e-07 Gy/Bq
+
+Cs-137 whole-body model: retained fraction 0.25, T_eff 30 d (teaching)
+  E_beta, E_gamma per Cs-137 decay .. 0.240, 0.566 MeV
+  whole-body dose ................ 8.770e-10 Gy/Bq

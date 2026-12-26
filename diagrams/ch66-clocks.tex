@@ -1,0 +1,11 @@
+% Chapter 66: usage clocks of a forty-year facility
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, xbar, bar width=4.5mm, xmin=0, xmax=45, ymin=0.4, ymax=3.6, ymajorgrids=false, xmajorgrids=true, ytick={1,2,3}, yticklabels={روز تقویم,ساعت کار در توان,شار انتگرالی}, xlabel={سال‌هایی که هر ساعت نشان می‌دهد}, legend image code/.code={\draw[#1] (0,-0.8mm) rectangle (4mm,0.8mm);}]
+    \addplot[draw=c1, fill=c1!45] coordinates {(40,1) (40,2) (40,3)};
+    \addplot[draw=c2, fill=c2!15] coordinates {(40,1) (20,2) (20,3)};
+    \legend{همه چرخه‌ها,نصف چرخه‌ها}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

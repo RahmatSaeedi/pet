@@ -1,0 +1,16 @@
+supply to the corridor ........... 0.250 m3/s
+sum of mechanical extracts ....... 0.220 m3/s
+net leakage to outside (supply - extract) .. 0.030 m3/s
+pressure, corridor ............... 4.8083 Pa
+pressure, laboratory ............. -7.8071 Pa
+pressure, hot cell ............... -14.1142 Pa
+flow corridor -> lab ............. 0.16507 m3/s
+flow lab -> cell ................. 0.05836 m3/s
+flow cell -> outside (negative = inward) .. -0.01164 m3/s
+largest residual of the three balances .. 4.16e-17 m3/s
+cell pressure, second start vector .. -14.114202 Pa
+difference between the two starts .. 5.33e-15 Pa
+cell pressure, cell extract lost .. -0.4177 Pa
+lab pressure, cell extract lost .. -0.4252 Pa
+flow cell -> outside, cell extract lost .. -0.00200 m3/s
+flow lab -> cell, cell extract lost .. -0.00200 m3/s

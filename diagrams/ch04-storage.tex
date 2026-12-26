@@ -1,0 +1,24 @@
+% Chapter 4: a Lu-177 vial in the decay store, pure and with 2e-4 of Lu-177m
+% (which also makes Lu-177). Data: diagrams/data/ch04-storage.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=72mm, ymode=log, log basis y=10,
+      xmin=0, xmax=900, ymin=3e-7, ymax=1.5,
+      xlabel={زمان نگهداری در انبار (روز)}, ylabel={فعالیت نسبت به روز ورود},
+      xtick={0,100,200,300,400,500,600,700,800,900},
+      ytick={1e-6,1e-5,1e-4,1e-3,1e-2,1e-1,1}]
+    \addplot[s1, restrict x to domain=0:150] table[x=t, y=pure, col sep=comma] {data/ch04-storage.csv};
+    \addplot[s5] table[x=t, y=mix, col sep=comma] {data/ch04-storage.csv};
+    \draw[sLimit] (axis cs:0,1e-3) -- (axis cs:900,1e-3);
+    \draw[sLimit] (axis cs:0,1e-5) -- (axis cs:900,1e-5);
+    \fill[cInk] (axis cs:110.4,1e-5) circle (1.8pt);
+    \fill[cInk] (axis cs:742,1e-5) circle (1.8pt);
+    \fill[cInk] (axis cs:67,1e-3) circle (1.8pt);
+    \node[note, anchor=south west, text=cInk] at (axis cs:78,1.2e-3) {۶۶ و ۶۸ روز};
+    \node[note, anchor=north west, text=cInk] at (axis cs:118,0.9e-5) {۱۱۰ روز، خالص};
+    \node[note, anchor=south, text=cInk] at (axis cs:742,1.2e-5) {۷۴۲ روز، با ایزومر};
+    \node[note, anchor=south west, text=cInk] at (axis cs:260,1.2e-4) {کاهش با نیمه‌عمر $^{177m}\mathrm{Lu}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

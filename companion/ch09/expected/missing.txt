@@ -1,0 +1,53 @@
+1. 1000 fission neutrons in the endless LEU lattice (Monte Carlo)
+place                       absorbed  new neutrons
+--------------------------  --------  ------------
+above 5.53 keV, all nuclei      22.7          33.6
+U-235, 0.625 eV - 5.53 keV     107.8         170.9
+U-238, 0.625 eV - 5.53 keV      69.9           0.0
+other nuclei, same range         7.8           0.0
+uranium, thermal               713.6        1452.9
+other nuclei, thermal           78.5           0.0
+sum absorbed (with n,2n) ......... 1000.4
+sum new = 1000 k_inf ............. 1657.4
+k_inf, one standard error ........ 1.65739, 0.00028
+active histories ................. 36000000
+become thermal ................... 792.1
+U-235 / U-238 epithermal absorption .. 1.54
+
+2. From the four factors to the Monte Carlo, per 1000 neutrons
+line                                new neutrons  % of first
+----------------------------------  ------------  ----------
+four factors, 1000 k                     +1726.4     +100.00
+thermal spectrum: f, eta of the MC          -5.4       -0.31
+U-235, epithermal                          -26.8       -1.55
+U-238, epithermal: counted too few          -4.6       -0.27
+other nuclei, epithermal                   -14.4       -0.83
+above 5.53 keV, all nuclei                 -18.1       -1.05
+sum                                      +1657.1      +95.99
+total change ..................... -4.01 %
+four factors - ANL, relative ..... +4.33 %
+four factors - Monte Carlo, relative .. +4.16 %
+
+3. U-235, epithermal, by hand from the printed cross sections
+U-235 / U-238 absorption ......... 1.572
+fission share .................... 0.666
+alpha = capture / fission ........ 0.502
+absorbed in U-238 ................ 67.4
+absorbed in U-235 ................ 106.0
+new neutrons they give ........... 171.5
+new neutrons counted for them .... 195.1
+difference ....................... -23.5
+difference, share of k_inf ....... -1.36 %
+k_inf with epithermal U-235 in the model .. 1.7105
+
+4. 1000 neutrons in the bare-equivalent core, two groups (EIR constants)
+step                       water 0.993  water 0.900
+-------------------------  -----------  -----------
+leak fast                        270.0        310.5
+absorbed above 0.625 eV          165.0        155.9
+become thermal                   564.9        533.6
+leak thermal                      10.7         11.2
+absorbed thermal                 554.2        522.4
+new, from above 0.625 eV         153.4        144.9
+new, from thermal fission       1021.3        962.8
+new neutrons                    1174.7       1107.7

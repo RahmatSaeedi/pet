@@ -1,0 +1,13 @@
+omega = sqrt(k/m) ................ 31.6228 rad/s
+f ................................ 5.0329 Hz
+T ................................ 0.19869 s
+zeta 0.02: Sd  11.1140 mm  Sv  0.3515 m/s  Sa  1.1329 g  abs  1.1333 g
+zeta 0.05: Sd   7.2665 mm  Sv  0.2298 m/s  Sa  0.7407 g  abs  0.7432 g
+zeta 0.10: Sd   6.8146 mm  Sv  0.2155 m/s  Sa  0.6947 g  abs  0.7040 g
+equivalent static force m Sa (5 percent) .. 58.132 kN
+weight m g ....................... 78.480 kN
+force / weight ................... 0.7407
+stress-free check: k Sd .......... 58.132 kN
+rigid-body force m PGA ........... 33.036 kN
+amplification Sa / PGA ........... 1.7597
+zeta 0.02 over zeta 0.10 ......... 1.6309

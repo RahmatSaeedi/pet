@@ -1,0 +1,59 @@
+DS-IV task 8: numbers of Part IV that do not agree
+f18: first ....................... 127.68
+  second ......................... 131.14
+  larger over smaller ............ 1.0271
+  kind basis, cure write, cause tested alone: yes
+guide: first ..................... 127.68
+  second ......................... 166.5
+  larger over smaller ............ 1.3040
+  kind open, cure measure, cause tested alone: no
+cu64: first ...................... 9.6856
+  second ......................... 8.7953
+  larger over smaller ............ 1.1012
+  kind basis, cure write, cause tested alone: yes
+cycle: first ..................... 40.14
+  second ......................... 33.01
+  larger over smaller ............ 1.2160
+  kind basis, cure write, cause tested alone: no
+share: first ..................... 0.457
+  second ......................... 9.5238
+  larger over smaller ............ 20.8397
+  kind definition, cure write, cause tested alone: no
+need: first ...................... 354.53
+  second ......................... 25251
+  larger over smaller ............ 71.2238
+  kind definition, cure write, cause tested alone: no
+heat: first ...................... 21.58
+  second ......................... 19.746
+  larger over smaller ............ 1.0929
+  kind basis, cure calculate, cause tested alone: no
+row: first ....................... 1.4406
+  second ......................... 0.40825
+  larger over smaller ............ 3.5286
+  kind definition, cure calculate, cause tested alone: no
+tubes: first ..................... 1
+  second ......................... 2
+  larger over smaller ............ 2.0000
+  kind basis, cure decide, cause tested alone: yes
+spectrum: first .................. 1.0833
+  second ......................... 1.1604
+  larger over smaller ............ 1.0711
+  kind definition, cure write, cause tested alone: yes
+fission: first ................... 3.1e+16
+  second ......................... 3.216e+16
+  larger over smaller ............ 1.0374
+  kind data, cure write, cause tested alone: no
+isomer: first .................... 0.00019971
+  second ......................... 0.0002
+  larger over smaller ............ 1.0014
+  kind none, cure none, cause tested alone: no
+phi_W/phi_th, Ch 18 relation, tail from 0.5 eV .. 1.0833
+  the same, tail from the Ch 6 edge .. 1.1609
+  that edge, eV .................. 0.134
+  integral of Ch 6 ............... 1.1604
+rows of kind basis ............... 5
+rows of kind definition .......... 4
+rows of kind data ................ 1
+rows of kind model ............... 0
+rows of kind open ................ 1
+rows of kind none ................ 1

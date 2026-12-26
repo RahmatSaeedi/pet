@@ -1,0 +1,27 @@
+500 samples of the 12 parameters and the fission-rate nu-bar:
+resp.     base   mean N  mean LN  sd N %  sd LN %  sandw %
+-----  -------  -------  -------  ------  -------  -------
+k      1.03235  1.03167  1.03167   0.874    0.873    0.873
+R      2.33905  2.34229  2.34229   1.131    1.127    1.130
+worth: base (pcm) ................ -66.099
+worth: mean, sd of samples (pcm) .. -66.166  1.142
+se of the sample sd (%) .......... 0.036
+sample correlation k, R .......... -0.6113
+
+sensitivity measures for R from the normal samples:
+parameter              S u/u_R     SRC  Pearson  Spearman
+---------------------  -------  ------  -------  --------
+fuel D1                 +0.216  +0.216   +0.488    +0.463
+fuel D2                 -0.251  -0.250   -0.634    -0.602
+fuel Sa1                +0.043  +0.042   +0.144    +0.152
+fuel Sa2                +0.153  +0.157   +0.010    +0.025
+fuel nSf1               -0.210  -0.206   -0.200    -0.200
+fuel nSf2               -0.396  -0.380   -0.062    -0.054
+fuel S12                -0.926  -0.931   -0.279    -0.278
+water D1                +0.340  +0.342   +0.488    +0.488
+water D2                -0.466  -0.475   -0.665    -0.634
+water Sa1               -0.016  -0.017   -0.040    -0.001
+water Sa2               -0.085  -0.087   -0.089    -0.097
+water S12               +0.681  +0.695   -0.115    -0.106
+nu-bar (fission rate)   +0.401  +0.389   -0.018    -0.017
+linear model: R^2 of the samples .. 0.99952

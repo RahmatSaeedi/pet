@@ -1,0 +1,31 @@
+% Chapter 6: chapter map. The road of one neutron runs RIGHT to LEFT and
+% steps down in energy: born, slowed, past the traps, into the thermal crowd.
+% Upper bar: the tools of the first five lessons. Lower bar: the two numbers
+% that summarise the road. Small tags mark the groups with a deep lesson.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{bar/.style={blk, minimum width=130mm, minimum height=12mm},
+           st/.style={minimum width=39mm, minimum height=20mm, align=center},
+           deep/.style={draw=c4, fill=white, rounded corners=1.5pt, line width=0.5pt,
+                        inner sep=1.2mm, font=\scriptsize, text=cInkB, align=center}}
+  % tools
+  \node[bar] (t) at (0,3.9) {\textbf{\small کمیت‌های پایه:} احتمال برخورد، پویش آزاد میانگین، شار};
+  % the road, right to left, stepping down
+  \node[blkB, st] (a) at (4.55,1.6) {\textbf{\small تولید و کند شدن}\\[1mm] شکافت، برخورد کشسان،\\ لتارژی};
+  \node[blkD, st] (b) at (0,0.5) {\textbf{\small تشدیدها}\\[1mm] قانون یک بر سرعت،\\ قله‌ها، دوپلر};
+  \node[blkA, st] (c) at (-4.55,-0.6) {\textbf{\small نوترون‌های حرارتی}\\[1mm] توزیع ماکسول،\\ سه تعریف شار};
+  \draw[flow, line width=1.3pt] (a.west |- 0,1.1) -- (b.east |- 0,1.1);
+  \draw[flow, line width=1.3pt] (b.west |- 0,0.0) -- (c.east |- 0,0.0);
+  \node[note, anchor=south] at (4.55,2.62) {$2\ \mathrm{MeV}$};
+  \node[note, anchor=south] at (0,1.52) {از $1\ \mathrm{keV}$ تا $1\ \mathrm{eV}$};
+  \node[note, anchor=south] at (-4.55,0.42) {$0.025\ \mathrm{eV}$};
+  \node[deep] at (0,-0.98) {تکمیلی: عمر تراز، فرمول برایت–ویگنر};
+  \node[deep] at (-4.55,-2.08) {تکمیلی: پراکندگی از مولکول آب};
+  % summary
+  \node[blkC, bar, draw=c3, fill=c3!10, minimum width=130mm] (s) at (0,-3.3)
+    {\textbf{\small آهنگ واکنش:} سهم حرارتی و اپی‌ترمال، پوشش کادمیم، داده‌ها};
+  \node[deep] at (4.55,-4.38) {تکمیلی: لوتسیم و دمای آب};
+  \draw[flow] (c.south |- 0,-2.45) -- (c.south |- s.north);
+\end{tikzpicture}}
+\end{document}

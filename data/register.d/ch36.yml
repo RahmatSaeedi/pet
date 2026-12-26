@@ -1,0 +1,45 @@
+# Chapter 36 additions to the Homayoun register (Appendix D).
+# Safety principles and the graded approach. Entries are teaching values (tag c)
+# unless tagged b: no limit, no setpoint, no procedure, no claim of adequacy.
+# The IAEA standards of the chapter (SF-1, SSR-3, SSG-22, SSG-20, SSG-10,
+# GSR Part 2, INSAG-10, Safety Glossary) were opened on 2026-12-24
+# (what was read is said in refs/ch36.bib); no number in this file comes from them.
+
+ch36:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۳۶ (اصول ایمنی و رویکرد درجه‌بندی‌شده)"
+  reference_power_reactor:
+    {value: {thermal_MW: 3000.0}, unit: "MW", tag: c, name_fa: "توان گرمایی یک رآکتور قدرت بزرگ نمونه برای مقایسه درجه‌بندی", ledger: A-713, note: "a round number for a large power reactor; used only as the denominator of ratios, never as data of any plant"}
+  low_power_reference:
+    {value: {thermal_kW: 100.0}, unit: "kW", tag: c, name_fa: "توان یک رآکتور پژوهشی کوچک نمونه در نردبان درجه‌بندی", ledger: A-701, note: "a round number; the bottom rung of the three-rung ladder"}
+  barrier_escape:
+    {value: {matrix: 0.2, cladding: 0.1, primary_pool: 0.05, building: 0.3}, unit: "fraction escaping each barrier", tag: c, name_fa: "کسر گریخته از هر سد در یک رشته سد مستقل آموزشی", ledger: A-702, note: "four independent barriers of a pool-type reactor; the numbers show the arithmetic of a chain, they are not retention factors of any design"}
+  risk_scenarios:
+    {value: {freq_per_a: [1.0e-1, 1.0e-2, 1.0e-4, 1.0e-6], dose_mSv: [1.0e-3, 1.0e-1, 1.0e+1, 1.0e+3]}, unit: "per year; mSv to one nearby person", tag: c, name_fa: "چهار سناریوی آموزشی بسامد و پیامد برای درس ریسک", ledger: A-703, note: "chosen so that three of the four have the same product f x C; invented, not an accident analysis"}
+  ssc_list:
+    {value: [["rod_drive_and_rods", true, high, false], ["scram_logic_channel_A", true, high, true], ["primary_pump", false, medium, true], ["pool_water_makeup", true, medium, true], ["confinement_isolation_damper", true, high, true], ["pool_liner", true, high, false], ["crane_over_pool", false, high, false], ["cooling_tower_fan", false, low, true], ["radiation_monitor_stack", true, medium, true], ["office_lighting", false, none, true]], unit: "name, performs safety function, consequence of failure, redundant cover", tag: c, name_fa: "فهرست آموزشی اجزای عمومی برای تمرین رده‌بندی ایمنی", ledger: A-704, note: "generic components of a pool-type reactor; the attributes are teaching judgements"}
+  reliability:
+    {value: {u1_per_demand: 1.0e-2, beta_list: [0.01, 0.05, 0.1, 0.2], lam_du_per_h: 2.0e-6, test_intervals_h: [168.0, 730.0, 4380.0, 8760.0]}, unit: "-, -, 1/h, h", tag: c, name_fa: "ورودی‌های آموزشی قابلیت اطمینان: عدم دسترس‌پذیری هر جزء، سهم علت مشترک β، نرخ خرابی پنهان و فاصله آزمون", ledger: A-705, note: "invented round values; Chapter 5 supplies the formulas, Chapter 38 the data practice"}
+  margin_criteria:
+    {value: {teaching_criteria: [1.0, 1.5, 2.0]}, unit: "-", tag: c, name_fa: "سه معیار فرضی برای نشان‌دادن ساختار حاشیه", ledger: A-706, note: "NOT published criteria; the regulator supplies the real number and its basis"}
+  organisational_factor:
+    {value: {p_levels: [1.0e-1, 1.0e-2, 1.0e-2, 1.0e-1], p_org: 1.0e-1, beta_org: [0.0, 0.01, 0.05, 0.2]}, unit: "-", tag: c, name_fa: "ورودی‌های آموزشی علت مشترک سازمانی میان سطح‌های دفاع در عمق", ledger: A-707, note: "shows how a shared organisational cause enters a product of level failures"}
+  protected_ramp:
+    {value: {ramp_dollar: 1.5, feedback_scales: [0.0, 0.5, 1.0, 1.5], t_end_s: 0.8}, unit: "$ in 0.5 s from 1 W, -, s", tag: c, name_fa: "درج شیب‌دار محک و مقیاس‌های ضریب پسخوراند برای درس رفتار خودمحدودکننده", ledger: A-708, note: "the 1.50 dollar ramp is the published problem of the benchmark (register hrr_kin12); the scales of the feedback coefficients are teaching multipliers"}
+  bare_element:
+    {value: {distance_m: [1.0, 2.0, 4.0], water_depth_cm: [0.0, 50.0, 100.0, 200.0]}, unit: "m, cm", tag: c, name_fa: "فاصله‌ها و عمق‌های آب برای مثال مجموعه سوخت بی‌حفاظ", ledger: A-709, note: "distances of the exercise; the water example of 2026-12 uses 1 to 4 m of water"}
+  grace_time:
+    {value: {boil_T_C: 100.0}, unit: "C", tag: c, name_fa: "دمای جوش آب استخر در فشار جو برای زمان رسیدن به جوش", ledger: A-710, note: "atmospheric pressure at the pool surface; the latent heat is read from the Chapter 22 saturation table (water22), not typed here"}
+  water_per_power:
+    {value: {t_per_MW: 0.1}, unit: "t/MW", tag: c, name_fa: "جرم آب مدار اول یک رآکتور قدرت بزرگ به ازای هر مگاوات گرمایی", ledger: A-712, note: "a round teaching number for the order of magnitude of the primary coolant of a large pressurized-water reactor; not data of any plant"}
+  kns2013:
+    {value: {power_MW: 5.25, factor: 1.2, spent_kW: 35.4, S1_m3: 27.3, S1_h: 35.8, S2_m3: 84.9, S2_d: 5.6, L1_m3: 34.9, L1_d: 15.0}, unit: "MW, -, kW, m3, h, m3, d, m3, d", tag: b, name_fa: "ورودی‌ها و نتیجه‌های منتشرشده ظرفیت خنک‌سازی آب استخر یک رآکتور پژوهشی پنج مگاواتی", ledger: A-714, source: "S. Park, B. Lee, H. Kim, C. Park, Y. J. Chung, Cooling Capability of Pool Water for a 5-MW Pool-Type Research Reactor, Transactions of the Korean Nuclear Society Spring Meeting, Gwangju, May 30-31, 2013; read 2026-12-24", note: "ANSI/ANS-5.1 (1979) decay heat times 1.2; sensible stages from 50 to 100 C; irradiation history not stated in the paper"}
+  human_error:
+    {value: {q_misalign_list: [1.0e-3, 5.0e-3, 2.0e-2], beta_shared_crew: [0.01, 0.1]}, unit: "per maintenance; fraction", tag: c, name_fa: "ورودی‌های آموزشی خطای انسانی پس از نگهداری و سهم مشترک گروه کاری", ledger: A-711, note: "invented round values for the culture lesson; no human-reliability data was read (Chapter 38 owns the practice)"}
+  f18_energy:
+    {value: {E_dep_MeV: 1.3}, unit: "MeV per decay", tag: c, name_fa: "انرژی هر واپاشی فلوئور ۱۸ برای برآورد گرما، با فرض جذب همه پوزیترون و فوتون‌ها", ledger: A-715, note: "rounded up from 0.25 MeV mean positron energy plus 1.022 MeV, 0.967 positrons per decay; an upper estimate of the heat"}
+  small_pool:
+    {value: {water_t: 20.0}, unit: "t", tag: c, name_fa: "جرم آب استخر رآکتور پژوهشی کوچک در درس رویکرد درجه‌بندی‌شده", ledger: A-716, note: "a round teaching number for the 100 kW rung of the ladder; not a design of any facility"}
+  facility_life:
+    {value: {years: 40.0}, unit: "a", tag: c, name_fa: "عمر آموزشی تأسیسات برای شمردن تعداد مورد انتظار یک رویداد", ledger: A-717, note: "a round teaching number; used only in the product f L"}
+  spurious_trip:
+    {value: {p_channel: 1.0e-2}, unit: "per channel and period", tag: c, name_fa: "احتمال فرمان بی‌جای هر کانال در یک دوره آموزشی", ledger: A-718, note: "invented round value, independent channels; shows the price and the gain of 2-of-3 logic"}

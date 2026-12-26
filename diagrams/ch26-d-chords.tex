@@ -1,0 +1,31 @@
+% Chapter 26: chords through a slab, a cylinder and a sphere seen in section
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+
+  \begin{scope}
+    \fill[c2!16] (-0.55,-2) rectangle (0.55,2); \draw[c2, line width=0.8pt] (-0.55,-2) -- (-0.55,2) (0.55,-2) -- (0.55,2);
+    \draw[flow, draw=c1] (-2,1.1) -- (2,1.1);
+    \draw[flow, draw=c1] (-1.9,-1.55) -- (1.7,1.0);
+    \draw[flow, draw=c1] (-1.0,1.9) -- (1.1,-1.95);
+    \draw[dimline] (-0.55,-2.3) -- node[below, note] {$t$} (0.55,-2.3);
+    \node[note] at (0,-3.2) {ورقه: $\bar l=2t$};
+  \end{scope}
+  \begin{scope}[xshift=52mm]
+    \filldraw[fill=c2!16, draw=c2, line width=0.8pt] (0,0) circle (1.5);
+    \draw[flow, draw=c1] (-2.2,0) -- (2.2,0);
+    \draw[flow, draw=c1] (-2.0,1.75) -- (1.9,0.7);
+    \draw[flow, draw=c1] (-1.75,-1.9) -- (0.4,1.95);
+    \draw[dimline] (0,-2.3) -- node[below, note] {$R$} (1.5,-2.3); \draw[cInkB, densely dotted] (1.5,0) -- (1.5,-2.3) (0,0) -- (0,-2.3);
+    \node[note] at (0,-3.2) {استوانه بلند: $\bar l=2R$};
+  \end{scope}
+  \begin{scope}[xshift=104mm]
+    \shade[ball color=c2!30, opacity=0.55] (0,0) circle (1.5); \draw[c2, line width=0.8pt] (0,0) circle (1.5);
+    \draw[flow, draw=c1] (-2.2,0.1) -- (2.2,0.1);
+    \draw[flow, draw=c1] (-2.0,-1.0) -- (1.9,-1.55);
+    \draw[flow, draw=c1] (-1.2,1.95) -- (1.8,-0.9);
+    \draw[dimline] (0,-2.3) -- node[below, note] {$R$} (1.5,-2.3); \draw[cInkB, densely dotted] (1.5,0) -- (1.5,-2.3) (0,0) -- (0,-2.3);
+    \node[note] at (0,-3.2) {کره: $\bar l=\frac43R$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

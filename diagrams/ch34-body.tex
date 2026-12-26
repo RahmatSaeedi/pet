@@ -1,0 +1,16 @@
+% Chapter 34: a bare point and the same activity in a body.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c2] (9.2,0) circle (4pt); \node[note, anchor=south] at (9.2,0.35) {نقطه برهنه\\$1\ \mathrm{MBq}$};
+  \foreach \a in {140,160,180,200,220} \draw[flow, draw=c2] (9.0,0) ++(\a:0.25) -- ++(\a:1.1);
+  \node[note, text=cInk] at (6.3,0) {$0.1345$\\$\mathrm{\mu Gy/h}$ در $1\ \mathrm{m}$};
+  \draw[cInkB, line width=0.8pt, fill=c1!10] (3.0,0) ellipse (0.7 and 1.5);
+  \fill[c2] (3.0,0.2) circle (2.5pt) (2.8,-0.4) circle (2.5pt) (3.25,-0.8) circle (2.5pt) (3.1,0.9) circle (2.5pt);
+  \node[note, anchor=south] at (3.0,1.55) {همان فعالیت در بدن};
+  \draw[flow, draw=c2] (2.85,0.2) -- (1.2,0.5); \draw[flow, draw=c2] (2.7,-0.4) -- (2.5,-1.0) -- (1.2,-0.8);
+  \draw[flow, draw=c2] (3.05,0.9) -- (1.2,1.3); \draw[c2, line width=0.8pt] (3.2,-0.8) -- (3.4,-0.3); \node[text=c5, font=\footnotesize] at (3.42,-0.2) {$\times$};
+  \node[note, text=cInk] at (0,0) {$0.0861$\\$\mathrm{\mu Gy/h}$ در $1\ \mathrm{m}$};
+  \draw[flow, draw=cInkB] (6.3,-1.0) .. controls (5.0,-2.3) and (1.3,-2.3) .. node[note, below] {$\times f_b=0.64$} (0,-1.0);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,310 @@
+# =====================================================================
+#  NUCLEAR DATA (Appendix C) - the book's single source of nuclear constants.
+#  Every value: tag (a) evaluated data, retrieved 2026-11-19 (research notes:
+#  research/nuclear-data-part1.md, which give the URL of every value).
+#  Decay data: ENSDF via NNDC NuDat 3, cross-checked with IAEA LiveChart (D-009).
+#  Masses: AME2020 (mass_1.mas20). Abundances: CIAAW 2024.
+#  `alt_nubase2020` is recorded where NUBASE2020 differs by more than 1 sigma;
+#  the book uses the ENSDF value and says so where it matters.
+#  Uncertainties are in last-digit notation as printed: "109.77(5)" -> unc: 0.05.
+#  Edit only with a source; then run tools/gen_data_appendices.py.
+# =====================================================================
+meta:
+  release: "ND-2026.1"
+  retrieved: "2026-11-19"
+  mass_source: "AME2020 (Huang et al. / Wang et al., Chin. Phys. C 45, 030002/030003, 2021)"
+  sources:
+    ENSDF/NuDat3: "NNDC NuDat 3 decay radiation, ENSDF evaluations; https://www.nndc.bnl.gov/nudat3/ (accessed 2026-11-19)"
+    LiveChart: "IAEA LiveChart of Nuclides API; https://www-nds.iaea.org/relnsd/v1/data (accessed 2026-11-19)"
+    AME2020: "https://www-nds.iaea.org/amdc/ame2020/mass_1.mas20.txt (accessed 2026-11-19)"
+    NUBASE2020: "Kondev et al., Chin. Phys. C 45, 030001 (2021); nubase_4.mas20 (accessed 2026-11-19)"
+    CIAAW2024: "CIAAW Isotopic Compositions of the Elements 2024; https://www.ciaaw.org/isotopic-abundances.htm (accessed 2026-11-19)"
+    Conti2016: "Conti and Eriksson, EJNMMI Physics 3:8 (2016), doi:10.1186/s40658-016-0144-5"
+
+constants:
+  me_c2_MeV: {value: 0.51099895000, source: "CODATA 2018"}
+  u_c2_MeV: {value: 931.49410242, source: "CODATA 2018"}
+  e2_4pieps0_MeVfm: {value: 1.439964, source: "derived from CODATA 2018 alpha*hbar*c"}
+  NA_per_mol: {value: 6.02214076e+23, source: "SI exact"}
+
+nuclides:
+  # ------------------------------------------------ PET positron emitters
+  F-18:
+    half_life: {value: 109.77, unc: 0.05, unit: min, source: "ENSDF (Tilley 1995)"}
+    alt_nubase2020: {value: 109.734, unc: 0.008, unit: min}
+    decay: [{mode: "B+", br: 96.73}, {mode: EC, br: 3.27}]
+    beta_plus: {intensity: 96.73, mean_keV: 249.8, endpoint_keV: 633.5}
+    annihilation_pct: 193.46
+    range_water_mm: {mean: 0.6, max: 2.4, source: "Conti2016 Table 1"}
+  C-11:
+    half_life: {value: 20.364, unc: 0.014, unit: min, source: "ENSDF (Kelley 2012)"}
+    alt_nubase2020: {value: 20.3402, unc: 0.0053, unit: min}
+    decay: [{mode: "B+", br: 99.7669}, {mode: EC, br: 0.233}]
+    beta_plus: {intensity: 99.7669, mean_keV: 385.7, endpoint_keV: 960.4}
+    annihilation_pct: 199.534
+    range_water_mm: {mean: 1.2, max: 4.2, source: "Conti2016 Table 1"}
+  N-13:
+    half_life: {value: 9.9584, unc: 0.0036, unit: min, source: "ENSDF (Kelley 2024)"}
+    decay: [{mode: "B+", br: 99.803}, {mode: EC, br: 0.197}]
+    beta_plus: {intensity: 99.803, mean_keV: 492.21, endpoint_keV: 1198.5}
+    annihilation_pct: 199.606
+    range_water_mm: {mean: 1.8, max: 5.5, source: "Conti2016 Table 1"}
+  O-15:
+    half_life: {value: 122.24, unc: 0.16, unit: s, source: "ENSDF (Ajzenberg-Selove 1991)"}
+    decay: [{mode: "B+", br: 99.9003}, {mode: EC, br: 0.0997}]
+    beta_plus: {intensity: 99.9003, mean_keV: 735.28, endpoint_keV: 1732.0}
+    annihilation_pct: 199.8006
+    range_water_mm: {mean: 3.0, max: 8.4, source: "Conti2016 Table 1"}
+  Ga-68:
+    half_life: {value: 67.71, unc: 0.08, unit: min, source: "ENSDF (McCutchan 2012)"}
+    alt_nubase2020: {value: 67.842, unc: 0.016, unit: min}
+    decay: [{mode: "B+", br: 88.91}, {mode: EC, br: 11.09, note: "derived sum of LiveChart EC branches"}]
+    beta_plus: {intensity: 88.91, mean_keV: 829.5, endpoint_keV: 1899.1}
+    annihilation_pct: 177.82
+    gammas: [{E_keV: 1077.34, I_pct: 3.22}]
+    range_water_mm: {mean: 3.5, max: 9.2, source: "Conti2016 text, main branch"}
+  Rb-82:
+    half_life: {value: 1.2575, unc: 0.0002, unit: min, source: "ENSDF (Tuli 2019)"}
+    decay: [{mode: "B+", br: 95.4}, {mode: EC, br: 4.58, note: "derived"}]
+    beta_plus: {intensity: 95.4, mean_keV: 1481, endpoint_keV: 3382}
+    annihilation_pct: 190.7
+    gammas: [{E_keV: 776.511, I_pct: 15.1}]
+    range_water_mm: {mean: 7.1, max: 17.0, source: "Conti2016 text, main branch"}
+  Cu-64:
+    half_life: {value: 12.7006, unc: 0.0020, unit: h, source: "ENSDF (Singh 2021)"}
+    decay: [{mode: "B+", br: 17.49}, {mode: EC, br: 44.0, note: "61.5 EC+B+ minus 17.49"}, {mode: "B-", br: 38.5}]
+    beta_plus: {intensity: 17.49, mean_keV: 278, endpoint_keV: 652.62}
+    beta_minus: {intensity: 38.5, mean_keV: 191, endpoint_keV: 579.6}
+    annihilation_pct: 35.0
+    gammas: [{E_keV: 1345.77, I_pct: 0.472}]
+    range_water_mm: {mean: 0.7, max: 2.5, source: "Conti2016 Table 1"}
+  Cu-61:
+    half_life: {value: 3.336, unc: 0.010, unit: h, source: "ENSDF via NuDat 3 (Zuber 2015); LiveChart prints 3.339(8) h"}
+    decay: [{mode: "B+", br: 61}, {mode: EC, br: 38.5, note: "derived"}]
+    beta_plus: {intensity: 61, mean_keV: 500, endpoint_keV: 1215.8}
+    annihilation_pct: 123
+    gammas: [{E_keV: 282.956, I_pct: 12.7}, {E_keV: 656.008, I_pct: 10.4}]
+  Zr-89:
+    half_life: {value: 78.41, unc: 0.12, unit: h, source: "ENSDF (Singh 2013)"}
+    decay: [{mode: "B+", br: 22.74}, {mode: EC, br: 77.26, note: "derived"}]
+    beta_plus: {intensity: 22.74, mean_keV: 396, endpoint_keV: 902}
+    annihilation_pct: 45.5
+    gammas: [{E_keV: 909.15, I_pct: 99.04}]
+    range_water_mm: {mean: 1.3, max: 3.8, source: "Conti2016 Table 1"}
+  I-124:
+    half_life: {value: 4.1760, unc: 0.0003, unit: d, source: "ENSDF (Katakura 2008)"}
+    decay: [{mode: "B+", br: 22.7}, {mode: EC, br: 77.27, note: "derived"}]
+    beta_plus: {intensity: 22.7, mean_keV: 820, endpoint_keV: 2137.6}
+    annihilation_pct: 45
+    gammas: [{E_keV: 602.73, I_pct: 62.9}, {E_keV: 722.78, I_pct: 10.36}, {E_keV: 1690.96, I_pct: 11.15}]
+    range_water_mm: {mean: 4.4, max: 10.0, source: "Conti2016 text, 2137.6 keV branch"}
+  Sc-44:
+    half_life: {value: 4.0420, unc: 0.0025, unit: h, source: "ENSDF (Chen 2023)"}
+    decay: [{mode: "B+", br: 94.278}, {mode: EC, br: 5.72, note: "derived"}]
+    beta_plus: {intensity: 94.278, mean_keV: 630.2, endpoint_keV: 1473.7}
+    annihilation_pct: 188.556
+    gammas: [{E_keV: 1157.022, I_pct: 99.8867}]
+  # ------------------------------------------------ generator parents
+  Ge-68:
+    half_life: {value: 270.95, unc: 0.16, unit: d, source: "ENSDF via NuDat 3 (McCutchan 2012); LiveChart 270.93(13) d"}
+    decay: [{mode: EC, br: 100}]
+    gammas: []
+  Sr-82:
+    half_life: {value: 25.35, unc: 0.03, unit: d, source: "ENSDF (Tuli 2019)"}
+    decay: [{mode: EC, br: 100}]
+    gammas: []
+  Mo-99:
+    half_life: {value: 65.924, unc: 0.006, unit: h, source: "ENSDF (Browne 2017)"}
+    decay: [{mode: "B-", br: 100}]
+    beta_minus: {intensity: 100.1, mean_keV: 389, endpoint_keV: 1215.1}
+    gammas: [{E_keV: 181.068, I_pct: 6.05}, {E_keV: 739.500, I_pct: 12.20}, {E_keV: 777.921, I_pct: 4.31}]
+    feed_Tc-99m_direct_pct: {value: 82.2, unc: 0.4, source: "ENSDF beta- branch to the 142.6836 keV level"}
+    feed_Tc-99m_total_pct: {low: 87.52, high: 87.78, source: "derived from ENSDF gamma data (research note sec. 5); the method is a lesson of Ch 4. The DDEP/LNHB evaluation of Mo-99 prints 0.876 (read 2026-12-11)"}
+  Tc-99m:
+    half_life: {value: 6.0072, unc: 0.0009, unit: h, source: "ENSDF (Browne 2017)"}
+    decay: [{mode: IT, br: 99.9963}, {mode: "B-", br: 0.0037}]
+    gammas: [{E_keV: 140.511, I_pct: 89}]
+    excitation_keV: 142.6836
+  Tc-99:
+    half_life: {value: 2.111e+5, unc: 0.012e+5, unit: a, source: "ENSDF (Browne 2017)"}
+    decay: [{mode: "B-", br: 100}]
+  # ------------------------------------------------ reactor products
+  Lu-177:
+    half_life: {value: 6.6443, unc: 0.0009, unit: d, source: "ENSDF (Kondev 2019)"}
+    decay: [{mode: "B-", br: 100}]
+    beta_minus: {intensity: 100.0, mean_keV: 133.6, endpoint_keV: 496.8}
+    gammas: [{E_keV: 112.9498, I_pct: 6.23}, {E_keV: 208.3662, I_pct: 10.41}]
+  Lu-177m:
+    half_life: {value: 160.4, unc: 0.3, unit: d, source: "ENSDF (Kondev 2019)"}
+    decay: [{mode: "B-", br: 77.30}, {mode: IT, br: 22.70}]
+    gammas: [{E_keV: 208.3662, I_pct: 55.4}, {E_keV: 228.4838, I_pct: 35.9}, {E_keV: 378.5036, I_pct: 29.40}, {E_keV: 418.5388, I_pct: 21.72}]
+    excitation_keV: 970.1757
+  Yb-177:
+    half_life: {value: 1.911, unc: 0.003, unit: h, source: "ENSDF (Kondev 2019)"}
+    decay: [{mode: "B-", br: 100}]
+    gammas: [{E_keV: 150.399, I_pct: 18.0}]
+  I-131:
+    half_life: {value: 8.0252, unc: 0.0006, unit: d, source: "ENSDF (Khazov 2006)"}
+    decay: [{mode: "B-", br: 100}]
+    beta_minus: {intensity: 100.0, mean_keV: 181.9, endpoint_keV: 606.3}
+    gammas: [{E_keV: 364.489, I_pct: 81.5}, {E_keV: 636.989, I_pct: 7.16}, {E_keV: 284.305, I_pct: 6.12}]
+  Te-131:
+    half_life: {value: 25.0, unc: 0.1, unit: min, source: "ENSDF (Khazov 2006)"}
+    decay: [{mode: "B-", br: 100}]
+    gammas: [{E_keV: 149.716, I_pct: 68.8}, {E_keV: 452.323, I_pct: 18.20}]
+  Te-131m:
+    half_life: {value: 33.25, unc: 0.25, unit: h, source: "ENSDF (Khazov 2006)"}
+    alt_nubase2020: {value: 32.48, unc: 0.11, unit: h}
+    decay: [{mode: "B-", br: 74.1}, {mode: IT, br: 25.9}]
+    gammas: [{E_keV: 773.67, I_pct: 36.8}, {E_keV: 852.21, I_pct: 19.9}]
+    excitation_keV: 182.258
+  Y-90:
+    half_life: {value: 64.05, unc: 0.05, unit: h, source: "ENSDF (Basu 2020)"}
+    decay: [{mode: "B-", br: 100}]
+    beta_minus: {intensity: 100.0, mean_keV: 932.3, endpoint_keV: 2278.5}
+  Cu-67:
+    half_life: {value: 61.83, unc: 0.12, unit: h, source: "ENSDF (Huo 2005)"}
+    decay: [{mode: "B-", br: 100}]
+    beta_minus: {intensity: 100, mean_keV: 141, endpoint_keV: 561.7}
+    gammas: [{E_keV: 184.577, I_pct: 48.7}, {E_keV: 93.311, I_pct: 16.10}]
+  Tb-161:
+    half_life: {value: 6.89, unc: 0.02, unit: d, source: "ENSDF (Reich 2011)"}
+    alt_nubase2020: {value: 6.948, unc: 0.005, unit: d}
+    decay: [{mode: "B-", br: 100}]
+  # ------------------------------------------------ SPECT and impurities
+  I-123:
+    half_life: {value: 13.2230, unc: 0.0019, unit: h, source: "ENSDF (Chen 2021)"}
+    decay: [{mode: EC, br: 100}]
+    gammas: [{E_keV: 159.00, I_pct: 83.60}]
+  Ga-67:
+    half_life: {value: 3.2617, unc: 0.0005, unit: d, source: "ENSDF (Huo 2005)"}
+    decay: [{mode: EC, br: 100}]
+    gammas: [{E_keV: 93.310, I_pct: 38.81}, {E_keV: 184.576, I_pct: 21.410}, {E_keV: 300.217, I_pct: 16.64}]
+  Ga-66:
+    half_life: {value: 9.49, unc: 0.03, unit: h, source: "ENSDF (Browne 2010)"}
+    alt_nubase2020: {value: 9.304, unc: 0.008, unit: h}
+    decay: [{mode: "B+", br: 57}, {mode: EC, br: 44.2, note: "derived"}]
+    beta_plus: {intensity: 57, mean_keV: 1750, endpoint_keV: 4153}
+    annihilation_pct: 114
+    gammas: [{E_keV: 1039.220, I_pct: 37.0}, {E_keV: 2751.835, I_pct: 22.7}]
+  Sr-85:
+    half_life: {value: 64.849, unc: 0.007, unit: d, source: "ENSDF (Singh 2014)"}
+    decay: [{mode: EC, br: 100}]
+    gammas: [{E_keV: 514.0048, I_pct: 96}]
+  Zn-65:
+    half_life: {value: 243.93, unc: 0.09, unit: d, source: "ENSDF (Chen 2025)"}
+    decay: [{mode: EC, br: 98.55}, {mode: "B+", br: 1.45}]
+    gammas: [{E_keV: 1115.539, I_pct: 50.12}]
+  Co-57:
+    half_life: {value: 271.74, unc: 0.06, unit: d, source: "ENSDF (Bhat 1998)"}
+    decay: [{mode: EC, br: 100}]
+    gammas: [{E_keV: 122.06065, I_pct: 85.60}, {E_keV: 136.47356, I_pct: 10.68}]
+  Co-55:
+    half_life: {value: 17.53, unc: 0.03, unit: h, source: "ENSDF (Huo 2008)"}
+    decay: [{mode: "B+", br: 76}, {mode: EC, br: 24.1, note: "derived"}]
+    gammas: [{E_keV: 931.1, I_pct: 75}, {E_keV: 477.2, I_pct: 20.2}]
+  Ni-57:
+    half_life: {value: 35.60, unc: 0.06, unit: h, source: "ENSDF (Bhat 1998)"}
+    decay: [{mode: "B+", br: 43.6}, {mode: EC, br: 56.4, note: "derived"}]
+    gammas: [{E_keV: 1377.63, I_pct: 81.7}, {E_keV: 127.164, I_pct: 16.7}]
+  In-111:
+    half_life: {value: 2.8047, unc: 0.0004, unit: d, source: "ENSDF (Blachot 2009)"}
+    decay: [{mode: EC, br: 100}]
+    gammas: [{E_keV: 171.28, I_pct: 90.7}, {E_keV: 245.35, I_pct: 94.1}]
+
+mass_excess:   # keV, AME2020 (Tc-99m: NUBASE2020 isomer line)
+  n: {value: 8071.31806, unc: 0.00044}
+  H-1: {value: 7288.971064, unc: 0.000013}
+  H-2: {value: 13135.722895, unc: 0.000015}
+  H-3: {value: 14949.81090, unc: 0.00008}
+  He-3: {value: 14931.21888, unc: 0.00006}
+  He-4: {value: 2424.91587, unc: 0.00015}
+  Li-6: {value: 14086.88044, unc: 0.00144}
+  Li-7: {value: 14907.10463, unc: 0.00419}
+  C-11: {value: 10649.397, unc: 0.060}
+  C-12: {value: 0.0, unc: 0.0}
+  N-13: {value: 5345.481, unc: 0.270}
+  N-14: {value: 2863.41683, unc: 0.00022}
+  O-15: {value: 2855.622, unc: 0.490}
+  O-16: {value: -4737.00217, unc: 0.00030}
+  O-18: {value: -782.81634, unc: 0.00064}
+  F-18: {value: 873.112, unc: 0.463}
+  Ni-58: {value: -60228.871, unc: 0.349}
+  Ni-60: {value: -64473.243, unc: 0.353}
+  Ni-61: {value: -64222.029, unc: 0.355}
+  Ni-62: {value: -66746.440, unc: 0.425}
+  Ni-64: {value: -67099.034, unc: 0.463}
+  Cu-61: {value: -61984.063, unc: 0.951}
+  Cu-63: {value: -65579.868, unc: 0.426}
+  Cu-64: {value: -65424.418, unc: 0.427}
+  Zn-64: {value: -66004.018, unc: 0.644}
+  Zn-66: {value: -68899.229, unc: 0.744}
+  Zn-67: {value: -67880.376, unc: 0.755}
+  Zn-68: {value: -70007.154, unc: 0.778}
+  Ga-66: {value: -63723.729, unc: 1.092}
+  Ga-67: {value: -66879.156, unc: 1.176}
+  Ga-68: {value: -67086.054, unc: 1.430}
+  Ge-68: {value: -66978.799, unc: 1.876}
+  Rb-82: {value: -76187.813, unc: 3.009}
+  Rb-85: {value: -82167.34065, unc: 0.00500}
+  Sr-82: {value: -76010.062, unc: 5.992}
+  Y-89: {value: -87711.202, unc: 0.339}
+  Zr-89: {value: -84877.974, unc: 2.780}
+  Mo-98: {value: -88115.980, unc: 0.174}
+  Mo-99: {value: -85970.106, unc: 0.229}
+  Mo-100: {value: -86193.029, unc: 0.301}
+  Tc-99: {value: -87327.869, unc: 0.908}
+  Tc-99m: {value: -87185.2, unc: 0.9}
+  Te-130: {value: -87352.960, unc: 0.011}
+  Te-131: {value: -85211.022, unc: 0.061}
+  I-131: {value: -87442.727, unc: 0.605}
+  Yb-176: {value: -53491.322, unc: 0.014}
+  Yb-177: {value: -50986.404, unc: 0.220}
+  Lu-176: {value: -53382.333, unc: 1.212}
+  Lu-177: {value: -52383.903, unc: 1.221}
+
+abundance:   # atom %, CIAAW 2024 (Li, N, O: CIAAW gives intervals; NIST representative value used)
+  Li-6: {value: 7.59, source: "NIST representative; CIAAW interval 1.9-7.8"}
+  Li-7: {value: 92.41, source: "NIST representative; CIAAW interval 92.2-98.1"}
+  N-14: {value: 99.636, source: "NIST representative; CIAAW interval 99.578-99.663"}
+  N-15: {value: 0.364, source: "NIST representative; CIAAW interval 0.337-0.422"}
+  O-16: {value: 99.757, source: "NIST representative; CIAAW interval 99.738-99.776"}
+  O-17: {value: 0.038, source: "NIST representative; CIAAW interval 0.0367-0.0400"}
+  O-18: {value: 0.205, source: "NIST representative; CIAAW interval 0.187-0.222"}
+  Ni-58: {value: 68.0769, source: CIAAW2024}
+  Ni-60: {value: 26.2231, source: CIAAW2024}
+  Ni-61: {value: 1.1399, source: CIAAW2024}
+  Ni-62: {value: 3.6345, source: CIAAW2024}
+  Ni-64: {value: 0.9256, source: CIAAW2024}
+  Cu-63: {value: 69.15, source: CIAAW2024}
+  Cu-65: {value: 30.85, source: CIAAW2024}
+  Zn-64: {value: 49.17, source: CIAAW2024}
+  Zn-66: {value: 27.73, source: CIAAW2024}
+  Zn-67: {value: 4.04, source: CIAAW2024}
+  Zn-68: {value: 18.45, source: CIAAW2024}
+  Zn-70: {value: 0.61, source: CIAAW2024}
+  Y-89: {value: 100, source: CIAAW2024}
+  Mo-92: {value: 14.649, source: CIAAW2024}
+  Mo-94: {value: 9.187, source: CIAAW2024}
+  Mo-95: {value: 15.873, source: CIAAW2024}
+  Mo-96: {value: 16.673, source: CIAAW2024}
+  Mo-97: {value: 9.582, source: CIAAW2024}
+  Mo-98: {value: 24.292, source: CIAAW2024}
+  Mo-100: {value: 9.744, source: CIAAW2024}
+  Te-120: {value: 0.09, source: CIAAW2024}
+  Te-122: {value: 2.55, source: CIAAW2024}
+  Te-123: {value: 0.89, source: CIAAW2024}
+  Te-124: {value: 4.74, source: CIAAW2024}
+  Te-125: {value: 7.07, source: CIAAW2024}
+  Te-126: {value: 18.84, source: CIAAW2024}
+  Te-128: {value: 31.74, source: CIAAW2024}
+  Te-130: {value: 34.08, source: CIAAW2024}
+  Yb-168: {value: 0.126, source: CIAAW2024}
+  Yb-170: {value: 3.023, source: CIAAW2024}
+  Yb-171: {value: 14.216, source: CIAAW2024}
+  Yb-172: {value: 21.754, source: CIAAW2024}
+  Yb-173: {value: 16.098, source: CIAAW2024}
+  Yb-174: {value: 31.896, source: CIAAW2024}
+  Yb-176: {value: 12.887, source: CIAAW2024}
+  Lu-175: {value: 97.414, source: CIAAW2024}
+  Lu-176: {value: 2.586, source: CIAAW2024}

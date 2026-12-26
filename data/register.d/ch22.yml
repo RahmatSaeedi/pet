@@ -1,0 +1,31 @@
+# Chapter 22 additions to the Homayoun register (Appendix D).
+# Benchmark values (power, flow, inlet temperature and pressure, geometry,
+# LOF problem definition) are reused from data/homayoun-register.yml (hrr)
+# and the Chapter 12/13 overlays (hrr_kin12, hrr_safety13, water13); nothing
+# is repeated here. The pool, pump, flapper and natural-circulation path
+# are generic teaching values (tag c, L1/L2 depth, brief 3.3): the benchmark
+# defines none of them. Teaching values carry ledger ids A-420 ... A-439.
+
+ch22:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۲۲ (گرمای واپاشی، گردش طبیعی و گذرای از دست رفتن جریان)"
+  dh_settings:
+    {value: {t_min_s: 0.1, t_max_s: 1.0e+9, n_grid: 81, n_groups: 34, lam_min: 1.0e-10, lam_max: 30.0, fit_t_min_s: 0.1, fit_t_max_s: 1.0e+9}, unit: "s, -, -, 1/s, s", tag: c, name_fa: "تنظیم‌های مدل جمع‌زنی گرمای واپاشی: شبکه زمان، تعداد گروه‌های نمایی و بازه برازش", ledger: A-420, note: "group decay constants log-spaced between lam_min and lam_max; amplitudes by non-negative least squares on relative residuals"}
+  pool:
+    {value: {volume_m3: 200.0, depth_m: 10.0, surface_m2: 24.0, core_top_depth_m: 8.5, T0_C: 38.0, UA_kW_K: 0.8}, unit: "m3, m, m2, m, C, kW/K", tag: c, name_fa: "استخر آموزشی رآکتور: حجم آب، عمق، سطح آزاد، عمق بالای قلب، دمای آغازین و ضریب اتلاف خطی آموزشی", ledger: A-421, note: "generic open pool for the heat-up lessons; not a design of any facility; volume_m3 is WATER: depth x surface is 240 m3, structures and the storage rack take the other 40 m3 (teaching assumption); T0 = benchmark inlet temperature; UA_kW_K is an illustrative linear loss coefficient (evaporation and conduction lumped), of the order that would carry the one-week decay heat (about 14.5 kW) at about 18 K above the initial temperature; it sets the order of the pool time constant only"}
+  pump:
+    {value: {speed_rpm: 1480.0, head_m: 25.0, efficiency: 0.80, I_rotor_kgm2: 2.0, I_flywheel_kgm2: 50.0, loop_L_over_A_per_m: 1000.0}, unit: "rpm, m, -, kg m2, kg m2, 1/m", tag: c, name_fa: "پمپ آموزشی مدار اول: سرعت، هد، بازده، لختی دورانی چرخ و موتور، لختی چرخ‌طیار و نسبت طول به مساحت مدار برای لختی آب", ledger: A-422, note: "teaching values to build the coastdown time constant; no pump of any facility"}
+  nc_path:
+    {value: {L_unheated_m: 0.27, A_flapper_m2: 0.0314, K_flapper: 1.5, H_above_m: 0.0, L_inertia_m: 2.0}, unit: "m, m2, -, m, m", tag: c, name_fa: "مسیر آموزشی گردش طبیعی: طول بی‌گرمای کانال، مساحت و ضریب افت دریچه گردش طبیعی، ارتفاع ستون داغ بالای قلب و طول لختی", ledger: A-423, note: "generic L1 path: pool -> flapper -> lower plenum -> core channels upward -> pool; no plume column above the core (H_above 0) as the base case; the core friction and form losses are NOT here: they are calibrated by name to the Ch 20 hand-over (companion/ch20/expected/handover.json, dp_core_Pa, dp_friction_channel_Pa, D_h_m)"}
+  storage:
+    {value: {cycles_in_core: 10, lu177_TBq: 20.0, i131_TBq: 10.0, mo_target_fission_kW: 20.0, mo_target_days: 6.0}, unit: "-, TBq, TBq, kW, d", tag: c, name_fa: "مقدارهای آموزشی انبار استخر: تعداد چرخه حضور یک مجموعه سوخت در قلب، فعالیت هدف‌های لوتسیم ۱۷۷ و ید ۱۳۱ در پایان تابش و توان شکافت و مدت تابش یک هدف شکافتی", ledger: A-425, note: "cycles_in_core = discharge burnup 50 % / step 5 % of Ch 14 (WE 14-5 pattern); target activities and the fission target are illustrative, no product, target design or process is implied"}
+  simple_loop:
+    {value: {H_m: 3.0, D_m: 0.05, L_m: 12.0, K_sum: 6.0, P_kW: [2.0, 5.0, 10.0, 20.0, 50.0], T_cold_C: 40.0}, unit: "m, m, m, -, kW, C", tag: c, name_fa: "حلقه ساده آموزشی گردش طبیعی: ارتفاع میان مرکزهای گرمایی، قطر و طول لوله، مجموع ضریب‌های افت موضعی، توان‌های گرمکن و دمای شاخه سرد", ledger: A-426, note: "generic laboratory-scale loop for WE 22-4 and the key derivation; not a part of the HRR"}
+  yield_mc:
+    {value: {samples: 2000, seed: 20261128}, unit: "-", tag: c, name_fa: "تعداد نمونه و بذر مونت‌کارلوی عدم قطعیت بهره‌های شکافت", ledger: A-427, note: "independent normal yields truncated at zero; no covariances in ENDF/B-VIII.0"}
+  lowflow:
+    {value: {Re_lam: 2300.0, Re_turb: 4000.0, heated_sides: 2}, unit: "-", tag: c, name_fa: "مرزهای آموزشی رژیم آرام و آشفته و شرط گرمایش دو رو برای جریان کم", ledger: A-424, note: "linear blend of the friction factor between the two Reynolds numbers is a teaching interpolation"}
+
+water22:
+  title_fa: "خواص اشباع آب برای فصل ۲۲ (دمای اشباع با عمق، گرمای نهان)"
+  nist_saturation:
+    {value: {T_C: [97.233, 98.48, 99.726, 100.97, 102.22, 103.47, 104.71, 105.96, 107.2, 108.45, 109.7, 110.94, 112.19, 113.44, 114.68, 115.93, 117.18, 118.42, 119.67, 120.92, 122.16, 123.41, 124.66, 125.9, 127.15, 128.39], p_bar: [0.91805, 0.96038, 1.0043, 1.0499, 1.0972, 1.1462, 1.197, 1.2497, 1.3043, 1.3608, 1.4193, 1.4799, 1.5425, 1.6074, 1.6744, 1.7438, 1.8155, 1.8895, 1.966, 2.0451, 2.1267, 2.2109, 2.2979, 2.3876, 2.4801, 2.5755], rho_l: [960.32, 959.43, 958.55, 957.65, 956.75, 955.83, 954.92, 953.99, 953.06, 952.12, 951.18, 950.23, 949.27, 948.3, 947.33, 946.35, 945.36, 944.37, 943.37, 942.37, 941.35, 940.33, 939.31, 938.28, 937.24, 936.19], h_l: [407.5, 412.75, 418.01, 423.27, 428.53, 433.79, 439.06, 444.32, 449.59, 454.86, 460.14, 465.41, 470.69, 475.97, 481.25, 486.54, 491.83, 497.12, 502.41, 507.7, 513, 518.3, 523.61, 528.91, 534.22, 539.54], h_v: [2671.2, 2673.2, 2675.1, 2677.1, 2679.1, 2681, 2682.9, 2684.9, 2686.8, 2688.7, 2690.6, 2692.5, 2694.4, 2696.2, 2698.1, 2700, 2701.8, 2703.6, 2705.4, 2707.3, 2709, 2710.8, 2712.6, 2714.4, 2716.1, 2717.9]}, unit: "C, bar, kg/m3, kJ/kg, kJ/kg", tag: b, name_fa: "دما، فشار، چگالی مایع و آنتالپی مایع و بخار اشباع آب در ۰٫۹ تا ۲٫۶ بار", source: "NIST Chemistry WebBook, saturation properties of water (IAPWS-95), accessed 2026-11-28"}

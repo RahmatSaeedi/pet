@@ -1,0 +1,23 @@
+% Chapter 30: Currie's two thresholds for a known blank of B = 400 counts.
+% Left curve: net counts when no activity is present (sigma0 = 20); right
+% curve: net counts when the true signal equals L_D = 68.5. Shaded: alpha, beta.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-70, xmax=140, ymin=0, ymax=0.022, ytick=\empty,
+      xlabel={شمارش خالص}, ylabel={چگالی احتمال}, ymajorgrids=false]
+    \addplot[draw=none, fill=c5!30, domain=32.9:80, samples=40] {exp(-x^2/800)/(20*sqrt(2*pi))} \closedcycle;
+    \addplot[draw=none, fill=c4!30, domain=-10:32.9, samples=40] {exp(-(x-68.51)^2/(2*21.65^2))/(21.65*sqrt(2*pi))} \closedcycle;
+    \addplot[s1, domain=-70:140, samples=150] {exp(-x^2/800)/(20*sqrt(2*pi))};
+    \addplot[s2, domain=-70:140, samples=150] {exp(-(x-68.51)^2/(2*21.65^2))/(21.65*sqrt(2*pi))};
+    \draw[sInk] (axis cs:32.9,0) -- (axis cs:32.9,0.0215);
+    \draw[sLimit] (axis cs:68.51,0) -- (axis cs:68.51,0.0215);
+    \node[note, anchor=south west] at (axis cs:33.5,0.0195) {$L_C=32.9$};
+    \node[note, anchor=south west] at (axis cs:69,0.0195) {$L_D=68.5$};
+    \node[note] at (axis cs:-32,0.0175) {بی فعالیت};
+    \node[note] at (axis cs:108,0.0150) {سیگنال برابر $L_D$};
+    \node[note] at (axis cs:44,0.0028) {$\alpha$};
+    \node[note] at (axis cs:22,0.0028) {$\beta$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

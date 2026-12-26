@@ -1,0 +1,23 @@
+Residual surface activity after wiping: kerma at the worker (A-1134)
+surface level before wiping ...... 10000 Bq/cm2
+area ............................. 0.70 m2
+activity on the surface .......... 70.0 MBq
+equal-area disc radius ........... 0.4720 m
+kerma, point stand-in, 1 m ....... 3.5754 uGy/h
+kerma, uniform disc, 1 m ......... 3.2278 uGy/h
+point over disc .................. 1.1077
+
+d m  disc/point  point high %
+---  ----------  ------------
+0.5      0.7150         39.86
+1.0      0.9028         10.77
+2.0      0.9731          2.76
+
+after 8 wiping cycles (Chapter 44 keys decon.df8_*):
+finish             DF  kerma uGy/h  left %
+-------------  ------  -----------  ------
+stainless      602.00      0.00536   0.166
+bare concrete    1.63      1.97684  61.244
+stainless against bare concrete .. 368.7 x lower
+waiting that equals the stainless DF (I-131) .. 74.1 d
+waiting that equals the concrete DF (I-131) .. 5.68 d

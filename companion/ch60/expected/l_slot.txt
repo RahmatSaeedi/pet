@@ -1,0 +1,25 @@
+acquisition (Chapter 2) .......... 20 min
+overhead (Chapter 2) ............. 25 min
+slot = acquisition + overhead .... 45 min
+register slot_min (A-007) ........ 45 min
+available minutes per day ........ 408 min
+patients per scanner-day (real) .. 9.067
+whole slots booked ............... 9
+scans per scanner per year ....... 2250 1/a
+ratio to IAEA planning figure .... 1.125
+minutes of slots in an 8 h day ... 405 min
+slack left in the day ............ 75 min
+slack share of the day ........... 0.1562
+1 - availability ................. 0.1500
+
+bookings for 9 arrivals .......... 9.474
+extra bookings per scanner-day ... 0.474
+expected arrivals if booking 9 ... 8.550
+suite patients per day (2 scanners) .. 18
+suite patients per year .......... 4500 1/a
+Chapter 43 gate: patients per day .. 18
+Chapter 34 patients per scanner-day .. 9
+
+what a long-field-of-view scanner would change (hypothetical)
+acquisition 20 min -> slot 45 min .. 9 patients/day
+acquisition 6 min -> slot 31 min .. 13 patients/day

@@ -1,0 +1,27 @@
+% Chapter 9: straight flights in the plate lattice. A neutron scattered in the
+% water flies in a straight line; the mirror images of the half cell are the
+% neighbouring plates. Not to scale; the meat escape probability 0.886 is from
+% companion/ch09/expected/lesson_cp.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1mm, y=1mm]
+  \foreach \x in {0,44,88,132} { \fill[c2!40] (\x,0) rectangle (\x+10,44); }
+  \foreach \x in {10,54,98} { \fill[c1!9] (\x,0) rectangle (\x+34,44); }
+  \draw[cInkB, densely dashed, line width=0.8pt] (49,-3) -- (49,50);
+  \draw[cInkB, densely dashed, line width=0.8pt] (71,-3) -- (71,50);
+  \node[note, anchor=south, text=cInk] at (60,50) {نیم‌سلول};
+  \fill[c1] (64,8) circle (1mm);
+  \draw[c1, line width=1.2pt, -{Stealth[length=2mm]}] (64,8) -- (51,24);
+  \fill[c1] (51,24) circle (0.7mm);
+  \node[note, anchor=east, text=cInk] at (43,24) {۱};
+  \draw[c1, line width=0.5pt] (43,24) -- (50,24);
+  \fill[c3] (30,35) circle (1mm);
+  \draw[c3, line width=1.2pt, -{Stealth[length=2mm]}] (30,35) -- (80,25);
+  \fill[c3] (80,25) circle (0.7mm);
+  \node[note, anchor=south, text=cInk] at (81,26) {۲};
+  \draw[c5, line width=1.2pt, -{Stealth[length=2mm]}] (93,8) -- (135,33);
+  \fill[c5] (93,8) circle (1mm); \fill[c5] (135,33) circle (0.7mm);
+  \node[note, anchor=south, text=cInk] at (124,28.5) {۳};
+  \foreach \x/\l in {5/سوخت, 27/آب, 49/سوخت, 93/سوخت, 115/آب, 137/سوخت} { \node[note, anchor=north] at (\x,-3.5) {\l}; }
+\end{tikzpicture}}
+\end{document}

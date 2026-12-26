@@ -1,0 +1,23 @@
+% Chapter 17: from the covariance file of a nuclide to the covariance of two
+% broad-group constants (right to left).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=36mm, minimum height=16mm] (a) at (12.6,0) {\textbf{پرونده ارزیابی‌شده}\\ \footnotesize کوواریانس $\bar\nu$ و\\ \footnotesize سطح مقطع‌ها};
+  \node[blkA, minimum width=36mm, minimum height=16mm] (b) at (8.2,0) {\textbf{مؤلفه‌های مستقل}\\ \footnotesize هر کدام با یک\\ \footnotesize عدم قطعیت $u_c$};
+  \node[blkB, minimum width=36mm, minimum height=16mm] (c) at (3.8,0) {\textbf{سهم در جذب}\\ \footnotesize اثر مؤلفه $c$\\ \footnotesize بر ثابت $i$: $J_{ic}$};
+  \node[blkC, minimum width=36mm, minimum height=16mm] (d) at (-0.6,0) {\textbf{ماتریس ثابت‌ها}\\ \footnotesize $\mathbf C=\mathbf J\mathbf U\mathbf J^T$};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \begin{scope}[yshift=-26mm, xshift=-24mm]
+    \foreach \a/\b/\cc/\n/\v in {0/0.7517/c1/{شکافت U-235}/75, 0.7517/0.8823/c2/{گیراندازی U-235}/13, 0.8823/0.8970/c4/{}/1, 0.8970/0.9280/c5/{}/3, 0.9280/1/c3/{}/7} {
+      \filldraw[fill=\cc!45, draw=white, line width=0.8pt] ({16.8*\a},0) rectangle ({16.8*\b},0.85);
+    }
+    \node at (6.3,0.42) {شکافت اورانیم ۲۳۵: $75\%$};
+    \node at (13.7,0.42) {$13\%$}; \node[note] at (13.7,-0.4) {گیراندازی اورانیم ۲۳۵};
+    \node at (16.2,0.42) {$7\%$}; \node[note] at (16.4,-0.4) {آب};
+    \node[note] at (15.2,1.35) {آلومینیم $3\%$، اورانیم ۲۳۸ $1.5\%$};
+    \draw[cInkB, line width=0.4pt] (15.2,1.12) -- (15.3,0.88);
+    \node[note, anchor=east] at (12.0,1.35) {جذب حرارتی سلول سوخت از چه ساخته شده است؟};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

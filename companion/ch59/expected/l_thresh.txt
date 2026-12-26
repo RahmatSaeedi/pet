@@ -1,0 +1,17 @@
+Q of 14N(n,2n)13N ................ -10.5534 MeV
+threshold 14N(n,2n)13N ........... 11.307 MeV
+Q of 16O(n,2n)15O ................ -15.6639 MeV
+threshold 16O(n,2n)15O ........... 16.643 MeV
+proton energy entering the water (Chapter 28 key) .. 17.604 MeV
+Q-value 18O(p,n)18F .............. -2.4383 MeV
+mean neutron energy (yield-weighted) .. 5.997 MeV
+largest neutron energy in the table .. 15.161 MeV
+share of neutrons above the 14N(n,2n) threshold .. 0.06599
+share of neutrons above the 16O(n,2n) threshold .. 0.00000
+share of neutrons above the 16O(n,p) threshold 10.2445 .. 0.10920
+MCNP6, whole target: share above the 14N(n,2n) threshold; number against the
+    main-reaction model .. 0.00196; 0.108
+FLUKA, whole target: share above the 14N(n,2n) threshold; number against the
+    main-reaction model .. 0.00452; 0.268
+last bin edge of the published spectra .. 15.683 MeV
+the same shares counted on ALL neutrons of the water target .. 0.0169 / 0.0279

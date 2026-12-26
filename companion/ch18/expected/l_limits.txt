@@ -1,0 +1,16 @@
+Background B = 400 counts expected in the gross time;
+one-sided quantiles k_alpha = k_beta = 1.645
+case               sigma0    L_C    L_D  L_D/L_C
+-----------------  ------  -----  -----  -------
+paired, t_b = t_g   28.28  46.53  95.76    2.058
+t_b = 4 t_g         22.36  36.78  76.27    2.074
+background known    20.00  32.90  68.51    2.082
+
+Monte Carlo, paired case, 400000 trials
+P(net > L_C | no signal) ......... 0.0497
+P(net <= L_C | signal = L_D) ..... 0.0498
+nominal alpha = beta ............. 0.0500
+
+Detection limit as an Au-198 activity (eps, I_gamma, live time)
+eps x I_gamma x t_live ........... 8.434 s
+A_D = L_D / (eps I_g t_live) ..... 11.355 Bq

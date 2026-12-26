@@ -1,0 +1,21 @@
+% Chapter 37: the opening puzzle. Right: power of the 1.50 dollar insertion
+% (data/ch37-ria.csv). Left: adiabatic bound of the dry core (data/ch37-dry.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=l, width=68mm, height=60mm, xmin=0, xmax=5, ymin=0, ymax=640,
+      title={برگه دو: رآکتور خاموش است},
+      xlabel={زمان ($\mathrm{min}$)}, ylabel={دمای صفحه‌ها ($^\circ\mathrm{C}$)}]
+    \addplot[s2] table[x=t_min, y=adiabatic, col sep=comma, restrict x to domain=0:5] {data/ch37-dry.csv};
+    \node[note, anchor=south east] at (axis cs:5,20) {توان: فقط $0.1\ \mathrm{MW}$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(l.outer south east)}, anchor=outer south west, xshift=6mm, width=68mm, height=60mm, xmin=0.5, xmax=0.8, ymin=0, ymax=170,
+      xtick={0.5,0.6,0.7,0.8}, title={برگه یک: رآکتور روشن است},
+      xlabel={زمان ($\mathrm{s}$)}, ylabel={توان ($\mathrm{MW}$)}]
+    \addplot[s1] table[x=t, y=P_MW, col sep=comma, restrict x to domain=0.5:0.8] {data/ch37-ria.csv};
+    \draw[sLimit] (axis cs:0.5,10) -- (axis cs:0.8,10);
+    \node[note, anchor=south east] at (axis cs:0.8,11) {توان اسمی: $10$};
+    \node[note, anchor=west] at (axis cs:0.635,140) {قله: $148.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

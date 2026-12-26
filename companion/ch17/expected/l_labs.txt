@@ -1,0 +1,10 @@
+three published calculations of one core (10 MW, start of cycle):
+lab    fuel mean  trap centre  ratio
+----  ----------  -----------  -----
+ANL   4.4719e+13   2.5852e+14  5.781
+EIR   4.0260e+13   2.4920e+14  6.190
+CNEA  4.1533e+13   2.3668e+14  5.699
+trap-centre flux: mean, sd ....... 2.481e+14  1.1e+13
+  sd, sd/sqrt(3), max/min - 1 (%) .. 4.42  2.55  9.23
+ratio centre/fuel: mean, sd ...... 5.89  0.263
+  sd, sd/sqrt(3), max/min - 1 (%) .. 4.47  2.58  8.62

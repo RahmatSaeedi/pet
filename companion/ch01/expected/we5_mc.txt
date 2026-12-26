@@ -1,0 +1,30 @@
+Need N_need (central inputs) = 5014 scans/a; 20000 samples, seeds 1 and 2
+Capacity: 2 scanners 4500, 3 scanners 6750 scans/a
+
+year   P10   P50   P90  P>cap2 %  P>cap3 %  P50 seed2  P>plan2 %
+----  ----  ----  ----  --------  --------  ---------  ---------
+1     1394  1858  2459         0         0       1862          0
+2     1872  2462  3218         0         0       2466          1
+3     2355  3094  4005         3         0       3093         15
+4     2819  3684  4730        15         0       3681         43
+5     3237  4191  5327        36         0       4188         68
+6     3588  4603  5805        55         1       4602         83
+7     3871  4924  6174        68         3       4921         91
+8     4093  5178  6452        77         6       5173         95
+9     4259  5375  6689        83         9       5370         97
+10    4392  5530  6881        87        12       5529         98
+
+first year P50 > 2-scanner capacity .. 6
+first year P90 > 2-scanner capacity .. 4
+planning capacity, rho* = 0.85, 2 scanners .. 3825 scans/a
+first year P50 > planning capacity .. 5
+first year P90 > planning capacity .. 3
+third scanner ready at the start of year (risk 0.25) .. 5
+order at the start of year (lead time 2 a) .. 3
+year-10 P50 seed 1 / seed 2 ...... 1.0002
+std. error of a 50 % probability .. 0.35 % points
+analytic mean of m (product) ..... 1.0336
+
+One world by hand, u = 0.3, 0.5, 0.5, 0.5, 0.5, 0.5
+  samples: 0.9755  1  1.0128  0.012254  0.36307  0.46283
+  year-10 demand of this world ... 5382 scans/a

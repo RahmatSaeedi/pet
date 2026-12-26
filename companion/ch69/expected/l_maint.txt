@@ -1,0 +1,41 @@
+The cost of a maintenance policy and of a shared spares pool (A-1370)
+Weibull scale (Chapter 38) ....... 10000 h
+Weibull shape (Chapter 38) ....... 2.50
+cost ratio failure / preventive (Chapter 66) .. 8.0
+Chapter 66's optimum age ......... 3925.5 h
+Chapter 66 key policy.optimal_age_h .. 3925.5 h
+
+discounted age replacement; rate per operating hour = r / 6000
+rate      T* h  EAC/1000h  EAC at T0  loss at T0
+------  ------  ---------  ---------  ----------
+0.0001  3925.5    0.43039    0.43039    6.45e-11
+0.05    3943.9    0.42511    0.42512    1.54e-05
+0.07    3951.4    0.42300    0.42302    3.03e-05
+0.08    3955.1    0.42195    0.42197    3.97e-05
+
+age policy, cost per 1000 h (units of c_p) .. 0.4304
+run to failure, cost per 1000 h .. 0.9016
+saving against run to failure .... 0.5226 (base: run to failure)
+Chapter 66 key policy.saving_against_run_to_failure .. 0.5226
+annual cost, age policy (4 pumps) .. 0.2066 Mcu/a
+annual cost, run to failure ...... 0.4328 Mcu/a
+annual saving .................... 0.2262 Mcu/a
+
+rate    a(40)  PV age  PV run-to-fail  PV saving
+----  -------  ------  --------------  ---------
+0.05  17.1591   3.545           7.426      3.881
+0.07  13.3317   2.754           5.770      3.016
+0.08  11.9246   2.464           5.161      2.697
+
+Shared spares pool: Chapter 62's 12 units, target 0.95
+separate 9 (Ch 66), pooled 4 (Ch 62), price 0.35 Mcu
+rate  hold rate  separate  pooled  transfers  net saving  PV 40 a
+----  ---------  --------  ------  ---------  ----------  -------
+0.05       0.09    0.2835  0.1260     0.0144      0.1431    2.455
+0.07       0.11    0.3465  0.1540     0.0144      0.1781    2.374
+0.08       0.12    0.3780  0.1680     0.0144      0.1956    2.332
+
+failures per a over the 12 units .. 1.440
+holding saving at 0.08 ........... 0.2100 Mcu/a
+break-even cost of one transfer at 0.08 .. 0.1458 Mcu
+   as a multiple of the assumed transfer cost .. 14.58

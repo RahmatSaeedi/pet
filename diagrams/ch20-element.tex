@@ -1,0 +1,27 @@
+% Chapter 20: cross-section of a standard fuel element, drawn to scale
+% (1 cm = 10 mm), and one channel enlarged: gap g, width w, plate thickness a.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \fill[c1!14] (0,-0.4) rectangle (6.65,8.2);
+  \fill[cInkB!45] (-0.475,-0.1115) rectangle (0,8.0385);
+  \fill[cInkB!45] (6.65,-0.1115) rectangle (7.125,8.0385);
+  \foreach \k in {0,...,22} {
+    \fill[cInkB!35] (0,{\k*0.35}) rectangle (6.65,{\k*0.35+0.127});
+    \fill[c2] (0.175,{\k*0.35+0.038}) rectangle (6.475,{\k*0.35+0.089});}
+  \draw[dimline] (0,8.45) -- (6.65,8.45) node[midway, above, text=cInk] {$66.5\ \mathrm{mm}$};
+  \node[anchor=east, align=center, text=cInk] at (-0.6,4.0) {صفحه\\ کناری};
+  \draw[draw=c5, line width=0.8pt] (5.4,3.45) rectangle (6.7,4.05);
+  \draw[draw=c5, line width=0.5pt] (6.7,4.05) -- (8.4,6.4) (6.7,3.45) -- (8.4,1.3);
+  % enlarged: scale 8
+  \begin{scope}[shift={(8.4,1.3)}]
+    \fill[c1!14] (0,0) rectangle (4.6,5.1);
+    \foreach \y in {0.35,3.15} {\fill[cInkB!35] (0,\y) rectangle (4.6,\y+1.016); \fill[c2] (0,\y+0.304) rectangle (4.6,\y+0.712);}
+    \draw[draw=c5, line width=0.8pt] (0,0) rectangle (4.6,5.1);
+    \draw[dimline] (1.0,1.366) -- (1.0,3.15) node[midway, right, text=cInk] {$g=2.23\ \mathrm{mm}$};
+    \draw[dimline] (3.9,3.15) -- (3.9,4.166); \node[anchor=south, text=cInk] at (3.2,4.22) {$a=1.27\ \mathrm{mm}$};
+    \node[text=cInk] at (3.2,2.0) {آب}; \node[text=white, font=\footnotesize\bfseries] at (2.3,0.855) {مغز سوخت};
+  \end{scope}
+  \node[anchor=north, align=center, text=cInk] at (3.325,-0.45) {کانال بیرونی، مشترک با مجموعه همسایه};
+\end{tikzpicture}}
+\end{document}

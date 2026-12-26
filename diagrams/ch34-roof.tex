@@ -1,0 +1,13 @@
+% Chapter 34: three ways up: storey above, roof work, sky.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (0,0) rectangle (6,4.2); \fill[white] (1.2,0.4) rectangle (4.8,2.8); \draw[cInkB, line width=0.6pt] (0,0) rectangle (6,4.2) (1.2,0.4) rectangle (4.8,2.8);
+  \fill[c2] (3,1.2) circle (4pt); \node[note, anchor=north] at (3,1.0) {هدف سیکلوترون}; \node[note] at (0.95,3.5) {سقف};
+  \draw[flow, draw=c2] (3,1.4) -- (3,4.8); \fill[c1] (3,5.1) circle (3.5pt); \node[note, anchor=west] at (3.2,5.1) {طبقه بالا یا کارگر بام};
+  \draw[flow, draw=c4] (2.8,1.4) -- (1.2,6.6); \draw[flow, draw=c4, densely dashed] (1.2,6.6) -- (-4.4,0.5);
+  \fill[cInkB!30] (1.2,6.6) circle (4pt); \node[note, anchor=south] at (1.2,6.8) {پراکندگی در هوا};
+  \draw[cInkB, line width=0.6pt] (-5.4,0) -- (6.6,0); \fill[c1] (-4.5,0.35) circle (3.5pt); \node[note, anchor=east] at (-4.7,0.4) {مرز سایت};
+  \draw[dimline] (-4.5,-0.3) -- (3,-0.3) node[note, midway, below] {$100$ متر};
+\end{tikzpicture}}
+\end{document}

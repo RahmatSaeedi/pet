@@ -1,0 +1,17 @@
+First resonance: CM wave number, 4 pi/k^2, spin factor, width
+
+nuclide  E_r eV    I    J     k 1/fm   4pi/k2 b    g_J  G meV     tau s   Gg/G
+-------  ------  ---  ---  ---------  ---------  -----  -----  --------  -----
+U-238     6.674  0.0  0.5  5.651e-04  3.935e+05  1.000   24.2  2.72e-14  0.938
+Au-197      4.9  1.5  2.0  4.838e-04  5.369e+05  0.625  136.4  4.83e-15  0.890
+In-115    1.457  4.5  5.0  2.629e-04  1.819e+06  0.550  74.98  8.78e-15  0.960
+Co-59       132  3.5  4.0  2.481e-03  2.041e+04  0.562   5740  1.15e-16  0.082
+k: neutron wave number in the CM system; tau = hbar/Gamma
+
+Area under 1/(1+x^2) from -X to X (exact 2 arctan X; pi as X->inf)
+X    numeric  2 arctan X  share of pi
+---  -------  ----------  -----------
+1    1.57080     1.57080       0.5000
+3    2.49809     2.49809       0.7952
+10   2.94226     2.94226       0.9365
+100  3.12159     3.12159       0.9936

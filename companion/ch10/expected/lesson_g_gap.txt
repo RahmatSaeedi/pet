@@ -1,0 +1,13 @@
+One water gap 4 cm wide, fresh LEU lattice (k = 1.49222);
+fluxes of each group over those of the fuel 20 cm from the face
+x cm      phi1    phi2
+------  ------  ------
+0.000   0.7155  3.8623
+1.975   0.7821  2.3068
+2.025   0.7852  2.2417
+3.000   0.8268  1.5975
+5.000   0.8715  1.0804
+8.000   0.9056  0.9351
+22.000  0.9999  0.9999
+39.975  1.0497  1.0497
+x = 0: gap centre; 1.975 and 2.025: last water, first fuel cell

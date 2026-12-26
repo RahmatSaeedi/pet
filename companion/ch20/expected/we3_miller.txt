@@ -1,0 +1,15 @@
+WE 20-3: Miller critical velocity of the HRR plates
+water rho (kg/m3) at T (C) ....... 991.31 at 42.34
+channel velocity std inner (m/s) .. 3.0641
+Vc clamped, homogeneous (m/s) .... 16.531
+Vc simply supported (m/s) ........ 6.749
+Vc clad only, 30 ac^3 (m/s) ...... 3.826
+Vc sandwich a^3 - am^3 (m/s) ..... 15.987
+ratio Vc / v (clamped) ........... 5.395
+ratio v / Vc ..................... 0.1854
+outer channel v / Vc ............. 0.2106
+(v/Vc)^2 = k_fluid / k_plate ..... 0.03436
+k_plate 720 D/b^4 (MPa/m) ........ 485.924
+k_fluid 4 rho v^2/h (MPa/m) ...... 16.6942
+amplification 1/(1-(v/Vc)^2) ..... 1.0356
+2/3 of Vc (published practice) ... 11.021

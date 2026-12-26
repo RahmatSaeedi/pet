@@ -1,0 +1,12 @@
+% Chapter 42: lesson d-uhs: uniform hazard spectrum and two scenarios. Data: ch42-uhs.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=62mm, xmode=log, xmin=0.08, xmax=2.4, ymin=0, ymax=0.95, xtick={0.1,0.2,0.5,1,2}, log ticks with fixed point, xlabel={دوره تناوب نوسان‌گر (ثانیه)}, ylabel={شتاب طیفی ($g$)}]
+    \addplot[s1, restrict x to domain=-2.4:1] table[x=T, y=uhs, col sep=comma] {data/ch42-uhs.csv};
+    \addplot[s2, restrict x to domain=-2.4:1] table[x=T, y=scenA, col sep=comma] {data/ch42-uhs.csv};
+    \addplot[s3, restrict x to domain=-2.4:1] table[x=T, y=scenB, col sep=comma] {data/ch42-uhs.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.5,0.80) {خط پر: طیف خطر یکنواخت\\خط‌چین: زمین‌لرزه نزدیک‌تر، $M\,6.3$\\خط‌نقطه: زمین‌لرزه بزرگ‌تر، $M\,6.7$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

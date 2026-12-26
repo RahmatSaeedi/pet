@@ -1,0 +1,8 @@
+Hot and average channel in parallel (same plenum pressures)
+power x  flow x  rise K  rise x
+-------  ------  ------  ------
+1.00      1.000   14.17   1.000
+1.20      1.110   15.31   1.081
+1.40      1.213   16.36   1.155
+1.68      1.346   17.68   1.248
+(flapper pressure loss shared; per-channel friction as in l_nccore)

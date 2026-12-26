@@ -1,0 +1,39 @@
+Gamma F-18: log-log mu_en at 511 keV vs table value at 500 keV scaled to 511
+   0.134511  0.134582  rel +5.27e-04  [consistency]
+Gamma F-18: this chapter's re-computation vs Chapter 32 gammaK.F-18
+   0.134511  0.134511  rel +9.55e-08  [re-run]
+line source at 1.5 cm: closed form vs sum of 4000 point elements
+   103943  103943  rel +6.90e-09  [same model, exact vs numerical]
+dose 1 h to 3 h at 1 m: closed form vs trapezoid
+   32.2838  32.2838  rel +1.20e-10  [same model, exact vs numerical]
+bladder cumulated activity: closed form vs RK4 of the two ODEs
+   11.5956  11.5956  rel -1.18e-07  [same model, exact vs numerical]
+optimal wall thickness: calculus vs grid search (step 0.0005 mm)
+   1.12314  1.123  rel -1.24e-04  [same model, exact vs numerical]
+P(annual dose > constraint): lognormal formula vs 400000 random draws
+   0.0817541  0.08137  rel -4.70e-03  [same model, exact vs numerical]
+   se 4.323e-04 at N = 400000, difference -0.89 se
+P(recorded) at 0.05 mSv per month: formula vs 400000 simulated readings
+   0.548854  0.548612  rel -4.40e-04  [same model, exact vs numerical]
+   se 7.868e-04 at N = 400000, difference -0.31 se
+whole-body dose, positron only, 250 MBq: this chapter vs Chapter 2 printed 1
+   1.22617  1.23  rel +3.12e-03  [re-run]
+FDG coefficient (ICRP 128) vs geometric mean of the toy bounds, Sv/Bq
+   1.9e-11  1.10669e-11  rel -4.18e-01  [independent]
+break-even alpha: total cost of A vs B evaluated at alpha*
+   7806.17  7806.17  rel -1.17e-16  [consistency]
+bladder dose, 95th/5th percentile ratio: Monte Carlo vs first-order formula
+   2.65479  2.69916  rel +1.67e-02  [same model, exact vs expanded]
+P(wall A meets the constraint): erf formula vs 200000 random draws
+   0.802479  0.80366  rel +1.47e-03  [same model, exact vs numerical]
+   se 8.882e-04 at N = 200000, difference +1.33 se
+effective dose per air kerma at 511 keV, from the front: table vs fluence ta
+   1.03  1.03831  rel +8.07e-03  [consistency]
+yearly sum, below-threshold readings replaced by half the threshold: formula
+   0.359567  0.359544  rel -6.33e-05  [same model, exact vs numerical]
+   se 3.797e-04 at N = 20000, difference -0.06 se
+P(twelve readings below the threshold) at the hidden-year dose: 0.05 vs 2000
+   0.05  0.050175  rel +3.50e-03  [same model, exact vs numerical]
+   se 4.881e-04 at N = 200000, difference +0.36 se
+patient at 0.5 m, uncollided part of f: sum over the cylinder vs Monte Carlo
+   0.264666  0.264884  rel +8.23e-04  [same model, exact vs numerical]

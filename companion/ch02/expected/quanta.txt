@@ -1,0 +1,26 @@
+Photons as quanta: E = h c / lambda
+wavelength of a 511 keV photon ... 2.426 pm
+crystal  E light eV  photons/511  light/511 keV  decay ns
+-------  ----------  -----------  -------------  --------
+LSO           2.952        13797          0.080        40
+BGO           2.583         4190          0.021       300
+light/511 keV = energy carried away as visible light
+
+Photoelectric share at 511 keV (Compton part scaled by Z/A
+from oxygen, taken as pure Compton)
+element  mu/rho  Compton    rest  rest share
+-------  ------  -------  ------  ----------
+Si       0.0867   0.0862  0.0004        0.01
+Ge       0.0812   0.0762  0.0050        0.06
+Lu       0.1271   0.0702  0.0569        0.45
+Bi       0.1605   0.0687  0.0919        0.57
+photoelectric share in LSO ....... 0.370
+photoelectric share in BGO ....... 0.462
+Lu K-shell binding energy ........ 63.31 keV
+K photoelectron energy, Lu ....... 447.7 keV
+
+energy resolution (Discovery MI) .. 9.55 % FWHM
+photoelectrons N_pe if Poisson only .. 608
+N_pe / LSO light photons ......... 0.044
+LSO light within 10 ns ........... 0.221
+time for 95 % of the light, LSO / BGO .. 120 / 899 ns

@@ -1,0 +1,196 @@
+# Chapter 52 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group elec (tag c except loop_published): TEACHING values of Chapter 52
+# (electrical power systems). Ledger ids A-1020 ... A-1039 (primary block),
+# A-1740 (evening case) and A-1741 (tag b, published loss-of-supply data) from the pool.
+#
+# PROVENANCE, stated once and plainly (D-937): of the values below only
+# loop_published (A-1741, tag b) was read from a document. Papers opened on
+# 2026-12-24 for comparison are named in refs/ch52.bib. IEEE 603-2018 and IEEE 308-2020 (comparators, named in the source
+# register) were NOT opened; IEC 60909, IEEE 519, IEEE 485, IEEE 80, IEC 62305
+# and IEC 60364 are not in the source register at all and were NOT opened.
+# Every number is a round value chosen so that the arithmetic has the order of
+# magnitude of a medium-size campus (a 400 V three-phase low-voltage system fed
+# from a 20 kV supply, loads of a few kW to a few hundred kW). None is recalled
+# from a named source and none may be attributed to one: material constants of
+# copper and lead-acid cells are textbook-level numbers recalled from memory,
+# so they are (c) and say so. Nothing here is a limit, a set point, a design
+# value or an adequacy claim.
+#
+# Open items of this chapter (U-510 ... U-519, the whole block; no id from the
+# U-900+ overflow pool was needed):
+#   U-510  the four teaching classes are not IEEE 603 / 308 classes; the
+#          wall-plug power of the cyclotron and the process loads are (c)
+#   U-511  the inverse-time protection curve is the book's own, no standard opened
+#   U-512  no power-quality (harmonic, dip) standard was opened; the rectifier is ideal
+#   U-513  copper resistivity and temperature coefficient recalled, no catalogue read
+#   U-514  battery and UPS data are fit constants, IEEE 485 and a maker's sheet unopened
+#   U-515  the earth-resistance and touch/step formulas are quoted, IEEE 80 unopened
+#   U-516  IEC 62305 and IEC 60364 unopened; no permissible voltage exists in the book
+#   U-517  two Chapter 37 times (2.6 s and 84 s) and the Chapter 22 decay power at 1 h
+#          are read from those chapters' PRINTED output files (l_sbo.txt, we1_decay.txt),
+#          not from published keys; to be published as keys when those chapters open
+#   U-518  loads of chapters 48, 49, 51, 53, 57 and 58 are placeholders in this list
+#   U-519  IEC 60909 unopened: c = 1.05 / 1.10 / 0.95, kappa, k are the book's own
+#
+# What this chapter READS (never retypes): hrr.coolant_flow (b, TECDOC-643 G-0);
+# the pump head and efficiency of Chapter 22 (ch22 group "pump", A-422, c);
+# the decay power at 1 h of Chapter 22 (printed table we1_decay.txt, not a
+# published key); lof.flywheel_10MW.reversal_s and sink.pool_heating_rate_10MW_K_h
+# of Chapter 37 (tag m there); psa.components, psa.initiating_events and
+# psa.recovery_and_hra of Chapter 38 (A-740, A-743, A-744, c); the beta of
+# Chapter 5 (reliability.common_cause_beta, A-083, c); and the beam power of
+# Chapter 28 (beam.power_18MeV_50uA, tag m there).
+
+elec:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۵۲ (سامانه‌های برق)"
+  grid:
+    {value: {f_Hz: 50.0, V_mv_kV: 20.0, V_lv_V: 400.0, S_sc_mv_MVA: 250.0, X_over_R_mv: 10.0, c_voltage: 1.05},
+     unit: "Hz, kV, V, MVA, -", tag: c,
+     name_fa: "شبکه تغذیه آموزشی: بسامد، ولتاژ میانی، ولتاژ فشار ضعیف سه‌فاز، توان اتصال کوتاه بالادست و نسبت X به R بالادست",
+     ledger: A-1020, note: "round numbers of a typical shape; no utility, no tariff and no real network is described"}
+  transformer:
+    {value: {S_kVA: 1600.0, u_k: 0.060, P_k_kW: 17.0, P0_kW: 2.2, n_units: 2},
+     unit: "kVA, -, kW, kW, -", tag: c,
+     name_fa: "ترانسفورماتور توزیع آموزشی ۲۰ به ۰٫۴ کیلوولت: توان، ولتاژ اتصال کوتاه نسبی، تلفات بار و بی‌باری و تعداد",
+     ledger: A-1021, note: "a round-number unit with a 6 percent short-circuit voltage; not a catalogue item"}
+  loads:
+    {value: [
+      {id: ventilation, fa: "تهویه نواحی کنترل‌شده (جای‌گیر)", P_kW: 85.0, pf: 0.85, df: 1.0, cls: 2, kind: motor},
+      {id: rad_monitor, fa: "پایش پرتو", P_kW: 5.0, pf: 0.90, df: 1.0, cls: 1, kind: electronic},
+      {id: reactor_ic, fa: "ابزار دقیق و کنترل رآکتور", P_kW: 8.0, pf: 0.90, df: 1.0, cls: 1, kind: electronic},
+      {id: fire_panels, fa: "تابلوهای اعلام حریق", P_kW: 1.5, pf: 0.90, df: 1.0, cls: 1, kind: electronic},
+      {id: emerg_light, fa: "روشنایی اضطراری", P_kW: 2.0, pf: 1.00, df: 1.0, cls: 1, kind: lighting},
+      {id: it_comms, fa: "فناوری اطلاعات و ارتباطات", P_kW: 12.0, pf: 0.95, df: 0.9, cls: 1, kind: electronic},
+      {id: cyc_control, fa: "کنترل و قفل‌های ایمنی سیکلوترون", P_kW: 3.0, pf: 0.95, df: 1.0, cls: 1, kind: electronic},
+      {id: scanner, fa: "مجموعه دستگاه PET/CT (میانگین)", P_kW: 18.0, pf: 0.95, df: 0.8, cls: 1, kind: electronic},
+      {id: secondary, fa: "پمپ‌ها و بادزن‌های مدار دوم و برج", P_kW: 120.0, pf: 0.85, df: 1.0, cls: 3, kind: motor},
+      {id: cyc_beam, fa: "سیکلوترون در حالت پرتودهی", P_kW: 45.0, pf: 0.92, df: 0.6, cls: 3, kind: rectifier},
+      {id: cyc_cooling, fa: "خنک‌کاری سیکلوترون و هدف", P_kW: 30.0, pf: 0.85, df: 0.8, cls: 3, kind: motor},
+      {id: hotcell_hvac, fa: "تهویه سلول داغ و رادیوداروسازی", P_kW: 50.0, pf: 0.85, df: 0.9, cls: 3, kind: motor},
+      {id: lighting, fa: "روشنایی عمومی", P_kW: 40.0, pf: 0.90, df: 0.8, cls: 3, kind: lighting},
+      {id: waste_pumps, fa: "پمپ‌های انتقال پساب", P_kW: 15.0, pf: 0.85, df: 0.3, cls: 3, kind: motor},
+      {id: crane, fa: "جرثقیل سالن", P_kW: 25.0, pf: 0.80, df: 0.2, cls: 4, kind: motor},
+      {id: comfort_hvac, fa: "تهویه مطبوع ساختمان‌ها", P_kW: 180.0, pf: 0.85, df: 0.7, cls: 4, kind: motor},
+      {id: workshop, fa: "کارگاه و پریز آزمایشگاه‌ها", P_kW: 60.0, pf: 0.85, df: 0.4, cls: 4, kind: electronic},
+      {id: utility_plant, fa: "هوای فشرده و تصفیه آب", P_kW: 40.0, pf: 0.85, df: 0.7, cls: 4, kind: motor}],
+     unit: "kW, -, -, class", tag: c,
+     name_fa: "فهرست بار آموزشی پردیس: توان ورودی الکتریکی در نقطه کار، ضریب توان، ضریب هم‌زمانی و رده بار؛ دو مصرف‌کننده دیگر (پمپ‌های مدار اول، پمپ گردش گرمای واپاشی) از فصل‌های دیگر محاسبه می‌شوند",
+     ledger: A-1022, note: "every kW is a round teaching value; chapters 49, 51, 53, 57 and 58 will own their own loads when merged, and then these placeholders are replaced by name; nothing here sizes a real system"}
+  motors:
+    {value: {eta_motor: 0.93, pf_motor: 0.87, lr_multiple: 6.0, pf_start: 0.30, largest_motor_kW: 55.0, eta_pump_decay: 0.50, head_decay_m: 15.0, dT_decay_K: 5.0},
+     unit: "-, -, -, -, kW, -, m, K", tag: c,
+     name_fa: "داده‌های موتور القایی آموزشی (بازده، ضریب توان، نسبت جریان روتور قفل به نامی، ضریب توان راه‌اندازی، بزرگ‌ترین موتور) و داده‌های پمپ گردش گرمای واپاشی",
+     ledger: A-1023, note: "round textbook-shape values, recalled from no catalogue"}
+  cyclotron:
+    {value: {P_in_beam_kW: 45.0, P_standby_kW: 8.0, rect_share: 0.60, pulses: 6},
+     unit: "kW, kW, -, -", tag: c,
+     name_fa: "بار الکتریکی سیکلوترون: توان ورودی در پرتودهی و آماده‌باش، سهم بار از یکسوسازهای شش‌پالسی و تعداد پالس",
+     ledger: A-1024, note: "NO merged chapter publishes the wall-plug power of the cyclotron: Chapter 28 gives only the beam power (900 W at 18 MeV and 50 microamp); this is an assumption, and the beam to wall-plug ratio it implies is computed in the lesson"}
+  scanner:
+    {value: {S_peak_kVA: 90.0, t_peak_s: 3.0, P_idle_kW: 6.0, dc_link_C_mF: 4.0, dc_link_V: 560.0, v_min_V: 400.0},
+     unit: "kVA, s, kW, mF, V, V", tag: c,
+     name_fa: "بار گذرای دستگاه PET/CT: توان لحظه‌ای هنگام پرتودهی ایکس، مدت آن، توان بیکار و خازن پیوند DC با ولتاژ بالا و پایین",
+     ledger: A-1025, note: "a CT-like pulse load and a round DC-link, one capacitor per scanner; P_idle_kW is for the two scanners together; the published UPS peak 104.5 kVA assumes that the second scanner draws nothing in those three seconds (112.1 kVA if it draws its own average); no manufacturer's data were read"}
+  classes:
+    {value: {names_fa: ["بی‌وقفه", "وقفه کوتاه", "وقفه بلند", "بدون پشتیبان"], t_int_s: [0.0, 15.0, 300.0, -1.0], t_end_h: [2.0, 24.0, 24.0, 0.0]},
+     unit: "-, s, h", tag: c,
+     name_fa: "چهار رده آموزشی بار بر پایه وقفه مجاز و مدت ماندگاری لازم پس از قطع برق بیرونی",
+     ledger: A-1026, note: "the book's own teaching classes; they are NOT the classes of IEEE 603 or IEEE 308 and make no safety classification of any real system (U-510)"}
+  cable:
+    {value: {rho_cu_20_ohm_mm2_m: 0.0172, alpha_cu: 0.00393, T_op_C: 70.0, T_amb_C: 30.0, x_ohm_km: 0.08, R_th_Km_W: 1.0, T_max_C: 90.0, drop_ref_pct: 3.0},
+     unit: "ohm mm2/m, 1/K, C, C, ohm/km, K m/W, C, percent", tag: c,
+     name_fa: "داده‌های آموزشی کابل مسی: مقاومت ویژه و ضریب دمایی، دمای کار، دمای محیط، واکنش خطی، مقاومت گرمایی واحد طول و دمای بیشینه عایق",
+     ledger: A-1027, note: "textbook-level copper constants recalled from memory; the thermal resistance lumps insulation, grouping and soil into one number; no cable catalogue was read"}
+  fault_thermal:
+    {value: {theta_i_C: 90.0, theta_f_C: 250.0, beta_C: 234.5, c_vol_J_m3K: 3.45e+6, rho20_ohm_m: 1.72e-8},
+     unit: "C, C, C, J/(m3 K), ohm m", tag: c,
+     name_fa: "داده‌های تحلیل گرمایی بی‌دررو اتصال کوتاه کابل مسی: دمای آغاز و پایان، ثابت دمایی مس، گرمای ویژه حجمی و مقاومت ویژه",
+     ledger: A-1028, note: "textbook-level copper constants recalled from memory; the end temperature is a teaching choice, not an insulation limit"}
+  earth:
+    {value: {rho_soil_ohm_m: 100.0, rod_L_m: 3.0, rod_a_m: 0.008, ground_fault_A: 300.0, R_station_ohm: 1.0, d_touch_m: 20.0, step_m: 1.0, body_ohm: 1000.0, V_phase: 230.0, tt_R_B_ohm: 5.0},
+     unit: "ohm m, m, m, A, ohm, m, m, ohm, V, ohm", tag: c,
+     name_fa: "داده‌های آموزشی اتصال زمین: مقاومت ویژه خاک، میله زمین، جریان خطای زمین در ایستگاه، مقاومت زمین ایستگاه، فاصله لمس، گام، مقاومت بدن، ولتاژ فاز و مقاومت زمین نوترال",
+     ledger: A-1029, note: "uniform soil is an assumption of the lesson; no soil survey and no standard's permissible voltage was read"}
+  lightning:
+    {value: {I_peak_kA: 100.0, rise_us: 10.0, L_per_m_uH: 1.0, conductor_m: 10.0, Z_surge_ohm: 400.0},
+     unit: "kA, us, uH/m, m, ohm", tag: c,
+     name_fa: "ضربه آموزشی صاعقه: جریان اوج، زمان صعود، القاوری هر متر هادی، طول و امپدانس موج",
+     ledger: A-1030, note: "an illustrative large stroke, recalled from no statistics; the lesson derives only the inductive voltage and the sharing"}
+  diesel:
+    {value: {sizes_kVA: [250.0, 400.0, 500.0, 630.0, 800.0, 1000.0, 1250.0, 1600.0], pf: 0.8, Xd2_pu: 0.15, H_s: 1.0, t_start_s: 10.0, step_max: 0.5, margin: 1.10, dV_max: 0.15, tau_gov_s: 0.5, Ki_gov: 1.5, D_load: 1.0, sfc_L_per_kWh: 0.27, backup_small_kW: 200.0},
+     unit: "kVA, -, -, s, s, -, -, -, s, 1/s, -, L/kWh, kW", tag: c,
+     name_fa: "داده‌های آموزشی دیزل‌ژنراتور: اندازه‌های فهرست، ضریب توان، راکتانس زیرگذرا، ثابت لختی، زمان راه‌اندازی، سقف پله بار، حاشیه و سقف افت ولتاژ آموزشی",
+     ledger: A-1031, note: "a menu of round sizes, not a catalogue; the 15 percent dip ceiling is a classroom threshold for the pass or fail wording and is not any equipment's limit"}
+  ups:
+    {value: {eta_inv: 0.94, p0_frac: 0.02, a_loss: 0.04, k_loss: 0.04, pf_out: 0.9, crest: 2.5, autonomy_h: 2.0, sizes_kVA: [40.0, 60.0, 80.0, 100.0, 120.0, 160.0, 200.0]},
+     unit: "-, -, -, -, -, h, kVA", tag: c,
+     name_fa: "داده‌های آموزشی UPS دوتبدیلی: بازده، تلفات ثابت و درجه دوم نسبی، ضریب توان خروجی، ضریب پیک و مدت ماندگاری هدف",
+     ledger: A-1032, note: "a three-term loss model (fixed, linear, quadratic) invented to show the shape of an efficiency curve"}
+  battery:
+    {value: {n_cells: 216, V_cell_nom: 2.0, V_cell_end: 1.75, V_cell_float: 2.25, peukert_k: 1.20, H_rate_h: 10.0, aging: 1.25, temp_factor: 1.0, margin: 1.10, dc_bus_V: 110.0, n_cells_dc: 60},
+     unit: "-, V, V, V, -, h, -, -, -, V, -", tag: c,
+     name_fa: "داده‌های آموزشی باتری سرب‌اسیدی: تعداد سلول، ولتاژ سلول، پایان تخلیه، شناوری، نمای پوکرت، آهنگ مبنا، ضریب پیری، دما و حاشیه و شین DC",
+     ledger: A-1033, note: "round numbers of a typical shape; the Peukert exponent is an empirical fit constant chosen for the lesson, not a cell datum"}
+  harmonics:
+    {value: {S_load_kVA: 100.0, n_max: 49, u_k_tr: 0.06, source_X_pct_of_Zbase: 0.04, firing_alpha_deg: 0.0, dc_smooth: 1000.0},
+     unit: "kVA, -, -, -, deg, -", tag: c,
+     name_fa: "داده‌های آموزشی یکسوساز: توان بار، بالاترین مرتبه بررسی، ولتاژ اتصال کوتاه ترانسفورماتور و ضریب هموارسازی DC",
+     ledger: A-1034, note: "the ideal rectifier of the lesson has an infinitely smooth DC current; the real current has ripple and commutation overlap, which the lesson names and does not model"}
+  reliability:
+    {value: {tr_q: 2.0e-4, dg_n: 2, ats_fts: 1.0e-3, mv_feeders: 2},
+     unit: "-, -, per demand, -", tag: c,
+     name_fa: "داده‌های آموزشی دسترس‌پذیری تأمین: ناآماده‌بودن هر ترانسفورماتور، تعداد دیزل، خطای کلید انتقال و تعداد فیدر میانی",
+     ledger: A-1035, note: "the diesel failure probabilities, test interval, repair time and mission time are read by name from Chapter 38 (psa.components, psa.testing; A-740, A-741), the loss-of-supply frequency and recovery from psa.initiating_events and psa.recovery_and_hra (A-743, A-744), the beta from Chapter 5 (A-083); this entry holds only what those do not"}
+  shedding:
+    {value: {dv_limit: 0.9, f_trip_hz: [49.0, 48.5, 48.0], shed_fraction: [0.10, 0.15, 0.15]},
+     unit: "-, Hz, -", tag: c,
+     name_fa: "داده‌های آموزشی بارزدایی: آستانه ولتاژ و سه پله بسامد با سهم بار هر پله",
+     ledger: A-1036, note: "classroom thresholds for the arithmetic of staged shedding; NOT relay settings of any system"}
+  timeline:
+    {value: {battery_target_h: 2.0, fuel_h: 24.0, life_a: 30.0, step_s: 5.0},
+     unit: "h, h, a, s", tag: c,
+     name_fa: "داده‌های آموزشی خط زمانی قطع برق بیرونی: ماندگاری باتری و سوخت و گام بار",
+     ledger: A-1037, note: "the diesel start time comes from group diesel; the plant events come from Chapter 37"}
+  campus:
+    {value: {mv_bus_tie: true, n_minus_1_load_max: 0.80, lv_buses: 2},
+     unit: "-", tag: c,
+     name_fa: "ساختار آموزشی توزیع پردیس: شین میانی با کلید ارتباط، دو ترانسفورماتور، دو شین فشار ضعیف و سقف بارگیری پس از خروج یک ترانسفورماتور",
+     ledger: A-1038, note: "a principle diagram for teaching; the real arrangement of any facility is out of scope"}
+  we_inputs:
+    {value: {
+      we1_loads: [
+        {id: ahu, fa: "هواساز اتاق تمیز", P_kW: 22.0, pf: 0.85, df: 1.0, kind: motor},
+        {id: chiller, fa: "چیلر", P_kW: 30.0, pf: 0.85, df: 0.8, kind: motor},
+        {id: lighting, fa: "روشنایی", P_kW: 8.0, pf: 0.90, df: 0.8, kind: lighting},
+        {id: hotcell_fan, fa: "بادزن خروجی سلول داغ", P_kW: 11.0, pf: 0.85, df: 1.0, kind: motor},
+        {id: compressor, fa: "کمپرسور", P_kW: 7.5, pf: 0.85, df: 0.5, kind: motor},
+        {id: lab, fa: "تجهیزات آزمایشگاهی", P_kW: 15.0, pf: 0.90, df: 0.6, kind: electronic},
+        {id: target_pump, fa: "پمپ خنک‌کاری هدف", P_kW: 7.5, pf: 0.85, df: 1.0, kind: motor}],
+      we1_menu_kVA: [100.0, 125.0, 160.0, 200.0, 250.0, 315.0], we1_largest_motor_kW: 22.0,
+      we2: {cells: 24, duty_W: [2000.0, 500.0], duty_h: [1.0, 3.0], momentary_W: 5000.0, momentary_s: 10.0},
+      we3: {lam_sb_per_h: 1.0e-5, T_year_h: 8760.0},
+      we4: {S_tr_kVA: 630.0, u_k: 0.04, P_k_kW: 6.5, cable_m: 100.0, cable_mm2: 95.0, t_clear_s: 0.4},
+      we5: {scan_avg_kW: 12.0, scan_pf: 0.95, peak_kVA: 60.0, t_peak_s: 3.0, autonomy_h: 0.5, cyc_ctrl_kW: 3.0, cyc_ctrl_pf: 0.95, ctrl_autonomy_h: 2.0, cyc_run_min: 10.0},
+      we6: {rect_shares: [0.2, 0.4, 0.6, 0.8]}},
+     unit: "kW, -, kVA, V, h, W, A, m, mm2, s, min", tag: c,
+     name_fa: "ورودی‌های آموزشی مثال‌های حل‌شده (فهرست بار ساختمان رادیوداروسازی، باتری ۴۸ ولت، نرخ‌های مارکوف، شبکه کوچک اتصال کوتاه، UPS برای یک اتاق PET/CT و سهم یکسوساز)",
+     ledger: A-1039, note: "every value is a round teaching value chosen so that the example can be followed by hand; none is a measurement or a specification"}
+  evening:
+    {value: {
+      ids: [rad_monitor, emerg_light, it_comms, cyc_control, scanner, fridge, hotcell_fans, cyc_cooling, lighting, cyc_beam],
+      fridge: {P_kW: 2.0, pf: 0.80, df: 0.5},
+      n_hotcell_fans: 2, diesel_kVA: 250.0,
+      first_step_pu: 0.5, tau_turbo_s: 3.0, torque_max_pu: 1.1, tau_avr_s: 0.5, t_runup_s: 3.0,
+      steps: [[10.0, fan_exhaust], [15.0, fan_supply], [20.0, lighting_fridge], [25.0, battery_side], [30.0, cyc_cooling], [35.0, cyc_beam]],
+      fan_tau_s: 4.0, fridge_mass_kg: 20.0, fridge_leak_W: 60.0, fridge_T_C: [5.0, 8.0],
+      cable: {S_mm2: 35.0, L_m: 120.0}, night_hours: 12.0},
+     unit: "kW, -, kVA, pu, s, kg, W, C, mm2, m, h", tag: c,
+     name_fa: "پرونده ساختگی یک قطع برق عصرگاهی: ده مصرف‌کننده پردیس، یخچال رادیوداروسازی، دیزل ۲۵۰ کیلوولت‌آمپری با سقف پله اول، ترتیب آمدن بارها و کابل تابلوی بادزن‌ها",
+     ledger: A-1740, note: "invented for the running case; the first-step share 0.5 lies on the published reference curve of ISO 8528-5 for a mean effective pressure near 16 bar (curve seen in Kohler Power Systems Topics 143); the starting current of a motor is the multiple of group motors times its RATED current, so the base is P_kW and not P_kW x df; the turbocharger lag, the run-up time and the regulator time are teaching values"}
+  loop_published:
+    {value: {reactor_years: 1866.09, types: [grid, plant, switchyard, weather], events: [22, 10, 38, 17], mu: [0.74, 0.12, 0.86, 2.13], sigma: [1.26, 2.15, 1.66, 1.99]},
+     unit: "reactor-year, count, ln h, -", tag: b,
+     name_fa: "قطع برق شبکه در نیروگاه‌های آمریکا ۱۹۹۷ تا ۲۰۱۴: تعداد رویداد هر نوع و توزیع لگ‌نرمال زمان بازگشت",
+     ledger: A-1741, retrieved: "2026-12-24",
+     source: "INL/EXT-16-37873 (Bower and Schroeder, February 2016), Table 1 (combined total) and Table 5",
+     note: "commercial power plants of one country with several grid connections, not a research campus; medians and means recomputed from mu and sigma in l_loss.py"}

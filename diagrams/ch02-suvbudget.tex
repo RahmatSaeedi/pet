@@ -1,0 +1,29 @@
+% Chapter 2: relative uncertainty contributions (%) of one SUV (right) and of the
+% change between two scans of one patient on the same devices (left; each random
+% term counted twice). The calibrator cancels on both sides: the scanner was
+% calibrated with the same calibrator. Numbers: companion/ch02/expected/we7_suv.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \def\u{0.6}
+  \foreach \i/\l in {0/{دزکالیبراتور}, 1/{کالیبراسیون اسکنر}, 2/{رانش اسکنر}, 3/{ثبت زمان}, 4/{جرم بیمار}}
+    \node[text=cInk, anchor=center] at (0,{-0.75*\i}) {\l};
+  \node[text=cInk, anchor=center] at (0,-4.0) {عدم قطعیت کل};
+  % one scan: to the right
+  \foreach \i/\v/\t in {1/5/5, 2/3/3, 3/1.9/1.9, 4/1.33/1.3} {
+    \fill[c1!50] (1.7,{-0.75*\i-0.22}) rectangle ++({\v*\u},0.44);
+    \node[text=cInkB, anchor=west, font=\footnotesize] at ({1.75+\v*\u},{-0.75*\i}) {$\t$};
+  }
+  \node[text=cInkB, anchor=west, font=\footnotesize] at (1.8,0) {حذف می‌شود};
+  \fill[c1!90!black] (1.7,-4.24) rectangle ++({6.27*\u},0.48); \node[text=cInk, anchor=west] at ({1.75+6.27*\u},-4.0) {$6.3\,\%$};
+  % change: to the left
+  \foreach \i/\v/\t in {2/4.24/4.2, 3/2.68/2.7, 4/1.89/1.9} {
+    \fill[c2!55] (-1.7,{-0.75*\i-0.22}) rectangle ++({-\v*\u},0.44);
+    \node[text=cInkB, anchor=east, font=\footnotesize] at ({-1.75-\v*\u},{-0.75*\i}) {$\t$};
+  }
+  \foreach \i in {0,1} \node[text=cInkB, anchor=east, font=\footnotesize] at (-1.8,{-0.75*\i}) {حذف می‌شود};
+  \fill[c2!90!black] (-1.7,-4.24) rectangle ++({-5.36*\u},0.48); \node[text=cInk, anchor=east] at ({-1.75-5.36*\u},-4.0) {$5.4\,\%$};
+  \draw[cRule] (-5.9,-3.45) -- (6.6,-3.45);
+  \node[text=cInk] at (3.6,0.75) {یک \textsf{SUV}}; \node[text=cInk] at (-3.6,0.75) {تغییر میان دو \textsf{SUV}};
+\end{tikzpicture}}
+\end{document}

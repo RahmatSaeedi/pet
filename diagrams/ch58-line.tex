@@ -1,0 +1,14 @@
+% Chapter 58: activity of the running batch along its five stages
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=125mm, height=72mm, xmin=0, xmax=90, ymin=0, ymax=50, xtick={0,5,35,49,75,90}, xticklabels={$10{:}00$,,$10{:}35$,$10{:}49$,$11{:}15$,$11{:}30$}, xlabel={ساعت}, ylabel={فعالیت دسته ($\mathrm{GBq}$)}]
+    \addplot[s1] table[x=min, y=GBq, col sep=comma] {data/ch58-line.csv};
+    \draw[densely dotted, cInkB] (axis cs:5,0) -- (axis cs:5,50) (axis cs:35,0) -- (axis cs:35,50) (axis cs:49,0) -- (axis cs:49,50) (axis cs:75,0) -- (axis cs:75,50);
+    \node[text=cInk, rotate=90, anchor=west] at (axis cs:2.6,2) {انتقال};
+    \node[text=cInk] at (axis cs:20,8) {سنتز}; \node[text=cInk] at (axis cs:42,8) {تقسیم}; \node[text=cInk] at (axis cs:62,8) {آزمون‌ها}; \node[text=cInk] at (axis cs:82.5,8) {بسته‌بندی};
+    \node[text=cInk, anchor=west] at (axis cs:36,33.5) {کاستی فرایند سنتز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

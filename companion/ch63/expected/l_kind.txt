@@ -1,0 +1,24 @@
+c-kind: what one more check finds of what is left (A-1257)
+check no.  left before  finds  finds/left  between/left
+---------  -----------  -----  ----------  ------------
+1               100.00  55.00       0.550         0.100
+2                45.00  22.50       0.500         0.200
+3                22.50   9.45       0.420         0.360
+4                13.05   4.18       0.321         0.559
+5                 8.87   2.04       0.230         0.740
+6                 6.83   1.14       0.168         0.865
+7                 5.68   0.75       0.132         0.935
+8                 4.93   0.57       0.115         0.970
+9                 4.36   0.47       0.107         0.986
+five checks in all, k of them of the other kind: left of 100
+k   left
+-  -----
+0   6.83
+1   4.70
+2   5.83
+3  11.02
+4  23.85
+5  53.25
+two readers: each, both .......... 55.0, 32.5
+  estimate of all, seen, estimated left .. 93.1, 77.5, 15.6
+  really left .................... 22.5

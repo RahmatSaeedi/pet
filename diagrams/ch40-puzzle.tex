@@ -1,0 +1,11 @@
+% Chapter 40: the opening puzzle: the claim cut in four pieces.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \x/\s/\n/\t in {11.4/blkA/a/دز سالانه\\همسایه تمام‌وقت, 7.6/blkB/b/پشت\\چهارده ورق سرب, 3.8/blkC/c/بیشتر نیست از, 0/blkD/d/هدف طراحی\\$0.1$ میلی‌سیورت}
+    \node[\s, minimum width=34mm, minimum height=14mm] (\n) at (\x,0) {\t};
+  \node[blkWarn, minimum width=44mm] (q) at (5.7,-2.6) {یک پرسش بازبین};
+  \foreach \n in {a,b,c,d} \draw[flowinfo] (q) -- (\n.south);
+  \node[note] at (5.7,1.4) {محاسبه را بازبین از نو انجام داد: درست است};
+\end{tikzpicture}}
+\end{document}

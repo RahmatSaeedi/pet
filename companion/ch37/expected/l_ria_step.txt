@@ -1,0 +1,24 @@
+Steps from 1 W critical: prompt jump and the benchmark trip chain
+(nan = 12 MW never reached: the feedback holds a steady power below it)
+step $  beta/(beta-rho)  n(5 tau_p)  trip s  peak MW      E MJ
+------  ---------------  ----------  ------  -------  --------
+0.20             1.2500      1.2514     nan    10.88  5.02e+04
+0.40             1.6667      1.6768  174.32       12     326.3
+0.60             2.5000      2.5639   55.41    12.02     94.84
+0.80             5.0000      5.7742   16.29    12.05     33.17
+0.90            10.0000     18.1818    7.35    12.09     18.69
+(jump = beta/(beta-rho); n(5 tau_p) = Chapter 12 solver, no feedback,
+ at five prompt times tau_p = Lambda/(beta-rho), delayed part included)
+
+step $  trip s  t peak s  peak MW    E MJ
+------  ------  --------  -------  ------
+1.05    1.5126    1.5378    12.23   5.851
+1.20    0.4181    0.4503    27.09  0.9954
+1.35    0.2530    0.2905    63.37   1.568
+(steps above 1 $ are prompt critical: power grows with the
+ prompt period, and the trip chain acts on a 25 ms delay)
+
+Power after one second over the start, no feedback, no shutdown
+0.5 $ ............................ 2.734
+0.9 $ ............................ 120.4
+1.1 $ ............................ 3.976e+09

@@ -1,0 +1,19 @@
+% Chapter 12: amplitude of the second flux mode after a sudden distortion,
+% log-log: prompt stage with a time constant of 0.15 ms, then the 2.5 % that
+% its precursors feed. Data: diagrams/data/ch12-mode.csv (l_story.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=1e-5, xmax=200, ymin=5e-4, ymax=1.5, clip=true,
+      xlabel={زمان پس از کج‌شدن شار (s)}, ylabel={دامنه مُد دوم، نسبت به آغاز},
+      xtick={1e-5,1e-4,1e-3,1e-2,1e-1,1,10,100}, ytick={1e-3,1e-2,1e-1,1},
+      yticklabels={$0.001$,$0.01$,$0.1$,$1$}]
+    \addplot[s1, line width=1.5pt] table[x=t, y=a, col sep=comma] {data/ch12-mode.csv};
+    \draw[sLimit] (axis cs:1e-5,0.025) -- (axis cs:200,0.025);
+    \node[note, anchor=north west] at (axis cs:2e-3,0.021) {$\beta/(\beta-\rho_2)=0.025$};
+    \node[note, anchor=west, text width=34mm, text=cInk] at (axis cs:6e-4,0.35) {زنجیره آنی مُد دوم\\ ثابت زمانی $0.15\ \mathrm{ms}$};
+    \node[note, anchor=south, text width=44mm, text=cInk] at (axis cs:1.5,0.032) {باقی‌مانده از پیش‌سازها};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

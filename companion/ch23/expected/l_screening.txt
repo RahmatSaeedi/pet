@@ -1,0 +1,14 @@
+Screening: property temperature minus computed, in units of u_T
+case           where    T C  u_T K  T_prop C  distance K    z_T
+--------  ----------  -----  -----  --------  ----------  -----
+TeO2 He       centre  163.8  42.30     733.0       569.2   13.5
+TeO2 He      Al wall   44.4   2.37     160.0       115.6   48.7
+TeO2 He   wall/water   44.2   2.34     115.2        71.0   30.3
+MoO3 He       centre  150.2  37.52     795.0       644.8   17.2
+Lu2O3 He      centre   50.2   4.60    2450.0      2399.8  522.0
+Cu He         centre   52.3   5.38    1084.6      1032.3  191.9
+TeO2 Ar       centre  278.8  83.89     733.0       454.2    5.4
+TeO2 Ar      Al wall   44.4   2.37     160.0       115.6   48.7
+TeO2 Ar   wall/water   44.2   2.34     115.2        71.0   30.3
+MoO3 Ar       centre  249.8  73.03     795.0       545.2    7.5
+Al 6061 solidus (for reference) .. 582 C

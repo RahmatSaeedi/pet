@@ -1,0 +1,18 @@
+WE 69-3: the date to announce, closed form against simulation (A-1371, A-1372)
+histories ........................ 100000
+P50 of the project length ........ 449.89 d
+   standard error ................ 0.134 d
+P90 of the project length ........ 507.80 d
+   standard error ................ 0.265 d
+fitted log-sd  ln(P90/P50)/z90 ... 0.09448
+critical fractile ................ 0.66667
+D* from the lognormal fit ........ 468.58 d
+D* straight from the sample quantile .. 468.04 d
+   standard error of that quantile .. 0.138 d
+   difference fit minus sample ... 0.534 d
+E[(T-422)+] lognormal fit ........ 35.538 d
+E[(T-422)+] sample ............... 35.862 d
+   standard error ................ 0.114 d
+cost of announcing the planned 422 d (sample) .. 0.0765 Mcu
+cost of announcing D* (sample) ... 0.0467 Mcu
+saving by announcing D* .......... 0.0298 Mcu

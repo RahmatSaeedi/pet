@@ -1,0 +1,16 @@
+sample flow ...................... 471.667 cm3/s
+upstream counts in one count time .. 5.6600e+08
+background counts B .............. 30.00
+critical level 2.33 sqrt(B) ...... 12.762
+detection limit L_D .............. 28.179
+smallest measurable penetration .. 4.979e-08
+largest measurable DF ............ 2.009e+07
+expected counts at P = 1e-4 ...... 56600.00
+relative sd, formula 1/sqrt(N) ... 0.00420
+relative sd, sampled Poisson ..... 0.00420
+standard error of the sampled sd .. 2.10e-06
+sampled minus formula, in standard errors .. -0.625
+histories n ...................... 2.000e+06
+penetration of a bed with DF 800 and bypass 5e-4 .. 1.7494e-03
+counts downstream for that penetration .. 990146.25
+count time that halves the relative sd at P = 1e-4 .. 2400 s

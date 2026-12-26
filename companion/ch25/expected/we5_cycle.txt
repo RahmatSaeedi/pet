@@ -1,0 +1,24 @@
+hot cycle (DS-II, Chapter 18 budget, ANL basis) .. 33.01 FPD
+for comparison: energy of the 5 % burnup step (Ch 14) .. 40.14 FPD
+turnaround per batch ............. 1.0 d
+
+n equal batches in one cycle, 10 mg Lu at 60 %, trap, +60 h
+n     T d  A_del TBq  cycle TBq  Lu176 used %  177m/177
+--  -----  ---------  ---------  ------------  --------
+1   32.01      2.519      2.519          80.6  9.74e-04
+2   15.51      4.288      8.576          54.8  4.09e-04
+3   10.00      4.295     12.885          40.1  3.03e-04
+4    7.25      3.896     15.585          31.1  2.60e-04
+5    5.60      3.447     17.237          25.0  2.37e-04
+6    4.50      3.034     18.207          20.6  2.23e-04
+7    3.72      2.674     18.717          17.3  2.13e-04
+8    3.13      2.363     18.904          14.8  2.06e-04
+9    2.67      2.095     18.857          12.8  2.01e-04
+10   2.30      1.864     18.636          11.1  1.97e-04
+n with the largest total per cycle .. 8
+   its total ..................... 18.904 TBq
+n with the largest activity per unit .. 3
+   its total per cycle ........... 12.885 TBq
+   units needed per cycle ........ 3
+total at n = 1 / total at the best n .. 0.1332
+total at the best n per unit used .. 2.363 TBq

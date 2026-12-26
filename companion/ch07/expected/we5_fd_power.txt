@@ -1,0 +1,21 @@
+core L = sqrt(L^2) ............... 39.4 cm
+A. Bare slab, physical half-thickness 160 cm
+analytic one-group k ............. 1.0006603
+cells    h cm     k (FD)  k - k_exact
+-----  ------  ---------  -----------
+10     16.179  1.0009232     2.63e-04
+20      8.090  1.0007261     6.58e-05
+40      4.045  1.0006767     1.64e-05
+80      2.022  1.0006644     4.11e-06
+160     1.011  1.0006613     1.03e-06
+320     0.506  1.0006605     2.57e-07
+observed order of the k error .... 2.000
+Richardson from 40 and 80 cells .. 1.0006603
+Richardson error ................. 1.43e-10
+
+B. Sphere in a 400 cm graphite reflector (k = 1)
+critical core radius, FD ......... 269.1 cm
+analytic, infinite reflector ..... 269.1 cm
+Lamarsh Example 6.8 .............. 268 cm
+bare sphere (R_ext - d) .......... 321.0 cm
+reflector savings (analytic) ..... 51.9 cm

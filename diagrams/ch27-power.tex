@@ -1,0 +1,16 @@
+% Chapter 27: fission power in the targets per six-day curie per week (kW) against irradiation time, delays 0, 12, 24 h, full recovery (a lower bound). Data: data/ch27-power.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0.5, xmax=7, ymin=0, ymax=1.0,
+      xtick={1,2,3,4,5,6,7}, ytick={0,0.2,0.4,0.6,0.8,1},
+      xlabel={مدت تابش (روز)}, ylabel={کیلووات برای یک کوری شش‌روزه در هفته}, clip=true]
+    \addplot[s1, mark=none] table[x=day, y=d0, col sep=comma] {data/ch27-power.csv};
+    \addplot[s2, mark=none] table[x=day, y=d12, col sep=comma] {data/ch27-power.csv};
+    \addplot[s3, mark=none] table[x=day, y=d24, col sep=comma] {data/ch27-power.csv};
+    \legend{{$d=0$}, {$d=12$ ساعت}, {$d=24$ ساعت}}
+    \draw[sLimit] (axis cs:5,0) -- (axis cs:5,0.1405);
+    \node[note, anchor=south] at (axis cs:5,0.18) {پنج روز، $d=12$ ساعت:\\ $0.141$ کیلووات ($141$ وات)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

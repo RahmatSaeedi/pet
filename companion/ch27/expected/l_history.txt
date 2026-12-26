@@ -1,0 +1,26 @@
+Lesson 12: weekly capacity by target type (NEA/NDC/R(2023)1 Table 1)
+target type     6-day Ci/wk  share of sum %
+--------------  -----------  --------------
+LEU targets           26700            87.3
+HEU targets             890             2.9
+enriched Mo-98         3000             9.8
+sum .............................. 30590
+
+reactor fuel  6-day Ci/wk  share of sum %
+------------  -----------  --------------
+LEU fuel            18100            59.2
+HEU fuel            12490            40.8
+the reactor-fuel and target conversions are two different columns
+
+conversion dates (NEA No. 7743 sec. 2.1), years
+  fuel_LVR15: 2011
+  fuel_MARIA: 2014
+  fuel_OPAL: LEU by design (commissioned 2006)
+  fuel_BR2: some HEU until a planned complete phase-out in 2026
+  targets_Curium: 2017
+  targets_NECSA: 2018
+  targets_MARIA: 2018
+  targets_IRE: since early 2023
+
+first RERTR year (1978) to IRE 2023 .. 45 years
+span of the six dated target/fuel steps .. 12 years

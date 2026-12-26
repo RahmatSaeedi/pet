@@ -1,0 +1,14 @@
+## منابع {#sec-ch16-y-references}
+
+اگر می‌خواهید بیشتر بخوانید، از این‌جا شروع کنید:
+
+- **کتاب درسی.** نظریه ترابرد و روش‌های عددی در [@bell1970nuclear; @duderstadt1976; @stacey2018]؛ مونت‌کارلو در [@lux1991monte].
+- **کتابخانه‌های داده.** [ENDF/B-VIII.0]{.ltr} [@brown2018endf]، [ENDF/B-VIII.1]{.ltr} [@nobre2026endf]، [JEFF-3.3]{.ltr} [@plompen2020jeff]، [JEFF-4.0]{.ltr} [@jeff2025neutron]، [JENDL-5]{.ltr} [@iwamoto2023jendl] و [TENDL]{.ltr} [@koning2019tendl]. استانداردهای سطح مقطع [@carlson2018standards] و پروژه [CIELO]{.ltr} [@chadwick2017cielo].
+- **قالب و پردازش.** راهنمای قالب [ENDF-6]{.ltr} [@trkov2018endf6] و برنامه [NJOY]{.ltr} [@macfarlane2017njoy].
+- **روش‌های گره‌ای.** مرور لارنس [@lawrence1986nodal] و مقاله اسمیت درباره همگن‌سازی هم‌ارز [@smith1986homogenization].
+- **مونت‌کارلو.** مولد پارک و میلر [@park1988random]، ردیابی دلتا [@woodcock1965gem]، آنتروپی چشمه [@brown2006shannon] و برنامه باز [OpenMC]{.ltr} [@romano2015openmc].
+- **محک و آزمایش‌ها.** محک ده مگاواتی [@iaea_tecdoc233] و دو مجموعه بین‌المللی آزمایش‌های بحرانی و فیزیک رآکتور [@nea2024icsbep; @nea2024irphe].
+- **اعتماد به برنامه.** کتاب ابرکمف و روی [@oberkampf2010verification]، استاندارد [ANS-10.4]{.ltr} [@ans2008verification]، الزام‌های کیفیت [NQA-1]{.ltr} [@asme2024nqa1] و راهنماهای آژانس [@iaea2019ssg2; @iaea2022ssg20].
+- **آنچه در حال عوض شدن است.** پهن‌سازی دوپلر هنگام اجرا [@biondo2021wmp]، پردازنده گرافیکی [@tramm2024gpu] و مدل‌های جانشین [@szames2021ann].
+
+منبع تک‌تک عددها در @sec-ch16-v1-data است و جزئیات وارسی منابع در پیوست @sec-app-m.

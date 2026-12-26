@@ -1,0 +1,17 @@
+two identical trains, P = q_A q_B, q mean 0.003, EF 3, N = 200000
+independent draws: MC mean ....... 8.9916e-06
+  standard error of the mean ..... 2.4e-08
+  analytic mean (same model) ..... 9.0000e-06
+  (MC - analytic) / standard error .. -0.35
+  point estimate q^2 ............. 9.0000e-06
+  5 % / 95 % ..................... 1.22e-06 / 2.72e-05
+one shared draw: MC mean ......... 1.4083e-05
+  standard error of the mean ..... 7.2e-08
+  analytic mean (same model) ..... 1.4060e-05
+  (MC - analytic) / standard error .. 0.32
+  point estimate q^2 ............. 9.0000e-06
+  5 % / 95 % ..................... 6.43e-07 / 5.20e-05
+exp(sigma^2) = mean ratio, shared / independent .. 1.5622
+EF 3: two / three identical parts in one cut .. 1.562 / 3.81
+EF 5: two / three identical parts in one cut .. 2.605 / 17.68
+EF 10: two / three identical parts in one cut .. 7.097 / 357.43

@@ -1,0 +1,19 @@
+Switch year k: buy FDG in years 1..k, cyclotron from year k+1
+
+k   PV cost M  cost/dose
+--  ---------  ---------
+0       25.32       1148
+1       23.14       1049
+2       21.25        963
+3       19.61        889
+4       18.20        825
+5       16.97        769
+6       15.90        721
+7       14.95        678
+8       14.10        639
+9       13.34        605
+10      12.65        574
+
+cheapest switch year in 10 a ..... 10
+its cost per dose ................ 574
+demand in year 10 ................ 4752 FDG doses

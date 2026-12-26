@@ -1,0 +1,27 @@
+% Chapter 12: ramp insertions from critical (ANL groups, no feedback, no
+% shutdown): relative power against the reactivity reached, for four ramp
+% rates (A-222). The slower the ramp, the higher the power at a given
+% reactivity. Data: diagrams/data/ch12-ramp.csv (companion/ch12/l_ramp.py);
+% columns r0..r5 = 0.01, 0.03, 0.1, 0.3, 1, 3 $/s. Thin: 1/(1 - rho$).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, log basis y=10, xmin=0, xmax=1.1, ymin=0.15, ymax=1e6,
+      clip=true, clip mode=individual,
+      xlabel={واکنش‌پذیری درج‌شده $\rho$ (دلار)}, ylabel={توان نسبی $n/n_0$},
+      xtick={0,0.2,0.4,0.6,0.8,1}, ytick={1,10,100,1e3,1e4,1e5,1e6}]
+    \addplot[s1] table[x=rho, y=r0, col sep=comma] {data/ch12-ramp.csv};
+    \addplot[s2] table[x=rho, y=r2, col sep=comma] {data/ch12-ramp.csv};
+    \addplot[s3] table[x=rho, y=r4, col sep=comma] {data/ch12-ramp.csv};
+    \addplot[s4] table[x=rho, y=r5, col sep=comma] {data/ch12-ramp.csv};
+    \addplot[cInkB, line width=0.7pt, domain=0:0.98, samples=120] {1/(1-x)};
+    \draw[sLimit] (axis cs:1,0.8) -- (axis cs:1,1e6);
+    \draw[cRule] (axis cs:0,1) -- (axis cs:1.1,1);
+    \node[note, anchor=west] at (axis cs:0.5,0.4) {خط نازک سیاه: $1/(1-\rho_{\$})$};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.55,3e3) {$0.01\ \$/\mathrm{s}$};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.86,4e2) {$0.1\ \$/\mathrm{s}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.11,180) {$1\ \$/\mathrm{s}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.11,18) {$3\ \$/\mathrm{s}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

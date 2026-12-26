@@ -1,0 +1,28 @@
+% Chapter 62: lesson c-chain: bar chart of the network, earliest dates; float as an open bar.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{scope}[x=0.0285cm]
+  \foreach \d in {0,60,...,420} {\draw[cGridline, line width=0.4pt] (\d,0.5) -- (\d,-7.1); \node[note] at (\d,-7.4) {$\d$};}
+  \tikzset{bar/.style={draw=c5, fill=c5!22, line width=0.7pt}, bbar/.style={draw=c1, fill=c1!18, line width=0.7pt}, cbar/.style={draw=c3, fill=c3!18, line width=0.7pt}}
+  \draw[bar] (0,0.3) rectangle (120,-0.3); \node[note, text=cInk] at (60,0) {انتخاب سازنده‌ها};
+  \draw[bar] (120,-0.9) rectangle (210,-1.5); \node[note, text=cInk] at (165,-1.2) {نقشه و داده};
+  \draw[bar] (210,-0.9) rectangle (340,-1.5); \node[note, text=cInk] at (275,-1.2) {ساخت و آزمون};
+  \draw[bar] (340,-0.9) rectangle (377,-1.5); \node[note, text=cInk] at (358.5,-1.2) {حمل};
+  \draw[bbar] (120,-2.3) rectangle (170,-2.9); \node[note, text=cInk] at (145,-2.6) {نقشه};
+  \draw[bbar] (170,-2.3) rectangle (320,-2.9); \node[note, text=cInk] at (245,-2.6) {ساخت};
+  \draw[bbar] (320,-2.3) rectangle (367,-2.9); \node[note, text=cInk] at (343.5,-2.6) {حمل};
+  \draw[densely dashed, draw=c1] (367,-2.3) rectangle (377,-2.9);
+  \draw[cbar] (0,-3.7) rectangle (60,-4.3); \node[note, text=cInk] at (30,-4.0) {گودبرداری};
+  \draw[cbar] (60,-3.7) rectangle (150,-4.3); \node[note, text=cInk] at (105,-4.0) {پی};
+  \draw[densely dashed, draw=c3] (150,-3.7) rectangle (377,-4.3); \node[note, text=cInk] at (263,-4.0) {شناوری زمانی: $227$ روز};
+  \draw[cbar] (210,-5.1) rectangle (235,-5.7);
+  \draw[densely dashed, draw=c3] (235,-5.1) rectangle (377,-5.7); \node[note, text=cInk] at (306,-5.4) {شناوری زمانی: $142$ روز};
+  \draw[bar] (377,-6.2) rectangle (422,-6.8); \node[note, text=cInk] at (399.5,-6.5) {نصب};
+  \draw[sLimit] (377,0.5) -- (377,-6.9);
+  \node[note, text=cInk, anchor=west] at (430,-1.2) {سیکلوترون}; \node[note, text=cInk, anchor=west] at (430,-2.6) {سلول داغ};
+  \node[note, text=cInk, anchor=west] at (430,-4.0) {ساختمان}; \node[note, text=cInk, anchor=west] at (430,-5.4) {قطعه‌های مدفون};
+  \end{scope}
+  \node[note] at (6,-7.9) {روز از آغاز خرید};
+\end{tikzpicture}}
+\end{document}

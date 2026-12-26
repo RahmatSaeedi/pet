@@ -1,0 +1,40 @@
+% Chapter 5: weight times score, criterion by criterion, for the three
+% options. Data: diagrams/data/ch05-totals.csv (companion/ch05/figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xbar stacked, bar width=8.5mm, width=118mm, height=62mm,
+      xmin=0, xmax=8.6, ymin=-0.6, ymax=2.9, y dir=reverse, ytick={0,1,2},
+      yticklabels={{خرید},{سیکلوترون},{سیکلوترون و رآکتور}},
+      yticklabel style={text=cInk, font=\small\bfseries}, xtick={0,2,4,6,8},
+      ymajorgrids=false, xmajorgrids=true, xlabel={امتیاز کل}, clip=false,
+      every axis plot/.append style={draw=white, line width=0.8pt}]
+    \addplot[fill=c1!62] table[y=opt, x=c1, col sep=comma] {data/ch05-totals.csv};
+    \addplot[fill=c2!62] table[y=opt, x=c2, col sep=comma] {data/ch05-totals.csv};
+    \addplot[fill=c3!55] table[y=opt, x=c3, col sep=comma] {data/ch05-totals.csv};
+    \addplot[fill=c4!58] table[y=opt, x=c4, col sep=comma] {data/ch05-totals.csv};
+    \addplot[fill=c4!40] table[y=opt, x=c5, col sep=comma] {data/ch05-totals.csv};
+    \addplot[fill=c4!24] table[y=opt, x=c6, col sep=comma] {data/ch05-totals.csv};
+    \addplot[fill=c5!50] table[y=opt, x=c7, col sep=comma] {data/ch05-totals.csv};
+    \node[font=\small\bfseries, anchor=west] at (axis cs:7.7,0) {$7.65$};
+    \node[font=\small\bfseries, anchor=west] at (axis cs:6.75,1) {$6.69$};
+    \node[font=\small\bfseries, anchor=west] at (axis cs:6.51,2) {$6.45$};
+    \coordinate (p0) at (axis cs:0.95,0);
+    \coordinate (p1) at (axis cs:2.89,0);
+    \coordinate (p2) at (axis cs:4.25,0);
+    \coordinate (p3) at (axis cs:6.05,0);
+    \coordinate (p4) at (axis cs:1.07,2);
+    \coordinate (p5) at (axis cs:2.71,2);
+    \coordinate (p6) at (axis cs:4.19,2);
+    \coordinate (p7) at (axis cs:6.09,2);
+  \end{axis}
+  \node[font=\footnotesize, align=center] at (p0) {قابلیت\\اطمینان};
+  \node[font=\footnotesize] at (p1) {هزینه};
+  \node[font=\footnotesize] at (p2) {تنوع};
+  \node[font=\footnotesize] at (p3) {سه معیار بار};
+  \node[font=\footnotesize, align=center] at (p4) {قابلیت\\اطمینان};
+  \node[font=\footnotesize] at (p5) {هزینه};
+  \node[font=\footnotesize] at (p6) {تنوع};
+  \node[font=\footnotesize, align=center] at (p7) {ارزش\\راهبردی};
+\end{tikzpicture}}
+\end{document}

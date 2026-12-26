@@ -1,0 +1,15 @@
+e-baseline: which editions belong together (A-1247)
+4 documents: sets, sets that fit .. 54, 3
+   SHD1 WALL1 DOOR1 DUCT1
+   SHD2 WALL2 DOOR2 DUCT2
+   SHD2 WALL2 DOOR2 DUCT3
+  newest of everything does not fit:
+    DOOR2 with WALL3
+    DUCT3 with WALL3
+9 documents: sets, sets that fit .. 7776, 3
+   SRC1 SHD1 WALL1 STRM1 FND1 DOOR1 DUCT1 BIMG1 TEST1
+   SRC2 SHD2 WALL2 STRM2 FND1 DOOR2 DUCT2 BIMG2 TEST1
+   SRC2 SHD2 WALL2 STRM2 FND1 DOOR2 DUCT3 BIMG3 TEST1
+  newest of everything does not fit:
+    DOOR2 with WALL3
+    DUCT3 with WALL3

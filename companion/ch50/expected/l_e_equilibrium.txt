@@ -1,0 +1,22 @@
+Lesson e: one equilibrium contact of Na+ with H-form resin (A-986)
+resin capacity per solution volume r Q .. 0.0180 eq/L
+feed Na+ (cation-only bed) ....... 1.0e-03 eq/L
+selectivity coefficient K ........ 1.50
+solution fraction left, one stage x .. 0.03634
+cut per stage 1/x ................ 27.52
+resin Na fraction y .............. 0.05354
+check K = y/(1-y) (1-x)/x ........ 1.50000
+H+ in the solution after the stage .. 9.637e-04 eq/L
+
+stages in series (each on fresh resin): Na fraction left
+  1 stage(s): 3.634e-02
+  2 stage(s): 1.321e-03
+  3 stage(s): 4.799e-05
+  5 stage(s): 6.337e-08
+
+the same resin whose Na fraction is y = 0.05 at the outlet:
+  cation-only, H+ held at the feed level .. 3.509e-05 eq/L
+  mixed bed, H+ held at 1e-7 eq/L .. 3.509e-09 eq/L
+  ratio cation-only / mixed ...... 1.000e+04
+  mixed-bed leakage as Na mass ... 0.0807 ug/L
+  mixed-bed leakage as conductivity .. 1.75e-04 uS/cm

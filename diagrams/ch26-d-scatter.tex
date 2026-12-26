@@ -1,0 +1,20 @@
+% Chapter 26: fate of a neutron in a scattering target (right to left)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+
+  \tikzset{c/.style={minimum width=25mm, minimum height=11mm, text width=23mm, align=center}}
+  \node[blkA, c] (a) at (12.6,0) {نوترون وارد می‌شود};
+  \node[blkB, c] (b) at (8.2,0) {برخورد};
+  \node[blkC, c] (c) at (3.6,1.6) {جذب در هدف};
+  \node[blk, c] (d) at (3.6,-1.6) {پراکندگی};
+  \node[blkWarn, c] (e) at (-1.2,-1.6) {می‌گریزد};
+  \node[blkWarn, c] (g) at (12.6,-3.2) {بدون برخورد می‌گذرد};
+  \draw[flow] (a) -- node[above, note] {$P_\mathrm c$} (b);
+  \draw[flow] (a) -- node[right, note] {$1-P_\mathrm c$} (g);
+  \draw[flow] (b.west) -- node[above, note, pos=0.45, yshift=2mm] {$c_\mathrm a$} (c.east);
+  \draw[flow] (b.west) -- node[below, note, pos=0.55, yshift=-1mm, xshift=7mm] {$1-c_\mathrm a$} (d.east);
+  \draw[flow] (d) -- node[above, note] {$P_\mathrm{esc}$} (e);
+  \draw[flow] (d.south) -- ++(0,-0.75) -| node[below, note, pos=0.25] {$1-P_\mathrm{esc}$: برخورد دوباره} (b.south);
+\end{tikzpicture}}
+\end{document}

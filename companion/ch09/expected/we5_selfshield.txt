@@ -1,0 +1,32 @@
+lethargy width of ANL group 2 .... 9.0879
+
+Effective resonance integral of U-238 (b), 0.625 eV - 1 keV
+fuel     sigma_d b  CP slab NR  equiv a=1  ANL g2
+-------  ---------  ----------  ---------  ------
+HEU 93%      38806      240.39     237.74  246.62
+MEU 45%       2089      106.37      98.82  101.34
+LEU 20%        522       51.62      48.66   55.39
+
+Self-shielding relative to HEU (CP slab NR vs ANL group 2)
+fuel     CP slab     ANL
+-------  -------  ------
+HEU 93%   1.0000  1.0000
+MEU 45%   0.4425  0.4109
+LEU 20%   0.2147  0.2246
+
+Bell factor that matches CP slab NR (LEU) .. 1.305
+LEU equivalence with a = 1 ....... 48.66 b
+LEU equivalence with a = 1.2 ..... 50.72 b
+LEU equivalence with a = 1.4 ..... 52.36 b
+
+LEU: flux deficit in group 2 (lethargy) .. 0.1374
+  mean flux / (1/E flux) in group 2 .. 0.9849
+  sigma_g2 du / I_eff from this deficit .. 1.0154
+
+LEU cell: sigma_a8 of group 2 times the lethargy width, b
+source          b  ours / it - 1, %
+-----------  ----  ----------------
+ANL          55.4              -6.8
+JAERI        42.6             +21.1
+Monte Carlo  58.2             -11.3
+Monte Carlo / ours - 1 ........... +12.7 %

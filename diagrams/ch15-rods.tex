@@ -1,0 +1,21 @@
+% Chapter 15: left, the four control elements in the benchmark map (trap at the
+% centre, TECDOC-233 p. 445); right, interaction ratio of each set of rods.
+% Data: diagrams/data/ch15-rodpairs.csv (companion/ch15/lessons_e.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=8.2mm, y=7.8mm, font=\small, cell/.style={draw=white, line width=0.9pt}]
+  \foreach \r in {0,...,4} \foreach \c in {1,...,4} \filldraw[cell, fill=c2!14] (\c,\r) rectangle ++(1,1);
+  \foreach \r in {1,2,3} \foreach \c in {0,5} \filldraw[cell, fill=c2!14] (\c,\r) rectangle ++(1,1);
+  \foreach \x/\y/\n in {1/3/A, 4/3/B, 1/1/C, 4/1/D} {\filldraw[fill=cInk!14, draw=cInk, line width=1.3pt] (\x+0.06,\y+0.06) rectangle ++(0.88,0.88); \node[text=cInk] at (\x+0.5,\y+0.5) {$\mathrm{\n}$};}
+  \filldraw[cell, fill=c2!14] (2,2) rectangle (4,3);
+  \filldraw[fill=white, draw=c1, line width=1.1pt] (2.5,2) rectangle (3.5,3); \node[font=\footnotesize] at (3,2.5) {تله شار};
+  \draw[dimline] (1.5,-0.35) -- (4.5,-0.35); \node[note, anchor=north] at (3,-0.45) {$24.3\ \mathrm{cm}$};
+  \draw[dimline] (-0.35,1.5) -- (-0.35,3.5); \node[note, rotate=90, anchor=south] at (-0.45,2.5) {$15.4\ \mathrm{cm}$};
+  \begin{axis}[bookplot, at={(70mm,-2mm)}, anchor=south west, width=84mm, height=56mm, ybar, bar width=8.5mm, xmin=0.4, xmax=5.6, ymin=0, ymax=1.7,
+      xtick={1,2,3,4,5}, xticklabels={{$\mathrm{A,C}$},{$\mathrm{A,B}$},{$\mathrm{A,D}$},{سه میله},{چهار میله}}, ytick={0,0.5,1,1.5},
+      ylabel={نسبت برهم‌کنش $I$}, xmajorgrids=false, nodes near coords={$\pgfmathprintnumber[fixed, fixed zerofill, precision=2]{\pgfplotspointmeta}$}, every node near coord/.append style={text=cInk, fill=white, inner sep=1.2pt, yshift=1.5pt}]
+    \addplot[fill=c4!40, draw=c4] table[x=i, y=ratio, col sep=comma] {data/ch15-rodpairs.csv};
+    \draw[sLimit] (axis cs:0.4,1) -- (axis cs:5.6,1);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

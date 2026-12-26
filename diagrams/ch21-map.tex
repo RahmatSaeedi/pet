@@ -1,0 +1,30 @@
+% Chapter 21 map (v5): eight parts, right to left, two rows; supplementary
+% lessons in dashed boxes. Second row: ONB first (end of the top row), then
+% flow instability and CHF side by side - their order depends on whether the
+% CHF ratio uses the peak or the mean flux - then the factors and the limits.
+% The tolerance-to-subfactor lesson is on the main route (solid box).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{st/.style={draw=#1, fill=#1!9, rounded corners=2pt, line width=0.8pt, minimum width=34mm, minimum height=19mm, align=center, inner sep=1.2mm},
+           dp/.style={draw=cInkB, densely dashed, fill=white, rounded corners=2pt, line width=0.6pt, minimum width=34mm, align=center, inner sep=1.2mm, font=\footnotesize, text=cInk}}
+  \node[st=c1] (a) at (12,0) {\textbf{لایه مرزی آب}\\[0.5mm] \footnotesize ضریب $h$؛\\ \footnotesize سه عدد بی‌بعد};
+  \node[st=c1] (b) at (8,0) {\textbf{رابطه‌های تک‌فاز}\\[0.5mm] \footnotesize دیتوس–بولتر و رقیبانش؛\\ \footnotesize جریان کند};
+  \node[st=c1] (c) at (4,0) {\textbf{کانال داغ}\\[0.5mm] \footnotesize دمای آب و دیواره\\ \footnotesize از ورودی تا خروجی};
+  \node[st=c3] (d) at (0,0) {\textbf{نخستین حباب}\\[0.5mm] \footnotesize معمای دیواره ۱۱۶ درجه؛\\ \footnotesize آغاز جوشش هسته‌ای};
+  \node[st=c3] (e) at (0,-3.2) {\textbf{ناپایداری جریان}\\[0.5mm] \footnotesize دو منحنی و شیبشان؛\\ \footnotesize ویتل–فورگان};
+  \node[st=c3] (f) at (4,-3.2) {\textbf{شار گرمای بحرانی}\\[0.5mm] \footnotesize میرشاک، سودو–کامیناگا؛\\ \footnotesize نسبت‌ها کنار هم};
+  \node[st=c2] (g) at (8,-3.2) {\textbf{ضریب‌های کانال داغ}\\[0.5mm] \footnotesize هر ضریب نماینده چیست؛\\ \footnotesize ضرب یا ترکیب آماری};
+  \node[st=c4] (h) at (12,-3.2) {\textbf{بازه اعتبار رابطه‌ها}\\[0.5mm] \footnotesize کجا اندازه‌گیری شده‌اند؛\\ \footnotesize پژوهش تازه};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g); \draw[flow] (g) -- (h);
+  \node[dp] (b1) at (8,1.75) {جریان آرام میان دو صفحه};
+  \node[dp, solid, draw=c2, line width=0.8pt] (g1) at (8,-4.95) {از رواداری ساخت تا زیرضریب};
+  \node[dp] (h1) at (12,-4.95) {حساسیت نسبت‌ها};
+  \draw[cInkB, densely dashed] (b) -- (b1); \draw[c2, line width=0.8pt] (g) -- (g1); \draw[cInkB, densely dashed] (h) -- (h1);
+  \node[note, align=center] at (2,-1.6) {ترتیب این دو به تعریف\\ نسبت شار بستگی دارد};
+  \draw[flow, draw=c5] (-1.7,-1.1) -- (-1.7,-2.1);
+  \node[note, anchor=east, text=c5] at (-1.85,-1.6) {توان بیشتر};
+  \node[note, anchor=east] at (4.6,-4.95) {خط‌چین: درس تکمیلی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+central A_EOB (WE 1-3) ........... 1774 MBq
+
+input                  low  high  A_EOB lo  A_EOB hi  swing %
+---------------------  ---  ----  --------  --------  -------
+administered, MBq      200   300      1419      2129     40.0
+wait at hospital, min   30    90      1468      2144     38.1
+synthesis yield (ndc)  0.5   0.7      2129      1521     34.3
+transport, min          70   120      1564      2144     32.7
+QC time, min            30    60      1666      2013     19.6
+transfer efficiency    0.9  0.98      1873      1720      8.6
+syringe efficiency     0.9  0.98      1873      1720      8.6
+synthesis time, min     25    45      1774      1774      0.0
+
+1 point of ndc yield equals ...... 2.64 min of delay
+each minute of delay adds ........ 0.633 % to A_EOB

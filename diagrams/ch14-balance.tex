@@ -1,0 +1,21 @@
+% Chapter 14: published end-of-cycle neutron balance of the benchmark core,
+% neutrons per 1000 lost. Numbers: companion/ch14/expected/l_kinf.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=0.21mm, y=1mm, font=\small]
+  \foreach \v/\i/\t/\c/\n in {
+     454.6/0/{اورانیم ۲۳۵}/c2/{۴۵۵},
+     39.5/1/{پلوتونیم ۲۳۹ و ۲۴۱}/c2/{۴۰},
+     54.6/2/{اورانیم ۲۳۸}/cInkB/{۵۵},
+     50.6/3/{محصول‌های شکافت}/c5/{۵۱},
+     8.5/4/{اورانیم ۲۳۶، پلوتونیم ۲۴۰ و ۲۴۲}/c5/{۸},
+     77.9/5/{آلومینیم و آب سلول‌های سوخت}/c1/{۷۸},
+     229.4/6/{آب بیرون سلول‌ها و گرافیت}/c1/{۲۲۹},
+     84.9/7/{نشت}/c4/{۸۵}} {
+    \filldraw[fill=\c!35, draw=\c] (0,-\i*8) rectangle (\v,-\i*8+5.6);
+    \node[anchor=west] at (\v+6,-\i*8+2.8) {\n};
+    \node[anchor=east] at (-6,-\i*8+2.8) {\t};}
+  \draw[cRule, line width=0.6pt] (0,7) -- (0,-58);
+  \node[note, anchor=north] at (230,-59) {از هر ۱۰۰۰ نوترون};
+\end{tikzpicture}}
+\end{document}

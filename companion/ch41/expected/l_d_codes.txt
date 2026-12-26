@@ -1,0 +1,21 @@
+comparator code by discipline and class (teaching map, A-805)
+
+discipline                   comparator                    in register
+pressure_boundary            ASME BPVC Section III         Y
+concrete_structure           ACI CODE-349-23               Y
+seismic_design               ASCE/SEI 43-19                Y
+protection_instrumentation   IEEE 603-2018                 Y
+air_cleaning                 ASME AG-1-2023                Y
+quality_assurance            none                          -
+
+cells (class x discipline) needing a code .. 12
+cells with a comparator in the register .. 9
+cells with none (disciplines) .... 3
+disciplines with none ............ 1
+
+designation          cycle (a)  editions in an 8-a project
+ASME BPVC Section III        2            4.00
+ACI CODE-349-23             10            0.80
+ASCE/SEI 43-19              14            0.57
+IEEE 603-2018                9            0.89
+ASME AG-1-2023               4            2.00

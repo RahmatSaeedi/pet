@@ -1,0 +1,70 @@
+a design fault is a REGION of the input space, not a rate (toy, A-1045)
+uniform profile
+  exact 0.00200   sampled 0.00199   se 2.2e-05   n 4000000
+80 percent of demands near the region
+  exact 0.01640   sampled 0.01640   se 6.4e-05   n 4000000
+ratio of the two exact pfds ...... 8.200
+same program, same fault: only the demand profile differs
+
+layers of defect removal: stage detection fractions (assumed)
+detection fractions of five stages .. 0.5, 0.4, 0.6, 0.5, 0.3
+residual if every defect were 'easy' .. 0.0420
+residual of the hard class (detection / 4) .. 0.5418
+residual of a 70 / 30 easy / hard mix .. 0.1919
+  mix / naive product ............ 4.57
+  share of the residue that is hard .. 0.8468
+
+failure-free demands needed:  n = ceil( ln(1-C) / ln(1-p) )
+p           C=0.90     C=0.95     C=0.99
+-------  ---------  ---------  ---------
+1e-02          230        299        459
+1e-03         2302       2995       4603
+1e-04        23025      29956      46050
+register case p, C ............... 0.001, 0.95
+n ................................ 2995
+(1-p)^n .......................... 0.04996
+p n (the 'rule of three' form) ... 2.9950
+
+if failures are seen: smallest n with P(at most r failures | p) <= 1-C
+p = 0.001, C = 0.95, failures allowed 0: n .. 2995
+p = 0.001, C = 0.95, failures allowed 1: n .. 4742
+p = 0.001, C = 0.95, failures allowed 2: n .. 6294
+
+sampled check of the confidence statement: draw n demands from a
+version whose TRUE pfd is exactly p; the chance of zero failures is 1-C
+trials ........................... 400000
+fraction of trials with zero failures .. 0.05010
+standard error of that fraction .. 3.45e-04
+1 - C ............................ 0.05000
+(sampled - (1-C)) / se ........... +0.30
+
+failure-free operating hours for a rate claim lambda < lam at C = 0.95
+lam = 1e-03 /h:       2996 h =     0.34 years
+lam = 1e-04 /h:      29957 h =     3.42 years
+lam = 1e-05 /h:     299573 h =    34.17 years
+
+toy difficulty function (Eckhardt-Lee form), A-1045
+hard mass, theta_hard, theta_easy .. 0.04, 0.05, 0.0005
+single-version pfd  E[theta] ..... 2.48000e-03
+independence would give E[theta]^2 .. 6.15040e-06
+joint pfd of two versions E[theta^2] .. 1.00240e-04
+joint / independent .............. 16.298
+variance of theta ................ 9.40896e-05
+E[theta]^2 + Var = E[theta^2] ? .. 1.00240e-04
+
+demands sampled .................. 200000000
+joint failures counted ........... 20362
+sampled joint pfd ................ 1.0181e-04
+standard error of the sampled joint pfd .. 7.13e-07
+(sampled - E[theta^2]) / se ...... +2.20
+
+traceability matrix, invented set
+requirements ..................... 40
+requirements with a design element .. 39
+requirements with a test ......... 37
+forward coverage, design ......... 0.9750
+forward coverage, test ........... 0.9250
+requirements with no test ........ R12,R30,R31
+requirements with no design ...... R7
+tests tracing to no requirement .. T51,T52
+design elements tracing to no requirement .. D21,D27,D29,D30

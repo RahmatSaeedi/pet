@@ -1,0 +1,35 @@
+The two capsules of the opening (program)
+gas  wall out  wall in  surface  centre  h_gap     k_g  g um  kappa mean
+---  --------  -------  -------  ------  -----  ------  ----  ----------
+He       44.2     44.4     59.6   163.8   3015  0.1646  2.31       1.206
+Ar       44.2     44.4    153.2   278.8    421  0.0212  0.24       1.000
+centre: Ar - He .................. 115.0 K
+surface: Ar - He ................. 93.6 K
+Ar in the gap, He in the pores: centre .. 267.4 C
+part of the pores ................ 11.4 K
+
+By hand, rounded inputs
+q' target, wall .................. 1730, 320 W/m
+source shape factor f_c .......... 0.91
+He: film 4.2, gap 15.2, pellet 103.5, centre 163 C
+Ar: film 4.2, gap 109.3, pellet 125.3, centre 279 C
+
+The argon chain, every input at its own temperature
+Ar gap: wall side, target side, mean .. 44.4, 153.2, 98.8 C
+Ar gap: k_g, jump distance g ..... 0.0212 W/(m K), 0.24 um
+Ar gap: h_gas + h_rad ............ 420 + 1.17 W/(m2 K)
+Ar radiation share of the gap .... 0.0028
+He radiation share of the gap .... 0.00025
+pressed TeO2, Ar in the pores, at 20 C .. 1.235 W/(m K)
+same at T_s and at T_c of the Ar capsule .. 1.076, 0.925 W/(m K)
+mean of the two ends ............. 1.000 W/(m K)
+mean kappa of the chain (Kirchhoff) .. 1.000 W/(m K)
+He capsule: kappa at T_s, T_c, mean of ends .. 1.261, 1.150, 1.205 W/(m K)
+He: S_i u_i for q, hgap, h, kappa .. 32.6, -6.6, -0.7, -26.1 K
+He: u_T centre ................... 42.3 K
+Ar: S_i u_i for q, hgap, h, kappa .. 63.2, -45.3, -0.6, -31.4 K
+Ar: u_T centre ................... 83.9 K
+Difference Ar - He: heating, powder and water shared (correlated),
+the two gap conductances independent
+shared parts of the difference: q, h, kappa .. 30.6, 0.1, -5.3 K
+u of the difference (1 sd) ....... 55.3 K

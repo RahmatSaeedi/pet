@@ -1,0 +1,14 @@
+% Chapter 69: lesson c-common: relative spread against the number of items
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=64mm, xmin=1, xmax=30, ymin=0, ymax=1.05, xtick={1,5,10,15,20,25,30}, xlabel={تعداد قلم‌ها}, ylabel={نوسان نسبی کل، تقسیم بر نوسان نسبی یک قلم}]
+    \addplot[s5] table[col sep=comma, x=n, y=r6] {data/ch69-spread.csv};
+    \addplot[s2] table[col sep=comma, x=n, y=r3] {data/ch69-spread.csv};
+    \addplot[s1] table[col sep=comma, x=n, y=r0] {data/ch69-spread.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:17,0.80) {همبستگی $0.6$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:17,0.60) {همبستگی $0.3$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:17,0.25) {مستقل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

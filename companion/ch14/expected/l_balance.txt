@@ -1,0 +1,13 @@
+One nuclide at constant flux: U-235 at the ANL BOL core flux
+group  phi_g 1/(cm2 s)  sigma_a b  sigma_f b  sigma_a phi 1/s
+-----  ---------------  ---------  ---------  ---------------
+1           1.1292e+14     1.7292     1.4544       1.9526e-10
+2           5.2788e+13    37.8447    25.2009       1.9977e-09
+3           4.4719e+13   392.6060   334.4760       1.7557e-08
+absorption rate per atom r_a ..... 1.9750e-08 1/s
+fission rate per atom r_f ........ 1.6452e-08 1/s
+thermal-group share of r_a ....... 0.8890
+total flux (three groups) ........ 2.1043e+14 1/(cm2 s)
+one-group sigma_a (flux-weighted) .. 93.86 b
+time to 5 % at this flux ......... 30.06 d
+fluence (all groups) for 5 % ..... 5.4651e+20 1/cm2

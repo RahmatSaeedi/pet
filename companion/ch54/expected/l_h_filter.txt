@@ -1,0 +1,14 @@
+gas at the filter: heat kept in the gas over the air drawn
+100 kW, fan 0.17 m3/s: cold air in, rise .. 0.0856 m3/s, 292 K
+100 kW, fan 0.60 m3/s: cold air in, rise .. 0.5154 m3/s, 49 K
+300 kW, fan 0.17 m3/s: cold air in, rise .. -0.0836 m3/s, no steady state
+300 kW, fan 0.60 m3/s: cold air in, rise .. 0.3462 m3/s, 217 K
+cold air per second for 300 kW and 100 K .. 0.75 m3/s
+fuel burned in 600 s at 100 kW ... 3.0 kg
+the fan that brings 300 kW to 100 K carries hot gas .. 1.00 m3/s
+heat of the small fire in 600 s, with its growth .. 56.9 MJ
+soot yield 0.0014: mass, pressure drop .. 4.2 g, 260 Pa
+soot yield 0.02: mass, pressure drop .. 60.0 g, 400 Pa
+soot yield 0.098: mass, pressure drop .. 294.0 g, 985 Pa
+soot that brings the drop to 1000 Pa .. 300 g
+   fuel with yield 0.098 and 0.0014 .. 3.1, 214 kg

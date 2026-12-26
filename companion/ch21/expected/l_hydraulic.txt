@@ -1,0 +1,31 @@
+Hydraulic diameter of the HRR plate channel (benchmark geometry)
+gap g ............................ 2.23 mm
+width between side plates w ...... 66.5 mm
+meat (heated) width per face ..... 63.0 mm
+flow area A = g w ................ 148.30 mm2
+wetted perimeter 2 (g + w) ....... 137.46 mm
+hydraulic diameter 4A/Pw ......... 4.315 mm
+thin-slit limit 2g ............... 4.460 mm
+  ratio D_h / 2g ................. 0.9676
+heated perimeter 2 x meat width .. 126.0 mm
+heated diameter 4A/Ph ............ 4.708 mm
+length / D_h ..................... 139.0
+
+channels (one per plate) ......... 551
+total flow ....................... 1000 m3/h
+mean channel velocity (551 channels) .. 3.400 m/s
+Ch 20: inner channel, standard element .. 3.064 m/s
+Ch 20: outer channel / control element .. 3.481 / 2.886 m/s
+Ch 20: bypass fraction ........... 0.0229
+where     T C  G kg/m2s   v m/s     Re
+------  -----  --------  ------  -----
+inlet   38.00      3370  3.3938  21408
+mean    42.34      3370  3.3995  23227
+outlet  46.67      3370  3.4057  25104
+
+force balance with a smooth-channel friction factor (illustration;
+the channel pressure drop itself is Chapter 20's result)
+Blasius f at the mean Re ......... 0.02560
+dynamic pressure rho v^2/2 ....... 5728 Pa
+wall shear tau_w = (f/4) rho v^2/2 .. 36.66 Pa
+friction drop 4 tau_w H / D_h .... 20.39 kPa

@@ -1,0 +1,43 @@
+% Chapter 57: three rays (angle to the bore axis) in one straight bore (bore 60 mm
+% wide, wall 100 mm thick, drawn to scale).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=0.36mm, y=0.36mm]
+  \tikzset{lead/.style={fill=cInkB!38, draw=cInkB, line width=0.5pt},
+           ray/.style={line width=1.3pt, draw=c3},
+           hit/.style={line width=1.9pt, draw=c5}}
+  \newcommand{\wall}[1]{%
+    \fill[c1!6] (-28,-72) rectangle (0,72);
+    \path[lead] (0,30) rectangle (100,72);
+    \path[lead] (0,-72) rectangle (100,-30);
+    \node[text=cInk, font=\small\bfseries, align=center] at (50,88) {#1};}
+  % panel 1 (right): 20 degrees, clear
+  \begin{scope}[shift={(344,0)}]
+    \wall{پرتو ۲۰ درجه: باز}
+    \draw[ray, -{Stealth}] (-25,-27.3) -- ({100+25},{-18.2+125*tan(20)-0.0});
+    \draw[cInkB, line width=0.4pt] (30,0) ;
+  \end{scope}
+  % panel 2 (middle): the limit
+  \begin{scope}[shift={(172,0)}]
+    \wall{حدود ۳۱ درجه: مرز}
+    \draw[ray, -{Stealth}] (-22,-43.2) -- (122,43.2);
+    \draw[dimline] (0,-84) -- (100,-84) node[midway, below, text=cInk] {$w$};
+    \draw[dimline] (112,-30) -- (112,30);
+    \node[text=cInk] at (124,-10) {$2a$};
+    \draw[densely dotted, draw=cInk, line width=0.6pt] (0,-30) -- (60,-30);
+    \draw[draw=cInk, line width=0.6pt] (34,-30) arc[start angle=0, end angle=30.96, radius=34];
+    \node[text=cInk] at (46,-17) {$\theta$};
+  \end{scope}
+  % panel 3 (left): 45 degrees, lead on the way
+  \begin{scope}[shift={(0,0)}]
+    \wall{پرتو ۴۵ درجه: سرب سر راه}
+    \draw[ray] (-24,-54) -- (60,30);
+    \draw[hit] (60,30) -- (100,70);
+    \draw[ray, -{Stealth}, draw=c5, line width=0.6pt, densely dashed] (100,70) -- (118,88);
+    \draw[densely dotted, draw=cInk, line width=0.6pt] (60,30) -- (60,-30);
+    \draw[dimline] (0,-84) -- (60,-84) node[midway, below, text=cInk] {$z_1$};
+    \draw[dimline] (60,-84) -- (100,-84) node[midway, below, text=cInk] {$w-z_1$};
+  \end{scope}
+  \node[text=cInkB, font=\footnotesize] at (-14,-100) {};
+\end{tikzpicture}}
+\end{document}

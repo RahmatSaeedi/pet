@@ -1,0 +1,37 @@
+slab k ........................... 1.03235
+mesh cells, unknowns ............. 189  378
+S_k: adjoint (one forward + one adjoint) vs re-solved (+-1 %):
+parameter  adjoint  re-solved
+---------  -------  ---------
+fuel D1    -0.1661    -0.1661
+fuel D2    +0.0083    +0.0083
+fuel Sa1   -0.1278    -0.1278
+fuel Sa2   -0.8478    -0.8478
+fuel nSf1  +0.1073    +0.1073
+fuel nSf2  +0.8927    +0.8927
+fuel S12   +0.2637    +0.2637
+water D1   -0.0686    -0.0686
+water D2   +0.0309    +0.0309
+water Sa1  -0.0018    -0.0018
+water Sa2  -0.0842    -0.0842
+water S12  -0.0066    -0.0066
+sum of the two nu Sigma_f ........ +1.000000
+
+uncertainty budget of k (relative, %):
+parameter        S    u %   S u %   share
+---------  -------  -----  ------  ------
+fuel D1    -0.1661  2.236  -0.371  +0.241
+fuel D2    +0.0083  2.236  +0.019  +0.002
+fuel Sa1   -0.1278  2.000  -0.256  +0.086
+fuel Sa2   -0.8478  0.251  -0.213  +0.017
+fuel nSf1  +0.1073  1.874  +0.201  +0.079
+fuel nSf2  +0.8927  0.512  +0.457  +0.258
+fuel S12   +0.2637  1.581  +0.417  +0.223
+water D1   -0.0686  2.236  -0.153  +0.091
+water D2   +0.0309  2.236  +0.069  +0.008
+water Sa1  -0.0018  5.000  -0.009  +0.000
+water Sa2  -0.0842  0.210  -0.018  +0.001
+water S12  -0.0066  1.581  -0.010  -0.005
+u(k), full covariance (%) ........ 0.8729
+u(k), correlations ignored (%) ... 0.8375
+u(k) in pcm of k ................. 873

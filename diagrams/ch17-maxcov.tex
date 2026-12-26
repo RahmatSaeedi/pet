@@ -1,0 +1,19 @@
+% Chapter 17: coverage F(x_max) of the largest of N = 59 samples in 2000
+% simulated sets: histogram against the theory density N c^(N-1).
+% Data: diagrams/data/ch17-maxcov-bars.csv (left edges) and ch17-maxcov.csv
+% (companion/ch17/lessons_h.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0.9, xmax=1.0, ymin=0, ymax=60,
+      xtick={0.90,0.92,0.94,0.95,0.96,0.98,1.00},
+      xticklabels={0.90,0.92,0.94,0.95,0.96,0.98,1.00},
+      xlabel={پوشش بزرگ‌ترین نمونه، $c=F(x_\mathrm{max})$},
+      ylabel={چگالی احتمال}]
+    \addplot[ybar interval=0.98, draw=c1, fill=c1!35] table[x=x, y=dens, col sep=comma] {data/ch17-maxcov-bars.csv};
+    \addplot[s2, mark=none, smooth] table[x=x, y=theory, col sep=comma] {data/ch17-maxcov.csv};
+    \draw[c5, dashed, line width=0.8pt] (axis cs:0.95,0) -- (axis cs:0.95,60);
+    \legend{شبیه‌سازی, نظریه $Nc^{N-1}$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

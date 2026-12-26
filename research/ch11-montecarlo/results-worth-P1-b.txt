@@ -1,0 +1,34 @@
+bin=../../r09b/bin geo=core n=300000 skip=12 act=60 site=0:0 half=.761:.761:.761;1:1:1;1.0772:1.0772:1.0772 n2=8000000 vars=w,w,w;v,v,v;v,v,al;al,al,al;te,w,w;te,v,al;w+te*0.05,w,w;w+lu*0.000302,w,w spec=1 seed=21 -> k = 1.18052 +- 0.00032  [239s]  leak/source fast 0.0025 epi 0.0005 th 0.0016 n2n 0.00016
+  entries 51905 per source 2.8836E-003  Ibar 0.6188  <I,Ks>/<I,s> = 1.18032
+  VAR w,w,w                        S=1.09221+-0.00051  drho=0.000+-0.171 pcm
+      ins0 abs/source th 3.0993E-005 ep 3.6110E-007 fast 1.3447E-007  flux th 1.6546E-003 ep 2.7373E-004 fast 6.5395E-004
+      ins1 abs/source th 3.8740E-005 ep 4.6218E-007 fast 1.6757E-007  flux th 2.0698E-003 ep 3.5051E-004 fast 8.3385E-004
+      ins2 abs/source th 1.7168E-005 ep 2.0598E-007 fast 7.4061E-008  flux th 9.1738E-004 ep 1.5657E-004 fast 3.7529E-004
+  VAR v,v,v                        S=1.13745+-0.00059  drho=15.131+-0.196 pcm
+      ins0 abs/source th 0.0000E+000 ep 0.0000E+000 fast 0.0000E+000  flux th 1.5451E-003 ep 2.8097E-004 fast 7.2969E-004
+      ins1 abs/source th 0.0000E+000 ep 0.0000E+000 fast 0.0000E+000  flux th 1.9577E-003 ep 3.6065E-004 fast 9.0512E-004
+      ins2 abs/source th 0.0000E+000 ep 0.0000E+000 fast 0.0000E+000  flux th 8.7857E-004 ep 1.6023E-004 fast 4.0144E-004
+  VAR v,v,al                       S=1.13490+-0.00094  drho=14.279+-0.315 pcm
+      ins0 abs/source th 0.0000E+000 ep 0.0000E+000 fast 0.0000E+000  flux th 1.5364E-003 ep 2.8128E-004 fast 7.2871E-004
+      ins1 abs/source th 0.0000E+000 ep 0.0000E+000 fast 0.0000E+000  flux th 1.9432E-003 ep 3.6055E-004 fast 9.0487E-004
+      ins2 abs/source th 1.0282E-005 ep 1.3166E-007 fast 9.0473E-008  flux th 8.7074E-004 ep 1.6020E-004 fast 4.0119E-004
+  VAR al,al,al                     S=1.12317+-0.00079  drho=10.354+-0.264 pcm
+      ins0 abs/source th 1.7491E-005 ep 2.2973E-007 fast 1.3585E-007  flux th 1.4901E-003 ep 2.8125E-004 fast 7.2539E-004
+      ins1 abs/source th 2.2181E-005 ep 2.9687E-007 fast 1.7772E-007  flux th 1.8906E-003 ep 3.6039E-004 fast 9.0457E-004
+      ins2 abs/source th 9.9815E-006 ep 1.3155E-007 fast 8.4617E-008  flux th 8.4958E-004 ep 1.6016E-004 fast 4.0120E-004
+  VAR te,w,w                       S=1.06605+-0.00042  drho=-8.753+-0.141 pcm
+      ins0 abs/source th 1.1367E-004 ep 1.6474E-005 fast 5.1042E-007  flux th 1.3884E-003 ep 2.6422E-004 fast 6.9389E-004
+      ins1 abs/source th 3.4124E-005 ep 4.5099E-007 fast 1.7100E-007  flux th 1.8473E-003 ep 3.4754E-004 fast 8.5622E-004
+      ins2 abs/source th 1.5614E-005 ep 2.0353E-007 fast 7.5056E-008  flux th 8.4023E-004 ep 1.5625E-004 fast 3.8202E-004
+  VAR te,v,al                      S=1.09027+-0.00044  drho=-0.649+-0.146 pcm
+      ins0 abs/source th 1.1293E-004 ep 1.6873E-005 fast 5.2458E-007  flux th 1.3745E-003 ep 2.6741E-004 fast 7.2807E-004
+      ins1 abs/source th 0.0000E+000 ep 0.0000E+000 fast 0.0000E+000  flux th 1.7982E-003 ep 3.5361E-004 fast 9.0433E-004
+      ins2 abs/source th 9.4660E-006 ep 1.2857E-007 fast 9.0825E-008  flux th 8.1110E-004 ep 1.5796E-004 fast 4.0116E-004
+  VAR w+te*0.05,w,w                S=1.08942+-0.00051  drho=-0.934+-0.169 pcm
+      ins0 abs/source th 3.7602E-005 ep 2.6301E-006 fast 1.6021E-007  flux th 1.6403E-003 ep 2.7199E-004 fast 6.5391E-004
+      ins1 abs/source th 3.8539E-005 ep 4.6022E-007 fast 1.6731E-007  flux th 2.0597E-003 ep 3.4930E-004 fast 8.3306E-004
+      ins2 abs/source th 1.7084E-005 ep 2.0556E-007 fast 7.3981E-008  flux th 9.1302E-004 ep 1.5641E-004 fast 3.7518E-004
+  VAR w+lu*0.000302,w,w            S=1.08187+-0.00049  drho=-3.458+-0.163 pcm
+      ins0 abs/source th 6.4645E-005 ep 6.5149E-007 fast 1.3464E-007  flux th 1.5883E-003 ep 2.7378E-004 fast 6.5417E-004
+      ins1 abs/source th 3.7811E-005 ep 4.6170E-007 fast 1.6758E-007  flux th 2.0217E-003 ep 3.5032E-004 fast 8.3365E-004
+      ins2 abs/source th 1.6844E-005 ep 2.0598E-007 fast 7.3958E-008  flux th 9.0063E-004 ep 1.5655E-004 fast 3.7508E-004

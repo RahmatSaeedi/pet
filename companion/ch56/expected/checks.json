@@ -1,0 +1,188 @@
+{
+ "values": {
+  "n2_density": -0.06045668785653602,
+  "transit": 6.1239902038323635e-12,
+  "transit_cf": 2.0141759739966942,
+  "transit_rk": 2.0141759740028182,
+  "flux_identity": 1.1102230246251565e-15,
+  "choked": 2.220446049250313e-16,
+  "snatch": 3.417582661313645e-09,
+  "water": -8.881784197001252e-16,
+  "room": 5.183659612661984e-10,
+  "receiver": 0.23019985196151538,
+  "purge": -0.0024727685617209616,
+  "purge_limit": -4.999996666699147e-07,
+  "demand": 0.0,
+  "nist17": -0.3430801735142097,
+  "nist200": 5.18004834571566,
+  "gamma": -0.09776147626965326,
+  "doe_hole": 0.0325841446781272,
+  "weekend": 0.15699182150277124,
+  "receiver_cf": 2960.7698001480385,
+  "n2_rho_ideal_mg_cm3": 1.1645755103077455
+ },
+ "units": {
+  "nist17": "%",
+  "nist200": "%",
+  "gamma": "%",
+  "doe_hole": "%",
+  "weekend": "h",
+  "n2_density": "%",
+  "transit": "s",
+  "flux_identity": "relative",
+  "choked": "relative",
+  "snatch": "factor",
+  "water": "m/s",
+  "room": "fraction",
+  "receiver": "s",
+  "purge": "relative",
+  "purge_limit": "relative",
+  "demand": "L/min"
+ },
+ "rows": [
+  [
+   "n2_density",
+   "N2 density at 1 atm, 293.15 K",
+   "p M/(R T) from atomic weight and R",
+   "Chapter 29 table value",
+   "different data: constants against a tabulated measurement",
+   "independent",
+   -0.06045668785653602
+  ],
+  [
+   "transit",
+   "one-way transit time",
+   "acosh closed form",
+   "RK4, step 1 ms",
+   "numerical integration in place of the closed solution",
+   "same model, exact vs numerical",
+   6.1239902038323635e-12
+  ],
+  [
+   "flux_identity",
+   "mass flux in the line",
+   "rho(mean p) u",
+   "isothermal compressible G",
+   "none: the two are the same algebra, (p1+p2)/2 times (p1-p2)",
+   "consistency",
+   1.1102230246251565e-15
+  ],
+  [
+   "choked",
+   "choked mass flux",
+   "closed form with the (2/(g+1)) power",
+   "rho* a* from T*, p*",
+   "the throat state is built first and then multiplied",
+   "consistency",
+   2.220446049250313e-16
+  ],
+  [
+   "snatch",
+   "dynamic factor at 2 m/min",
+   "1 + v/sqrt(g delta)",
+   "semi-implicit Euler, 10 us",
+   "numerical integration of the rope equation",
+   "same model, exact vs numerical",
+   3.417582661313645e-09
+  ],
+  [
+   "water",
+   "speed at core top",
+   "closed form in v squared",
+   "RK4 in depth, 2 mm",
+   "numerical integration of v dv/dz",
+   "same model, exact vs numerical",
+   -8.881784197001252e-16
+  ],
+  [
+   "room",
+   "O2 fraction after 120 s",
+   "closed form, constant Qg",
+   "RK4 with the decaying-release code at tau -> infinity",
+   "numerical integration of the balance",
+   "same model, exact vs numerical",
+   5.183659612661984e-10
+  ],
+  [
+   "receiver",
+   "time from 7 to 4.5 bar(g) at 70 L/min",
+   "V dp/(p_ref Q)",
+   "stepping the pressure, 0.5 s",
+   "step-by-step integration",
+   "same model, exact vs numerical",
+   0.23019985196151538
+  ],
+  [
+   "purge",
+   "O2 fraction after 7.96 L of purge",
+   "C0 exp(-gas/V)",
+   "20000 small dilutions (1 - dV/V)",
+   "discrete dilution in place of the continuous one",
+   "same model, exact vs numerical",
+   -0.0024727685617209616
+  ],
+  [
+   "purge_limit",
+   "cycling efficiency ln r/(r-1) as r -> 1",
+   "ln r/(r-1)",
+   "1 (flow-through)",
+   "none: the cycling model contains flow-through as a limit",
+   "consistency",
+   -4.999996666699147e-07
+  ],
+  [
+   "demand",
+   "free-air use",
+   "demand_items summed",
+   "the same terms written out once more",
+   "nothing: a re-run of the arithmetic",
+   "re-run",
+   0.0
+  ],
+  [
+   "nist17",
+   "amount of N2 at 17 bar",
+   "p/(RT)",
+   "NIST density",
+   "ideal gas against evaluated data",
+   "independent",
+   -0.3430801735142097
+  ],
+  [
+   "nist200",
+   "amount of N2 at 200 bar",
+   "p/(RT)",
+   "NIST density",
+   "ideal gas against evaluated data",
+   "independent",
+   5.18004834571566
+  ],
+  [
+   "gamma",
+   "heat capacity ratio of N2",
+   "1.4",
+   "NIST cp/cv at 1 bar",
+   "a rounded constant against evaluated data",
+   "independent",
+   -0.09776147626965326
+  ],
+  [
+   "doe_hole",
+   "flow of a 1/16 inch hole at 100 psi",
+   "choked flow, Cd 1",
+   "6.5 cfm printed in the DOE sourcebook",
+   "another author's table, probably from the same relation",
+   "consistency",
+   0.0325841446781272
+  ],
+  [
+   "weekend",
+   "hours from 7 to 4.5 bar(g)",
+   "closed form with the mean drain flow",
+   "each opening of the drain on its own",
+   "the drain opens in steps, not evenly",
+   "same model, exact vs numerical",
+   0.15699182150277124
+  ]
+ ]
+}

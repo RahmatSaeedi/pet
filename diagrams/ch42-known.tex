@@ -1,0 +1,15 @@
+% Chapter 42: lesson c-known: scatter of nature along one curve, missing knowledge between curves.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=68mm, ymode=log, xmin=4, xmax=11, ymin=5e-5, ymax=1, xlabel={تراز آب (متر)}, ylabel={بسامد فراگذشت (در سال)}]
+    \addplot[s1] coordinates {(4,0.9) (8.88,1e-4) (9.25,5e-5)};
+    \addplot[s2] coordinates {(4,0.9) (10.13,1e-4) (10.58,5e-5)};
+    \addplot[only marks, mark=*, mark size=1.8pt, c1] coordinates {(4.35,0.466) (4.9,0.1656) (5.3,0.0779) (6.1,0.0173) (4.6,0.290)};
+    \draw[dimline, c5] (axis cs:8.88,1e-4) -- (axis cs:10.13,1e-4);
+    \node[note, text=cInk, anchor=east] at (axis cs:8.75,1e-4) {کمبود دانش};
+    \draw[flowinfo] (axis cs:6.9,0.3) -- (axis cs:5.45,0.09);
+    \node[note, text=cInk, anchor=west] at (axis cs:6.9,0.32) {پراکندگی ذاتی:\\هر سال ترازی دیگر، از همان منحنی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

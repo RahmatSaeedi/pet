@@ -1,0 +1,33 @@
+weighted trips per day between the toy nodes (affinity matrix)
+pair      w
+----  -----
+F-T   55.32
+F-L   26.54
+F-W    1.80
+T-L    2.40
+T-W    2.40
+T-G1  74.00
+L-G2   9.60
+W-G2   0.60
+
+six cheapest of the 24 assignments (rows north to south)
+J       layout
+------  ------
+177.46   TF/WL
+177.46   TW/FL
+211.21   TF/LW
+211.21   TL/FW
+238.19   TL/WF
+238.19   TW/LF
+worst of the 24 .................. 386.19
+mean of the 24 ................... 286.35
+best / mean ...................... 0.620
+
+sensitivity: scale one pair weight, re-run all 24
+pair     x   min J  best layout
+----  ----  ------  -----------
+T-G1  0.50  140.46        TF/WL
+T-G1  2.00  251.46        TF/WL
+F-L   0.50  164.19        TF/WL
+F-L   2.00  204.01        TF/WL
+F-T   0.25  135.97        TF/WL

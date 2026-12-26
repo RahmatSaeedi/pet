@@ -1,0 +1,21 @@
+nominal margin (K) ............... 47.272
+reference sample size ............ 4000000
+reference mean, sd (K) ........... 46.454  5.736
+reference 5 % quantile (K) ....... 36.123
+mean - 1.645 sd (K) .............. 37.018
+skewness of the reference ........ -0.92
+
+Wilks lower bound (m-th smallest of N), repeated studies:
+N    m  mean bound     sd   lowest  P(bound <= q05)
+---  -  ----------  -----  -------  ---------------
+59   1      29.015  5.751  -21.391           0.9502
+93   2      31.450  3.382    8.541           0.9497
+124  3      32.358  2.604   17.075           0.9516
+
+Gaussian tolerance limit of 59 runs, 20000 studies:
+k (95/95), mean of the limit (K) .. 2.026  34.92
+share of studies below the 5 % quantile .. 0.724
+the same for the smallest of the 59 runs .. 0.953
+
+every input on its bad side (worst-case stacking):
+margin (K) with 1, 2 standard deviations .. 34.4  16.5

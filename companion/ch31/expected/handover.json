@@ -1,0 +1,282 @@
+{
+ "naa.k0_Au.Co-60": {
+  "value": 1.3171053857377002,
+  "unit": "-",
+  "note": "k0 relative to Au-198 (411.8 keV), analyte line 1332.5 keV; k0 = M_Au th_x gamma_x s0_x / (M_x th_Au gamma_Au s0_Au); no g, no f, no alpha: a data ratio, independent of position; sigma0 from the LIBRARY evaluation (Atlas 2006 via Pritychenko and Mughabghab 2012, e.g. Au 98.65 b, Co 37.18 b), NOT the resonance-rebuilt sigma0 of Ch 6 rates() (Au 98.607 b, Co 37.099 b); computed by this book (tag m); inputs M, theta, gamma, sigma0 all tag a; not compared with the IUPAC k0 tabulation (open item)",
+  "tag": "m",
+  "source": "built from evaluated data (data/nuclear*.yml, ENSDF, Atlas via Ch 6, CIAAW)",
+  "retrieved": "2026-12-02"
+ },
+ "naa.k0_Au.Mn-56": {
+  "value": 0.5019455866010224,
+  "unit": "-",
+  "note": "k0 relative to Au-198 (411.8 keV), analyte line 846.8 keV; k0 = M_Au th_x gamma_x s0_x / (M_x th_Au gamma_Au s0_Au); no g, no f, no alpha: a data ratio, independent of position; sigma0 from the LIBRARY evaluation (Atlas 2006 via Pritychenko and Mughabghab 2012, e.g. Au 98.65 b, Co 37.18 b), NOT the resonance-rebuilt sigma0 of Ch 6 rates() (Au 98.607 b, Co 37.099 b); computed by this book (tag m); inputs M, theta, gamma, sigma0 all tag a; not compared with the IUPAC k0 tabulation (open item)",
+  "tag": "m",
+  "source": "built from evaluated data (data/nuclear*.yml, ENSDF, Atlas via Ch 6, CIAAW)",
+  "retrieved": "2026-12-02"
+ },
+ "naa.k0_Au.Mo-99": {
+  "value": 8.384326256610044e-05,
+  "unit": "-",
+  "note": "k0 relative to Au-198 (411.8 keV), analyte line 739.5 keV; k0 = M_Au th_x gamma_x s0_x / (M_x th_Au gamma_Au s0_Au); no g, no f, no alpha: a data ratio, independent of position; sigma0 from the LIBRARY evaluation (Atlas 2006 via Pritychenko and Mughabghab 2012, e.g. Au 98.65 b, Co 37.18 b), NOT the resonance-rebuilt sigma0 of Ch 6 rates() (Au 98.607 b, Co 37.099 b); computed by this book (tag m); inputs M, theta, gamma, sigma0 all tag a; not compared with the IUPAC k0 tabulation (open item)",
+  "tag": "m",
+  "source": "built from evaluated data (data/nuclear*.yml, ENSDF, Atlas via Ch 6, CIAAW)",
+  "retrieved": "2026-12-02"
+ },
+ "naa.k0_Au.Zn-65": {
+  "value": 0.0062178485390259105,
+  "unit": "-",
+  "note": "k0 relative to Au-198 (411.8 keV), analyte line 1115.5 keV; k0 = M_Au th_x gamma_x s0_x / (M_x th_Au gamma_Au s0_Au); no g, no f, no alpha: a data ratio, independent of position; sigma0 from the LIBRARY evaluation (Atlas 2006 via Pritychenko and Mughabghab 2012, e.g. Au 98.65 b, Co 37.18 b), NOT the resonance-rebuilt sigma0 of Ch 6 rates() (Au 98.607 b, Co 37.099 b); computed by this book (tag m); inputs M, theta, gamma, sigma0 all tag a; not compared with the IUPAC k0 tabulation (open item)",
+  "tag": "m",
+  "source": "built from evaluated data (data/nuclear*.yml, ENSDF, Atlas via Ch 6, CIAAW)",
+  "retrieved": "2026-12-02"
+ },
+ "naa.Q0.Au-197": {
+  "value": 15.712113532691331,
+  "unit": "-",
+  "note": "Q0 = I0/sigma0 at alpha = 0, E_Cd = 0.5 eV; Hogdahl convention (phi_th = n_th v0 sub-cadmium); I0 includes the 1/v tail; library values (not resonance-rebuilt); a selection inside one evaluated compilation, not computed here",
+  "tag": "a",
+  "source": "Ch 6 data: Atlas 2006 via Pritychenko and Mughabghab 2012",
+  "retrieved": "2026-12-02"
+ },
+ "naa.Q0.Co-59": {
+  "value": 1.9903173749327596,
+  "unit": "-",
+  "note": "Q0 = I0/sigma0 at alpha = 0, E_Cd = 0.5 eV; Hogdahl convention (phi_th = n_th v0 sub-cadmium); I0 includes the 1/v tail; library values (not resonance-rebuilt); a selection inside one evaluated compilation, not computed here",
+  "tag": "a",
+  "source": "Ch 6 data: Atlas 2006 via Pritychenko and Mughabghab 2012",
+  "retrieved": "2026-12-02"
+ },
+ "naa.Q0.Mn-55": {
+  "value": 1.0029940119760479,
+  "unit": "-",
+  "note": "Q0 = I0/sigma0 at alpha = 0, E_Cd = 0.5 eV; Hogdahl convention (phi_th = n_th v0 sub-cadmium); I0 includes the 1/v tail; library values (not resonance-rebuilt); a selection inside one evaluated compilation, not computed here",
+  "tag": "a",
+  "source": "Ch 6 data: Atlas 2006 via Pritychenko and Mughabghab 2012",
+  "retrieved": "2026-12-02"
+ },
+ "naa.Q0.Mo-98": {
+  "value": 51.53846153846154,
+  "unit": "-",
+  "note": "Q0 = I0/sigma0 at alpha = 0, E_Cd = 0.5 eV; Hogdahl convention (phi_th = n_th v0 sub-cadmium); I0 includes the 1/v tail; library values (not resonance-rebuilt); a selection inside one evaluated compilation, not computed here",
+  "tag": "a",
+  "source": "Ch 6 data: Atlas 2006 via Pritychenko and Mughabghab 2012",
+  "retrieved": "2026-12-02"
+ },
+ "naa.Q0.Zn-64": {
+  "value": 1.7341772151898736,
+  "unit": "-",
+  "note": "Q0 = I0/sigma0 at alpha = 0, E_Cd = 0.5 eV; Hogdahl convention (phi_th = n_th v0 sub-cadmium); I0 includes the 1/v tail; library values (not resonance-rebuilt); a selection inside one evaluated compilation, not computed here",
+  "tag": "a",
+  "source": "Ch 6 data: Atlas 2006 via Pritychenko and Mughabghab 2012",
+  "retrieved": "2026-12-02"
+ },
+ "naa.bias_Co_over_Au.in-core.hogdahl": {
+  "value": 0.04413186431073579,
+  "unit": "fraction",
+  "note": "(w_est/w_true - 1), base: the true mass-fraction ratio; Hogdahl k0 route with the LIBRARY data set (library k0 and library Q0) and nominal f = 5.4 (phi_th = n_th v0), alpha = 0; truth = direct integral of the Chapter 6 in-core spectrum, built from the resonance-REBUILT cross sections, so the library set carries a data offset (about 1.1 percentage points against the rebuilt set); computed (tag m); inputs: k0 and Q0 tag a, f tag c, composite spectrum of Ch 6 tag c",
+  "tag": "m",
+  "source": "Ch 6 direct integral over the composite spectrum vs the k0 formula",
+  "retrieved": "2026-12-02"
+ },
+ "naa.bias_Co_over_Au.in-core.hogdahl_rebuilt": {
+  "value": 0.03321069973341362,
+  "unit": "fraction",
+  "note": "(w_est/w_true - 1), base: the true mass-fraction ratio; Hogdahl k0 route with the REBUILT data set (k0 = 1.31481 from the rebuilt sigma0, rebuilt Q0) and nominal f = 5.4; the same data set as the truth, so the difference to the Westcott key is physics (flux convention), not data; computed (tag m); inputs: rebuilt cross sections tag a, f tag c, composite spectrum of Ch 6 tag c",
+  "tag": "m",
+  "source": "Ch 6 direct integral over the composite spectrum vs the k0 formula",
+  "retrieved": "2026-12-02"
+ },
+ "naa.bias_Co_over_Au.in-core.westcott": {
+  "value": -0.0006632195526351525,
+  "unit": "fraction",
+  "note": "(w_est/w_true - 1), base: the true mass-fraction ratio; Westcott route (g, s0, r; phi_W = n v0) on the resonance-REBUILT data set (its k0 is 1.31481, not the library 1.31711), same truth; computed (tag m); inputs: rebuilt cross sections tag a, composite spectrum of Ch 6 tag c",
+  "tag": "m",
+  "source": "Ch 6 direct integral over the composite spectrum vs the k0 formula",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.N30_per_cm3": {
+  "value": 1.5355558350811397e+21,
+  "unit": "cm-3",
+  "note": "Si-30 atoms per cm3 of natural silicon, density 2.33 g/cm3 (NIST), Si-30 atom fraction 3.0735 % (ENSDF; CIAAW interval 3.037 to 3.110 %); computed from evaluated data (tag m); inputs density, abundance, atomic weight all tag a",
+  "tag": "m",
+  "source": "NIST density; ENSDF abundance via LiveChart; CIAAW atomic weight",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.P31_per_cm3_per_thermal_fluence": {
+  "value": 0.00016430447435368195,
+  "unit": "cm-3 per (n cm-2)",
+  "note": "phosphorus atoms per cm3 per unit thermal fluence phi_th t (n_th v0 basis), thermal capture only: N30 sigma0, per cm3 of natural silicon at 2.33 g/cm3 (Si, not SiO2); multiply by the epithermal factor 1 + Q0/f of the position; no burn-up, no P-31 capture; computed (tag m); inputs N30 and sigma0 tag a",
+  "tag": "m",
+  "source": "built from evaluated data (data/nuclear*.yml, ENSDF, Atlas via Ch 6, CIAAW)",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.thermal_fluence.rho_100_ohm_cm.thermal_only": {
+  "value": 2.8138856676562048e+17,
+  "unit": "n cm-2",
+  "note": "thermal fluence phi_th t for 100 ohm cm n-type, thermal capture only (epithermal factor 1); electron mobility 1350 cm2/(V s) is a teaching value; computed (tag m); inputs: sigma0 and N30 tag a, mobility and target resistivity tag c",
+  "tag": "m",
+  "source": "Chapter 31 model; mobility tag c (open item)",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.epi_factor.graphite_row": {
+  "value": 1.0185,
+  "unit": "-",
+  "note": "1 + Q0/f of Si-30 at the Chapter 26 graphite-row position (f = 60), g = 1; multiplies the thermal production rate; Hogdahl convention; computed (tag m): Q0 = 1.11 tag a (measured, k0 data base; not the Atlas 5.89), f tag c (Ch 6 teaching value A-100 read through the Ch 26 key)",
+  "tag": "m",
+  "source": "Ch 6 teaching f via Ch 26 position key",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.t_irr_h.rho_100_ohm_cm.graphite_row": {
+  "value": 1.2790621955200117,
+  "unit": "h",
+  "note": "irradiation time to 100 ohm cm at the Chapter 26 graphite-row phi_th, epithermal part included; time at flux, excludes loading and wait; computed (tag m); inputs: phi_th and f tag c (Ch 26 key), sigma0 and N30 tag a, mobility and target resistivity tag c",
+  "tag": "m",
+  "source": "Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.Si31_over_final_P_at_EOB.rho_100_ohm_cm.graphite_row": {
+  "value": 0.8484134971415245,
+  "unit": "-",
+  "note": "Si-31 atoms at end of irradiation over the phosphorus that exists after full decay (base: final phosphorus); (1 - e^{-lam t})/(lam t); computed (tag m); inputs: lam tag a (ENSDF), t_irr tag m",
+  "tag": "m",
+  "source": "Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.wait_h.rho_100_ohm_cm.graphite_row.residual_1em3": {
+  "value": 25.495480006149492,
+  "unit": "h",
+  "note": "waiting after end of irradiation until the Si-31 left is 0.001 of the final phosphorus (base: final phosphorus); computed (tag m); inputs: lam tag a, residual fraction 0.001 tag c, t_irr tag m",
+  "tag": "m",
+  "source": "Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.diffusion_length_Si_cm": {
+  "value": 20.709988895259798,
+  "unit": "cm",
+  "note": "L = sqrt(D/Sigma_a) of silicon for the n v0 balance: D = (vbar/v0)/(3 Sigma_tr), Sigma_a at 2200 m/s, mean cosine 2/(3A); natural Si at 2.33 g/cm3, inlet T; computed (tag m); inputs: Sears cross sections and density tag a, inlet T tag b",
+  "tag": "m",
+  "source": "Sears 1992 via Ch 6 + Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.axis_over_surface.diameter_15_cm": {
+  "value": 0.9680009718696008,
+  "unit": "-",
+  "note": "thermal flux on the axis over the flux at the surface of a 15 cm ingot (infinite length, surface flux fixed; base: surface flux); scattering of POWDER silicon, so an upper estimate of the dip: a single crystal scatters less and IAEA-TECDOC-1681 gives under 2 % for this diameter; computed (tag m); inputs: L_dif tag m, ingot radius 7.5 cm tag c",
+  "tag": "m",
+  "source": "Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.end_over_centre.length_40_cm": {
+  "value": 0.6772815716257411,
+  "unit": "-",
+  "note": "cos(pi (l/2)/H_e) with H_e = 60 + 2 x 8 cm (Chapter 10); end flux over centre flux of a 40 cm ingot centred on the midplane (base: centre); computed (tag m); inputs: active height and savings tag b (ANL/TECDOC-233), ingot length 40 cm tag c",
+  "tag": "m",
+  "source": "Chapter 10 benchmark values + Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.mean_over_centre.length_40_cm": {
+  "value": 0.88991513822242,
+  "unit": "-",
+  "note": "mean flux over a 40 cm ingot centred on the midplane over the centre flux, same assumed cosine as ntd.end_over_centre; sin(x)/x, x = pi l/(2 H_e); computed (tag m); inputs: active height and savings tag b, ingot length tag c",
+  "tag": "m",
+  "source": "Chapter 10 benchmark values + Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "ntd.Q0.Si-30": {
+  "value": 1.11,
+  "unit": "-",
+  "note": "Q0 = I0/sigma0 of Si-30 measured in reactors, alpha = 0, E_Cd = 0.55 eV of the k0 convention; used by every ntd.* and alloc.* key of this chapter; the Atlas 2006 prints I0 = 0.63 b (Q0 5.89), which needs one more strong resonance; n_TOF does not see the one that JENDL-5 has at 2.35 keV",
+  "tag": "a",
+  "source": "k0 Nuclear Data Sub-Committee data base, 2019-04-04 (file opened 2026-12-23)",
+  "retrieved": "2026-12-02"
+ },
+ "radiography.image_over_inlet.LD_100": {
+  "value": 6.25e-06,
+  "unit": "-",
+  "note": "phi_image/phi_inlet = 1/(16 (L/D)^2), circular aperture, uniform isotropic inlet, L >> D; computed (tag m); input: L/D = 100 tag c",
+  "tag": "m",
+  "source": "Chapter 31 derivation (solid angle)",
+  "retrieved": "2026-12-02"
+ },
+ "radiography.phi_image.LD_100.graphite_row": {
+  "value": 375000000.0,
+  "unit": "n cm-2 s-1",
+  "note": "phi_th (n_th v0) of the graphite row times 1/(16 (L/D)^2); a geometric REFERENCE value, neither ceiling nor floor (the geometric term is known: +1 % at L/D = 5; forward anisotropy of the inlet raises the coefficient and wall loss lowers it, both unmeasured; no scatter, no filter loss); computed (tag m); inputs: inlet phi_th tag c (Ch 26 key), L/D = 100 tag c",
+  "tag": "m",
+  "source": "Ch 26 position key + Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "radiography.unsharpness_mm.LD_100.gap_2_cm": {
+  "value": 0.2,
+  "unit": "mm",
+  "note": "geometric unsharpness U_g = l/(L/D) for sample-to-detector distance 2 cm; computed (tag m); inputs: gap 2 cm and L/D = 100 tag c",
+  "tag": "m",
+  "source": "Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "beam.Bi_filter.thermal_transmission_best.10_cm": {
+  "value": 0.9905512768414749,
+  "unit": "-",
+  "note": "best case for a single crystal: absorption only, coherent scattering ignored (the polycrystal worst case is 0.076); base: unfiltered beam; inputs NIST sigma_a and density tag a; computed (tag m) under an idealised single-crystal model",
+  "tag": "m",
+  "source": "NIST NCNR n-lengths (Sears 1992), NIST density",
+  "retrieved": "2026-12-02"
+ },
+ "beam.Bi_filter.gamma_transmission.1_MeV.10_cm": {
+  "value": 0.0008836179252610407,
+  "unit": "-",
+  "note": "narrow-beam attenuation of 1 MeV photons, no build-up (optimistic); base: unfiltered photon beam; computed (tag m); input NIST mu/rho and density tag a, filter length 10 cm tag c; optimistic model",
+  "tag": "m",
+  "source": "NIST XrayMassCoef Z = 83 + Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "alloc.per_position_cycle.NTD_kg.rho_30_ohm_cm.graphite_row": {
+  "value": 3019.913980291074,
+  "unit": "kg",
+  "note": "silicon one graphite-row position can irradiate in one cycle at the mean target 30 ohm cm, mid-place flux used for the whole ingot and every ingot counted, also those whose ends would fail a wish of uniformity (mean flux: ntd.mean_over_centre), 16.5 kg ingots of undoped natural-isotope monocrystalline silicon (Si, not SiO2), 1 h turnaround; phi_th of the Ch 26 key; same number as alloc.break_even_weight.beam_tube_2 but a different quantity (kg here, value units there), equal only while the NTD weight is 1 per kg; computed (tag m); inputs: phi_th and f tag c (Ch 26 key), cycle length computed by Ch 14 from tag b ANL inputs (tag m), target resistivity, mobility, ingot mass and turnaround tag c",
+  "tag": "m",
+  "source": "Chapter 31 model on Ch 26 position",
+  "retrieved": "2026-12-02"
+ },
+ "alloc.per_position_cycle.NAA_batches.graphite_row": {
+  "value": 137.62285714285716,
+  "unit": "batches",
+  "note": "6 h irradiation + 1 h turnaround per long NAA batch in one graphite-row position over one 40.14 d cycle; one batch = one occupancy of the position by an NAA load (the number of samples per batch is not modelled, so the key cannot be converted to samples); computed (tag m); inputs: 6 h and 1 h tag c, cycle length tag m",
+  "tag": "m",
+  "source": "Chapter 31 model on Ch 26 position",
+  "retrieved": "2026-12-02"
+ },
+ "alloc.trap_share_used_by_isotopes.ch5_demand_basis": {
+  "value": 0.015278181087914403,
+  "unit": "fraction",
+  "note": "sum of Chapter 26 demand.*.share_of_trap for Lu-177, I-131 and Cu-64 on the Ch 5 dose basis (NOT the Ch 25 weekly exercise inputs); each share is measured against the trap capacity for THAT isotope alone (Ch 26: all capsules of one cycle with the whole trap given to it), so the shares are fractions of one shared resource and add, provided the trap sites are divisible and interchangeable and mixing the three schedules is free; computed (tag m); inputs: the three Ch 26 share_of_trap keys, each as tagged in Chapter 26",
+  "tag": "m",
+  "source": "Ch 26 hand-over, read by name",
+  "retrieved": "2026-12-02"
+ },
+ "alloc.shadow_price.position_cycle.baseline": {
+  "value": 2800.0,
+  "unit": "value units",
+  "note": "value per position at the LP optimum with a fractional number of tubes; at this optimum the beam tube is the marginal user, so the value equals the beam weight exactly (an input reappearing, not an independent result); if the beam weight changes it follows one-for-one until another user becomes marginal; computed (tag m); inputs: weights tag c; scenario baseline: register ch31.allocation (weights are the decision owner's, not prices)",
+  "tag": "m",
+  "source": "Chapter 31 model (scipy HiGHS)",
+  "retrieved": "2026-12-02"
+ },
+ "alloc.break_even_weight.beam_tube_1.baseline": {
+  "value": 2370.5615017414093,
+  "unit": "value units",
+  "note": "beam weight per position-cycle above which the FIRST tube beats none; computed (tag m); inputs: weights tag c; scenario baseline: register ch31.allocation (weights are the decision owner's, not prices)",
+  "tag": "m",
+  "source": "Chapter 31 model",
+  "retrieved": "2026-12-02"
+ },
+ "alloc.break_even_weight.beam_tube_2.baseline": {
+  "value": 3019.913980291072,
+  "unit": "value units",
+  "note": "beam weight per position-cycle above which the SECOND tube beats one; numerically equal to alloc.per_position_cycle.NTD_kg only because the NTD weight is exactly 1 value unit per kg (different quantity, different unit; the equality breaks when that weight is not 1); computed (tag m); inputs: weights tag c; scenario baseline: register ch31.allocation (weights are the decision owner's, not prices)",
+  "tag": "m",
+  "source": "Chapter 31 model",
+  "retrieved": "2026-12-02"
+ }
+}

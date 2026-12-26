@@ -1,0 +1,27 @@
+# Chapter 70 overlay of the Homayoun register (group cdr70, tag c): the teaching inputs of this chapter's own small models.
+# Every number of the report itself is READ BY NAME from the studio that owns it; none is created here.
+# Ledger ids A-1380 ... A-1389 (used: A-1380 ... A-1385); open items U-690 ... U-699 (used: U-690, U-691).
+#   U-690  the size of the last page: another choice of the eleven numbers gives another "largest"; the chapter says which
+#          number would take its place, but no reader panel chose the page.
+#   U-691  the places where one input is typed more than once were found by reading the register files for the value 250 with the
+#          unit MBq and for two results of it; a copy written inside a program or a text would not be found.
+
+cdr70:
+  title_fa: "مقدارهای آموزشی فصل ۷۰: زنجیره دستی، جلسه بازبینی و مثال‌ها"
+  four_box:
+    {value: {flow_m3_s: 2.0, dp_Pa: 1000.0, eff: 0.5, other_kW: 16.0, hours: 96.0, fuel_L_per_kWh: 0.25, tank_L: 500.0}, unit: "m3/s, Pa, -, kW, h, L/kWh, L", tag: c,
+     name_fa: "زنجیره دستی با چهار حلقه: جریان هوا، افت فشار، بازده بادزن، بارهای دیگر، ساعت‌های کار دیزل، مصرف سوخت و حجم مخزن", ledger: A-1380,
+     note: "round numbers chosen for a hand calculation; not the fan, the diesel or the tank of any other chapter"}
+  change:
+    {value: 0.10, unit: "-", tag: c, name_fa: "تغییر نسبی ورودی در همه معماهای فصل", ledger: A-1381}
+  review:
+    {value: {first: 18, second: 15, both: 10}, unit: count, tag: c, name_fa: "یافته‌های دو بازبین جدا از هم در جلسه بازبینی و یافته‌های مشترک", ledger: A-1382, note: "invented"}
+  week:
+    {value: {hours_per_sheet: 3.0, hours_per_pair: 0.5, people: 4, hours_per_person: 10.0}, unit: "h, h, count, h", tag: c,
+     name_fa: "هفته پیش از جلسه: ساعت بازخوانی یک برگه، ساعت مقایسه دو برگه، تعداد افراد و ساعت هر نفر", ledger: A-1383, note: "invented"}
+  examples:
+    {value: {x: 0.4, window_min: 18.0, more: 0.10, tvl_cm: 25.0, spare_cm: 3.0, slots: 20, patients: 18, need_a: 12.0, keep_a: 0.40, need_b: 13.2, keep_b: 0.44,
+             sheets: 9, opened: 2, linked_pairs: 5, first: 14, second: 12, both: 8}, unit: "-, min, -, cm, cm, count, count, GBq, -, GBq, -, count, count, count, count, count, count", tag: c,
+     name_fa: "عددهای پنج مثال حل‌شده فصل ۷۰", ledger: A-1384, note: "invented; TVL 25 cm is a round teaching value for concrete, not a design value"}
+  yield_band:
+    {value: [123.0, 151.0], unit: "GBq in one hour at 50 uA, end of bombardment", tag: b, name_fa: "بازه فعالیت هدف‌های آب اندازه‌گیری‌شده، پس از یک ساعت با ۵۰ میکروآمپر", ledger: A-1385, source: "measured targets of Chapter 29, as printed in Workshop 4 (chapters/31/_31-zz-ds4.qmd)", note: "the band only; not a statement about the target of the campus"}

@@ -1,0 +1,26 @@
+One change at a time: transmission over that of the parallel beam in air kerma
+n = 1000000 (beam), 6000000 (point); se in brackets
+
+concrete, 20 cm: B beam, air kerma 0.09237 (0.00013)
+  curve of the chapter 0.09231
+GATE fit over the curve of the chapter .. 1.140
+  GATE paper   point source alone    1.045 (0.008)
+  GATE paper   H*(10) alone          1.069 (0.002)
+  GATE paper   both                  1.123 (0.008)
+  own room     point source alone    1.034 (0.005)
+  own room     H*(10) alone          1.069 (0.002)
+  own room     both                  1.110 (0.005)
+
+Pb, 2 cm: B beam, air kerma 0.05503 (0.00007)
+  curve of the chapter 0.05479
+GATE fit over the curve of the chapter .. 0.901
+  GATE paper   point source alone    0.995 (0.004)
+  GATE paper   H*(10) alone          1.006 (0.002)
+  GATE paper   both                  1.000 (0.004)
+  own room     point source alone    0.995 (0.003)
+  own room     H*(10) alone          1.006 (0.002)
+  own room     both                  1.001 (0.003)
+
+own room, geometry alone: concrete added (cm) .. 0.22
+own room, both: concrete added (cm) .. 0.67
+H*(10) over air kerma, 511 keV (Sv/Gy) .. 1.231

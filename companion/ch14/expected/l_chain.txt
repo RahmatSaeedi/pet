@@ -1,0 +1,61 @@
+Heavy-metal chain of the average fresh element (10 MW share)
+flux amplitude (x ANL BOL shape) .. 0.7834
+U-238 atoms N28 .................. 3.9464e+24
+U-238 capture rate per atom r_c28 .. 3.2465e-10 1/s
+  share of r_c28, fast ........... 0.0450
+  share of r_c28, epithermal ..... 0.7763
+  share of r_c28, thermal ........ 0.1787
+Pu-239 absorption per atom r_a49 .. 2.4564e-08 1/s
+Pu-239 fast sigma_a (Lamarsh one-group fast) .. 2.11 b
+  omitted fast absorption per atom .. 1.8664e-10 1/s
+  as a share of r_a49 ............ 0.0076
+Pu-239 fission per atom r_f49 .... 1.7525e-08 1/s
+U-235 absorption per atom r_a25 .. 1.5471e-08 1/s
+mean life U-239, Np-239 .......... 33.83 min, 3.399 d
+delay U-238 capture -> Pu-239 .... 3.422 d
+equilibrium N49/N28 = r_c28/r_a49 .. 0.01322
+equilibrium Pu-239 per element ... 20.70 g
+time scale 1/r_a49 ............... 471 d
+
+Pu-239 per element (g): short-time, constant flux with burnout,
+chain model (Pu-239 only; Pu-239 + U-239 + Np-239)
+day  short  burnout  model  model+pre    B %
+---  -----  -------  -----  ---------  -----
+5    0.220    0.219  0.104      0.220   0.67
+10   0.439    0.435  0.296      0.440   1.34
+20   0.879    0.860  0.723      0.876   2.67
+40   1.758    1.685  1.579      1.736   5.33
+80   3.515    3.233  3.239      3.404  10.63
+160  7.031    5.961  6.345      6.528  21.11
+
+Cross sections behind the two rates (b), flux in 1e13 1/(cm2 s)
+group       flux  c U-238  a Pu-239  f Pu-239  f U-235
+----------  ----  -------  --------  --------  -------
+fast        8.85    0.165       0.0       0.0      1.5
+epithermal  4.14    6.095      53.1      33.3     25.2
+thermal     3.50    1.656     638.5     460.9    334.5
+
+Pu-239 per element (g) against published cell calculations
+B %  model  1.25 x prod, 1.7 x sigma    ANL    EIR
+---  -----  ------------------------  -----  -----
+10    3.04                      3.61   3.88   4.65
+30    8.79                      9.25   9.49  11.18
+50   13.57                     12.63  12.38  14.62
+EIR rows at 9.94, 29.29 and 48.36 %; printed masses at 50 % (Table 2-21):
+  OSGAE 12.30, ANL 12.17, INTERATOM 11.92, EIR 14.80, JAERI 9.13, CNEA 12.71
+Plutonium atoms and cross section, core at the end of the cycle
+weight                        N9/N5 model     ANL  a9/a5 ANL  model  factor
+----------------------------  -----------  ------  ---------  -----  ------
+every atom the same flux           0.0294  0.0301       2.70   1.59    1.70
+every element the same power       0.0347  0.0346       2.34   1.59    1.48
+a9/a5: absorptions per atom, Pu-239 over U-235; factor: ANL over model
+equilibrium Pu-239 with both corrections .. 15.2 g
+
+Other chain members in the model at 160 d (g per element)
+U-236 ............................ 13.62 g
+U-239 ............................ 0.001264 g
+Np-239 ........................... 0.1821 g
+Pu-239 ........................... 6.345 g
+Pu-240 ........................... 0.2881 g
+Pu-241 ........................... 0.06182 g
+Pu-242 ........................... 0.002124 g

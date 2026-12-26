@@ -1,0 +1,65 @@
+weight W = m g ................... 39.240 kN
+floor 2 peak acceleration (rigid skid) .. 0.8969 g
+vertical = 0.5 x horizontal ...... 0.4485 g
+
+model A: rigid plate bears on the concrete; rotation about its edge
+horizontal inertia force F ....... 35.195 kN
+weight less upward vertical ...... 21.643 kN
+overturning moment F h ........... 35.195 kN m
+restoring moment Wv B/2 .......... 17.314 kN m
+lever to the far anchor row ...... 1.500 m
+total tension .................... 11.921 kN
+tension per far anchor ........... 5.960 kN
+shear per anchor ................. 8.799 kN
+
+model B: anchors alone carry tension and compression
+tension per far anchor ........... 7.159 kN
+model B / model A ................ 1.2011
+acceleration at onset of uplift .. 0.5714 g
+acceleration at onset of sliding (no anchors) .. 0.3333 g
+
+sweep of the horizontal acceleration (rigid skid, model A)
+  a_h g    T kN   V kN   T/Tn   V/Vn   linear   ellipse
+   0.20   0.000  1.962   0.000  0.078    0.078     0.006
+   0.40   0.000  3.924   0.000  0.157    0.157     0.025
+   0.60   0.523  5.886   0.017  0.235    0.253     0.056
+   0.90   6.017  8.829   0.201  0.353    0.554     0.165
+   1.20  11.510 11.772   0.384  0.471    0.855     0.369
+   1.60  18.835 15.696   0.628  0.628    1.256     0.788
+   2.00  26.160 19.620   0.872  0.785    1.657     1.376
+   3.00  44.472 29.430   1.482  1.177    2.660     3.583
+
+flexible skid, 8 Hz: floor-2 spectrum at 8 Hz .. 1.6442 g
+T per far anchor ................. 19.645 kN
+V per anchor ..................... 16.130 kN
+linear interaction ............... 1.3000
+ellipse interaction .............. 0.8451
+T ratio flexible / rigid ......... 3.2960
+
+same skid, broadened floor spectrum (frequencies +-15 percent, envelope)
+broadened floor-2 spectrum at 8 Hz .. 1.7724 g
+T per far anchor ................. 21.992 kN
+V per anchor ..................... 17.387 kN
+linear interaction ............... 1.4285
+ellipse interaction .............. 1.0211
+
+skid frequency sweep: floor-2 spectrum (3 percent), model A
+  f Hz   a_h g    a_v g   T kN   V kN   I_lin  valid (a_v < 1)
+   5.0  1.4765  0.7382  16.573 14.484   1.132  yes
+   6.0  1.1204  0.5602  10.052 10.991   0.775  yes
+   8.0  1.6442  0.8221  19.645 16.130   1.300  yes
+  10.0  1.3824  0.6912  14.850 13.561   1.037  yes
+  15.0  0.9769  0.4884   7.424  9.583   0.631  yes
+  20.0  0.9330  0.4665   6.622  9.153   0.587  yes
+  30.0  0.9101  0.4550   6.202  8.928   0.564  yes
+
+horizontal acceleration at which each rule reaches 1 (rigid skid, model A)
+linear rule ...................... 1.3450 g
+ellipse rule ..................... 1.7577 g
+tension alone reaches 1 .......... 2.2097 g
+shear alone reaches 1 ............ 2.5484 g
+
+hierarchy of failure modes: steel first only if concrete is stronger
+ steel 30.0 concrete 45.0 kN, governs 30.0: steel yields (ductile)
+ steel 30.0 concrete 30.0 kN, governs 30.0: both together
+ steel 30.0 concrete 21.0 kN, governs 21.0: concrete breaks (brittle)

@@ -1,0 +1,64 @@
+% Chapter 4: the decay chains of the campus as a network. Parent on the
+% right, arrow to the daughter on the left; the number on an arrow is the
+% fraction b of the parent's decays that reach that daughter.
+% Half-lives and branchings: data/nuclear-data.yml + data/nuclear.d/ch04.yml
+% (ENSDF via NuDat 3); Mo-99 -> Tc-99m b = 0.876 is the chapter's derived value.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{nu/.style={minimum width=18mm, minimum height=10mm, inner sep=2pt, align=center},
+           hl/.style={font=\scriptsize, text=cInkB},
+           al/.style={font=\scriptsize, text=cInk, inner sep=1.5pt},
+           st/.style={blk, nu}, gen/.style={blkC, nu}, rx/.style={blkA, nu}}
+  % ---- row 1: Mo-99 -> Tc-99m -> Tc-99
+  \node[gen] (mo) at (10.5,0) {$^{99}\mathrm{Mo}$\\[-1pt]{\scriptsize $65.924\ \mathrm{h}$}};
+  \node[gen] (tcm) at (7,0) {$^{99m}\mathrm{Tc}$\\[-1pt]{\scriptsize $6.0072\ \mathrm{h}$}};
+  \node[gen] (tc) at (3.5,0) {$^{99}\mathrm{Tc}$\\[-1pt]{\scriptsize $2.11\times10^{5}\ \mathrm{a}$}};
+  \draw[flow] (mo) -- (tcm) node[midway, above, al] {$b=0.876$};
+  \draw[flow] (tcm) -- (tc) node[midway, above, al] {$\mathrm{IT}$};
+  \draw[flow] (mo.south) to[out=-162, in=-18] node[pos=0.5, below, al] {$1-b=0.124$} (tc.south);
+  % ---- row 2: Ge-68 -> Ga-68 -> Zn-68
+  \node[gen] (ge) at (10.5,-2.5) {$^{68}\mathrm{Ge}$\\[-1pt]{\scriptsize $270.95\ \mathrm{d}$}};
+  \node[gen] (ga) at (7,-2.5) {$^{68}\mathrm{Ga}$\\[-1pt]{\scriptsize $67.71\ \mathrm{min}$}};
+  \node[st] (zn) at (3.5,-2.5) {$^{68}\mathrm{Zn}$\\[-1pt]{\scriptsize پایدار}};
+  \draw[flow] (ge) -- (ga);
+  \draw[flow] (ga) -- (zn);
+  % ---- row 3: Sr-82 -> Rb-82 -> Kr-82, and the impurity Sr-85 -> Rb-85
+  \node[gen] (sr) at (10.5,-4.0) {$^{82}\mathrm{Sr}$\\[-1pt]{\scriptsize $25.35\ \mathrm{d}$}};
+  \node[gen] (rb) at (7,-4.0) {$^{82}\mathrm{Rb}$\\[-1pt]{\scriptsize $1.2575\ \mathrm{min}$}};
+  \node[st] (kr) at (3.5,-4.0) {$^{82}\mathrm{Kr}$\\[-1pt]{\scriptsize پایدار}};
+  \draw[flow] (sr) -- (rb);
+  \draw[flow] (rb) -- (kr);
+  \node[gen, densely dashed] (srf) at (10.5,-5.3) {$^{85}\mathrm{Sr}$\\[-1pt]{\scriptsize $64.849\ \mathrm{d}$}};
+  \node[st, densely dashed] (rbf) at (7,-5.3) {$^{85}\mathrm{Rb}$\\[-1pt]{\scriptsize پایدار}};
+  \draw[flow] (srf) -- (rbf) node[midway, below, al, text=c5] {ناخالصی};
+  % ---- row 4: Lu-177m and Yb-177 -> Lu-177 -> Hf-177
+  \node[rx] (yb) at (10.5,-6.6) {$^{177}\mathrm{Yb}$\\[-1pt]{\scriptsize $1.911\ \mathrm{h}$}};
+  \node[rx] (lum) at (10.5,-7.9) {$^{177m}\mathrm{Lu}$\\[-1pt]{\scriptsize $160.4\ \mathrm{d}$}};
+  \node[rx] (lu) at (7,-7.9) {$^{177}\mathrm{Lu}$\\[-1pt]{\scriptsize $6.6443\ \mathrm{d}$}};
+  \node[st] (hf) at (3.5,-7.9) {$^{177}\mathrm{Hf}$\\[-1pt]{\scriptsize پایدار}};
+  \draw[flow] (lum) -- (lu) node[midway, above, al] {$\mathrm{IT}\ 0.227$};
+  \draw[flow] (yb.west) -- (lu.north east);
+  \draw[flow] (lu) -- (hf);
+  \draw[flow] (lum.south) to[out=-162, in=-18] node[pos=0.5, below, al] {$\beta^-\ 0.773$} (hf.south);
+  % ---- row 5: Te-131m -> Te-131 -> I-131 -> Xe-131
+  \node[rx] (tem) at (10.5,-10.4) {$^{131m}\mathrm{Te}$\\[-1pt]{\scriptsize $33.25\ \mathrm{h}$}};
+  \node[rx] (te) at (7,-10.4) {$^{131}\mathrm{Te}$\\[-1pt]{\scriptsize $25.0\ \mathrm{min}$}};
+  \node[rx] (io) at (3.5,-10.4) {$^{131}\mathrm{I}$\\[-1pt]{\scriptsize $8.0252\ \mathrm{d}$}};
+  \node[st] (xe) at (0,-10.4) {$^{131}\mathrm{Xe}$\\[-1pt]{\scriptsize پایدار}};
+  \draw[flow] (tem) -- (te) node[midway, above, al] {$\mathrm{IT}\ 0.259$};
+  \draw[flow] (te) -- (io);
+  \draw[flow] (io) -- (xe);
+  \draw[flow] (tem.south) to[out=-162, in=-18] node[pos=0.5, below, al] {$\beta^-\ 0.741$} (io.south);
+  % ---- colour key (top left, empty corner)
+  \node[blkC, minimum width=5mm, minimum height=3.5mm, inner sep=0pt] (k1) at (0.9,-1.9) {};
+  \node[note, anchor=east] at ([xshift=-1.5mm]k1.west) {ژنراتور};
+  \node[blkA, minimum width=5mm, minimum height=3.5mm, inner sep=0pt, below=2.5mm of k1] (k2) {};
+  \node[note, anchor=east] at ([xshift=-1.5mm]k2.west) {رآکتور};
+  \node[blk, minimum width=5mm, minimum height=3.5mm, inner sep=0pt, below=2.5mm of k2] (k3) {};
+  \node[note, anchor=east] at ([xshift=-1.5mm]k3.west) {پایدار};
+  % ---- note
+  \node[note, anchor=north, text width=120mm] at (5.25,-12.2)
+    {پیکان از مادر به دختر؛ عدد روی پیکان کسر واپاشی‌هایی است که به آن دختر می‌رسد ($b$).};
+\end{tikzpicture}}
+\end{document}

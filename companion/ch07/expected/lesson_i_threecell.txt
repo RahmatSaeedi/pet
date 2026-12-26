@@ -1,0 +1,31 @@
+Water half-slab 15 cm, S = 1e6 1/(cm3 s), 3 cells, Marshak face
+cell width h ..................... 5.0 cm
+inner face coupling D/h .......... 0.03200 (no unit)
+Marshak face coupling ............ 0.056738 (no unit)
+absorption per cell Sa h ......... 0.09850
+source per cell S h .............. 5.000e+06 1/(cm2 s)
+
+Matrix rows (lower, diagonal, upper) and the Thomas sweep
+i     lower      diag     upper       c' i         d' i
+-  --------  --------  --------  ---------  -----------
+1   0.00000  0.130500  -0.03200  -0.245211  3.83142e+07
+2  -0.03200  0.162500  -0.03200  -0.206914  4.02581e+07
+3  -0.03200  0.187238   0.00000   0.000000  3.48156e+07
+
+i  x cm     phi hand    phi model    phi exact    error
+-  ----  -----------  -----------  -----------  -------
+1   2.5  4.99524e+07  4.99524e+07  5.00950e+07  -0.0028
+2   7.5  4.74620e+07  4.74620e+07  4.74606e+07  +0.0000
+3  12.5  3.48156e+07  3.48156e+07  3.17769e+07  +0.0599
+error = (phi hand - phi exact) / (S/Sa); S/Sa = 5.0761e+07
+leakage through the face ......... 1.9754e+06 1/(cm2 s)
+absorption, 3 cells .............. 1.3025e+07 1/(cm2 s)
+production S a/2 ................. 1.5000e+07 1/(cm2 s)
+
+Finer meshes (phi of the cell next to the face / (S/Sa))
+cells  h cm  phi last  exact there     leakage
+-----  ----  --------  -----------  ----------
+3      5.00    0.6859       0.6260  1.9754e+06
+6      2.50    0.4574       0.4202  2.3664e+06
+30     0.50    0.1792       0.1764  2.5532e+06
+300    0.05    0.1088       0.1088  2.5620e+06

@@ -1,0 +1,25 @@
+break-even values (one input at a time)
+choice      input   today  break-even  change %
+------  ---------  ------  ----------  --------
+cell          pga  0.2201      0.2337      +6.2
+cell       margin   6.614       6.038      -8.7
+cell         road    18.5       20.74     +12.1
+cell        limit    0.45      0.3449     -23.3
+cell      w_flood    0.25       0.228      -8.8
+cell     w_access    0.15      0.1776     +18.4
+cell      w_water     0.1      0.1402     +40.2
+cell    w_seismic     0.3      0.4274     +42.5
+land        ratio     3.5       2.694     -23.0
+layout          q      10       6.803     -32.0
+layout      q_mid      10       12.08     +20.8
+route        yoke     1.1       1.046      -4.9
+route   clearance     0.1     0.08186     -18.1
+growth  surcharge    0.15      0.4143    +176.2
+growth      place       0      0.4275
+fragment weights: 6 rows with the head
+fragment inputs: 18 rows with the head
+fragment price: 7 rows with the head
+fragment orders: 8 rows with the head
+fragment turn: 17 rows with the head
+fragment ledger: 9 rows with the head
+fragment cdr: 9 rows with the head

@@ -1,0 +1,23 @@
+% Chapter 40, design studio DS-VI: one event through six stations, four sheets.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize,
+    st/.style={draw=c1, fill=c1!8, line width=0.6pt, rounded corners=2pt, text width=33mm, minimum height=15mm, align=center, text=cInk},
+    sh/.style={draw=cInkB, fill=cFill, line width=0.6pt, rounded corners=2pt, text width=33mm, minimum height=9mm, align=center, text=cInk}]
+  \node[st] (a) at (9.6,0) {\textbf{کار ۱:} کدام کارکردها؟\\فصل‌های ۳۶ و ۳۷};
+  \node[st] (b) at (4.8,0) {\textbf{کار ۲:} چند بار؟\\فصل‌های ۳۶ تا ۳۸};
+  \node[st] (c) at (0,0) {\textbf{کار ۳:} چه مدت؟\\فصل‌های ۳۶ و ۳۷};
+  \node[st] (d) at (9.6,-3.4) {\textbf{کار ۴:} چند بار با هم؟\\فصل ۳۸};
+  \node[st, draw=c5, fill=c5!6] (e) at (4.8,-3.4) {\textbf{کار ۵:} چه بیرون می‌آید؟\\سناریوی جدا، فصل ۳۹};
+  \node[st] (f) at (0,-3.4) {\textbf{کار ۶:} کدام جمله؟\\فصل ۴۰};
+  \node[sh] (g) at (4.8,-6.2) {\textbf{کار ۷:} کدام عددها\\با هم نمی‌خوانند؟};
+  \node[sh] (h) at (0,-6.2) {\textbf{برگه ۴:} تصمیم و\\پرسش‌های باز};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+  \draw[flow] (c.south) ++(0.6,0) -- ++(0,-0.75) -| (d.north);
+  \draw[flow] (c.south) ++(-0.6,0) -- ++(0,-1.85);
+  \draw[flowinfo, draw=c5] (d) -- (e);
+  \draw[flow] (f) -- (h); \draw[flow] (g) -- (h);
+  \draw[flow] (e) -- (g);
+  \node[note, text=c5!80!black] at (7.2,-4.75) {این پیوند را\\هیچ فصلی نساخته است};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,55 @@
+% Chapter 8: the four-group picture. The energy axis (top 20 MeV, bottom 0;
+% schematic, not to scale) is cut into four groups at 0.821 MeV, 5.53 keV and
+% 0.625 eV (the chapter's four-group bounds). Fission neutrons enter groups 1
+% and 2 with the shares chi_g; scattering moves neutrons down from group to
+% group; every group loses neutrons by absorption and leakage; in the thermal
+% group a neutron can also gain energy (up-scattering).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{ml/.style={font=\small, text=cInk, inner sep=2pt},
+           sn/.style={font=\footnotesize, text=cInkB, align=center},
+           gl/.style={font=\small\bfseries, text=cInk},
+           sc/.style={-{Stealth[length=2mm]}, line width=0.9pt, draw=cInk},
+           ab/.style={-{Stealth[length=2mm]}, line width=0.9pt, draw=c5},
+           lk/.style={-{Stealth[length=2mm]}, line width=0.9pt, draw=cInkB, densely dashed},
+           fs/.style={-{Stealth[length=2.2mm]}, line width=1.0pt, draw=c1}}
+  % ---- bands
+  \fill[c2!9]  (2.6,6) rectangle (7.6,8);
+  \fill[c2!5]  (2.6,4) rectangle (7.6,6);
+  \fill[c4!7]  (2.6,2) rectangle (7.6,4);
+  \fill[c1!10] (2.6,0) rectangle (7.6,2);
+  \draw[cInkB, line width=0.6pt] (2.6,0) rectangle (7.6,8);
+  \foreach \y in {2,4,6} \draw[cInkB, line width=0.6pt] (2.6,\y) -- (7.6,\y);
+  % ---- energy axis and boundaries
+  \draw[cRule, line width=0.6pt, -{Stealth[length=2mm]}] (2.2,0) -- (2.2,8.7);
+  \node[ml, anchor=south] at (2.2,8.75) {انرژی};
+  \foreach \y/\t in {8/20\ \mathrm{MeV}, 6/0.821\ \mathrm{MeV}, 4/5.53\ \mathrm{keV}, 2/0.625\ \mathrm{eV}, 0/0}
+    \draw[cRule, line width=0.5pt] (2.2,\y) -- (2.08,\y)
+      node[left, font=\footnotesize, text=cInkB] {$\t$};
+  % ---- group names
+  \node[gl] at (5.1,7.45) {گروه ۱};
+  \node[gl] at (5.1,5.45) {گروه ۲};
+  \node[gl] at (5.1,3.45) {گروه ۳};
+  \node[gl] at (5.1,1.45) {گروه ۴};
+  % ---- absorption (sideways, inside each group) and leakage (out of the group)
+  \foreach \yc in {7,5,3,1} {
+    \draw[ab] (4.5,\yc-0.25) -- (5.4,\yc-0.25);
+    \node[sn, anchor=west] at (5.45,\yc-0.25) {جذب};
+    \draw[lk] (7.6,\yc-0.55) -- (8.6,\yc-0.55) node[midway, below, sn] {نشت};
+  }
+  % ---- down-scattering between neighbouring groups
+  \foreach \g/\h/\y in {1/2/6, 2/3/4, 3/4/2} {
+    \draw[sc] (3.15,\y+0.6) to[bend right=55] (3.15,\y-0.6);
+    \node[ml, anchor=west, fill=white, fill opacity=0.85, text opacity=1, inner sep=1pt]
+      at (3.35,\y) {$\Sigma_{s,\g\to\h}$};
+  }
+  % ---- up-scattering inside the thermal group
+  \draw[sc, draw=c3] (7.0,0.15) -- (7.0,1.15);
+  \node[sn, anchor=east] at (6.9,0.4) {افزایش انرژی در پراکندگی};
+  % ---- fission source
+  \node[blkA, minimum width=20mm] (fis) at (11.1,6.4) {شکافت};
+  \draw[fs] (fis.west) -- (7.6,7.4) node[pos=0.45, above, ml] {$\chi_1$};
+  \draw[fs] (fis.west) -- (7.6,5.4) node[pos=0.45, below, ml] {$\chi_2$};
+\end{tikzpicture}}
+\end{document}

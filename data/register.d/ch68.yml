@@ -1,0 +1,78 @@
+# Chapter 68 overlay of the Homayoun register (adds keys only). Group decom68 (tag c throughout):
+# TEACHING values of Chapter 68 (decommissioning and end of life): component schedule, trace contents,
+# cross sections the book does not hold, concrete coupling, reference concentrations, packing,
+# relative cost, funding, records, cutting geometry, final survey.
+# Ledger ids A-1340 ... A-1354 used (A-1353, A-1354 added 2026-12-24) (primary block A-1340 ... A-1359; no overflow id used).
+#
+# PROVENANCE, stated once and plainly: only A-1343 (cross sections), A-1354 and the cobalt range of A-1349 were read
+# from a document. Every other number is an INVENTED classroom value (tag c), and the prose never attributes any of them to a
+# standard, a regulator, a vendor, a drawing or a cost database. What this chapter READS, by name, from
+# other chapters (never restated): Chapter 14 (cycle, full-power days, elements per year, fissions per MWd),
+# Chapter 22 (decay heat of one standard element, the ENDF/B-VIII.0 summation), Chapter 24 (304L, Al-6061 and Be
+# properties, the position fluxes, tritium in beryllium, the water-to-wall attenuation, the 40-year life, the
+# 0.05 discount rate), Chapter 25 (the activation growth function), Chapter 32 (the air-kerma-rate constants
+# gammaK.Co-60 and gammaK.Cs-137_with_Ba-137m, spent-fuel photon power), Chapter 33 (water attenuation and
+# buildup, the same producer for both), Chapter 59 (concrete traces, the Eu-152 constants, the activation
+# functions), Chapter 30 (the detection-limit method).
+# NOT read: Chapter 35. Its value of collective dose (alpha per person-Sv) was listed here and in six places in
+# the prose as an input, and no program ever consumed it: this chapter builds no collective dose and converts no
+# person-Sv into money. The 0.05 discount rate is Chapter 24's own, read by name with the 40 a horizon.
+# Nothing below is a design value, a limit, a clearance level, a cost price or an adequacy claim.
+#
+# Open items of this chapter (U-670 ... U-679, no overflow id used):
+#   U-670  no decommissioning standard or guide was opened (IAEA GSR Part 6 and its safety guides, national
+#          rules): every mention is a pointer. No classification limit, clearance level or waste acceptance
+#          criterion of any country was read.
+#   U-671  thermal cross sections of Fe-54, Ni-62, Ni-63, C-13 and N-14 are read since 2026-12-24 (NIST table and
+#          the Atlas as quoted in arXiv:1208.2879); open: Ni-63 is 24.4 b there and 1.5 b in the evaluations. The epithermal addition is NEGLECTED for them; for Co-59, which
+#          the book does hold, it is +37 percent in core (printed), so the neglect is not small.
+#   U-672  trace contents (Co in 304L and Al, N in graphite) are invented; no material certificate was read.
+#   U-673  component masses, positions and flux factors are invented; no drawing of any reactor was read.
+#   U-674  the thermal flux at the pool-wall concrete is taken equal to the fast flux (base since 2026-12-24) from
+#          Chapter 24; no transport run was made and the book holds no thermal flux at the wall.
+#   U-675  the reference concentrations that sort the waste are classroom values chosen to show the
+#          sum-of-fractions mechanics; they are NOT clearance levels, class limits or acceptance criteria.
+#   U-676  the relative cost parameters (hours per tonne, disposal per cubic metre, surveillance) are
+#          invented and in relative units; no cost database or estimate was read; the estimating machinery is
+#          Chapter 69.
+#   U-677  the funding parameters and the governance options are generic; no national funding rule was read.
+#   U-678  the record-loss rate, the trace-content range without records and the measurement spread are invented.
+#   U-679  the cutting geometry (point source seen through a water column) and its reference rate are
+#          classroom values; no work plan or procedure is given or implied.
+decom68:
+  title_fa: "مقدارهای آموزشی فصل ۶۸ (کاراندازی و پایان عمر)"
+  deferral_grid:
+    {value: [0, 5, 10, 30, 50, 100], unit: a, tag: c, name_fa: "مدت‌های تعویق آموزشی میان خاموشی نهایی و آغاز برچیدن", ledger: A-1340, note: "a grid for comparison, not a recommended period; the reader of a real plan chooses from its own inventory"}
+  components:
+    {value: {grid: {material: "304L", mass_kg: 1200.0, position: 1, flux_factor: 0.20},
+             tubes: {material: "304L", mass_kg: 500.0, position: 2, flux_factor: 0.10},
+             reflbox: {material: "Al6061", mass_kg: 600.0, position: 2, flux_factor: 1.0},
+             graphite: {material: "graphite", mass_kg: 1360.0, position: 2, flux_factor: 1.0},
+             beryllium: {material: "Be", mass_kg: 370.0, position: 2, flux_factor: 1.0}},
+     unit: "kg, index into spectra06.positions (1 = in-core, 2 = graphite reflector), -", tag: c, name_fa: "جدول آموزشی قطعه‌های فعال‌شده: ماده، جرم، جایگاه شار (شماره اندیس در spectra06) و ضریب شار موضعی نسبت به جایگاه", ledger: A-1341, note: "invented masses of a generic pool-type research reactor; no drawing was read (U-673); the Be mass is 0.2 m3 times the Chapter 24 density; the graphite mass is 0.8 m3 times hrr.graphite_density; the Be reflector flux is NOT this table's but Chapter 24's own"}
+  impurities:
+    {value: {co_wppm_304L: 500.0, co_wppm_Al6061: 10.0, n_wppm_graphite: 20.0}, unit: "wppm (mass)", tag: c, name_fa: "ناخالصی‌های آموزشی سازنده محصولات فعال‌سازی: کبالت در فولاد و آلومینیم، نیتروژن در گرافیت", ledger: A-1342, note: "recalled order of magnitude, no certificate read (U-672); cobalt in stainless steel is the largest single lever on the long-term gamma field and the range assumed without records is in A-1349"}
+  xs_recalled:
+    {value: {fe54_ng_b: 2.25, ni62_ng_b: 14.5, n14_np_b: 1.83, c13_ng_b: 0.00137, ni63_ng_b: 24.4}, unit: b, tag: b, name_fa: "سطح مقطع‌های حرارتی از جدول‌های منتشرشده: Fe-54(n,g)، Ni-62(n,g)، N-14(n,p)، C-13(n,g)، Ni-63(n,g)", source: "NIST Center for Neutron Research, neutron scattering lengths and cross sections (Fe-54 2.25(18), Ni-62 14.5(3), C-13 0.00137(4), N-14 absorption 1.91(3)); Mughabghab, Atlas of Neutron Resonances, as quoted in arXiv:1208.2879 (Fe-54 2.25(18), Ni-62 14.9(3), Ni-63 24.4(30)); both read 2026-12-24", ledger: A-1343, note: "N-14(n,p) 1.83 is the absorption of 1.91 less about 0.08 b of (n,g), the last from memory; Ni-63: the Atlas value 24.4, while ENDF/B-VII.1, JEFF and JENDL evaluations in the same table hold 1.5 (it moves our Ni-63 by 7 per cent); thermal only, the epithermal addition is neglected (U-671). The key name xs_recalled is history"}
+  concrete:
+    {value: {base_gap_cm: 100.0, area_m2: 60.0, active_fraction: 0.5, kappa_th_over_fast: 1.0, kappa_sweep: [0.05, 0.2, 1.0, 5.0], reference_Bq_g: 1.0, relax_cm: 11.0}, unit: "cm, m2, -, -, -, Bq/g, cm", tag: c, name_fa: "پیوند آموزشی بتن حفاظ استخر: ژرفای آب تا دیوار در حالت پایه، سطح درون‌دیواره، سهم سطحی که شار را می‌بیند، نسبت شار حرارتی به شار سریع در رویه بتن، و غلظت مرجع", ledger: A-1344, note: "kappa is a classroom ratio of thermal flux to the Chapter 24 fast flux at the concrete face; no transport run (U-674); base 1.0 since 2026-12-24 (0.05 before): water makes slow neutrons out of fast ones and behind a metre of water the slow ones are usually the more numerous, a two-group estimate of the review gave about 5; the reference concentration is the same classroom 1 Bq/g that Chapter 59 uses and is not a clearance level; relax_cm (2026-12-24) is the 1/e length of the activity in concrete, a round value chosen beside 10.8 cm (Eu-152 between 24 and 55 cm in Table 5.4 of NUREG/CR-3474, a calculation for a power reactor) and 9 to 11 cm (1/Sigma_R of Chapter 33); the first draft used 5.21 cm, the fall of the FAST flux"}
+  reference_concentration:
+    {value: {Co-60: 1.0, Mn-54: 1.0, Fe-55: 1000.0, Ni-63: 100.0, Ni-59: 100.0, H-3: 100.0, C-14: 10.0, Eu-152: 1.0, Cs-137: 1.0, class_decades: [1.0, 100.0, 10000.0]}, unit: "Bq/g, sum of fractions", tag: c, name_fa: "غلظت‌های مرجع آموزشی برای مرتب‌کردن پسماند با جمع کسرها و مرز دهه‌ای چهار رده آموزشی", ledger: A-1345, note: "NOT clearance levels, NOT class limits (U-675): chosen only so that weak beta emitters weigh less per becquerel than a hard gamma emitter, to show how the sum of fractions behaves"}
+  packing:
+    {value: {steel_in_container: 0.30, graphite_in_container: 0.45, aluminium_in_container: 0.30, beryllium_in_container: 0.30, concrete_rubble: 0.60}, unit: "-", tag: c, name_fa: "کسر پرشدن آموزشی ظرف: چگالی توده تقسیم بر چگالی جامد برای قطعه‌های بریده", ledger: A-1346, note: "invented bulk fractions; waste volume = mass / (density x fraction)"}
+  cost:
+    {value: {hours_per_t: {A: 40.0, B: 120.0, C: 400.0, D: 1500.0}, rate_per_h: 1.0, disposal_per_m3: {A: 1.0, B: 20.0, C: 100.0, D: 400.0}, fixed_fraction: 0.25, surveillance_per_year: 0.004, escalation_per_year: 0.0}, unit: "relative cost units", tag: c, name_fa: "پارامترهای نسبی آموزشی هزینه: ساعت‌نفر بر تن در هر رده، نرخ ساعت، دفع بر مترمکعب در هر رده، سهم ثابت مدیریت، نگهبانی سالانه به‌صورت کسری از هزینه برچیدن فوری", ledger: A-1347, note: "relative units only, NOT prices, NOT a cost database (U-676); estimating classes, contingency and escalation machinery belong to Chapter 69"}
+  funding:
+    {value: {contribution_years_from: "ch24.concrete_years", rates: {chapter24_35: 0.05, chapter43: 0.07, chapter5: 0.08}, sigma_ln_cost: 0.35}, unit: "a, 1/a, -", tag: c, name_fa: "ورودی‌های آموزشی صندوق: افق پرداخت از عمر چهل‌ساله فصل ۲۴، سه نرخ تنزیل موجود در کتاب و پراکندگی لگاریتمی هزینه", ledger: A-1348, note: "the three rates are the book's own: 0.05 (Chapters 24 and 35), 0.07 (Chapter 43), 0.08 (Chapter 5); no single book-wide value exists and this chapter uses 0.05 as base because Chapters 24 and 35 are the chapters of this chapter's own inputs; sigma_ln_cost is invented (U-677)"}
+  records:
+    {value: {co_wppm_range_without_records: [229.0, 2570.0], co_relative_spread_with_certificate: 0.20, annual_loss_probability: 0.01, measurement_relative_sd: 0.15, sample_count_grid: [1, 4, 16, 64]}, unit: "wppm, -, 1/a, -", tag: c, name_fa: "ورودی‌های آموزشی سوابق: گستره کبالت بدون سابقه، پراکندگی با گواهی، احتمال سالانه از دست رفتن سابقه، پراکندگی اندازه‌گیری و شمار نمونه", ledger: A-1349, note: "the range is READ: eight Type 304 steels of nuclear grade, NUREG/CR-3474 Table 4.8 (tag b, opened 2026-12-24; the first draft had an invented 100 to 2000); log-uniform between its ends is our assumption; the other four are invented (U-678)"}
+  cutting:
+    {value: {reference_kerma_uGy_h: 10.0, water_depths_m: [0.5, 1.0, 1.5, 2.0, 3.0, 4.0], piece_mass_kg: 100.0, piece_source: "grid"}, unit: "uGy/h, m, kg", tag: c, name_fa: "هندسه آموزشی برش زیر آب: آهنگ مرجع کرما در جایگاه کارگر، ژرفای ستون آب، جرم قطعه و منبع آن", ledger: A-1350, note: "a compact piece seen as a point source through a vertical water column; the reference rate is a classroom value, not a limit and not an ALARA target (U-679); no procedure is implied"}
+  survey:
+    {value: {sample_masses_g: 100.0, relative_sd_between_samples: 0.60, confidence_z: 1.645, threshold_fraction: 0.5, gamma_efficiency: 0.01, gamma_yield: 0.9998, live_time_s: 3600.0, background_counts: [25.0, 250.0, 2500.0]}, unit: "g, -, -, -, -, -, s, counts", tag: c, name_fa: "ورودی‌های آموزشی بررسی نهایی: جرم هر نمونه، پراکندگی نسبی میان نمونه‌ها، ضریب اطمینان و سهم آستانه", ledger: A-1351, note: "invented (U-678); Chapter 30 supplies the detection-limit method, not these values"}
+  waiting:
+    {value: {wait_a: 30.0, r_base: 0.05}, unit: "a, 1/a", tag: c, name_fa: "مدت انتظار معما و نرخ جدول پول", ledger: A-1353, note: "invented for the puzzle of the chapter; not a recommended period"}
+  nureg3474:
+    {value: {co_mean_ppm: 1414.0, co_min_ppm: 229.0, co_max_ppm: 2570.0, n_co: 8, shroud_Ci_g: {Fe-55: 0.21, Co-60: 0.13, Ni-63: 0.018, Ni-59: 1.1e-4, Nb-94: 4.0e-7}, bioshield_depth_cm: [0.0, 10.0, 24.0, 55.0], bioshield_Eu152_Ci_g: [2.4e-7, 3.9e-7, 2.1e-7, 1.2e-8], bioshield_Co60_Ci_g: [2.2e-7, 3.6e-7, 1.7e-7, 9.2e-9], bioshield_H3_Ci_g: [5.0e-6, 8.3e-6, 4.4e-6, 2.5e-7]}, unit: "ppm by mass, -, Ci/g, cm", tag: b, name_fa: "مقدارهای خوانده‌شده از گزارش NUREG/CR-3474: کبالت هشت فولاد ۳۰۴، فعالیت محاسبه‌شده پوسته قلب و بتن حفاظ یک رآکتور قدرت", source: "Evans et al., NUREG/CR-3474 (1984), Tables 4.8, 5.1 and 5.4, read as page images 2026-12-24", ledger: A-1354, note: "cobalt contents are measured; the activities are calculations of that report (30 full power years in a 40 year history), not measurements"}
+  lifetime_plan:
+    {value: {strategy_note: "the plan is assumed to be revised at each periodic review; this chapter fixes no review period"}, unit: "", tag: c, name_fa: "فرض آموزشی درباره بازنگری برنامه کاراندازی", ledger: A-1352, note: "a statement of scope, not a number"}

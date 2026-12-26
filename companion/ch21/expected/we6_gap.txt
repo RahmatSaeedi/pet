@@ -1,0 +1,11 @@
+WE 21-6: a channel 0.10 mm narrower than nominal
+alpha 0.2: v ratio, F_bulk, F_h .. 0.9699  1.0795  1.0154
+alpha 0.25: v ratio, F_bulk, F_h .. 0.9678  1.0818  1.0172
+alpha 1.0: v ratio, F_bulk, F_h .. 0.9123  1.1476  0.9552
+Ch 20 network: F_bulk, velocity ratio .. 1.0782  0.9710
+F_h = v_ratio^-0.8 (t_h/t_n)^0.2 .. 1.0145
+hot channel with the narrow gap: T_out .. 55.43 C
+  Tw max (nominal gap) ........... 79.50 C
+  Tw max (narrow gap) ............ 80.52 C
+  ONB ratio nominal / narrow ..... 2.248 / 2.191
+  OFI ratio nominal / narrow ..... 3.663 / 3.397

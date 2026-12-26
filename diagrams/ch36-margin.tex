@@ -1,0 +1,21 @@
+% Chapter 36: four margins of the hot channel with the error of the correlation. Numbers: Chapter 21.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=110mm, height=62mm, xmin=0, xmax=9, ymin=0.4, ymax=4.6,
+      ytick={1,2,3,4}, yticklabels={بحران جوشش، رابطه اول (شار), بحران جوشش، رابطه دوم (شار), ناپایداری جریان (توان), آغاز جوشش (توان)},
+      yticklabel style={font=\footnotesize, text=cInk}, xlabel={نسبت آستانه به مقدار اسمی}, ymajorgrids=false, xmajorgrids=true]
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c1] coordinates {(2.248,4) (3.663,3)};
+    \addplot[only marks, mark=square*, mark size=2.6pt, color=c2, error bars/.cd, x dir=both, x explicit, error bar style={line width=0.9pt, color=c2}]
+      coordinates {(7.083,1) +- (1.133,0)};
+    \addplot[only marks, mark=square*, mark size=2.6pt, color=c2, error bars/.cd, x dir=minus, x explicit, error bar style={line width=0.9pt, color=c2}]
+      coordinates {(3.252,2) +- (1.073,0)};
+    \draw[cInk, line width=0.9pt] (axis cs:1,0.4) -- (axis cs:1,4.6);
+    \node[note, anchor=south, rotate=90] at (axis cs:0.95,2.5) {حالت اسمی};
+    \node[note, text=cInk, anchor=south] at (axis cs:2.248,4.12) {$2.25$};
+    \node[note, text=cInk, anchor=south] at (axis cs:3.663,3.12) {$3.66$};
+    \node[note, text=cInk, anchor=south] at (axis cs:3.252,2.12) {$3.25$};
+    \node[note, text=cInk, anchor=south] at (axis cs:7.083,1.12) {$7.08$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

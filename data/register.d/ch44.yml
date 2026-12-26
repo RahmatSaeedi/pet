@@ -1,0 +1,143 @@
+# Chapter 44 overlay of the Homayoun register (merged by companion/homayoun/data.py;
+# adds keys only). Group hf (tag c throughout): TEACHING values of Chapter 44
+# (architecture, human factors and flows; tag b where noted). Ledger ids A-860 ... A-876.
+#
+# PROVENANCE (rewritten 2026-12-24, v5). Read by this chapter: stature and body
+# ratios of Iranian adults (Saremi and Kazemhaghighi 2019), tag b; and, for
+# comparison only, HSE CHIS6, the 2010 ADA Standards, Fitts 1954, Paulpandian
+# and Neves 2023. NOT opened: NUREG-0711, NUREG-0700, ISO 11064, ISO 7250,
+# ISA-18.2, EEMUA 191, ISO 15686, Hick 1952. Every other value is a teaching
+# assumption (tag c), open items U-430 ... U-439. Values READ by name: the NIST
+# densities of Chapter 34 and the half-lives of the nuclear data file.
+# Nothing here is a limit, a set point, a procedure or an adequacy claim.
+
+hf:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۴۴ (معماری، عوامل انسانی و جریان‌ها)"
+  hfe_stages:
+    {value: {detect: [0.35, 0.40, 0.50, 0.60, 0.80], cost_growth: 3.0, base_cost: 1.0, escape_cost: 1000.0},
+     unit: "-, relative cost", tag: c,
+     name_fa: "احتمال یافتن یک مشکل نهفته عوامل انسانی در هر مرحله، ضریب رشد هزینه رفع مرحله به مرحله و هزینه گریز به بهره‌برداری",
+     ledger: A-860, note: "five stages; relative cost units; read from no document (U-431)"}
+  vv_sampling:
+    {value: {p_single: 0.30, confidence: 0.95, n1: 12, n2: 9, overlap: 5, trials: 40000, seed: 44},
+     unit: "-", tag: c,
+     name_fa: "احتمال یافتن یک مشکل توسط یک شرکت‌کننده، اطمینان مطلوب، و شمارش‌های دو ارزیاب برای برآورد بازگیری",
+     ledger: A-861, note: "invented counts for the lesson; they are not results of any usability study"}
+  task_times:
+    {value: {fitts_a_s: 0.20, fitts_b_s: 0.15, hick_b_s: 0.20, manip_factor: 4.0, window_s: 60.0},
+     unit: "s, -", tag: c,
+     name_fa: "ثابت‌های آموزشی قانون فیتس و قانون هیک، ضریب کندی دستیار از راه دور، و زمان در دسترس برای یک چرخه",
+     ledger: A-862, note: "constants named after the empirical laws but taken from no measurement (U-438)"}
+  link_table:
+    {value: {elements: [window, manip, port, assay, panel, log],
+             freq: [[0, 30, 6, 2, 4, 1], [30, 0, 10, 3, 1, 0], [6, 10, 0, 5, 2, 1], [2, 3, 5, 0, 3, 4], [4, 1, 2, 3, 0, 6], [1, 0, 1, 4, 6, 0]],
+             importance: [[0, 5, 3, 2, 4, 1], [5, 0, 4, 2, 2, 1], [3, 4, 0, 3, 2, 1], [2, 2, 3, 0, 3, 3], [4, 2, 2, 3, 0, 3], [1, 1, 1, 3, 3, 0]],
+             slot_x_m: [-1.0, -0.6, -0.2, 0.2, 0.6, 1.0], slot_y_m: [0.55, 0.30, 0.10, 0.10, 0.30, 0.55],
+             as_built: [5, 3, 0, 1, 4, 2]},
+     unit: "events in one hour of watching, 1-5, m", tag: c,
+     name_fa: "جدول پیوند شش عنصر ایستگاه کار سلول داغ عمومی: تعداد رخدادها در یک ساعت تماشا، اهمیت، مختصات شش جایگاه و چیدمان نخست",
+     ledger: A-863, note: "symmetric matrices of invented counts and ratings; as_built[i] is the slot of element i"}
+  anthropometry:
+    {value: {stature_f_mean_mm: 1564.0, stature_f_sd_mm: 68.0, stature_m_mean_mm: 1697.0, stature_m_sd_mm: 75.0, share_f: 0.5,
+             rho_dims: 0.8, mc_n: 400000, seed: 44},
+     unit: "mm, -", tag: b,
+     name_fa: "میانگین و انحراف معیار قد زنان و مردان، سهم زنان در جمعیت کاربران و همبستگی دو بُعد",
+     source: "Saremi and Kazemhaghighi 2019, Iran J Public Health 48(8), 1503-1511, read 2026-12-24", ledger: A-864, note: "stature mean and sd read in Saremi and Kazemhaghighi 2019 (Iran J Public Health 48(8), 1503-1511), Tables 3 and 4, from 79,611 people aged 20 to 64; share_f and rho_dims are teaching values (tag c). Changed 2026-12-24 from 1620+-62 and 1740+-68 (tag c)"}
+  body_ratios:
+    {value: {shoulder_height_over_stature: 0.83, arm_reach_over_stature: 0.45, eye_height_over_stature: 0.93,
+             seated_eye_f_mean_mm: 731.0, seated_eye_f_sd_mm: 61.0, seated_eye_m_mean_mm: 884.0, seated_eye_m_sd_mm: 50.0,
+             shoulder_f_mean_mm: 1296.0, shoulder_f_sd_mm: 87.0, shoulder_m_mean_mm: 1416.0, shoulder_m_sd_mm: 72.0,
+             arm_f_mean_mm: 697.0, arm_f_sd_mm: 53.0, arm_m_mean_mm: 801.0, arm_m_sd_mm: 65.0},
+     unit: "-, mm", tag: b,
+     name_fa: "ارتفاع چشم نشسته بالای صندلی، ارتفاع شانه و طول دست (میانگین و انحراف معیار)، و نسبت ارتفاع شانه، درازای دست (شانه تا نوک انگشت) و ارتفاع چشم ایستاده به قد، گردشده",
+     source: "Saremi and Kazemhaghighi 2019, Iran J Public Health 48(8), 1503-1511, read 2026-12-24", ledger: A-865, note: "rounded from Table 2 of Saremi and Kazemhaghighi 2019: shoulder 0.829 (women) and 0.835 (men), upper limb length 0.446 and 0.472, eye height 0.928 and 0.936. Means and sd of sitting eye height above the seat, shoulder height and upper limb length are read in Tables 3 (men) and 4 (women); they replace the assumed ratio 0.45 of 2026-12-24. Their correlations are not in the source. One ratio for everybody stands in for the full correlation structure (U-430). Changed 2026-12-24 from 0.818, 0.44, 0.936 (tag c)"}
+  sight:
+    {value: {min_arcmin: 20.0, window_thickness_m: 0.30, window_width_m: 0.60, eye_to_window_m: 0.25,
+             console_edge_height_m: 1.05, console_edge_depth_m: 0.45, seat_height_m: 0.45, display_distance_m: 1.5, lowest_row_m: 0.80},
+     unit: "arcmin, m", tag: c,
+     name_fa: "کمینه زاویه دیداری نویسه، هندسه پنجره سلول داغ و لبه کنسول",
+     ledger: A-866, note: "20 arcmin is a teaching legibility threshold, not a quoted standard value (U-431)"}
+  alarm:
+    {value: {lam_normal_per_h: 6.0, lam_upset_per_h: 60.0, service_s: 45.0, branching_m: 0.80, suppress_q: 0.50,
+             flood_count: 10, flood_window_min: 10.0, response_median_min: 5.0, response_sigma: 0.7, window_min: 30.0, sim_n: 200000, seed: 44,
+             burst_n: 20, burst_position: 17, burst_gap_s: 3.0, burst_window_s: 300.0, burst_mc_n: 20000},
+     unit: "1/h, s, -, min", tag: c,
+     name_fa: "نرخ هشدار عادی و در رخداد، زمان رسیدگی به یک هشدار، ضریب شاخه‌شدن و سهم هشدار حذف‌شده، تعریف سیل آموزشی، و مدل زمان پاسخ",
+     ledger: A-867, note: "teaching values (U-434). The flood count of ten in ten minutes is also the target quoted from EEMUA 191 in HSE information sheet CHIS6 (read); 6 per hour is also its long-term average. burst_*: the panel drill of the chapter puzzle, invented"}
+  wayfinding:
+    {value: {c_error_per_bit: 0.02, sign_factor: 0.30, walk_speed_m_s: 1.2, detour_s: 90.0},
+     unit: "-, m/s, s", tag: c,
+     name_fa: "احتمال خطا به‌ازای هر بیت تصمیم، اثر تابلو، سرعت پیاده‌روی و جریمه زمانی یک پیچ اشتباه",
+     ledger: A-868, note: "no wayfinding study was read (U-435)"}
+  access:
+    {value: {mass_kg: 100.0, roll_mu: 0.02, push_force_N: 60.0, ramp_rise_m: 0.75, chair_width_mean_m: 0.66, chair_width_sd_m: 0.04,
+             hand_allow_m: 0.10, door_widths_m: [0.80, 0.90, 1.00], gurney_len_m: 2.05, gurney_wid_m: 0.70, ramp_ratio: 12.0},
+     unit: "kg, -, N, m", tag: c,
+     name_fa: "جرم صندلی و کاربر، ضریب مقاومت غلتش، نیروی هل پایدار، ارتفاع رمپ، پهنای صندلی چرخدار و عرض در، و ابعاد برانکارد",
+     ledger: A-869, note: "teaching values (U-433); the 2010 ADA Standards (read: 404.2.3, 405.2, 405.6) set 1:12 as the steepest running slope, 760 mm as the largest rise of one run and 815 mm as the least clear door width under that law"}
+  decon:
+    {value: {film_um: 50.0, cycles: 8, waste_L_per_m2_cycle: 2.0, target_residual: 0.01,
+             finishes: [stainless, epoxy, vinyl_welded, sealed_concrete, tile_grout, bare_concrete],
+             s_um: [0.5, 2.0, 1.5, 20.0, 40.0, 600.0], r_surface: [0.90, 0.85, 0.88, 0.80, 0.75, 0.60], r_pore: [0.20, 0.15, 0.20, 0.10, 0.08, 0.05]},
+     unit: "um, -, L/m2", tag: c,
+     name_fa: "ضخامت لایه مایع ریخته‌شده، ظرفیت جذب هر پوشش بر واحد سطح، کسر برداشت سطحی و عمقی در هر دور شست‌وشو و حجم پسماند هر دور",
+     ledger: A-870, note: "s is the open pore volume per unit area; all rows invented (U-432)"}
+  selection:
+    {value: {criteria: [decon, chem, wear, clean, cost, seams],
+             weights: [0.25, 0.20, 0.10, 0.15, 0.20, 0.10],
+             scores: [[5, 5, 5, 4, 1, 3], [4, 4, 3, 4, 4, 4], [4, 3, 2, 5, 5, 4], [3, 3, 4, 3, 4, 4], [2, 3, 5, 2, 3, 2], [1, 2, 5, 1, 5, 3]],
+             dirichlet_scale: 20.0, mc_n: 100000, seed: 44},
+     unit: "score 1-5, -", tag: c,
+     name_fa: "معیارها، وزن‌ها و امتیازهای ماتریس انتخاب پوشش‌ها (به ترتیب جدول پوشش‌ها)، و تنظیم مونت‌کارلوی وزن‌ها",
+     ledger: A-871, note: "scores are invented judgements (U-437); the decon column is recomputed from lesson h-decon"}
+  maintenance:
+    {value: {plug_w_m: 1.20, plug_h_m: 1.20, yoke_l_m: 2.40, yoke_w_m: 1.10, yoke_h_m: 1.40, yoke_mass_t: 9.0,
+             corridor_a_m: 1.80, corridor_b_m: 1.80, door_w_m: 1.50, door_h_m: 2.50, clearance_m: 0.10},
+     unit: "m, t", tag: c,
+     name_fa: "ابعاد درپوش سپر برداشتنی (ضخامت از فصل ۳۴)، قطعه یوغ مغناطیسی عمومی، راهرو، در و آزادی لازم",
+     ledger: A-872, note: "generic equipment, no vendor drawing read (U-439); the plug thickness is read by name from Chapter 34"}
+  crane:
+    {value: {hook_height_max_m: 7.5, block_min_m: 1.0, sling_half_spacing_m: 0.60, sling_angle_deg: 60.0, dyn_factor: 1.15,
+             rope_len_m: 6.0, accel_m_s2: 0.10, obstacle_m: 3.2, clearance_m: 0.50},
+     unit: "m, deg, -", tag: c,
+     name_fa: "بیشینه ارتفاع قلاب، کمینه ارتفاع بلوک، فاصله اتصال تسمه، زاویه تسمه، ضریب دینامیکی و مانع مسیر",
+     ledger: A-873, note: "geometry only; no lifting procedure and no rating of any crane (U-439)"}
+  route_dose:
+    {value: {activity_GBq: 10.0, speed_m_s: 1.2, offsets_m: [1.0, 2.0, 3.0, 5.0], passes_per_year: 250},
+     unit: "GBq, m/s, m", tag: c,
+     name_fa: "فعالیت چشمه نقطه‌ای فلوئور ۱۸ روی چرخ‌دستی، سرعت عبور، فاصله‌های کناری و شمار عبور",
+     ledger: A-874, note: "unshielded point source; the air-kerma-rate constant is read from Chapter 32"}
+  envelope:
+    {value: {layers_mm: [15.0, 250.0, 80.0, 10.0], lambda_W_mK: [0.90, 1.70, 0.035, 0.80], r_si: 0.13, r_se: 0.04,
+             t_in_C: 22.0, t_out_C: -5.0, t_dew_C: 14.0, bridge_frac: 0.005, u_bridge: 1.2, ach: 0.1, volume_m3: 12000.0},
+     unit: "mm, W/(m K), m2 K/W, C", tag: c,
+     name_fa: "لایه‌های دیوار، رسانندگی‌ها، مقاومت لایه‌های هوا، دماها، دمای شبنم و نشتی هوا",
+     ledger: A-875, note: "no handbook value was read (U-436)"}
+  durability:
+    {value: {cover_median_mm: 40.0, cover_cov: 0.20, k_median: 3.0, k_gsd: 1.40, years: [10, 25, 50, 75, 100], spots: 1000, mc_n: 400000, seed: 44},
+     unit: "mm, mm/sqrt(a), a", tag: c,
+     name_fa: "پوشش بتن روی میلگرد و ضریب کربناتی شدن (لگ‌نرمال) و شمار نقطه‌های مستقل",
+     ledger: A-876, note: "teaching values (U-436); for comparison, Paulpandian and Neves 2023 (read) give 2.83 +- 0.96 mm/sqrt(a) for sheltered natural exposure"}
+
+# ---------------------------------------------------------------------------
+# Group ds7: design studio DS-VII (section 7 of the teaching report, site and
+# campus concept). Source: the studio programs companion/ch44/ds7_*.py; nothing
+# below was read from an external document, so every entry is a teaching
+# assumption (tag c). Ledger ids A-911 ... A-913 of the reserved A-902 ... A-919;
+# A-902 ... A-908 belonged to the first draft and are no longer used.
+# No entry is a security layout, a limit, a set point or an adequacy claim.
+# ---------------------------------------------------------------------------
+ds7:
+  title_fa: "مقدارهای فرضی آموزشی کارگاه هفت (مفهوم ساختگاه و پردیس)"
+  change_steps:
+    {value: {fractions: [0.10, 0.25, 0.50]}, unit: "-", tag: c,
+     name_fa: "اندازه تغییرهایی که هر وزن یا ورودی فرضی را با آن‌ها، یکی‌یکی، بیشتر و کمتر می‌کنیم",
+     ledger: A-911, note: "a test size chosen by us, not an uncertainty of any input"}
+  layout_price:
+    {value: {q_example: 10.0, q_list: [3.0, 5.0, 7.0, 10.0, 15.0, 20.0]}, unit: "cost units per crossing point", tag: c,
+     name_fa: "قیمت هر امتیاز تقاطع در مثال کارگاه، و قیمت‌هایی که آزموده‌ایم",
+     ledger: A-912, note: "Chapter 43 shows 5 and 10; the example price is one of its two, no basis for either"}
+  weight_draws:
+    {value: {concentrations: [10, 50, 200, 1000], n: 20000}, unit: "-", tag: c,
+     name_fa: "پهنای پراکندگی وزن‌های تصادفی در آزمون خانه برنده؛ عدد ۵۰ همان انتخاب فصل ۴۲ است",
+     ledger: A-913, note: "a larger concentration keeps the drawn weights closer to the base weights"}

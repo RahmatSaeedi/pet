@@ -1,0 +1,24 @@
+factor (sqrt(pi)/2) sqrt(T0/T) ... 0.8869
+lethargy width ln(E_top/0.625 eV) .. 14.2855
+Lu-176 data: sigma_0 2020.0 b, g 1.7580, I 1087 b
+Lu-175 data: sigma_0 23.30 b, g 0.9720, I 620 b
+Cu-63 data: I 4.97 b
+
+target      part       atoms   sig2 b  sig1 b     s2 cm2     s1 cm2
+------  --------  ----------  -------  ------  ---------  ---------
+Lu        Lu-176  2.4120e+19  3149.55  76.091  7.597e-02  1.835e-03
+Lu        Lu-175  6.0300e+18    20.09  43.401  1.211e-04  2.617e-04
+Lu             O  4.5225e+19     0.00   0.000  7.621e-09  0.000e+00
+Cu      Cu (nat)  9.4768e+21     3.35   0.000  3.177e-02  0.000e+00
+Cu      Cu-63 RI  6.5532e+21     0.00   0.348  0.000e+00  2.280e-03
+Te      Te (nat)  7.5466e+22     4.17   0.000  3.146e-01  0.000e+00
+Te             O  1.5093e+23     0.00   0.000  2.543e-05  0.000e+00
+
+target  mass g     s1 cm2     s2 cm2  s2/s1
+------  ------  ---------  ---------  -----
+Lu        0.01  2.097e-03  7.609e-02   36.3
+Cu           1  2.280e-03  3.177e-02   13.9
+Te          20  0.000e+00  3.146e-01    inf
+resonance capture left out (fast group set to 0): Cu-65, Te (nat)
+Lu-175 share of the Lu target, thermal ... 0.16 %
+Lu-175 share of the Lu target, fast ...... 12 %

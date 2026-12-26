@@ -1,0 +1,24 @@
+% Chapter 11: two-group flux and adjoint of the water-reflected slab (right
+% half; core 0-20 cm, water 20-45 cm). Fast flux and fast importance = 1 at
+% the centre. Data: diagrams/data/ch11-reflected.csv (companion/ch11/l_reflected.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=45, ymin=0, ymax=1.45,
+      xtick={0,5,...,45}, ytick={0,0.25,0.5,0.75,1,1.25},
+      xlabel={فاصله از مرکز قلب (cm)},
+      ylabel={مقدار نسبی}]
+    \draw[sLimit] (axis cs:20,0) -- (axis cs:20,1.45);
+    \node[note, anchor=north east] at (axis cs:19.5,1.43) {قلب};
+    \node[note, anchor=north west] at (axis cs:20.5,1.43) {بازتابنده آب};
+    \addplot[s1] table[x=x, y=p1, col sep=comma] {data/ch11-reflected.csv};
+    \addplot[s2] table[x=x, y=p2, col sep=comma] {data/ch11-reflected.csv};
+    \addplot[s3] table[x=x, y=a1, col sep=comma] {data/ch11-reflected.csv};
+    \addplot[s4] table[x=x, y=a2, col sep=comma] {data/ch11-reflected.csv};
+    \legend{$\phi_1$, $\phi_2$, $\phi_1^\dagger$, $\phi_2^\dagger$}
+    \node[note, anchor=south west] at (axis cs:25.5,0.40) {$\phi_2$};
+    \node[note, anchor=south west] at (axis cs:4,1.29) {$\phi_2^\dagger$};
+    \node[note, anchor=north east] at (axis cs:8,0.88) {$\phi_1\approx\phi_1^\dagger$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

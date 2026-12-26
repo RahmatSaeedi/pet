@@ -1,0 +1,52 @@
+Competency matrix: 9 persons, 8 tasks (A-1311)
+task                qualified  status
+------------------  ---------  ------
+reactor_operation           4      ok
+shift_supervision           2    thin
+primary_loop_maint          3      ok
+ic_maint                    3      ok
+radiation_survey            5      ok
+cyclotron_service           3      ok
+hot_cell_ops                2    thin
+emergency_response          7      ok
+persons per task, mean ........... 3.62
+tasks held by exactly one person .. 0
+tasks held by fewer than 3 ....... 2
+tasks per person, mean ........... 3.22
+
+Each person absent with probability 0.15, independently
+task                qualified  P(>=1 present)  P(>=2 present)
+------------------  ---------  --------------  --------------
+reactor_operation           4         0.99949         0.98802
+shift_supervision           2         0.97750         0.72250
+primary_loop_maint          3         0.99662         0.93925
+ic_maint                    3         0.99662         0.93925
+radiation_survey            5         0.99992         0.99777
+cyclotron_service           3         0.99662         0.93925
+hot_cell_ops                2         0.97750         0.72250
+emergency_response          7         1.00000         0.99993
+
+Headcount that makes P(at least m present) reach the target 0.99
+m needed  n at 0.15  n at 0.05  n at 0.30
+--------  ---------  ---------  ---------
+1                 3          2          4
+2                 5          3          7
+3                 6          5          9
+shift of 3 needed: n for target .. 6
+
+Two audits of records: capture-recapture (A-1313, Chapter 41)
+found by audit 1 ................. 24
+found by audit 2 ................. 19
+found by both .................... 13
+distinct defects found ........... 30
+Lincoln-Petersen total ........... 35.1
+Chapman total .................... 34.7
+estimated still undetected (Chapman) .. 4.7
+
+Simulation: 40 true defects, two audits each finding 0.55 on average
+cv   mean Chapman     se  distinct  unseen implied  unseen true    bias
+---  ------------  -----  --------  --------------  -----------  ------
+0.0         39.99  0.039     31.90            8.09         8.10  -0.000
+0.5         33.26  0.029     29.07            4.19        10.93  -0.168
+1.0         25.83  0.026     23.70            2.14        16.30  -0.354
+trials kept (m > 0) per row ...... 20000

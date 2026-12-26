@@ -1,0 +1,21 @@
+hand-over keys of Chapter 41 (every key is tag m: computed by this book)
+
+phases.rework.items_per_decision                              4.12
+phases.wrong_share                                            0.41
+inputs.drain_time.rel_sigma_as_published                  0.780337
+inputs.drain_time.rel_sigma_after_firming                 0.602666
+basis.ria.peak_power_log_slope_25_to_100ms                0.521414
+class.ssc.count.SC-1                                             6
+class.ssc.count.SC-2                                             5
+class.ssc.count.SC-3                                             1
+class.ssc.count.NC                                               1
+class.ssc.s4.index_Gy_per_a                            1.31107e-05
+seismic.pf_over_hazard.beta_0p4                            1.64872
+seismic.capacity_over_design.beta_0p4                      3.06803
+vmodel.escape.total                                        0.19652
+margin.stack.arith_over_rss                                1.79321
+trace.items.chapters_1_to_40                                  1010
+trace.lessons.orphan_share                                 0.17861
+trace.handover.read_share                                  0.30581
+we1.eob_activity_per_day_GBq                               22.7185
+estimate.class2.range_width_pct                                 35

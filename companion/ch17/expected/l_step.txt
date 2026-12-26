@@ -1,0 +1,15 @@
+benchmark core (LEU), reactivity 1 - 1/k in pcm, seven laboratories:
+lab         k BOL   k EOL  rho BOL  rho EOL  step
+---------  ------  ------  -------  -------  ----
+INTERATOM  1.0278  1.0091     2705      902  1803
+ANL        1.0213  1.0014     2086      140  1946
+EIR        1.0178  1.0000     1749       -5  1754
+OSGAE      1.0320  1.0120     3101     1186  1915
+CEA        1.0394  1.0191     3791     1874  1917
+CNEA       1.0332  1.0130     3213     1283  1930
+JAERI      1.0578  1.0412     5464     3957  1507
+mean (pcm): BOL, EOL, step ....... 3158  1334  1825
+sample sd (pcm): BOL, EOL, step .. 1229  1329  158
+range (pcm): BOL, EOL, step ...... 3715  3962  439
+sample correlation of BOL and EOL .. 0.9955
+sd of the step if independent (pcm) .. 1810

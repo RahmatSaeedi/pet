@@ -1,0 +1,11 @@
+% Chapter 40: the 2012 and 2022 editions of one guide.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \node[blk, minimum width=50mm, minimum height=30mm] (a) at (8.6,0) {}; \node[blkA, minimum width=50mm, minimum height=30mm] (b) at (0,0) {};
+  \node[note, text=cInk, font=\small\bfseries] at (8.6,1.9) {ویرایش $2012$، نسخه نگار}; \node[note, text=cInk, font=\small\bfseries] at (0,1.9) {ویرایش $2022$};
+  \node[note, text=cInk] at (8.6,0.8) {بیست فصل}; \node[note, text=cInk] at (0,0.8) {بیست فصل};
+  \node[blkWarn, dash pattern=on 3pt off 2pt, minimum width=42mm] at (8.6,-0.5) {شرایط گسترش طراحی\\$0$ سطر}; \node[blkC, minimum width=42mm] at (0,-0.5) {شرایط گسترش طراحی\\$56$ سطر};
+  \draw[flow] (a) -- node[note, above] {جایگزین شد} (b);
+\end{tikzpicture}}
+\end{document}

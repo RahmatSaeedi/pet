@@ -1,0 +1,17 @@
+% Chapter 29: Ga-68 made on Zn-68: impurities three hours after the end of bombardment and activity, against the entry energy.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=74mm, height=60mm, xmin=9.5, xmax=15, ymin=0, ymax=15, xlabel={انرژی ورود (MeV)}, ylabel={نسبت به گالیم ۶۸ ($10^{-3}$)}, xtick={10,11,12,13,14,15}, ytick={0,5,10,15}]
+    \addplot[s2] table[x=E, y=r66, col sep=comma] {data/ch29-ga68.csv};
+    \addplot[s1] table[x=E, y=r67, col sep=comma] {data/ch29-ga68.csv};
+    \draw[cRule, line width=.8pt, densely dotted] (axis cs:13,0) -- (axis cs:13,15);
+    \node[note, anchor=south] at (axis cs:11,3.6) {گالیم ۶۶};
+    \node[note, anchor=east] at (axis cs:14.3,10) {گالیم ۶۷};
+  \end{axis}
+  \begin{axis}[bookplot, width=74mm, height=60mm, at={(84mm,0)}, xmin=9.5, xmax=15, ymin=0, ymax=110, xlabel={انرژی ورود (MeV)}, ylabel={گالیم ۶۸، پایان بمباران (GBq)}, xtick={10,11,12,13,14,15}, ytick={0,25,50,75,100}]
+    \addplot[color=c3, line width=1.1pt] table[x=E, y=A, col sep=comma] {data/ch29-ga68.csv};
+    \draw[cRule, line width=.8pt, densely dotted] (axis cs:13,0) -- (axis cs:13,110);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

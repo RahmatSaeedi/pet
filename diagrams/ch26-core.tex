@@ -1,0 +1,64 @@
+% Chapter 26: benchmark core seen from above (register ch11.core_map); positions only
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \filldraw[fill=c1!7, draw=cInkB, line width=0.4pt] (0.000,0.000) rectangle (1.215,-1.155);
+  \filldraw[fill=cInkB!28, draw=cInkB, line width=0.4pt] (1.215,0.000) rectangle (2.430,-1.155);
+  \filldraw[fill=cInkB!28, draw=cInkB, line width=0.4pt] (2.430,0.000) rectangle (3.645,-1.155);
+  \filldraw[fill=cInkB!28, draw=cInkB, line width=0.4pt] (3.645,0.000) rectangle (4.860,-1.155);
+  \filldraw[fill=cInkB!28, draw=cInkB, line width=0.4pt] (4.860,0.000) rectangle (6.075,-1.155);
+  \filldraw[fill=c1!7, draw=cInkB, line width=0.4pt] (6.075,0.000) rectangle (7.290,-1.155);
+  \filldraw[fill=c1!7, draw=cInkB, line width=0.4pt] (0.000,-1.155) rectangle (1.215,-2.310);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (1.215,-1.155) rectangle (2.430,-2.310);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (2.430,-1.155) rectangle (3.645,-2.310);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (3.645,-1.155) rectangle (4.860,-2.310);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (4.860,-1.155) rectangle (6.075,-2.310);
+  \filldraw[fill=c1!7, draw=cInkB, line width=0.4pt] (6.075,-1.155) rectangle (7.290,-2.310);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (0.000,-2.310) rectangle (1.215,-3.465);
+  \filldraw[fill=c4!22, draw=cInkB, line width=0.4pt] (1.215,-2.310) rectangle (2.430,-3.465);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (2.430,-2.310) rectangle (3.645,-3.465);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (3.645,-2.310) rectangle (4.860,-3.465);
+  \filldraw[fill=c4!22, draw=cInkB, line width=0.4pt] (4.860,-2.310) rectangle (6.075,-3.465);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (6.075,-2.310) rectangle (7.290,-3.465);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (0.000,-3.465) rectangle (1.215,-4.620);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (1.215,-3.465) rectangle (2.430,-4.620);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (2.430,-3.465) rectangle (3.038,-4.620);
+  \filldraw[fill=c1!45, draw=cInkB, line width=0.4pt] (3.038,-3.465) rectangle (4.253,-4.620);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (4.253,-3.465) rectangle (4.860,-4.620);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (4.860,-3.465) rectangle (6.075,-4.620);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (6.075,-3.465) rectangle (7.290,-4.620);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (0.000,-4.620) rectangle (1.215,-5.775);
+  \filldraw[fill=c4!22, draw=cInkB, line width=0.4pt] (1.215,-4.620) rectangle (2.430,-5.775);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (2.430,-4.620) rectangle (3.645,-5.775);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (3.645,-4.620) rectangle (4.860,-5.775);
+  \filldraw[fill=c4!22, draw=cInkB, line width=0.4pt] (4.860,-4.620) rectangle (6.075,-5.775);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (6.075,-4.620) rectangle (7.290,-5.775);
+  \filldraw[fill=c1!7, draw=cInkB, line width=0.4pt] (0.000,-5.775) rectangle (1.215,-6.930);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (1.215,-5.775) rectangle (2.430,-6.930);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (2.430,-5.775) rectangle (3.645,-6.930);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (3.645,-5.775) rectangle (4.860,-6.930);
+  \filldraw[fill=c2!16, draw=cInkB, line width=0.4pt] (4.860,-5.775) rectangle (6.075,-6.930);
+  \filldraw[fill=c1!7, draw=cInkB, line width=0.4pt] (6.075,-5.775) rectangle (7.290,-6.930);
+  \filldraw[fill=c1!7, draw=cInkB, line width=0.4pt] (0.000,-6.930) rectangle (1.215,-8.085);
+  \filldraw[fill=cInkB!28, draw=cInkB, line width=0.4pt] (1.215,-6.930) rectangle (2.430,-8.085);
+  \filldraw[fill=cInkB!28, draw=cInkB, line width=0.4pt] (2.430,-6.930) rectangle (3.645,-8.085);
+  \filldraw[fill=cInkB!28, draw=cInkB, line width=0.4pt] (3.645,-6.930) rectangle (4.860,-8.085);
+  \filldraw[fill=cInkB!28, draw=cInkB, line width=0.4pt] (4.860,-6.930) rectangle (6.075,-8.085);
+  \filldraw[fill=c1!7, draw=cInkB, line width=0.4pt] (6.075,-6.930) rectangle (7.290,-8.085);
+  \draw[cInk, line width=1.1pt] (0,-1.155) rectangle (7.290000000000001,-6.93);
+  \node[note, text=cInk] at (3.6450000000000005,-4.0425) {تله\\ شار};
+  \node[note] at (0.6075,-1.7325) {آب};
+  \node[note] at (6.6825,-1.7325) {آب};
+  \node[note] at (0.6075,-6.3525) {آب};
+  \node[note] at (6.6825,-6.3525) {آب};
+  \node[note] at (3.0375,-0.5775) {گرافیت};
+  \node[note] at (3.0375,-7.5075) {گرافیت};
+  \node[note] at (1.8225000000000002,-2.8875) {کنترل};
+  \node[note] at (5.4675,-2.8875) {کنترل};
+  \node[note] at (1.8225000000000002,-5.1975) {کنترل};
+  \node[note] at (5.4675,-5.1975) {کنترل};
+  \node[note] at (3.0375,-2.8875) {سوخت};
+  \draw[dimline] (7.640000000000001,-1.155) -- node[right, note] {$5\times7.7\ \mathrm{cm}$} (7.640000000000001,-6.93);
+  \draw[dimline] (0,-8.435) -- node[below, note] {$6\times8.1\ \mathrm{cm}$} (7.290000000000001,-8.435);
+\end{tikzpicture}}
+\end{document}

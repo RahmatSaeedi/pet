@@ -1,0 +1,27 @@
+% Chapter 9: the Dancoff factor. Three fuel slabs with moderator between
+% them. A neutron that leaves fuel at a resonance energy either collides in
+% the moderator (1) or crosses it uncollided and enters the next fuel (2);
+% the probability of (2) is the Dancoff factor C. Conceptual, no scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize, >=Stealth]
+  \foreach \x in {0, 4, 8} {
+    \fill[c2!50] (\x,0) rectangle (\x+0.6,4);
+    \node[note, anchor=south, text=cInk] at (\x+0.3,4.05) {سوخت};
+  }
+  \foreach \x in {0.6, 4.6} {
+    \fill[c1!12] (\x,0) rectangle (\x+3.4,4);
+    \node[note, anchor=south] at (\x+1.7,4.05) {آب و غلاف};
+  }
+  \draw[flow, cInk, line width=0.9pt] (0.4,2.7) -- (2.2,3.4);
+  \fill[cInk] (2.2,3.4) circle (2.2pt);
+  \draw[flow, cInk, densely dotted, line width=0.9pt] (2.2,3.4) -- (3.1,2.75);
+  \node[note, text=cInk, anchor=south] at (2.25,3.46) {۱};
+  \draw[flow, c5, line width=1.1pt] (0.4,0.8) -- (4.3,1.95);
+  \fill[c5] (0.4,0.8) circle (1.8pt);
+  \fill[c5] (4.3,1.95) circle (2.2pt);
+  \node[note, text=cInk, anchor=south] at (2.4,1.45) {۲};
+  \node[note, text=cInk, anchor=north] at (2.3,-0.15) {۱: برخورد در آب؛ انرژی نوترون از تشدید بیرون می‌رود};
+  \node[note, text=cInk, anchor=north] at (2.3,-0.65) {۲: رسیدن به سوخت همسایه بدون برخورد، با احتمال $C$};
+\end{tikzpicture}}
+\end{document}

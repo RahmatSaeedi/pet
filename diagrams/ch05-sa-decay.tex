@@ -1,0 +1,19 @@
+% Chapter 5: a carrier-added Lu-177 vial (atom fraction 0.20) and a
+% no-carrier-added one, relative to the day they were made: activity, and
+% specific activity of each. Data: diagrams/data/ch05-aging.csv (figures.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=110mm, height=66mm, xmin=0, xmax=14, ymin=0, ymax=1.08,
+      xtick={0,2,...,14}, ytick={0,0.25,0.5,0.75,1}, yticklabels={$0$,$25\%$,$50\%$,$75\%$,$100\%$},
+      xlabel={روز پس از پایان تابش}, ylabel={نسبت به مقدار روز اول}, clip=false]
+    \addplot[s3, mark=none] table[x=day, y=nca, col sep=comma] {data/ch05-aging.csv};
+    \addplot[s2, mark=none] table[x=day, y=ca, col sep=comma] {data/ch05-aging.csv};
+    \addplot[s1, mark=none] table[x=day, y=act, col sep=comma] {data/ch05-aging.csv};
+    \draw[sLimit] (axis cs:7,0) -- (axis cs:7,0.537);
+    \node[font=\footnotesize, text=cInk, anchor=south east] at (axis cs:14,1.01) {فعالیت ویژه، ظرف بدون حامل};
+    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:6.6,0.56) {فعالیت ویژه، ظرف با حامل};
+    \node[font=\footnotesize, text=cInk, anchor=north east] at (axis cs:6.2,0.47) {فعالیت هر دو ظرف};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

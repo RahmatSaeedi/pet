@@ -1,0 +1,41 @@
+Lesson i-records: what the records are worth
+Co content range without records (A-1349) .. 229 to 2570 wppm
+sigma of ln Co, log-uniform ...... 0.6980
+sigma of ln Co with certificate .. 0.200
+sigma of one measurement of Co ... 0.150
+
+samples n  sigma post  P95/median  vs none
+---------  ----------  ----------  -------
+1              0.1467       1.273   0.4037
+4              0.0746       1.131   0.3586
+16             0.0374       1.064   0.3374
+64             0.0187       1.031   0.3271
+no records: P95/median, normal in ln .. 3.153
+no records: P95/median, log-uniform exact .. 2.969
+certificate: P95/median .......... 1.390
+no records: P95/P5 spread ........ 9.9
+Co-60 half-lives to absorb the no-record P95 factor .. 1.570
+  = years of waiting ............. 8.27 a
+
+deferral where median S_gamma = 2 x boundary .. 82.6 a
+records      median below boundary x  P(true above)
+-----------  -----------------------  -------------
+none                             2.0         0.1603
+none                             5.0         0.0106
+certificate                      2.0         0.0003
+certificate                      5.0         0.0000
+n=16                             2.0         0.0000
+n=16                             5.0         0.0000
+
+years kept  one copy  two copies  three copies
+----------  --------  ----------  ------------
+10            0.9044      0.9909        0.9991
+40            0.6690      0.8904        0.9637
+70            0.4948      0.7448        0.8711
+100           0.3660      0.5981        0.7452
+copies are taken as independent: the assumption, not a finding
+
+survival of one certificate over 40 a .. 0.6690
+planning factor (P95 of the mixture) over 40 a .. 2.059
+planning factor with the certificate surely kept .. 1.390
+planning factor with no certificate .. 3.153

@@ -1,0 +1,26 @@
+jurisdiction register of a fictional regulator (not any real one)
+
+id    needed by       state
+j1    siting          filled
+j2    siting          filled
+j3    application     filled
+j4    application     filled
+j5    application     filled
+j6    construction    filled
+j7    construction    filled
+j8    commissioning   filled
+j9    application     filled
+j10   application     blank
+j11   commissioning   filled
+j12   commissioning   blank
+j13   operation       filled
+j14   application     named_only
+j15   application     named_only
+
+rows ............................. 15
+filled ........................... 11
+blank ............................ 2
+named only (interface exists, content out of scope) .. 2
+filled / (rows - named only) ..... 0.846
+blank rows needed by the application .. 1
+blank rows needed only later ..... 1

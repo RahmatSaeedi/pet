@@ -1,0 +1,12 @@
+% Chapter 29: temperature inside a slab: heat made evenly inside (parabola) and heat passing through (line).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=1, ymin=0, ymax=1.08, xlabel={جای نقطه: $x/t$، از رویه تا پشت لایه}, ylabel={$(T-T_\mathrm{b})\big/(q t/k)$}, xtick={0,.25,.5,.75,1}, ytick={0,.25,.5,.75,1}, clip=false]
+    \addplot[s2] table[x=x, y=made, col sep=comma] {data/ch29-layer.csv};
+    \addplot[s1] table[x=x, y=through, col sep=comma] {data/ch29-layer.csv};
+    \node[note, anchor=south west] at (axis cs:.3,.72) {گرما از رویه می‌آید و می‌گذرد};
+    \node[note, anchor=north east] at (axis cs:.62,.3) {گرما در خود لایه ساخته می‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

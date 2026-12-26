@@ -1,0 +1,32 @@
+Mean current <I> = n q of the fission chamber at full power
+pulse rate n ..................... 1.2777e+07 1/s
+charge per pulse q ............... 3.000e-14 C
+mean current ..................... 3.8332e-07 A
+
+Boron-lined ion chamber (teaching sensitivity)
+s_n .............................. 4.00e-14 A per nv
+charge of a 1.47 MeV alpha in Ar .. 8.9726e-15 C
+implied captures per nv (s_n/q) .. 4.458
+
+gamma current at full power ...... 6.000e-08 A
+gamma current after shutdown ..... 1.800e-09 A
+power fraction where I_n = I_g ... 4.500e-06
+After shutdown: neutron current I_n, uncompensated reading and
+the reading of a compensated chamber with a compensation error
+(columns: apparent/true power for errors +0.02 and +0.05)
+P/P0       I_n A    uncomp  err 0.02  err 0.05
+-----  ---------  --------  --------  --------
+1e+00  4.000e-04    1.0000    1.0000    1.0000
+1e-02  4.000e-06    1.0004    1.0000    1.0000
+1e-04  4.000e-08    1.0450    1.0009    1.0023
+1e-06  4.000e-10    5.5000    1.0900    1.2250
+1e-07  4.000e-11   46.0000    1.9000    3.2500
+1e-08  4.000e-12  451.0000   10.0000   23.5000
+
+Compensated output I_n + I_g1 - kappa I_g2 at P/P0 = 1e-7
+error     I_net A  I_net/I_n
+-----  ----------  ---------
++0.00  4.0000e-11     1.0000
++0.02  7.6000e-11     1.9000
+-0.02  4.0000e-12     0.1000
++0.05  1.3000e-10     3.2500

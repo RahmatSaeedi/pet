@@ -1,0 +1,5873 @@
+# WORKED-EXAMPLE REGISTER (Appendix E source). Generated from the brief;
+# fill script/data/status as examples are written. Extra examples
+# beyond the brief's minimum get ids like 'WE 1-7' with tags too.
+examples:
+- id: WE 1-1
+  chapter: 1
+  tags: E
+  title_en: epidemiology-based demand for a fictional population (incidence × indication rate × scans per patient)
+  label: exm-ch01-we1
+  script: companion/ch01/we1_demand.py
+  data: 'D: epi, pet, campus, epi_benchmarks; IAEA HHS 11; OECD; GLOBOCAN 2024'
+  status: written
+  title_fa: "ده بیماری و دو خبر تازه: نیاز سالانه منطقه و تعداد اسکنر"
+- id: WE 1-2
+  chapter: 1
+  tags: A
+  title_en: daily schedule → number of FDG batches and activity per batch
+  label: exm-ch01-we2
+  script: companion/ch01/we2_batches.py
+  data: 'C: F-18; D: fdg, pet'
+  status: written
+  title_fa: "روزی که اسکنر سوم رسیده است: بیماران روز، تعداد سری و فعالیت هر سری"
+- id: WE 1-3
+  chapter: 1
+  tags: A
+  title_en: required EOB 18F activity from schedule, synthesis yield, QC time and transport
+  label: exm-ch01-we3
+  script: companion/ch01/we3_eob.py
+  data: 'C: F-18; D: fdg, hospitals, ch01_teaching'
+  status: written
+  title_fa: "روزی که هیچ‌چیز طبق برنامه پیش نرفت: زنجیره بیمارستان ب با تأخیر و بازده کمتر"
+- id: WE 1-4
+  chapter: 1
+  tags: A
+  title_en: one batch serving three hospitals at different distances; required overfill
+  label: exm-ch01-we4
+  script: companion/ch01/we4_overfill.py
+  data: 'C: F-18; D: hospitals, fdg'
+  status: written
+  title_fa: "بیمارستان ج دو بیمار بیشتر می‌خواهد: یک سری برای سه بیمارستان و فعالیت مازاد"
+- id: WE 1-5
+  chapter: 1
+  tags: N
+  title_en: 10-year demand with uncertainty (triangular inputs, Monte Carlo)
+  label: exm-ch01-we5
+  script: companion/ch01/we5_mc.py
+  data: 'D: epi (mc_*), campus, pet, ch01_teaching'
+  status: written
+  title_fa: "یک آینده از بیست هزار آینده: تقاضای ده‌ساله با مونت‌کارلو"
+- id: WE 1-6
+  chapter: 1
+  tags: E
+  title_en: 'which constraint binds first: scanner, tracer, staff or referrals'
+  label: exm-ch01-we6
+  script: companion/ch01/we6_constraints.py
+  data: 'D: pet, cyclotron, fdg; IAEA RRS 3'
+  status: written
+  title_fa: "یکی از چهار کارشناس می‌رود: کدام منبع اول کم می‌آید؟"
+- id: WE 1-7
+  chapter: 1
+  tags: A
+  title_en: error of swapping decay-corrected and non-decay-corrected yield
+  label: exm-ch01-we7
+  script: companion/ch01/we7_yield.py
+  data: 'C: F-18; D: fdg'
+  status: written
+  title_fa: "همان اشتباه بازده، این بار با کربن ۱۱: بازده تصحیح‌شده و تصحیح‌نشده"
+- id: WE 1-8
+  chapter: 1
+  tags: M
+  title_en: from the syringe label to the administered activity (residual correction)
+  label: exm-ch01-we8
+  script: companion/ch01/we8_calibration.py
+  data: 'C: F-18; D: ch01_teaching'
+  status: written
+  title_fa: "برچسب ۳۷۰ مگابکرل؛ به بیمار چقدر رسید؟ از برچسب سرنگ تا فعالیت تزریقی"
+- id: WE 1-9
+  chapter: 1
+  tags: A
+  title_en: tornado diagram of the EOB chain inputs
+  label: exm-ch01-we9
+  script: companion/ch01/we9_tornado.py
+  data: 'C: F-18; D: fdg, hospitals, ch01_teaching; IAEA RRS 3'
+  status: written
+  title_fa: "برای بهتر کردن زنجیره، از کجا شروع کنیم؟ نمودار گردبادی"
+- id: WE 1-10
+  chapter: 1
+  tags: G
+  title_en: 'decision record: one or two FDG batches for the campus centre'
+  label: exm-ch01-we10
+  script: companion/ch01/we10_decision.py
+  data: 'D: fdg, pet, cyclotron'
+  status: written
+  title_fa: "چرا دو سری؟ سند تصمیم برای مرکز پردیس"
+- id: WE 1-11
+  chapter: 1
+  tags: M
+  title_en: closing an assumption with batch records (synthetic data)
+  label: exm-ch01-we11
+  script: companion/ch01/we11_records.py
+  data: 'D: ch01_teaching (synthetic), fdg'
+  status: written
+  title_fa: "سی سری ساخت: فرض ما درست بود؟ مقایسه یک فرض با سوابق (داده ساختگی)"
+- id: WE 2-1
+  chapter: 2
+  tags: A
+  title_en: resolution budget for F-18 vs Ga-68 vs Rb-82
+  label: exm-ch02-we1
+  script: companion/ch02/we1_resolution.py
+  data: 'C: range FWHM (Moses 2011); D: pet_physics, pet_scanners.vision_ring_cm, hs1.crystal_mm'
+  status: written
+  title_fa: "اسکنری فقط برای مغز: بلور ریزتر یا حلقه تنگ‌تر، با سه نوکلئید"
+- id: WE 2-2
+  chapter: 2
+  tags: N
+  title_en: NECR versus activity concentration and the NECR peak (teaching scanner)
+  label: exm-ch02-we2
+  script: companion/ch02/we2_necr.py
+  data: 'D: hs1, fdg.admin_activity_MBq, fdg.uptake_min, pet_protocol.body_volume_L'
+  status: written
+  title_fa: "اسکنر دست‌دوم، نصف قیمت: منحنی NECR از دفترچه اسکنر"
+- id: WE 2-3
+  chapter: 2
+  tags: A
+  title_en: TOF effective sensitivity gain
+  label: exm-ch02-we3
+  script: companion/ch02/we3_tof.py
+  data: 'D: pet_scanners (TOF), pet_physics.tomitani_factor, pet_protocol.object_diameters_cm'
+  status: written
+  title_fa: "بهره زمان پرواز برای سه قطر بدن و سه تفکیک‌پذیری زمانی"
+- id: WE 2-4
+  chapter: 2
+  tags: E
+  title_en: 'long-axial-FOV scanner: lower activity or shorter scans, and daily tracer demand'
+  label: exm-ch02-we4
+  script: companion/ch02/we4_lafov.py
+  data: 'D: pet_scanners sensitivities, pet_protocol, pet, fdg (Ch 1 chain), dose_coeff.fdg_icrp128'
+  status: written
+  title_fa: "اسکنر بلند و تولید روزانه: چهار برنامه اسکن"
+- id: WE 2-5
+  chapter: 2
+  tags: A
+  title_en: patient effective dose for planning activities
+  label: exm-ch02-we5
+  script: companion/ch02/we5_dose.py
+  data: 'D: dose_coeff'
+  status: written
+  title_fa: "دز مؤثر شش مطالعه پردیس"
+- id: WE 2-6
+  chapter: 2
+  tags: A
+  title_en: random coincidences and the coincidence window
+  label: exm-ch02-we6
+  script: companion/ch02/we6_randoms.py
+  data: 'D: pet_scanners windows, hs1'
+  status: written
+  title_fa: "پنجره زمانی را کوتاه‌تر کنیم؟ هم‌زمانی‌های تصادفی و درست"
+- id: WE 2-7
+  chapter: 2
+  tags: M
+  title_en: SUV uncertainty budget and syringe bias
+  label: exm-ch02-we7
+  script: companion/ch02/we7_suv.py
+  data: 'C: F-18, Ga-68 half-lives; D: suv_budget.components, teach02.syringe_residual'
+  status: written
+  title_fa: "دو اسکن در دو شهر: عدم قطعیت تغییر SUV و فعالیت باقی‌مانده در سرنگ"
+- id: WE 2-8
+  chapter: 2
+  tags: A
+  title_en: partial-volume effect for small lesions with three nuclides
+  label: exm-ch02-we8
+  script: companion/ch02/we8_rc.py
+  data: 'WE 2-1 resolutions; D: pet_materials.nema_iq_spheres_mm'
+  status: written
+  title_fa: "قطر تومور نصف شد؛ SUV چرا کم شد؟ اثر حجم جزئی با سه نوکلئید"
+- id: WE 2-9
+  chapter: 2
+  tags: M
+  title_en: 'reading a NEMA decay series: count-rate fit (synthetic data)'
+  label: exm-ch02-we9
+  script: companion/ch02/we9_fit.py
+  data: 'D: hs1.decay_series, suv_budget.components'
+  status: written
+  title_fa: "آزمون روز تحویل: برازش منحنی آهنگ شمارش"
+- id: WE 2-10
+  chapter: 2
+  tags: A
+  title_en: photon budget of six nuclides and the activity factor split into positron and timing factors
+  label: exm-ch02-we10
+  script: companion/ch02/we10_photons.py
+  data: 'C: half-lives and beta+ fractions; D: pet_protocol.windows_min'
+  status: written
+  title_fa: "بودجه فوتون شش نوکلئید: فعالیت لازم برای تعداد جفت برابر"
+- id: WE 2-11
+  chapter: 2
+  tags: A
+  title_en: 'crystal choice: LSO or BGO'
+  label: exm-ch02-we11
+  script: companion/ch02/we11_crystal.py
+  data: 'C: photon_attenuation, atomic_weight; D: pet_materials, teach02.window_acceptance'
+  status: written
+  title_fa: "بلور BGO به جای LSO؟ حساسیت و تفکیک‌پذیری زمانی در حلقه‌ای یکسان"
+- id: WE 2-12
+  chapter: 2
+  tags: G
+  title_en: scanner purchase decision record and its link to tracer supply
+  label: exm-ch02-we12
+  script: companion/ch02/we12_decision.py
+  data: 'D: scanner_choice, WE 2-4'
+  status: written
+  title_fa: "کدام دو اسکنر؟ سند تصمیم خرید"
+- id: WE 3-1
+  chapter: 3
+  tags: A
+  title_en: Q-value and threshold of 18O(p,n)18F
+  label: exm-ch03-we1
+  script: companion/ch03/we1_o18pn.py
+  data: 'C: AME2020 masses; D: nuclear_models.r0_charge_fm, iaea_thresholds'
+  status: written
+  title_fa: "دو محصول در یک هدف آب: آستانه تولید فلوئور ۱۸ و نیتروژن ۱۳"
+- id: WE 3-2
+  chapter: 3
+  tags: A
+  title_en: Positron energy and mean range of five PET nuclides
+  label: exm-ch03-we2
+  script: companion/ch03/we2_positrons.py
+  data: 'C: ENSDF beta+ data, AME2020, Conti 2016 ranges'
+  status: written
+  title_fa: "ارزیابی یک رادیونوکلئید تازه: اسکاندیم ۴۴ برای تصویربرداری PET"
+- id: WE 3-3
+  chapter: 3
+  tags: A
+  title_en: Cu-64 decay branches and why reactor and cyclotron routes exist
+  label: exm-ch03-we3
+  script: companion/ch03/we3_cu64.py
+  data: 'C: ENSDF, AME2020, CIAAW; D: nuclear_models.cu64_branches_trs473_pct'
+  status: written
+  title_fa: "سه واکنش برای تولید مس ۶۴، در رآکتور و سیکلوترون"
+- id: WE 3-4
+  chapter: 3
+  tags: A
+  title_en: Coulomb barrier for p + 64Ni and p + 89Y
+  label: exm-ch03-we4
+  script: companion/ch03/we4_coulomb.py
+  data: 'D: nuclear_models.r0_charge_fm, r0_charge_high_fm, r0_touching_fm'
+  status: written
+  title_fa: "چرا پنجره انرژی ایتریم بالاتر از نیکل است؟ سد کولنی پروتون برای دو هدف"
+- id: WE 3-5
+  chapter: 3
+  tags: A
+  title_en: Natural vs enriched Ni target - yield and impurities
+  label: exm-ch03-we5
+  script: companion/ch03/we5_enrichment.py
+  data: 'C: TENDL-2019 tables, CIAAW; D: targets_ch03 (A-040, A-041, A-042)'
+  status: written
+  title_fa: "غنای هدف نیکل: ۹۰، ۹۵ یا ۹۹ درصد؟ بازده و ناخالصی"
+- id: WE 3-6
+  chapter: 3
+  tags: A
+  title_en: Q, threshold and Coulomb barrier for the campus product list
+  label: exm-ch03-qtable
+  script: companion/ch03/we6_qtable.py
+  data: 'C: AME2020; D: nuclear_models.r0_charge_fm'
+  status: written
+  title_fa: "اگر سیکلوترون کوچک‌تری بخریم، کدام محصول‌ها از دست می‌روند؟ مقدار Q، آستانه و سد همه واکنش‌ها"
+- id: WE 3-7
+  chapter: 3
+  tags: A
+  title_en: 64Zn(n,p)64Cu - positive Q but not with thermal neutrons
+  label: exm-ch03-zn64np
+  script: companion/ch03/we9_zn64np.py
+  data: 'C: AME2020, TENDL-2019 (n,p) tables'
+  status: written
+  title_fa: "واکنش نوترون با فلز روی ۶۴: چرا Q مثبت کافی نیست؟"
+- id: WE 3-8
+  chapter: 3
+  tags: A
+  title_en: Can the semi-empirical mass formula replace the mass table (A = 64)
+  label: exm-ch03-semf64
+  script: companion/ch03/we10_semf64.py
+  data: 'C: AME2020; D: nuclear_models.semf_*'
+  status: written
+  title_fa: "آیا فرمول نیمه‌تجربی جای جدول جرم را می‌گیرد؟ زنجیره ایزوبار ۶۴"
+- id: WE 3-9
+  chapter: 3
+  tags: M
+  title_en: Uncertainty of Q and comparison with IAEA thresholds
+  label: exm-ch03-qunc
+  script: companion/ch03/we8_qunc.py
+  data: 'C: AME2020 uncertainties; D: iaea_thresholds'
+  status: written
+  title_fa: "انرژی آستانه ما و آژانس: چرا هر هشت اختلاف مثبت است؟"
+- id: WE 3-10
+  chapter: 3
+  tags: G
+  title_en: Nuclear-data decision record of the campus
+  label: exm-ch03-datarecord
+  script: companion/ch03/we12_datarecord.py
+  data: 'C: data files (ND release); D: decisions D-008, D-009, D-030...D-032'
+  status: written
+  title_fa: "سند داده‌های هسته‌ای برای مهندس سال‌های بعد"
+- id: WE 3-11
+  chapter: 3
+  tags: A
+  title_en: A route to 124I with the campus cyclotron
+  label: exm-ch03-i124
+  script: companion/ch03/we13_i124.py
+  data: 'C: AME2020, ENSDF, CIAAW; D: nuclear_models.r0_charge_fm'
+  status: written
+  title_fa: "محصولی که پردیس هنوز ندارد: ید ۱۲۴ با سیکلوترون"
+- id: WE 3-12
+  chapter: 3
+  tags: A
+  title_en: Historical reactor route to 18F via 6Li(n,a)t and 16O(t,n) (history only)
+  label: exm-ch03-li6
+  script: companion/ch03/we11_li6.py
+  data: 'C: AME2020, NIST abundances; D: nuclear_models.r0_charge_fm'
+  status: written
+  title_fa: "تولید فلوئور ۱۸ در رآکتور، پیش از سیکلوترون‌های بیمارستانی"
+- id: WE 3-13
+  chapter: 3
+  tags: A
+  title_en: Neutron capture in the HRR flux trap - rate per atom, specific activity, burn-up
+  label: exm-ch03-ngrate
+  script: companion/ch03/we14_ngrate.py
+  data: 'C: Atlas 2006 via PM2012 (Ch 6 data), CIAAW, ENSDF; D: hrr_anl.flux_leu_bol'
+  status: written
+  title_fa: "فعالیت ویژه محصول رآکتور: چه کسری از اتم‌های مس و لوتسیم پرتوزا می‌شوند؟"
+- id: WE 3-14
+  chapter: 3
+  tags: A
+  title_en: Two routes to 68Ga - generator or cyclotron
+  label: exm-ch03-ga68
+  script: companion/ch03/we15_ga68.py
+  data: 'C: AME2020, ENSDF, CIAAW'
+  status: written
+  title_fa: "گالیم ۶۸: ژنراتور بخریم یا با سیکلوترون بسازیم؟"
+- id: WE 4-1
+  chapter: 4
+  tags: A
+  title_en: Mo-99/Tc-99m time to maximum, including branching
+  label: exm-ch04-we1
+  script: companion/ch04/we1_mo_tc.py
+  data: 'C: Mo-99, Tc-99m (b from WE 4-6); D: gen_mo99'
+  status: written
+  title_fa: "بازده شویش و کسر تغذیه: یک ستون، سه جواب"
+- id: WE 4-2
+  chapter: 4
+  tags: N
+  title_en: Ge-68/Ga-68 ingrowth and an elution schedule for a PET day
+  label: exm-ch04-we2
+  script: companion/ch04/we2_ga_day.py
+  data: 'C: Ge-68, Ga-68; D: gen_ge68, ga68, pet, epi'
+  status: written
+  title_fa: "ساعت‌های شویش ژنراتور گالیم برای سه سری در روز"
+- id: WE 4-3
+  chapter: 4
+  tags: A
+  title_en: Sr-82/Rb-82 ingrowth timescale
+  label: exm-ch04-we3
+  script: companion/ch04/we3_sr_rb.py
+  data: 'C: Sr-82, Rb-82; D: gen_sr82'
+  status: written
+  title_fa: "پر شدن دوباره ستون روبیدیم، در روز اول و روز شصتم"
+- id: WE 4-4
+  chapter: 4
+  tags: E
+  title_en: patient doses over the life of a Ge-68 generator; cost per dose
+  label: exm-ch04-we4
+  script: companion/ch04/we4_life.py
+  data: 'C: Ge-68, Ga-68; D: gen_ge68, ga68, econ04, epi; GalliaPharm SmPC'
+  status: written
+  title_fa: "انتخاب ژنراتور و روزهای گالیم برای هجده ماه"
+- id: WE 4-5
+  chapter: 4
+  tags: N
+  title_en: three-member chain solved numerically, compared with the analytic result (Mo-99 -> Tc-99m -> Tc-99)
+  label: exm-ch04-we5
+  script: companion/ch04/we5_chain3.py
+  data: 'C: Mo-99, Tc-99m, Tc-99'
+  status: written
+  title_fa: "سه روش حل یک زنجیره: یکی بودن جواب‌ها چه چیزی را ثابت می‌کند؟"
+- id: WE 4-6
+  chapter: 4
+  tags: A/M
+  title_en: total Mo-99 -> Tc-99m feeding from ENSDF gamma data (three estimates, Monte Carlo)
+  label: exm-ch04-feeding
+  script: companion/ch04/we6_feeding.py
+  data: 'C: level_schemes.Mo-99 (ENSDF, LiveChart)'
+  status: written
+  title_fa: "کسر تغذیه تکنسیم ۹۹ام از چهار راه، و عدم قطعیت آن"
+- id: WE 4-7
+  chapter: 4
+  tags: M
+  title_en: ingrowth model vs a published generator regrowth table
+  label: exm-ch04-label
+  script: companion/ch04/we7_label.py
+  data: 'C: Mo-99, Tc-99m; D: gen_mo99.label_regrowth_pct (Ultra-TechneKow PI)'
+  status: written
+  title_fa: "جدول برچسب ژنراتور تکنسیم: درصدِ چه چیزی؟"
+- id: WE 4-8
+  chapter: 4
+  tags: N
+  title_en: Sr-85/Sr-82 breakthrough ratio growth over generator life; dose-equivalence ratio
+  label: exm-ch04-sr85
+  script: companion/ch04/we8_sr85.py
+  data: 'C: Sr-82, Sr-85; D: gen_sr82 (RUBY-FILL dose coefficients)'
+  status: written
+  title_fa: "ناخالصی استرانسیم ۸۵ و دز بیمار تا روز شصتم"
+- id: WE 4-9
+  chapter: 4
+  tags: N
+  title_en: conditioning of the analytic Bateman formula and stiffness of a generator chain
+  label: exm-ch04-numerics
+  script: companion/ch04/we9_numerics.py
+  data: 'C: Sr-82, Rb-82; synthetic constants'
+  status: written
+  title_fa: "آزمون یک برنامه: خطای تفاضل و پایداری عددی"
+- id: WE 4-10
+  chapter: 4
+  tags: A/N
+  title_en: 'theranostic chains after EOB: Yb-177 -> Lu-177 and Te-131(m) -> I-131'
+  label: exm-ch04-theranostic
+  script: companion/ch04/we10_theranostic.py
+  data: 'C: Yb-177, Lu-177, Te-131, Te-131m, I-131; D: chains04'
+  status: written
+  title_fa: "هدف تلوریم: چند روز پس از پایان تابش بفرستیم؟ تولید ید ۱۳۱ از پیش‌ساز"
+- id: WE 4-11
+  chapter: 4
+  tags: A
+  title_en: Lu-177m impurity growth and decay-in-storage of chain waste
+  label: exm-ch04-storage
+  script: companion/ch04/we11_storage.py
+  data: 'C: Lu-177, Lu-177m, Ge-68, Mo-99, Sr-82, Sr-85; D: chains04, gen_sr82'
+  status: written
+  title_fa: "نگهداری برای واپاشی: قفسه جای چند ویال لوتسیم دارد؟"
+- id: WE 4-12
+  chapter: 4
+  tags: E
+  title_en: Ge-68 generator replacement interval minimising cost per patient
+  label: exm-ch04-replace
+  script: companion/ch04/we12_replacement.py
+  data: 'D: gen_ge68, ga68, econ04 (via WE 4-4)'
+  status: written
+  title_fa: "زمان تعویض ژنراتور گالیم برای سه برنامه"
+- id: WE 4-13
+  chapter: 4
+  tags: G
+  title_en: 'decision record: Ga-68 supply model handed to Ch 5 (DS-I)'
+  label: exm-ch04-decision
+  script: companion/ch04/we13_decision.py
+  data: 'D: econ04, chains04 (via WE 4-11, 4-12)'
+  status: written
+  title_fa: "گزینه‌های تأمین گالیم برای فصل ۵: ژنراتور، خرید یا سیکلوترون"
+- id: WE 5-1
+  chapter: 5
+  tags: A
+  title_en: Delivery radius versus half-life
+  label: exm-ch05-we1
+  script: companion/ch05/we1_hospitals.py
+  data: 'C: ENSDF half-lives; D: route.*, hospitals.* (A-080, A-081, A-082, A-010)'
+  status: written
+  title_fa: "گالیم ۶۸ برای بیمارستان ج: شعاع تحویل و نیمه‌عمر"
+- id: WE 5-2
+  chapter: 5
+  tags: E
+  title_en: Supply availability with N independent sources
+  label: exm-ch05-we2
+  script: companion/ch05/we2_reliability.py
+  data: 'D: reliability.* (A-083), campus.work_days; Ch 1 FDG need'
+  status: written
+  title_fa: "دو فروشنده با یک جاده مشترک: دسترس‌پذیری با علت مشترک"
+- id: WE 5-3
+  chapter: 5
+  tags: E
+  title_en: Weighted MCDA with screening and weight sensitivity
+  label: exm-ch05-we3
+  script: companion/ch05/we3_mcda.py
+  data: 'D: mcda.* (A-084), mcda_uncertainty.* (A-094); WE 5-1, 5-2, 5-5'
+  status: written
+  title_fa: "مقایسه سه پیشنهاد خرید لوتسیم ۱۷۷: تحلیل تصمیم چندمعیاره"
+- id: WE 5-4
+  chapter: 5
+  tags: A
+  title_en: Specific activity versus injected mass for a receptor-targeted agent (illustrative)
+  label: exm-ch05-we4
+  script: companion/ch05/we4_sa_mass.py
+  data: 'C: ENSDF, AME2020; D: receptor.* (A-087), imaging_agents.* (A-095)'
+  status: written
+  title_fa: "مدت مصرف یک ویال را جرم لیگاند تعیین می‌کند"
+- id: WE 5-5
+  chapter: 5
+  tags: E
+  title_en: Early levelized-cost screen
+  label: exm-ch05-we5
+  script: companion/ch05/we5_lcod.py
+  data: 'D: costs.* (A-085, A-088); Ch 1 need'
+  status: written
+  title_fa: "نرخ تنزیل چهار درصد: آیا سیکلوترون ارزان‌تر می‌شود؟ هزینه هر دوز و نقطه سربه‌سر"
+- id: WE 5-6
+  chapter: 5
+  tags: E
+  title_en: Weekly Lu-177 supply - suppliers or reactor
+  label: exm-ch05-lu177
+  script: companion/ch05/we8_lu177.py
+  data: 'D: supply_market.supplier_week_availability (A-091), reliability.* (A-083)'
+  status: written
+  title_fa: "عدم دسترس‌پذیری تأمین هفتگی لوتسیم ۱۷۷ از چهار مسیر"
+- id: WE 5-7
+  chapter: 5
+  tags: M
+  title_en: Availability from delivery records (Bayes, synthetic data)
+  label: exm-ch05-records
+  script: companion/ch05/we14_records.py
+  data: 'D: supply_market.delivery_records (A-097, synthetic)'
+  status: written
+  title_fa: "برآورد دسترس‌پذیری از دفتر تحویل پانصد سفارش"
+- id: WE 5-8
+  chapter: 5
+  tags: N
+  title_en: MCDA with uncertain scores and weights (Monte Carlo)
+  label: exm-ch05-mcdamc
+  script: companion/ch05/we11_mcda_mc.py
+  data: 'D: mcda.*, mcda_uncertainty.* (A-084, A-094)'
+  status: written
+  title_fa: "خطای تصادفی و خطای سیستماتیک نمره‌ها در تحلیل تصمیم"
+- id: WE 5-9
+  chapter: 5
+  tags: D
+  title_en: Cyclotron failure day - backup activity and call time
+  label: exm-ch05-backup
+  script: companion/ch05/we13_backup.py
+  data: 'D: imaging_agents.backup_* (A-096); Ch 1 schedule'
+  status: written
+  title_fa: "مهلت تلفن برای محموله پشتیبان بیمارستان‌ها"
+- id: WE 5-10
+  chapter: 5
+  tags: G
+  title_en: Supply risk register of option B
+  label: exm-ch05-risk
+  script: companion/ch05/we9_risk.py
+  data: 'D: supply_market.supply_risks (A-092)'
+  status: written
+  title_fa: "ثبت خطرهای تأمین: پول یک اقدام را کجا هزینه کنیم؟"
+- id: WE 6-1
+  chapter: 6
+  tags: A
+  title_en: Collisions to thermalize in H2O, D2O, Be and graphite; moderating power and ratio
+  label: exm-ch06-we1
+  script: companion/ch06/we1_thermalize.py
+  data: 'C: neutron_xs sigma_s_free, sigma_a (Sears); D: materials06, hrr.graphite_density, slowing06 (A-107)'
+  status: written
+  title_fa: 'آب سنگین به‌عنوان کندکننده'
+- id: WE 6-2
+  chapter: 6
+  tags: A
+  title_en: Maxwellian-averaged cross sections at the moderator temperature
+  label: exm-ch06-we2
+  script: companion/ch06/we2_maxwell_avg.py
+  data: 'C: neutron_xs (Sears, Atlas, ENDF/B-VIII.0); D: hrr.inlet_temperature, spectra06 (A-101)'
+  status: written
+  title_fa: 'آیا با گرم شدن آب، سوخت نوترون کمتری جذب می‌کند؟'
+- id: WE 6-3
+  chapter: 6
+  tags: A
+  title_en: Hogdahl reaction rate from sigma0, I0 and the flux ratio f
+  label: exm-ch06-we3
+  script: companion/ch06/we3_hogdahl.py
+  data: 'C: neutron_xs targets; D: spectra06 (A-100), slowing06 (A-109)'
+  status: written
+  title_fa: 'چهار هدف، دو جایگاه تابش'
+- id: WE 6-4
+  chapter: 6
+  tags: A
+  title_en: Macroscopic cross sections of an illustrative dispersion-fuel meat and of water
+  label: exm-ch06-we4
+  script: companion/ch06/we4_meat.py
+  data: 'C: neutron_xs U, Al, H, O; D: hrr (TECDOC-233/643), materials06, slowing06 (A-108)'
+  status: written
+  title_fa: 'سلول سوخت: از جرم اورانیم تا سطح مقطع ماکروسکوپی'
+- id: WE 6-5
+  chapter: 6
+  tags: A
+  title_en: Single-level Breit-Wigner shape of the U-238 6.67 eV resonance
+  label: exm-ch06-we5
+  script: companion/ch06/we5_breit_wigner.py
+  data: 'C: neutron_xs resonances U-238 (ENDF/B-VIII.0)'
+  status: written
+  title_fa: 'تشدید ۶٫۶۷ الکترون‌ولتی اورانیم ۲۳۸ و یک صفحه سوخت'
+- id: WE 6-6
+  chapter: 6
+  tags: N
+  title_en: Monte Carlo slowing down in H, H2O, D2O and graphite (first-passage count)
+  label: exm-ch06-mc
+  script: companion/ch06/we6_mc_slowing.py
+  data: 'C: neutron_xs sigma_s_free, AME2020 masses; D: slowing06 (A-106, A-107)'
+  status: written
+  title_fa: 'تعداد برخورد: شبیه‌سازی در برابر فرمول'
+- id: WE 6-7
+  chapter: 6
+  tags: N
+  title_en: Westcott g(T) of Lu-176 from resonance parameters and the pool temperature
+  label: exm-ch06-westcott
+  script: companion/ch06/we7_westcott.py
+  data: 'C: neutron_xs resonances (ENDF/B-VIII.0), g_g (Atlas, VII.1)'
+  status: written
+  title_fa: 'آهنگ گیراندازی لوتسیم در آب گرم‌تر'
+- id: WE 6-8
+  chapter: 6
+  tags: M
+  title_en: Cadmium-ratio measurement in the in-core position with uncertainty (synthetic record)
+  label: exm-ch06-cdmeas
+  script: companion/ch06/we8_cd_measurement.py
+  data: 'C: neutron_xs Au-197, Co-59; D: cdratio06 (A-105, A-106), spectra06 (A-100)'
+  status: written
+  title_fa: 'نسبت کادمیم طلا و کبالت'
+- id: WE 6-9
+  chapter: 6
+  tags: N
+  title_en: U-235 prompt fission spectrum against Maxwell and Watt; fission-averaged (n,p)
+  label: exm-ch06-pfns
+  script: companion/ch06/we9_pfns.py
+  data: 'C: neutron_xs fission U-235 PFNS (ENDF/B-VIII.0), cross_sections TENDL-2019 (model data)'
+  status: written
+  title_fa: 'تولید مس ۶۴ از فلز روی با نوترون سریع'
+- id: WE 6-10
+  chapter: 6
+  tags: N
+  title_en: Self-shielded U-238 resonance integral and the Doppler effect
+  label: exm-ch06-selfshield
+  script: companion/ch06/we10_selfshield.py
+  data: 'C: neutron_xs resonances U-238 (ENDF/B-VIII.0); D: hrr (TECDOC-233), slowing06 (A-108, A-110)'
+  status: written
+  title_fa: 'انتگرال تشدید مؤثر سوخت، در ۲۹۴ و ۶۰۰ کلوین'
+- id: WE 6-11
+  chapter: 6
+  tags: D
+  title_en: Choosing flux monitors for four irradiation positions
+  label: exm-ch06-monitors
+  script: companion/ch06/we11_monitors.py
+  data: 'C: neutron_xs monitors, resonances; D: spectra06 (A-100), cdratio06 (A-104, A-105)'
+  status: written
+  title_fa: 'انتخاب پایش‌گر شار برای چهار جایگاه'
+- id: WE 6-12
+  chapter: 6
+  tags: G
+  title_en: Nuclear-data decision record for Part II
+  label: exm-ch06-data
+  script: companion/ch06/we12_data_record.py
+  data: 'C: neutron_xs (Atlas, ENDF/B-VII.1, ENDF/B-VIII.0, standards 2017, Sears)'
+  status: written
+  title_fa: 'سند انتخاب داده هسته‌ای'
+- id: WE 7-1
+  chapter: 7
+  tags: A
+  title_en: Point source in an infinite moderator
+  label: exm-ch07-we1
+  script: companion/ch07/we1_point.py
+  data: 'C: diffusion_data.moderators_20C, lamarsh_examples.ex5_6; D: hrr.graphite_density'
+  status: written
+  title_fa: 'شار چشمه نقطه‌ای در آب و گرافیت'
+- id: WE 7-2
+  chapter: 7
+  tags: A
+  title_en: Critical dimensions of bare slab, sphere and finite cylinder
+  label: exm-ch07-we2
+  script: companion/ch07/we2_critical.py
+  data: 'C: diffusion_data.one_group_fast, lamarsh_examples.ex6_3, ex6_6, eta_thermal_20C, elements_2200, fast_group'
+  status: written
+  title_fa: 'اندازه بحرانی تیغه، کره و استوانه'
+- id: WE 7-3
+  chapter: 7
+  tags: A
+  title_en: Peak-to-average flux of a bare finite cylinder of HRR size
+  label: exm-ch07-we3
+  script: companion/ch07/we3_peaking.py
+  data: 'D: hrr.fuel_trap_radius_cm, hrr.active_height, hrr.axial_reflector_savings_cm, hrr.anl_buckling_cm2, hrr_anl.flux_leu_bol'
+  status: written
+  title_fa: 'بازتابنده و نسبت بیشینه به میانگین شار'
+- id: WE 7-4
+  chapter: 7
+  tags: A
+  title_en: Slab with a uniform source and an albedo boundary
+  label: exm-ch07-we4
+  script: companion/ch07/we4_albedo_slab.py
+  data: 'C: diffusion_data.moderators_20C; D: diffusion07.albedo_slab (A-120), hrr.graphite_density'
+  status: written
+  title_fa: 'نشت تیغه با چهار ماده مجاور'
+- id: WE 7-5
+  chapter: 7
+  tags: N
+  title_en: 1-D finite-difference diffusion with power iteration and a mesh-convergence study
+  label: exm-ch07-we5
+  script: companion/ch07/we5_fd_power.py
+  data: 'C: diffusion_data.lamarsh_examples.ex6_8, u235_thermal_lamarsh, eta_thermal_20C, elements_2200, moderators_20C'
+  status: written
+  title_fa: 'صرفه‌جویی بازتابنده برای کره گرافیتی (مسیر تکمیلی)'
+- id: WE 7-6
+  chapter: 7
+  tags: A
+  title_en: 'Where diffusion fails: near a strong absorber and near a boundary'
+  label: exm-ch07-we6
+  script: companion/ch07/we6_failure.py
+  data: 'C: diffusion_data.la13511, elements_2200 (Cd), moderators_20C; D: diffusion07.absorber_plate (A-124)'
+  status: written
+  title_fa: 'جذب در یک ورقه کادمیم'
+- id: WE 7-7
+  chapter: 7
+  tags: N
+  title_en: verification of the slab S_N program against the LA-13511 one-group analytic benchmarks
+  label: exm-ch07-sn
+  script: companion/ch07/we7_sn_verify.py
+  data: 'C: diffusion_data.la13511 (LA-13511); D: diffusion07.test_problems'
+  status: written
+  title_fa: 'راستی‌آزمایی برنامه جهت‌های گسسته (مسیر تکمیلی)'
+- id: WE 7-8
+  chapter: 7
+  tags: N
+  title_en: 'Monte Carlo random walk: <r^2> = 6 L^2 and the absorption-distance kernel'
+  label: exm-ch07-mc
+  script: companion/ch07/we8_mc_walk.py
+  data: 'C: diffusion_data.moderators_20C, elements_2200 (Lamarsh); D: diffusion07.mc_walk'
+  status: written
+  title_fa: 'شبیه‌سازی گام تصادفی بیست هزار نوترون'
+- id: WE 7-9
+  chapter: 7
+  tags: A
+  title_en: thermal albedo of water, graphite, Be and D2O reflectors against thickness
+  label: exm-ch07-albedo
+  script: companion/ch07/we9_albedo.py
+  data: 'C: diffusion_data.moderators_20C (Lamarsh); D: hrr.graphite_density, diffusion07.test_problems'
+  status: written
+  title_fa: 'ضخامت لازم بازتابنده گرافیتی'
+- id: WE 7-10
+  chapter: 7
+  tags: A
+  title_en: HRR core in modified one-group theory from the benchmark two-group constants
+  label: exm-ch07-hrr
+  script: companion/ch07/we10_hrr_bare.py
+  data: 'D: hrr_xs2g (TECDOC-233 F-3), hrr, hrr_anl, diffusion07.one_group_collapse'
+  status: written
+  title_fa: 'ضریب تکثیر قلب و سوختگی'
+- id: WE 7-11
+  chapter: 7
+  tags: N
+  title_en: cost of power iteration in a large slab and the Wielandt shift
+  label: exm-ch07-wielandt
+  script: companion/ch07/we11_wielandt.py
+  data: 'C: diffusion_data (Lamarsh Ex. 6.8 method); D: diffusion07.test_problems'
+  status: written
+  title_fa: 'انتخاب جابه‌جایی ویلانت (مسیر تکمیلی)'
+- id: WE 7-12
+  chapter: 7
+  tags: M
+  title_en: diffusion length of graphite from a synthetic exponential-column experiment
+  label: exm-ch07-column
+  script: companion/ch07/we12_column.py
+  data: 'C: diffusion_data.moderators_20C; D: hrr.graphite_density, diffusion07.column_experiment (synthetic)'
+  status: written
+  title_fa: 'اندازه‌گیری طول پخش گرافیت با آزمایش نمایی'
+- id: WE 7-13
+  chapter: 7
+  tags: N
+  title_en: 'HRR-size cylinder by finite differences: k and radial peak-to-average vs exact'
+  label: exm-ch07-cylinder
+  script: companion/ch07/we13_cylinder.py
+  data: 'D: hrr_xs2g, hrr, diffusion07.one_group_collapse, diffusion07.test_problems'
+  status: written
+  title_fa: 'راستی‌آزمایی برنامه پخش در استوانه'
+- id: WE 7-14
+  chapter: 7
+  tags: G
+  title_en: 'decision record: which neutronics method for which HRR question'
+  label: exm-ch07-methods
+  script: companion/ch07/we14_methods.py
+  data: 'D: diffusion07.method_weights, method_scores (teaching); hrr dimensions'
+  status: written
+  title_fa: 'انتخاب روش محاسبه برای هر پرسش'
+- id: WE 8-1
+  chapter: 8
+  tags: A
+  title_en: Fermi age and migration length in H2O, D2O, Be and graphite; implications for reflector choice
+  label: exm-ch08-we1
+  script: companion/ch08/we1_age.py
+  data: 'C: endf_ch08, neutron_xs fission U-235 PFNS, diffusion_data (Lamarsh); D: slowing08 (A-142, A-149)'
+  status: written
+  title_fa: 'بازتابنده بیست‌سانتی‌متری: بریلیم یا گرافیت؟'
+- id: WE 8-2
+  chapter: 8
+  tags: A
+  title_en: Resonance escape probability of an illustrative homogeneous mixture (NR, WR, numerical)
+  label: exm-ch08-we2
+  script: companion/ch08/we2_resonance.py
+  data: 'C: neutron_xs resonances U-238, endf_ch08; D: hrr (TECDOC-233), slowing08 (A-140, A-141, A-142, A-145)'
+  status: written
+  title_fa: 'از جرم اورانیم تا احتمال گریز از تشدید'
+- id: WE 8-3
+  chapter: 8
+  tags: N
+  title_en: Collapsing fine-group to two-group constants from the teaching library; 1/E weighting error; comparison
+    with the IAEA benchmark cell
+  label: exm-ch08-we3
+  script: companion/ch08/we3_collapse.py
+  data: 'C: endf_ch08, neutron_xs; D: slowing08 (A-140 ... A-147), hrr_xs2g (Ch 10)'
+  status: written
+  title_fa: 'کدام ثابت، اختلاف دو محاسبه را ساخت؟'
+- id: WE 8-4
+  chapter: 8
+  tags: N
+  title_en: Four-group infinite-medium spectrum and k-infinity by forward substitution and power iteration
+  label: exm-ch08-we4
+  script: companion/ch08/we4_fourgroup.py
+  data: 'C: endf_ch08, neutron_xs; D: slowing08 (A-140 ... A-147)'
+  status: written
+  title_fa: 'چه کسری از شار بالای ۰٫۸ مگاالکترون‌ولت است؟'
+- id: WE 8-5
+  chapter: 8
+  tags: N
+  title_en: Monte Carlo age of four moderators versus age theory; tail of the slowing-down distance distribution
+  label: exm-ch08-mc
+  script: companion/ch08/we5_mc.py
+  data: 'C: endf_ch08, neutron_xs PFNS, diffusion_data; D: slowing08 (A-142, A-146)'
+  status: written
+  title_fa: 'چند نوترون باید شبیه‌سازی کنیم؟'
+- id: WE 8-6
+  chapter: 8
+  tags: A
+  title_en: Fast and thermal non-leakage of a bare HRR-size core; critical radius of a bare cylinder
+  label: exm-ch08-nonleak
+  script: companion/ch08/we6_nonleakage.py
+  data: 'C: endf_ch08, diffusion_data; D: hrr (grid, pitch, height), hrr_anl, slowing08'
+  status: written
+  title_fa: 'کوچک‌ترین قلب برهنه'
+- id: WE 8-7
+  chapter: 8
+  tags: N
+  title_en: Doppler broadening and the temperature coefficient of the resonance escape probability
+  label: exm-ch08-doppler
+  script: companion/ch08/we7_doppler.py
+  data: 'C: neutron_xs resonances U-238; D: hrr.alpha_doppler (TECDOC-643), slowing08 (A-141)'
+  status: written
+  title_fa: 'دمای سوخت و نیم دلار واکنش‌پذیری'
+- id: WE 8-8
+  chapter: 8
+  tags: A
+  title_en: Thermal-to-epithermal ratio f of moderators and the epithermal share of target capture rates at the
+    teaching positions
+  label: exm-ch08-epithermal
+  script: companion/ch08/we8_epithermal.py
+  data: 'C: neutron_xs (Atlas via PM2012); D: spectra06 (Ch 6, A-100), slowing08'
+  status: written
+  title_fa: 'محفظه آلومینیمی چه تغییری در طیف می‌دهد؟'
+- id: WE 8-9
+  chapter: 8
+  tags: N
+  title_en: Weighting-spectrum error versus the number of groups
+  label: exm-ch08-weighting
+  script: companion/ch08/we9_weighting.py
+  data: 'C: endf_ch08, neutron_xs; D: slowing08 (A-140, A-148)'
+  status: written
+  title_fa: 'چند گروه کافی است؟'
+- id: WE 8-10
+  chapter: 8
+  tags: G
+  title_en: Decision record for the group structure, weighting and resonance treatment of flux-trap studies
+  label: exm-ch08-record
+  script: companion/ch08/we10_record.py
+  data: outputs of WE 8-2, 8-3, 8-5, 8-9
+  status: written
+  title_fa: 'سند ساختار گروهی'
+- id: WE 9-1
+  chapter: 9
+  tags:
+  - A
+  title_en: 'Which questions can the four-factor model of the HRR cell answer?'
+  label: exm-ch09-we1
+  script: companion/ch09/we1_kinf.py
+  data: hrr, hrr_lattice, hrr_xs2g, neutron_xs
+  status: written
+  title_fa: 'مدل چهارعاملی به کدام پرسش‌ها جواب می‌دهد؟ سلول سوخت محک'
+- id: WE 9-2
+  chapter: 9
+  tags:
+  - A
+  title_en: 'Thermal utilization with and without the disadvantage factor'
+  label: exm-ch09-we2
+  script: companion/ch09/we2_futil.py
+  data: hrr_lattice, ch09
+  status: written
+  title_fa: 'ضریب بهره‌گیری حرارتی با ضریب نامساعدی و بدون آن'
+- id: WE 9-3
+  chapter: 9
+  tags:
+  - A
+  title_en: 'Lower enrichment and eta, p, f: three published benchmark fuels'
+  label: exm-ch09-we3
+  script: companion/ch09/we3_enrichment.py
+  data: hrr_lattice, astra_g30
+  status: written
+  title_fa: 'اثر غنای کمتر بر عامل‌های ضریب تکثیر، در سه سوخت منتشرشده'
+- id: WE 9-4
+  chapter: 9
+  tags:
+  - N
+  title_en: 'k_inf versus water-to-fuel ratio: under- and over-moderation'
+  label: exm-ch09-we4
+  script: companion/ch09/we4_moderation.py
+  data: hrr_lattice, hrr_xs2g, ch09
+  status: written
+  title_fa: 'سلول محک در کدام سوی بیشینه ضریب تکثیر است؟ نسبت آب به سوخت'
+- id: WE 9-5
+  chapter: 9
+  tags:
+  - N
+  title_en: 'Effective resonance integral: exact slab lattice, equivalence and ANL'
+  label: exm-ch09-selfshield
+  script: companion/ch09/we5_selfshield.py
+  data: neutron_xs, hrr_lattice, ch09
+  status: written
+  title_fa: 'انتگرال تشدید مؤثر سلول از سه روش، برای سه سوخت'
+- id: WE 9-6
+  chapter: 9
+  tags:
+  - A
+  title_en: 'Dancoff factor of the HRR plate lattice'
+  label: exm-ch09-dancoff
+  script: companion/ch09/we6_dancoff.py
+  data: hrr_lattice
+  status: written
+  title_fa: 'ضریب دانکوف شبکه صفحه‌ای: بازسازی یک عدد منتشرشده'
+- id: WE 9-7
+  chapter: 9
+  tags:
+  - M
+  title_en: 'Reading the factors from the published end-of-cycle neutron balance'
+  label: exm-ch09-inventory
+  script: companion/ch09/we7_inventory.py
+  data: hrr_lattice, lattice_ch09
+  status: written
+  title_fa: 'خواندن عامل‌ها از ترازنامه منتشرشده نوترون‌های قلب'
+- id: WE 9-8
+  chapter: 9
+  tags:
+  - N
+  title_en: 'Homogenized thermal constants of the cell versus EIR'
+  label: exm-ch09-homog
+  script: companion/ch09/we8_homog.py
+  data: hrr_lattice, hrr_xs2g
+  status: written
+  title_fa: 'ثابت‌های همگن سلول: ضریب پخش و اثر خطای آن'
+- id: WE 9-9
+  chapter: 9
+  tags:
+  - D
+  title_en: 'k_inf of the 20 % cell against U-235 loading: where is the maximum?'
+  label: exm-ch09-loading
+  script: companion/ch09/we9_loading.py
+  data: leu_fuels, ch09
+  status: written
+  title_fa: 'تا کجا می‌توان اورانیم را زیاد کرد؟ ضریب تکثیر سلول ۲۰ درصدی بر حسب جرم اورانیم ۲۳۵'
+- id: WE 9-10
+  chapter: 9
+  tags:
+  - A
+  title_en: 'Fuel temperature (Doppler) effect in the LEU and HEU cells'
+  label: exm-ch09-doppler
+  script: companion/ch09/we10_doppler.py
+  data: hrr_lattice, hrr
+  status: written
+  title_fa: 'سوخت دوازده درجه گرم می‌شود: اثر دوپلر در سلول‌های کم‌غنا و پرغنا'
+- id: WE 9-11
+  chapter: 9
+  tags:
+  - M
+  title_en: 'Nuclear-data uncertainty of the cell k_inf'
+  label: exm-ch09-uncertainty
+  script: companion/ch09/we13_uncertainty.py
+  data: neutron_xs
+  status: written
+  title_fa: 'داده یا روش؟ عدم قطعیت داده هسته‌ای در ضریب تکثیر سلول'
+- id: WE 9-12
+  chapter: 9
+  tags:
+  - G
+  title_en: 'How far can the numbers of this chapter be trusted? Comparison with the benchmark'
+  label: exm-ch09-record
+  script: companion/ch09/we11_record.py
+  data: hrr_lattice, hrr_anl
+  status: written
+  title_fa: 'به عددهای این فصل چقدر می‌توان تکیه کرد؟ مقایسه با محک'
+- id: WE 9-13
+  chapter: 9
+  tags:
+  - A
+  title_en: 'Control-element cell and the error of standard-element constants'
+  label: exm-ch09-control
+  script: companion/ch09/we12_control.py
+  data: hrr_lattice
+  status: written
+  title_fa: 'سلول مجموعه کنترل و خطای به کار بردن ثابت‌های مجموعه استاندارد'
+- id: WE 9-14
+  chapter: 9
+  tags:
+  - A
+  title_en: 'Non-thermal fission shares and fast fission factor of three fuels'
+  label: exm-ch09-fission
+  script: companion/ch09/fission_split.py
+  data: hrr_lattice, hrr_anl, lattice_ch09
+  status: written
+  title_fa: 'سهم شکافت‌های غیرحرارتی و ضریب شکافت سریع در سه سوخت'
+- id: WE 9-15
+  chapter: 9
+  tags:
+  - M
+  title_en: 'Cell k_inf with burnup: comparison at equal consumed U-235 mass'
+  label: exm-ch09-burnup
+  script: companion/ch09/burnup.py
+  data: hrr_lattice
+  status: written
+  title_fa: 'ضریب تکثیر سلول با سوختگی: مقایسه با جرم برابر اورانیم ۲۳۵ مصرف‌شده'
+- id: WE 10-1
+  chapter: 10
+  tags:
+  - A
+  title_en: 'Two-group reflected slab: critical size, k and flux shapes'
+  label: exm-ch10-we1
+  script: companion/ch10/we1_slab.py
+  data: hrr, hrr_xs2g, ch10
+  status: written
+  title_fa: "نیم‌ضخامت بحرانی تیغه سوخت با بازتابنده آب"
+- id: WE 10-2
+  chapter: 10
+  tags:
+  - A
+  title_en: Reflector savings, two-group against one-group
+  label: exm-ch10-we2
+  script: companion/ch10/we2_savings.py
+  data: hrr, hrr_xs2g, ch10
+  status: written
+  title_fa: "ده سانتی‌متر جا برای بازتابنده: آب یا گرافیت؟"
+- id: WE 10-3
+  chapter: 10
+  tags:
+  - N
+  title_en: Thermal-flux peaking in the central water trap of the HRR
+  label: exm-ch10-we3
+  script: companion/ch10/we3_trap.py
+  data: hrr, hrr_xs2g, hrr_anl, ch10
+  status: written
+  title_fa: "دو وجه گرافیت به‌جای آب دورتادور"
+- id: WE 10-4
+  chapter: 10
+  tags:
+  - N
+  title_en: Two-group bare cylinder solved numerically
+  label: exm-ch10-we4
+  script: companion/ch10/we4_bare_cyl.py
+  data: hrr, hrr_xs2g, ch10
+  status: written
+  title_fa: "آزمودن برنامه عددی با جواب تحلیلی"
+- id: WE 10-5
+  chapter: 10
+  tags:
+  - N
+  - E
+  title_en: Flux-trap size against peak thermal flux and reactivity cost
+  label: exm-ch10-we5
+  script: companion/ch10/we5_trade.py
+  data: hrr, hrr_xs2g, ch10
+  status: written
+  title_fa: "اندازه تله شار با یک سقف برای واکنش‌پذیری"
+- id: WE 10-6
+  chapter: 10
+  tags:
+  - M
+  title_en: Checking published two-group constants
+  label: exm-ch10-constants
+  script: companion/ch10/we6_constants_check.py
+  data: hrr_xs2g, ch10
+  status: written
+  title_fa: "وارسی ثابت چاپ‌شده گرافیت"
+- id: WE 10-7
+  chapter: 10
+  tags:
+  - A
+  title_en: 'Reflector materials: water, graphite and beryllium'
+  label: exm-ch10-materials
+  script: companion/ch10/we7_materials.py
+  data: hrr_xs2g, ch10
+  status: written
+  title_fa: "واکنش‌پذیری سه بازتابنده برای یک قلب معلوم"
+- id: WE 10-8
+  chapter: 10
+  tags:
+  - A
+  - M
+  title_en: Axial convention and the ANL buckling
+  label: exm-ch10-axial
+  script: companion/ch10/we8_axial.py
+  data: hrr, hrr_anl
+  status: written
+  title_fa: "میانگین محوری و مقدار میانه ارتفاع"
+- id: WE 10-9
+  chapter: 10
+  tags:
+  - N
+  title_en: Water gap in the fuel lattice and the power peak
+  label: exm-ch10-gap
+  script: companion/ch10/we9_water_gap.py
+  data: hrr_xs2g, ch10
+  status: written
+  title_fa: "شار وسط شکاف آبی از شار دو رویه آن"
+- id: WE 10-10
+  chapter: 10
+  tags:
+  - N
+  title_en: Target load in the flux trap
+  label: exm-ch10-load
+  script: companion/ch10/we10_target_load.py
+  data: hrr, hrr_xs2g, ch10
+  status: written
+  title_fa: "سه برابر کردن هدف در تله شار"
+- id: WE 10-11
+  chapter: 10
+  tags:
+  - M
+  title_en: Uncertainty of the trap flux from the water constants
+  label: exm-ch10-unc
+  script: companion/ch10/we11_uncertainty.py
+  data: hrr_xs2g, ch10
+  status: written
+  title_fa: "عدم قطعیت ثابت‌های آب و شار تله شار"
+- id: WE 10-12
+  chapter: 10
+  tags:
+  - G
+  title_en: Irradiation-position hand-over record
+  label: exm-ch10-positions
+  script: companion/ch10/we12_positions.py
+  data: hrr, hrr_anl, ch10
+  status: written
+  title_fa: "برگه تحویل برای چهار هدف"
+- id: WE 11-1
+  chapter: 11
+  tags:
+  - A
+  title_en: One-group self-adjointness of the diffusion operator
+  label: exm-ch11-we1
+  script: companion/ch11/we1_selfadjoint.py
+  data: hrr_xs2g, ch11
+  status: written
+  title_fa: 'آزمودن خودالحاقی بودن عملگر پخش با دو تابع'
+- id: WE 11-2
+  chapter: 11
+  tags:
+  - A
+  title_en: 'Absorber worth at the centre versus the edge: phi phi-dagger weighting'
+  label: exm-ch11-we2
+  script: companion/ch11/we2_centre_edge.py
+  data: hrr_xs2g, ch11
+  status: written
+  title_fa: 'یک لایه جاذب در سه جا: ارزش در مرکز و در لبه تیغه'
+- id: WE 11-3
+  chapter: 11
+  tags:
+  - A
+  title_en: Reactivity worth of illustrative Lu-176, Cu and Te targets in the flux trap
+  label: exm-ch11-we3
+  script: companion/ch11/we3_targets.py
+  data: neutron_xs, atomic_weight, hrr, hrr_xs2g, ch11
+  status: written
+  title_fa: 'ارزش سه هدف آموزشی لوتسیم، مس و تلوریم در مرکز تله شار'
+- id: WE 11-4
+  chapter: 11
+  tags:
+  - M
+  title_en: 'Why small worths are hard to resolve by Monte Carlo k-differences: statistics of delta-k'
+  label: exm-ch11-we4
+  script: companion/ch11/we4_mc.py
+  data: hrr_safety11, ch11
+  status: written
+  title_fa: 'چند تاریخچه برای دیدن یک هدف؟ خطای آماری تفاضل دو محاسبه مونت‌کارلو'
+- id: WE 11-5
+  chapter: 11
+  tags:
+  - E
+  title_en: 'Positions for a Lu-177 production campaign: reactivity, number of targets and rate'
+  label: exm-ch11-positions
+  script: companion/ch11/we7_positions.py
+  data: neutron_xs, hrr, hrr_xs2g, ch11
+  status: written
+  title_fa: 'یک آهنگ تولید، پنج جایگاه تابش: تعداد هدف و واکنش‌پذیری'
+- id: WE 11-6
+  chapter: 11
+  tags:
+  - M
+  title_en: Sample worth by the compensation method with synthetic data
+  label: exm-ch11-compensation
+  script: companion/ch11/we10_compensation.py
+  data: hrr, ch11
+  status: written
+  title_fa: 'اندازه‌گیری ارزش یک هدف با روش جبران، با داده ساختگی'
+- id: WE 11-7
+  chapter: 11
+  tags:
+  - N
+  - M
+  title_en: Model worths against the benchmark and Chapter 10
+  label: exm-ch11-crosscheck
+  script: companion/ch11/we12_crosscheck.py
+  data: hrr_safety11, hrr_anl, hrr_xs2g, ch11
+  status: written
+  title_fa: 'مقایسه ارزش‌های مدل با محک و با فصل ۱۰'
+- id: WE 11-8
+  chapter: 11
+  tags:
+  - G
+  title_en: 'Teaching decision record: which method for which size of worth'
+  label: exm-ch11-record
+  script: companion/ch11/we9_record.py
+  data: hrr, ch11
+  status: written
+  title_fa: 'کدام روش برای کدام اندازه ارزش؟ سند تصمیم آموزشی'
+- id: WE 12-1
+  chapter: 12
+  tags:
+  - A
+  title_en: Stable periods for 0.1, 0.5 and 0.9 beta steps
+  label: exm-ch12-we1
+  script: companion/ch12/we1_periods.py
+  data: hrr_kin12, hrr, delayed_endf8, delayed_keepin
+  status: written
+  title_fa: 'دوره به کدام داده حساس‌تر است؟ دوره پایدار پس از پله‌های ۰٫۱، ۰٫۵ و ۰٫۹ دلار'
+- id: WE 12-2
+  chapter: 12
+  tags:
+  - A
+  title_en: Prompt jump and prompt drop
+  label: exm-ch12-we2
+  script: companion/ch12/we2_jump.py
+  data: hrr_kin12, hrr
+  status: written
+  title_fa: 'واکنش‌پذیری از روی اندازه جهش آنی و افت آنی توان'
+- id: WE 12-3
+  chapter: 12
+  tags:
+  - N
+  title_en: Six-group inhour curve for three data sets
+  label: exm-ch12-we3
+  script: companion/ch12/we3_inhour.py
+  data: hrr_kin12, hrr, delayed_endf8, delayed_keepin
+  status: written
+  title_fa: 'دوره معلوم، واکنش‌پذیری مجهول: منحنی این‌آور با سه مجموعه داده'
+- id: WE 12-4
+  chapter: 12
+  tags:
+  - N
+  title_en: 'Ramp insertion response: the benchmark slow ramp without feedback'
+  label: exm-ch12-we4
+  script: companion/ch12/we4_ramp.py
+  data: hrr_kin12, hrr
+  status: written
+  title_fa: 'درج کند محک بدون پسخوراند: پاسخ توان به واکنش‌پذیری خطی با زمان'
+- id: WE 12-5
+  chapter: 12
+  tags:
+  - A
+  title_en: Power decay after a large negative insertion and the ~80 s period
+  label: exm-ch12-we5
+  script: companion/ch12/we5_negative.py
+  data: hrr_kin12, hrr
+  status: written
+  title_fa: 'منفی ده دلار، دقیقه به دقیقه: افت توان و دوره نزدیک ۸۰ ثانیه'
+- id: WE 12-6
+  chapter: 12
+  tags:
+  - N
+  title_en: Fast benchmark ramps 1.50 and 1.35 dollars in 0.5 s without feedback
+  label: exm-ch12-fast
+  script: companion/ch12/we6_fast_ramp.py
+  data: hrr_kin12, hrr, ch12
+  status: written
+  title_fa: 'درج تند محک بدون پسخوراند: هزار برابر در یک‌ششم ثانیه'
+- id: WE 12-7
+  chapter: 12
+  tags:
+  - M
+  title_en: Reactivity from a synthetic period record
+  label: exm-ch12-periodmeas
+  script: companion/ch12/we7_period_meas.py
+  data: hrr_kin12, ch12
+  status: written
+  title_fa: 'سابقه توان با نوفه اندازه‌گیری: واکنش‌پذیری از شیب لگاریتم توان'
+- id: WE 12-8
+  chapter: 12
+  tags:
+  - N
+  title_en: 'Verification of the point-kinetics solver: four routes and convergence orders'
+  label: exm-ch12-verify
+  script: companion/ch12/we8_verify.py
+  data: hrr_kin12, ch12
+  status: written
+  title_fa: 'چهار راه به یک عدد: راستی‌آزمایی برنامه حل معادله‌های سینتیک'
+- id: WE 12-9
+  chapter: 12
+  tags:
+  - A
+  title_en: Estimating beta_eff of the HRR with a Fermi-age model
+  label: exm-ch12-betaeff
+  script: companion/ch12/we9_beta_eff.py
+  data: delayed_endf8, hrr, slowing08, ch12
+  status: written
+  title_fa: 'قلب بزرگ‌تر، دلار کوچک‌تر: برآورد کسر مؤثر نوترون‌های تأخیری'
+- id: WE 12-10
+  chapter: 12
+  tags:
+  - M
+  title_en: Inverse kinetics on a synthetic power record
+  label: exm-ch12-inverse
+  script: companion/ch12/we10_inverse.py
+  data: hrr_kin12, ch12
+  status: written
+  title_fa: 'واکنش‌پذیری در هر لحظه، بدون انتظار برای دوره پایدار: سینتیک معکوس'
+- id: WE 12-11
+  chapter: 12
+  tags:
+  - A
+  - N
+  title_en: 'Moving an irradiation target: power response without feedback'
+  label: exm-ch12-target
+  script: companion/ch12/we11_target.py
+  data: hrr_kin12, hrr, ch12
+  status: written
+  title_fa: 'هدف تابشی که جابه‌جا می‌شود: پاسخ توان بدون پسخوراند'
+- id: WE 12-12
+  chapter: 12
+  tags:
+  - G
+  title_en: Decision record for the kinetics data set
+  label: exm-ch12-record
+  script: companion/ch12/we12_record.py
+  data: hrr_kin12, delayed_endf8, delayed_keepin
+  status: written
+  title_fa: 'کدام جدول گروه‌ها به فصل‌های بعد می‌رود؟ سند تصمیم درباره داده سینتیک'
+- id: WE 13-1
+  chapter: 13
+  tags:
+  - N
+  title_en: Bode plot of the HRR zero-power transfer function
+  label: exm-ch13-we1
+  script: companion/ch13/we1_bode.py
+  data: hrr, hrr_kin12, neutron_xs
+  status: written
+  title_fa: 'خواندن تابع تبدیل توان صفر در بازه‌ای به پهنای هفت مرتبه بزرگی از بسامد: نمودار بُد'
+- id: WE 13-2
+  chapter: 13
+  tags:
+  - N
+  title_en: Step response of the HRR with a one-node thermal model and feedback
+  label: exm-ch13-we2
+  script: companion/ch13/we2_step.py
+  data: hrr, hrr_kin12, hrr_safety13, water13, ch13
+  status: written
+  title_fa: 'سه پله واکنش‌پذیری و دو مدل گرمایی: پاسخ توان با پسخوراند'
+- id: WE 13-3
+  chapter: 13
+  tags:
+  - A
+  title_en: Nordheim-Fuchs excursion of the HRR (illustrative)
+  label: exm-ch13-we3
+  script: companion/ch13/we3_nf.py
+  data: hrr, hrr_kin12, hrr_safety13, ch13
+  status: written
+  title_fa: 'پله بزرگ‌تر از یک دلار: چه چیزی دو برابر می‌شود و چه چیزی چهار برابر؟ الگوی نوردهایم–فوکس'
+- id: WE 13-4
+  chapter: 13
+  tags:
+  - M
+  title_en: Published SPERT trends against the Nordheim-Fuchs model
+  label: exm-ch13-we4
+  script: companion/ch13/we4_spert.py
+  data: spert13, ch13
+  status: written
+  title_fa: 'از آزمایش‌های SPERT به ضریب پسخوراند انرژی'
+- id: WE 13-5
+  chapter: 13
+  tags:
+  - N
+  title_en: The benchmark's slow reactivity ramp with feedback
+  label: exm-ch13-slow
+  script: companion/ch13/we5_slow.py
+  data: hrr, hrr_kin12, hrr_safety13
+  status: written
+  title_fa: 'درج آهسته محک: پسخوراند وقت دارد'
+- id: WE 13-6
+  chapter: 13
+  tags:
+  - N
+  title_en: The benchmark's fast reactivity ramps with feedback
+  label: exm-ch13-fast
+  script: companion/ch13/we6_fast.py
+  data: hrr, hrr_kin12, hrr_safety13
+  status: written
+  title_fa: 'درج تند محک: قله توان را چه چیزی محدود می‌کند؟'
+- id: WE 13-7
+  chapter: 13
+  tags:
+  - M
+  title_en: Temperature basis of the PARET feedback coefficients
+  label: exm-ch13-basis
+  script: companion/ch13/we7_basis.py
+  data: hrr_safety13
+  status: written
+  title_fa: 'بازه پنهان یک ضریب: ضریب‌های دما در کدام بازه دمایی حساب شده‌اند؟'
+- id: WE 13-8
+  chapter: 13
+  tags:
+  - N
+  title_en: Stability map with hypothetical positive coefficients
+  label: exm-ch13-stability
+  script: companion/ch13/we8_stability.py
+  data: hrr, hrr_kin12, ch13
+  status: written
+  title_fa: 'اگر یکی از ضریب‌ها مثبت بود: نقشه پایداری با ضریب‌های فرضی'
+- id: WE 13-9
+  chapter: 13
+  tags:
+  - N
+  title_en: Xenon tilt-mode stability against core size
+  label: exm-ch13-xenon
+  script: companion/ch13/we9_xenon.py
+  data: neutron_xs, hrr, hrr_xs2g, spectra06, ch13
+  status: written
+  title_fa: 'قلب را بزرگ کنید تا کج‌شدن شار رشد کند: پایداری در برابر زنون'
+- id: WE 13-10
+  chapter: 13
+  tags:
+  - M
+  title_en: Which input matters for the fast 1.50 $ ramp
+  label: exm-ch13-sens
+  script: companion/ch13/we10_sens.py
+  data: hrr, hrr_kin12, ch13
+  status: written
+  title_fa: 'کدام ورودی قله توان را عوض می‌کند؟ حساسیت در درج تند ۱٫۵۰ دلاری'
+- id: WE 13-11
+  chapter: 13
+  tags:
+  - G
+  title_en: Feedback-model decision record and hand-over table
+  label: exm-ch13-record
+  script: companion/ch13/we11_record.py
+  data: hrr, hrr_kin12, hrr_safety13
+  status: written
+  title_fa: 'سابقه انتخاب مدل پسخوراند و جدول تحویل به فصل‌های بعد'
+- id: WE 14-1
+  chapter: 14
+  tags:
+  - A
+  title_en: Equilibrium xenon worth of the HRR and its uncertainty
+  label: exm-ch14-we1
+  script: companion/ch14/we1_xenon.py
+  data: hrr_anl, hrr_kin12, ch14, neutron_xs, fission_yields
+  status: written
+  title_fa: 'خطای سهم زنون چقدر است؟ ارزش زنون تعادلی محک و عدم قطعیت آن'
+- id: WE 14-2
+  chapter: 14
+  tags:
+  - A
+  title_en: Xenon peak after shutdown at BOL and EOL
+  label: exm-ch14-we2
+  script: companion/ch14/we2_peak.py
+  data: hrr_anl, ch14, neutron_xs, fission_yields
+  status: written
+  title_fa: 'پایان زمان مرده زنون، با دست'
+- id: WE 14-3
+  chapter: 14
+  tags:
+  - A
+  title_en: U-235 consumed per MWd and the HRR cycle length
+  label: exm-ch14-we3
+  script: companion/ch14/we3_cycle.py
+  data: hrr, hrr_anl, hrr_lattice, hrr_cycle14
+  status: written
+  title_fa: 'سه انتخاب برای یک عدد، سه طول چرخه: مصرف اورانیم ۲۳۵ در هر مگاوات‌روز'
+- id: WE 14-4
+  chapter: 14
+  tags:
+  - E
+  title_en: Unplanned mid-cycle shutdown and the Lu-177 and Mo-99 irradiations
+  label: exm-ch14-we4
+  script: companion/ch14/we4_outage.py
+  data: hrr_anl, ch14, nuclides
+  status: written
+  title_fa: 'خاموشی ناخواسته وسط تابش و فعالیت دو محصول'
+- id: WE 14-5
+  chapter: 14
+  tags:
+  - D
+  title_en: Annual fuel-element requirement and spent elements in the pool
+  label: exm-ch14-we5
+  script: companion/ch14/we5_elements.py
+  data: hrr, hrr_cycle14, ch14
+  status: written
+  title_fa: 'چند مجموعه سوخت در سال، و چند مجموعه مصرف‌شده در استخر؟'
+- id: WE 14-6
+  chapter: 14
+  tags:
+  - E
+  title_en: Fuel-cycle cost per MWd with illustrative prices
+  label: exm-ch14-we6
+  script: companion/ch14/we6_cost.py
+  data: hrr, hrr_cycle14, ch14
+  status: written
+  title_fa: 'هر مگاوات‌روز چند یورو سوخت می‌خواهد؟ با قیمت‌های آموزشی'
+- id: WE 14-7
+  chapter: 14
+  tags:
+  - N
+  title_en: Xenon in a power manoeuvre and a xenon-free start-up
+  label: exm-ch14-power
+  script: companion/ch14/we7_power.py
+  data: hrr_anl, ch14, neutron_xs, fission_yields
+  status: written
+  title_fa: 'هشت ساعت نصف توان: زنون پس از تغییر توان و در راه‌اندازی قلب بی‌زنون'
+- id: WE 14-8
+  chapter: 14
+  tags:
+  - N
+  - M
+  title_en: Element depletion model against the benchmark EOL neutron balance
+  label: exm-ch14-deplete
+  script: companion/ch14/we8_deplete.py
+  data: hrr_anl, hrr_lattice, hrr_cycle14, ch11, ch14, neutron_xs
+  status: written
+  title_fa: 'مدل سوختگی ما پلوتونیم را کم می‌شمارد؛ چرا؟ مقایسه با محک'
+- id: WE 14-9
+  chapter: 14
+  tags:
+  - M
+  title_en: Linear reactivity model against the benchmark BOL and EOL cores
+  label: exm-ch14-lrm
+  script: companion/ch14/we9_lrm.py
+  data: hrr_anl, hrr_lattice, hrr_cycle14, ch11, ch14
+  status: written
+  title_fa: 'سیزده درصد اختلاف در افت واکنش‌پذیری از کجاست؟ مدل خطی در برابر محک'
+- id: WE 14-10
+  chapter: 14
+  tags:
+  - A
+  - N
+  title_en: Which burnable absorber flattens one HRR cycle?
+  label: exm-ch14-burnable
+  script: companion/ch14/we10_burnable.py
+  data: hrr_anl, ch14, neutron_xs
+  status: written
+  title_fa: 'بیشترین جاذب سوختنی که قلب با آن بحرانی می‌ماند'
+- id: WE 14-11
+  chapter: 14
+  tags:
+  - G
+  title_en: Teaching decision record for the HRR cycle pattern
+  label: exm-ch14-record
+  script: companion/ch14/we11_record.py
+  data: hrr_anl, hrr_cycle14, ch14
+  status: written
+  title_fa: 'چرخه چند روز باشد؟ سند تصمیم آموزشی'
+- id: WE 15-1
+  chapter: 15
+  tags:
+  - A
+  title_en: sin² rod-worth curves of the HRR bank and the critical position
+  label: exm-ch15-we1
+  script: companion/ch15/examples.py
+  data: hrr_control15, ch11
+  status: written
+  title_fa: 'عمق بحرانی بانک: آغاز چرخه، پایان چرخه و با پنج درصد خطای ارزش'
+- id: WE 15-2
+  chapter: 15
+  tags:
+  - G
+  - A
+  title_en: Benchmark-based reactivity budget table and its sensitivity
+  label: exm-ch15-we2
+  script: companion/ch15/examples.py
+  data: hrr_anl, hrr_safety11, hrr_safety13, hrr_cycle14, ch14
+  status: written
+  title_fa: 'همان خطا، دو اثر متفاوت: بودجه واکنش‌پذیری از دو نقطه آغاز'
+- id: WE 15-3
+  chapter: 15
+  tags:
+  - A
+  title_en: Effect of an irradiation target on peaking and rod worth
+  label: exm-ch15-we3
+  script: companion/ch15/examples.py
+  data: ch11, ch15
+  status: written
+  title_fa: 'بیست گرم تلوریم: دو عدد برای یک هدف'
+- id: WE 15-4
+  chapter: 15
+  tags:
+  - A
+  title_en: Peaking factors from the benchmark power distribution and their effect on thermal margin
+  label: exm-ch15-we4
+  script: companion/ch15/examples.py
+  data: hrr, hrr_control15, hrr_safety13
+  status: written
+  title_fa: 'ضریب‌های مشخصات محک در برابر ضریب‌های محاسبه‌شده'
+- id: WE 15-5
+  chapter: 15
+  tags:
+  - E
+  title_en: Trade study of a compact and a larger core
+  label: exm-ch15-we5
+  script: companion/ch15/examples.py
+  data: ch11, ch15, hrr_anl, hrr_cycle14
+  status: written
+  title_fa: 'سه قلب، با یک خواسته'
+- id: WE 15-6
+  chapter: 15
+  tags:
+  - N
+  title_en: Rod worth and the one-rod-out state in four core states
+  label: exm-ch15-rods
+  script: companion/ch15/examples.py
+  data: ch11, hrr_anl, hrr_cycle14, ch15
+  status: written
+  title_fa: 'یک میله بیرون، در چهار حالت قلب'
+- id: WE 15-7
+  chapter: 15
+  tags:
+  - N
+  title_en: 'Low-burnup fuel next to the trap: flux against peaking'
+  label: exm-ch15-loading
+  script: companion/ch15/examples.py
+  data: ch11, ch15
+  status: written
+  title_fa: 'چند مجموعه کم‌سوخته را کنار تله شار ببریم؟'
+- id: WE 15-8
+  chapter: 15
+  tags:
+  - G
+  title_en: Teaching decision record for a core option
+  label: exm-ch15-record
+  script: companion/ch15/examples.py
+  data: ch11, ch15, hrr_anl
+  status: written
+  title_fa: 'سند تصمیم برای یک قلب نامزد'
+- id: WE 16-1
+  chapter: 16
+  tags:
+  - M
+  title_en: Monte Carlo 1/sqrt(N) convergence
+  label: exm-ch16-we1
+  script: companion/ch16/we1_sqrtn.py
+  data: ch16 (A-303, A-312)
+  status: written
+  title_fa: 'آیا خطای چاپ‌شده را می‌شود باور کرد؟'
+- id: WE 16-2
+  chapter: 16
+  tags:
+  - N
+  title_en: 'Illustrative OpenMC plate-cell model: k-infinity and spectrum (checked by the chapter''s MC and MOC)'
+  label: exm-ch16-we2
+  script: companion/ch16/we2_cell.py
+  data: bench16, ch16 (A-300, A-301, A-303)
+  status: written
+  title_fa: 'یک سلول، دو روش، دو کتابخانه'
+- id: WE 16-3
+  chapter: 16
+  tags:
+  - M
+  title_en: C/E bias and its uncertainty from 16 LEU ICSBEP benchmarks
+  label: exm-ch16-we3
+  script: companion/ch16/p_trust.py
+  data: bench16
+  status: written
+  title_fa: 'شانزده آزمایش، دو خانواده'
+- id: WE 16-4
+  chapter: 16
+  tags:
+  - N
+  title_en: 1-D two-group finite-difference core row with power iteration
+  label: exm-ch16-we4
+  script: companion/ch16/we4_fd.py
+  data: hrr_xs2g, ch16 (A-302, A-308)
+  status: written
+  title_fa: 'تکرار توانی، شبکه‌بندی و برون‌یابی'
+- id: WE 16-5
+  chapter: 16
+  tags:
+  - N
+  - M
+  title_en: Monte Carlo thermal flux tally in the trap and its relative error
+  label: exm-ch16-we5
+  script: companion/ch16/we5_trap.py
+  data: hrr_xs2g, ch16 (A-302, A-303, A-315)
+  status: written
+  title_fa: 'شار در تله شار با مونت‌کارلو'
+- id: WE 16-6
+  chapter: 16
+  tags:
+  - M
+  title_en: Code-to-code comparison and how to read the differences
+  label: exm-ch16-we6
+  script: companion/ch16/p_trust.py
+  data: bench16
+  status: written
+  title_fa: 'محاسبه یک قلب در هفت مرکز'
+- id: WE 16-7
+  chapter: 16
+  tags:
+  - N
+  title_en: From resonance parameters to a temperature-dependent group cross section (U-238, 6.67 eV)
+  label: exm-ch16-doppler
+  script: companion/ch16/we7_doppler.py
+  data: neutron_xs, ch16 (A-304)
+  status: written
+  title_fa: 'از پارامترهای تشدید تا اثر دمای سوخت'
+- id: WE 16-8
+  chapter: 16
+  tags:
+  - N
+  title_en: Time step in the transport-depletion coupling (BOS vs predictor-corrector)
+  label: exm-ch16-depletion
+  script: companion/ch16/p_trust.py
+  data: hrr, ch16 (A-305)
+  status: written
+  title_fa: 'پنجاه گام یا دو گام؟'
+- id: WE 16-9
+  chapter: 16
+  tags:
+  - A
+  title_en: Two-node nodal solution of a reflected slab by hand
+  label: exm-ch16-twonode
+  script: companion/ch16/we9_twonode.py
+  data: ch11, ch16
+  status: written
+  title_fa: 'یک قلب با دو گره'
+- id: WE 16-10
+  chapter: 16
+  tags:
+  - N
+  title_en: Shannon entropy of the fission source and inactive generations
+  label: exm-ch16-entropy
+  script: companion/ch16/we10_entropy.py
+  data: hrr_xs2g, ch16 (A-302, A-313)
+  status: written
+  title_fa: 'چند نسل غیرفعال لازم است؟'
+- id: WE 16-11
+  chapter: 16
+  tags:
+  - G
+  title_en: Record introducing a campus computer program for a stated application (V&V file)
+  label: exm-ch16-record
+  script: ''
+  data: outputs of companion/ch16
+  status: written
+  title_fa: 'پرونده کیفیت یک برنامه: چه می‌دانیم و چه نمی‌دانیم؟'
+- id: WE 17-1
+  chapter: 17
+  tags:
+  - A
+  title_en: Sandwich rule with a toy three-parameter covariance matrix
+  label: exm-ch17-we1
+  script: companion/ch17/we1_sandwich.py
+  data: ch17
+  status: written
+  title_fa: 'سه ورودی همبسته، یک پاسخ'
+- id: WE 17-2
+  chapter: 17
+  tags:
+  - N
+  title_en: Propagating cross-section and flux uncertainty to the Lu-177 activity made in the flux trap
+  label: exm-ch17-we2
+  script: companion/ch17/we2_lu177.py
+  data: neutron_xs, spectra06, ch17
+  status: written
+  title_fa: 'فعالیت لوتسیم با حدس اول نگار'
+- id: WE 17-3
+  chapter: 17
+  tags:
+  - A
+  title_en: Wilks sample sizes (95/95, first and second order, one- and two-sided, several outputs)
+  label: exm-ch17-we3
+  script: companion/ch17/we3_wilks.py
+  data: '-'
+  status: written
+  title_fa: 'با ۱۲۴ اجرا چه گزاره‌ای می‌شود نوشت؟'
+- id: WE 17-4
+  chapter: 17
+  tags:
+  - N
+  title_en: Tornado sensitivity of a teaching ONB margin at the hot spot (links to Ch 21)
+  label: exm-ch17-we4
+  script: companion/ch17/we4_onb.py
+  data: hrr, hrr_safety13, water13, ch17
+  status: written
+  title_fa: 'کدام ورودی حاشیه را بیشتر تغییر می‌دهد؟'
+- id: WE 17-5
+  chapter: 17
+  tags:
+  - N
+  title_en: 'Generalized adjoint on the 2-D Homayoun model: k and trap flux per fission'
+  label: exm-ch17-hrr
+  script: companion/ch17/we5_hrr.py
+  data: hrr_xs2g, ch11, ch17
+  status: written
+  title_fa: 'آیا نتیجه‌های تیغه برای قلب دوبعدی هم درست‌اند؟'
+- id: WE 17-6
+  chapter: 17
+  tags:
+  - M
+  title_en: Data adjustment with a synthetic foil measurement, including an inconsistent one
+  label: exm-ch17-adjust
+  script: companion/ch17/we6_adjust.py
+  data: ch17
+  status: written
+  title_fa: 'یک آزمایش، سه نتیجه'
+- id: WE 17-7
+  chapter: 17
+  tags:
+  - N
+  title_en: Best estimate plus uncertainty study of the teaching ONB margin with Wilks bounds
+  label: exm-ch17-bepu
+  script: companion/ch17/we7_bepu.py
+  data: hrr, water13, ch17
+  status: written
+  title_fa: 'یک مطالعه کامل حاشیه'
+- id: WE 17-8
+  chapter: 17
+  tags:
+  - G
+  title_en: Uncertainty-treatment record for the flux-trap hand-over
+  label: exm-ch17-record
+  script: companion/ch17/deliverables.py
+  data: ch17
+  status: written
+  title_fa: 'برگه‌ای که همراه عدد می‌رود'
+- id: WE 18-1
+  chapter: 18
+  tags:
+  - M
+  title_en: Thermal and epithermal flux from a bare and a Cd-covered gold foil
+  label: exm-ch18-we1
+  script: companion/ch18/we1_gold.py
+  data: ch18, materials06, spectra06, neutron_xs, Au-198
+  status: written
+  title_fa: 'از یک جفت ورقه تا دو شار'
+- id: WE 18-2
+  chapter: 18
+  tags:
+  - M
+  title_en: Cd ratio and Westcott epithermal index from gold and cobalt
+  label: exm-ch18-we2
+  script: companion/ch18/we2_cdratio.py
+  data: ch18, neutron_xs, conventions
+  status: written
+  title_fa: 'کدام f را باور کنیم: طلا یا کبالت؟'
+- id: WE 18-3
+  chapter: 18
+  tags:
+  - A
+  title_en: Delayed response of a rhodium SPND to a flux step
+  label: exm-ch18-we3
+  script: companion/ch18/we3_spnd.py
+  data: ch18, materials18, neutron_xs, Rh-104, Rh-104m
+  status: written
+  title_fa: 'آشکارساز خودتوان پس از یک پله شار'
+- id: WE 18-4
+  chapter: 18
+  tags:
+  - M
+  title_en: 'Dead-time correction: paralyzable or non-paralyzable'
+  label: exm-ch18-we4
+  script: companion/ch18/we4_deadtime.py
+  data: ch18
+  status: written
+  title_fa: 'کدام مدل زمان مرده؟'
+- id: WE 18-5
+  chapter: 18
+  tags:
+  - M
+  title_en: Counting time for a target precision with background
+  label: exm-ch18-we5
+  script: companion/ch18/we5_counttime.py
+  data: ch18
+  status: written
+  title_fa: 'برنامه یک شمارش'
+- id: WE 18-6
+  chapter: 18
+  tags:
+  - N
+  title_en: Unfolding the three-component in-core spectrum from five foils
+  label: exm-ch18-unfold
+  script: companion/ch18/we6_unfold.py
+  data: ch18, neutron_xs, dosimetry_ch18, spectra06
+  status: written
+  title_fa: 'سه بخش طیف از پنج ورقه، با دست'
+- id: WE 18-7
+  chapter: 18
+  tags:
+  - M
+  title_en: Absolute axial flux map of the trap and C/E
+  label: exm-ch18-map
+  script: companion/ch18/we7_map.py
+  data: ch18, hrr, ch10 hand-over
+  status: written
+  title_fa: 'نقشه مطلق تله شار'
+- id: WE 18-8
+  chapter: 18
+  tags:
+  - A
+  title_en: 'Detectors over the power span: windows, overlaps and the subcritical approach'
+  label: exm-ch18-ranges
+  script: companion/ch18/we8_ranges.py
+  data: ch18
+  status: written
+  title_fa: 'از رآکتور خاموش تا توان کامل'
+- id: WE 18-9
+  chapter: 18
+  tags:
+  - A
+  title_en: 'In-core fission chamber: sensitivity, coating burnup and Campbell advantage'
+  label: exm-ch18-chamber
+  script: companion/ch18/we9_chamber.py
+  data: ch18, neutron_xs
+  status: written
+  title_fa: 'محفظه شکافت درون قلب'
+- id: WE 18-10
+  chapter: 18
+  tags:
+  - M
+  title_en: Full uncertainty budget of a gold-foil pair with a Monte Carlo check
+  label: exm-ch18-budget
+  script: companion/ch18/we10_budget.py
+  data: ch18, neutron_xs, Au-198
+  status: written
+  title_fa: 'بودجه کامل یک جفت ورقه'
+- id: WE 18-11
+  chapter: 18
+  tags:
+  - M
+  title_en: Gamma heating from an aluminium calorimeter record
+  label: exm-ch18-calorimeter
+  script: companion/ch18/we11_calorimeter.py
+  data: ch18, hrr_safety13, materials06
+  status: written
+  title_fa: 'گرمایش گاما از منحنی دمای یک گرماسنج'
+- id: WE 18-12
+  chapter: 18
+  tags:
+  - G
+  title_en: Measurement-to-question record of the chapter
+  label: exm-ch18-record
+  script: companion/ch18/we12_record.py
+  data: outputs of WE 18-2 to WE 18-11
+  status: written
+  title_fa: 'نقشه اندازه‌گیری‌ها: کدام اندازه‌گیری برای کدام پرسش؟'
+- id: WE 19-1
+  chapter: 19
+  tags:
+  - A
+  title_en: Plate temperature profile across the HRR fuel plate
+  label: exm-ch19-we1
+  script: companion/ch19/examples.py
+  data: hrr, hrr_safety13, ch13, ch15
+  status: written
+  title_fa: 'دمای پنج نقطه در ضخامت صفحه'
+- id: WE 19-2
+  chapter: 19
+  tags:
+  - A
+  title_en: Axial coolant, clad and meat temperatures
+  label: exm-ch19-we2
+  script: companion/ch19/examples.py
+  data: hrr, hrr_safety13, plate19, ch13, ch15
+  status: written
+  title_fa: 'صفحه‌ای با ضریب‌های مشخصات در طول کانال'
+- id: WE 19-3
+  chapter: 19
+  tags:
+  - A
+  title_en: Peak-temperature penalty from the oxide layer
+  label: exm-ch19-we3
+  script: companion/ch19/examples.py
+  data: materials19, ch19, ch13, ch15, ch24 oxide band (D-912)
+  status: written
+  title_fa: 'صفحه‌ای با سی میکرومتر اکسید'
+- id: WE 19-4
+  chapter: 19
+  tags:
+  - A
+  title_en: Sensitivity to meat conductivity degradation
+  label: exm-ch19-we4
+  script: companion/ch19/examples.py
+  data: plate19, materials19, ch19, ch13, ch15
+  status: written
+  title_fa: 'صفحه‌ای با سوختگی زیاد: رسانندگی کمتر، توان کمتر'
+- id: WE 19-5
+  chapter: 19
+  tags:
+  - N
+  title_en: Two-dimensional plate cross-section with the unfueled edge
+  label: exm-ch19-twod
+  script: companion/ch19/examples.py
+  data: hrr, hrr_safety13, ch19
+  status: written
+  title_fa: 'آیا شبکه‌بندی محاسبه به اندازه کافی ریز است؟'
+- id: WE 19-6
+  chapter: 19
+  tags:
+  - N
+  title_en: Limiting-plate temperatures with rods-in axial shapes
+  label: exm-ch19-rods
+  script: companion/ch19/examples.py
+  data: ch15, ch13, hrr
+  status: written
+  title_fa: 'سهم هر اثر وقتی میله‌ها تا نیمه وارد می‌شوند'
+- id: WE 19-7
+  chapter: 19
+  tags:
+  - M
+  title_en: Uncertainty of the hot-spot centre temperature rise
+  label: exm-ch19-unc
+  script: companion/ch19/examples.py
+  data: ch19, materials19, ch13, ch15, ch24 oxide band (D-912)
+  status: written
+  title_fa: 'عدم قطعیت دمای مرکز'
+- id: WE 19-8
+  chapter: 19
+  tags:
+  - G
+  title_en: Hand-over record from Chapter 19 to Chapter 21
+  label: exm-ch19-record
+  script: companion/ch19/deliverables.py
+  data: ch19 handover
+  status: written
+  title_fa: 'به کار بردن جدول تحویل برای صفحه‌ای تازه'
+- id: WE 20-1
+  chapter: 20
+  tags:
+  - A
+  title_en: Pressure drop through a standard assembly of the HRR
+  label: exm-ch20-we1
+  script: companion/ch20/lessons_d.py
+  data: hrr, hyd20, hrr_safety13, water13, ch20
+  status: written
+  title_fa: 'هفت جزء افت یک مجموعه استاندارد'
+- id: WE 20-2
+  chapter: 20
+  tags:
+  - N
+  title_en: Hydraulic-network flow split between standard and control assemblies and bypass
+  label: exm-ch20-we2
+  script: companion/ch20/we2_network.py
+  data: hrr, hyd20, hrr_safety13, water13, ch20
+  status: written
+  title_fa: 'همه قلب در یک معادله'
+- id: WE 20-3
+  chapter: 20
+  tags:
+  - A
+  title_en: Miller critical velocity and margin of the HRR plates
+  label: exm-ch20-we3
+  script: companion/ch20/lessons_g.py
+  data: hrr, hyd20, hrr_safety13, water13
+  status: written
+  title_fa: 'سرعت میلر با چند مدل صفحه'
+- id: WE 20-4
+  chapter: 20
+  tags:
+  - A
+  title_en: Effect of channel-gap tolerance on hot-channel flow
+  label: exm-ch20-we4
+  script: companion/ch20/we4_gap.py
+  data: hrr, hyd20, ch20
+  status: written
+  title_fa: 'کانال باریک، این بار بدون تقریب'
+- id: WE 20-5
+  chapter: 20
+  tags:
+  - N
+  title_en: Pump operating point and a half-blocked assembly
+  label: exm-ch20-pump
+  script: companion/ch20/lessons_hij.py
+  data: hrr, ch20
+  status: written
+  title_fa: 'پمپ و مجموعه‌ای که نیمه بسته شد'
+- id: WE 20-6
+  chapter: 20
+  tags:
+  - M
+  title_en: Monte Carlo of the hot-channel velocity with a synthetic tolerance
+  label: exm-ch20-mc
+  script: companion/ch20/lessons_hij.py
+  data: ch20
+  status: written
+  title_fa: 'مونت‌کارلوی فاصله دو صفحه'
+- id: WE 20-7
+  chapter: 20
+  tags:
+  - A
+  title_en: HRR plate frequency against vortex shedding and turbulent buffeting
+  label: exm-ch20-fiv
+  script: companion/ch20/lessons_hij.py
+  data: hyd20, hrr_safety13, ch20
+  status: written
+  title_fa: 'بسامد صفحه در هوا و در آب'
+- id: WE 20-8
+  chapter: 20
+  tags:
+  - M
+  title_en: The pressure-drop chain against ANL's published velocity series
+  label: exm-ch20-anl
+  script: companion/ch20/lessons_extra.py
+  data: hyd20
+  status: written
+  title_fa: 'چهار سطر یک جدول منتشرشده'
+- id: WE 20-9
+  chapter: 20
+  tags:
+  - N
+  title_en: The core network at reduced total flow
+  label: exm-ch20-flow
+  script: companion/ch20/lessons_extra.py
+  data: hrr, hyd20, ch20
+  status: written
+  title_fa: 'قلب با دبی کمتر'
+- id: WE 20-10
+  chapter: 20
+  tags:
+  - A
+  title_en: 'Friction law and inlet loss: which choice moves which number'
+  label: exm-ch20-model
+  script: companion/ch20/lessons_extra.py
+  data: hrr, hyd20, ch20
+  status: written
+  title_fa: 'کدام انتخاب کدام عدد را جابه‌جا می‌کند؟'
+- id: WE 20-11
+  chapter: 20
+  tags:
+  - G
+  title_en: Hydraulics hand-over record to Chapters 21 and 22
+  label: exm-ch20-handover
+  script: companion/ch20/handover.py
+  data: hrr, hyd20, ch20
+  status: written
+  title_fa: 'سند تحویل به فصل‌های بعد'
+- id: WE 21-1
+  chapter: 21
+  tags:
+  - A
+  title_en: Heat-transfer coefficient and wall superheat at the hottest wall point
+  label: exm-ch21-we1
+  script: companion/ch21/examples.py
+  data: hrr, hrr_safety13, water13, ch21_water, Ch 19/20 hand-overs
+  status: written
+  title_fa: داغ‌ترین نقطه دیواره، با مداد
+- id: WE 21-2
+  chapter: 21
+  tags:
+  - A
+  title_en: ONB, OFI and CHF margins of the hot channel
+  label: exm-ch21-we2
+  script: companion/ch21/examples.py
+  data: hrr, ch21_corr, ch21_water, Ch 19/20 hand-overs
+  status: written
+  title_fa: سه آستانه با نسبت
+- id: WE 21-3
+  chapter: 21
+  tags:
+  - A
+  title_en: Deterministic vs statistical hot-channel factors
+  label: exm-ch21-we3
+  script: companion/ch21/examples.py
+  data: ch21_corr.pltemp_table_v1, ch21.hcf_teaching, Ch 20 hand-over
+  status: written
+  title_fa: سه روش ترکیب برای ضریب افت دمای لایه مرزی
+- id: WE 21-4
+  chapter: 21
+  tags:
+  - A
+  title_en: Effect of inlet temperature on the margins
+  label: exm-ch21-we4
+  script: companion/ch21/examples.py
+  data: hrr, ch21.scans
+  status: written
+  title_fa: آب ورودی گرم‌تر
+- id: WE 21-5
+  chapter: 21
+  tags:
+  - N
+  title_en: Steady reduced flow and the flow regime of the hot channel
+  label: exm-ch21-flow
+  script: companion/ch21/examples.py
+  data: hrr, ch21.scans
+  status: written
+  title_fa: دبی کمتر، توان همان
+- id: WE 21-6
+  chapter: 21
+  tags:
+  - A
+  title_en: A channel 0.10 mm narrower than nominal
+  label: exm-ch21-gap
+  script: companion/ch21/examples.py
+  data: ch21.gap_tolerance, Ch 20 hand-over
+  status: written
+  title_fa: کانالی ۰٫۱ میلی‌متر باریک‌تر
+- id: WE 21-7
+  chapter: 21
+  tags:
+  - N
+  title_en: Monte Carlo of the hot-spot wall temperature
+  label: exm-ch21-mc
+  script: companion/ch21/examples.py
+  data: ch21.hcf_teaching, ch21.monte_carlo
+  status: written
+  title_fa: نمونه‌گیری دمای دیواره
+- id: WE 21-8
+  chapter: 21
+  tags:
+  - G
+  title_en: 'Hot-channel record: which value, which source, which owner'
+  label: exm-ch21-record
+  script: companion/ch21/examples.py
+  data: hrr, Ch 15/19/20 hand-overs
+  status: written
+  title_fa: سند کانال داغ
+- id: WE 22-1
+  chapter: 22
+  tags:
+  - A
+  title_en: Decay power of the HRR against time after one cycle
+  label: exm-ch22-we1
+  script: companion/ch22/we1_decay.py
+  data: decay_heat_library, hrr, ch14 cycle, ch22
+  status: written
+  title_fa: گرمای واپاشی همایون پس از یک چرخه
+- id: WE 22-2
+  chapter: 22
+  tags:
+  - A
+  title_en: Heat-up rate and time of the teaching pool
+  label: exm-ch22-we2
+  script: companion/ch22/we2_pool.py
+  data: decay_heat_library, ch22, water13
+  status: written
+  title_fa: زمان گرم شدن استخر آموزشی
+- id: WE 22-3
+  chapter: 22
+  tags:
+  - A
+  title_en: Pump coastdown against decay power
+  label: exm-ch22-we3
+  script: companion/ch22/we3_coast.py
+  data: decay_heat_library, hrr, hrr_kin12, ch22
+  status: written
+  title_fa: کاهش جریان در برابر گرمای پس از خاموشی
+- id: WE 22-4
+  chapter: 22
+  tags:
+  - A
+  title_en: Natural-circulation flow in a simple loop
+  label: exm-ch22-we4
+  script: companion/ch22/we4_ncloop.py
+  data: ch22, water13
+  status: written
+  title_fa: دبی گردش طبیعی در یک حلقه ساده
+- id: WE 22-5
+  chapter: 22
+  tags:
+  - A
+  title_en: Decay heat of a spent element and two targets in pool storage
+  label: exm-ch22-we5
+  script: companion/ch22/we5_storage.py
+  data: decay_heat_library, target_decay_energy, hrr, ch14, ch22
+  status: written
+  title_fa: گرمای یک مجموعه مصرف‌شده و دو هدف در استخر
+- id: WE 22-6
+  chapter: 22
+  tags:
+  - M
+  title_en: Fission-yield uncertainty of the decay power (adjoint and Monte Carlo)
+  label: exm-ch22-yieldunc
+  script: companion/ch22/we6_yieldunc.py
+  data: decay_heat_library, ch22
+  status: written
+  title_fa: عدم قطعیت گرمای واپاشی از بازده‌های شکافت
+- id: WE 22-7
+  chapter: 22
+  tags:
+  - N
+  title_en: Benchmark fast and slow loss-of-flow transients with the teaching model
+  label: exm-ch22-lof
+  script: companion/ch22/we7_lof.py
+  data: hrr, hrr_kin12, hrr_safety13, water13, decay_heat_library, ch22
+  status: written
+  title_fa: گذرای تند و کند کاهش جریان محک با مدل آموزشی
+- id: WE 22-8
+  chapter: 22
+  tags:
+  - G
+  title_en: 'Teaching decision record: decay-heat and loss-of-flow basis'
+  label: exm-ch22-record
+  script: companion/ch22/we9_record.py
+  data: decay_heat_reference, ch22
+  status: written
+  title_fa: 'سند تصمیم آموزشی: پایه گرمای واپاشی و گذرای از دست رفتن جریان'
+- id: WE 22-9
+  chapter: 22
+  tags:
+  - N
+  title_en: The second peak by hand, and flow reversal with a flywheel pump
+  label: exm-ch22-reversal
+  script: companion/ch22/we8_reversal.py
+  data: hrr, hrr_kin12, hrr_safety13, water13, decay_heat_library, ch22
+  status: written
+  title_fa: قله دوم با قلم و کاغذ، و وارونگی با پمپ چرخ‌طیاردار
+- id: WE 23-1
+  chapter: 23
+  tags:
+  - A
+  title_en: Centreline temperature of a MoO3 target in the flux trap
+  label: exm-ch23-we1
+  script: companion/ch23/we_examples.py
+  data: ch23, data_ch23, water13, hrr, hrr_safety13
+  status: written
+  title_fa: دمای مرکز هدف اکسید مولیبدن در تله شار
+- id: WE 23-2
+  chapter: 23
+  tags:
+  - A
+  title_en: Sensitivity of the centre temperature to the gap conductance
+  label: exm-ch23-we2
+  script: companion/ch23/we_examples.py
+  data: ch23, data_ch23 gases
+  status: written
+  title_fa: دمای مرکز و رسانایی شکاف
+- id: WE 23-3
+  chapter: 23
+  tags:
+  - G
+  title_en: Material-limit screening table for target materials
+  label: exm-ch23-we3
+  script: companion/ch23/l_screening.py
+  data: ch23, data_ch23 materials, water13
+  status: written
+  title_fa: جدول غربالگری
+- id: WE 23-4
+  chapter: 23
+  tags:
+  - A
+  title_en: 'Enriched Lu2O3 target: when the target is its own heat source'
+  label: exm-ch23-lu
+  script: companion/ch23/we_examples.py
+  data: ch23, Lu-176, Lu-177, ds2 rates
+  status: written
+  title_fa: 'هدف اکسید لوتسیم: وقتی هدف خودش چشمه است'
+- id: WE 23-5
+  chapter: 23
+  tags:
+  - N
+  title_en: Full numerical capsule with argon and gap expansion
+  label: exm-ch23-fd
+  script: companion/ch23/we_examples.py
+  data: ch23, data_ch23
+  status: written
+  title_fa: حل عددی کامل کپسول آرگون
+- id: WE 23-6
+  chapter: 23
+  tags:
+  - A
+  title_en: Loss of forced cooling with and without shutdown
+  label: exm-ch23-loss
+  script: companion/ch23/l_transient.py
+  data: ch23, neutron_xs fission energy
+  status: written
+  title_fa: قطع خنک‌سازی، با و بی خاموشی
+- id: WE 23-7
+  chapter: 23
+  tags:
+  - G
+  title_en: Thermal hand-over record of a capsule
+  label: exm-ch23-record
+  script: companion/ch23/we_examples.py
+  data: outputs of the chapter
+  status: written
+  title_fa: سند تحویل گرمایی یک کپسول
+- id: WE 24-1
+  chapter: 24
+  tags:
+  - A
+  title_en: Oxide thickness over a cycle and the temperature penalty
+  label: exm-ch24-we1
+  script: companion/ch24/examples.py
+  data: materials24 (Griess, Pawel), materials19, hrr, ch13 thermal_params, DS-II cycle
+  status: written
+  title_fa: 'لایه اکسید در یک چرخه و در همه عمر'
+- id: WE 24-2
+  chapter: 24
+  tags:
+  - A
+  title_en: dpa estimate in Al from the fast fluence
+  label: exm-ch24-we2
+  script: companion/ch24/examples.py
+  data: endf_ch24, hrr_anl, neutron_xs PFNS, materials24, ch24 A-460/A-461
+  status: written
+  title_fa: 'غلافی که هر اتمش پنج بار جابه‌جا می‌شود'
+- id: WE 24-3
+  chapter: 24
+  tags:
+  - A
+  title_en: He-3 and Li-6 build-up in Be after shutdown; reactivity effect (concept equations)
+  label: exm-ch24-we3
+  script: companion/ch24/examples_gh.py
+  data: endf_ch24 Be-9, neutron_xs, H-3, Ch 10 slab model, materials24, ch24 A-464/A-466/A-475
+  status: written
+  title_fa: 'راه‌اندازی پس از ۳۸۴ روز'
+- id: WE 24-4
+  chapter: 24
+  tags:
+  - E
+  title_en: Be reflector replacement planning against an illustrative fluence
+  label: exm-ch24-we4
+  script: companion/ch24/examples_gh.py
+  data: materials24 (SAFARI, reported replacements), ch24 A-465/A-467/A-476, Ch 10 slab model
+  status: written
+  title_fa: 'سه روش برنامه‌ریزی تعویض بلوک‌های بریلیم'
+- id: WE 24-5
+  chapter: 24
+  tags:
+  - A
+  title_en: 'Silicon in long-lived aluminium structures: years to the HFIR data level'
+  label: exm-ch24-silicon
+  script: companion/ch24/examples.py
+  data: neutron_xs Al-27, spectra06, materials24
+  status: written
+  title_fa: 'سیلیسیم در سازه‌ای که می‌ماند'
+- id: WE 24-6
+  chapter: 24
+  tags:
+  - A
+  title_en: Meat swelling in the hottest plate and channel narrowing
+  label: exm-ch24-swelling
+  script: companion/ch24/examples.py
+  data: Ch 14 l_units, Ch 6 we4_meat, materials24, hrr
+  status: written
+  title_fa: 'کاهش فاصله دو صفحه در نقطه داغ'
+- id: WE 24-7
+  chapter: 24
+  tags:
+  - A
+  title_en: 'Helium in 304L near the trap: years to 1, 10, 100 appm'
+  label: exm-ch24-helium
+  script: companion/ch24/examples_gh.py
+  data: materials24 ni_thermal, ch24 A-468, spectra06
+  status: written
+  title_fa: 'جوش زدن به فولاد کنار تله شار'
+- id: WE 24-8
+  chapter: 24
+  tags:
+  - A
+  title_en: Concrete behind a 50 cm water gap
+  label: exm-ch24-concrete
+  script: companion/ch24/examples.py
+  data: materials24 water_removal, concrete_field, concrete_attenuation, ch24 A-473/A-474
+  status: written
+  title_fa: 'بتن کنار لوله پرتو'
+- id: WE 24-9
+  chapter: 24
+  tags:
+  - G
+  title_en: 'Governance record: ownership of exposure measures and materials data'
+  label: exm-ch24-record
+  script: ''
+  data: chapter outputs
+  status: written
+  title_fa: 'چه کسی صاحب کدام عدد است؟'
+- id: WE 25-1
+  chapter: 25
+  tags:
+  - A
+  - N
+  title_en: Lu-177 by the direct route with target and product burn-out
+  label: exm-ch25-we1
+  script: companion/ch25/we1_lu_direct.py
+  data: ch25, hrr_anl, neutron_xs, nuclides
+  status: written
+  title_fa: 'تله شار پر است: همان هدف در قلب'
+- id: WE 25-2
+  chapter: 25
+  tags:
+  - N
+  title_en: 'Yb-176 to Lu-177 indirect route: specific activity and the 177mLu impurity (concept)'
+  label: exm-ch25-we2
+  script: companion/ch25/we2_lu_indirect.py
+  data: ch25, hrr_anl, neutron_xs, nuclides
+  status: written
+  title_fa: 'چند گرم ایتربیم به جای ده میلی‌گرم لوتسیم؟'
+- id: WE 25-3
+  chapter: 25
+  tags:
+  - A
+  title_en: Cu-64 by (n,g), (n,p) and cyclotron (p,n)
+  label: exm-ch25-we3
+  script: companion/ch25/we3_cu64.py
+  data: ch25, hrr_anl, neutron_xs
+  status: written
+  title_fa: 'با هر گیگابکرل مس ۶۴ چند میکروگرم مس می‌آید؟'
+- id: WE 25-4
+  chapter: 25
+  tags:
+  - A
+  title_en: I-131 by the Te-130 indirect route
+  label: exm-ch25-we4
+  script: companion/ch25/we4_i131.py
+  data: ch25, hrr_anl, neutron_xs, nuclides
+  status: written
+  title_fa: 'ید ۱۳۱ از پایان تابش تا تحویل'
+- id: WE 25-5
+  chapter: 25
+  tags:
+  - N
+  title_en: Optimal irradiation length against the cycle and delivery
+  label: exm-ch25-we5
+  script: companion/ch25/we5_cycle.py
+  data: ch25, hrr_cycle14
+  status: written
+  title_fa: 'یک چرخه رآکتور را به چند نوبت تابش تقسیم کنیم؟'
+- id: WE 25-6
+  chapter: 25
+  tags:
+  - A
+  title_en: Impurity activation from trace elements in the target
+  label: exm-ch25-we6
+  script: companion/ch25/we6_trace.py
+  data: ch25, neutron_xs, nuclides
+  status: written
+  title_fa: 'ناخالصی‌های ردی هدف ایتربیم: چه مدت انتظار پیش از تحویل؟'
+- id: WE 25-7
+  chapter: 25
+  tags:
+  - N
+  - E
+  title_en: Weekly multi-target scheduling to meet demand
+  label: exm-ch25-we7
+  script: companion/ch25/l_g_sched.py
+  data: ch25
+  status: written
+  title_fa: 'برنامه هفتگی با تله شار کوچک'
+- id: WE 25-8
+  chapter: 25
+  tags:
+  - N
+  title_en: Uncertainty of the Lu-177 activity (Monte Carlo)
+  label: exm-ch25-mc
+  script: companion/ch25/l_g_sens.py
+  data: ch25
+  status: written
+  title_fa: 'فعالیت تحویل‌شده در چه بازه‌ای است؟'
+- id: WE 25-9
+  chapter: 25
+  tags:
+  - G
+  title_en: 'Decision record: Lu-177 irradiation length'
+  label: exm-ch25-record
+  script: companion/ch25/we9_record.py
+  data: ch25
+  status: written
+  title_fa: 'سند تصمیم: طول تابش لوتسیم ۱۷۷'
+- id: WE 26-1
+  chapter: 26
+  tags:
+  - A
+  title_en: Self-shielding factors of a gold foil and wire in the trap
+  label: exm-ch26-we1
+  script: companion/ch26/we_examples.py
+  data: ch26, neutron_xs, hrr_anl
+  status: written
+  title_fa: 'سیمی که شار را کم نشان می‌دهد'
+- id: WE 26-2
+  chapter: 26
+  tags:
+  - A
+  title_en: Production loss in an enriched lutetium pellet
+  label: exm-ch26-we2
+  script: companion/ch26/we_examples.py
+  data: ch26, neutron_xs
+  status: written
+  title_fa: 'لوتسیم غنی‌تر، ولی نه به نسبت غنا'
+- id: WE 26-3
+  chapter: 26
+  tags:
+  - N
+  title_en: Mutual flux depression of several targets in the trap
+  label: exm-ch26-we3
+  script: companion/ch26/we_examples.py
+  data: ch26, hrr_xs2g
+  status: written
+  title_fa: '۹ هدف به جای چهار'
+- id: WE 26-4
+  chapter: 26
+  tags:
+  - A
+  title_en: Pneumatic short irradiation and decay in transit
+  label: exm-ch26-we4
+  script: companion/ch26/we_examples.py
+  data: ch26, nuclides
+  status: written
+  title_fa: 'یک دقیقه تابش برای یک میکروگرم منگنز'
+- id: WE 26-5
+  chapter: 26
+  tags:
+  - E
+  title_en: Isotope capacity per cycle against the clinical demand, and a sensitivity test with an illustrative
+    input
+  label: exm-ch26-we5
+  script: companion/ch26/we_examples.py
+  data: ch26, ch25 handover
+  status: written
+  title_fa: 'یک ستون تله شار برای ید'
+- id: WE 26-6
+  chapter: 26
+  tags:
+  - G
+  title_en: Hand-over record of the irradiation positions
+  label: exm-ch26-we6
+  script: companion/ch26/handover.py
+  data: ch26
+  status: written
+  title_fa: 'بسته‌ای که به فصل‌های بعد می‌رود'
+- id: WE 26-7
+  chapter: 26
+  tags:
+  - N
+  title_en: 'Monitor cobalt wire: up to what radius is it thin'
+  label: exm-ch26-we7
+  script: companion/ch26/we7_monitor.py
+  data: ch26, neutron_xs
+  status: written
+  title_fa: 'سیم کبالت تا چه شعاعی باید باریک باشد؟'
+- id: WE 26-8
+  chapter: 26
+  tags:
+  - G
+  title_en: 'Decision record: the self-shielding factor for the lutetium capacity in the trap'
+  label: exm-ch26-we8
+  script: companion/ch26/l_capacity.py
+  data: ch26, neutron_xs, ch25 handover
+  status: written
+  title_fa: 'کدام S برای لوتسیم؟ یک سند تصمیم'
+- id: WE 26-9
+  chapter: 26
+  tags:
+  - A
+  title_en: Extrapolating the cadmium ratio to zero thickness with two foils
+  label: exm-ch26-we9
+  script: companion/ch26/l_resonance.py
+  data: ch26, neutron_xs
+  status: written
+  title_fa: 'آیا دو ورقه جای ورقه بی‌نهایت نازک را می‌گیرند؟'
+- id: WE 26-10
+  chapter: 26
+  tags:
+  - A
+  title_en: Quick screening for the three targets of the chapter
+  label: exm-ch26-we10
+  script: companion/ch26/l_screen.py
+  data: ch26, neutron_xs
+  status: written
+  title_fa: 'سه هدف در یک دقیقه'
+- id: WE 27-1
+  chapter: 27
+  tags:
+  - A
+  title_en: Mo-99 activity for a given fission rate
+  label: exm-ch27-we1
+  script: companion/ch27/we1_activity.py
+  data: ch27, nea27, fission_yields, neutron_xs
+  status: written
+  title_fa: 'فعالیت برای یک آهنگ شکافت معین'
+- id: WE 27-2
+  chapter: 27
+  tags:
+  - A
+  title_en: From EOB activity to 6-day curies
+  label: exm-ch27-we2
+  script: companion/ch27/we2_eob.py
+  data: ch27, nea27, fission_yields, neutron_xs
+  status: written
+  title_fa: 'از پایان تابش تا کوری شش‌روزه'
+- id: WE 27-3
+  chapter: 27
+  tags:
+  - E
+  title_en: Weekly demand against published reactor capacity
+  label: exm-ch27-we3
+  script: companion/ch27/we3_demand.py
+  data: ch27, nea27, fission_yields, neutron_xs
+  status: written
+  title_fa: 'تقاضا و جدول ظرفیت در ۲۰۳۱'
+- id: WE 27-4
+  chapter: 27
+  tags:
+  - A
+  title_en: Specific activity of (n,gamma) Mo-99 and the generator consequence
+  label: exm-ch27-we4
+  script: companion/ch27/we4_ng.py
+  data: ch27, nea27, fission_yields, neutron_xs
+  status: written
+  title_fa: 'چند گرم مولیبدن گیراندازی؟'
+- id: WE 27-5
+  chapter: 27
+  tags:
+  - A
+  title_en: 'Chain build-up: I-131 against Mo-99'
+  label: exm-ch27-we5
+  script: companion/ch27/we5_chain.py
+  data: ch27, nea27, fission_yields, neutron_xs
+  status: written
+  title_fa: 'ید ۱۳۱ در یک زنجیره کند'
+- id: WE 27-6
+  chapter: 27
+  tags:
+  - A
+  title_en: 'World demand in fission terms: power and U-235 per week'
+  label: exm-ch27-we6
+  script: companion/ch27/we6_world.py
+  data: ch27, nea27, fission_yields, neutron_xs
+  status: written
+  title_fa: 'تقاضای جهان، به زبان شکافت'
+- id: WE 27-7
+  chapter: 27
+  tags:
+  - A
+  title_en: Pu-239 count per world-week of fission (accounting only)
+  label: exm-ch27-we7
+  script: companion/ch27/we7_heu.py
+  data: ch27, nea27, fission_yields, neutron_xs
+  status: written
+  title_fa: 'جمله «کمتر از پنج درصد»'
+- id: WE 27-8
+  chapter: 27
+  tags:
+  - A
+  title_en: Long-lived activity per week of world production
+  label: exm-ch27-we8
+  script: companion/ch27/we8_waste.py
+  data: ch27, nea27, fission_yields, neutron_xs
+  status: written
+  title_fa: 'پسماند بلندعمر یک هفته، ده سال بعد'
+- id: WE 27-9
+  chapter: 27
+  tags:
+  - G
+  title_en: Accounting record of a supply statement
+  label: exm-ch27-record
+  script: companion/ch27/we9_record.py
+  data: ch27, nea27, fission_yields, neutron_xs
+  status: written
+  title_fa: 'شش عدد و سه کلمه پنهان هر کدام'
+- id: WE 27-10
+  chapter: 27
+  tags:
+  - N
+  title_en: Probability that published capacity falls below demand (independent outages)
+  label: exm-ch27-we10
+  script: companion/ch27/we10_outage.py
+  data: ch27, nea27
+  status: written
+  title_fa: 'چهار رآکتور، نیاز ده'
+- id: WE 28-1
+  chapter: 28
+  tags: A
+  title_en: Frequency and radius versus energy
+  label: exm-ch28-we1
+  script: companion/ch28/p_examples.py
+  data: 'C: CODATA 2018 masses; D: cyclotron28'
+  status: written
+  title_fa: 'شعاع و بسامد در سه انرژی'
+- id: WE 28-2
+  chapter: 28
+  tags: M
+  title_en: Proton range from PSTAR
+  label: exm-ch28-we2
+  script: companion/ch28/p_examples.py
+  data: 'B: NIST PSTAR water and copper'
+  status: written
+  title_fa: 'چند میلی‌متر آب، چند میکرومتر مس؟'
+- id: WE 28-3
+  chapter: 28
+  tags: N
+  title_en: F-18 saturation and EOB by numerical integration
+  label: exm-ch28-we3
+  script: companion/ch28/p_examples.py
+  data: TENDL-2019 model data; PSTAR
+  status: written
+  title_fa: 'فلوئور ۱۸ با انتگرال عددی'
+- id: WE 28-4
+  chapter: 28
+  tags: A
+  title_en: Beam power and window heat flux
+  label: exm-ch28-we4
+  script: companion/ch28/p_examples.py
+  data: 'D: cyclotron28'
+  status: written
+  title_fa: 'توان باریکه و شار توان باریکه بر ورقه پنجره'
+- id: WE 28-5
+  chapter: 28
+  tags: A
+  title_en: Extraction energy and stripping-foil radius
+  label: exm-ch28-we5
+  script: companion/ch28/p_examples.py
+  data: 'D: cyclotron28'
+  status: written
+  title_fa: 'شعاع ورقه لایه‌کن برای ۱۷ مگاالکترون‌ولت'
+- id: WE 28-6
+  chapter: 28
+  tags: E
+  title_en: Daily schedule with two simultaneous beams
+  label: exm-ch28-we6
+  script: companion/ch28/p_examples.py
+  data: 'Ch 1 demand; D: cyclotron28'
+  status: written
+  title_fa: 'روز تمرین: دو حساب زمان، و دو باریکه'
+- id: WE 28-7
+  chapter: 28
+  tags: M
+  title_en: Bethe formula for a metal versus copper PSTAR
+  label: exm-ch28-bethe
+  script: companion/ch28/p_examples.py
+  data: 'B: PSTAR copper; NIST I values'
+  status: written
+  title_fa: 'توان توقف نیکل، بی‌جدول'
+- id: WE 28-8
+  chapter: 28
+  tags: N
+  title_en: Yield and activity of three solid targets
+  label: exm-ch28-solid
+  script: companion/ch28/p_examples.py
+  data: TENDL-2019 model data
+  status: written
+  title_fa: 'سه هدف جامد'
+- id: WE 28-9
+  chapter: 28
+  tags: A
+  title_en: 'Window foil thickness: energy, power and yield'
+  label: exm-ch28-foil
+  script: companion/ch28/p_examples.py
+  data: 'D: cyclotron28; PSTAR copper'
+  status: written
+  title_fa: 'اثر ضخامت ورقه پنجره'
+- id: WE 28-10
+  chapter: 28
+  tags: E
+  title_en: What each MeV of extraction energy buys
+  label: exm-ch28-energy
+  script: companion/ch28/p_examples.py
+  data: TENDL-2019 model data; PSTAR
+  status: written
+  title_fa: 'بازده و توان باریکه در پنج انرژی'
+- id: WE 28-11
+  chapter: 28
+  tags: A
+  title_en: Vertical focusing during acceleration
+  label: exm-ch28-tune
+  script: companion/ch28/p_examples.py
+  data: 'D: cyclotron28'
+  status: written
+  title_fa: 'تمرکز عمودی در طول شتاب‌گیری'
+- id: WE 29-1
+  chapter: 29
+  tags: N
+  title_en: Ni-64(p
+  n) energy window versus competing channels: null
+  label: exm-ch29-we1
+  script: companion/ch29/c29ex.py
+  data: TENDL-2019 model data; PSTAR calibrated
+  status: written
+  title_fa: 'پنجره نیکل ۶۴ برای مس ۶۴'
+- id: WE 29-2
+  chapter: 29
+  tags: N
+  title_en: Zr-89 yield and impurities
+  label: exm-ch29-we2
+  script: companion/ch29/l29d.py
+  data: TENDL-2019 model data; ENSDF half-lives
+  status: written
+  title_fa: 'زیرکونیم ۸۹ و ناخالصی بلندعمر آن'
+- id: WE 29-3
+  chapter: 29
+  tags: E
+  title_en: Enriched-material cost with recovery
+  label: exm-ch29-we3
+  script: companion/ch29/c29ex.py
+  data: 'C: teaching prices, recovery'
+  status: written
+  title_fa: 'هزینه نیکل، با بازیابی و بی آن'
+- id: WE 29-4
+  chapter: 29
+  tags: A
+  title_en: Surface temperature of a solid target with water-cooled backing
+  label: exm-ch29-we4
+  script: companion/ch29/l29f.py
+  data: 'B: Cu/Zn properties; C: contact resistance'
+  status: written
+  title_fa: 'زنجیره گرمای هدف فلز روی'
+- id: WE 29-5
+  chapter: 29
+  tags: N/E
+  title_en: Direct Ga-68 by Zn-68(p
+  n): null
+  Ga-66/Ga-67 impurity trend: null
+  label: exm-ch29-we5
+  script: companion/ch29/l29d.py
+  data: TENDL-2019 model data
+  status: written
+  title_fa: 'گالیم ۶۸: سیکلوترون پس از سه ساعت'
+- id: WE 29-6
+  chapter: 29
+  tags: A
+  title_en: F-18 current and power for one batch
+  label: exm-ch29-we6
+  script: companion/ch29/c29ex.py
+  data: TENDL-2019; Ch 1 demand
+  status: written
+  title_fa: 'جریان لازم برای یک سری فلوئور ۱۸'
+- id: WE 29-7
+  chapter: 29
+  tags: N
+  title_en: Gas target density reduction and C-11 yield
+  label: exm-ch29-we7
+  script: companion/ch29/l29c.py
+  data: ENDF/B-VIII.0; PSTAR
+  status: written
+  title_fa: 'گاز گرم و کربن ۱۱'
+- id: WE 29-8
+  chapter: 29
+  tags: A
+  title_en: Activation of a Havar foil and a copper collimator
+  label: exm-ch29-we8
+  script: companion/ch29/l29g.py
+  data: TENDL-2019 model data
+  status: written
+  title_fa: 'ورقه پنجره و کولیماتور پس از یک سال'
+- id: WE 29-9
+  chapter: 29
+  tags: N
+  title_en: Lateral spreading by 2-D finite volumes
+  label: exm-ch29-we9
+  script: companion/ch29/thermal.py
+  data: 'B: Cu properties'
+  status: written
+  title_fa: 'پخش جانبی گرما، با چهار خانه و با شبکه ریز'
+- id: WE 29-10
+  chapter: 29
+  tags: A
+  title_en: Ni-63 build-up in recycled nickel
+  label: exm-ch29-we10
+  script: companion/ch29/l29g.py
+  data: TENDL-2019 model data
+  status: written
+  title_fa: 'نیکل ۶۳ در نیکلی که بازمی‌گردد'
+- id: WE 29-11
+  chapter: 29
+  tags: G
+  title_en: Decision record for windows and consistency with Chapter 28
+  label: exm-ch29-we11
+  script: companion/ch29/c29ex.py
+  data: Ch 28 handover
+  status: written
+  title_fa: 'برگه تصمیم سه پنجره'
+- id: WE 29-12
+  chapter: 29
+  tags: E
+  title_en: Channel-ratio ceiling for the zinc target
+  label: exm-ch29-we12
+  script: companion/ch29/l29h.py
+  data: TENDL-2019 model data
+  status: written
+  title_fa: 'سقف خلوص گالیم ۶۸ با غنا'
+- id: WE 30-1
+  chapter: 30
+  tags:
+  - M
+  title_en: Lu-177 activity from the 208.37 keV HPGe peak with isomer interference
+  label: exm-ch30-we1
+  script: companion/ch30/we_all.py
+  data: ch30, qc_ch30, Lu-177, Lu-177m
+  status: written
+  title_fa: 'لوتسیم ۱۷۷ با ایزومر در همان قله'
+- id: WE 30-2
+  chapter: 30
+  tags:
+  - M
+  title_en: Currie L_C and L_D for Mo-99 and a decision
+  label: exm-ch30-we2
+  script: companion/ch30/we_all.py
+  data: ch30, qc_ch30
+  status: written
+  title_fa: 'آیا مولیبدن هست؟'
+- id: WE 30-3
+  chapter: 30
+  tags:
+  - M
+  title_en: GUM uncertainty budget of an F-18 dose-calibrator assay
+  label: exm-ch30-we3
+  script: companion/ch30/we_all.py
+  data: ch30
+  status: written
+  title_fa: 'فلوئور ۱۸ در زمان مرجع'
+- id: WE 30-4
+  chapter: 30
+  tags:
+  - M
+  title_en: Ga-68 half-life by weighted least squares
+  label: exm-ch30-we4
+  script: companion/ch30/we_all.py
+  data: ch30, Ga-68
+  status: written
+  title_fa: 'نیمه‌عمر گالیم از پنج شمارش'
+- id: WE 30-5
+  chapter: 30
+  tags:
+  - A
+  title_en: When does an impurity fraction reach a teaching level
+  label: exm-ch30-we5
+  script: companion/ch30/we_all.py
+  data: ch30, Mo-99, Ge-68, Lu-177m
+  status: written
+  title_fa: 'نسبت ناخالصی چه زمانی به مقدار فرضی مثال می‌رسد؟'
+- id: WE 30-6
+  chapter: 30
+  tags:
+  - A
+  title_en: 'Geometry factor: 5 mL vial versus 2 mL syringe in a dose calibrator'
+  label: exm-ch30-chamber
+  script: companion/ch30/we6_geometry.py
+  data: ch30, container
+  status: written
+  title_fa: 'ویال یا سرنگ؟'
+- id: WE 30-7
+  chapter: 30
+  tags:
+  - M
+  title_en: Efficiency interpolation and the efficiency fit
+  label: exm-ch30-efficiency
+  script: companion/ch30/we_all.py
+  data: ch30, qc_ch30
+  status: written
+  title_fa: 'بازده در ۸۹۸ کیلوالکترون‌ولت'
+- id: WE 30-8
+  chapter: 30
+  tags:
+  - D
+  title_en: Peak window and counting time for seeing Lu-177m
+  label: exm-ch30-window
+  script: companion/ch30/l_e_window.py
+  data: ch30
+  status: written
+  title_fa: 'چقدر بشمریم تا ایزومر را ببینیم؟'
+- id: WE 30-9
+  chapter: 30
+  tags:
+  - M
+  title_en: Are two methods consistent (normalized difference with correlation)
+  label: exm-ch30-compare
+  script: companion/ch30/we_all.py
+  data: ch30
+  status: written
+  title_fa: 'دو دستگاه، یک ویال فلوئور'
+- id: WE 30-10
+  chapter: 30
+  tags:
+  - G
+  title_en: 'Measurement record: which instrument for which question'
+  label: exm-ch30-record
+  script: companion/ch30/we_all.py
+  data: ch30
+  status: written
+  title_fa: 'کدام ابزار برای کدام پرسش؟'
+- id: WE 31-1
+  chapter: 31
+  tags:
+  - M
+  title_en: Relative NAA of Mn with flux-ratio correction and uncertainty budget
+  label: exm-ch31-we1
+  script: companion/ch31/we1_relative.py
+  data: ch31, naa_relative
+  status: written
+  title_fa: 'منگنز در نمونه‌ای دیگر، با عدم قطعیت'
+- id: WE 31-2
+  chapter: 31
+  tags:
+  - A
+  title_en: Irradiation time and wait for a 100 ohm-cm NTD silicon ingot
+  label: exm-ch31-we2
+  script: companion/ch31/we2_ntd.py
+  data: ch31, ntd
+  status: written
+  title_fa: 'شمش سیلیکون ۵۰ اهم‌سانتی‌متر'
+- id: WE 31-3
+  chapter: 31
+  tags:
+  - A
+  title_en: L/D and detectability of a water layer in aluminium
+  label: exm-ch31-we3
+  script: companion/ch31/we3_image.py
+  data: ch31, radiography
+  status: written
+  title_fa: 'لایه آب دو میلی‌متری در آلومینیم'
+- id: WE 31-4
+  chapter: 31
+  tags:
+  - E
+  title_en: Allocation of seven free graphite-row positions among NTD, NAA and beam tubes
+  label: exm-ch31-we4
+  script: companion/ch31/we4_alloc.py
+  data: ch31, allocation
+  status: written
+  title_fa: 'هفت جایگاه با تقاضای کمتر'
+- id: WE 31-5
+  chapter: 31
+  tags:
+  - N
+  title_en: Cobalt by k0 with Au comonitor in the in-core position
+  label: exm-ch31-we5
+  script: companion/ch31/we_k0.py
+  data: ch31.naa_k0 (A-601), neutron_xs (Ch 6)
+  status: written
+  title_fa: 'کبالت با روش k0 درون قلب'
+- id: WE 31-6
+  chapter: 31
+  tags:
+  - G
+  title_en: 'Decision record: number of beam tubes'
+  label: exm-ch31-we6
+  script: companion/ch31/we6_record.py
+  data: ch31, allocation
+  status: written
+  title_fa: 'سند تصمیم: چند لوله باریکه؟'
+- id: WE 31-7
+  chapter: 31
+  tags:
+  - N
+  title_en: 'Manganese in iron: bare against Cd-covered irradiation'
+  label: exm-ch31-we7
+  script: companion/ch31/we7_interf.py
+  data: ch31.interference (A-607), neutron_xs (Ch 6)
+  status: written
+  title_fa: 'منگنز در آهن: برهنه یا زیر کادمیم؟'
+- id: WE 31-8
+  chapter: 31
+  tags:
+  - A
+  title_en: Thickest iron plate for a given self-shielding error
+  label: exm-ch31-we8
+  script: companion/ch31/we8_self.py
+  data: ch31.selfshield (A-608), neutron_xs (Ch 6)
+  status: written
+  title_fa: 'ضخیم‌ترین صفحه آهن با خطای دو درصد'
+- id: WE 32-1
+  chapter: 32
+  tags:
+  - A
+  title_en: N-16 hold time for a thousand-fold reduction
+  label: exm-ch32-we1
+  script: companion/ch32/we1_n16.py
+  data: ch32.n16_holdup (A-620), neutron_xs (Ch 6)
+  status: written
+  title_fa: 'چند ثانیه تا یک‌هزارم؟'
+- id: WE 32-2
+  chapter: 32
+  tags:
+  - A
+  title_en: Air kerma at 1 m from a PET patient after uptake
+  label: exm-ch32-we2
+  script: companion/ch32/we2_patient.py
+  data: ch32.patient (A-625), ch32.comparator_tg108 (A-626)
+  status: written
+  title_fa: 'یک ساعت کنار بیمار'
+- id: WE 32-3
+  chapter: 32
+  tags:
+  - A
+  title_en: Ar-41 production in a beam tube
+  label: exm-ch32-we3
+  script: companion/ch32/we3_ar41.py
+  data: ch32.ar41_tube (A-621), ch31 beam tube
+  status: written
+  title_fa: 'سه لوله باریکه'
+- id: WE 32-4
+  chapter: 32
+  tags:
+  - N
+  title_en: Hot-cell inventory over a teaching week
+  label: exm-ch32-we4
+  script: companion/ch32/we4_hotcell.py
+  data: ch32.hotcell_week (A-624), Ch 25 end-of-irradiation activities
+  status: written
+  title_fa: 'همه در یک صبح'
+- id: WE 32-5
+  chapter: 32
+  tags:
+  - A
+  title_en: Spent-element photon source against cooling time
+  label: exm-ch32-we5
+  script: companion/ch32/we5_spent.py
+  data: Ch 22 network, ENDF/B-VIII.0 decay data
+  status: written
+  title_fa: 'سزیم سوخت از دو راه'
+- id: WE 32-6
+  chapter: 32
+  tags:
+  - A
+  title_en: Cyclotron neutron rate and vault thermal flux with an albedo band
+  label: exm-ch32-we6
+  script: companion/ch32/we6_cyc.py
+  data: ch32.vault (A-622), ch32.cyclotron_beam (A-623), Ch 28
+  status: written
+  title_fa: 'بتن مرطوب، بتن خشک، و اندازه‌گیری'
+- id: WE 32-7
+  chapter: 32
+  tags:
+  - G
+  title_en: 'Decision record: which source first gets an exact calculation'
+  label: exm-ch32-we7
+  script: companion/ch32/we7_record.py
+  data: outputs of the chapter's lessons
+  status: written
+  title_fa: 'اول کدام چشمه را دقیق حساب کنیم؟'
+- id: WE 32-8
+  chapter: 32
+  tags:
+  - A
+  title_en: Air kerma at 1 m from the N-16 return pipe (line source)
+  label: exm-ch32-we8
+  script: companion/ch32/l_d3_pipe.py
+  data: ch32.pipe_line (A-628), lesson e N-16 outputs
+  status: written
+  title_fa: 'ده متر دورتر از قلب'
+- id: WE 32-9
+  chapter: 32
+  tags:
+  - N
+  title_en: Direction of the disc-model error for Ar-41 production
+  label: exm-ch32-we9
+  script: companion/ch32/l_d4_offaxis.py
+  data: ch31 beam tube, Ch 26 phi2
+  status: written
+  title_fa: 'میانگین شار در مقطع لوله، نسبت به شار محور'
+- id: WE 32-10
+  chapter: 32
+  tags:
+  - A
+  title_en: Ar-41 concentration in the hall air for several air changes
+  label: exm-ch32-we10
+  script: companion/ch32/l_f3_hall.py
+  data: ch32.hall_air (A-629)
+  status: written
+  title_fa: 'تالار با چهار بار تعویض هوا'
+- id: WE 32-11
+  chapter: 32
+  tags:
+  - A
+  title_en: 'Ba-140 to La-140 chain: maximum and kerma'
+  label: exm-ch32-we11
+  script: companion/ch32/l_g3_chain.py
+  data: ENDF/B-VIII.0 decay data
+  status: written
+  title_fa: 'لانتانیم در روز چهارم'
+- id: WE 33-1
+  chapter: 33
+  tags:
+  - A
+  title_en: 'Point kernel through lead and concrete: F-18 10 GBq at 1 m'
+  label: exm-ch33-we1
+  script: companion/ch33/we1_point.py
+  data: ch33.point_kernel (A-640), shielding_xs
+  status: written
+  title_fa: 'ویال، سرب و بتن'
+- id: WE 33-2
+  chapter: 33
+  tags:
+  - A
+  - N
+  title_en: 'Line-source integral: a 2 m transfer line'
+  label: exm-ch33-we2
+  script: companion/ch33/we2_line.py
+  data: ch33.line_source (A-641)
+  status: written
+  title_fa: 'لوله انتقال'
+- id: WE 33-3
+  chapter: 33
+  tags:
+  - A
+  title_en: Neutron removal in concrete against its hydrogen content
+  label: exm-ch33-we3
+  script: companion/ch33/we3_removal.py
+  data: ch33.neutron_wall (A-642)
+  status: written
+  title_fa: 'هیدروژن دیوار بتنی'
+- id: WE 33-4
+  chapter: 33
+  tags:
+  - A
+  title_en: Duct with one bend by the albedo method (illustrative)
+  label: exm-ch33-we4
+  script: companion/ch33/we4_duct.py
+  data: ch33.duct (A-643)
+  status: written
+  title_fa: 'مجرای خمیده'
+- id: WE 33-5
+  chapter: 33
+  tags:
+  - A
+  title_en: Skyshine order of magnitude
+  label: exm-ch33-we5
+  script: companion/ch33/we5_sky.py
+  data: ch33.skyshine (A-644)
+  status: written
+  title_fa: 'پراکندگی از آسمان در ۱۰۰ و ۴۰۰ متری'
+- id: WE 33-6
+  chapter: 33
+  tags:
+  - A
+  title_en: Lead-glass equivalent thickness
+  label: exm-ch33-we6
+  script: companion/ch33/we6_glass.py
+  data: ch33.lead_glass (A-645)
+  status: written
+  title_fa: 'شیشه برای دو انرژی'
+- id: WE 33-7
+  chapter: 33
+  tags:
+  - A
+  title_en: Capture gammas with and without a borated layer
+  label: exm-ch33-we7
+  script: companion/ch33/we7_capture.py
+  data: ch33.capture (A-646)
+  status: written
+  title_fa: 'لایه بوردار با سه ضخامت'
+- id: WE 33-8
+  chapter: 33
+  tags:
+  - M
+  title_en: Plane beam on a slab against a point source in an infinite medium
+  label: exm-ch33-slab
+  script: companion/ch33/we8_slab.py
+  data: shielding_xs, ch33.mc_settings
+  status: written
+  title_fa: 'یک چشمه نقطه‌ای، سه محیط'
+- id: WE 33-9
+  chapter: 33
+  tags:
+  - A
+  title_en: The Chapter 23 kernel with the buildup it left out
+  label: exm-ch33-kernel23
+  script: companion/ch33/we9_kernel23.py
+  data: ch33.ch23_kernel (A-649)
+  status: written
+  title_fa: 'ضریب انباشت در گرمای قلب'
+- id: WE 33-10
+  chapter: 33
+  tags:
+  - N
+  title_en: Figure of merit and S_N cross-check of variance reduction
+  label: exm-ch33-vr
+  script: companion/ch33/we10_vr.py
+  data: ch33.vr_slab (A-648)
+  status: written
+  title_fa: 'چند تاریخچه لازم است؟'
+- id: WE 33-11
+  chapter: 33
+  tags:
+  - G
+  title_en: 'Decision record: which shielding method for which question'
+  label: exm-ch33-record
+  script: companion/ch33/we11_record.py
+  data: checks.json
+  status: written
+  title_fa: 'فهرست وارسی‌های فصل'
+- id: WE 34-1
+  chapter: 34
+  tags:
+  - D
+  title_en: Barrier calculation for an uptake room (method structure; TG-108 text unread)
+  label: exm-ch34-we1
+  script: companion/ch34/we1_uptake.py
+  data: ch34, goals_fictional (A-660)
+  status: written
+  title_fa: 'میز یک متر دورتر'
+- id: WE 34-2
+  chapter: 34
+  tags:
+  - D
+  title_en: Lead requirement versus patient throughput
+  label: exm-ch34-we2
+  script: companion/ch34/we2_throughput.py
+  data: ch34, uptake_room
+  status: written
+  title_fa: 'بیمار بیشتر یا فعالیت بیشتر؟'
+- id: WE 34-3
+  chapter: 34
+  tags:
+  - D
+  title_en: Vault concrete, self-shielded versus unshielded (illustrative)
+  label: exm-ch34-we3
+  script: companion/ch34/we3_vault.py
+  data: ch34.cyclotron_source (A-665), self_shielded
+  status: written
+  title_fa: 'اتاق بتنی یا سیکلوترون خودحفاظ؟'
+- id: WE 34-4
+  chapter: 34
+  tags:
+  - A
+  title_en: Extremity dose at a dispensing station
+  label: exm-ch34-we4
+  script: companion/ch34/we4_dispense.py
+  data: ch34.dispensing
+  status: written
+  title_fa: 'انگشت در یک سال'
+- id: WE 34-5
+  chapter: 34
+  tags:
+  - D
+  title_en: Corridor and elevator transport of a patient
+  label: exm-ch34-we5
+  script: companion/ch34/we5_transport.py
+  data: ch34.transport
+  status: written
+  title_fa: 'کسی که همراه بیمار می‌رود'
+- id: WE 34-6
+  chapter: 34
+  tags:
+  - D
+  title_en: Waste-store barrier
+  label: exm-ch34-we6
+  script: companion/ch34/we6_waste.py
+  data: ch34.waste_store
+  status: written
+  title_fa: 'دیوار انبار پسماند'
+- id: WE 34-7
+  chapter: 34
+  tags:
+  - D
+  title_en: Scan-room wall versus uptake-room wall
+  label: exm-ch34-we7
+  script: companion/ch34/we7_scanroom.py
+  data: ch34, uptake_room
+  status: written
+  title_fa: 'دیوار اتاق اسکن'
+- id: WE 34-8
+  chapter: 34
+  tags:
+  - E
+  title_en: Conservatism stack of the uptake room and what a survey does not say
+  label: exm-ch34-we8
+  script: companion/ch34/l_stack.py
+  data: ch34.realistic (A-671)
+  status: written
+  title_fa: 'خواندن دزیمتر'
+- id: WE 34-9
+  chapter: 34
+  tags:
+  - G
+  title_en: Design-basis record of the uptake-room wall
+  label: exm-ch34-we9
+  script: companion/ch34/we9_record.py
+  data: ch34
+  status: written
+  title_fa: 'سند مبنای طراحی'
+- id: WE 34-10
+  chapter: 34
+  tags:
+  - E
+  title_en: Which input moves the wall most (one-at-a-time sensitivity)
+  label: exm-ch34-we10
+  script: companion/ch34/we10_tornado.py
+  data: ch34
+  status: written
+  title_fa: 'دو خطا، یک دیوار'
+- id: WE 34-11
+  chapter: 34
+  tags:
+  - A
+  title_en: One wall seen by two uptake rooms at unequal distances
+  label: exm-ch34-we11
+  script: companion/ch34/we11_twosrc.py
+  data: ch34
+  status: written
+  title_fa: 'دو اتاق پشت یک دیوار'
+- id: WE 34-12
+  chapter: 34
+  tags:
+  - E
+  title_en: Barrier mass and sheet rounding
+  label: exm-ch34-we12
+  script: companion/ch34/we12_mass.py
+  data: ch34
+  status: written
+  title_fa: 'وزن دیوار'
+- id: WE 34-13
+  chapter: 34
+  tags:
+  - A
+  title_en: Door of a vault maze, legs 4 + 6 m, mouth 1.0 m2
+  label: exm-ch34-we13
+  script: companion/ch34/we13_ex.py
+  data: ch34
+  status: written
+  title_fa: 'پیچ‌راهه بلندتر'
+- id: WE 34-14
+  chapter: 34
+  tags:
+  - A
+  title_en: Wall at 3.2 m with 15 cm concrete in place (laminate)
+  label: exm-ch34-we14
+  script: companion/ch34/we13_ex.py
+  data: ch34
+  status: written
+  title_fa: 'پانزده سانتی‌متر بتن از پیش هست'
+- id: WE 34-15
+  chapter: 34
+  tags:
+  - A
+  title_en: Site boundary at 150 m, larger photon rate
+  label: exm-ch34-we15
+  script: companion/ch34/we13_ex.py
+  data: ch34
+  status: written
+  title_fa: 'صد و پنجاه متر دورتر'
+- id: WE 34-16
+  chapter: 34
+  tags:
+  - A
+  title_en: Patient chain with 370 MBq and faster walk
+  label: exm-ch34-we16
+  script: companion/ch34/we13_ex.py
+  data: ch34
+  status: written
+  title_fa: 'جدول دز ویزیت با برنامه تازه'
+- id: WE 34-17
+  chapter: 34
+  tags:
+  - A
+  title_en: Syringe shield, lead against tungsten
+  label: exm-ch34-we17
+  script: companion/ch34/we17_ex.py
+  data: ch34
+  status: written
+  title_fa: 'سپر سرنگ: سرب یا تنگستن؟'
+- id: WE 34-18
+  chapter: 34
+  tags:
+  - A
+  title_en: Three proposals at once, additive slopes against slab MC
+  label: exm-ch34-we18
+  script: companion/ch34/we17_ex.py
+  data: ch34
+  status: written
+  title_fa: 'سه تغییر با هم'
+- id: WE 34-19
+  chapter: 34
+  tags:
+  - A
+  title_en: How the route spread depends on B
+  label: exm-ch34-we19
+  script: companion/ch34/we17_ex.py
+  data: ch34
+  status: written
+  title_fa: 'کجا روش مهم‌تر است؟'
+- id: WE 34-20
+  chapter: 34
+  tags:
+  - A
+  title_en: Rounding a vault wall to whole pours
+  label: exm-ch34-we20
+  script: companion/ch34/we17_ex.py
+  data: ch34
+  status: written
+  title_fa: 'گرد کردن بتن'
+- id: WE 35-1
+  chapter: 35
+  tags:
+  - E
+  title_en: ALARA comparison of two shielding options for the uptake-room wall
+  label: exm-ch35-we1
+  script: companion/ch35/we1_alara.py
+  data: ch35.shield_options (A-682), alara_value (A-681)
+  status: written
+  title_fa: 'دیواری که دیر پیشنهاد شد'
+- id: WE 35-2
+  chapter: 35
+  tags:
+  - A
+  title_en: Annual dose of a technologist in the PET workflow and three measures
+  label: exm-ch35-we2
+  script: companion/ch35/we2_workflow.py
+  data: ch35.workflow (A-683)
+  status: written
+  title_fa: 'کدام تغییر را اول انجام دهیم؟'
+- id: WE 35-3
+  chapter: 35
+  tags:
+  - A
+  title_en: Finger dose of the radiopharmacy assistant per GBq handled
+  label: exm-ch35-we3
+  script: companion/ch35/we3_finger.py
+  data: ch35.finger_handling (A-684)
+  status: written
+  title_fa: 'کرما در جای انگشت، به ازای هر گیگابکرل'
+- id: WE 35-4
+  chapter: 35
+  tags:
+  - A
+  title_en: Committed dose from an illustrative F-18 intake
+  label: exm-ch35-we4
+  script: companion/ch35/we4_intake.py
+  data: ch35.intake (A-685)
+  status: written
+  title_fa: 'ورود دو مگابکرل فلوئور ۱۸ به بدن'
+- id: WE 35-5
+  chapter: 35
+  tags:
+  - A
+  title_en: Dose to a family member after discharge of an FDG patient
+  label: exm-ch35-we5
+  script: companion/ch35/we5_family.py
+  data: ch35.family (A-686)
+  status: written
+  title_fa: 'کنار بیمار، پس از صد دقیقه'
+- id: WE 35-6
+  chapter: 35
+  tags:
+  - M
+  title_en: Frequent bladder voiding against the reference schedule
+  label: exm-ch35-we6
+  script: companion/ch35/we6_voiding.py
+  data: ch35.bladder (A-687)
+  status: written
+  title_fa: 'دو برنامه تخلیه'
+- id: WE 35-7
+  chapter: 35
+  tags:
+  - E
+  title_en: The alpha band in which each wall wins
+  label: exm-ch35-we7
+  script: companion/ch35/we7_alpha.py
+  data: ch35.alara_value (A-681), shield_options (A-682)
+  status: written
+  title_fa: 'چقدر باید از قیمت دز مطمئن باشیم؟'
+- id: WE 35-8
+  chapter: 35
+  tags:
+  - M
+  title_en: Dosimeter period, recorded-dose bias and the half-recorded dose
+  label: exm-ch35-we8
+  script: companion/ch35/we8_monitor.py
+  data: ch35.monitoring (A-688)
+  status: written
+  title_fa: 'هشت دزیمتر کمتر'
+- id: WE 35-9
+  chapter: 35
+  tags:
+  - G
+  title_en: Decision record for the uptake-room wall
+  label: exm-ch35-record
+  script: companion/ch35/we1_alara.py
+  data: ch35, from WE 35-1 and WE 35-7
+  status: written
+  title_fa: 'سند یک تصمیم'
+- id: WE 36-1
+  chapter: 36
+  tags:
+  - G
+  title_en: Mapping the three safety functions to quantities of this book
+  label: exm-ch36-we1
+  script: companion/ch36/we1_functions.py
+  data: ch36.barrier_escape (A-702)
+  status: written
+  title_fa: 'از عدد به کارکرد'
+- id: WE 36-2
+  chapter: 36
+  tags:
+  - G
+  title_en: Classification of ten generic components and its fragility
+  label: exm-ch36-we2
+  script: companion/ch36/we2_class.py
+  data: ch36.ssc_list (A-704)
+  status: written
+  title_fa: 'رده‌ای که با یک داوری عوض می‌شود'
+- id: WE 36-3
+  chapter: 36
+  tags:
+  - G
+  title_en: 'Graded approach: reactor and cyclotron on one ladder'
+  label: exm-ch36-we3
+  script: companion/ch36/we3_graded.py
+  data: ch36.reference_power_reactor (A-713), low_power_reference (A-701)
+  status: written
+  title_fa: 'رآکتور و سیکلوترون، یک الزام'
+- id: WE 36-4
+  chapter: 36
+  tags:
+  - M
+  title_en: Spent element bare and behind water
+  label: exm-ch36-we4
+  script: companion/ch36/we4_water.py
+  data: ch36.bare_element (A-709)
+  status: written
+  title_fa: 'مجموعه سوخت زیر آب'
+- id: WE 36-5
+  chapter: 36
+  tags:
+  - N
+  title_en: Single failure criterion on the four control rods
+  label: exm-ch36-we5
+  script: companion/ch36/we5_stuck.py
+  data: Chapter 11 rod model (U-358)
+  status: written
+  title_fa: 'میله گیرکرده در دو روش'
+- id: WE 36-6
+  chapter: 36
+  tags:
+  - E
+  title_en: '1oo2 and 2oo3 with common cause: formula and state enumeration'
+  label: exm-ch36-we6
+  script: companion/ch36/we6_ccf.py
+  data: ch36.reliability (A-705)
+  status: written
+  title_fa: 'شمردن هشت حالت'
+- id: WE 36-7
+  chapter: 36
+  tags:
+  - A
+  title_en: Time for the pool to reach boiling against the initial temperature
+  label: exm-ch36-we7
+  script: companion/ch36/we7_grace.py
+  data: ch36.grace_time (A-710)
+  status: written
+  title_fa: 'استخری که از پیش گرم است'
+- id: WE 36-8
+  chapter: 36
+  tags:
+  - N
+  title_en: Feedback scale and the unprotected peak
+  label: exm-ch36-we8
+  script: companion/ch36/we8_feedback.py
+  data: ch36.protected_ramp (A-708)
+  status: written
+  title_fa: 'نمای پسخوراند'
+- id: WE 36-9
+  chapter: 36
+  tags:
+  - G
+  title_en: 'Decision record: what the chapter can and cannot claim'
+  label: exm-ch36-record
+  script: companion/ch36/handover.py
+  data: ch36 (all)
+  status: written
+  title_fa: 'این فصل چه می‌تواند بگوید؟'
+- id: WE 37-1
+  chapter: 37
+  tags:
+  - N
+  title_en: Reactivity ramp 1.5 dollar in 0.5 s with the benchmark shutdown chain
+  label: exm-ch37-we1
+  script: companion/ch37/we1_ria.py
+  data: hrr, hrr_kin12, hrr_safety13, ch37
+  status: written
+  title_fa: 'قله توان با دست'
+- id: WE 37-2
+  chapter: 37
+  tags:
+  - N
+  title_en: 'Loss-of-flow: semi-analytic root against the ODE second peak'
+  label: exm-ch37-we2
+  script: companion/ch37/we2_lof.py
+  data: hrr, hrr_safety13, decay_heat_library, ch37
+  status: written
+  title_fa: 'آب کی دوباره به گرمی توان کامل می‌شود؟'
+- id: WE 37-3
+  chapter: 37
+  tags:
+  - A
+  title_en: Draining a generic pool through a breach (Torricelli)
+  label: exm-ch37-we3
+  script: companion/ch37/we3_drain.py
+  data: ch22, ch37
+  status: written
+  title_fa: 'نشت از کف و از یک متری'
+- id: WE 37-4
+  chapter: 37
+  tags:
+  - G
+  title_en: Single-failure table for a generic two-train function
+  label: exm-ch37-we4
+  script: companion/ch37/we4_sfc.py
+  data: ch37
+  status: written
+  title_fa: 'جدول خرابی واحد'
+- id: WE 37-5
+  chapter: 37
+  tags:
+  - M
+  title_en: Wilks coverage by sampling
+  label: exm-ch37-we5
+  script: companion/ch37/we5_wilks.py
+  data: ch37
+  status: written
+  title_fa: 'آیا ۵۹ واقعاً کافی است؟'
+- id: WE 37-6
+  chapter: 37
+  tags:
+  - A
+  title_en: Heat-up of the uncovered core after the drain
+  label: exm-ch37-we6
+  script: companion/ch37/we6_dry.py
+  data: ch13, ch22, ch24, ch37
+  status: written
+  title_fa: 'دقیقه‌های قلب بی‌آب'
+- id: WE 37-7
+  chapter: 37
+  tags:
+  - E
+  title_en: Teaching pool with no heat removal
+  label: exm-ch37-we7
+  script: companion/ch37/we7_sink.py
+  data: ch22, water13, ch37
+  status: written
+  title_fa: 'استخر در توان کامل'
+- id: WE 37-8
+  chapter: 37
+  tags:
+  - N
+  title_en: Experiment error 0.5 dollar from 1 W and from 10 MW
+  label: exm-ch37-we8
+  script: companion/ch37/we8_ext.py
+  data: hrr, hrr_safety13, ch37
+  status: written
+  title_fa: 'یک خطا، دو آغاز'
+- id: WE 37-9
+  chapter: 37
+  tags:
+  - G
+  title_en: 'Teaching decision record: representative event per family'
+  label: exm-ch37-we9
+  script: companion/ch37/handover.py
+  data: ch37
+  status: written
+  title_fa: 'ثبت تصمیم'
+- id: WE 38-1
+  chapter: 38
+  tags:
+  - E
+  title_en: Two-train heat-removal unavailability with common cause
+  label: exm-ch38-we1
+  script: companion/ch38/we1.py
+  data: ch38 (A-740..A-749)
+  status: written
+  title_fa: 'برق جدا، یا علت جدا؟'
+- id: WE 38-2
+  chapter: 38
+  tags:
+  - E
+  title_en: End-state frequencies from three initiating events
+  label: exm-ch38-we2
+  script: companion/ch38/we2.py
+  data: ch38
+  status: written
+  title_fa: 'اگر برق دو برابر قطع شود'
+- id: WE 38-3
+  chapter: 38
+  tags:
+  - E
+  title_en: Ranking basic events with four importance measures
+  label: exm-ch38-we3
+  script: companion/ch38/we3.py
+  data: ch38
+  status: written
+  title_fa: 'چهار معیار برای درخت خاموشی'
+- id: WE 38-4
+  chapter: 38
+  tags:
+  - E
+  title_en: Gamma-Poisson update of a pump failure rate
+  label: exm-ch38-we4
+  script: companion/ch38/we4.py
+  data: ch38
+  status: written
+  title_fa: 'پیشین بد چه وقت فراموش می‌شود؟'
+- id: WE 38-5
+  chapter: 38
+  tags:
+  - N
+  title_en: Two repairable units with one or two repair crews
+  label: exm-ch38-we5
+  script: companion/ch38/we5.py
+  data: ch38
+  status: written
+  title_fa: 'صف تعمیر چه وقت اثر دارد؟'
+- id: WE 38-6
+  chapter: 38
+  tags:
+  - N
+  title_en: Monte Carlo convergence for heat removal
+  label: exm-ch38-we6
+  script: companion/ch38/we6.py
+  data: ch38
+  status: written
+  title_fa: 'چند نمونه کافی است؟'
+- id: WE 38-7
+  chapter: 38
+  tags:
+  - D
+  title_en: Number of trains, test interval and diversity
+  label: exm-ch38-we7
+  script: companion/ch38/we7.py
+  data: ch38
+  status: written
+  title_fa: 'ردیف سوم، آزمون بیشتر، یا نوعی دیگر؟'
+- id: WE 38-8
+  chapter: 38
+  tags:
+  - G
+  title_en: 'Decision record: where to put the next analysis effort'
+  label: exm-ch38-we8
+  script: companion/ch38/we8.py
+  data: ch38
+  status: written
+  title_fa: 'وقت محدود را کجا خرج کنیم؟'
+- id: WE 39-1
+  chapter: 39
+  tags:
+  - A
+  title_en: Ar-41 ground-level concentration and cloud kerma, class D, 500 m
+  label: exm-ch39-we1
+  script: companion/ch39/we1_ar41.py
+  data: ch32 ar41 R; ch39 A-760..A-779
+  status: written
+  title_fa: 'آرگون ۴۱ در ۵۰۰ متر'
+- id: WE 39-2
+  chapter: 39
+  tags:
+  - A
+  title_en: Briggs effective stack height, class D
+  label: exm-ch39-we2
+  script: companion/ch39/we2_rise.py
+  data: ch39 (recalled coefficients, U-382)
+  status: written
+  title_fa: 'خیز ستون، و دودکشی گرم‌تر'
+- id: WE 39-3
+  chapter: 39
+  tags:
+  - N
+  title_en: Sensitivity to stability class at 300 m, 1 km, 3 km
+  label: exm-ch39-we3
+  script: companion/ch39/we3_class.py
+  data: ch39 sigma fit (A-900, tag c)
+  status: written
+  title_fa: 'هوا عوض می‌شود'
+- id: WE 39-4
+  chapter: 39
+  tags:
+  - N
+  title_en: Annual average from a fictional wind rose
+  label: exm-ch39-we4
+  script: companion/ch39/we4_rose.py
+  data: ch39 wind rose (tag c)
+  status: written
+  title_fa: 'یک سال، با باد واقعی‌تر'
+- id: WE 39-5
+  chapter: 39
+  tags:
+  - A
+  - N
+  title_en: 'RC1 source-term chain: I-131, I-133, I-135 and the noble-gas cloud shares'
+  label: exm-ch39-we5
+  script: companion/ch39/we5_chain.py
+  data: ch22 network; ch39 release fractions (tag c)
+  status: written
+  title_fa: 'همه مسیر، با همه نوکلئیدها'
+- id: WE 39-6
+  chapter: 39
+  tags:
+  - E
+  title_en: 'Vented versus isolated path: chi/Q, cloud kerma and thyroid at 300 m'
+  label: exm-ch39-we6
+  script: companion/ch39/we6_paths.py
+  data: ch39
+  status: written
+  title_fa: 'نشت یا دودکش؟'
+- id: WE 39-7
+  chapter: 39
+  tags:
+  - G
+  title_en: 'Decision record: what each result may and may not be used for'
+  label: exm-ch39-we7
+  script: companion/ch39/we7_record.py
+  data: ch39 hand-over
+  status: written
+  title_fa: 'برگه یک رهایش'
+- id: WE 39-8
+  chapter: 39
+  tags:
+  - G
+  title_en: Routine and accidental release of the cyclotron building
+  label: exm-ch39-we8
+  script: companion/ch39/we8_cyclotron.py
+  data: ch39 hand-over
+  status: written
+  title_fa: 'ساختمان سیکلوترون'
+- id: WE 40-1
+  chapter: 40
+  tags:
+  - G
+  title_en: Map of the SAR chapters (this book's teaching outline) onto the book's chapters
+  label: exm-ch40-we1
+  script: companion/ch40/we1_sarmap.py
+  data: ch40.sar_outline (A-786)
+  status: written
+  title_fa: 'شش پرسش بازبین'
+- id: WE 40-2
+  chapter: 40
+  tags:
+  - G
+  title_en: Filling the jurisdiction-register template for a fictional regulator
+  label: exm-ch40-we2
+  script: companion/ch40/we2_jurisdiction.py
+  data: ch40.fictional_regulator (A-795)
+  status: written
+  title_fa: 'کدام سطر خالی کار را متوقف می‌کند؟'
+- id: WE 40-3
+  chapter: 40
+  tags:
+  - M
+  title_en: Counting the book's open items and their closure routes
+  label: exm-ch40-we3
+  script: companion/ch40/we3_ledger.py
+  data: ch40.closure_route (A-794)
+  status: written
+  title_fa: 'آیا به شمارش برنامه می‌شود تکیه کرد؟'
+- id: WE 40-4
+  chapter: 40
+  tags:
+  - E
+  title_en: Evidence chain of one teaching claim and erosion of confidence
+  label: exm-ch40-we4
+  script: companion/ch40/we4_chain.py
+  data: ch40.claim_chain (A-796), chain_links (A-783)
+  status: written
+  title_fa: 'کدام برگ ادعای کارشناس را می‌شکند؟'
+- id: WE 40-5
+  chapter: 40
+  tags:
+  - E
+  title_en: Standards-currency audit of the book's own text
+  label: exm-ch40-we5
+  script: companion/ch40/we5_standards.py
+  data: research/source-register.md (read 2026-12-03)
+  status: written
+  title_fa: 'پنج مرجع، سه پرسش'
+- id: WE 40-6
+  chapter: 40
+  tags:
+  - N
+  title_en: Sensitivity of the periodic-review interval to each input
+  label: exm-ch40-we6
+  script: companion/ch40/we6_psr.py
+  data: ch40.psr (A-793)
+  status: written
+  title_fa: 'اگر بازنگری گران‌تر شود'
+- id: WE 40-7
+  chapter: 40
+  tags:
+  - G
+  title_en: 'Decision record: what a conceptual study may leave open'
+  label: exm-ch40-we7
+  script: companion/ch40/we7_record.py
+  data: ch40.closure_route (A-794), from WE 40-3
+  status: written
+  title_fa: 'چهار درخواست، چهار دسته'
+- id: WE 41-1
+  chapter: 41
+  tags:
+  - G
+  title_en: 'Requirement decomposition: patients per day to activity at EOB'
+  label: exm-ch41-we1
+  script: companion/ch41/we1_decomp.py
+  data: pet and fdg registers (A-807 batches per day; inputs tag c); F-18 half-life tag a
+  status: written
+  title_fa: 'هجده بیمار، چند گیگابکرل؟'
+- id: WE 41-2
+  chapter: 41
+  tags:
+  - G
+  title_en: Classification of thirteen generic campus SSCs
+  label: exm-ch41-we2
+  script: companion/ch41/we2_classify.py
+  data: ch41.classification (A-803)
+  status: written
+  title_fa: 'سیزده جزء و سه مرز'
+- id: WE 41-3
+  chapter: 41
+  tags:
+  - E
+  title_en: 'Design maturity against estimate class: range and probability of exceedance'
+  label: exm-ch41-we3
+  script: companion/ch41/we3_estimate.py
+  data: ch41.estimate_class (A-813, tag b secondary summary), maturity_project (A-814)
+  status: written
+  title_fa: 'چهل میلیون، و احتمال گذشتن از چهل و هشت'
+- id: WE 41-4
+  chapter: 41
+  tags:
+  - G
+  title_en: N-squared matrix of ten campus systems and its minimum feedback set
+  label: exm-ch41-we4
+  script: companion/ch41/we4_n2.py
+  data: ch41.interfaces (A-810)
+  status: written
+  title_fa: 'ده سامانه و سه فرض'
+- id: WE 41-5
+  chapter: 41
+  tags:
+  - G
+  title_en: Crane, an answer that may be incomplete
+  label: exm-ch41-we5
+  script: companion/ch41/l_small.py
+  data: teaching assumptions (tag c)
+  status: written
+  title_fa: 'جرثقیل: جوابی که شاید ناقص باشد'
+- id: WE 42-1
+  chapter: 42
+  tags:
+  - A
+  title_en: Exceedance probability over the facility life and the matching acceleration
+  label: exm-ch42-we1
+  script: companion/ch42/we1.py
+  data: ch42 (A-820..A-831)
+  status: written
+  title_fa: 'پنج درصد در شصت سال، یعنی چه شتابی؟'
+- id: WE 42-2
+  chapter: 42
+  tags:
+  - N
+  title_en: Single area-source seismic hazard with a 3-by-3 grid and its refinement
+  label: exm-ch42-we2
+  script: companion/ch42/we2.py
+  data: ch42
+  status: written
+  title_fa: 'نُه خانه، و چرا نُه تا کم است'
+- id: WE 42-3
+  chapter: 42
+  tags:
+  - A
+  title_en: 'Gumbel flood level for a return period: moments and maximum likelihood'
+  label: exm-ch42-we3
+  script: companion/ch42/we3.py
+  data: ch42
+  status: written
+  title_fa: 'شصت و پنج سال دریا در پورت پیری'
+- id: WE 42-4
+  chapter: 42
+  tags:
+  - A
+  title_en: Aircraft-crash frequency by the four-factor method (illustrative)
+  label: exm-ch42-we4
+  script: companion/ch42/we4.py
+  data: ch42
+  status: written
+  title_fa: 'ساختمانی کوچک، فرودگاهی نزدیک'
+- id: WE 42-5
+  chapter: 42
+  tags:
+  - E
+  title_en: 'Multi-criteria site selection on a fictional grid: three cells by hand'
+  label: exm-ch42-we5
+  script: companion/ch42/we5.py
+  data: ch42
+  status: written
+  title_fa: 'سه خانه روی نقشه'
+- id: WE 42-6
+  chapter: 42
+  tags:
+  - A
+  title_en: Ten-thousand-year gust from 40 annual maxima with an uncertainty band
+  label: exm-ch42-we6
+  script: companion/ch42/we6.py
+  data: ch42
+  status: written
+  title_fa: 'تندباد ده‌هزارساله از چهل سال'
+- id: WE 42-7
+  chapter: 42
+  tags:
+  - A
+  title_en: Safe stand-off from an explosion and the dynamic load factor of a simple structure
+  label: exm-ch42-we7
+  script: companion/ch42/we7.py
+  data: ch42
+  status: written
+  title_fa: 'تانکری کوچک‌تر، جاده‌ای نزدیک‌تر'
+- id: WE 42-8
+  chapter: 42
+  tags:
+  - N
+  title_en: 'From hazard to failure frequency: fragility convolution and the beta-squared effect'
+  label: exm-ch42-we8
+  script: companion/ch42/we8.py
+  data: ch42
+  status: written
+  title_fa: 'قطعه‌ای ضعیف‌تر، ولی یکدست‌تر'
+- id: WE 43-1
+  chapter: 43
+  tags:
+  - N
+  title_en: Adjacency matrix and flow-distance minimisation on a toy quadratic assignment
+  label: exm-ch43-we1
+  script: companion/ch43/we1_toyqap.py
+  data: ch43.flow_weights, units, grid (A-840, A-842)
+  status: written
+  title_fa: 'چهار واحد در چهار خانه'
+- id: WE 43-2
+  chapter: 43
+  tags:
+  - D
+  title_en: Campus space programme from net to gross to site
+  label: exm-ch43-we2
+  script: companion/ch43/we2_space.py
+  data: ch43.space_programme (A-850)
+  status: written
+  title_fa: 'اگر همه ضریب‌ها کمی بد باشند'
+- id: WE 43-3
+  chapter: 43
+  tags:
+  - D
+  title_en: Logistics traffic, gate overlap and vehicle count
+  label: exm-ch43-we3
+  script: companion/ch43/we3_traffic.py
+  data: ch43.traffic (A-848), delivery (A-849)
+  status: written
+  title_fa: 'دو دروازه در روز سنگین'
+- id: WE 43-4
+  chapter: 43
+  tags:
+  - E
+  title_en: 'Expansion staging: retrofit, provision, modular'
+  label: exm-ch43-we4
+  script: companion/ch43/we4_staging.py
+  data: ch43.expansion_costs (A-852), demand_scenarios (A-851)
+  status: written
+  title_fa: 'سربار ماژول‌ها تا کجا می‌ارزد؟'
+- id: WE 44-1
+  chapter: 44
+  tags:
+  - D
+  title_en: 'Hot-cell workstation: link cost of the as-built layout against the best layout'
+  label: exm-ch44-we1
+  script: companion/ch44/we1.py
+  data: ch44.link_table (A-863)
+  status: written
+  title_fa: 'پنج پیوند سنگین، یا همه پیوندها؟'
+- id: WE 44-2
+  chapter: 44
+  tags:
+  - G
+  title_en: 'Taking the shield plug and the magnet yoke half out: corner, door and hook height'
+  label: exm-ch44-we2
+  script: companion/ch44/we2.py
+  data: ch44.maintenance (A-872), ch44.crane (A-873); plug thickness read from Chapter 34
+  status: written
+  title_fa: 'نیم‌یوغ از پیچ تا قلاب'
+- id: WE 44-3
+  chapter: 44
+  tags:
+  - D
+  title_en: 'Floor and wall finish of the cell: weighted score with a computed decontamination column'
+  label: exm-ch44-we3
+  script: companion/ch44/we3.py
+  data: ch44.selection (A-871), ch44.decon (A-870)
+  status: written
+  title_fa: 'وینیل تا کجا اول می‌ماند؟'
+- id: WE 45-1
+  chapter: 45
+  tags:
+  - A
+  title_en: SDOF frequency and spectral acceleration
+  label: exm-ch45-we1
+  script: companion/ch45/we1.py
+  data: ch45.we_item (A-895), ch45.ground_motion (A-880); peak ground acceleration read from Chapter 42
+  status: written
+  title_fa: 'نیروی پای یک مخزن'
+- id: WE 45-2
+  chapter: 45
+  tags:
+  - N
+  title_en: 'Two-DOF modal analysis: participation, base shear and three combination rules'
+  label: exm-ch45-we2
+  script: companion/ch45/we2.py
+  data: ch45.bldg2 (A-881), ch45.damping (A-883), ch45.ground_motion (A-880)
+  status: written
+  title_fa: 'مد دوم کجا پنهان می‌شود؟'
+- id: WE 45-3
+  chapter: 45
+  tags:
+  - A
+  title_en: 'In-structure amplification: floor accelerations and an 8 Hz item on floor 2'
+  label: exm-ch45-we3
+  script: companion/ch45/we3.py
+  data: ch45.bldg3 (A-882), ch45.damping (A-883), ch45.floor (A-892)
+  status: written
+  title_fa: 'جعبه هشت هرتزی و مدی که فراموش شد'
+- id: WE 45-4
+  chapter: 45
+  tags:
+  - D
+  title_en: 'Anchorage of a generic skid on floor 2: two layouts'
+  label: exm-ch45-we4
+  script: companion/ch45/we4.py
+  data: ch45.skid (A-887), ch45.anchors (A-888)
+  status: written
+  title_fa: 'وزنی که کم می‌آید'
+- id: WE 45-5
+  chapter: 45
+  tags:
+  - G
+  title_en: 'Load-combination exercise: four rows and two ways to combine three seismic components'
+  label: exm-ch45-we5
+  script: companion/ch45/we5.py
+  data: ch45.loads (A-885), ch45.combos (A-886)
+  status: written
+  title_fa: 'همان ستون، سه راستا'
+- id: WE 45-6
+  chapter: 45
+  tags:
+  - A
+  title_en: 'Soil-structure interaction at concept level: period, damping and spectral acceleration for three soil
+    stiffnesses (extra, not in the brief)'
+  label: exm-ch45-we6
+  script: companion/ch45/we6.py
+  data: ch45.soil (A-884), ch45.we_soil_cases (A-896)
+  status: written
+  title_fa: 'خاکی که سه بار سفت‌تر شد'
+- id: WE 45-7
+  chapter: 45
+  tags:
+  - N
+  title_en: Two storeys under the El Centro record
+  label: exm-ch45-we7
+  script: companion/ch45/we7.py
+  data: El Centro 1940 record (public file); teaching values (tag c)
+  status: written
+  title_fa: 'دو طبقه زیر رکورد ال‌سنترو'
+- id: WE 45-8
+  chapter: 45
+  tags:
+  - N
+  title_en: A cabinet of unknown frequency
+  label: exm-ch45-we8
+  script: companion/ch45/we8.py
+  data: El Centro 1940 record (public file); teaching values (tag c)
+  status: written
+  title_fa: 'تابلویی که کسی بسامدش را نمی‌دانست'
+- id: WE 46-1
+  chapter: 46
+  tags:
+  - A
+  title_en: Impulsive and convective loads of the pool water and the sloshing frequency
+  label: exm-ch46-we1
+  script: companion/ch46/we.py
+  data: ch46.pool, seismic (A-1520, A-1525)
+  status: written
+  title_fa: 'بار ضربه‌ای و بار تلاطمی آب استخر و بسامد آن'
+- id: WE 46-2
+  chapter: 46
+  tags:
+  - A
+  title_en: Thermal-gradient stress in the wall
+  label: exm-ch46-we2
+  script: companion/ch46/we.py
+  data: ch46.concrete_mech, pool_thermal (A-1521, A-1524)
+  status: written
+  title_fa: 'تنش گرمایی و تنش آب در دیوار یک مخزن'
+- id: WE 46-3
+  chapter: 46
+  tags:
+  - A
+  title_en: Gamma heating of the wall and temperature check
+  label: exm-ch46-we3
+  script: companion/ch46/we.py
+  data: ch46.gamma_face, concrete_thermal (A-1526, A-1522)
+  status: written
+  title_fa: 'گرمای فوتون‌ها و دمای دیوار'
+- id: WE 46-4
+  chapter: 46
+  tags:
+  - E
+  title_en: Trade between high-density and ordinary concrete (thickness, mass, cost)
+  label: exm-ch46-we4
+  script: companion/ch46/we.py
+  data: ch46.high_density (A-1530)
+  status: written
+  title_fa: 'بتن پرچگال یا معمولی: ضخامت، جرم و بها'
+- id: WE 46-5
+  chapter: 46
+  tags:
+  - A
+  title_en: Adiabatic rise and peak temperature of a mass pour
+  label: exm-ch46-we5
+  script: companion/ch46/we.py
+  data: ch46.hydration (A-1527)
+  status: written
+  title_fa: 'افزایش دمای یک بتن‌ریزی حجیم'
+- id: WE 46-6
+  chapter: 46
+  tags:
+  - A
+  title_en: Crack width and leakage through it
+  label: exm-ch46-we6
+  script: companion/ch46/we.py
+  data: ch46.reinforcement, leakage (A-1528, A-1529)
+  status: written
+  title_fa: 'عرض ترک و نشت از دیوار مخزن'
+- id: WE 46-7
+  chapter: 46
+  tags:
+  - A
+  title_en: Liner warm-up stress and anchor spacing
+  label: exm-ch46-we7
+  script: companion/ch46/we.py
+  data: ch46.liner (A-1523)
+  status: written
+  title_fa: 'روکش فولادی که با آب گرم می‌شود'
+- id: WE 47-1
+  chapter: 47
+  tags:
+  - A
+  title_en: 'Strip footing with eccentric load: Prandtl factors and effective width'
+  label: exm-ch47-we1
+  script: companion/ch47/we1.py
+  data: ch47.soil_layers (A-920), ch47.footing (A-924)
+  status: written
+  title_fa: 'پی نواری با بار خارج از مرکز'
+- id: WE 47-2
+  chapter: 47
+  tags:
+  - A
+  title_en: Consolidation settlement of the clay under a raft and its time course
+  label: exm-ch47-we2
+  script: companion/ch47/we2.py
+  data: ch47.soil_layers (A-920), ch47.settlement (A-925)
+  status: written
+  title_fa: 'نشست پی گسترده روی رس و زمان آن'
+- id: WE 47-3
+  chapter: 47
+  tags:
+  - A
+  title_en: Rational-method peak and collector pipe diameter for the service-road catchment
+  label: exm-ch47-we3
+  script: companion/ch47/we3.py
+  data: ch47.rainfall (A-927), ch47.pipes (A-928)
+  status: written
+  title_fa: 'رواناب جاده و قطر لوله'
+- id: WE 47-4
+  chapter: 47
+  tags:
+  - D
+  title_en: Retention volume for contaminated firewater, with flotation and hold-up checks
+  label: exm-ch47-we4
+  script: companion/ch47/we4.py
+  data: ch47.firewater (A-931), holdup (A-929), footing (A-924), rainfall (A-927); Chapter 42 flood.level_100a_ML
+  status: written
+  title_fa: 'حوض نگه‌داشت آب آتش‌نشانی و شناوری آن'
+- id: WE 48-1
+  chapter: 48
+  tags:
+  - A
+  title_en: Loop flow and temperature rise from the energy balance
+  label: exm-ch48-we1
+  script: companion/ch48/we.py
+  data: benchmark power, flow and inlet temperature; NIST water
+  status: written
+  title_fa: 'دبی از ترازنامه گرما'
+- id: WE 48-2
+  chapter: 48
+  tags:
+  - D
+  title_en: Plate heat exchanger sized for the design rating
+  label: exm-ch48-we2
+  script: companion/ch48/we.py
+  data: ch48.hx_geometry (A-940), hx_secondary (A-941), hx_dp (A-942)
+  status: written
+  title_fa: 'سطح مبدل و اثر رسوب'
+- id: WE 48-3
+  chapter: 48
+  tags:
+  - D
+  title_en: Operating point, the price of throttling and NPSH
+  label: exm-ch48-we3
+  script: companion/ch48/we.py
+  data: ch48.pump (A-943), piping (A-944); Chapter 22 pump
+  status: written
+  title_fa: 'پمپ مدار پنج مگاواتی'
+- id: WE 48-4
+  chapter: 48
+  tags:
+  - A
+  title_en: Flywheel inertia for a chosen coastdown time constant
+  label: exm-ch48-we4
+  script: companion/ch48/we.py
+  data: ch48.flywheel (A-952); Chapter 22 pump
+  status: written
+  title_fa: 'از ثابت زمانی تا شعاع قرص'
+- id: WE 48-5
+  chapter: 48
+  tags:
+  - A
+  title_en: Decay-tank residence time and volume for a chosen N-16 reduction
+  label: exm-ch48-we5
+  script: companion/ch48/we.py
+  data: ch48.n16 (A-951); Chapter 32 keys
+  status: written
+  title_fa: 'حجم مخزن در سه حالت'
+- id: WE 48-6
+  chapter: 48
+  tags:
+  - A
+  title_en: 'Hot-water layer: reduced gravity, Richardson number and the trapped plume'
+  label: exm-ch48-we6
+  script: companion/ch48/we.py
+  data: ch48.stratification (A-950)
+  status: written
+  title_fa: 'لایه ۱٫۲ متری با دمای ۵۰ درجه'
+- id: WE 49-1
+  chapter: 49
+  tags:
+  - A
+  title_en: Range and evaporation for three secondary flows
+  label: exm-ch49-we1
+  script: companion/ch49/we.py
+  data: ch48 hand-over keys; NIST water
+  status: written
+  title_fa: 'یک گرما، سه دبی آب'
+- id: WE 49-2
+  chapter: 49
+  tags:
+  - N
+  title_en: Wet-bulb of air at 30 C and 40 % relative humidity
+  label: exm-ch49-we2
+  script: companion/ch49/we.py
+  data: saturation law of the book (Chapter 3 constants)
+  status: written
+  title_fa: 'دمای تر با آزمون و خطا'
+- id: WE 49-3
+  chapter: 49
+  tags:
+  - N
+  title_en: 'Small tower: Merkel integral by four stations and by Simpson'
+  label: exm-ch49-we3
+  script: companion/ch49/we.py
+  data: ch49.tower_fill (A-962)
+  status: written
+  title_fa: 'چهار نقطه با دست'
+- id: WE 49-4
+  chapter: 49
+  tags:
+  - A
+  title_en: 'Fixed tower at a higher wet-bulb: supply equals demand'
+  label: exm-ch49-we4
+  script: companion/ch49/we.py
+  data: ch49.site_climate (A-960)
+  status: written
+  title_fa: 'دمای آب سرد از برابری دو عدد مرکل'
+- id: WE 49-5
+  chapter: 49
+  tags:
+  - A
+  title_en: 'Cold air: conductance needed by wet tower and dry cooler'
+  label: exm-ch49-we5
+  script: companion/ch49/we.py
+  data: ch49.dry_cooler
+  status: written
+  title_fa: 'رسانندگی لازم دو دستگاه'
+- id: WE 49-6
+  chapter: 49
+  tags:
+  - A
+  title_en: Make-up water at two cycles of concentration
+  label: exm-ch49-we6
+  script: companion/ch49/we.py
+  data: ch49.water_cycle (A-964)
+  status: written
+  title_fa: 'صرفه‌جویی با غلیظ‌تر کردن آب'
+- id: WE 50-1
+  chapter: 50
+  tags:
+  - A
+  title_en: Turnover time and purification flow, for both pool volumes
+  label: exm-ch50-we1
+  script: companion/ch50/we.py
+  data: Chapter 55 bypass flow and efficiency (A-1085); both pool volumes (U-473)
+  status: written
+  title_fa: 'زمان پاک‌سازی استخر'
+- id: WE 50-2
+  chapter: 50
+  tags:
+  - D
+  title_en: Resin capacity and life, with the mass-transfer front
+  label: exm-ch50-we2
+  script: companion/ch50/we.py
+  data: Chapter 55 bed (A-1085); mtz (A-987)
+  status: written
+  title_fa: 'ظرفیت و عمر بستر رزین، با جبهه انتقال جرم'
+- id: WE 50-3
+  chapter: 50
+  tags:
+  - A
+  title_en: Equilibrium Co-60 concentration from a steel source and the bed
+  label: exm-ch50-we3
+  script: companion/ch50/we.py
+  data: activation (A-991); Chapter 6 cross sections (tag a)
+  status: written
+  title_fa: 'غلظت پایای کبالت ۶۰ از یک چشمه فولادی و بستر'
+- id: WE 50-4
+  chapter: 50
+  tags:
+  - A
+  title_en: Pool-surface evaporation, make-up and the ion load
+  label: exm-ch50-we4
+  script: companion/ch50/we.py
+  data: makeup (A-989); Chapter 48 evaporation code (tag m)
+  status: written
+  title_fa: 'تبخیر سطح استخر، آب جبرانی و بار یونی'
+- id: WE 50-5
+  chapter: 50
+  tags:
+  - G
+  title_en: One corrosion current, three consequences
+  label: exm-ch50-we5
+  script: companion/ch50/we.py
+  data: corrosion (A-985); filter (A-990); Chapter 24 Griess row (tag b)
+  status: written
+  title_fa: 'یک جریان خوردگی، سه پیامد'
+- id: WE 50-6
+  chapter: 50
+  tags:
+  - D
+  title_en: Cation-only bed against mixed bed with the same resin
+  label: exm-ch50-we6
+  script: companion/ch50/we.py
+  data: resin_eq (A-986)
+  status: written
+  title_fa: 'بستر کاتیونی تنها در برابر بستر مخلوط، با یک رزین'
+- id: WE 51-1
+  chapter: 51
+  tags:
+  - A
+  title_en: Operating point of a refurbished fan on a duct and a loading filter
+  label: exm-ch51-we1
+  script: companion/ch51/we1.py
+  data: ch51.we51 (A-1019); invented round values, no document read (U-507, U-508)
+  status: written
+  title_fa: 'بادزن نو روی لوله کهنه'
+- id: WE 51-2
+  chapter: 51
+  tags:
+  - A
+  title_en: Three-room pressure cascade with other supply and extract, and loss of cell extract
+  label: exm-ch51-we2
+  script: companion/ch51/we2.py
+  data: ch51.we51 (A-1019)
+  status: written
+  title_fa: 'سه اتاق با هوای بیشتر'
+- id: WE 51-3
+  chapter: 51
+  tags:
+  - A
+  title_en: Pre-filter and two particulate stages with bypass and common cause
+  label: exm-ch51-we3
+  script: companion/ch51/we3.py
+  data: ch51.we51 (A-1019); beta model from Chapter 38
+  status: written
+  title_fa: 'زنجیره فیلتر با درز و علت مشترک'
+- id: WE 51-4
+  chapter: 51
+  tags:
+  - A
+  title_en: 'An invented clean room: steady level, equivalent class and recovery time'
+  label: exm-ch51-we4
+  script: companion/ch51/we4.py
+  data: ch51.we51 (A-1019); class law recalled (U-505)
+  status: written
+  title_fa: 'اتاق پس از رفتن آدم‌ها'
+- id: WE 51-5
+  chapter: 51
+  tags:
+  - A
+  title_en: 'Two and three isolation dampers with common cause: approximation, exact form, diversity'
+  label: exm-ch51-we5
+  script: companion/ch51/we5.py
+  data: ch51.we51 (A-1019); beta model from Chapter 38
+  status: written
+  title_fa: 'دریچه سوم یا دریچه متفاوت؟'
+- id: WE 51-6
+  chapter: 51
+  tags:
+  - A
+  title_en: 'In-situ leak test of a filter: counts, Poisson deviation and smallest measurable penetration'
+  label: exm-ch51-we6
+  script: companion/ch51/we6.py
+  data: ch51.we51 (A-1019); Currie constants recalled (U-506)
+  status: written
+  title_fa: 'آزمون با ذره کمتر'
+- id: WE 52-1
+  chapter: 52
+  tags:
+  - D
+  title_en: 'Non-safety load list and generator sizing: the first choice (125 kVA) fails the starting-dip criterion'
+  label: exm-ch52-we1
+  script: companion/ch52/we1.py
+  data: ch52 diesel and load list (A-1022, A-1023, A-1031, A-1039)
+  status: written
+  title_fa: 'فهرست بار یک ساختمان رادیوداروسازی و سه معیار دیزل'
+- id: WE 52-2
+  chapter: 52
+  tags:
+  - D
+  title_en: Battery capacity for a 48 V stepped-load cycle (sections method with Peukert)
+  label: exm-ch52-we2
+  script: companion/ch52/we2.py
+  data: ch52 battery (A-1033, A-1039)
+  status: written
+  title_fa: 'باتری چهل‌وهشت ولت با روش بخش‌ها'
+- id: WE 52-3
+  chapter: 52
+  tags:
+  - E
+  title_en: 'Availability of grid plus one diesel: four-state Markov chain against the block product'
+  label: exm-ch52-we3
+  script: companion/ch52/we3.py
+  data: Chapter 38 psa.components, psa.testing, psa.initiating_events, psa.recovery_and_hra (A-740, A-741, A-743,
+    A-744), A-1039
+  status: written
+  title_fa: 'زنجیره چهارحالتی شبکه و دیزل'
+- id: WE 52-4
+  chapter: 52
+  tags:
+  - A
+  title_en: Short-circuit current at the end of a cable, and the cable thermal withstand test
+  label: exm-ch52-we4
+  script: companion/ch52/we4.py
+  data: ch52 network, cable and withstand constants (A-1020, A-1027, A-1028, A-1039)
+  status: written
+  title_fa: 'کمترین و بیشترین جریان اتصال کوتاه پشت یک کابل'
+- id: WE 52-5
+  chapter: 52
+  tags:
+  - D
+  title_en: 'UPS for PET/CT and cyclotron control: size from the peak, battery for half an hour'
+  label: exm-ch52-we5
+  script: companion/ch52/we5.py
+  data: ch52 UPS, battery and cyclotron (A-1024, A-1032, A-1033, A-1039)
+  status: written
+  title_fa: 'یوپی‌اس برای یک مرکز PET/CT'
+- id: WE 52-6
+  chapter: 52
+  tags:
+  - A
+  title_en: 'Voltage distortion from the cyclotron rectifier: share of load, six-pulse against twelve-pulse (beyond
+    the brief)'
+  label: exm-ch52-we6
+  script: companion/ch52/we6.py
+  data: ch52 network, cyclotron and rectifier spectrum (A-1020, A-1021, A-1024, A-1034, A-1039)
+  status: written
+  title_fa: 'اعوجاج ولتاژ با یکسوساز شش‌پالسی و دوازده‌پالسی'
+- id: WE 53-1
+  chapter: 53
+  tags:
+  - A
+  title_en: SRSS combination of seven uncertainty terms on an invented variable
+  label: exm-ch53-we1
+  script: companion/ch53/we1.py
+  data: ch53.setpoint (A-1043); invented variable, arbitrary units, no setpoint of any facility
+  status: written
+  title_fa: 'هفت خطا، و پول برای کم کردن یکی'
+- id: WE 53-2
+  chapter: 53
+  tags:
+  - E
+  title_en: '1oo2 against 2oo3: missed-trip probability and spurious-trip rate'
+  label: exm-ch53-we2
+  script: companion/ch53/we2.py
+  data: ch53.channel (A-1040), ch53.testing (A-1041), ch53.ccf (A-1042); beta read from Chapter 5
+  status: written
+  title_fa: 'بهای فرمان بی‌جا در برابر بهای نیاز بی‌پاسخ'
+- id: WE 53-3
+  chapter: 53
+  tags:
+  - G
+  title_en: 'Data-traceability map of an invented production lot: recall scope, cause isolation, clock error'
+  label: exm-ch53-we3
+  script: companion/ch53/we3.py
+  data: ch53.data_system (A-1046)
+  status: written
+  title_fa: 'ردیابی با ویال‌های سالم، و یک ساعت'
+- id: WE 53-4
+  chapter: 53
+  tags:
+  - G
+  title_en: 'Responsibility matrix of an invented organisation: structural validity, role load, audit sample size'
+  label: exm-ch53-we4
+  script: companion/ch53/we4.py
+  data: ch53.governance (A-1047); Chapter 37 key wilks.n_95_95_first_order for comparison
+  status: written
+  title_fa: 'چهار سطر، چهار ایراد'
+- id: WE 53-5
+  chapter: 53
+  tags:
+  - A
+  title_en: How much of the stable loop gain each delay sample takes
+  label: exm-ch53-we5
+  script: companion/ch53/we5.py
+  data: ch53.response (A-1044)
+  status: written
+  title_fa: 'دو نمونه تأخیر بیشتر'
+- id: WE 53-6
+  chapter: 53
+  tags:
+  - A
+  title_en: Proof-test interval for 2oo3 against 1oo1
+  label: exm-ch53-we6
+  script: companion/ch53/we6.py
+  data: ch53.channel (A-1040), ch53.testing (A-1041)
+  status: written
+  title_fa: 'فاصله آزمون برای یک کانال و سه کانال'
+- id: WE 53-7
+  chapter: 53
+  tags:
+  - A
+  title_en: Failure-free demands for a software claim, and why it is not enough
+  label: exm-ch53-we7
+  script: companion/ch53/we7.py
+  data: ch53.software (A-1045)
+  status: written
+  title_fa: 'سه هزار نیاز بی‌خرابی، از توزیع نادرست'
+- id: WE 54-1
+  chapter: 54
+  tags:
+  - A
+  title_en: Fire-load density of the radiopharmacy laboratory, with sensitivities
+  label: exm-ch54-we1
+  script: companion/ch54/we.py
+  data: data/register.d/ch54.yml (A-1060 to A-1078)
+  status: written
+  title_fa: 'بار آتش آزمایشگاه رادیوداروسازی بر مترمربع'
+- id: WE 54-2
+  chapter: 54
+  tags:
+  - D
+  title_en: Sprinkler area/density demand at medium growth (illustrative)
+  label: exm-ch54-we2
+  script: companion/ch54/we.py
+  data: data/register.d/ch54.yml (A-1060 to A-1078)
+  status: written
+  title_fa: 'دبی آب‌پاش و شیلنگ در رشد متوسط'
+- id: WE 54-3
+  chapter: 54
+  tags:
+  - D
+  title_en: Contaminated firewater retention with the WE 54-2 demand
+  label: exm-ch54-we3
+  script: companion/ch54/we.py
+  data: data/register.d/ch54.yml (A-1060 to A-1078); Chapter 47 retention_volume
+  status: written
+  title_fa: 'حبس آب آتش‌نشانی و زمان نگه داشتن آن'
+- id: WE 54-4
+  chapter: 54
+  tags:
+  - A
+  title_en: Egress time against the smoke layer at medium growth
+  label: exm-ch54-we4
+  script: companion/ch54/we.py
+  data: data/register.d/ch54.yml (A-1060 to A-1078)
+  status: written
+  title_fa: 'زمان خروج در برابر زمان رسیدن لایه دود، در رشد متوسط'
+- id: WE 54-5
+  chapter: 54
+  tags:
+  - E
+  title_en: Extraction pull required to hold a 25 Pa cascade in a 500 kW fire
+  label: exm-ch54-we5
+  script: companion/ch54/we.py
+  data: data/register.d/ch54.yml (A-1060 to A-1078)
+  status: written
+  title_fa: 'دبی بادزن لازم برای حفظ آبشار فشار در آتش ۵۰۰ کیلوواتی'
+- id: WE 54-6
+  chapter: 54
+  tags:
+  - D
+  title_en: The same scoring matrix with different weights
+  label: exm-ch54-we6
+  script: companion/ch54/we.py
+  data: data/register.d/ch54.yml (A-1060 to A-1078)
+  status: written
+  title_fa: 'ماتریس امتیاز با وزن‌های دیگر'
+- id: WE 55-1
+  chapter: 55
+  tags:
+  - A
+  title_en: Dry-bin F-18 waste to the placeholder level, with a measurement margin
+  label: exm-ch55-we1
+  script: companion/ch55/we.py
+  data: ch55.waste (A-1081, A-1082, A-1083, A-1089); weekly activity from Chapter 32
+  status: written
+  title_fa: 'کیسه ید ۱۳۱'
+- id: WE 55-2
+  chapter: 55
+  tags:
+  - D
+  title_en: 'Weekly hold-up tank: uniform filling or one pulse'
+  label: exm-ch55-we2
+  script: companion/ch55/we.py
+  data: ch55.waste (A-1082, A-1084)
+  status: written
+  title_fa: 'مخزنی برای آب ید ۱۳۱'
+- id: WE 55-3
+  chapter: 55
+  tags:
+  - D
+  title_en: Annual volumes of the campus waste streams and the effect of compaction
+  label: exm-ch55-we3
+  script: companion/ch55/we.py
+  data: ch55.waste (A-1083 to A-1087); elements per year from Chapter 14 printed file
+  status: written
+  title_fa: 'درمانگاه در یک سال چه می‌سازد؟'
+- id: WE 55-4
+  chapter: 55
+  tags:
+  - D
+  title_en: 'Spent-fuel pool: capacity in years and photon power of the fleet'
+  label: exm-ch55-we4
+  script: companion/ch55/we.py
+  data: ch55.waste (A-1088); Chapter 14 companion/ch14/expected/we5_elements.txt; Chapter 32 spent.photon_power_per_element
+    keys
+  status: written
+  title_fa: 'قفسه‌ای که بخشی از آن همیشه خالی است'
+- id: WE 55-5
+  chapter: 55
+  tags:
+  - A
+  title_en: 'End-of-life Ge-68/Ga-68 generator: activity, kerma rate and storage time'
+  label: exm-ch55-we5
+  script: companion/ch55/we.py
+  data: ch55.waste (A-1087, A-1081); A-060 from the register; Chapter 32 gammaK.Ga-68
+  status: written
+  title_fa: 'ژنراتور کوچک‌تر'
+- id: WE 55-6
+  chapter: 55
+  tags:
+  - A
+  title_en: Cu-64 target waste with Co-57 and Co-58 impurities
+  label: exm-ch55-we6
+  script: companion/ch55/we.py
+  data: ch55.waste (A-1093, A-1081)
+  status: written
+  title_fa: 'پسماند هدف مس ۶۴ با دو ناخالصی'
+- id: WE 56-1
+  chapter: 56
+  tags:
+  - A
+  title_en: One-way transit time of the capsule in the 60 m teaching line, and which input moves it most
+  label: exm-ch56-we1
+  script: companion/ch56/we.py
+  data: ch56 pneumatic (A-1106 ... A-1108), Chapter 26 tube diameter
+  status: written
+  title_fa: 'لوله کوتاه‌تر، کپسول سنگین‌تر'
+- id: WE 56-2
+  chapter: 56
+  tags:
+  - G
+  title_en: Count of A, B and C cells when each threshold is scaled, and which load never becomes C
+  label: exm-ch56-we2
+  script: companion/ch56/we.py
+  data: ch56 crane_loads, screening (A-1113, A-1116), Chapter 22 pool depth
+  status: written
+  title_fa: 'کدام خانه رده عوض می‌کند؟'
+- id: WE 56-3
+  chapter: 56
+  tags:
+  - D
+  title_en: Teaching compressor capacity at three pressures, and how much the tool leak and the leak-share rule
+    make of it
+  label: exm-ch56-we3
+  script: companion/ch56/we.py
+  data: ch56 consumers, supply (A-1100 ... A-1103)
+  status: written
+  title_fa: 'حلقه هوای یک کارگاه'
+- id: WE 56-4
+  chapter: 56
+  tags:
+  - E
+  title_en: Litres of water per day from the after-cooler, and how much stays in the line if the pipe is cold (beyond
+    the brief)
+  label: exm-ch56-we4
+  script: companion/ch56/we.py
+  data: ch56 moisture (A-1104, A-1105), IF97 region 4 of Chapter 21
+  status: written
+  title_fa: 'آب یک روز'
+- id: WE 56-5
+  chapter: 56
+  tags:
+  - M
+  title_en: Fills per nitrogen cylinder for the target chamber, and with a purge before each fill (beyond the brief)
+  label: exm-ch56-we5
+  script: companion/ch56/we.py
+  data: ch56 cylinder, purge (A-1109 ... A-1112), Chapter 29 target29.gas_chamber
+  status: written
+  title_fa: 'سیلندر کوچک'
+- id: WE 57-1
+  chapter: 57
+  tags:
+  - A
+  title_en: Lead wall thickness for the weekly iodine-131 batch, line by line, and which input moves it most
+  label: exm-ch57-we1
+  script: companion/ch57/we.py
+  data: ch57 register (A-1120 ... A-1139), Chapter 32 gammaK, Chapter 33 attenuation
+  status: written
+  title_fa: 'دیوار سربی برای لوتسیم ۱۷۷، خط به خط'
+- id: WE 57-2
+  chapter: 57
+  tags:
+  - A
+  title_en: 'The same wall as a lead-glass window: thickness, mass, viewing angle and browning'
+  label: exm-ch57-we2
+  script: companion/ch57/we.py
+  data: ch57 window and browning (A-1120 ... A-1139)
+  status: written
+  title_fa: 'شیشه به‌جای سرب'
+- id: WE 57-3
+  chapter: 57
+  tags:
+  - A
+  title_en: 'Leak, leak class and exhaust flow: when heat and containment ask for different flows'
+  label: exm-ch57-we3
+  script: companion/ch57/we.py
+  data: ch57 cellair, Chapter 51 leak exponent
+  status: written
+  title_fa: 'هوای خروجی و نشت یک سلول بزرگ‌تر'
+- id: WE 57-4
+  chapter: 57
+  tags:
+  - A
+  title_en: 'How many cells for four products: capacity and batch queueing'
+  label: exm-ch57-we4
+  script: companion/ch57/we.py
+  data: ch57 capacity and queue (A-1120 ... A-1139)
+  status: written
+  title_fa: 'شمار سلول وقتی کار زیاد می‌شود'
+- id: WE 57-5
+  chapter: 57
+  tags:
+  - A
+  title_en: 'Downtime and availability: entry after a short-lived batch against iodine-131'
+  label: exm-ch57-we5
+  script: companion/ch57/we.py
+  data: ch57 reliability and access (A-1120 ... A-1139)
+  status: written
+  title_fa: 'تعمیر، صبر و دسترس‌پذیری'
+- id: WE 58-1
+  chapter: 58
+  tags:
+  - D
+  title_en: 'Adding a second dispensing line to the room schedule: area, supply flow and the lever of the role'
+  label: exm-ch58-we1
+  script: companion/ch58/we.py
+  data: ch58 rooms (A-1142), we_inputs (A-1620)
+  status: written
+  title_fa: 'دو اتاق تازه و هوای آن‌ها'
+- id: WE 58-2
+  chapter: 58
+  tags:
+  - A
+  title_en: Decay cost of Chapter 51's recovery time plus a hold, for F-18, C-11 and Ga-68
+  label: exm-ch58-we2
+  script: companion/ch58/we.py
+  data: we.room_recovery_s of Chapter 51 (tag m); excursion (A-1159), we_inputs (A-1620)
+  status: written
+  title_fa: 'در باز ماند'
+- id: WE 58-3
+  chapter: 58
+  tags:
+  - D
+  title_en: Pressure order between rooms, the door with opposite requirements, and the sink airlock (order logic
+    only)
+  label: exm-ch58-we3
+  script: companion/ch58/we.py
+  data: we_inputs (A-1620)
+  status: written
+  title_fa: 'هوایی که از درزها می‌رود'
+- id: WE 58-4
+  chapter: 58
+  tags:
+  - D
+  title_en: Bench area the QC instruments need in three rooms, each instrument assigned once
+  label: exm-ch58-we4
+  script: companion/ch58/we.py
+  data: ch58 lab (A-1155), rooms (A-1142), we_inputs (A-1620)
+  status: written
+  title_fa: 'میزها و اتاق‌ها'
+- id: WE 58-5
+  chapter: 58
+  tags:
+  - A
+  title_en: 'Nine batches on three modules against one QC station: bottleneck, wait and decay cost of the wait'
+  label: exm-ch58-we5
+  script: companion/ch58/we.py
+  data: qc.makespan_* of this chapter; we_inputs (A-1620)
+  status: written
+  title_fa: '۹ دسته در یک روز'
+- id: WE 58-6
+  chapter: 58
+  tags:
+  - D
+  title_en: 'A faster but weaker release test against waiting for the slower one: crossover prior (extra, beyond
+    the brief)'
+  label: exm-ch58-we6
+  script: companion/ch58/we.py
+  data: ch58 release (A-1156), we_inputs (A-1620)
+  status: written
+  title_fa: 'آزمونی تندتر و ضعیف‌تر'
+- id: WE 59-1
+  chapter: 59
+  tags:
+  - A
+  title_en: Ar-41 in the vault air at 2 air changes per hour, and what a 20-minute delay duct does to the exhaust
+  label: exm-ch59-we1
+  script: companion/ch59/we.py
+  data: ch59 air, Chapter 32 Ar-41 production
+  status: written
+  title_fa: 'آرگون اتاق با شش تعویض هوا و کانال تأخیر'
+- id: WE 59-2
+  chapter: 59
+  tags:
+  - A
+  title_en: 'N-16 in the cooling water: production rate, activity leaving the field and survival to the first shielded
+    part'
+  label: exm-ch59-we2
+  script: companion/ch59/we.py
+  data: ch59 water, Chapter 32 o16_np
+  status: written
+  title_fa: 'نیتروژن ۱۶ در حلقه‌ای دورتر از هدف'
+- id: WE 59-3
+  chapter: 59
+  tags:
+  - D
+  title_en: 'F-18 plug in the transfer line as a line source: air kerma rate bare and under 10 and 20 cm of concrete'
+  label: exm-ch59-we3
+  script: companion/ch59/we.py
+  data: ch59 line, Chapter 28/29 activity, Chapter 32 gammaK.F-18
+  status: written
+  title_fa: 'تکه مایع شصت گیگابکرلی، بدون پوشش و زیر بتن'
+- id: WE 59-4
+  chapter: 59
+  tags:
+  - E
+  title_en: Co-60 and Eu-152 at the inner concrete face after 20 years, and the removal depth to the teaching reference
+    (beyond the brief)
+  label: exm-ch59-we4
+  script: companion/ch59/we.py
+  data: ch59 trace impurities, Chapter 32 thermal flux
+  status: written
+  title_fa: 'کبالت و اروپیم در بتنی دیگر، پس از سی سال'
+- id: WE 59-5
+  chapter: 59
+  tags:
+  - A
+  title_en: 'Heat balance of an accelerator: cooling-water flow and vault-air flow, and why they are not one flow'
+  label: exm-ch59-we5
+  script: companion/ch59/we.py
+  data: ch59 services
+  status: written
+  title_fa: 'گرمای یک سیکلوترون نمونه'
+- id: WE 59-6
+  chapter: 59
+  tags:
+  - D
+  title_en: 'Vault or self-shielded unit on one fixed basis: what is comparable and what is not (beyond the brief)'
+  label: exm-ch59-we6
+  script: companion/ch59/we.py
+  data: ch59 self-shielded unit, Chapter 34 wall function, Chapter 32 source
+  status: written
+  title_fa: 'اتاق یا واحد خودحفاظ برای ناحیه ب'
+- id: WE 60-1
+  chapter: 60
+  tags:
+  - A
+  title_en: 'Uptake rooms for two scanners: Little, Erlang and the simulated day'
+  label: exm-ch60-we1
+  script: companion/ch60/we.py
+  data: ch60 slot and room times, Chapter 2 scanner
+  status: written
+  title_fa: 'بخشی با یک اسکنر: سه اتاق یا چهار؟'
+- id: WE 60-2
+  chapter: 60
+  tags:
+  - N
+  title_en: One clinical day with a fixed seed and the sensitivity of each input alone
+  label: exm-ch60-we2
+  script: companion/ch60/we.py
+  data: ch60 variability inputs
+  status: written
+  title_fa: 'روز بالینی با دو پراکندگی منتشرشده'
+- id: WE 60-3
+  chapter: 60
+  tags:
+  - D
+  title_en: Area schedule of the two-scanner suite and a third scanner
+  label: exm-ch60-we3
+  script: companion/ch60/we.py
+  data: ch60 areas, Chapter 43 PET/CT centre
+  status: written
+  title_fa: 'اتاق پنجم چند مترمربع است؟'
+- id: WE 60-4
+  chapter: 60
+  tags:
+  - D
+  title_en: Staffing for two and three scanners from workload, against the registered ratio
+  label: exm-ch60-we4
+  script: companion/ch60/we.py
+  data: ch60 task minutes, register staffing
+  status: written
+  title_fa: 'با اسکنر سوم چند نفر؟'
+- id: WE 60-5
+  chapter: 60
+  tags:
+  - E
+  title_en: Three maintenance strategies, lost patients and the break-even contract price (beyond the brief)
+  label: exm-ch60-we5
+  script: companion/ch60/we.py
+  data: ch60 reliability inputs
+  status: written
+  title_fa: 'تعمیر تندتر چند بیمار برمی‌گرداند؟'
+- id: WE 61-1
+  chapter: 61
+  tags:
+  - A
+  title_en: Transport index and label category for five packages from dosimeter readings (classroom bounds)
+  label: exm-ch61-we1
+  script: companion/ch61/we.py
+  data: ch61 register (data/register.d/ch61.yml, A-1200..A-1214)
+  status: written
+  title_fa: 'سه بسته، سه برچسب'
+- id: WE 61-2
+  chapter: 61
+  tags:
+  - A
+  title_en: Overfill and label for three hospitals with different arrival times
+  label: exm-ch61-we2
+  script: companion/ch61/we.py
+  data: ch61 register (data/register.d/ch61.yml, A-1200..A-1214)
+  status: written
+  title_fa: 'تحویل دوم بخش تصویربرداری دیر می‌رسد'
+- id: WE 61-3
+  chapter: 61
+  tags:
+  - D
+  title_en: How many vans for four tours, and what staggering arrivals changes
+  label: exm-ch61-we3
+  script: companion/ch61/we.py
+  data: ch61 register (data/register.d/ch61.yml, A-1200..A-1214)
+  status: written
+  title_fa: 'چند خودرو و چند ظرف سربی؟'
+- id: WE 61-4
+  chapter: 61
+  tags:
+  - A
+  title_en: Driver air kerma on a long tour to h_c and the effect of seat distance
+  label: exm-ch61-we4
+  script: companion/ch61/we.py
+  data: ch61 register (data/register.d/ch61.yml, A-1200..A-1214)
+  status: written
+  title_fa: 'دو صندلی، یک راه دراز'
+- id: WE 61-5
+  chapter: 61
+  tags:
+  - E
+  title_en: Backup-supplier lead time against cancelled patients
+  label: exm-ch61-we5
+  script: companion/ch61/we.py
+  data: ch61 register (data/register.d/ch61.yml, A-1200..A-1214)
+  status: written
+  title_fa: 'پشتیبان برای درمانگاهی کوچک‌تر'
+- id: WE 62-1
+  chapter: 62
+  tags:
+  - E
+  title_en: 'Package float analysis with a long-lead item: how many bought days are really worth anything'
+  label: exm-ch62-we1
+  script: companion/ch62/we.py
+  data: chain (A-1220), long_lead (A-1221), we_inputs (A-1235)
+  status: written
+  title_fa: 'دو نامه در یک صبح'
+- id: WE 62-2
+  chapter: 62
+  tags:
+  - G
+  title_en: 'Vendor-data criticality schedule: which document to chase first'
+  label: exm-ch62-we2
+  script: companion/ch62/we.py
+  data: vendor_data (A-1226), we_inputs (A-1235)
+  status: written
+  title_fa: 'جدول سه سند'
+- id: WE 62-3
+  chapter: 62
+  tags:
+  - E
+  title_en: 'Make or buy: break-even quantity, six sensitivity cases and the fixed cost that makes them equal'
+  label: exm-ch62-we3
+  script: companion/ch62/we.py
+  data: makebuy (A-1229), we_inputs (A-1235)
+  status: written
+  title_fa: 'تجهیز کارگاه یا سفارش بیرون'
+- id: WE 62-4
+  chapter: 62
+  tags:
+  - D
+  title_en: 'Four bids, four questions, three different winners: weighted score, reversing weight and discount rate'
+  label: exm-ch62-we4
+  script: companion/ch62/we.py
+  data: bids (A-1227), tco (A-1228), we_inputs (A-1235)
+  status: written
+  title_fa: 'چهار پیشنهاد، چهار پرسش'
+- id: WE 62-5
+  chapter: 62
+  tags:
+  - D
+  title_en: Designing a sampling plan from two reader points and reading a zero-defect result
+  label: exm-ch62-we5
+  script: companion/ch62/we.py
+  data: sampling (A-1231), we_inputs (A-1235)
+  status: written
+  title_fa: 'طرحی با دو نقطه دیگر'
+- id: WE 62-6
+  chapter: 62
+  tags:
+  - D
+  title_en: 'Spares from the same vendor: lead time from the chapter''s own chain and the value of a second spare'
+  label: exm-ch62-we6
+  script: companion/ch62/we.py
+  data: spares (A-1234), chain (A-1220), we_inputs (A-1235)
+  status: written
+  title_fa: 'یدکی از همان سازنده'
+- id: WE 63-1
+  chapter: 63
+  tags:
+  - N
+  title_en: change-impact analysis on a dependency graph
+  label: exm-ch63-we1
+  script: companion/ch63/we.py
+  data: ch63 register group da63
+  status: written
+  title_fa: 'دیواری که هنوز عوض نشده است'
+- id: WE 63-2
+  chapter: 63
+  tags:
+  - G
+  title_en: configuration index and consistent baseline BL-3
+  label: exm-ch63-we2
+  script: companion/ch63/we.py
+  data: ch63 register group da63
+  status: written
+  title_fa: 'فهرست ۹ سند'
+- id: WE 63-3
+  chapter: 63
+  tags:
+  - M
+  title_en: clash count in an information model and review-closure rounds
+  label: exm-ch63-we3
+  script: companion/ch63/we.py
+  data: ch63 register group da63
+  status: written
+  title_fa: 'نود سطر'
+- id: WE 63-4
+  chapter: 63
+  tags:
+  - N
+  title_en: another gap with five contributions
+  label: exm-ch63-we4
+  script: companion/ch63/we.py
+  data: ch63 register group da63
+  status: written
+  title_fa: 'درزی دیگر، پنج سهم'
+- id: WE 64-1
+  chapter: 64
+  tags:
+  - E
+  title_en: 'Earned value of a weld package in labour-hours: SPI, CPI and what the indices cannot see'
+  label: exm-ch64-we1
+  script: companion/ch64/we.py
+  data: ch64 weld progress and rework (A-1260 ... A-1275)
+  status: written
+  title_fa: 'جوش‌هایی که شمرده می‌شوند'
+- id: WE 64-2
+  chapter: 64
+  tags:
+  - M
+  title_en: 'p-chart of the nonconformance trend: where do the limits come from'
+  label: exm-ch64-we2
+  script: companion/ch64/we.py
+  data: ch64 NCR series (A-1260 ... A-1275)
+  status: written
+  title_fa: 'حد نمودار را از کدام هفته‌ها بسازیم؟'
+- id: WE 64-3
+  chapter: 64
+  tags:
+  - G
+  title_en: 'Turnover dossier index: how many records are missing and of which type'
+  label: exm-ch64-we3
+  script: companion/ch64/we.py
+  data: ch64 turnover dossier (A-1260 ... A-1275)
+  status: written
+  title_fa: 'در بسته تحویل چه چیزی کم است؟'
+- id: WE 64-4
+  chapter: 64
+  tags:
+  - D
+  title_en: 'Characteristic concrete strength from six results: k with sigma unknown and an assumed sigma'
+  label: exm-ch64-we4
+  script: companion/ch64/we.py
+  data: ch64 concrete strength results (A-1260 ... A-1275)
+  status: written
+  title_fa: 'ده نتیجه بتن'
+- id: WE 64-5
+  chapter: 64
+  tags:
+  - N
+  title_en: 'What survives of ten thousand flaws: one inspection, a repeat of the same method and a second method'
+  label: exm-ch64-we5
+  script: companion/ch64/we.py
+  data: ch64 POD parameters (A-1260 ... A-1275)
+  status: written
+  title_fa: 'صد عیب سه میلی‌متری'
+- id: WE 64-6
+  chapter: 64
+  tags:
+  - A
+  title_en: 'How many items must be measured: infinite population, 120 items and a records audit'
+  label: exm-ch64-we6
+  script: companion/ch64/we.py
+  data: ch64 sampling and records (A-1260 ... A-1275)
+  status: written
+  title_fa: 'چند قطعه را اندازه بگیریم؟'
+- id: WE 65-1
+  chapter: 65
+  tags:
+  - N
+  title_en: Commissioning network and critical path with two hold points and evidence availability
+  label: exm-ch65-we1
+  script: companion/ch65/we.py
+  data: ch65 network (A-1285)
+  status: written
+  title_fa: 'دوازده سیستم و دو روز حضور ناظر'
+- id: WE 65-2
+  chapter: 65
+  tags:
+  - E
+  title_en: 'Readiness score of state A with a five-rater panel: a safe sum and a shaky gate'
+  label: exm-ch65-we2
+  script: companion/ch65/we.py
+  data: ch65 criteria and panel (A-1291, A-1292)
+  status: written
+  title_fa: 'نمره بالا و دروازه بسته'
+- id: WE 65-3
+  chapter: 65
+  tags:
+  - N
+  title_en: Open-item backlog forecast and a second crew from week 9
+  label: exm-ch65-we3
+  script: companion/ch65/we.py
+  data: ch65 open-item flow (A-1289, A-1290)
+  status: written
+  title_fa: 'فهرست چه وقت خالی می‌شود؟'
+- id: WE 65-6
+  chapter: 65
+  tags:
+  - N
+  title_en: 'Change after the tests: which tests reopen and how many crew-days it buys'
+  label: exm-ch65-we6
+  script: companion/ch65/we.py
+  data: ch65 validity (A-1283)
+  status: written
+  title_fa: 'تغییری پس از پایان آزمون‌ها'
+- id: WE 66-1
+  chapter: 66
+  tags:
+  - N
+  title_en: Availability of the reactor, cyclotron, synthesis and transfer chain with one shared repair crew
+  label: exm-ch66-we1
+  script: companion/ch66/we.py
+  data: chain (A-1301), maint (A-1302), we_inputs (A-1316)
+  status: written
+  title_fa: 'یک تیم و دو خط'
+- id: WE 66-2
+  chapter: 66
+  tags:
+  - A
+  title_en: Spares of one item for three separate sites or one shared store
+  label: exm-ch66-we2
+  script: companion/ch66/we.py
+  data: spares_multi (A-1306), we_inputs (A-1316)
+  status: written
+  title_fa: 'یک انبار یا سه انبار'
+- id: WE 66-3
+  chapter: 66
+  tags:
+  - G
+  title_en: 'FMEA of a generic cooling pump: rank, reversal and the real share of failures'
+  label: exm-ch66-we3
+  script: companion/ch66/we.py
+  data: fmea (A-1303), fmea_scale (A-1317), we_inputs (A-1316)
+  status: written
+  title_fa: 'چهار پمپ خنک‌کاری عمومی'
+- id: WE 66-4
+  chapter: 66
+  tags:
+  - E
+  title_en: Annual outage schedule against weekly supply continuity
+  label: exm-ch66-we4
+  script: companion/ch66/we.py
+  data: schedule (A-1314), we_inputs (A-1316)
+  status: written
+  title_fa: 'سالی با یک توقف طولانی'
+- id: WE 67-1
+  chapter: 67
+  tags:
+  - G
+  title_en: 'Authority matrix with two planted defects: find, repair, count the required pairs'
+  label: exm-ch67-we1
+  script: companion/ch67/we.py
+  data: ch67 authority matrix and agreements (A-1333, A-1334)
+  status: written
+  title_fa: 'اصلاح جدول اختیار'
+- id: WE 67-2
+  chapter: 67
+  tags:
+  - G
+  title_en: 'Design-review checklist for the security-safety interface: eight interaction classes in four stages'
+  label: exm-ch67-we2
+  script: companion/ch67/we.py
+  data: ch67 checklist and interface counts (A-1324, A-1338)
+  status: written
+  title_fa: 'فهرست پرسش برای بازبینی مشترک'
+- id: WE 67-3
+  chapter: 67
+  tags:
+  - M
+  title_en: 'Review-effort allocation across three grades: hand water-filling against a percentage rule'
+  label: exm-ch67-we3
+  script: companion/ch67/we.py
+  data: ch67 grading inputs (A-1320)
+  status: written
+  title_fa: 'شصت سند و نهصد واحد کار'
+- id: WE 67-4
+  chapter: 67
+  tags:
+  - M
+  title_en: 'Call tree for 24 contacts: which branching meets both the time budget and the share'
+  label: exm-ch67-we4
+  script: companion/ch67/we.py
+  data: ch67 notification inputs (A-1329)
+  status: written
+  title_fa: 'دو وظیفه که نباید هم‌زمان شوند'
+- id: WE 67-5
+  chapter: 67
+  tags:
+  - M
+  title_en: 'One extra tabletop per year: drill coverage matrix before and after'
+  label: exm-ch67-we5
+  script: companion/ch67/we.py
+  data: ch67 drill programme (A-1330)
+  status: written
+  title_fa: 'سازمان هشتم'
+- id: WE 68-1
+  chapter: 68
+  tags:
+  - N
+  title_en: Decay of an illustrative activation inventory over deferral periods (grid plate)
+  label: exm-ch68-we1
+  script: companion/ch68/we.py
+  data: ch68 impurities, cycles from Chapter 14
+  status: written
+  title_fa: 'لوله‌های تابش پس از سی سال'
+- id: WE 68-2
+  chapter: 68
+  tags:
+  - E
+  title_en: 'Parametric relative cost of immediate dismantling: three parameters varied'
+  label: exm-ch68-we2
+  script: companion/ch68/we.py
+  data: ch68 cost inputs (relative units)
+  status: written
+  title_fa: 'جدولی از پروژه‌ای دیگر'
+- id: WE 68-3
+  chapter: 68
+  tags:
+  - D
+  title_en: Mass and container volume of the activated structures
+  label: exm-ch68-we3
+  script: companion/ch68/we.py
+  data: ch68 masses and fill fractions
+  status: written
+  title_fa: 'دیوار کوچک‌تر با همان پرسش'
+- id: WE 69-1
+  chapter: 69
+  tags:
+  - E
+  title_en: Cost per dose and per GBq at the book's three discount rates, and the break-even of two options
+  label: exm-ch69-we1
+  script: companion/ch69/we.py
+  data: Chapter 5 costs and demand, rates 0.05 / 0.07 / 0.08
+  status: written
+  title_fa: 'سه گزینه، سه هزینه'
+- id: WE 69-2
+  chapter: 69
+  tags:
+  - E
+  title_en: Tornado on demand and availability, and the trap of the input range
+  label: exm-ch69-we2
+  script: companion/ch69/we.py
+  data: ch69 input ranges (teaching values)
+  status: written
+  title_fa: 'دو میله گردباد'
+- id: WE 69-3
+  chapter: 69
+  tags:
+  - N
+  title_en: 'Announce date from two simulation quantiles: closed form against sample'
+  label: exm-ch69-we3
+  script: companion/ch69/we.py
+  data: Chapter 62 network, lognormal durations
+  status: written
+  title_fa: 'تاریخی برای هیئت‌مدیره'
+- id: WE 69-4
+  chapter: 69
+  tags:
+  - E
+  title_en: From base estimate and class 3 to the 80 percent budget
+  label: exm-ch69-we4
+  script: companion/ch69/we.py
+  data: ch69 cost lines, class bands
+  status: written
+  title_fa: 'از برآورد تا بودجه'
+- id: WE 69-5
+  chapter: 69
+  tags:
+  - E
+  title_en: 'Large, small or staged: value of flexibility and of perfect information by hand'
+  label: exm-ch69-we5
+  script: companion/ch69/we.py
+  data: ch69 scenario tree (teaching values)
+  status: written
+  title_fa: 'اگر بزرگ کردن گران‌تر شود'
+- id: WE 69-6
+  chapter: 69
+  tags:
+  - E
+  title_en: Option to wait on a two-step lattice, by hand to closed form
+  label: exm-ch69-we6
+  script: companion/ch69/we.py
+  data: ch69 lattice inputs (teaching values)
+  status: written
+  title_fa: 'درختی با دو گام'
+- id: WE 69-7
+  chapter: 69
+  tags:
+  - E
+  title_en: Therapy mission share of the full reactor cost under four allocation keys
+  label: exm-ch69-we7
+  script: companion/ch69/we.py
+  data: ch69 full cost, NEA 6985 section 10 structure
+  status: written
+  title_fa: 'هزینه یک دوز درمانی زیر چهار کلید'
+- id: WE 70-1
+  chapter: 70
+  tags:
+  - A
+  title_en: 'A batch near saturation: beam time for ten percent more activity'
+  label: exm-ch70-we1
+  script: companion/ch70/l_worked.py
+  data: values of the chapter and its example data
+  status: written
+  title_fa: 'دسته‌ای نزدیک اشباع'
+- id: WE 70-2
+  chapter: 70
+  tags:
+  - A
+  title_en: 'Two changes, one wall: elasticities along a chain'
+  label: exm-ch70-we2
+  script: companion/ch70/l_worked.py
+  data: values of the chapter and its example data
+  status: written
+  title_fa: 'دو تغییر، یک دیوار'
+- id: WE 70-3
+  chapter: 70
+  tags:
+  - D
+  title_en: 'The nineteenth patient: what a small gap does'
+  label: exm-ch70-we3
+  script: companion/ch70/l_worked.py
+  data: values of the chapter and its example data
+  status: written
+  title_fa: 'نوزدهمین بیمار'
+- id: WE 70-4
+  chapter: 70
+  tags:
+  - E
+  title_en: 'Two sheets, one number: which comparison can show an error'
+  label: exm-ch70-we4
+  script: companion/ch70/l_worked.py
+  data: values of the chapter and its example data
+  status: written
+  title_fa: 'دو برگه، یک عدد'
+- id: WE 70-5
+  chapter: 70
+  tags:
+  - N
+  title_en: 'The smaller report: which rows a change reopens'
+  label: exm-ch70-we5
+  script: companion/ch70/l_worked.py
+  data: values of the chapter and its example data
+  status: written
+  title_fa: 'گزارش کوچک‌تر'
+- id: WE 71-1
+  chapter: 71
+  tags:
+  - E
+  title_en: Annual cost, the must-have screen and dominance for the three options
+  label: exm-ch71-we1
+  script: companion/ch71/l_options.py
+  data: Chapter 5 options (A-084)
+  status: written
+  title_fa: 'انبار میانه'
+- id: WE 71-2
+  chapter: 71
+  tags:
+  - E
+  title_en: Patients without FDG per year for A and B against the scanner shortfall
+  label: exm-ch71-we2
+  script: companion/ch71/l_reliab.py
+  data: Chapter 5 availabilities, Chapter 66 chain
+  status: written
+  title_fa: 'هیئتی با وزن‌های دیگر'
+- id: WE 71-3
+  chapter: 71
+  tags:
+  - E
+  title_en: Weighted totals under three weight families and the flip distance of B and C
+  label: exm-ch71-we3
+  script: companion/ch71/l_weights.py
+  data: Chapter 5 score matrix and weights
+  status: written
+  title_fa: 'بیمارستانی که دستگاه خودش را می‌خواهد'
+- id: WE 71-4
+  chapter: 71
+  tags:
+  - E
+  title_en: Probability that B beats C under Dirichlet weights, against the defensible range
+  label: exm-ch71-we4
+  script: companion/ch71/l_weights.py
+  data: A-1402, A-1405
+  status: written
+  title_fa: 'با نرخ تنزیل دیگر، سربه‌سر کجاست؟'
+- id: WE 71-5
+  chapter: 71
+  tags:
+  - E
+  title_en: Cost order of A and B by volume, rate and estimate-class band
+  label: exm-ch71-we5
+  script: companion/ch71/l_cost.py
+  data: Chapter 5 costs, Chapter 41 bands
+  status: written
+  title_fa: 'یک جمله برای هیئت دیگر'
+- id: WE 72-1
+  chapter: 72
+  tags:
+  - E
+  title_en: 'Two means of one network: z of the difference of two Monte Carlo means'
+  label: exm-ch72-we1
+  script: companion/ch72/we.py
+  data: Chapter 62 and Chapter 69 published means and standard errors
+  status: written
+  title_fa: 'سه درخواست از یک احتیاط'
+- id: WE 72-2
+  chapter: 72
+  tags:
+  - D
+  title_en: Confidence of the class 3 80 percent budget after 10 percent scope growth
+  label: exm-ch72-we2
+  script: companion/ch72/we.py
+  data: Chapter 69 base and contingency, Chapter 41 band, A-1420
+  status: written
+  title_fa: 'دو ماه، دو داده'
+- id: WE 72-3
+  chapter: 72
+  tags:
+  - E
+  title_en: 'Eight patients half an hour apart: one delivery or four'
+  label: exm-ch72-we3
+  script: companion/ch72/we.py
+  data: F-18 half-life, 250 MBq per patient, A-1425
+  status: written
+  title_fa: 'گروه دوم آزمون'
+- id: WE 72-4
+  chapter: 72
+  tags:
+  - N
+  title_en: 'One commissioning crew or two: total cost and break-even crew-day cost'
+  label: exm-ch72-we4
+  script: companion/ch72/we.py
+  data: Chapter 65 network and crews, standby cost from Chapter 69, A-1424
+  status: written
+  title_fa: 'برگه گالیم'
+- id: WE 73-1
+  chapter: 73
+  tags:
+  - N
+  title_en: 'Availability chain to cancelled slots: two causes, one count'
+  label: exm-ch73-we1
+  script: companion/ch73/we.py
+  data: Chapter 5 availability, Chapter 60 scanner downtime, ch73 teaching values
+  status: written
+  title_fa: 'از دسترس‌پذیری تا نوبت‌های ازدست‌رفته'
+- id: WE 73-2
+  chapter: 73
+  tags:
+  - M
+  title_en: 'A step in a synthetic wait series: three estimates and what none of them says'
+  label: exm-ch73-we2
+  script: companion/ch73/we.py
+  data: synthetic series, A-1447 (fictional, known truth)
+  status: written
+  title_fa: 'دو سری با دو میانگین یکسان'
+- id: WE 73-3
+  chapter: 73
+  tags:
+  - E
+  title_en: Composite equity index across four districts and a pre-declared rule
+  label: exm-ch73-we3
+  script: companion/ch73/we.py
+  data: ch73 districts A-1440, completion A-1442, weights A-1443 (all fictional)
+  status: written
+  title_fa: 'دو طرح برای چهار ناحیه'
+- id: WE 73-4
+  chapter: 73
+  tags:
+  - N
+  title_en: Did it grow or not
+  label: exm-ch73-we4
+  script: companion/ch73/we.py
+  data: ch73 teaching values (fictional)
+  status: written
+  title_fa: 'بیشتر شد یا نه؟'
+- id: WE 73-5
+  chapter: 73
+  tags:
+  - E
+  title_en: Reviewing eight sentences of a report
+  label: exm-ch73-we5
+  script: companion/ch73/we.py
+  data: ch73 teaching values (fictional)
+  status: written
+  title_fa: 'بازبینی هشت جمله گزارش'

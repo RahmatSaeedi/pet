@@ -1,0 +1,8 @@
+Equivalent cylinder, R(26 positions) = 22.720 cm, fresh LEU
+step                                   k  d rho pcm
+-------------------------------  -------  ---------
+bare, 26 fuel positions          0.98930
++ water reflector 24.3 cm        1.20151     +17853
+25 fuel + central water trap     1.18055      -1477
++ graphite row before the water  1.22284      +2929
+ANL x-y keff, fresh core ......... 1.16830

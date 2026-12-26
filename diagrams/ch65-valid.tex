@@ -1,0 +1,12 @@
+% Chapter 65: two orders of three tests; age of each evidence on the review day
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \foreach \u/\w/\s in {0/5/کیفیت, 5/10/تهویه, 10/20/سیکلوترون} {\fill[c1!25] (0.5*\u,0) rectangle (0.5*\w,0.6); \draw[c1] (0.5*\u,0) rectangle (0.5*\w,0.6); \node at (0.25*\u+0.25*\w,0.3) {\s};}
+  \foreach \u/\w/\s in {0/5/کیفیت, 5/15/سیکلوترون, 15/20/تهویه} {\fill[c3!25] (0.5*\u,-2.4) rectangle (0.5*\w,-1.8); \draw[c3] (0.5*\u,-2.4) rectangle (0.5*\w,-1.8); \node at (0.25*\u+0.25*\w,-2.1) {\s};}
+  \draw[dimline] (5,-0.35) -- (10,-0.35); \node[fill=white, inner sep=1.5pt, text=cInk] at (7.5,-0.35) {عمر شاهد تهویه: $2$ هفته};
+  \node[text=cInk] at (8.75,-2.75) {عمر شاهد تهویه: صفر};
+  \draw[cInkB, line width=0.8pt] (10,-3) -- (10,1); \node[note, anchor=south] at (10,1) {روز بازبینی};
+  \draw[flow, draw=cInkB] (3.2,-3.4) -- (6.8,-3.4); \node[note, anchor=north] at (5,-3.5) {زمان: چهار هفته پنج‌روزه};
+\end{tikzpicture}}
+\end{document}

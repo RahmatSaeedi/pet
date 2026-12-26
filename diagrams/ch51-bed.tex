@@ -1,0 +1,16 @@
+% Chapter 51: decontamination factor of a charcoal bed against residence time. Data: data/ch51-*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=0.4, ymin=1, ymax=1e7, ytick={1,1e2,1e4,1e6}, xtick={0,0.1,0.2,0.3,0.4}, xlabel={زمان ماندن در زغال (ثانیه)}, ylabel={ضریب پالایش}]
+    \addplot[s1] table[x=t, y=a, col sep=comma] {data/ch51-bed.csv};
+    \addplot[s2] table[x=t, y=b, col sep=comma] {data/ch51-bed.csv};
+    \addplot[s3] table[x=t, y=c, col sep=comma] {data/ch51-bed.csv};
+    \fill[c5] (axis cs:0.2,2981) circle (2.2pt);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.215,2300) {$2981$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.27,150000.0) {تازه و خشک، ید مولکولی};
+    \node[note, text=cInk, anchor=north east] at (axis cs:0.395,400.0) {کهنه یا مرطوب، ید مولکولی};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.395,6.5) {ید آلی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

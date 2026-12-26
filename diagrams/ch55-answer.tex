@@ -1,0 +1,11 @@
+% Chapter 55: both barrels
+% Numbers and data: companion/ch55/lessons.py, puzzle.py, gen_tables.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, clip=true, ymode=log, xmin=0, xmax=20, ymin=0.01, ymax=1e5, xlabel={زمان (تعداد نیمه‌عمر فلوئور ۱۸)}, ylabel={بکرل بر گرم}]
+    \addplot[s1] table[x=n, y=A, col sep=comma] {data/ch55-puzzle.csv};\addplot[s2] table[x=n, y=AF, col sep=comma] {data/ch55-puzzle.csv};\addplot[s3] table[x=n, y=B, col sep=comma] {data/ch55-puzzle.csv};\addplot[sLimit, domain=0:20, samples=2] {1}; \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(10,32.27) (3,0.625)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.5,3000.0) {بشکه الف}; \node[note, text=cInk, anchor=south west] at (axis cs:3.0,1.2) {بشکه ب}; \node[note, text=cInk, anchor=south west] at (axis cs:14.3,4.4) {کبالت ۵۸ هنوز بالای سطح}; \node[note, text=cInk, anchor=north east] at (axis cs:18.4,0.09) {الف بدون کبالت}; \node[note, text=cInk, anchor=south west] at (axis cs:10.1,36) {$32.3$}; \node[note, text=cInk, anchor=north east] at (axis cs:3.0,0.62) {$0.63$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

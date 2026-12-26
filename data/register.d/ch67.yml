@@ -1,0 +1,67 @@
+# Chapter 67 overlay of the Homayoun register (adds keys only). Group govern67 (tag c throughout):
+# TEACHING values of Chapter 67 (physical protection and emergency preparedness, GOVERNANCE LEVEL ONLY).
+# Ledger ids A-1320 ... A-1339 (primary block, all twenty used).
+#
+# SCOPE, stated once: NOTHING below describes a security measure, a layout, a detection, a delay, a response, a
+# weak point or an emergency action. The quantities are the numbers of GOVERNANCE: items per grade, requirement
+# lists, reviews, organisations, agreements, exercises on paper, findings. The duties are neutral ones (a letter, a
+# document, a meeting, a change request). They are INVENTED round numbers, not measurements.
+#
+# PROVENANCE: NO document, standard or guide was opened for this chapter (two were tried on 2026-12-24 and could not
+# be retrieved); none is named in the reader text.
+#
+# Open items of this chapter (U-660 ... U-669, whole block):
+#   U-660  international documents on physical protection and on emergency preparedness: not opened, not named
+#   U-661  no principle of any convention is quoted or attributed
+#   U-662  the borders between grades are invented and are not those of any document
+#   U-663  every probability, rate, weight, count and time is invented; no exercise, audit or programme data was read
+#   U-664  organisations are generic roles; no real agency, law or agreement is described
+#   U-665  exponential ageing of a programme and the law "effort against remaining faults" are modelling choices
+#   U-666  the content of a safety or a security requirement is never stated
+#   U-667  closed: Chapters 65 and 66 are linked by label
+#   U-668  programme funding is NOT computed here; effort is in work units, money is Chapter 69
+#   U-669  no guide on the evaluation of exercises was opened; the kinds of exercise are teaching definitions
+
+govern67:
+  title_fa:
+    "مقدارهای آموزشی فصل ۶۷ (حفاظت فیزیکی و آمادگی اضطراری، فقط سطح حاکمیتی)"
+  grading:
+    {value: {w: [1000.0, 30.0, 1.0], n: [2, 10, 60], tau: 10.0, E_total: [300.0, 1500.0], we3_w: [500.0, 20.0, 1.0], we3_n: [3, 12, 45], we3_tau: 8.0, we3_E: 900.0}, unit: "-, count, work unit, work unit", tag: c, name_fa: "درجه‌بندی و تقسیم کار بازبینی: وزن پیامد هر سند در سه درجه، تعداد سندها، ثابت کاهش و بودجه کار", ledger: A-1320, note: "invented; what remains of an item is w exp(-e/tau); work unit is a teaching unit, not money (U-663, U-665, U-668)"}
+  categ:
+    {value: {edges: [1.0, 100.0], sigma_factor: 3.0, k_values: [1.0, 2.0, 3.0, 6.0, 10.0, 20.0], cost_under: 20.0, cost_over: 1.0, c_lo: 0.01, c_hi: 10000.0, hyst: 1.5, pop_median: 0.05, pop_spread: [4.5, 7.4]}, unit: "ratio, -, -, -, -, ratio, ratio, -", tag: c, name_fa: "درجه از روی شاخص پیامد: مرزهای دو درجه، ضریب عدم قطعیت لگ‌نرمال، ضریب‌های احتیاط، هزینه نسبی درجه پایین‌تر و بالاتر از درست، بازه جمعیت، و مثالی از پراکندگی شاخص سندها (میانه و دو ضریب پراکندگی)", ledger: A-1321, note: "invented; the index is dimensionless, the borders are not those of any document (U-662, U-663)"}
+  sets:
+    {value: {elements: [responsible_person, written_policy, training_record, change_record, document_control, yearly_exercise, outside_review, joint_review], grade_sets: [[0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 2, 3, 4, 5], [0, 1, 2, 3]], faulty_set_g3: [0, 1, 2, 3, 6]}, unit: "index", tag: c, name_fa: "هشت خواسته سازمانی و فهرست خواسته‌های هر درجه، و یک پیش‌نویس نادرست", ledger: A-1322, note: "invented; the eight headings are organisational duties, not requirements of any document (U-660)"}
+  assurance:
+    {value: {lam_per_year: 0.30, T_years: [0.5, 1.0, 2.0, 3.0, 5.0], target_mean: 0.80, review_cost: 4.0, loss_scale: 20.0}, unit: "1/a, a, -, work unit, work unit per a", tag: c, name_fa: "کهنه شدن یک برنامه میان دو بازبینی: نرخ، فاصله‌ها، هدف میانگین، هزینه یک بازبینی و مقیاس زیان", ledger: A-1323, note: "invented; the share of valid entries falls as exp(-lambda t) after each review (U-665); read by Chapter 66"}
+  interface:
+    {value: {n_S: 40, n_P: 30, q_list: [0.005, 0.01, 0.03, 0.10], q0: 0.03, stages: [concept, preliminary, detailed, construction], r_joint: 0.50, visibility: 0.20, rework_mult: [1.0, 3.0, 10.0, 30.0], ops_mult: 100.0}, unit: "count, count, -, -, -, -, -, work unit", tag: c, name_fa: "الزام‌های ایمنی و حفاظتی: تعداد هر کدام، احتمال تعارض هر زوج، بازبینی‌ها، احتمال یافتن در بازبینی مشترک و نسبت آن در بازبینی جدا", ledger: A-1324, note: "invented; conflicts independent across pairs; what a requirement says is never stated (U-666)"}
+  priority:
+    {value: {classes: [A, B, C, D, E, F], wins: [[A, B], [A, C], [A, D], [A, E], [A, F], [B, C], [B, D], [B, E], [B, F], [C, D], [C, E], [C, F], [D, E], [E, F], [F, D]]}, unit: "pair", tag: c, name_fa: "قاعده تقدم میان شش گروه الزام بی‌نام، با یک دور سه‌تایی", ledger: A-1325, note: "invented; abstract letters on purpose, no order between real requirements is asserted (U-666)"}
+  change:
+    {value: {N_changes: 150, phi: 0.12, forms: [[0.20, 0.01], [0.60, 0.05], [0.90, 0.40]], c_board: 0.70, K_board: 30}, unit: "count per a, -, -, -, count per a", tag: c, name_fa: "برگه غربال تغییر: تعداد تغییر در سال، سهم تغییرهایی که به هر دو گروه الزام مربوط‌اند، سه برگه با احتمال علامت درست و نادرست، سهم کشف هیئت و ظرفیت آن", ledger: A-1326, note: "invented; the form marks a change of both kinds with probability a and another change with probability f (U-663)"}
+  epbasis:
+    {value: {edges: [1.0, 100.0], sigma_factor: 3.0, sources: [0.45, 0.35, 0.30], sweep: [0.01, 0.1, 1.0, 10.0, 100.0, 1000.0]}, unit: "ratio", tag: c, name_fa: "سه سند با شاخص کمتر از مرز که با هم از مرز می‌گذرند", ledger: A-1327, note: "invented; the borders are teaching numbers and not the categories of any document (U-662)"}
+  roster:
+    {value: {K_roles: 12, a_avail: 0.85, n_options: [1, 2, 3, 4, 5], target: 0.99, q_low: 0.30, a_low: 0.50, two_person_roles: 3}, unit: "count, -, count, -, -, -, count", tag: c, name_fa: "نشست بررسی تغییر: تعداد وظیفه‌ها، احتمال حضور هر نفر، نفرهای هر وظیفه، احتمال هفته کم‌حضور و حضور در آن، تعداد وظیفه‌های دونفره", ledger: A-1328, note: "invented; attendance independent across persons once the kind of week is given (U-663)"}
+  notify:
+    {value: {N_contacts: 24, tau_min: 2.0, branching: [1, 2, 3, 4, 6, 23], p_call: 0.90, attempts: 2, p_alert: 0.97, budget_min: 20.0, share_target: 0.97}, unit: "count, min, count, -, count, -", tag: c, name_fa: "رونویسی یک سند برای ۲۴ دارنده: تعداد دارندگان و مدت هر رونویسی", ledger: A-1329, note: "invented; copying of a document; only N and tau are used since the rewrite (U-663)"}
+  cover:
+    {value: {functions: [register_letter, name_responsible, inform_others, collect_opinions, write_answer, sign_answer, answer_public_question, close_file, contact_partners, joint_check_of_requirements], drill_types: [letter_only, table_discussion, part_exercise, full_exercise], drill_functions: [[2], [0, 1, 2, 3, 8], [2, 4, 5], [0, 1, 2, 3, 4, 5, 6, 8, 9]], per_year: [4, 2, 2, 1], years: 5, m_random: 3, drill_effort: [3.0, 8.0, 20.0, 60.0], added_tabletop_functions: [3, 7]}, unit: "index, count per a, a, count", tag: c, name_fa: "ده وظیفه جواب دادن به یک نامه، چهار نوع تمرین و وظیفه‌هایی که هر نوع در بر دارد، تعداد هر نوع در سال و تعداد سال‌ها", ledger: A-1330, note: "invented; teaching definitions of the kinds of exercise (U-669)"}
+  calendar:
+    {value: {names: [check_of_names, plan_review, agreement_review, training_round, exercise_evaluation, programme_audit], period_q: [1, 4, 6, 8, 12, 20], effort: [2.0, 12.0, 10.0, 8.0, 20.0, 60.0]}, unit: "quarter, work unit", tag: c, name_fa: "شش وظیفه دوره‌ای: دوره بر حسب فصل و کار هر بار", ledger: A-1331, note: "invented; a quarter is the time step (U-663, U-668)"}
+  learn:
+    {value: {f_new: 6.0, c_close: 0.55, r_recur: 0.15, T_due: 2, c_alt: 0.70, r_alt: 0.05, periods: 12, f_single: 5.0, f_pair: 1.0, c_single: 0.70, c_pair: 0.20}, unit: "count per period, -, -, period, -, -, period, count per period, count per period, -, -", tag: c, name_fa: "یافته‌های تمرین: یافته تازه در هر دوره، سهم بسته‌شده، سهم بازگشت، و همین‌ها جدا برای یافته‌های یک سازمان و یافته‌های میان دو سازمان", ledger: A-1332, note: "invented; the first two shares equal those of Chapter 63 so the factor is the same 0.5325 (U-663)"}
+  orgs:
+    {value: {names: [campus, regulator, municipality, fire_service, hospital, carrier, secretariat], agreements: [[0, 1], [0, 2], [0, 3], [0, 4], [0, 6], [1, 2], [1, 4], [1, 6], [2, 3], [2, 5], [2, 6], [3, 6]], hub_availability: 0.95, review_period_years: 2.0}, unit: "index, a", tag: c, name_fa: "هفت سازمان بی‌نام‌ونشان و توافق‌های میان آن‌ها، و دوره بازبینی هر توافق", ledger: A-1333, note: "invented; generic roles, no real agency or agreement is described (U-664)"}
+  matrix:
+    {value: {functions: [draft_agreement, register_edition, send_new_edition, yearly_report, exercise_programme, hospital_staff_course, answer_public_question, joint_check_of_change, record_findings], raci: ["AICCIII", "AICIIIR", "AIRIIIR", "ACRIIIC", "AIRRCII", "CIICAIR", "CCAIIAR", "RCRCICI", "ACRICCI"]}, unit: "role code, one letter per organisation", tag: c, name_fa: "ماتریس مسئولیت: ۹ کار اداری در برابر هفت سازمان (A پاسخ‌گو، R مجری، C مشورت‌شونده، I مطلع)", ledger: A-1334, note: "invented; one letter per organisation in the order of A-1333 (U-664); the stored strings are the DRAFT table, deliberately faulty (row 7 has two A, row 8 none) so that WE 67-1 can find and repair it"}
+  relay:
+    {value: {m_fields: 8, k_hand: 4, loss_free: 0.05, loss_std: 0.01, c_readback: 0.80, tau_hand_min: 2.0}, unit: "count, count, -, -, -, min", tag: c, name_fa: "رونویسی دست‌به‌دست: تعداد خانه‌های یک برگه، تعداد رونویسی، احتمال خطا در هر خانه با متن آزاد و با برگه چاپی، سهم خطاهایی که با بازخوانی پیدا می‌شود", ledger: A-1335, note: "invented; each field is miscopied independently at each step (U-663)"}
+  command:
+    {value: {states: [no_open_file, waiting, campus_review, joint_review, regulator_review, follow_up], events: [new_request, review_starts, partner_joins, file_transferred, review_ends, decider_absent], holders: [campus, campus, campus, joint_board, regulator, campus], table: [[1, 2, -1, -1, -1, -1], [-1, 2, -1, -1, 0, -1], [-1, -1, 3, 4, 5, 4], [-1, -1, -1, 4, 5, 4], [-1, -1, -1, 2, 5, -1], [-1, 2, -1, -1, 0, -1]]}, unit: "state index, -1 means no rule", tag: c, name_fa: "زندگی یک درخواست تغییر: شش وضع، شش رویداد، تصمیم‌گیرنده هر وضع و جدول گذار", ledger: A-1336, note: "invented; the file is a design-change request, not a command system (U-664)"}
+  joint:
+    {value: {max_orgs: 4, cost_fixed: 10.0, cost_per_org: 3.0}, unit: "count, work unit, work unit", tag: c, name_fa: "تمرین مشترک: حداکثر سازمان در یک اتاق، کار ثابت و کار هر سازمان", ledger: A-1337, note: "invented; pairs from the table of powers (A-1334) or all 21 pairs"}
+  puzzle:
+    {value: {n_ex: 10, room: 4, rooms: [[0, 2, 3, 6], [0, 2, 4, 5], [0, 1, 3, 6], [0, 2, 4, 5], [0, 1, 3, 5], [0, 1, 4, 6], [0, 3, 5, 6], [0, 4, 5, 6], [0, 1, 2, 3], [0, 1, 2, 4]], we5_v: 8, year_new: 7}, unit: "count, count, index, count, count", tag: c, name_fa: "ده تمرین معمای فصل: سازمان‌های حاضر در هر کدام", ledger: A-1338, note: "invented; an exercise is a letter answered jointly on paper"}
+  mc:
+    {value: {seed: 67, n_mc: 200000, n_mc_small: 20000}, unit: "-, count, count", tag: c, name_fa: "دانه و تعداد نمونه‌های شبیه‌سازی‌های فصل", ledger: A-1339, note: "teaching setting; every sampling row prints its number and standard error"}

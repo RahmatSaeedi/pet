@@ -1,0 +1,59 @@
+protons per second, both beams ... 6.2415e+14 1/s
+whole water target, both targets (Chapter 34) .. 3.2100e+12 1/s
+main reaction only, both targets (Chapter 32) .. 8.2006e+11 1/s
+ratio ............................ 3.914
+wall a ........................... 202.86 cm
+wall b ........................... 233.20 cm
+wall a, main reaction only ....... 184.94 cm
+wall b, main reaction only ....... 215.20 cm
+wall a, half the beam hours ...... 193.75 cm
+
+lam_eff = lam / (1 + 2 lam / r) .. 13.149 cm
+source x 0.25: exact, lam_eff ln .. -18.21, -18.23 cm
+source x 0.5: exact, lam_eff ln .. -9.11, -9.11 cm
+source x 2: exact, lam_eff ln .... 9.12, 9.11 cm
+source x 4: exact, lam_eff ln .... 18.25, 18.23 cm
+source x 10: exact, lam_eff ln ... 30.34, 30.28 cm
+lam 12.6 cm: wall change; dose factor of the wall as built .. -19.15; 0.20
+lam 13.0 cm: wall change; dose factor of the wall as built .. -13.66; 0.33
+lam 15.0 cm: wall change; dose factor of the wall as built .. 13.56; 2.63
+lam 15.4 cm: wall change; dose factor of the wall as built .. 18.97; 3.73
+lam 16.8 cm: wall change; dose factor of the wall as built .. 37.76; 11.19
+no wall, dose rate at the observer .. 6953.5 mSv/h
+
+box a ............................ A 10.06, B 9.06, H 5.50, plan 91.09, vol
+    411.00, mass 945.29, p 104.14
+box a.main ....................... A 9.70, B 8.70, H 5.50, plan 84.37, vol
+    374.02, mass 860.25, p 102.55
+box a.500h ....................... A 9.88, B 8.88, H 5.50, plan 87.64, vol
+    392.03, mass 901.67, p 103.35
+box b ............................ A 10.66, B 9.66, H 5.50, plan 103.06, vol
+    476.81, mass 1096.67, p 106.45
+box a.plus10 ..................... A 10.26, B 9.26, H 5.50, plan 94.95, vol
+    432.24, mass 994.16, p 104.95
+inner floor / outer plan ......... 0.3293
++10 cm of wall, volume ........... 21.25 m3
+hours x 2: volume ................ 18.97 m3
+walls / roof / slab .............. 183.3 / 136.6 / 91.1 m3
+
+maze legs [3.0, 4.0] ............. 1.161e-06, decades 5.94, corridor 8.4 m2
+maze legs [3.0, 4.0, 4.0] ........ 8.315e-09, decades 8.08, corridor 13.2 m2
+maze legs [6.0, 4.0] ............. 2.903e-07, decades 6.54, corridor 12.0 m2
+rough plan of the two legs with their own walls as thick as the vault's ..
+    58.1 m2
+
+self-shielded, 500 h: dose at the point; concrete to the goal .. 0.625 mSv/a;
+    0.00 cm
+self-shielded, 1000 h: dose at the point; concrete to the goal .. 1.250 mSv/a;
+    3.12 cm
+self-shielded plan with clearance .. 29.12 m2
+self-shielded floor pressure under the footprint .. 93.6 kPa
+same footprint with 100 and 125 t (IAEA: machine 15-25 t plus shield 85-100 t)
+    .. [85.1, 106.4] kPa
+
+loss 0.01 at 1.0 m: dose ratio; wall .. 0.0169; 0.22 cm
+loss 0.05 at 1.0 m: dose ratio; wall .. 0.0846; 1.07 cm
+loss 0.2 at 1.0 m: dose ratio; wall .. 0.3382; 3.83 cm
+distance gain at 1 m behind the wall; without a wall .. 1.691; 3.130
+source of a 1 % loss (yield of the water target) .. 3.210e+10 1/s
+near wall with the targets on opposite sides .. 198.77 cm

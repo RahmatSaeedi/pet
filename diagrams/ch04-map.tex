@@ -1,0 +1,21 @@
+% Chapter 4 map: five stations of the box that refills itself, right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{card/.style={blk, minimum width=27mm, minimum height=31mm, text width=25mm, inner sep=1.5mm},
+           hd/.style={font=\small\bfseries, text=cInk, align=center},
+           num/.style={circle, draw=cInkB, fill=white, inner sep=1pt, minimum size=5.4mm, font=\footnotesize, text=cInk}}
+  \node[card, draw=c1, fill=c1!9]  (a) at (12.4,0) {یک نمونه چند اتم دارد؟\\[2pt] از هر واپاشی مادر چند دختر؟};
+  \node[card, draw=c2, fill=c2!9]  (b) at (9.3,0)  {رشد دختر\\[2pt] زمان بیشینه\\[2pt] تعادل گذرا و دیرپا};
+  \node[card, draw=c4, fill=c4!8]  (c) at (6.2,0)  {کسر تغذیه\\[2pt] زنجیره سه‌عضوی و بلندتر\\[2pt] حل با رایانه};
+  \node[card, draw=c3, fill=c3!10] (d) at (3.1,0)  {بازده شویش\\[2pt] تعداد بیمار\\[2pt] عمر مفید ژنراتور};
+  \node[card, draw=c5, fill=c5!7]  (e) at (0,0)    {نشت و ناخالصی\\[2pt] نگهداری پسماند\\[2pt] پیش‌ساز در رآکتور};
+  \foreach \n/\t/\k in {a/{تعداد اتم}/1, b/{مادر و دختر}/2, c/{زنجیره}/3, d/{ژنراتور}/4, e/{ناخالصی}/5} {
+    \node[hd] at ($(\n.north)+(0,0.95)$) {\t};
+    \node[num] at ($(\n.north)+(0,0.36)$) {$\k$};
+  }
+  \foreach \x/\y in {a/b,b/c,c/d,d/e} \draw[flow] (\x.west) -- (\y.east);
+  \draw[flowinfo] (b.south) -- ++(0,-0.65) -| (d.south);
+  \node[note] at (6.2,-2.45) {برای کار با ژنراتور، ایستگاه ۲ کافی است};
+\end{tikzpicture}}
+\end{document}

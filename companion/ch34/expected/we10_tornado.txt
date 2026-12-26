@@ -1,0 +1,13 @@
+WE 34-10: Pb (slab MC) mm for B at P_B, d 2.5 m, one uptake room
+base thickness (mm) .............. 21.06
+input (-20 % / +20 %)     mm at -20   mm at +20   swing (mm)
+d (distance)                23.96       18.71        5.25
+P (goal)                    22.51       19.88        2.63
+A0 (activity)               19.62       22.25        2.63
+f_b (body)                  19.62       22.25        2.63
+visits per year             19.62       22.25        2.63
+t_u (uptake time)           19.85       22.02        2.17
+T (occupancy)               19.62       21.06        1.44
+
+a dose-like input changes B by x1.25 / x0.8: exp-law shift
+ln(1.25)/mu_Pb (mm), narrow beam .. 1.26

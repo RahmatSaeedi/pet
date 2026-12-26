@@ -1,0 +1,18 @@
+% Chapter 54: answer: room minus corridor pressure at the floor, and smoke in the corridor. Data: data/ch54-roomT.csv, ch54-roomF.csv
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, width=74mm, height=66mm, xmin=0, xmax=600, ymin=-9, ymax=3, xtick={0,200,400,600}, xlabel={ثانیه از نخستین شعله}, ylabel={اتاق منهای راهرو ($\mathrm{Pa}$)}]
+    \addplot[s5] table[x=t, y=d, col sep=comma] {data/ch54-roomT.csv};
+    \addplot[s1] table[x=t, y=d, col sep=comma] {data/ch54-roomF.csv};
+    \draw[cInkB, line width=0.5pt] (axis cs:0,0) -- (axis cs:600,0);
+    \node[note, text=cInk, anchor=south] at (axis cs:260,1.0) {بسته}; \node[note, text=cInk, anchor=north] at (axis cs:300,-4.6) {با بادزن};
+  \end{axis}
+  \begin{axis}[bookplot, at={(82mm,0)}, width=74mm, height=66mm, xmin=0, xmax=600, ymin=0, ymax=24, xtick={0,200,400,600}, xlabel={ثانیه از نخستین شعله}, ylabel={دود در راهرو ($\mathrm{m^3}$)}]
+    \addplot[s5] table[x=t, y=vol, col sep=comma] {data/ch54-roomT.csv};
+    \addplot[s1] table[x=t, y=vol, col sep=comma] {data/ch54-roomF.csv};
+    \node[note, text=cInk, anchor=south east] at (axis cs:420,12) {بسته}; \node[note, text=cInk, anchor=south] at (axis cs:430,0.4) {با بادزن: هیچ};
+    \draw[cInkB, line width=0.4pt] (axis cs:71,0) -- (axis cs:71,3); \node[note, text=cInk, anchor=south] at (axis cs:80,3) {$71\ \mathrm s$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

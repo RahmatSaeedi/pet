@@ -1,0 +1,31 @@
+Two-node thermal model of the HRR core at 10 MW (teaching model)
+plates = flow channels ........... 551
+heat capacity, meat .............. 22.06 kJ/K
+heat capacity, clad .............. 38.11 kJ/K
+heat capacity, fuel node Cf ...... 60.17 kJ/K
+water in the channels ............ 49.03 L
+heat capacity, coolant Cc ........ 203.1 kJ/K
+mass flow ........................ 275.83 kg/s
+flow heat capacity W cp .......... 1.1527 MW/K
+
+channel velocity ................. 3.400 m/s
+hydraulic diameter ............... 4.315 mm
+Reynolds number .................. 23227
+Prandtl number ................... 4.144
+Nusselt (Dittus-Boelter) ......... 126.33
+film coefficient h ............... 18485 W/(m2 K)
+heated area ...................... 41.66 m2
+mean heat flux, all of P / A ..... 240.1 kW/m2
+  through the clad, (1-f_d) P / A .. 229.3 kW/m2
+
+coolant rise inlet->outlet ....... 8.68 K
+film drop per all of P (R P) ..... 12.99 K
+  with (1-f_d) P, the state at 10 MW .. 12.40 K
+clad drop ........................ 0.507 K
+meat drop centre->surface ........ 0.612 K
+effective hA (film + conduction) .. 719.3 kW/K
+
+fuel node time constant Cf/hA .... 0.0836 s
+coolant node time constant ....... 0.0672 s
+one-node time constant ........... 0.1142 s
+channel transit time ............. 0.1765 s

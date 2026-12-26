@@ -1,0 +1,14 @@
+mean heat flux ................... 24.01 W/cm2
+axial: cosine, rods 50 % out ..... 1.31, 1.506
+element       rods  R x L  product  q W/cm2  film K
+-------  ---------  -----  -------  -------  ------
+no swap   rods out  1.581    2.485     59.7    32.3
+no swap  rods 50 %  1.581    2.858     68.6    37.1
+CFE-1     rods out  1.750    2.751     66.0    35.7
+CFE-1    rods 50 %  1.750    3.164     75.9    41.1
+SFE-1     rods out  1.709    2.687     64.5    34.9
+SFE-1    rods 50 %  1.709    3.090     74.2    40.1
+SFE-3     rods out  2.055    3.230     77.6    42.0
+SFE-3    rods 50 %  2.055    3.715     89.2    48.2
+benchmark specification product .. 2.520
+its hot-spot heat flux ........... 60.5 W/cm2

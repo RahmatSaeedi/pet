@@ -1,0 +1,24 @@
+  phi deg   Ka       Kp       45+phi/2   sigma1/sigma3 at failure (c=0)
+     20    0.4903   2.0396     55.0      2.0396
+     25    0.4059   2.4639     57.5      2.4639
+     30    0.3333   3.0000     60.0      3.0000
+     34    0.2827   3.5371     62.0      3.5371
+     40    0.2174   4.5989     65.0      4.5989
+
+sigma3 ........................... 100.0 kPa
+sigma1 = sigma3 Kp ............... 353.713 kPa
+circle centre .................... 226.857 kPa
+circle radius .................... 126.857 kPa
+max tau/sigma_n over all planes .. 0.674509
+tan(phi) ......................... 0.674509
+plane angle where it occurs ...... 62.000 deg
+45 + phi/2 ....................... 62.000 deg
+sin(phi) = radius/centre ......... 0.559193
+sin(34 deg) ...................... 0.559193
+
+clay: sigma1' with c'=5, phi'=24, s3'=100 .. 252.517 kPa
+Kp(24) ........................... 2.3712
+
+active thrust 0.5 Ka gamma H^2 (sand, 5 m) .. 63.558 kN/m
+passive thrust 0.5 Kp gamma H^2 .. 795.191 kN/m
+Kp / Ka .......................... 12.511

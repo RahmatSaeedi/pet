@@ -1,0 +1,63 @@
+Chapter 50 hand-over: 31 keys, every one tag m (computed by this book)
+water.neutral_pH_38C
+    6.79579 1
+water.pH_air_equilibrium
+    5.59804 1
+water.conductivity_air_equilibrium
+    0.994613 uS/cm
+al.solubility_minimum_pH
+    6.32601 1
+al.window_width_at_threshold
+    3.78921 1
+corrosion.penetration_per_uA_cm2
+    10.899 um/a
+corrosion.ionic_load_uniform
+    0.0373015 eq/d
+corrosion.particle_release
+    0.223762 g/d
+pit.chloride_share_of_total_current
+    0.0152694 1
+exchange.mixed_bed_sodium_leakage
+    3.50877e-09 eq/L
+resin.front_capacity_used
+    0.895833 1
+loop.efold_time_register_volume
+    44.4444 h
+loop.efold_time_geometry_volume
+    53.3333 h
+loop.steady_concentration_per_source
+    800 Bq/m3 per (Bq/s)
+load.co2_lake_surface
+    0.159388 eq/d
+load.co2_ceiling_quiet_surface
+    0.0215658 eq/d
+load.co2_ceiling_stirred_surface
+    0.431315 eq/d
+load.co2_quiet_surface
+    0.0211595 eq/d
+load.co2_stirred_surface
+    0.311644 eq/d
+load.corrosion_gibbsite_saturated
+    0.00513288 eq/d
+load.total_low
+    0.028315 eq/d
+load.total_middle
+    0.198712 eq/d
+load.total_high
+    0.350968 eq/d
+resin.mixed_bed_sites_each_kind
+    14.5574 eq
+resin.anion_front_time_middle_load
+    80.7941 d
+filter.beta_ratio
+    20.0855 1
+activation.core_fraction_register_volume
+    0.000271968 1
+tritium.saturation_register_volume
+    1.49576e+09 Bq
+tritium.evaporation_over_decay
+    6.56539 1
+waste.resin_hydrogen_per_year
+    5.33408e-06 mol/a
+evaporation.makeup_ion_load
+    0.00202262 eq/d

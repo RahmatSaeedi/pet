@@ -1,0 +1,30 @@
+Chapter 46 validation checks (relative difference on the second route)
+key                         route A        route B     rel diff  cat
+mi_series_vs_fd               0.621275       0.621383  -1.74e-04  same
+mass_conservation                    1              1  +8.88e-16  cons
+omega_quoted                   1.74009        1.73378  +3.64e-03  same
+m1_quoted                     0.367572       0.359633  +2.21e-02  same
+m0_quoted                     0.682722       0.621275  +9.89e-02  same
+slab_peak                      45.2925        45.5292  -5.20e-03  same
+adiabatic_limit                 60.518        60.5237  -9.39e-05  same
+mixture_f0                    0.149116       0.149116  +0.00e+00  rerun
+conduction_bvp                 38.8274        38.8272  +5.06e-06  same
+heat_balance                   70.2574        70.2574  +1.04e-07  cons
+flux_balance                   70.2574        70.2574  +0.00e+00  cons
+erfc_halfspace                 28.6512        28.6512  -2.48e-16  same
+mixture_f0_0p511MeV           0.202175       0.202175  +0.00e+00  rerun
+mixture_f0_2MeV               0.104729       0.104729  +0.00e+00  rerun
+stress_equilibrium_force   2.49075e-16              0        n/a  cons
+moment_quadrature               560613         560613  -2.50e-09  same
+cubic_law                  3.38995e-05    3.38995e-05  -2.50e-09  same
+crack_quadrature           0.000142857    0.000142857  -1.90e-16  same
+period_deep                    3.57968        3.62398  -1.22e-02  same
+period_shallow                 2.41391        3.62398  -3.34e-01  same
+vault_peak_grid                 48.571        48.5866  -3.21e-04  same
+vault_vs_series                45.6404        45.6426  -4.78e-05  same
+block_60h                      34.3485           37.1  -7.42e-02  ind
+block_100h                     25.8669           28.2  -8.27e-02  ind
+block_140h                     19.6215           20.8  -5.67e-02  ind
+block_200h                     13.0058           13.2  -1.47e-02  ind
+block_240h                     9.89189            9.6  +3.04e-02  ind
+block_288h                     7.12343            6.4  +1.13e-01  ind

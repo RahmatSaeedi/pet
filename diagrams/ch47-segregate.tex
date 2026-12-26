@@ -1,0 +1,9 @@
+% Chapter 47: two separate paths for clean and possibly contaminated runoff.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\node[blkC, minimum width=34mm] (a) at (9,1.1) {بام‌ها و باغچه‌ها}; \node[blkC, minimum width=30mm] (b) at (4.4,1.1) {لوله آب باران}; \node[blkA, minimum width=26mm] (c) at (0,1.1) {رودخانه};
+\node[blkB, minimum width=34mm] (d) at (9,-1.1) {محوطه بارگیری\\$900\ \mathrm{m^2}$}; \node[blkB, minimum width=30mm] (e) at (4.4,-1.1) {مخزن نگه‌داشت\\$31.6\ \mathrm{m^3}$}; \node[blk, minimum width=26mm] (g) at (0,-1.1) {اندازه‌گیری\\و تصمیم};
+\draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (d) -- (e); \draw[flow] (e) -- (g);
+\end{tikzpicture}}
+\end{document}

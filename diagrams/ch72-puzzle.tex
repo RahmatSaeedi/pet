@@ -1,0 +1,19 @@
+% Chapter 72: the sheet with four signatures, and the eight turns
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \draw[cInkB, line width=0.8pt, fill=cFill] (0,0) rectangle (5.6,5.2);
+  \node[font=\small\bfseries, text=cInk] at (2.8,4.75) {برگه سفارش FDG};
+  \draw[cRule] (0.3,4.4) -- (5.3,4.4);
+  \foreach \y/\a/\b in {3.95/ویال/{$2000$ مگابکرل}, 3.35/بیمار/{$8$ نفر}, 2.75/سهم هر بیمار/{$250$ مگابکرل}} {\node[anchor=east, text=cInkB] at (5.3,\y) {\a}; \node[anchor=west, text=cInk] at (0.3,\y) {\b};}
+  \draw[cRule] (0.3,2.35) -- (5.3,2.35);
+  \foreach \x/\a in {4.6/نگار, 3.35/سارا, 2.15/آرش, 0.9/بیمارستان} {\node[text=cInk] at (\x,1.75) {\a}; \draw[c3, line width=1.3pt] (\x-0.2,1.12) -- (\x-0.05,0.95) -- (\x+0.25,1.32);}
+  \node[note] at (2.8,0.42) {کنار هر امضا: $8\times250=2000$};
+  \draw[cInkB, line width=0.8pt, -{Stealth[length=2mm]}] (6.6,2.6) -- (15.3,2.6);
+  \foreach \i/\t in {0/{12{:}40},1/{13{:}10},2/{13{:}40},3/{14{:}10},4/{14{:}40},5/{15{:}10},6/{15{:}40},7/{16{:}10}} {
+    \draw[c1, line width=1pt, fill=c1!12] (7.1+1.05*\i,3.35) circle (0.33); \node at (7.1+1.05*\i,3.35) {\pgfmathparse{int(\i+1)}$\pgfmathresult$};
+    \draw[cInkB] (7.1+1.05*\i,2.5) -- (7.1+1.05*\i,2.7); \node[note, font=\scriptsize] at (7.1+1.05*\i,2.2) {$\t$};}
+  \node[note] at (10.8,4.2) {هشت بیمار، هشت ساعت تزریق};
+  \node[note] at (10.8,1.5) {زمان تزریق (از چپ به راست)};
+\end{tikzpicture}}
+\end{document}

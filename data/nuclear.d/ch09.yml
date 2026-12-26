@@ -1,0 +1,72 @@
+# =====================================================================
+#  Chapter 9 overlay of data/nuclear-data.yml (merged by homayoun.data;
+#  adds keys only). Everything else Chapter 9 needs is reused from the
+#  Chapter 6 overlay (neutron_xs: thermal cross sections, Westcott factors,
+#  free-atom scattering, U-238 resonances E < 1 keV, U-235 nu-bar) and the
+#  Chapter 7 overlay (diffusion_data). Research note: research/ch09-notes.md.
+#  NEW top-level key `lattice_ch09`: the Appendix C generator must print it
+#  (one row) or skip it.
+# =====================================================================
+lattice_ch09:
+  U-235:
+    thermal_table:
+      {value: [
+         [1.03125e-05, 5633.5, 30452.6],
+         [0.00109375, 545.342, 2946.45],
+         [0.00284375, 336.095, 1817.77],
+         [0.00546875, 239.454, 1302.08],
+         [0.0084375, 189.622, 1041.9],
+         [0.0128125, 149.774, 839.424],
+         [0.01875, 119.436, 688.067],
+         [0.0327293, 84.7306, 509.507],
+         [0.0476844, 67.2719, 410.759],
+         [0.06875, 54.1135, 328.871],
+         [0.0875, 47.2582, 282.266],
+         [0.107309, 42.6027, 247.563],
+         [0.125582, 39.8636, 224.171],
+         [0.1402, 38.5058, 209.852],
+         [0.158472, 37.7237, 196.447],
+         [0.17363, 37.8178, 188.723],
+         [0.191591, 38.8123, 183.398],
+         [0.2, 39.6085, 182.332],
+         [0.213087, 41.2424, 182.474],
+         [0.227775, 43.5289, 185.075],
+         [0.245402, 46.4166, 190.611],
+         [0.256852, 47.8994, 194.437],
+         [0.27079, 48.6507, 197.482],
+         [0.281387, 48.1381, 197.466],
+         [0.288547, 47.2146, 195.994],
+         [0.297496, 45.4598, 192.45],
+         [0.306445, 43.172, 187.208],
+         [0.314907, 40.6874, 181.04],
+         [0.324669, 37.6465, 172.992],
+         [0.334432, 34.6157, 164.502],
+         [0.378042, 23.77, 130.225],
+         [0.403534, 19.7345, 115.474],
+         [0.4354, 16.3196, 101.655],
+         [0.470452, 13.8474, 90.5399],
+         [0.49073, 12.8045, 85.4675],
+         [0.515625, 11.7852, 80.2321],
+         [0.5625, 10.3816, 72.4901],
+         [0.625, 9.17198, 65.1519],
+         [0.6875, 8.43063, 60.1353]],
+       unit: "eV, b, b", source: "ENDF/B-VIII.0 at 294 K, thinned to this table; linear interpolation of ln sigma in ln E reproduces the library within 0.4 %; research/ch09-montecarlo/uranium_below_0p7eV.csv, retrieved 2026-12-11", note: "columns: energy, capture, fission"}
+  U-238:
+    thermal_table:
+      {value: [
+         [1.03125e-05, 132.502, 0.00091487],
+         [0.0090625, 4.47422, 3.08851e-05],
+         [0.071875, 1.60029, 1.10258e-05],
+         [0.15625, 1.09656, 7.53227e-06],
+         [0.284375, 0.826553, 5.64544e-06],
+         [0.4625, 0.664978, 4.49708e-06],
+         [0.6875, 0.565458, 3.76454e-06]],
+       unit: "eV, b, b", source: "ENDF/B-VIII.0 at 294 K, thinned to this table; linear interpolation of ln sigma in ln E reproduces the library within 0.4 %; research/ch09-montecarlo/uranium_below_0p7eV.csv, retrieved 2026-12-11", note: "columns: energy, capture, fission"}
+    nu_bar_2MeV:
+      {value: 2.61936, unit: "", source: "ENDF/B-VIII.0 n-092_U_238.endf MF1/MT452 (total nu-bar, tabulated, value at 2.0 MeV); NNDC zips/ENDF-B-VIII.0_neutrons.zip, retrieved 2026-11-19"}
+  Pu-239:
+    nu_bar_thermal:
+      {value: 2.878, unc: 0.013, unit: "", source: "IAEA Neutron Data Standards 2017, thermal neutron constants (Table 11 of Carlson et al., Nucl. Data Sheets 148 (2018) 143); https://www-nds.iaea.org/standards/std2017/Standards2017_TNC.txt, retrieved 2026-11-19"}
+  Pu-241:
+    nu_bar_thermal:
+      {value: 2.940, unc: 0.013, unit: "", source: "IAEA Neutron Data Standards 2017, thermal neutron constants (as Pu-239)"}

@@ -1,0 +1,45 @@
+uGy/h at 1 m, bare point source (pipe: line source at its maximum)
+source        1 s     1 min        1 h       1 d
+-------  --------  --------  ---------  --------
+spent         nan       nan        nan  7.18e+08
+pipe     1.21e+05  3.90e+02  1.35e-147  0.00e+00
+lu       2.05e+04  2.05e+04   2.04e+04  1.84e+04
+cu       1.15e+04  1.15e+04   1.09e+04  3.10e+03
+mo       1.35e+04  1.34e+04   1.34e+04  1.09e+04
+f18      3.48e+04  3.46e+04   2.38e+04  3.91e+00
+foil     9.70e+01  9.70e+01   9.69e+01  9.60e+01
+argon    7.86e+01  7.81e+01   5.38e+01  8.72e-03
+patient  1.22e+01  1.21e+01   8.32e+00  1.37e-03
+bolt     1.82e+05  1.82e+05   1.40e+05  1.97e+03
+boltold  1.16e+02  1.16e+02   1.16e+02  1.16e+02
+
+source        30 d        1 a      10 a      30 a
+-------  ---------  ---------  --------  --------
+spent     1.96e+08   7.68e+06  1.22e+06  7.67e+05
+pipe      0.00e+00   0.00e+00  0.00e+00  0.00e+00
+lu        1.00e+03   2.69e+01  1.82e-05  3.56e-19
+cu        9.89e-14  1.97e-204  0.00e+00  0.00e+00
+mo        7.31e+00   1.42e-36  0.00e+00  0.00e+00
+f18      1.18e-114   0.00e+00  0.00e+00  0.00e+00
+foil      7.26e+01   3.34e+00  1.53e-04  1.23e-12
+argon    1.79e-117   0.00e+00  0.00e+00  0.00e+00
+patient  4.11e-118   0.00e+00  0.00e+00  0.00e+00
+bolt      1.12e+03   1.16e+02  2.77e+01  2.00e+00
+boltold   1.12e+02   8.83e+01  2.43e+01  1.75e+00
+
+
+  1 s: bolt > pipe > f18 > lu > mo > cu > foil > argon > patient
+1 min: bolt > f18 > lu > mo > cu > pipe > foil > argon > patient
+  1 h: bolt > f18 > lu > mo > cu > foil > argon > patient
+  1 d: spent > lu > mo > cu > bolt > foil > f18 > argon > patient
+ 30 d: spent > bolt > lu > foil > mo
+  1 a: spent > bolt > lu > foil
+ 10 a: spent > bolt
+ 30 a: spent > bolt
+
+Lu-177m in the capsule, end of irradiation .. 0.995 GBq
+Gamma_K of Lu-177m, 160 d isomer .. 0.1312 uGy m2/(MBq h)
+Lu-177m, uGy/h at 1 m, end of irradiation .. 130.6
+Lu-177m, uGy/h at 1 m, a year later .. 26.9
+Lu-177 equals Lu-177m after ...... 50 d
+order of strength; sources below 1e-3 uGy/h are left out

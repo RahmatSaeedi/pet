@@ -1,0 +1,9 @@
+Judged scores +/- 1.0; Dirichlet concentration 50; 20000 samples
+
+option  P(rank 1)  seed 2   P10   P50   P90
+------  ---------  ------  ----  ----  ----
+A           0.941   0.944  7.11  7.67  8.15
+B           0.005   0.005  6.33  6.69  7.06
+C           0.054   0.052  5.77  6.42  7.02
+P(B scores above C) .............. 0.730
+same, seed 2 ..................... 0.733

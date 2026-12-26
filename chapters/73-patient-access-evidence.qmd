@@ -1,0 +1,67 @@
+# مهندسی شواهد بهبود دسترسی بیماران {#sec-ch73}
+
+<!--
+  Chapter 73 (v5, readability rewrite). Plan and log: outline/plans/ch73-rewrite.md. Companion: companion/ch73/.
+  Ids of this chapter (ledger only, never in reader text): A-1440, A-1442...A-1449 (A-1441 never written), U-720...U-729.
+  Nothing in this chapter is a patient, a register or a patient outcome: every number is invented or a design quantity.
+-->
+
+{{< include /chapters/73/_73-a-goals.qmd >}}
+
+## نظریه {#sec-ch73-theory}
+
+{{< include /chapters/73/_73-b-map.qmd >}}
+
+{{< include /chapters/73/_73-c-ladder.qmd >}}
+
+{{< include /chapters/73/_73-c-card.qmd >}}
+
+{{< include /chapters/73/_73-d-cap.qmd >}}
+
+{{< include /chapters/73/_73-e-reach.qmd >}}
+
+{{< include /chapters/73/_73-d-spells.qmd >}}
+
+{{< include /chapters/73/_73-d-cancel.qmd >}}
+
+{{< include /chapters/73/_73-e-queue.qmd >}}
+
+{{< include /chapters/73/_73-e-ref.qmd >}}
+
+{{< include /chapters/73/_73-e-equity.qmd >}}
+
+{{< include /chapters/73/_73-e-sens.qmd >}}
+
+{{< include /chapters/73/_73-f-number.qmd >}}
+
+{{< include /chapters/73/_73-f-attr.qmd >}}
+
+{{< include /chapters/73/_73-e-its.qmd >}}
+
+{{< include /chapters/73/_73-f-data.qmd >}}
+
+{{< include /chapters/73/_73-f-plan.qmd >}}
+
+{{< include /chapters/73/_73-k-derivations.qmd >}}
+
+## مثال‌های حل‌شده {#sec-ch73-examples}
+
+{{< include /chapters/73/_73-m-examples.qmd >}}
+
+{{< include /chapters/73/_73-u-homayoun.qmd >}}
+
+{{< include /chapters/73/_73-w-pitfalls.qmd >}}
+
+{{< include /chapters/73/_73-w2-summary.qmd >}}
+
+{{< include /chapters/73/_73-x-exercises.qmd >}}
+
+{{< include /chapters/73/_73-v1-data.qmd >}}
+
+{{< include /chapters/73/_73-v-tools.qmd >}}
+
+{{< include /chapters/73/_73-y-references.qmd >}}
+
+{{< include /chapters/73/_73-z-scope.qmd >}}
+
+{{< include /chapters/73/_73-zz-end.qmd >}}

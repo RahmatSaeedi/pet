@@ -1,0 +1,78 @@
+activities x roles ............... 10 x 6
+draft RACI, problems found:
+  zone grading: 2 accountable
+  zone grading: no responsible role
+  supplier requirements: 0 accountable
+  decommissioning: 2 accountable
+problems after the three repairs .. 0
+load per role in the repaired matrix (A = accountable, R = responsible)
+  Owner           A 4   R 0   activities touched 6
+  Programme lead  A 5   R 4   activities touched 10
+  I&C engineer    A 0   R 5   activities touched 5
+  Operations      A 1   R 2   activities touched 5
+  Supplier        A 0   R 0   activities touched 1
+  Regulator       A 0   R 0   activities touched 3
+filled cells of 60 ............... 30
+fraction of the matrix that is filled .. 0.500
+possible rows of the matrix (5 labels, 6 roles) .. 15625
+rows with exactly one A and at least one R .. 4686
+fraction of rows that are valid .. 0.2999
+chance that 10 independent random rows are all valid .. 5.886e-06
+
+what a layer placed ON the response path costs (assumed numbers, A-1047)
+added delay ...................... 0.020 s
+added dynamic allowance r x delay .. 0.0100 a.u.
+relative lengthening of the response time .. 0.0286
+added undetected failure rate (series element) .. 1.0e-06 1/h
+added unavailability lam T/2 ..... 2.1900e-03
+relative to the channel q ........ 0.6216
+channel q with the element ....... 5.7132e-03
+the same element OUTSIDE the path adds neither term to the channel
+
+zone and conduit REGISTER (purposes and owners; grade 1 = most protected)
+zones, conduits .................. 4, 5
+  C2: review 23 months old
+  C4: no owner
+  C4: grade gap 3 without justification
+  C5: grade gap 2 without justification
+  C5: review 25 months old
+conduits with at least one problem .. 3
+review age in months: C1 6, C2 23, C3 9, C4 7, C5 25
+sensitivity of the count to the two thresholds (conduits with a problem)
+age lim    gap min   count           which
+--------  --------  ------  --------------
+6                2       4     C2,C3,C4,C5
+6                3       4     C2,C3,C4,C5
+12               2       3        C2,C4,C5
+12               3       3        C2,C4,C5
+24               2       2           C4,C5
+24               3       2           C4,C5
+possible zone pairs .............. 6
+conduits beyond a spanning tree .. 2
+
+audit sampling, zero-acceptance: smallest n with (1-p)^n <= 1-C
+p, C ............................. 0.05, 0.95
+n (infinite population) .......... 59
+Chapter 37 key wilks.n_95_95_first_order .. 59
+finite population of N records, D = ceil(p N) defective:
+  N =    60, D =   3: n =  38
+  N =   100, D =   5: n =  45
+  N =   200, D =  10: n =  51
+  N =   500, D =  25: n =  56
+  N =  2000, D = 100: n =  58
+n by defect rate and confidence (zero defects allowed)
+p         C=0.90    C=0.95    C=0.99     3/p
+------  --------  --------  --------  ------
+0.10          22        29        44      30
+0.05          45        59        90      60
+0.02         114       149       228     150
+0.01         230       299       459     300
+chance that a zero-defect sample of n = 59 passes, by true defect rate:
+  true rate 0.01: P(accept) = 0.5527
+  true rate 0.02: P(accept) = 0.3036
+  true rate 0.05: P(accept) = 0.0485
+  true rate 0.10: P(accept) = 0.0020
+  true rate 0.20: P(accept) = 0.0000
+  allowing 0 defect(s) in the sample: n = 59
+  allowing 1 defect(s) in the sample: n = 93
+  allowing 2 defect(s) in the sample: n = 124

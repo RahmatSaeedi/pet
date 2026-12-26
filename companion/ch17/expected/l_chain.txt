@@ -1,0 +1,54 @@
+mean of three / ANL .............. 0.9598
+method factor (Monte Carlo) ...... 1.00
+flux factor on the WE 17-2 flux .. 0.9598
+phi_th before, after (1/cm2/s) ... 1.5887e+14  1.5249e+14
+parts of the flux uncertainty (%):
+  scatter ........................ 2.550
+  method ......................... 3.000
+  data ........................... 1.130
+  conversion ..................... 2.000
+  power .......................... 2.000
+u(flux) (%) ...................... 4.978
+the activity step by step:
+effective cross section of Lu-176 (b) .. 3739.8
+omega, capture rate per Lu-176 atom (1/s) .. 5.7027e-07
+sigma_b phi, capture rate per Lu-177 atom (1/s) .. 1.5249e-07
+lambda, Lambda = lambda + sigma_b phi (1/s) .. 1.2074e-06  1.3599e-06
+omega t, Lambda t ................ 0.3449  0.8225
+Lu-177 per initial Lu-176 atom ... 0.1942
+Lu-176 atoms in 1 mg ............. 3.4228e+18
+A without capture in Lu-177 (TBq/mg) .. 0.8378
+effect of the capture (%) ........ -4.19
+A before, after (TBq/mg) ......... 0.8662  0.8027
+S of A to omega, to sigma_b phi .. 0.8139  -0.0425
+S of A to the flux (after) ....... 0.7714
+S u(flux) (%) .................... 3.840
+  Lu data: g (%) ................. 2.411
+  Lu data: sigma0 (%) ............ 2.785
+  Lu data: I0 and f (%) .......... 0.260
+Lu data together (%) ............. 3.692
+capture in Lu-177 (%) ............ 1.274
+u(A) (%), u(A) (TBq/mg) .......... 5.477  0.0440
+A (1 - 1.645 u) (TBq/mg) ......... 0.7304
+A -+ 1.96 u (TBq/mg) ............. 0.7165  0.8889
+first guess above the best value (u) .. 1.44
+share of the variance of A:
+  scatter ........................ 0.129
+  method ......................... 0.179
+  data ........................... 0.025
+  conversion ..................... 0.079
+  power .......................... 0.079
+  lutetium data .................. 0.454
+  capture in Lu-177 .............. 0.054
+the same every month (all but the power) .. 0.921
+what would make u(A) smaller (%):
+  ten more sheets, scatter 4.4/sqrt(13) .. 5.20
+  no scatter at all .............. 5.11
+  method factor known exactly .... 4.96
+  lutetium data half as uncertain .. 4.45
+checks:
+sampling, 400000: mean, u (%) .... 0.8028  5.463
+sampling: 2.5, 5, 97.5 % quantiles .. 0.7193  0.7322  0.8913
+Monte Carlo spectrum x ENDF/B-VIII.0: A without, with .. 0.8409  0.8065
+  sigma_0 of that curve (b), n v0 of the trap mean .. 2103  1.4876e+14
+WE 17-2 with 10 % flux: u(A) (%) .. 8.886

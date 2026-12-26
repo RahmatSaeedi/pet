@@ -1,0 +1,7 @@
+state                rho corr       W4  W3 worst  cold, Xe 0, 1 out
+-------------------  --------  -------  --------  -----------------
+BOL                   +0.0208  -0.1447   -0.0927            -0.0399
+EOL (+5 %)            +0.0062  -0.1491   -0.0953            -0.0572
+BOL, trap load 0.02   +0.0064  -0.1499   -0.0949            -0.0565
+BOL, fresh SFE-3      +0.0326  -0.1397   -0.0846            -0.0199
+corrected with the BOL bias; teaching results, no criterion

@@ -1,0 +1,14 @@
+% Chapter 34: the chain from goal to thickness, uptake wall.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=30mm, minimum height=20mm, text width=28mm}}
+  \node[blkA, st] (a) at (11.4,0) {\textbf{هدف}\\$P=0.1\ \mathrm{mSv/a}$};
+  \node[blkB, st] (b) at (7.6,0) {\textbf{بدون دیوار}\\$D_1T/d^2$\\$=2.15\ \mathrm{mSv/a}$};
+  \node[blkC, st] (c) at (3.8,0) {\textbf{عبور لازم}\\$B=0.1/2.15$\\$=0.0465$};
+  \node[blkD, st] (d) at (0,0) {\textbf{ضخامت}\\منحنی $B(x)$\\$21\ \mathrm{mm}$ سرب};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \node[note] at (11.4,-1.6) {از ثبت الزامات}; \node[note] at (7.6,-1.6) {از بیمار، آدم و نقشه};
+  \node[note] at (3.8,-1.6) {یک تقسیم}; \node[note] at (0,-1.6) {از فیزیک ماده};
+\end{tikzpicture}}
+\end{document}

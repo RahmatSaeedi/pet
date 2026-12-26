@@ -1,0 +1,14 @@
+% Chapter 39: a spreading strip at three times. Data: ch39-walk.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-60, xmax=60, ymin=0, ymax=0.044, xlabel={فاصله از آغاز (متر)}, ylabel={سهم ذره‌ها در هر متر}, ytick={0,0.01,0.02,0.03,0.04}, yticklabels={$0$,$0.01$,$0.02$,$0.03$,$0.04$}]
+    \addplot[s1] table[x=y, y=a, col sep=comma] {data/ch39-walk.csv};
+    \addplot[s2] table[x=y, y=b, col sep=comma] {data/ch39-walk.csv};
+    \addplot[s3] table[x=y, y=c, col sep=comma] {data/ch39-walk.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:6,0.036) {پس از $5\ \mathrm{s}$: $\sigma=10\ \mathrm{m}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:15,0.0175) {پس از $20\ \mathrm{s}$: $\sigma=20\ \mathrm{m}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:33,0.0085) {پس از $45\ \mathrm{s}$: $\sigma=30\ \mathrm{m}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

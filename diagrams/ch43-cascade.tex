@@ -1,0 +1,17 @@
+% Chapter 43: lesson d2: pressure steps in the loop of five rooms.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\node[blkA, minimum width=22mm, minimum height=9mm, font=\footnotesize] (r0) at (11.2,3.75) {دوزسازی};
+\node[blkA, minimum width=22mm, minimum height=9mm, font=\footnotesize] (r1) at (8.4,2.5) {آماده‌سازی};
+\node[blkA, minimum width=22mm, minimum height=9mm, font=\footnotesize] (r2) at (5.6,1.25) {رختکن};
+\node[blk, minimum width=22mm, minimum height=9mm, font=\footnotesize] (r3) at (2.8,0.0) {راهرو};
+\node[blkWarn, minimum width=22mm, minimum height=9mm, font=\footnotesize] (r4) at (0,-1.25) {رختکن پرتوی};
+\draw[flow] (r0.south) |- node[note, pos=0.25, right, text=cInk] {$12.5$} (r1.east);
+\draw[flow] (r1.south) |- node[note, pos=0.25, right, text=cInk] {$12.5$} (r2.east);
+\draw[flow] (r2.south) |- node[note, pos=0.25, right, text=cInk] {$12.5$} (r3.east);
+\draw[flow] (r3.south) |- node[note, pos=0.25, right, text=cInk] {$12.5$} (r4.east);
+\draw[flow, draw=c5, line width=1.2pt] (r0.north) -- ++(0,0.7) -| node[note, pos=0.25, above, text=cInk] {در مستقیم: $4\times12.5=50$ پاسکال} (r4.north);
+\node[note] at (5.6,-2.4) {بالاتر: فشار بیشتر نسبت به راهرو. عددها اختلاف دو سوی هر در، پاسکال};
+\end{tikzpicture}}
+\end{document}

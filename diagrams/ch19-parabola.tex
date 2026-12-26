@@ -1,0 +1,27 @@
+% Chapter 19: integrate twice. Constant source -> flux proportional to x ->
+% parabolic temperature. x in units of the half-thickness a, right face only
+% loses heat as the left one does (symmetry). Drawn from the formulas.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \pgfplotsset{sm/.style={bookplot, width=112mm, height=34mm, xmin=-1.08, xmax=1.08, xtick={-1,0,1},
+      ymajorgrids=false, ytick=\empty, extra x ticks={0}, extra x tick labels={}, extra x tick style={grid=major}}}
+  \begin{axis}[sm, name=s, ymin=0, ymax=1.5, xticklabels={}, ylabel={$q'''$}]
+    \addplot[s2, domain=-1:1] {1};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.5,1.02) {چشمه: یکنواخت};
+  \end{axis}
+  \begin{axis}[sm, name=q, at={(s.south west)}, anchor=north west, yshift=-6mm, height=40mm,
+      ymin=-1.25, ymax=1.25, xticklabels={}, ylabel={$q''$}, ytick={0}, yticklabels={$0$}, ymajorgrids=true]
+    \addplot[s5, domain=-1:1] {x};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.62,0.62) {شار گرما: خط راست};
+    \node[note, text=cInk, anchor=north west] at (axis cs:-0.55,-0.62) {گرما به سوی رویه چپ می‌رود};
+  \end{axis}
+  \begin{axis}[sm, at={(q.south west)}, anchor=north west, yshift=-6mm, height=46mm,
+      ymin=0.35, ymax=1.15, ylabel={$T$}, xlabel={فاصله از صفحه میانی مغز، $x/a$}]
+    \addplot[s1, domain=-1:1, samples=61] {1-0.5*x^2};
+    \node[note, text=cInk, anchor=south] at (axis cs:0,1.01) {دما: سهمی، قله در صفحه میانی مغز};
+    \draw[dimline] (axis cs:1,0.5) -- (axis cs:1,1) node[midway, left, note, text=cInk] {$\dfrac{q'''a^2}{2\kappa}$};
+    \draw[cRule] (axis cs:0,1) -- (axis cs:1.05,1);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

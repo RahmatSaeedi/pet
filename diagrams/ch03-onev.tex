@@ -1,0 +1,23 @@
+% Chapter 3: neutron capture cross section against neutron energy (log-log).
+% Cu-63: a 1/v absorber, sigma0 sqrt(E0/E) with the Atlas thermal value.
+% Lu-176: rebuilt from its ENDF/B-VIII.0 resolved resonances (single-level,
+% 0 K, Ch 6 code): the first resonance at 0.1413 eV sits just above the
+% thermal energy. Data: diagrams/data/ch03-onev.csv
+% (companion/ch03/neutron_xs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, xmin=0.005, xmax=10,
+      ymin=0.1, ymax=30000,
+      xlabel={انرژی نوترون (eV)}, ylabel={سطح مقطع گیراندازی (b)},
+      log basis x=10, log basis y=10]
+    \addplot[s1] table[x=E, y=lu, col sep=comma] {data/ch03-onev.csv};
+    \addplot[s2] table[x=E, y=cu, col sep=comma] {data/ch03-onev.csv};
+    \legend{{$^{176}\mathrm{Lu}$ (از ترازهای تشدید)}, {$^{63}\mathrm{Cu}$ (قانون $1/v$)}}
+    \draw[sLimit] (axis cs:0.0253,0.1) -- (axis cs:0.0253,30000);
+    \node[note, anchor=south west] at (axis cs:0.026,0.15) {$0.0253\ \mathrm{eV}$};
+    \node[note, anchor=south west] at (axis cs:0.16,9000) {تشدید $0.1413\ \mathrm{eV}$};
+    \node[note, anchor=south west] at (axis cs:2,0.6) {شیب $-1/2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

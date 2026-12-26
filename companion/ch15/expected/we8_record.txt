@@ -1,0 +1,15 @@
+teaching target: trap flux per MW .. >= 1.10 x model
+teaching target: R x L ........... <= 2.20
+teaching target: full-power days .. >= 30
+
+evidence for option 3 (lesson i-loop) beside the benchmark
+quantity               benchmark   option 3
+---------------------  ---------  ---------
+trap flux per MW        1.63e+13  1.975e+13
+core flux per MW       4.124e+12  4.911e+12
+max R x L                  1.876      2.099
+full-power days            33.01      35.51
+four-rod worth           -0.1447    -0.1965
+cold, Xe 0, 1 rod out   -0.03992   -0.06676
+U-235 in core, g            7085       6169
+mean burnup at BOL, %       24.2         17

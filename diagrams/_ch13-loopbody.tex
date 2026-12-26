@@ -1,0 +1,19 @@
+% Body of the feedback-loop figure of Chapter 13. Each variant sets the line
+% width and the fill of the four blocks (\LA coefficients, \LB heat, \LC
+% kinetics, \LD sum) before it reads this file. Signal flows right to left on
+% the top row and back on the bottom row.
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \tikzset{b/.style={minimum width=34mm, minimum height=12mm, text width=32mm, align=center},
+           off/.style={draw=cRule, fill=white, line width=0.6pt, text=cInkB},
+           on/.style={line width=1.6pt, text=cInk}}
+  \node[blkB, circle, minimum size=9mm, inner sep=0pt, \LD] (sum) at (9.2,0) {$\Sigma$};
+  \node[blkA, b, \LC] (kin) at (4.8,0) {سینتیک نقطه‌ای\\ \footnotesize توان از واکنش‌پذیری};
+  \node[blkC, b, \LB] (heat) at (4.8,-2.6) {مدل گرمایی\\ \footnotesize دما از توان};
+  \node[blkD, b, \LA] (coef) at (9.2,-2.6) {ضریب‌های واکنش‌پذیری\\ \footnotesize واکنش‌پذیری از دما};
+  \draw[flow] (12.3,0) -- node[above, note] {$\rho_\mathrm{ext}$} (sum.east);
+  \draw[flow] (sum.west) -- node[above, note] {$\rho$} (kin.east);
+  \draw[flow] (kin.west) -- node[above, note] {$P$} (0.4,0);
+  \draw[flow] (1.9,0) |- (heat.west);
+  \draw[flow] (heat.east) -- node[above, note] {$T_f,\,T_c$} (coef.west);
+  \draw[flow] (coef.north) -- node[right, note] {$\rho_\mathrm{fb}$} (sum.south);
+\end{tikzpicture}}

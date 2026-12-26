@@ -1,0 +1,12 @@
+one-sided normal tolerance factor k: mean + k s covers gamma
+of the population with confidence beta (noncentral t):
+n     k (95/95)  k (95/50)
+----  ---------  ---------
+10       2.9110     1.7016
+30       2.2198     1.6620
+59       2.0259     1.6534
+100      1.9265     1.6498
+300      1.7996     1.6465
+1000     1.7273     1.6453
+z_0.95 (n -> infinity) ........... 1.6449
+NIST check: n 43, p 0.90, conf 0.99 .. 1.8740

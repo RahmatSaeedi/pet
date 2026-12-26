@@ -1,0 +1,12 @@
+WE 22-2: heat-up of the teaching pool, no heat removal
+M cp ............................. 830.0 MJ/K
+1 h: P by WW, dT/dt .............. 90.3 kW, 0.392 K/h
+1 h: P by program, dT/dt ......... 114.2 kW, 0.495 K/h
+1 d: P by WW, dT/dt .............. 33.6 kW, 0.146 K/h
+1 d: P by program, dT/dt ......... 34.0 kW, 0.148 K/h
+energy for +20 K ................. 16.599 GJ
+  WW energy at 100 h ............. 10.757 GJ
+  WW energy at 150 h ............. 13.682 GJ
+  WW energy at 200 h ............. 16.108 GJ
+time by the WW energy formula .... 211.1 h
+time by the program (groups + actinides) .. 194.5 h

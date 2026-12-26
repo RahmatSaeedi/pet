@@ -1,0 +1,12 @@
+% Chapter 51: fraction that survives a hold time. Data: data/ch51-*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=120, ymin=0, ymax=1.02, xlabel={زمان نگهداری (دقیقه)}, ylabel={کسر باقی‌مانده}]
+    \addplot[s1] table[x=t, y=f, col sep=comma] {data/ch51-hold.csv};
+    \addplot[s2] table[x=t, y=c, col sep=comma] {data/ch51-hold.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:80,0.64) {فلوئور ۱۸};
+    \node[note, text=cInk, anchor=south west] at (axis cs:45,0.24) {کربن ۱۱};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

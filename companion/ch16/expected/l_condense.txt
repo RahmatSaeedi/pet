@@ -1,0 +1,28 @@
+Homogenization and condensation of the half cell
+MOC heterogeneous k-infinity ..... 1.673632
+homogenized 3-group k-infinity ... 1.673632
+condensed 2-group k-infinity ..... 1.673632
+
+constant    this chain       EIR
+----------  ----------  --------
+D1 cm           1.4541     1.448
+D2 cm          0.26045    0.3069
+Sigma_a1     0.0060116  0.006935
+Sigma_a2       0.12754    0.1241
+nuSigma_f1   0.0059505  0.006448
+nuSigma_f2     0.23467    0.2287
+Sigma_12      0.024741   0.02374
+k-infinity      1.6736    1.6357
+upscatter Sigma_21 (kept in k) ... 9.141e-05 1/cm
+
+Branch/burnup table: EIR k-infinity rows (two-group constants)
+burnup %     k-inf    Sigma_a2
+--------  --------  ----------
+0.00      1.635652  1.2410e-01
+5.00      1.545050  1.2680e-01
+9.94      1.525530  1.2430e-01
+29.29     1.440267  1.1230e-01
+48.36     1.338159  9.7260e-02
+k-inf at 20 %, linear 9.94-29.29 .. 1.48120
+k-inf at 20 %, quadratic ......... 1.48351
+ANL table k-inf 15/20/25 % ....... 1.52413, 1.50257, 1.47972

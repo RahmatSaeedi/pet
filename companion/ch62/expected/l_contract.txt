@@ -1,0 +1,42 @@
+Sharing a cost overrun: owner share s, contractor share u = 1 - s (A-1224)
+expected cost without extra effort C0 .. 100.0 cu
+sd of the cost sigma ............. 15.0 cu
+effort cost curvature k .......... 0.20
+contractor risk aversion rho ..... 0.010
+
+owner s  contr u  effort a  owner cost  owner sd  contr sd
+-------  -------  --------  ----------  --------  --------
+0.00        1.00     5.000      98.625      0.00     15.00
+0.25        0.75     3.750      98.289      3.75     11.25
+0.50        0.50     2.500      98.406      7.50      7.50
+0.75        0.25     1.250      98.977     11.25      3.75
+1.00        0.00     0.000     100.000     15.00      0.00
+
+best contractor share u* = 1/(1+k rho sigma^2) .. 0.68966
+owner cost at u* ................. 98.2759 cu
+effort at u* ..................... 3.4483 cu
+owner cost, lump sum (u = 1) ..... 98.6250 cu
+owner cost, cost plus (u = 0) .... 100.0000 cu
+saving of u* against the lump sum .. 0.3491 cu
+saving of u* against cost plus ... 1.7241 cu
+grid minimum of the owner cost (step 1e-5) .. 0.68966
+
+How the best share moves (closed form)
+sigma cu      u*
+--------  ------
+5.0       0.9524
+10.0      0.8333
+15.0      0.6897
+30.0      0.3571
+rho        u*
+-----  ------
+0.000  1.0000
+0.002  0.9174
+0.010  0.6897
+0.050  0.3077
+k         u*
+----  ------
+0.05  0.8989
+0.20  0.6897
+1.00  0.3077
+5.00  0.0816

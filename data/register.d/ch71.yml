@@ -1,0 +1,83 @@
+# Chapter 71 overlay of the Homayoun register (adds keys only). Group opt71.
+# TEACHING values of Chapter 71 (option comparison case study): which criteria the book can measure per
+# option, the weight families the ranking is tested against, the sweep grids and the sampling set-up.
+# Ledger ids A-1400 ... A-1419 (primary block; this file uses A-1400 ... A-1406). Unknowns U-700 ... U-709.
+#
+# PROVENANCE, stated once and plainly. Every number the comparison COMPARES is read by name from the chapter
+# that owns it (Chapter 5: the three options, the seven criteria, the weights, the judged scores, costs,
+# availabilities; Chapter 41: the estimate-class table A-813; Chapter 43: the margin per exam; Chapter 62: the
+# schedule network; Chapter 66: chain availability, planned outage, staffing multiplier; Chapter 68: fund
+# basis; Chapter 69: full cost, cost per dose, therapy keys). Nothing read from another chapter is restated
+# here. What this file adds are RULES AND GRIDS of this chapter, never data: no cost, price, availability,
+# staffing figure, licence duration or weight was read from any document by this chapter. The ONE document
+# class this chapter relies on by name is Chapter 41's secondary summary of AACE RP 18R-97 (A-813, tag b),
+# which Chapter 41 carries U-403 on; this chapter did not open the recommended practice.
+#
+# Open items:
+#   U-700  SCOPED. Three of Chapter 5's seven criteria (workforce, regulatory, strategic) stay JUDGED scores.
+#          Unread: any staffing plan, any licensing guide, any programme document. The book holds instead:
+#          Chapter 66's headcount multiplier (persons to keep one post present, teaching), Chapter 67's roster
+#          probabilities and Chapter 60's per-patient staffing minutes and seat counts (staff.fte_needed 4.313,
+#          staff.seats_on_shift 3.514): clinical-side numbers that are THE SAME in all three options, so they
+#          cannot discriminate between them. NO list of operating posts per option. Range and layer searched
+#          for the regulatory half: the NAMES of every published hand-over key of every chapter on disk
+#          (companion/ch*/expected/handover.json, one hit, an unrelated records key of Chapter 64), and the lesson
+#          headings of Chapter 40, whose own jurisdiction register the book leaves unfilled. Lesson TEXT of
+#          Chapters 41-69 was not read line by line for licence durations.
+#   U-701  SCOPED (narrowed, not closed). After Chapter 59's lesson on decommissioning was read (companion/ch59
+#          expected/l_decom.txt; published keys decom.removal_depth_ordinary_no_wait_envelope_cm and
+#          vault.concrete_mass_t/volume_m3) the book DOES hold a cyclotron end-of-life number: 5.44 m3 / 12.5 t of
+#          activated concrete in a VAULT of ordinary concrete, no wait, and 10.65 a of waiting until nothing needs
+#          removing. What it does NOT hold: any cyclotron hardware (magnet, target, cabling, shielding of a
+#          self-shielded unit: Chapter 59 says in so many words that the book does not know that cost), any
+#          waste stream, any gamma-class clock for the cyclotron, any value for option A, and any common estimand
+#          with Chapter 68's reactor inventory (containers, mass of six streams, years to class C). The first
+#          sweep of this item searched published hand-over keys only and missed the lesson: the layer matters.
+#          Range and layer now searched: every chapter's lessons that mention decommissioning (5, 24, 32, 40, 53,
+#          55, 59, 66, 68, 69) by their text, and every published key by name.
+#   U-702  SCOPED. No stakeholder weight was elicited. The only weights in the book are Chapter 5's base
+#          weights (A-084, tag c) and the principal-eigenvector weights of Chapter 5's own pairwise matrix
+#          (A-089, tag c). Unread: any workshop record. The book holds instead: those two sets, equal weights
+#          (a convention) and Chapter 5's Dirichlet spread (concentration 50 and 10).
+#   U-703  SCOPED. The national or regional market for reactor-made products and the margin earned on a
+#          therapy dose are not held by any chapter. The book holds instead: Chapter 5's 297 therapy doses a
+#          year for the catchment, Chapter 69's four mission keys (shares, not revenues) and Chapter 43's
+#          margin per FDG exam (400 cu, a teaching value).
+#   U-704  SCOPED. Chapter 62 holds ONE 18-task delivery network (422 d planned, 452.907 d Monte Carlo mean);
+#          no chapter holds a network per option, so schedule cannot discriminate between options here.
+#   U-705  SCOPED. The location of option A's regional suppliers relative to the hospitals is not stored;
+#          Chapter 5 uses the same three hospital distances for every option.
+
+opt71:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۷۱ (مقایسه گزینه‌ها)"
+  criterion_status:
+    {value: {measured: [reliability, cost_per_dose], counted: [product_breadth], measured_two_unequal_estimates_for_B_and_C: [lifecycle_burden],
+             judged: [workforce, regulatory, strategic]},
+     unit: "-", tag: c, name_fa: "وضعیت هر یک از هفت معیار فصل ۵ پس از خواندن فصل‌های بعدی: اندازه‌گیری‌شده، شمارش‌شده، نیمه‌اندازه‌گیری‌شده یا داوری",
+     ledger: A-1400,
+     note: "a classification made by this chapter from what the later chapters hold; it moves a criterion between lists only when a chapter publishes a per-option number for it; lifecycle burden moved after Chapter 59 was read (A-1406 is the rule that turns the two estimates into a score)"}
+  pet_share_grid:
+    {value: [0.0, 0.01, 0.02, 0.05, 0.10], unit: "fraction of the reactor annual cost", tag: c,
+     name_fa: "شبکه سهمی از هزینه سالانه رآکتور که به PET نسبت داده می‌شود (حساسیت؛ مبنای فصل ۵ صفر است)", ledger: A-1401,
+     note: "a sweep grid, not a datum: Chapter 5 sets the share to 0.0 (A-085) and Chapter 69 shows an allocation result is linear in its key"}
+  weight_families:
+    {value: {names: [base, ahp, equal], dirichlet_n: 200000, dirichlet_seed: 7101, score_noise_seed: 7102, score_noise_n: 200000},
+     unit: "-", tag: c, name_fa: "خانواده وزن‌هایی که رتبه با آن‌ها آزموده می‌شود و شمار و بذر نمونه‌گیری",
+     ledger: A-1402,
+     note: "base = Chapter 5 A-084; ahp = principal eigenvector of Chapter 5's pairwise matrix A-089; equal = 1/7 each; the Dirichlet concentrations 50 and 10 and the score half-width 1.0 are read from Chapter 5 (A-094)"}
+  breadth_rule:
+    {value: {rule: "score = 10 x (products the campus can make itself) / (products on the provisional list)", list_size_source: "Chapter 5 route record, on-list products"},
+     unit: "-", tag: c, name_fa: "قاعده شمارش برای معیار تنوع محصول: چند محصول فهرست موقت را خود پردیس می‌تواند بسازد", ledger: A-1403,
+     note: "the count uses the route record of Chapter 5 (routes and base choices, tag c); a product counts when an on-campus route exists in the option's installations, whether or not the campus would use it. The count is made for options B and C only; option A stays a judged breadth score because the book does not hold its supplier locations (U-705)"}
+  estimate_class_assignment:
+    {value: {option_capex_class_in_chapter_5: 5, developed_option_class: 3}, unit: "AACE class number", tag: c,
+     name_fa: "رده برآوردی که به هزینه سرمایه‌ای هر گزینه نسبت داده می‌شود: رده ۵ برای عددهای «فقط ترتیب بزرگی» فصل ۵ و رده ۳ برای برآورد گسترش‌یافته فصل ۶۹", ledger: A-1404,
+     note: "the band of each class is READ BY NAME from ch41.estimate_class (A-813, tag b, secondary summary, U-403) and looked up by class number, never by list position; the assignment of a class to an option is this chapter's reading of Chapter 5's own words"}
+  defensible_range:
+    {value: {weight_interval: 0.90, rule: "a flip is INSIDE the defensible range when the input must move by less than the half-width of the central 90 percent interval of that input's own spread"}, unit: "-", tag: c,
+     name_fa: "قاعده «درون بازه موجه» برای آنکه بگوییم رتبه درون گستره وزن‌های قابل دفاع برمی‌گردد", ledger: A-1405,
+     note: "the spread of a weight is Chapter 5's Dirichlet at concentration 50 (A-094, tag c); the rule is this chapter's"}
+  burden_rule:
+    {value: {anchor: "option B keeps Chapter 5's judged lifecycle score (6); option C is scored 6 times the geometric mean of three ratios burden(B)/burden(C)", ratios: [mass, volume, years], second_rule: "best of the two options = 10, the other 10 times the ratio", tie_d: "the B-C difference d on this criterion at which the base weights tie B and C"}, unit: "-", tag: c,
+     name_fa: "قاعده تبدیل دو برآورد بار چرخه عمر (فصل ۵۹ برای سیکلوترون، فصل ۶۸ برای رآکتور) به امتیاز ۰ تا ۱۰", ledger: A-1406,
+     note: "option C holds the cyclotron AND the reactor, so its burden is the sum (volume, mass) or the longer clock (years) of the two estimates; the two estimates are different estimands (an activated-concrete removal ENVELOPE against a whole shutdown inventory) and are added only as an indication; the rule is this chapter's, the margin it gives depends on it, the sign does not"}

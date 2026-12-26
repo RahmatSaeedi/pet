@@ -1,0 +1,160 @@
+[
+ {
+  "key": "east15",
+  "first": "counting",
+  "second": "draws made one by one",
+  "indep": "method yes, model no",
+  "diff": 3.4007233805970205e-05,
+  "n": 200000,
+  "se": 0.0005032673722783944,
+  "z": 0.06757289599763343,
+  "again": {
+   "diff": -0.00012874276619403296,
+   "n": 4000000,
+   "se": 0.00011269528866864566,
+   "z": -1.1423970577205866
+  }
+ },
+ {
+  "key": "west9",
+  "first": "counting",
+  "second": "draws made one by one",
+  "indep": "method yes, model no",
+  "diff": -0.00046614407037862127,
+  "n": 200000,
+  "se": 0.0006132766740020363,
+  "z": -0.7600877224576676,
+  "again": {
+   "diff": 0.00024510592962137534,
+   "n": 4000000,
+   "se": 0.00013658921300375214,
+   "z": 1.7944750118345159
+  }
+ },
+ {
+  "key": "rule",
+  "first": "claim: at most 0.05",
+  "second": "all 121 walls and all results, exact fractions",
+  "indep": "method yes, model no",
+  "diff": 0.049979247010045524,
+  "n": "",
+  "se": null,
+  "z": null
+ },
+ {
+  "key": "accept",
+  "first": "integral",
+  "second": "pieces and readings drawn",
+  "indep": "method yes, model no",
+  "diff": 1.2818662618735432e-05,
+  "n": 200000,
+  "se": 0.00023233448705476336,
+  "z": 0.05517330974507438,
+  "again": {
+   "diff": 1.656866261873398e-05,
+   "n": 4000000,
+   "se": 5.1942744015496285e-05,
+   "z": 0.3189793479872951
+  }
+ },
+ {
+  "key": "risk",
+  "first": "closed form",
+  "second": "onset and holds drawn",
+  "indep": "method yes, model no",
+  "diff": 0.04341785714285962,
+  "n": 200000,
+  "se": 0.055706181058495424,
+  "z": 0.7794082508953145,
+  "again": {
+   "diff": 0.016566357142860255,
+   "n": 4000000,
+   "se": 0.012504941364793036,
+   "z": 1.3247848718029105
+  }
+ },
+ {
+  "key": "same3",
+  "first": "integral over the hidden factor",
+  "second": "flaws and looks drawn",
+  "indep": "method yes, model no",
+  "diff": 0.00017721745137013606,
+  "n": 200000,
+  "se": 0.00045979790343149673,
+  "z": 0.38542466167756007,
+  "again": {
+   "diff": -3.5782548629861854e-05,
+   "n": 4000000,
+   "se": 0.00010304966131797814,
+   "z": -0.3472359653803073
+  }
+ },
+ {
+  "key": "allleft",
+  "first": "closed form",
+  "second": "flaws and looks drawn",
+  "indep": "method yes, model no",
+  "diff": 0.0009903796364051365,
+  "n": 200000,
+  "se": 0.0008200877221370894,
+  "z": 1.2076508520628484,
+  "again": {
+   "diff": -2.487036359488659e-05,
+   "n": 4000000,
+   "se": 0.00018290550739892818,
+   "z": -0.13597383670160787
+  }
+ },
+ {
+  "key": "k6",
+  "first": "noncentral t distribution",
+  "second": "samples of six drawn",
+  "indep": "method yes, model no",
+  "diff": -0.0011349999999999971,
+  "n": 200000,
+  "se": 0.0004820643721278313,
+  "z": -2.354457341433695,
+  "again": {
+   "diff": -9.875000000003631e-05,
+   "n": 4000000,
+   "se": 0.00010887046804395294,
+   "z": -0.9070412001918572
+  }
+ },
+ {
+  "key": "k1645",
+  "first": "noncentral t distribution",
+  "second": "samples of six drawn",
+  "indep": "method yes, model no",
+  "diff": -0.00012824623796392487,
+  "n": 200000,
+  "se": 0.001109999488231864,
+  "z": -0.11553720458755379,
+  "again": {
+   "diff": -7.474623796399626e-05,
+   "n": 4000000,
+   "se": 0.000248206653948756,
+   "z": -0.3011451819475724
+  }
+ },
+ {
+  "key": "nist",
+  "first": "this program",
+  "second": "value printed by the NIST handbook",
+  "indep": "yes",
+  "diff": -4.639414880069914e-05,
+  "n": "",
+  "se": null,
+  "z": null
+ },
+ {
+  "key": "chart",
+  "first": "exact binomial, 10 or more",
+  "second": "normal distribution beyond three standard deviations",
+  "indep": "no: approximation of the same model",
+  "diff": 0.005494560751216245,
+  "n": "",
+  "se": null,
+  "z": null
+ }
+]

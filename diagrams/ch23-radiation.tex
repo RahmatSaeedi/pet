@@ -1,0 +1,18 @@
+% Chapter 23: radiative conductance across the gap, h_r = sigma eps_eff
+% (T1+T2)(T1^2+T2^2), wall at 50 C, eps_eff 0.0983 (l_gap.py), against the gas
+% conductance of the helium and argon gaps of the chapter (3015, 421).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, width=105mm, height=62mm, xmin=50, xmax=1000, ymin=0.1, ymax=10000,
+      ytick={0.1,1,10,100,1000,10000}, yticklabels={$0.1$,$1$,$10$,$10^2$,$10^3$,$10^4$},
+      xlabel={دمای سطح هدف ($^\circ\mathrm C$)}, ylabel={رسانایی ($\mathrm{W/(m^2\,K)}$)}]
+    \addplot[s1, domain=50:1000, samples=60] {5.670374e-8*0.0983*((x+273.15)+323.15)*((x+273.15)^2+323.15^2)};
+    \addplot[sLimit, domain=50:1000] {3015};
+    \addplot[s2, domain=50:1000] {421};
+    \node[note, anchor=south west] at (axis cs:60,3300) {گاز، هلیم};
+    \node[note, anchor=south west] at (axis cs:60,460) {گاز، آرگون};
+    \node[note, anchor=north west, text=c1] at (axis cs:560,9) {تابش};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

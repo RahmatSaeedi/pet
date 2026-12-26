@@ -1,0 +1,41 @@
+# Chapter 17 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Sensitivity and uncertainty analysis. Benchmark and data values are reused
+# from other overlays (hrr, hrr_xs2g of Ch 10, spectra06 of Ch 6, water13 of
+# Ch 13, Appendix C uncertainties of Ch 6); this file adds only the chapter's
+# teaching values (tag c, ledger ids A-320 ... A-339; CLAUDE.md "Parallel
+# chapter writing"). Research note: research/ch17-notes.md.
+
+ch17:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۱۷ (تحلیل حساسیت و عدم قطعیت)"
+  slab:
+    {value: {trap_half_cm: 3.85, fuel_cm: 19.25, reflector_cm: 24.3, height_ext_cm: 76.0, width_ext_cm: 56.5, mesh_cm: 0.25, fuel_row: fuel_leu_bu10}, unit: "cm", tag: c, name_fa: "تیغه آموزشی همایون با تله شار پر از آب در مرکز: نیم‌پهنای تله، ضخامت سوخت، بازتابنده آب، ارتفاع و پهنای برون‌یابی‌شده جهت‌های عرضی، گام شبکه و سطر ثابت‌های سوخت", ledger: A-320, note: "half slab with a reflective centre; trap = one pitch (77 mm, hrr.pitch); fuel = 2.5 pitches; water 243 mm (hrr.water_reflector_x_mm); transverse buckling from 600 + 2 x 80 mm and 5 x 81 + 2 x 80 mm (hrr.axial_reflector_savings_cm); EIR 10 % burnup row (hrr_xs2g); not the benchmark core"}
+  teaching_unc:
+    {value: {fuel_sa1: 0.02, s12_common: 0.015, s12_own: 0.005, d_common: 0.02, d_own: 0.01, water_sa1: 0.05, graphite: 0.05}, unit: "relative 1 sd", tag: c, name_fa: "عدم قطعیت‌های نسبی آموزشی ثابت‌های گروه سریع و ضریب‌های پخش (سهم مشترک هیدروژن و سهم ویژه هر ماده)", ledger: A-321, note: "magnitudes of the Appendix C resonance-integral and scattering uncertainties (1-2 %); the shared hydrogen part makes the fuel and water constants correlated; teaching values, not an evaluated covariance (U-161)"}
+  target:
+    {value: {dsa2_trap: 0.0002}, unit: "1/cm", tag: c, name_fa: "جذب حرارتی افزوده یک هدف همگن‌شده در تله تیغه آموزشی", ledger: A-322}
+  sampling:
+    {value: {n: 500, n_big: 4000, n_limits: 24000, seed: 20261121, eps_fd: 0.01, eps_op: 1.0e-4}, unit: "", tag: c, name_fa: "تعداد نمونه‌ها، دانه مولد عدد تصادفی و گام‌های نسبی تفاضل محدود", ledger: A-323}
+  lu177:
+    {value: {position: "flux trap", t_irr_d: 7.0, phi_rel_unc: 0.10, f_rel_unc: 0.25, g_rel_unc: 0.03, r_phi_f: 0.0, mass_mg: 1.0}, unit: "d, relative 1 sd, -, mg Lu-176", tag: c, name_fa: "ورودی‌های آموزشی مثال لوتسیم: مدت تابش، عدم قطعیت نسبی شار حرارتی، نسبت f و ضریب وستکات، همبستگی شار و f، جرم هدف", ledger: A-324, note: "phi_th is the mean over the trap of Chapter 10's hand-over (anl.bol.phi_th.trap_vol_avg.axial_avg, 1.589e14 since 2026-12-11), f is A-100 (spectra06, f = 23 in the trap); 10 % = a first round guess for a flux that rests on one published calculation: the three published calculations differ by up to 9 % among themselves and share the error of few-group diffusion theory; it is NOT a model error read from one reference, and the lesson sec-ch17-i-trap replaces it by the budget A-330; g 3 % = the Atlas/ENDF difference of the 20 C values; WE 17-2 neglects the capture in Lu-177 (U-160), the lesson sec-ch17-i-trap corrects it"}
+  trap_budget:
+    {value: {power_rel: 0.02, method_factor: 1.00, method_rel: 0.03, conversion_rel: 0.02, capture_rel: 0.30}, unit: "-, relative 1 sd", tag: c, name_fa: "بودجه آموزشی شار در تله شار و فعالیت لوتسیم ۱۷۷: عدم قطعیت نسبی توان، ضریب تصحیح روش و عدم قطعیت آن، تبدیل شار گروه حرارتی به شار حرارتی قراردادی، سطح مقطع گیراندازی لوتسیم ۱۷۷", ledger: A-330, note: "2 % power as in A-325; method_factor and method_rel rest on ch17.trap_monte_carlo: composition of the burned fuel 1.8 %, energy per fission 0.9 %, statistics 0.3 %, in quadrature 2.0 %, rounded up to 3 % for what was not tested (burnup map in three steps, control elements out, one library); conversion 2 %: the Monte Carlo gives n v0/phi_2 = 0.83 to 0.85 for the trap mean against 0.835 of Chapter 6 with f = 23 (0.857 with f = 40 until 2026-12-11); capture 30 % of the 1000 b of Chapter 25 (activation_ch25.sigma_lu177, tag c, U-240)"}
+  trap_monte_carlo:
+    {value: {phi2_centre: 2.4802e+14, phi2_centre_unc: 0.0062e+14, phi2_centre_square: 2.4407e+14, phi2_trap_mean: 1.7902e+14, phi2_trap_mean_unc: 0.0018e+14, phi2_fuel_mean: 4.0072e+13, centre_over_fuel: 6.1894, centre_over_fuel_unc: 0.015, square_over_trap_mean: 1.3633, k: 1.053, nv0_over_phi2_thermal: 0.83098, nv0_over_phi2_all: 0.84561, poison_trap_mean: 1.821e+14, epithermal_per_lethargy_mean: 6.3339e+12, u_composition: 0.018, u_energy_per_fission: 0.009, u_statistics: 0.003}, unit: "1/cm2/s (thermal group below 0.625 eV, mean over 60 cm height, 10 MW), -, relative 1 sd", tag: c, name_fa: "مونت‌کارلوی این کتاب برای قلب محک: شار حرارتی در مرکز تله شار، میانگین تله شار و میانگین سوخت، با خطای معیار آماری", ledger: A-331, note: "computed for this book (research/ch17-montecarlo, results-table.txt, 2026-12-11; shown with the tag (م) in the chapter): 4 runs of 20 million histories, continuous energy, ENDF/B-VIII.0, explicit plates, approximate burned fuel, start of cycle, control elements out; not a published value and not compared with a measurement. Shared with the published calculations: geometry, loading, power, energy per fission"}
+  onb:
+    {value: {z_frac: 0.5, fd: 0.955, f_dT: 1.68, unc: {P_rel: 0.02, flow_rel: 0.05, T_in_K: 1.0, p_bar: 0.05, gap_mm: 0.05, f_q_rel: 0.05, h_rel: 0.15, onb_rel: 0.10}}, unit: "-, -, -, (relative 1 sd or K, bar, mm)", tag: c, name_fa: "مدل آموزشی حاشیه آغاز جوشش هسته‌ای در نقطه داغ: کسر افزایش دمای کانال داغ تا نقطه داغ، کسر توان در سوخت، ضریب افزایش دمای کانال داغ و عدم قطعیت‌های ورودی‌ها", ledger: A-325, note: "f_dT = hcf_radial_local x hcf_engineering = 1.4 x 1.2; fd = 1 - hrr_safety13.moderator_direct_heating; hot spot at the midplane (half the hot-channel rise; chopped-cosine peak) with the full axial factor; uncertainties illustrative (h 15 %: spread of single-phase correlations; ONB 10 %); no limit or acceptance criterion is implied"}
+  tsat_points:
+    {value: {T_C: [113.44, 116.55], p_MPa: [0.16074, 0.17793]}, unit: "C, MPa", tag: b, name_fa: "دو نقطه منحنی اشباع آب در دو سوی ۱٫۷ بار (برای شیب دمای اشباع با فشار)", source: "NIST Chemistry WebBook, saturation properties of water (IAPWS-95), temperature increments, accessed 2026-11-21"}
+  experiments:
+    {value: {E1_name: "critical slab without trap", E1_dev: 0.004, E1_unc: 0.002, E2_name: "trap/fuel thermal flux ratio (foils)", E2_dev: -0.030, E2_unc: 0.020, E2_precise_dev: -0.010, E2_precise_unc: 0.005, E2_bad_dev: -0.150}, unit: "relative (E - C)/C and 1 sd", tag: c, name_fa: "دو آزمایش ساختگی برای معرف بودن و تنظیم داده: انحراف نسبی اندازه‌گیری از محاسبه و عدم قطعیت اندازه‌گیری", ledger: A-326, note: "synthetic numbers for teaching; no real measurement"}
+  collapse_toy:
+    {value: {sd: [0.03, 0.02, 0.05], corr: [[1.0, 0.6, 0.2], [0.6, 1.0, 0.5], [0.2, 0.5, 1.0]], w: [0.5, 0.3, 0.2]}, unit: "relative; reaction-rate shares", tag: c, name_fa: "کوواریانس اسباب‌بازی سه گروه ریز و سهم آهنگ واکنش هر گروه برای فشرده‌سازی به یک گروه", ledger: A-327}
+  shared_toy:
+    {value: {u_own: 0.01, u_common: 0.02}, unit: "relative 1 sd", tag: c, name_fa: "دو اندازه‌گیری اسباب‌بازی با عدم قطعیت مستقل و یک خطای مشترک بهنجارش", ledger: A-327}
+  fixed_toy:
+    {value: {sa1: 0.10, sa2: 0.05, c: 0.20, S: 1.0, sd: 0.01}, unit: "1/cm (per unit volume), source and detector in arbitrary units", tag: c, name_fa: "مسئله اسباب‌بازی دوخانه‌ای با چشمه ثابت: جذب هر خانه، ضریب تبادل، چشمه در خانه ۱ و آشکارساز در خانه ۲", ledger: A-327}
+  toy_cov:
+    {value: {sd: [0.01, 0.02, 0.015], corr: [[1.0, 0.5, 0.0], [0.5, 1.0, -0.3], [0.0, -0.3, 1.0]], S: [0.9, -0.85, 0.25], names: ["nuSf2", "Sa2", "S12"]}, unit: "relative", tag: c, name_fa: "ماتریس کوواریانس آموزشی سه ورودی و حساسیت‌های مثال ۱۷-۱", ledger: A-327}
+  k_budget:
+    {value: {u235_mass_rel: 0.005, plate_gap_mm: 0.05, temp_K: 2.0, model_rel: 0.015, mc_sd: 0.0003}, unit: "relative, mm, K, relative, -", tag: c, name_fa: "عدم قطعیت‌های آموزشی بودجه k: جرم اورانیم ۲۳۵ هر مجموعه، فاصله دو صفحه، دمای آب، مدل و آمار مونت‌کارلو", ledger: A-328, note: "illustrative manufacturing and model magnitudes; not a specification or tolerance of any fuel"}
+  bepu:
+    {value: {n_runs: [59, 93, 124], n_repeat: 2000, n_repeat_study: 20000, n_ref: 4000000, seed: 1741}, unit: "", tag: c, name_fa: "تعداد اجراها، تکرار آزمایش ویلکس و نمونه مرجع در مثال BEPU", ledger: A-329}

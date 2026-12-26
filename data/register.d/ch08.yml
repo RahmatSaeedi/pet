@@ -1,0 +1,56 @@
+# Chapter 8 overlay of the Homayoun register (merged by companion/homayoun/data.py).
+# Teaching values (tag c) carry ledger ids A-140 ... A-159 (CLAUDE.md "Parallel
+# chapter writing"). Benchmark geometry comes from the hrr group (tag b).
+
+slowing08:
+  title_fa: "مقدارهای فرضی آموزشی فصل ۸ (کندشدن نوترون و روش‌های چندگروهی)"
+  water_fraction:
+    {value: 0.57, unit: "", tag: c, name_fa: "کسر حجمی آب در مخلوط همگن هم‌ارز سلول سوخت همایون", ledger: A-140, note: "from hrr.pitch, plates_standard, plate_thickness, side_plate and element_size with a plate width of 66.5 mm; gaps between elements counted as water"}
+  al_fraction:
+    {value: 0.39, unit: "", tag: c, name_fa: "کسر حجمی آلومینیم هم‌ارز (چگالی 2.70) در همان مخلوط", ledger: A-140, note: "cladding, side plates and the Al of the UAlx-Al meat (72 wt% U, meat density about 6.1 g/cm3)"}
+  al_density:
+    {value: 2.70, unit: "g/cm3", tag: c, name_fa: "چگالی آلومینیم هم‌ارز", ledger: A-140}
+  water_density:
+    {value: 0.998, unit: "g/cm3", tag: c, name_fa: "چگالی آب در ۲۰ درجه", ledger: A-140}
+  temperature_K:
+    {value: 293.6, unit: K, tag: c, name_fa: "دمای مخلوط برای پهن‌شدگی دوپلر و میانگین ماکسولی", ledger: A-141, note: "kT = 0.0253 eV; cold clean state of the static benchmark (20 C)"}
+  doppler_hot_K:
+    {value: 600, unit: K, tag: c, name_fa: "دمای داغ سوخت در مقایسه دوپلر", ledger: A-141}
+  thermal_cutoff_eV:
+    {value: 0.625, unit: eV, tag: c, name_fa: "مرز حرارتی (انرژی برش) در حل کندشدن", ledger: A-142, note: "same value as the benchmark two-group boundary hrr_xs2g.group_boundary_eV (Ch 10)"}
+  four_group_bounds_eV:
+    {value: [2.0e+7, 8.21e+5, 5.53e+3, 0.625, 1.0e-5], unit: eV, tag: c, name_fa: "مرزهای ساختار چهارگروهی آموزشی", ledger: A-143}
+  fine_groups_per_decade:
+    {value: 4, unit: "", tag: c, name_fa: "تعداد گروه ریز در هر دهه انرژی (بالای مرز حرارتی)", ledger: A-144}
+  mesh_du_fine:
+    {value: 1.0e-4, unit: "", tag: c, name_fa: "گام لتارژی شبکه‌بندی فوق‌ریز در ناحیه تشدید", ledger: A-145}
+  mesh_du_coarse:
+    {value: 5.0e-3, unit: "", tag: c, name_fa: "گام لتارژی شبکه‌بندی فوق‌ریز بالای ناحیه تشدید", ledger: A-145}
+  mesh_split_eV:
+    {value: 1000, unit: eV, tag: c, name_fa: "مرز دو بخش شبکه‌بندی فوق‌ریز", ledger: A-145}
+  mc_histories:
+    {value: 20000, unit: "", tag: c, name_fa: "تعداد تاریخچه‌های مونت‌کارلو در هر کندکننده", ledger: A-146}
+  mc_seed:
+    {value: 8080, unit: "", tag: c, name_fa: "بذر مولد عدد تصادفی", ledger: A-146}
+  simplifications:
+    {value: "U-235 absorption and fission 1/v above the cut-off (no U-235 resonances); no U-238 fast fission or inelastic scattering; Al scattering constant (free-atom thermal value); isotropic scattering in the CM frame; free-atom moderator; one Maxwellian thermal group at the moderator temperature", unit: "", tag: c, name_fa: "ساده‌سازی‌های مدل طیف مخلوط همگن", ledger: A-147}
+  mismatch_water_fraction:
+    {value: 0.45, unit: "", tag: c, name_fa: "کسر حجمی آب مخلوط دوم (برای آزمون طیف وزن‌دهی نادرست)", ledger: A-148, note: "Al fraction raised to keep the same uranium"}
+  reflector_thickness_cm:
+    {value: [5, 10, 15, 20, 30, 40, 60], unit: cm, tag: c, name_fa: "ضخامت‌های بازتابنده در مقایسه کندکننده‌ها", ledger: A-149}
+  water_fraction_scan:
+    {value: [0.30, 0.40, 0.45, 0.50, 0.57, 0.65, 0.75], unit: "", tag: c, name_fa: "کسرهای آب در پیمایش مخلوط همگن (اورانیم ثابت، آلومینیم مکمل)", ledger: A-150}
+  buckling_scan_cm2:
+    {value: [0.0, 0.004, 0.008, 0.016], unit: "1/cm2", tag: c, name_fa: "کمانش‌های آزمون k چندگروهی (به‌علاوه کمانش قلب برهنه مثال ۸-۶)", ledger: A-151}
+  toy3_sig_a:
+    {value: [0.002, 0.012, 0.15], unit: "1/cm", tag: c, name_fa: "جذب سه گروه کتابخانه آموزشی (سریع، میانی، حرارتی)", ledger: A-152, note: "round numbers of the size of the HRR-like mixture; for the hand collapse of lesson h-collapse"}
+  toy3_sig_down:
+    {value: [0.06, 0.04], unit: "1/cm", tag: c, name_fa: "پراکندگی به گروه پایین‌تر در کتابخانه آموزشی (۱ به ۲، ۲ به ۳)", ledger: A-152}
+  toy3_nu_sig_f:
+    {value: [0.003, 0.010, 0.25], unit: "1/cm", tag: c, name_fa: "nu Sigma_f سه گروه کتابخانه آموزشی", ledger: A-152}
+  toy3_sig_tr:
+    {value: [0.25, 0.60, 2.0], unit: "1/cm", tag: c, name_fa: "سطح مقطع ترابرد سه گروه کتابخانه آموزشی", ledger: A-152}
+  slab_width_cm:
+    {value: 60.0, unit: cm, tag: c, name_fa: "پهنای برون‌یابی‌شده تیغه برهنه دوگروهی درس تکرار چشمه", ledger: A-153, note: "fresh-LEU EIR two-group constants hrr_xs2g.fuel_leu_bu0; 1-D, no transverse leakage"}
+  slab_cells:
+    {value: [15, 30, 60, 120], unit: "", tag: c, name_fa: "تعداد خانه‌های شبکه تیغه دوگروهی", ledger: A-153}

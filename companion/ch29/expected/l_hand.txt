@@ -1,0 +1,60 @@
+Cu-64 of one run and copper that was there before
+Cu-64 atoms ...................... 6.39e+14
+Cu-64 ug ......................... 0.0679
+atoms of 1 ppm copper ............ 1.55e+15
+per Cu-64 atom ................... 2.43
+over the Cu-63 made .............. 498
+GBq/umol, no carrier ............. 9.13e+03
+GBq/umol, rule ................... 9.09e+03
+GBq/umol, 12->9 .................. 8.23e+03
+GBq/umol, rule + 1 ppm ........... 2.66e+03
+First window foil at 50 uA (helium coefficient: teaching value)
+mean flux W/m2 ................... 2.334e+05
+mean over helium K ............... 233.4
+axis over helium K ............... 466.9
+mass under the spot mg ........... 16.3
+no helium, mean K/s .............. 2923
+Water target: MeV on the water, GBq/uA, GBq/kW (saturation)
+    8.00  3.32  415
+   10.00  4.90  490
+   11.00  5.53  503
+   12.00  6.08  506
+   13.00  6.55  504
+   14.00  6.97  498
+   17.26  8.10  469
+ceiling at 17 MeV, enrichment 0.97, GBq/uA .. 7.94
+atoms in 45.5 GBq of F-18 ........ 4.32e+14
+   ng ............................ 12.9
+hand saturation pressure at the water temperature, bar .. 21.9
+   IAPWS-IF97 .................... 20.8
+entrance: seconds from 30 C to 214 C .. 0.206
+Range in nitrogen, g/cm2
+    5.00 MeV  0.041
+    6.00 MeV  0.056
+    7.40 MeV  0.081
+    8.00 MeV  0.094
+   10.00 MeV  0.139
+   12.00 MeV  0.192
+   17.26 MeV  0.369
+Nickel, lower end by hand: E, sigma, S, sigma/S, sum, share
+    10.9  661.8  26.9  24.6   0.0 0.000
+     9.9  654.0  28.8  22.7  23.7 0.245
+     8.9  610.6  31.2  19.6  44.8 0.465
+     7.9  546.5  33.9  16.1  62.7 0.650
+     6.9  450.5  37.4  12.0  76.7 0.796
+     5.9  355.8  41.8   8.5  87.0 0.902
+     4.9  179.3  47.5   3.8  93.2 0.966
+     3.9   73.3  55.6   1.3  95.7 0.992
+     2.9   11.1  67.7   0.2  96.4 1.000
+nickel to 6.0 instead of 6.9 MeV: mass x .. 1.179
+   yield x ....................... 1.118
+Cu: gx 80.2  gz 2005.0  gb 128.6  q 5748.5
+    T1 28.4  T2 16.3  T3 30.7
+    T4 16.8
+Nb: gx 10.7  gz 268.5  gb 106.5  q 5748.5
+    T1 45.0  T2 9.0  T3 64.3
+    T4 11.1
+Gaussian beam outside the layer (1.5 x the spot) .. 0.050
+   on the outer third of the layer .. 0.086
+   outside the 12 mm water chamber .. 0.056
+recovery cost at which nickel recovery stops paying, EUR .. 590

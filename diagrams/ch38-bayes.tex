@@ -1,0 +1,13 @@
+% Chapter 38: prior and two posteriors of a pump failure rate. Data: ch38-bayes.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=64mm, xmin=0, xmax=10, ymin=0, ymax=0.62, xlabel={نرخ خرابی $\lambda$ ($10^{-5}$ بر ساعت)}, ylabel={چگالی احتمال}]
+    \addplot[sLimit] table[x=lam, y=prior, col sep=comma] {data/ch38-bayes.csv};
+    \addplot[s2] table[x=lam, y=one, col sep=comma] {data/ch38-bayes.csv};
+    \addplot[s1] table[x=lam, y=two, col sep=comma] {data/ch38-bayes.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.2,0.46) {پس از دو پرونده}; \node[note, text=cInk, anchor=west] at (axis cs:3.9,0.21) {پس از پرونده اول};
+    \node[note, text=cInk, anchor=west] at (axis cs:6.6,0.085) {پیشین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

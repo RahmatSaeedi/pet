@@ -1,0 +1,16 @@
+% Chapter 13: the prompt jump as a function of the step, exact and linear.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=-1, xmax=0.7, ymin=0, ymax=3,
+      xlabel={پله واکنش‌پذیری ($\$$)}, ylabel={توان پس از جهش، $n_+/n_0$},
+      xtick={-1,-0.5,0,0.5}, ytick={0,0.5,1,1.5,2,2.5,3}]
+    \addplot[s1, domain=-1:0.66, samples=80] {1/(1-x)};
+    \addplot[s2, domain=-1:0.7, samples=2] {1+x};
+    \fill[cInk] (axis cs:0,1) circle (1.8pt);
+    \node[note, text=cInk, anchor=east] at (axis cs:0.5,2.35) {دقیق: $1/(1-\rho_{\$})$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.28,1.25) {خطی: $1+\rho_{\$}$};
+    \node[note, anchor=south east] at (axis cs:-0.03,1.05) {نقطه تعادل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

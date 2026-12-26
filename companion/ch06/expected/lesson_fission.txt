@@ -1,0 +1,22 @@
+U-235 thermal fission energy release, ENDF/B-VIII.0 (MeV)
+term       MeV                              meaning
+----  --------  -----------------------------------
+EFR      169.1  kinetic energy of fission fragments
+ENP      4.828                      prompt neutrons
+END   0.008074                     delayed neutrons
+EGP      7.281                        prompt gammas
+EGD       6.33                       delayed gammas
+EB         6.5                        delayed betas
+ENU       8.75                            neutrinos
+ER       194.1                 total less neutrinos
+ET       202.8                 total energy release
+
+recoverable energy used (ER) ..... 194.077 MeV
+fissions per joule ............... 3.2160e+10 1/J
+benchmark convention (TECDOC-233) .. 3.10e+10 1/J
+energy per fission implied by it .. 201.3 MeV
+fission rate at 10 MW ............ 3.2160e+17 1/s
+neutrons born per second ......... 7.8142e+17 1/s
+alpha = sigma_g / sigma_f (2200 m/s) .. 0.1694
+U-235 fissioned per MWd .......... 1.0845 g
+U-235 destroyed per MWd (1+alpha) .. 1.2682 g

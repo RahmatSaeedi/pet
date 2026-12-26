@@ -1,0 +1,22 @@
+% Chapter 43: lesson d1: graph of zones; every line is one airlock (l_d1_gmp).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+\node[blk, minimum width=19mm, minimum height=9mm, inner sep=1mm, font=\footnotesize] (X) at (12.5,0) {بیرون};
+\node[blk, minimum width=19mm, minimum height=9mm, inner sep=1mm, font=\footnotesize] (S) at (9.9,0) {تحت نظارت};
+\node[blkWarn, minimum width=19mm, minimum height=9mm, inner sep=1mm, font=\footnotesize] (K) at (5.0,-1.7) {راهرو کنترل‌شده};
+\node[blkA, minimum width=19mm, minimum height=9mm, inner sep=1mm, font=\footnotesize] (D) at (7.4,1.3) {درجه $\mathrm D$};
+\node[blkA, minimum width=19mm, minimum height=9mm, inner sep=1mm, font=\footnotesize] (C) at (5.0,1.3) {درجه $\mathrm C$};
+\node[blkA, minimum width=19mm, minimum height=9mm, inner sep=1mm, font=\footnotesize] (B) at (2.6,0) {درجه $\mathrm B$};
+\node[blkA, minimum width=19mm, minimum height=9mm, inner sep=1mm, font=\footnotesize] (A) at (0,0) {درجه $\mathrm A$};
+\draw[cInkB, line width=1.6pt] (X) -- (S);
+\draw[cInkB, line width=1.6pt] (S) -- (K);
+\draw[cInkB, line width=1.6pt] (S) -- (D);
+\draw[cInkB, line width=1.6pt] (D) -- (C);
+\draw[cInkB, line width=1.6pt] (C) -- (B);
+\draw[cInkB, line width=1.6pt] (B) -- (A);
+\draw[cInkB, line width=1.6pt] (K) -- (B);
+\draw[flow, draw=c1] (12.2,0.75) -- (10.0,0.75) -- (7.9,2.1) -- (4.6,2.1) -- (2.7,0.75); \node[note, text=cInk] at (6.2,2.45) {کارکنان، چهار قفل};
+\draw[flow, draw=c2, dash pattern=on 5pt off 2.5pt] (0.2,-0.75) -- (2.5,-0.75) -- (4.0,-2.5) -- (6.2,-2.5) -- (9.7,-0.75) -- (12.4,-0.75); \node[note, text=cInk] at (5.1,-2.9) {محصول، چهار قفل};
+\end{tikzpicture}}
+\end{document}

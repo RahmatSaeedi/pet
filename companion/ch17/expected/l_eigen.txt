@@ -1,0 +1,24 @@
+eigen-decomposition of the 2 x 2 covariance (1e-6):
+closed form lambda1, lambda2 ..... 27.1352  5.4446
+numpy eigh lambda1, lambda2 ...... 27.1352  5.4446
+angle of q1 (degrees) ............ 11.60
+q1 ............................... (+0.9796, +0.2010)
+q2 ............................... (-0.2010, +0.9796)
+q1 . q2 .......................... +0.0e+00
+sd along q1, q2 (%) .............. 0.5209  0.2333
+S . q1, S . q2 ................... +0.6794  -1.0303
+var via eigen terms (1e-6) ....... 12.5250 + 5.7793
+sum = sandwich (1e-6) ............ 18.3044
+the same variance by independent component (1e-6, share):
+component               var  share
+------------------  -------  -----
+nu-bar U-235 (th)   15.6693  0.856
+sigma_f U-235 (th)   0.2667  0.015
+sigma_g U-235 (th)   2.2189  0.121
+sigma_g U-238 (th)   0.0083  0.000
+sigma_g Al-27 (th)   0.1237  0.007
+sigma_g H-1 (th)     0.0174  0.001
+
+a 'correlation matrix' with r12 = r13 = 0.9, r23 = -0.9:
+eigenvalues ...................... +1.9000  +1.9000  -0.8000
+a^T R a for a = (1, -1, -1) ...... -2.4000

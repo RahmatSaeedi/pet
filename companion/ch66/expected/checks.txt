@@ -1,0 +1,19 @@
+Chapter 66 checks: what each pair of routes differs by
+tstar: -4.247e-05 h  [same model, exact vs approximation]
+cyclelen: -4.547e-13 h  [same model, exact vs approximation]
+avail: +0.000e+00   [re-run]
+chain4: +2.220e-16   [consistency]
+chainsim: +2.726e-05   [same model, exact vs approximation]
+    n 20 batches x 40000 d, se 4.53e-04 (se of the simulated mean)
+fptmean: -8.000e-01 d  [same model, exact vs approximation]
+    n 20000 paths, se 6.04e-01 (se of the sample mean)
+fptsd: -5.985e-01 d  [same model, exact vs approximation]
+    n 20000 paths, se 6.56e-01 (se of the sample sd, kurtosis form)
+s62: +0.000e+00   [re-run]
+palm: -5.962e-04   [same model, exact vs approximation]
+    n 400 runs x 2000 failures, se 7.64e-04 (se of the lognormal estimator)
+wait: +1.083e-03 d  [same model, exact vs approximation]
+    n 5 seeds x 1e6 demands, se 1.68e-03 (se of the mean of five)
+weeks: +5.250e-04 wk  [same model, exact vs approximation]
+    n 40000 years, se 5.87e-03 (se of the mean)
+ebo: +0.000e+00   [re-run]

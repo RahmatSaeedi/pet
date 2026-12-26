@@ -1,0 +1,20 @@
+Highest energy in a uniform field, crossing by crossing, 40 kV
+(H-minus, one 45 deg dee: 1/8 turn inside, 7/8 turn outside)
+RF = h f0, start on the crest .... 2.446 MeV
+  reached at crossing ............ 80
+  formula sqrt(dT mc2/(pi h)) .... 2.445 MeV
+
+h = 4: best tuning, tracked ...... 6.92 MeV
+  first crossing late by ......... 78 deg
+  RF below h f0 by ............... 0.37 %
+  reached at crossing ............ 526
+  formula 2 sqrt(2 mc2 dT/(pi h)) .. 6.92 MeV
+  voltage factor for 18 MeV, best tuning .. 6.8
+  voltage factor for 18 MeV, RF = h f0, 90 deg rule .. 34.5
+h = 1: best tuning, tracked ...... 13.87 MeV
+  first crossing late by ......... 84 deg
+  RF below h f0 by ............... 0.73 %
+  reached at crossing ............ 1051
+  formula 2 sqrt(2 mc2 dT/(pi h)) .. 13.83 MeV
+  voltage factor for 18 MeV, best tuning .. 1.7
+  voltage factor for 18 MeV, RF = h f0, 90 deg rule .. 8.6

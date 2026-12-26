@@ -1,0 +1,10 @@
+state 0: grid up, DG ready ....... 9.9983e-01
+state 1: grid down, DG running ... 9.0035e-05
+state 2: blackout ................ 1.2805e-06
+state 3: grid up, DG failed ...... 7.9972e-05
+sum of probabilities ............. 1.0000000000
+RBD-style product, grid x (DG + standby) .. 1.2858e-06
+ratio Markov / product ........... 0.9959
+blackout hours per year, Markov .. 0.0112 h/a
+blackout events per year (rate into state 2) .. 2.804e-03 1/a
+mean time in one blackout ........ 4.0 h

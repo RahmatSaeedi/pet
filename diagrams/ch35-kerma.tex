@@ -1,0 +1,20 @@
+% Chapter 35: kerma is counted where the photon collides, absorbed dose where the electron stops.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \fill[c1!9] (0,-1.9) rectangle (9.6,1.9);
+  \draw[cInkB, line width=0.7pt] (0,-1.9) rectangle (9.6,1.9);
+  \draw[flow, draw=c2] (11.8,0.6) -- (6.4,0.6);
+  \node[note, anchor=south] at (10.8,0.7) {فوتون};
+  \fill[c5] (6.4,0.6) circle (2.2pt);
+  \draw[flowinfo, draw=c2] (6.4,0.6) -- (4.2,2.6);
+  \node[note, anchor=east] at (4.1,2.6) {فوتون پراکنده بیرون می‌رود};
+  \draw[c5, line width=1.2pt] (6.4,0.6) .. controls (5.6,0.1) and (4.8,0.2) .. (3.4,-0.9);
+  \foreach \p in {(5.9,0.25),(5.4,0.08),(4.9,0.0),(4.4,-0.2),(3.9,-0.5),(3.4,-0.9)} \draw[c5, line width=0.9pt] \p circle (2.6pt);
+  \node[note, text=cInk, anchor=west] at (6.6,-0.35) {کرما: انرژی‌ای که الکترون};
+  \node[note, text=cInk, anchor=west] at (6.6,-0.85) {این‌جا می‌گیرد};
+  \node[note, text=cInk, anchor=east] at (3.2,-0.7) {دز جذبی: انرژی‌ای که};
+  \node[note, text=cInk, anchor=east] at (3.2,-1.2) {در این راه می‌ماند};
+  \node[note] at (4.8,-2.3) {راه الکترون: حدود یک میلی‌متر در بافت، حدود یک متر در هوا};
+\end{tikzpicture}}
+\end{document}

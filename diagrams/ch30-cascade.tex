@@ -1,0 +1,27 @@
+% Chapter 30: true coincidence summing. Co-60 emits two photons in cascade
+% within picoseconds; if the detector also absorbs the second one, the pulse
+% lands in neither peak; it reaches the sum peak only if both photons
+% leave all their energy.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % level scheme
+  \draw[cInk, line width=1.0pt] (0,4) -- (2.6,4) node[right, text=cInk] {$2505.7$};
+  \draw[cInk, line width=1.0pt] (0,2) -- (2.6,2) node[right, text=cInk] {$1332.5$};
+  \draw[cInk, line width=1.0pt] (0,0) -- (2.6,0) node[right, text=cInk] {$0$};
+  \draw[c2, line width=1.1pt, -{Stealth[length=2mm]}] (1.0,4) -- (1.0,2) node[midway, left, text=cInk] {$\gamma_1\ 1173.2$};
+  \draw[c1, line width=1.1pt, -{Stealth[length=2mm]}] (1.6,2) -- (1.6,0) node[midway, right, text=cInk] {$\gamma_2\ 1332.5$};
+  \node[note] at (1.3,-0.7) {ترازهای $^{60}\mathrm{Ni}$ (keV)};
+  % detector and three outcomes
+  \begin{scope}[shift={(6.2,0)}]
+    \draw[cInk, line width=0.8pt, fill=c1!8] (0,0.3) rectangle (2.4,3.7);
+    \node[note] at (1.2,2.0) {آشکارساز};
+    \node[circle, fill=c3, inner sep=1.6pt] (s) at (-1.6,2.0) {};
+    \node[note, anchor=north] at (-1.6,1.8) {چشمه نزدیک};
+    \draw[c2, line width=1.0pt, -{Stealth[length=2mm]}] (s) -- (0.6,3.1);
+    \draw[c1, line width=1.0pt, -{Stealth[length=2mm]}] (s) -- (0.6,0.9);
+    \node[note, anchor=west, text width=46mm, align=right] at (2.8,3.0) {هر دو فوتون در یک تپ: شمارش از هر دو قله کم می‌شود. فقط اگر هر دو همه انرژی را بگذارند، به قله مجموع $2505.7$ می‌رود};
+    \node[note, anchor=west, text width=46mm, align=right] at (2.8,1.0) {فقط یکی جذب شود: شمارش در قله همان فوتون};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

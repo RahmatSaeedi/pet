@@ -1,0 +1,32 @@
+% Chapter 14: the heavy-metal chain on the chart of the nuclides. N grows to
+% the right, Z upward. Capture: one cell right. Beta decay: one up, one left.
+% Filled cells fission with thermal neutrons.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=19mm, y=17mm, font=\small,
+    nuc/.style={draw=cInkB, fill=white, minimum width=15mm, minimum height=10.5mm, line width=0.7pt, text=cInk, inner sep=1pt},
+    fis/.style={nuc, fill=c2!32, draw=c2, line width=1pt},
+    capture/.style={-{Stealth[length=2.2mm]}, line width=1pt, draw=c1},
+    betadec/.style={-{Stealth[length=2.2mm]}, line width=1pt, draw=c3, dash pattern=on 4pt off 2pt}]
+  \foreach \n in {143,...,148} \node[note] at (\n-143,-0.62) {\n};
+  \node[note] at (2.5,-0.98) {تعداد نوترون $N$};
+  \foreach \z/\e in {0/{۹۲ اورانیم},1/{۹۳ نپتونیم},2/{۹۴ پلوتونیم}} \node[note, anchor=east] at (-0.5,\z) {\e};
+  \node[fis] (u5) at (0,0) {$^{235}\mathrm U$};
+  \node[nuc] (u6) at (1,0) {$^{236}\mathrm U$};
+  \node[nuc, line width=1.4pt, draw=cInk] (u8) at (3,0) {$^{238}\mathrm U$};
+  \node[nuc] (u9) at (4,0) {$^{239}\mathrm U$};
+  \node[nuc] (np) at (3,1) {$^{239}\mathrm{Np}$};
+  \node[fis] (p9) at (2,2) {$^{239}\mathrm{Pu}$};
+  \node[nuc] (p0) at (3,2) {$^{240}\mathrm{Pu}$};
+  \node[fis] (p1) at (4,2) {$^{241}\mathrm{Pu}$};
+  \node[nuc] (p2) at (5,2) {$^{242}\mathrm{Pu}$};
+  \draw[capture] (u5) -- (u6); \draw[capture] (u8) -- (u9);
+  \draw[capture] (p9) -- (p0); \draw[capture] (p0) -- (p1); \draw[capture] (p1) -- (p2);
+  \draw[betadec] (u9) -- node[note, right, xshift=1mm] {واپاشی، $23.5\ \mathrm{min}$} (np);
+  \draw[betadec] (np) -- node[note, left, xshift=-1mm] {واپاشی، $2.36\ \mathrm{d}$} (p9);
+  % key
+  \draw[capture] (-0.4,-1.45) -- ++(0.45,0); \node[note, anchor=west] at (0.1,-1.45) {گیراندازی نوترون};
+  \draw[betadec] (1.75,-1.45) -- ++(0.45,0); \node[note, anchor=west] at (2.25,-1.45) {واپاشی بتا};
+  \node[fis, minimum width=7mm, minimum height=4.5mm] at (3.7,-1.45) {}; \node[note, anchor=west] at (3.95,-1.45) {با نوترون حرارتی می‌شکافد};
+\end{tikzpicture}}
+\end{document}

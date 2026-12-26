@@ -1,0 +1,21 @@
+% Chapter 60: one patient: which minutes take the room and which the scanner
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c4!22] (0.000,0) rectangle (1.425,0.9); \draw[c4, line width=0.7pt] (0.000,0) rectangle (1.425,0.9);
+  \node[text=cInk] at (0.713,0.45) {آماده‌سازی};
+  \fill[c5!22] (1.425,0) rectangle (1.900,0.9); \draw[c5, line width=0.7pt] (1.425,0) rectangle (1.900,0.9);
+  \fill[c1!22] (1.900,0) rectangle (7.600,0.9); \draw[c1, line width=0.7pt] (1.900,0) rectangle (7.600,0.9);
+  \node[text=cInk] at (4.750,0.45) {جذب، دراز کشیده در همان اتاق};
+  \fill[c2!22] (7.600,0) rectangle (11.875,0.9); \draw[c2, line width=0.7pt] (7.600,0) rectangle (11.875,0.9);
+  \node[text=cInk] at (9.738,0.45) {اتاق اسکن};
+  \draw[cInkB, line width=0.5pt] (1.663,0.9) -- (1.663,1.3) node[above, text=cInk] {تزریق، $5$ دقیقه};
+  \fill[cInkB!35] (7.600,-0.95) rectangle (8.360,-0.55); \draw[cInkB, line width=0.6pt] (7.600,-0.95) rectangle (8.360,-0.55); \node[text=cInk, anchor=west] at (8.440,-0.75) {نظافت اتاق، $8$ دقیقه};
+  \draw[dimline] (0,-1.35) -- (8.360,-1.35) node[midway, below, text=cInk] {اتاق جذب پر است: $88$ دقیقه};
+  \draw[dimline] (7.600,1.25) -- (11.875,1.25) node[midway, above, text=cInk] {نوبت اسکنر: $45$ دقیقه};
+  \node[font=\footnotesize, text=cInkB, anchor=north] at (0.000,-0.02) {$0$};
+  \node[font=\footnotesize, text=cInkB, anchor=north] at (1.900,-0.02) {$20$};
+  \node[font=\footnotesize, text=cInkB, anchor=north] at (7.600,-0.02) {$80$};
+  \node[font=\footnotesize, text=cInkB, anchor=north] at (11.875,-0.02) {$125$};
+\end{tikzpicture}}
+\end{document}

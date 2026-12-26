@@ -1,0 +1,18 @@
+% Chapter 39: decay after shutdown. Data: ch39-decay.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=60, ymin=1e-4, ymax=2, xlabel={زمان پس از خاموشی (روز)}, ylabel={نسبت فعالیت به فعالیت در لحظه خاموشی}, clip=true]
+    \addplot[s5] table[x=d, y=Kr88, col sep=comma] {data/ch39-decay.csv};
+    \addplot[s2] table[x=d, y=I133, col sep=comma] {data/ch39-decay.csv};
+    \addplot[s3] table[x=d, y=Xe133, col sep=comma] {data/ch39-decay.csv};
+    \addplot[s1] table[x=d, y=I131, col sep=comma] {data/ch39-decay.csv};
+    \addplot[s4] table[x=d, y=Cs137, col sep=comma] {data/ch39-decay.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.6,2.5e-4) {کریپتون ۸۸};
+    \node[note, text=cInk, anchor=west] at (axis cs:9.4,1.6e-3) {ید ۱۳۳};
+    \node[note, text=cInk, anchor=east] at (axis cs:42,1.6e-3) {زنون ۱۳۳};
+    \node[note, text=cInk, anchor=west] at (axis cs:44,4.6e-2) {ید ۱۳۱};
+    \node[note, text=cInk, anchor=north] at (axis cs:45,8e-1) {سزیم ۱۳۷};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

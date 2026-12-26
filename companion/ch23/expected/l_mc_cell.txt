@@ -1,0 +1,16 @@
+Photon Monte Carlo of the chapter: histories and energy check
+infinite ......................... 400,000  energy found: 1.0000
+lattice .......................... 800,000  energy found: 1.0000
+cylinder0 ........................ 2,400,000  energy found: 1.0000
+cylinder ......................... 2,400,000  energy found: 1.0000
+smeared .......................... 2,400,000  energy found: 1.0000
+plates ........................... 9,000,000  energy found: 1.0000
+trap_h ........................... 1,200,000  energy found: 1.0000
+capsule_TeO2 ..................... 9,000,000  energy found: 0.9994
+capsule_MoO3 ..................... 6,000,000  energy found: 0.9995
+capsule_Cu ....................... 9,000,000  energy found: 0.9999
+capsule_Lu2O3 .................... 15,000,000  energy found: 1.0000
+
+Who absorbs the photon energy (share of what is born in the core)
+endless plates: water, Al, meat .. 0.194, 0.255, 0.550
+smeared mixture: water ........... 0.202

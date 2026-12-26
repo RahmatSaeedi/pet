@@ -1,0 +1,18 @@
+% Chapter 31: transmission of a bismuth filter. Data: data/ch31-bi.csv (figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=0, xmax=16, ymin=0.00001, ymax=2, xlabel={ضخامت بیسموت (سانتی‌متر)},
+      ylabel={کسر عبوری}]
+    \addplot[draw=none, name path=A] table[x=t, y=nbest, col sep=comma] {data/ch31-bi.csv};
+    \addplot[draw=none, name path=B] table[x=t, y=nworst, col sep=comma] {data/ch31-bi.csv};
+    \addplot[c1!18] fill between[of=A and B];
+    \addplot[s1] table[x=t, y=nbest, col sep=comma] {data/ch31-bi.csv};
+    \addplot[s3] table[x=t, y=nworst, col sep=comma] {data/ch31-bi.csv};
+    \addplot[s2] table[x=t, y=g, col sep=comma] {data/ch31-bi.csv};
+    \node[note, anchor=north] at (axis cs:12.6,0.82) {نوترون، فقط جذب};
+    \node[note, anchor=north] at (axis cs:12.6,0.011) {نوترون، جذب و همه پراکندگی};
+    \node[note, anchor=east] at (axis cs:8.2,0.0016) {فوتون $1$ مگاالکترون‌ولت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

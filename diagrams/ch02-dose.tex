@@ -1,0 +1,21 @@
+% Chapter 2: hand bounds on the mean whole-body dose of 250 MBq FDG (no
+% excretion) and the published effective dose on three bases.
+% Numbers: companion/ch02/expected/dosebound.txt, we5_dose.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \def\u{1.75}
+  \fill[cMuted!25, draw=cMuted] ({1.23*\u},-0.25) rectangle ({6.24*\u},0.25);
+  \draw[cInkB, -{Latex[length=2mm]}] (0,-1.1) -- ({7.1*\u},-1.1);
+  \foreach \i in {0,...,7} \draw[cInkB] ({\i*\u},-1.1) -- ++(0,-0.1) node[below, text=cInkB, font=\footnotesize] {$\i$};
+  \node[text=cInkB, font=\footnotesize] at ({3.5*\u},-1.9) {نوار: دز جذبی میانگین (میلی‌گری)؛ نقطه‌ها: دز مؤثر (میلی‌سیورت)};
+  \draw[cInkB, line width=0.5pt] ({1.23*\u},0.25) -- ++(0,0.5); \node[text=cInk, anchor=south, align=center] at ({1.23*\u},0.75) {فقط پوزیترون};
+  \draw[cInkB, line width=0.5pt] ({6.24*\u},0.25) -- ++(0,0.5); \node[text=cInk, anchor=south, align=center] at ({6.24*\u},0.75) {پوزیترون و همه فوتون‌ها};
+  \draw[c2, line width=3pt] ({3.98*\u},0) -- ({4.75*\u},0);
+  \fill[c2] ({4.75*\u},0) circle (0.14); \fill[c2] ({3.98*\u},0) circle (0.08); \fill[c2] ({4.25*\u},0) circle (0.08);
+  \node[text=cInk, anchor=south] at ({4.45*\u},0.75) {دز مؤثر: $4.75$};
+  \draw[cInkB, line width=0.5pt] ({4.75*\u},0.16) -- ({4.65*\u},0.75);
+  \fill[c3] ({2.38*\u},0) circle (0.14); \draw[cInkB, line width=0.5pt] ({2.38*\u},0.16) -- ++(0,0.59);
+  \node[text=cInk, anchor=south] at ({2.55*\u},0.75) {نصف فعالیت: $2.4$};
+\end{tikzpicture}}
+\end{document}

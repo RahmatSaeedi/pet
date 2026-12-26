@@ -1,0 +1,17 @@
+% Chapter 31: irradiation, wait and count of the Mn-56 sample and standard. Data: data/ch31-timeline.csv (figs.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=61, ymin=0, ymax=2.7, xlabel={زمان از آغاز تابش (دقیقه)},
+      ylabel={فعالیت (درصد اشباع)}, height=62mm]
+    \addplot[draw=none, fill=c1!18] coordinates {(30,0)(30,2.35)(40,2.35)(40,0)} \closedcycle;
+    \addplot[draw=none, fill=c2!18] coordinates {(50,0)(50,2.35)(60,2.35)(60,0)} \closedcycle;
+    \addplot[draw=none, fill=cFill] coordinates {(0,0)(0,2.35)(5,2.35)(5,0)} \closedcycle;
+    \addplot[sInk] table[x=t, y=a, col sep=comma] {data/ch31-timeline.csv};
+    \node[note] at (axis cs:2.5,2.52) {تابش $S$};
+    \node[note] at (axis cs:17.5,2.3) {انتظار $D$};
+    \node[note] at (axis cs:35,2.52) {شمارش نمونه $C$};
+    \node[note] at (axis cs:55,2.52) {شمارش استاندارد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 9: capture cross section of U-238 around the first resonance at
+% three temperatures. Data: data/ch09-resonance.csv (companion/ch09/resint.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, ymode=log, xmin=6.2, xmax=7.15, ymin=10, ymax=4e4, height=64mm,
+      xlabel={انرژی نوترون (eV)}, ylabel={سطح مقطع گیراندازی (بارن)},
+      xtick={6.2,6.4,6.6,6.8,7.0}, ytick={10,100,1000,10000}]
+    \addplot[s1] table[x=E, y=t0, col sep=comma] {data/ch09-resonance.csv};
+    \addplot[s2] table[x=E, y=t293, col sep=comma] {data/ch09-resonance.csv};
+    \addplot[s5] table[x=E, y=t1000, col sep=comma] {data/ch09-resonance.csv};
+    \node[note, anchor=west, text=cInk] at (axis cs:6.70,2.0e4) {$0\ \mathrm{K}$: بلند و باریک};
+    \node[note, anchor=east, text=cInk] at (axis cs:6.585,7.5e3) {$293\ \mathrm{K}$};
+    \draw[cInkB, line width=0.4pt] (axis cs:6.59,7.0e3) -- (axis cs:6.645,6.2e3);
+    \node[note, anchor=west, text=cInk] at (axis cs:6.80,1.6e3) {$1000\ \mathrm{K}$: کوتاه و پهن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

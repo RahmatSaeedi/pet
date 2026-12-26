@@ -1,0 +1,17 @@
+% Chapter 69: lesson f-conf: chance of being finished by a day
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=66mm, xmin=300, xmax=640, ymin=0, ymax=1.05, xlabel={روز پس از سفارش}, ylabel={احتمال تمام شدن}]
+    \addplot[s1] table[col sep=comma, x=t, y=r0] {data/ch69-dates.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=r6] {data/ch69-dates.csv};
+    \draw[sLimit] (axis cs:300,0.8) -- (axis cs:640,0.8);
+    \draw[sLimit] (axis cs:422,0) -- (axis cs:422,0.5);
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(422,0.235) (422,0.435) (486.2,0.8) (516.9,0.8)};
+    \node[note, text=cInk, anchor=south] at (axis cs:422,0.5) {روز برنامه};
+    \node[note, text=cInk, anchor=south east] at (axis cs:484,0.82) {مستقل: روز $486$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:520,0.78) {همبستگی $0.6$: روز $517$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:385,0.27) {علت مشترک}; \node[note, text=cInk, anchor=north west] at (axis cs:432,0.2) {مستقل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

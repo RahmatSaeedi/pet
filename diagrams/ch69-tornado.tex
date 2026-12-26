@@ -1,0 +1,32 @@
+% Chapter 69: lesson d-tornado: one input at a time
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \draw[draw=c1, fill=c1!22, line width=0.7pt] (0.84,-0.20) rectangle (9.60,0.20);
+  \node[font=\footnotesize, anchor=east, text=cInk] at (0.4,-0.00) {تقاضا};
+  \node[font=\footnotesize, anchor=west, text=cInk] at (10.0,-0.00) {$-40$ تا $+60\,\%$};
+  \draw[draw=c1, fill=c1!22, line width=0.7pt] (2.97,-0.90) rectangle (5.01,-0.50);
+  \node[font=\footnotesize, anchor=east, text=cInk] at (0.4,-0.70) {هزینه ثابت سالانه};
+  \node[font=\footnotesize, anchor=west, text=cInk] at (10.0,-0.70) {$\pm20\,\%$};
+  \draw[draw=c1, fill=c1!22, line width=0.7pt] (3.00,-1.60) rectangle (4.99,-1.20);
+  \node[font=\footnotesize, anchor=east, text=cInk] at (0.4,-1.40) {سرمایه};
+  \node[font=\footnotesize, anchor=west, text=cInk] at (10.0,-1.40) {$\pm30\,\%$};
+  \draw[draw=c1, fill=c1!22, line width=0.7pt] (3.73,-2.30) rectangle (4.48,-1.90);
+  \node[font=\footnotesize, anchor=east, text=cInk] at (0.4,-2.10) {عمر};
+  \node[font=\footnotesize, anchor=west, text=cInk] at (10.0,-2.10) {$15$ تا $25$ سال};
+  \draw[draw=c1, fill=c1!22, line width=0.7pt] (3.29,-3.00) rectangle (3.99,-2.60);
+  \node[font=\footnotesize, anchor=east, text=cInk] at (0.4,-2.80) {نرخ تنزیل};
+  \node[font=\footnotesize, anchor=west, text=cInk] at (10.0,-2.80) {$0.05$ تا $0.08$};
+  \draw[draw=c1, fill=c1!22, line width=0.7pt] (3.92,-3.70) rectangle (4.14,-3.30);
+  \node[font=\footnotesize, anchor=east, text=cInk] at (0.4,-3.50) {دسترس‌پذیری};
+  \node[font=\footnotesize, anchor=west, text=cInk] at (10.0,-3.50) {$0.90$ تا $0.98$};
+  \draw[draw=c1, fill=c1!22, line width=0.7pt] (3.89,-4.40) rectangle (4.10,-4.00);
+  \node[font=\footnotesize, anchor=east, text=cInk] at (0.4,-4.20) {هزینه متغیر};
+  \node[font=\footnotesize, anchor=west, text=cInk] at (10.0,-4.20) {$\pm25\,\%$};
+  \draw[cInk, line width=0.8pt] (3.99,0.45) -- (3.99,-4.6);
+  \node[note, text=cInk, anchor=south] at (3.99,0.5) {$899$};
+  \node[note, anchor=south] at (10.9,0.35) {بازه ورودی};
+  \draw[cRule, line width=0.6pt] (1,-4.7) -- (9.7,-4.7); \foreach \x/\v in {1/600,3/800,5/1000,7/1200,9/1400} \node[font=\footnotesize, text=cMuted, anchor=north] at (\x,-4.75) {$\v$};
+  \node[note] at (5.3,-5.6) {هزینه هر دوز (واحد)};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,27 @@
+balance.loop_temperature_rise              8.674263e+00 K
+balance.loop_mass_flow                     2.758261e+02 kg/s
+exchanger.effectiveness_design             5.202190e-01 1
+exchanger.NTU_design                       9.956871e-01 1
+exchanger.UA_required                      1.147862e+06 W/K
+exchanger.plates_required                  2.470000e+02 1
+pool.heat_up_time_constant                 6.639676e+02 s
+pump.throttle_head_at_design               6.161965e+00 m
+hammer.wave_speed                          1.187954e+03 m/s
+hammer.joukowsky_rise                      4.635566e+06 Pa
+coast.flow_time_constant                   1.477672e+01 s
+flywheel.disc_radius                       4.385389e-01 m
+flywheel.disc_mass                         5.199766e+02 kg
+flywheel.centre_stress                     1.495858e+07 Pa
+drain.time_to_quarter_head                 4.563889e+02 s
+siphon.crest_pressure                      5.820069e+04 Pa
+siphon.maximum_crest_height                6.295712e+00 m
+boiloff.energy_to_uncover                  3.180364e+11 J
+layer.bulk_richardson_number               4.298447e+01 1
+layer.gradient_richardson_number           5.731263e+00 1
+layer.holding_power                        1.052019e+04 W
+plume.buoyancy_flux_after_trip             1.141623e-04 m4/s3
+n16.pipe_inventory                         5.424820e+12 Bq
+n16.decay_tank_factor_plug                 2.929465e-03 1
+n16.decay_tank_factor_mixed                1.463500e-01 1
+n16.decay_tank_factor_cells                1.251426e-02 1
+n16.surface_kerma_per_concentration        7.745974e-01 uGy/h per Bq/cm3

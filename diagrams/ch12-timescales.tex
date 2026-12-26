@@ -1,0 +1,45 @@
+% Chapter 12: times of one generation on a logarithmic axis (1e-14 s to 1e3 s).
+% Prompt emission (order 1e-14 s), slowing down in water (about 1 us, Ch 8),
+% thermal lifetime in the fuel cell 22.7 us and in water 204 us, generation
+% time 43.74 us, and the mean lives 1/lambda_i of the six ANL groups.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \def\sc{0.74}
+  \fill[c1!7] (-14.4*\sc,-0.02) rectangle (-3.3*\sc,0.62);
+  \fill[c4!8] (-0.95*\sc,-0.02) rectangle (2.3*\sc,0.62);
+  \draw[line width=0.8pt, cInkB, -{Stealth[length=2mm]}] (-14.4*\sc,0) -- (3.3*\sc,0);
+  \foreach \d in {-14,-12,...,2} {
+    \draw[cRule, line width=0.5pt] (\d*\sc,0) -- (\d*\sc,-0.12);
+    \node[note, anchor=north] at (\d*\sc,-0.14) {$10^{\d}$};
+  }
+  \node[note, anchor=north] at (-5*\sc,-0.75) {زمان (ثانیه)، محور لگاریتمی};
+  \node[note, anchor=south, text=cInk] at (-11*\sc,0.12) {\textbf{نوترون آنی}};
+  % prompt emission
+  \fill[c1] (-14*\sc,0) circle (2pt);
+  \draw[cInkB, line width=0.4pt] (-14*\sc,0.05) -- (-14*\sc,1.05);
+  \node[note, anchor=south, text width=24mm] at (-13.3*\sc,1.05) {گسیل از پاره شکافت\\ حدود $10^{-14}\ \mathrm{s}$};
+  % slowing down
+  \fill[c1] (-6*\sc,0) circle (2pt);
+  \draw[cInkB, line width=0.4pt] (-6*\sc,0.05) -- (-8.6*\sc,1.05);
+  \node[note, anchor=south, text width=22mm] at (-9.1*\sc,1.05) {کندشدن در آب\\ حدود $1\ \mu\mathrm{s}$};
+  % lifetimes
+  \fill[c1] (-4.644*\sc,0) circle (2pt);
+  \fill[c2] (-4.359*\sc,0) circle (2.6pt);
+  \fill[c1] (-3.690*\sc,0) circle (2pt);
+  \draw[cInkB, line width=0.4pt] (-4.644*\sc,0.05) -- (-5.35*\sc,1.05);
+  \node[note, anchor=south, text width=20mm] at (-5.65*\sc,1.05) {عمر حرارتی\\ در سلول سوخت\\ $22.7\ \mu\mathrm{s}$};
+  \draw[cInkB, line width=0.4pt] (-4.359*\sc,0.05) -- (-3.7*\sc,2.75);
+  \node[note, anchor=south, text=cInk] at (-3.5*\sc,2.75) {\textbf{زمان نسل نوترون‌های آنی}\\ \textbf{قلب همایون}\\ \mbox{$\Lambda=43.74\ \mu\mathrm{s}$}};
+  \draw[cInkB, line width=0.4pt] (-3.690*\sc,0.05) -- (-2.5*\sc,1.05);
+  \node[note, anchor=south, text width=18mm] at (-2.2*\sc,1.05) {عمر حرارتی\\ در آب\\ $204\ \mu\mathrm{s}$};
+  % groups
+  \foreach \x/\i in {-0.586/۶,-0.146/۵,0.506/۴,0.933/۳,1.499/۲,1.896/۱} {
+    \fill[c4] (\x*\sc,0) circle (2pt);
+    \node[note, anchor=south] at (\x*\sc,0.08) {\scriptsize \i};
+  }
+  \node[note, anchor=south, text width=34mm, text=cInk] at (1.0*\sc,0.75) {\textbf{عمر میانگین پیش‌سازها}\\ گروه ۶ تا گروه ۱:\\ $0.26$ تا $79\ \mathrm{s}$};
+  \draw[dimline] (-4.359*\sc,-1.45) -- (-0.586*\sc,-1.45);
+  \node[note, anchor=north] at (-2.47*\sc,-1.5) {عمر میانگین کوتاه‌عمرترین گروه هم $5900$ برابر $\Lambda$ است};
+\end{tikzpicture}}
+\end{document}

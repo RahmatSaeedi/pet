@@ -1,0 +1,17 @@
+Pool temperature with no heat removal at all (adiabatic)
+t          E MJ    T C
+------  -------  -----
+1 h       576.7  38.69
+10 h     2710.5  41.27
+1 d      4722.6  43.69
+3 d      9244.4  49.14
+1 week  15266.0  56.39
+time for +10 K (adiabatic) ....... 60.22 h
+time for +30 K (adiabatic) ....... 416.11 h
+time for +62 K (adiabatic) ....... 2907.56 h
+doubling the time multiplies the RISE by (summation; Way-Wigner):
+  1 h -> 2 h ..................... 1.621; 1.675
+  12 h -> 24 h ................... 1.550; 1.613
+  1 d -> 2 d ..................... 1.531; 1.585
+  3.5 d -> 7 d ................... 1.505; 1.510
+  pure t^0.8 law, 2^0.8 .......... 1.741

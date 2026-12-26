@@ -1,0 +1,26 @@
+time needed to leave the sample room
+smoke detection .................. 24.56 s
+alarm and verification ........... 30.0 s
+pre-movement ..................... 60.0 s
+walk 18 m at 1.2 m/s ............. 15.00 s
+queue at a 0.9 m door, 8 people .. 6.84 s
+RSET without a monitor ........... 136.40 s
+personnel monitor in series: 8 x 20 s .. 160.0 s
+RSET with the monitor in the path .. 296.40 s
+
+time to 2.0 m of the four ways (small fire), and the growing fires
+case    time to 2 m s  minus needed s
+------  -------------  --------------
+A                88.5           -47.9
+B               149.5            13.1
+C               149.5            13.1
+D                77.5           -58.9
+fast             72.0           -64.4
+medium           96.4           -40.0
+
+detection part of RSET ........... 18.0 %
+pre-movement part of RSET ........ 44.0 %
+travel + queue part .............. 16.0 %
+RSET if heat detection (RTI 50) replaces smoke .. 251.9 s
+people x2: queue ................. 13.68 s
+door 1.8 m: queue ................ 3.42 s

@@ -1,0 +1,14 @@
+% Chapter 20: gain of a damped oscillator against the frequency ratio, damping ratio 0.02. Data: diagrams/data/ch20-resonance.csv (lessons_hij.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmin=0, xmax=3, ymin=0.05, ymax=45, ymode=log,
+      xlabel={نسبت بسامد نیرو به بسامد طبیعی $\eta=\omega/\omega_1$}, ylabel={نسبت دامنه به خیز ایستا},
+      xtick={0,0.5,1,1.5,2,2.5,3}, ytick={0.1,1,10}, yticklabels={$0.1$,$1$,$10$}]
+    \addplot[s1] table[x=r, y=a, col sep=comma] {data/ch20-resonance.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.06,25) {تشدید: $1/(2\zeta)=25$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.03,1.3) {بسامد نیرو کم: $\approx1$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:1.95,0.5) {بسامد نیرو زیاد: $\approx1/\eta^2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

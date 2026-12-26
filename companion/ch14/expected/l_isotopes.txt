@@ -1,0 +1,16 @@
+Isotope schedule against the operating cycle (teaching)
+Lu-177 half-life ................. 6.644 d
+Mo-99 half-life .................. 65.924 h
+Lu-177 saturation after 14 d ..... 0.7679
+Mo-99 saturation after 6 d ....... 0.7800
+trap centre phi2 BOL (ANL, axial avg) .. 2.5852e+14
+trap centre phi2 EOL (ANL, axial avg) .. 2.6352e+14
+EOL/BOL .......................... 1.0193
+decay over one outage: Lu-177 .... 0.4818
+decay over one outage: Mo-99 ..... 0.1709
+days per year without power ...... 54.2 d
+cycle + outage ................... 47.14 d
+next whole number of weeks ....... 7
+extra full-power days needed ..... 1.86 d
+extra excess reactivity needed ... 90 pcm
+ANL EOL excess (rods withdrawn) .. 142 pcm

@@ -1,0 +1,25 @@
+Gravity drain-down through a pipe of 0.20 m, K = 2.5, outlet below the level
+pipe area ........................ 314.2 cm2
+pool area / pipe area ............ 763.9
+
+start head h0   flow m3/s   speed m/s   fall rate mm/s
+      2.0      0.1052       3.35         4.38
+      5.0      0.1663       5.29         6.93
+      8.0      0.2103       6.70         8.76
+     10.0      0.2352       7.49         9.80
+
+outlet at depth zb below the normal level (the drain stops at the outlet)
+zb m   volume lost m3   t to lose 50 %   t to lose 90 %   t to lose 99 %
+ 2.0         48.0          4.46 min        10.40 min        13.69 min
+ 5.0        120.0          7.05 min        16.45 min        21.65 min
+ 8.0        192.0          8.91 min        20.80 min        27.38 min
+
+zb = 2 m, h0 to h0/4 (level falls 1.5 m) .. 7.61 min
+Euler 0.05 s, same fall .......... 7.61 min
+water left above the core top (zb = 2) .. 6.50 m
+
+the same outlet, but the pipe is also a siphon (full down to depth zd)
+drop height zd below the level   speed m/s   flow m3/s   fall mm/s
+                 3.0        4.10      0.1288        5.37
+                 6.0        5.80      0.1822        7.59
+                 9.0        7.10      0.2231        9.30

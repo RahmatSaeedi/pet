@@ -1,0 +1,14 @@
+net counts 208.37 keV ............ 566325
+net counts 378.50 keV ............ 769
+eps(208.37), eps(378.50) ......... 0.01501, 0.00890
+isomer activity from 378.5 keV ... 163.2 Bq
+isomer counts inside 208.37 peak .. 2443.9
+isomer share of the 208.37 peak .. 0.00432
+A(Lu-177) ignoring the isomer .... 201298.4 Bq
+A(Lu-177) after subtraction ...... 200429.8 Bq
+bias if ignored (base: corrected) .. +0.00433
+decay-in-count factor ............ 1.001087
+A(Lu-177) at count start ......... 200647.6 Bq
+true A used to make the data ..... 200000.0 Bq
+u(N378)/N378 counting ............ 0.0361
+u(isomer counts)/N208 (counting+eps) .. 0.000157

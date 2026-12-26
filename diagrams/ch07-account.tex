@@ -1,0 +1,37 @@
+% Chapter 7, end of the summary: where 100 neutrons of the paper core end,
+% without a reflector (flux zero on the surface) and with the 8 cm margins of
+% the benchmark. The split into fast and thermal is drawn for the bare core
+% only; with a reflector the net thermal current points into the core.
+% Numbers: companion/ch07/expected/lesson_pictures.txt (first table) and
+% expected/lesson_h_split.txt (net currents, water all round).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \newcommand{\waffle}[5]{% x-shift, fast, total leak, title, colour of the first part
+    \begin{scope}[shift={(#1,0)}]
+      \foreach \i in {0,...,99}{
+        \pgfmathtruncatemacro{\r}{int(\i/10)} \pgfmathtruncatemacro{\q}{mod(\i,10)}
+        \ifnum\i<#2 \fill[#5] (\q*0.42,-\r*0.42) circle (4.2pt);
+        \else\ifnum\i<#3 \fill[c4] (\q*0.42,-\r*0.42) circle (4.2pt);
+        \else \fill[c1!35] (\q*0.42,-\r*0.42) circle (4.2pt);\fi\fi}
+      \node[note, text=cInk, anchor=south, align=center] at (1.89,0.35) {#4};
+    \end{scope}}
+  \waffle{6.9}{39}{41}{قلب برهنه، شار صفر در سطح\\ نشت خالص: ۴۱ از ۱۰۰}{c2}
+  \waffle{0}{28}{28}{قلب با بازتابنده\\ نشت خالص: ۲۸ از ۱۰۰}{c3}
+  % key
+  \fill[c2] (11.0,-4.75) circle (4.2pt); \node[note, anchor=east] at (10.8,-4.75) {نشت نوترون سریع};
+  \fill[c4] (11.0,-5.35) circle (4.2pt); \node[note, anchor=east] at (10.8,-5.35) {نشت نوترون حرارتی};
+  \fill[c1!35] (7.6,-4.75) circle (4.2pt); \node[note, anchor=east] at (7.4,-4.75) {جذب در قلب};
+  \fill[c3] (7.6,-5.35) circle (4.2pt); \node[note, anchor=east] at (7.4,-5.35) {نشت خالص};
+  % net currents through the surface of the reflected core
+  \begin{scope}[shift={(0,-5.05)}]
+    \draw[draw=cInkB, line width=0.9pt] (1.2,0.62) -- (1.2,-0.62);
+    \node[note, anchor=south] at (0.55,0.58) {قلب};
+    \node[note, anchor=south] at (1.95,0.58) {بازتابنده};
+    \draw[-{Stealth[length=2.2mm]}, draw=c2, line width=1.6pt] (0.35,0.28) -- (2.15,0.28);
+    \node[note, text=c2, anchor=west] at (2.25,0.28) {سریع: ۳۳ به بیرون};
+    \draw[-{Stealth[length=2.2mm]}, draw=c4, line width=1.1pt] (2.15,-0.28) -- (0.35,-0.28);
+    \node[note, text=c4, anchor=west] at (2.25,-0.28) {حرارتی: ۶ به درون};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

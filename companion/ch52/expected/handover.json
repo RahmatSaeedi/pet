@@ -1,0 +1,170 @@
+{
+ "load.class_1.demand_kW": {
+  "value": 44.7,
+  "unit": "kW",
+  "note": "sum of P x demand factor over class 1; 20 loads of the register list A-1022 (c) plus two loads computed from Chapter 22 pump A-422 (c) and the book's HRR coolant flow (b, TECDOC-643 G-0)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "load.classes_1_to_3.demand_kW": {
+  "value": 383.9291279518444,
+  "unit": "kW",
+  "note": "sum of P x demand factor over classes 1-3; 20 loads of the register list A-1022 (c) plus two loads computed from Chapter 22 pump A-422 (c) and the book's HRR coolant flow (b, TECDOC-643 G-0)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "load.classes_1_to_3.demand_kVA": {
+  "value": 440.9471803040644,
+  "unit": "kVA",
+  "note": "complex (vector) sum of P and Q over classes 1-3, not the sum of each load's kVA; 20 loads of the register list A-1022 (c) plus two loads computed from Chapter 22 pump A-422 (c) and the book's HRR coolant flow (b, TECDOC-643 G-0)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "load.all_classes.demand_kVA": {
+  "value": 761.4802594927221,
+  "unit": "kVA",
+  "note": "complex sum over all four teaching classes; 20 loads of the register list A-1022 (c) plus two loads computed from Chapter 22 pump A-422 (c) and the book's HRR coolant flow (b, TECDOC-643 G-0)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "diesel.classes_1_3.selected_size_kVA": {
+  "value": 630.0,
+  "unit": "kVA",
+  "note": "smallest size of the teaching menu not below the larger of the kW and kVA needs, 527.9 kVA; margin 1.1, pf 0.8, X''d 0.15 pu on the machine rating, largest motor 55 kW with locked-rotor multiple 6 (all c, A-1023, A-1031)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "diesel.classes_1_3.start_dip_pct": {
+  "value": 8.851408983375444,
+  "unit": "%",
+  "note": "S_start / (S_start + S_g / X''d) with S_start 407.9 kVA and no preload, size 630 kVA; margin 1.1, pf 0.8, X''d 0.15 pu on the machine rating, largest motor 55 kW with locked-rotor multiple 6 (all c, A-1023, A-1031); compared in the lesson with a 15 % classroom threshold which is not any equipment's limit",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "diesel.classes_1_3.fuel_24h_L": {
+  "value": 2487.860749127952,
+  "unit": "L",
+  "note": "classes 1-3 demand 383.9 kW x 24 h x 0.27 L/kWh (c, A-1031, A-1037); constant specific consumption is an assumption",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "ups.ac_loads.peak_S_kVA": {
+  "value": 104.52631578947368,
+  "unit": "kVA",
+  "note": "average S of it_comms, cyc_control, scanner with the scanner's average replaced by its pulse S 90 kVA (c, A-1022, A-1025); ASSUMPTION: the second scanner draws nothing in those three seconds; at its own average the peak is 112.1 kVA and the chosen size does not change",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "ups.ac_loads.selected_size_kVA": {
+  "value": 120.0,
+  "unit": "kVA",
+  "note": "smallest size of the teaching menu (A-1032, c) not below the peak 104.53 kVA",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "battery.ups_ac_loads.design_capacity_Ah": {
+  "value": 285.40209020099485,
+  "unit": "Ah",
+  "note": "constant-power current 79.4 A at end voltage 378 V for 2 h, Peukert exponent 1.2 at the 10 h rate, x 1.25 ageing x 1.1 margin (all c, A-1032, A-1033); the exponent is a fit constant chosen for the lesson, not a cell datum",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "fault.lv_bus.initial_symmetrical_c1p05_kA": {
+  "value": 36.52890588347827,
+  "unit": "kA",
+  "note": "c V / (sqrt3 Z) on the 400 V bus with voltage factor c = 1.05; upstream 250 MVA with X/R 10, transformer 1600 kVA with u_k 6 % (c, A-1020, A-1021); one transformer in service",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "fault.lv_bus.peak_current_c1p05_kA": {
+  "value": 81.7397561270768,
+  "unit": "kA",
+  "note": "kappa sqrt2 I_k with kappa = 1 + exp(-pi R/X); same inputs as the initial symmetrical value; upstream 250 MVA with X/R 10, transformer 1600 kVA with u_k 6 % (c, A-1020, A-1021)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "fault.campus.tie_open_c1p00_kA": {
+  "value": 34.78943417474121,
+  "unit": "kA",
+  "note": "vector impedance sum, c = 1; upstream 250 MVA with X/R 10, transformer 1600 kVA with u_k 6 % (c, A-1020, A-1021); one transformer feeds the bus",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "fault.campus.tie_closed_c1p00_kA": {
+  "value": 63.473310622169876,
+  "unit": "kA",
+  "note": "vector sum with both 2 transformers in parallel, c = 1; upstream 250 MVA with X/R 10, transformer 1600 kVA with u_k 6 % (c, A-1020, A-1021); the lesson names this a design tension and recommends neither choice",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "transformer.campus.one_unit_loading_pct": {
+  "value": 47.59251621829513,
+  "unit": "%",
+  "note": "all-class demand 761.5 kVA (A-1022, tag c) on one 1600 kVA unit (A-1021, tag c) after losing the other; compared in the lesson with a 80 % classroom ceiling which is not a rating",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "reliability.blackout_given_loss_of_supply.one_diesel": {
+  "value": 8.29815518367869e-05,
+  "unit": "-",
+  "note": "CONDITION: both sources out AT 24 h, not a blackout of any duration. P(grid still down at 24 h and diesel unavailable), closed form of the lesson, start failure 0.01, run failure 0.001 /h, recovery tau 4 h; diesel start failure, run failure rate, grid recovery time constant and loss-of-supply frequency read by name from Chapter 38 (psa.components, psa.initiating_events, psa.recovery_and_hra; A-740, A-743, A-744, all c)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "reliability.blackout_frequency.one_diesel": {
+  "value": 1.6596310367357383e-05,
+  "unit": "1/a",
+  "note": "loss-of-supply frequency 0.2 /a x the probability above, so only blackouts that exist AT 24 h; a blackout of any duration has its own key; diesel start failure, run failure rate, grid recovery time constant and loss-of-supply frequency read by name from Chapter 38 (psa.components, psa.initiating_events, psa.recovery_and_hra; A-740, A-743, A-744, all c)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "reliability.blackout_any_duration_frequency.one_diesel": {
+  "value": 0.0027888446215139444,
+  "unit": "1/a",
+  "note": "both sources out at some moment: loss of supply 0.2 /a x [q + (1-q) lam/(lam+1/tau)]; no repair of the diesel; diesel start failure, run failure rate, grid recovery time constant and loss-of-supply frequency read by name from Chapter 38 (psa.components, psa.initiating_events, psa.recovery_and_hra; A-740, A-743, A-744, all c)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "reliability.blackout_beyond_battery_frequency.one_diesel": {
+  "value": 0.0016915197681228822,
+  "unit": "1/a",
+  "note": "as the any-duration key and then the grid stays away longer than 2 h, the discharge time chosen for the UPS battery; diesel start failure, run failure rate, grid recovery time constant and loss-of-supply frequency read by name from Chapter 38 (psa.components, psa.initiating_events, psa.recovery_and_hra; A-740, A-743, A-744, all c)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "evening.ten_loads.demand_kW": {
+  "value": 164.2,
+  "unit": "kW",
+  "note": "running case: sum of the ten loads of the evening list (A-1022, A-1740, c); a subset of the design-basis loads, no pool loads",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ },
+ "evening.ten_loads.demand_kVA": {
+  "value": 183.62732115423267,
+  "unit": "kVA",
+  "note": "vector sum for the same ten loads (A-1022, A-1740, c)",
+  "tag": "m",
+  "source": "Chapter 52 model (companion/ch52)",
+  "retrieved": "2026-12-24"
+ }
+}

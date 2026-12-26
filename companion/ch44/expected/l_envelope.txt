@@ -1,0 +1,41 @@
+layer            d mm   lambda   R = d/lambda  share of R
+inner surface film               0.130     0.049
+internal render     15   0.900      0.0167     0.006
+concrete           250   1.700      0.1471     0.056
+insulation          80   0.035      2.2857     0.868
+external finish     10   0.800      0.0125     0.005
+outer surface film               0.040     0.015
+total resistance ................. 2.6319 m2 K/W
+U ................................ 0.3799 W/(m2 K)
+heat flux at dT = 27 K ........... 10.259 W/m2
+
+temperature through the wall (steady state), inside to outside:
+  room air                 22.000 C
+  inner surface            20.666 C
+  after internal render   20.495 C
+  after concrete          18.987 C
+  after insulation        -4.461 C
+  after external finish   -4.590 C
+  (outside air should be   -5.000 C; after outer film  -5.000)
+inner surface temperature ........ 20.666 C
+dew point of the room air (teaching value) .. 14.0 C
+margin to condensation ........... 6.666 K
+temperature factor f = (Tsi-Te)/(Ti-Te) .. 0.9506
+U with no insulation ............. 2.8883 W/(m2 K)
+inner surface, no insulation ..... 11.862 C
+f without insulation ............. 0.6245
+
+bridge area fraction ............. 0.005
+U of the bridge .................. 1.20 W/(m2 K)
+effective U ...................... 0.3840 W/(m2 K)
+increase over clear wall ......... 0.0108
+inner surface temperature at the bridge .. 17.788 C
+margin at the bridge ............. 3.788 K
+
+conduction, 4000 m2 of wall ...... 41477.2 W
+air leakage at 0.1 /h, 12000 m3 .. 10854.0 W
+air leakage / conduction ......... 0.2617
+  ach  0.05/h:    5427.0 W
+  ach  0.10/h:   10854.0 W
+  ach  0.30/h:   32562.0 W
+  ach  1.00/h:  108540.0 W

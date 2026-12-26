@@ -1,0 +1,5 @@
+detector width d ................. 3.2 mm
+detector separation .............. 886 mm
+FWHM, closed form d/2 ............ 1.600 mm
+FWHM, Monte Carlo ................ 1.602 mm
+largest |MC - exact| ............. 0.001

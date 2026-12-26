@@ -1,0 +1,5 @@
+EIR fresh-LEU cell, two groups (IAEA-TECDOC-233 App. F-3)
+phi_1 per fission neutron = 1/(Sa1+S12) .. 32.5998 cm
+phi_2 = S12 phi_1 / Sa2 .......... 6.2363 cm
+k-inf, closed form ............... 1.63644
+k-inf, published ................. 1.635652

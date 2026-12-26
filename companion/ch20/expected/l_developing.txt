@@ -1,0 +1,10 @@
+Lesson c-developing: entrance length and property variation
+L/D_h of the channel ............. 144.8
+laminar entrance at Re 326 (m), part of channel .. 0.0155  0.025
+laminar entrance at Re 2000 (m), part of channel .. 0.0949  0.152
+10 D_h and 60 D_h (mm) ........... 43.2 / 258.9
+outlet temperature (C) ........... 46.675
+property temperature (C) ......... 42.338
+  inlet 38 C: mu, Re, dp_f (Pa) .. 6.7930e-04 21444 21728
+  mean: mu, Re, dp_f (Pa) ........ 6.2611e-04 23266 21326
+  outlet: mu, Re, dp_f (Pa) ...... 5.7928e-04 25147 20953

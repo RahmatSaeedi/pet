@@ -1,0 +1,11 @@
+% Chapter 40: three questions sort a change in four categories (SSG-24 Rev. 1).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \foreach \n/\y/\t in {a/0/بیرون از مجوز یا تحلیل، خطر تازه،\\یا کار یک تجهیز ایمنی؟,b/-1.9/تغییر حدود و شرایط یا دستورالعمل،\\یا کاهش محسوس حاشیه تا بحرانی شدن؟,c/-3.8/اثری بر ایمنی؟} \node[blkA, minimum width=62mm] (\n) at (7,\y) {\t};
+  \foreach \n/\y/\s/\t in {x/0/blkWarn/عمده,y/-1.9/blkB/مهم,z/-3.8/blkC/جزئی} \node[\s, minimum width=30mm] (\n) at (0,\y) {\t};
+  \node[blk, minimum width=30mm] (w) at (7,-5.7) {بی‌اثر};
+  \foreach \u/\v in {a/x,b/y,c/z} \draw[flow] (\u) -- node[note, above] {بله} (\v);
+  \foreach \u/\v in {a/b,b/c,c/w} \draw[flow] (\u) -- node[note, right] {نه} (\v);
+\end{tikzpicture}}
+\end{document}

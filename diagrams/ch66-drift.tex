@@ -1,0 +1,14 @@
+% Chapter 66: a noisy wear index drifting to the failure level
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, height=70mm, xmin=0, xmax=230, ymin=0, ymax=11.5, xlabel={روز}, ylabel={شاخص ساییدگی}]
+    \addplot[s1] table[col sep=comma, x=t, y=x] {data/ch66-drift.csv};
+    \addplot[only marks, mark=o, mark size=1.7pt, cInk] table[col sep=comma, x=t, y=y] {data/ch66-read.csv};
+    \draw[c5, line width=1pt] (axis cs:0,10) -- (axis cs:230,10); \node[note, text=cInk, anchor=south west] at (axis cs:2,10.05) {سطح خرابی};
+    \draw[sLimit] (axis cs:0,6) -- (axis cs:230,6); \node[note, text=cInk, anchor=south west] at (axis cs:2,6.05) {سطح هشدار};
+    \draw[cInkB, dotted, line width=0.8pt] (axis cs:140,0) -- (axis cs:140,6.9); \draw[cInkB, dotted, line width=0.8pt] (axis cs:217,0) -- (axis cs:217,10);
+    \draw[dimline] (axis cs:140,0.8) -- (axis cs:217,0.8); \node[note, text=cInk, anchor=south] at (axis cs:178,0.85) {فرصت تا خرابی: $77$ روز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

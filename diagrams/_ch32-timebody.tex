@@ -1,0 +1,33 @@
+% Strength against time, the chart of Chapter 32. Shared body.
+% Before \input define one switch per group: "on" (colour), "old" (grey) or "off".
+%   \TA pipe and the puzzle bolt  \TB fresh bolt  \TC F-18 targets, lutetium capsule
+%   \TD spent assembly            \TE tube air (Ar-41) and patient
+% Data: data/ch32-chart.csv (companion/ch32/l_chart.py), uGy/h at 1 m.
+\def\swon{on}\def\swold{old}
+\ifx\TimeAxis\undefined\def\TimeAxis{زمان، از لحظه‌ای که ساخته شدن هسته‌های پرتوزای چشمه قطع می‌شود}\fi
+\tikzset{oldc/.style={color=cMuted, line width=0.7pt, solid}}
+\newcommand{\TimeCurve}[6]{% switch, style, column, label x, label y, anchor/text
+  \ifx#1\swon \addplot[#2] table[x=s, y=#3, col sep=comma] {data/ch32-chart.csv};\fi
+  \ifx#1\swold \addplot[oldc] table[x=s, y=#3, col sep=comma] {data/ch32-chart.csv};\fi
+  \ifx#1\swon \node[note, text=cInk, #4] at (axis cs:#5) {#6};\fi
+  \ifx#1\swold \node[note, text=cMuted, #4] at (axis cs:#5) {#6};\fi}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=130mm, height=92mm, xmode=log, ymode=log, xmin=1, xmax=1.1e9, ymin=0.1, ymax=5e9, clip=true, unbounded coords=jump,
+      restrict y to domain*=-6:25,
+      xtick={1,60,3600,86400,2592000,31557600,946728000}, xticklabels={{۱ ثانیه},{۱ دقیقه},{۱ ساعت},{۱ روز},{۳۰ روز},{۱ سال},{۳۰ سال}},
+      x tick label style={font=\footnotesize, text=cInkB}, minor tick num=0, xminorticks=false,
+      ytick={1,1e3,1e6,1e9}, yticklabels={{$1\ \mathrm{\mu Gy/h}$},{$1\ \mathrm{mGy/h}$},{$1\ \mathrm{Gy/h}$},{$1000\ \mathrm{Gy/h}$}}, yminorticks=false,
+      xlabel={\TimeAxis}, ylabel={آهنگ کرمای هوا در یک متری}]
+    \TimeCurve{\TD}{s4, solid}{spent}{anchor=south west}{4e5,1.1e9}{مجموعه سوخت مصرف‌شده}
+    \TimeCurve{\TC}{s3}{f18}{anchor=west}{2.2e4,3.2e3}{}
+    \TimeCurve{\TC}{s2}{lu}{anchor=south west}{3e5,1.6e4}{کپسول لوتسیم}
+    \TimeCurve{\TB}{s5}{bolt}{anchor=south west}{1.5,2.6e5}{پیچ تازه‌بیرون‌آمده}
+    \TimeCurve{\TE}{s4}{argon}{anchor=west}{160,30}{هوای لوله باریکه}
+    \TimeCurve{\TE}{s3}{patient}{anchor=north west}{1.5,9}{بیمار}
+    \TimeCurve{\TA}{s1}{pipe}{anchor=east}{30,3e3}{نیتروژن ۱۶ لوله}
+    \TimeCurve{\TA}{s2}{boltold}{anchor=north west}{2.9e5,80}{پیچ معما}
+    \ifx\TC\swon \node[note, text=cInk, anchor=east] at (axis cs:1.7e4,3e3) {هدف‌های فلوئور ۱۸};\fi
+    \ifx\TC\swold \node[note, text=cMuted, anchor=east] at (axis cs:1.7e4,3e3) {هدف‌های فلوئور ۱۸};\fi
+    \ifx\TwoMin\undefined\else\draw[cInkB, line width=0.5pt, dash pattern=on 4pt off 2pt] (axis cs:120,0.1) -- (axis cs:120,5e9); \node[note, anchor=north west] at (axis cs:140,3e9) {دو دقیقه};\fi
+  \end{axis}
+\end{tikzpicture}}

@@ -1,0 +1,33 @@
+WE 25-3: Cu-64, 2 d irradiation
+Cu-64 carrier-free SA ............ 1.4281e+05 GBq/mg
+
+(a) Cu-63(n,g): 100 mg natural Cu, trap
+rate per Cu-63 atom .............. 7.4924e-10 1/s
+Cu-64 activity at EOB ............ 455.197 GBq
+SA of the copper ................. 4.5520 GBq/mg
+SA / SA_free ..................... 3.188e-05
+stable Cu atoms per Cu-64 atom ... 3.156e+04
+burn-out bound: sigma 1000 b / lambda .. 0.0105
+
+(b) Zn-64(n,p): 1 g natural Zn, core (fast flux, group 1)
+fast flux used (upper bound) ..... 1.1292e+14 n/(cm2 s)
+sigma, fission-averaged .......... 38.15 mb
+rate per Zn-64 atom .............. 4.3079e-12 1/s
+Cu-64 activity at EOB ............ 18.090 GBq
+Cu ppm in Zn  stable Cu atoms  Cu-64 fraction  SA/SA_free
+------------  ---------------  --------------  ----------
+0                   0.000e+00          1.0000      1.0000
+1                   9.477e+15          0.1118      0.1118
+10                  9.477e+16          0.0124      0.0124
+100                 9.477e+17          0.0013      0.0013
+SA/SA_free = atom fraction of Cu-64 among the copper atoms
+
+(c) thermal capture rate ratio, per target atom
+trap Cu-63(n,g) / core Zn-64(n,p) .. 173.9
+per mg of element (abundance and weight) .. 251.7
+
+(d) cyclotron route, quoted from Chapter 3
+stable Cu-63 per Cu-64 atom (12 to 9 MeV) .. 0.0970
+SA / SA_free = 1/(1 + 0.097) ..... 0.9116
+Cu-64 purity among Cu at EOB, 95 % Ni-64 .. 0.92736
+yield per microampere-hour belongs to the cyclotron chapters

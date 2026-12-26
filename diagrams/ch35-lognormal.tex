@@ -1,0 +1,17 @@
+% Chapter 35: lognormal annual doses of a group. Data: ch35-lognormal.csv (l_g_programme.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmin=0, xmax=6, ymin=0, ymax=0.75, xlabel={دز سالانه ($\mathrm{mSv}$)}, ylabel={چگالی احتمال ($\mathrm{mSv^{-1}}$)}]
+    \addplot[draw=none, fill=c5!30, domain=3:6, samples=60] {exp(-(ln(x)/0.78846)^2/2)/(x*0.78846*sqrt(2*pi))} \closedcycle;
+    \addplot[s1] table[x=dose_mSv, y=pdf, col sep=comma] {data/ch35-lognormal.csv};
+    \draw[sLimit] (axis cs:1,0) -- (axis cs:1,0.506);
+    \draw[sLimit] (axis cs:1.365,0) -- (axis cs:1.365,0.343);
+    \draw[sInk] (axis cs:3,0) -- (axis cs:3,0.35);
+    \node[note, anchor=south west] at (axis cs:1.02,0.51) {میانه $1$};
+    \node[note, anchor=south west] at (axis cs:1.4,0.345) {میانگین $1.36$};
+    \node[note, anchor=south] at (axis cs:3,0.36) {قید $3$};
+    \node[note, text=cInk] at (axis cs:4.7,0.12) {$8.2$ درصد افراد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

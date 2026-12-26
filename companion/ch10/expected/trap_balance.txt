@@ -1,0 +1,10 @@
+Benchmark trap (r = 4.456 cm), per fast neutron entering
+absorbed while fast .............. 0.0090
+lost axially while fast .......... 0.0364
+thermalized in the trap .......... 0.9546
+  absorbed as thermal in the trap .. 0.3263
+  lost axially as thermal ........ 0.0052
+  returned to the fuel as thermal .. 0.6231
+
+water L1 = sqrt(D1/S_R1) ......... 4.70 cm
+water L2 = sqrt(D2/Sa2) .......... 3.05 cm

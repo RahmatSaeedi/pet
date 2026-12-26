@@ -1,0 +1,14 @@
+% Chapter 51: capture by one fibre: diffusion falls, interception rises. Data: data/ch51-*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth]
+  \begin{axis}[bookplot, xmode=log, xmin=0.05, xmax=0.6, xtick={0.05,0.1,0.2,0.3,0.5}, xticklabels={$0.05$,$0.1$,$0.2$,$0.3$,$0.5$}, xlabel={قطر ذره (میکرومتر)}, ymin=0, ymax=0.8, ylabel={کارایی یک رشته}]
+    \addplot[s1] table[x=d, y=diff, col sep=comma] {data/ch51-single.csv};
+    \addplot[s2] table[x=d, y=inter, col sep=comma] {data/ch51-single.csv};
+    \addplot[sInk] table[x=d, y=sum, col sep=comma] {data/ch51-single.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.0525,0.3) {پخش};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.46,0.24) {تماس};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.17,0.36) {جمع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

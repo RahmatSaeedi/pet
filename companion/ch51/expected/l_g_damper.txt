@@ -1,0 +1,17 @@
+open duct flow (operating point of the fan lesson) .. 3220.7 m3/h
+closed-damper leak at the reference pressure, one damper .. 5.000 m3/h
+leak exponent n .................. 0.650
+two leaky dampers in series: leak .. 3.1864 m3/h
+ratio series over single 2^(-n) .. 0.63728
+if the leaks were independent and added in the ratio 1/2 .. 2.5000 m3/h
+
+both fail to close, independent .. 1.000e-04
+both fail to close, beta model ... 1.0810e-03
+expected open flow on demand, independent .. 0.3221 m3/h
+expected open flow on demand, beta model .. 3.4816 m3/h
+expected total, independent (open part + closed leak) .. 3.5082 m3/h
+expected total, beta model ....... 6.6646 m3/h
+share of the open part, beta model .. 0.5224
+  1 damper(s): leak  5.0000 m3/h, P(all fail) 1.000e-02, open  32.2074
+  2 damper(s): leak  3.1864 m3/h, P(all fail) 1.081e-03, open   3.4816
+  3 damper(s): leak  2.4482 m3/h, P(all fail) 1.001e-03, open   3.2231

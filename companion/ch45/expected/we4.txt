@@ -1,0 +1,12 @@
+layout        h_cg  anchors x  T kN   V kN   T/Tn   V/Vn   linear
+as given       1.00      1.40  5.960  8.799  0.199  0.352    0.551
+CG lowered     0.80      1.40  3.614  8.799  0.120  0.352    0.472
+wider anchors  1.00      1.50  5.768  8.799  0.192  0.352    0.544
+
+weight W ......................... 39.240 kN
+acceleration used (floor 2 ZPA) .. 0.8969 g
+sliding resistance mu (W - Fv) without anchors .. 8.657 kN
+horizontal force F ............... 35.195 kN
+anchors needed in shear to carry F - friction .. 1.062
+T lowered CG / as given .......... 0.6063
+T wider anchors / as given ....... 0.9677

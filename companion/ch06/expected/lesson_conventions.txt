@@ -1,0 +1,29 @@
+in-core teaching position: phi_th 3.10e+13, f = 5.4, T = 311.15 K
+rates per target atom (1/s); levels rebuilt at T, E < 1 keV
+
+nuclide  sig0 b   I0 b   g(T)     direct    Hogdahl  diff %     with g  diff %
+-------  ------  -----  -----  ---------  ---------  ------  ---------  ------
+Au-197    98.61   1535  1.006  1.215e-08  1.187e-08    -2.3  1.189e-08    -2.2
+Co-59      37.1  75.35  1.000  1.674e-09  1.583e-09    -5.4  1.583e-09    -5.4
+In-115    202.3   3216  1.023  2.559e-08  2.473e-08    -3.3  2.487e-08    -2.8
+Lu-176     2103  855.3  1.828  1.448e-07  7.012e-08   -51.6  1.241e-07   -14.3
+
+nuclide  thermal share (Hogdahl)
+-------  -----------------------
+Au-197                     0.258
+Co-59                      0.727
+In-115                     0.254
+Lu-176                     0.930
+
+Westcott convention on the same spectrum
+phi_W = n v0 (whole spectrum, 1/v reading) .. 3.5972e+13
+phi_th (sub-cadmium part, Hogdahl) .. 3.1000e+13
+epithermal index r sqrt(T/T0) .... 0.14143
+(sqrt(pi)/2) / f ................. 0.16412
+nuclide        s0  g + r s   Westcott  diff %
+-------  --------  -------  ---------  ------
+Au-197      17.06   3.4186  1.213e-08    -0.2
+Co-59       1.784   1.2525  1.671e-09    -0.1
+In-115      17.43   3.4877  2.538e-08    -0.8
+Lu-176   -0.04884   1.8211  1.375e-07    -5.1
+s0 = (2/sqrt(pi)) (I0 - 2 sqrt(E0/E_Cd) sigma0) / sigma0; diff vs direct

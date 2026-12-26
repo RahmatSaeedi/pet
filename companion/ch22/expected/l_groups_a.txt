@@ -1,0 +1,8 @@
+Exponential groups: how many terms does the pulse need?
+groups  max rel. error  sum a/lam MeV
+------  --------------  -------------
+2                1.000          1.781
+4                0.998          6.462
+8                0.760         11.009
+16               0.135         12.562
+34               0.012         12.556

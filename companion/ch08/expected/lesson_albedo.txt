@@ -1,0 +1,8 @@
+thermal albedo, Chapter 7 model (Lamarsh Table 5.2 D and L);
+w95 = physical thickness for 95 % of R(inf); fast scale sqrt(6 tau)
+moderator  D cm   L cm    2D/L  R(inf)  d_ex  R(10cm)   w95  rms6tau
+---------  ----  -----  ------  ------  ----  -------  ----  -------
+H2O        0.16   2.85  0.1123   0.798  0.34    0.798   2.9     12.7
+D2O        0.87  97.00  0.0179   0.965  1.85    0.743  40.6     28.0
+Be         0.50  21.00  0.0476   0.909  1.07    0.821  15.2     24.7
+graphite   0.84  59.00  0.0285   0.945  1.79    0.748  32.7     47.0

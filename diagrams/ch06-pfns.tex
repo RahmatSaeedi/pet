@@ -1,0 +1,22 @@
+% Chapter 6: U-235 thermal prompt fission neutron spectrum, ENDF/B-VIII.0
+% (MF5/MT18) against a Maxwellian with the same mean and a fitted Watt form.
+% Data: data/ch06-pfns.csv (companion/ch06/we9_pfns.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, xmode=log, ymode=log, log basis x=10, log basis y=10,
+      xmin=0.01, xmax=20, ymin=1e-4, ymax=1, clip=true,
+      xlabel={انرژی نوترون (MeV)}, ylabel={$\chi(E)$ ($\mathrm{MeV^{-1}}$)},
+      xtick={0.01,0.1,1,10}, xticklabels={0.01,0.1,1,10},
+      ytick={0.0001,0.001,0.01,0.1,1}, yticklabels={$10^{-4}$,$10^{-3}$,0.01,0.1,1}]
+    \addplot[s1] table[x=E, y=endf, col sep=comma] {data/ch06-pfns.csv};
+    \addplot[s2] table[x=E, y=maxw, col sep=comma] {data/ch06-pfns.csv};
+    \addplot[s3] table[x=E, y=watt, col sep=comma] {data/ch06-pfns.csv};
+    \legend{{ENDF/B-VIII.0}, {مدل ماکسولی}, {طیف وات}}
+    \draw[sLimit] (axis cs:2.0,1e-4) -- (axis cs:2.0,0.25);
+    \node[note, anchor=east] at (axis cs:1.85,0.002) {میانگین: $2\ \mathrm{MeV}$};
+    \node[note, anchor=south east] at (axis cs:19,0.28) {ماکسولی: بیشتر از داده};
+    \draw[cInkB, line width=0.5pt] (axis cs:10.5,0.27) -- (axis cs:10,0.0018);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

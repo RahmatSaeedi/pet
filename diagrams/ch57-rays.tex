@@ -1,0 +1,25 @@
+% Chapter 57: answer of the puzzle: the open rays drawn on the plan
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % top view, 1 m = 3.6 cm; source at the origin, outside is up
+  \def\k{3.6}
+  \fill[c1!6] (-2.2,-0.65) rectangle (9.0,{0.40*\k});
+  \fill[cInkB!70] (-2.2,{0.40*\k}) rectangle ({0.32*\k},{0.435*\k});
+  \fill[cInkB!70] ({0.38*\k},{0.40*\k}) rectangle (9.0,{0.435*\k});
+
+  \fill[c5!30] (0,0) -- ({0.32*\k},{0.40*\k}) -- ({0.80*2.0*\k},{2.0*\k}) -- ({0.874*2.0*\k},{2.0*\k}) -- ({0.38*\k},{0.435*\k}) -- cycle;
+
+  \fill[c5] (0,0) circle (2.2pt); \node[text=cInk, anchor=north] at (0,-0.12) {چشمه};
+  \draw[fill=c1!25, draw=c1, line width=0.8pt] ({0.35*\k},{0.8*\k}) ellipse ({0.2*\k} and 0.28);
+  \draw[fill=c1!25, draw=c1, line width=0.8pt] ({1.5*\k},{1.8*\k}) ellipse ({0.2*\k} and 0.28);
+
+  \draw[flow, draw=c5] (0,0) -- ({0.837*2.03*\k},{2.03*\k});
+  \draw[cInkB, line width=0.7pt, densely dashed] (0,0) -- ({0.35*\k},{0.8*\k});
+  \draw[c5, line width=2.2pt] ({0.175*\k},{0.40*\k}) -- ({0.1903*\k},{0.435*\k});
+  \node[text=cInk, anchor=east] at ({0.10*\k},{0.8*\k}) {روبه‌روی سوراخ: $6$};
+  \node[text=cInk, anchor=west] at ({1.74*\k},{1.8*\k}) {پشت میز: $97$};
+  \node[text=cInk] at (7.4,0.4) {درون سلول};
+  \node[text=cInk, anchor=east, align=right] at (4.2,6.8) {میانگین روی پهنای بدن، $\mathrm{\mu Gy/h}$};
+\end{tikzpicture}}
+\end{document}

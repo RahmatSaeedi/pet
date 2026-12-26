@@ -1,0 +1,14 @@
+% Chapter 37: verification, validation and scope of a program.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{c/.style={minimum width=34mm, minimum height=13mm, text width=32mm, align=center}}
+  \node[blkA, c] (a) at (9.6,0) {راستی‌آزمایی:\\معادله درست حل شده؟};
+  \node[blkC, c] (b) at (4.8,0) {صحه‌گذاری:\\معادله، طبیعت را می‌گوید؟};
+  \node[blkB, c] (d) at (0,0) {دامنه: مسئله من\\درون آزمایش‌ها هست؟};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \node[note, below=3mm of a] {با حل دقیق،\\با شبکه ریزتر};
+  \node[note, below=3mm of b] {با آزمایش};
+  \node[note, below=3mm of d] {فشار، دبی، شار،\\هندسه، دوره};
+\end{tikzpicture}}
+\end{document}

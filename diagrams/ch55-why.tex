@@ -1,0 +1,12 @@
+% Chapter 55: three doors
+% Numbers and data: companion/ch55/lessons.py, puzzle.py, gen_tables.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk] (m) at (9.6,0) {ماده‌ای با\\پرتوزایی};
+  \node[blkA, text width=52mm] (a) at (3.6,2.0) {\textbf{معافیت}\\از آغاز زیر نظارت نمی‌آید};
+  \node[blkB, text width=52mm] (b) at (3.6,0) {\textbf{ترخیص}\\زیر نظارت بود، از آن بیرون می‌آید};
+  \node[blkC, text width=52mm] (c) at (3.6,-2.0) {\textbf{رهاسازی}\\با مجوز به هوا یا آب داده می‌شود};
+  \draw[flow] (m) -- (a.east); \draw[flow] (m) -- (b.east); \draw[flow] (m) -- (c.east);
+\end{tikzpicture}}
+\end{document}

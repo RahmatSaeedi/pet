@@ -1,0 +1,23 @@
+% Chapter 19: the last 8 mm of the meat and the 1.75 mm of cladding without
+% fuel beside it: heat flux of the wall and two temperatures. data/ch19-edge.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, name=top, xmin=-7.8, xmax=1.75, ymin=0, ymax=1.15, width=112mm, height=42mm,
+      xtick={-6,-4,-2,0,1.75}, xticklabels={}, ytick={0,0.5,1}, ylabel={شار گرما نسبت به حل یک‌بعدی}]
+    \fill[cInkB!12] (axis cs:0,0) rectangle (axis cs:1.75,1.15);
+    \addplot[s5] table[x=y_mm, y=q_rel, col sep=comma] {data/ch19-edge.csv};
+    \node[note, text=cInk, anchor=north] at (axis cs:-3.9,0.45) {مغز سوخت};
+    \node[note, text=cInk, anchor=north, align=center] at (axis cs:0.87,0.42) {غلاف};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.south west)}, anchor=north west, yshift=-5mm, xmin=-7.8, xmax=1.75,
+      ymin=48, ymax=59, width=112mm, height=58mm, xtick={-6,-4,-2,0,1.75}, ytick={50,52,54,56,58},
+      xlabel={فاصله از لبه مغز ($\mathrm{mm}$)}, ylabel={دما (${}^\circ\mathrm{C}$)}]
+    \fill[cInkB!12] (axis cs:0,48) rectangle (axis cs:1.75,59);
+    \addplot[s2] table[x=y_mm, y=T_centre, col sep=comma] {data/ch19-edge.csv};
+    \addplot[s3] table[x=y_mm, y=T_wall, col sep=comma] {data/ch19-edge.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:-4.2,56.6) {مرکز مغز};
+    \node[note, text=cInk, anchor=north east] at (axis cs:-4.0,55.2) {دیواره};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 24: oxide growth at the benchmark hot spot over the fuel residence: Griess
+% (surface temperature) and Pawel. Data: diagrams/data/ch24-growth.csv (lessons_e.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=420, ymin=0, ymax=100, xlabel={روزهای توان کامل}, ylabel={ضخامت اکسید ($\mathrm{\mu m}$)}, legend columns=2]
+    \addplot[s1, name path=A] table[x=days, y=griess, col sep=comma] {data/ch24-growth.csv};
+    \addplot[s3, name path=B] table[x=days, y=pawel, col sep=comma] {data/ch24-growth.csv};
+    \legend{{گریس، لبه بالایی}, {پاول، لبه پایینی}}
+    \addplot[c1, fill opacity=0.10, draw=none, forget plot] fill between[of=A and B];
+    \node[note] at (axis cs:300,30) {بازه‌ای که این کتاب منتشر می‌کند};
+    \node[note, anchor=west] at (axis cs:404,82.9) {$82.9$};
+    \node[note, anchor=south west] at (axis cs:404,0.5) {$0.73$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

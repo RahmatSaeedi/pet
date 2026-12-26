@@ -1,0 +1,39 @@
+WE 48-1: loop flow and temperature rise from the energy balance
+flow 1000 m3/h as volume ......... 0.27778 m3/s
+density at 38 C .................. 992.97 kg/m3
+mass flow ........................ 275.83 kg/s
+cp at 38 C ....................... 4179.2 J/(kg K)
+rise with cp(38 C) ............... 8.675 K
+mean temperature ................. 42.34 C
+cp at the mean ................... 4179.6 J/(kg K)
+rise with cp(mean) ............... 8.674 K
+outlet temperature ............... 46.67 C
+flow needed for a chosen rise (10 MW, cp at the mean):
+  rise   5.0 K ->   478.5 kg/s =  1734.9 m3/h
+  rise   8.0 K ->   299.1 kg/s =  1084.3 m3/h
+  rise  10.0 K ->   239.3 kg/s =   867.4 m3/h
+  rise  15.0 K ->   159.5 kg/s =   578.3 m3/h
+Chapter 19 mean channel rise ..... 9.626 K
+ratio of the two rises ........... 1.110
+
+three rises, three flows (10 MW, rho 992.97, cp at the mean):
+chapter      rise K   flow it implies m3/h   flow / loop flow
+48 loop        8.674           1000.0           1.0000
+19 channels    9.626            901.1           0.9011
+32 channels   10.135            855.9           0.8559
+rise ratio 19 / 48 ............... 1.1098
+rise ratio 32 / 48 ............... 1.1684
+Chapter 20 bypass fraction ....... 0.02288
+bypass alone would give a rise ratio of .. 1.0234
+points of the 19/48 gap that the bypass explains .. 2.3
+points of the 19/48 gap, total ... 11.0
+points of the 32/48 gap, total ... 16.8
+
+Pool balance at 38 C (all terms in kW)
+reactor heat into the water ...... 10000.0 kW
+pump shaft power ends as heat .... 84.53 kW
+lumped loss UA (T - 25 C) ........ -10.40 kW
+evaporation heat ................. -5.66 kW
+duty left for the exchanger ...... 10068.5 kW
+duty / reactor power ............. 1.00685
+the Chapter 22 pump is a teaching pump (A-422), 25 m at 1000 m3/h

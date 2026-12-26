@@ -1,0 +1,24 @@
+Lesson d: solubility of aluminium hydroxide, five dissolved species
+log10 of the constants s_n (gibbsite, 25 C): 8.11  3.11  -1.99  -8.79  -14.59
+pH    gibbsite mol/L   ug/L Al    fresh amorphous mol/L   ug/L Al
+ 4.0     1.427e-04    3851.139      6.991e-02     1886206.6
+ 4.5     5.687e-06     153.453      2.786e-03       75158.2
+ 5.0     3.619e-07       9.763      1.772e-04        4781.9
+ 5.5     5.175e-08       1.396      2.535e-05         683.9
+ 5.7     2.948e-08       0.795      1.444e-05         389.6
+ 6.0     1.584e-08       0.427      7.759e-06         209.4
+ 6.5     1.312e-08       0.354      6.425e-06         173.4
+ 7.0     2.836e-08       0.765      1.389e-05         374.8
+ 8.0     2.588e-07       6.982      1.267e-04        3419.6
+ 9.0     2.572e-06      69.397      1.260e-03       33989.3
+10.0     2.571e-05     693.576      1.259e-02      339698.9
+species at pH 4, 6, 9 (gibbsite):
+    4: 3 1.3e-04 OH 1.3e-05 OH2 1.0e-06 OH3 1.6e-09 OH4 2.6e-11
+    6: 3 1.3e-10 OH 1.3e-09 OH2 1.0e-08 OH3 1.6e-09 OH4 2.6e-09
+    9: 3 1.3e-19 OH 1.3e-15 OH2 1.0e-11 OH3 1.6e-09 OH4 2.6e-06
+minimum, gibbsite ................ pH 6.326, 1.220e-08 mol/L, 0.329 ug/L
+minimum, amorphous ............... pH 6.326, 5.974e-06 mol/L, 161.2 ug/L
+ratio of the two solids .......... 490
+minimum at 38 C, gibbsite ........ pH 6.080, 2.942e-08 mol/L
+gibbsite below the drawing level 1e-6 mol/L .. pH 4.800 to 8.589
+  width .......................... 3.789

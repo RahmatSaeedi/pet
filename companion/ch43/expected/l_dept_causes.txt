@@ -1,0 +1,77 @@
+two swaps, each alone and together (from plan A)
+swap     plan  walk m  cross  bag passes  dwalk
+----  -------  ------  -----  ----------  -----
+none  RHK/WSU    1632      5           9      0
+W-K   RHW/KSU    1568      0           0    -64
+U-H   RUK/WSH    1200      5           9   -432
+both  RUW/KSH    1136      0           0   -496
+
+all fifteen single swaps of plan A
+swap     plan  walk m  cross  bag passes
+----  -------  ------  -----  ----------
+UH    RUK/WSH    1200      5           9
+US    RHK/WUS    1216      4           6
+HK    RKH/WSU    1216      5           9
+RK    KHR/WSU    1344      5           9
+UW    RHK/USW    1344      1           3
+RW    WHK/RSU    1488      0           0
+SK    RHS/WKU    1488      4           6
+UK    RHU/WSK    1568      5           9
+SH    RSK/WHU    1568      2           2
+WK    RHW/KSU    1568      0           0
+RU    UHK/WSR    1632     10          18
+RH    HRK/WSU    1632      5           9
+HW    RWK/HSU    1776      2           4
+SW    RHK/SWU    2048      4           6
+RS    SHK/WRU    2128      5           9
+
+where the change of U-H comes from, pair by pair (m/d)
+  S-R    216 ->   216
+  R-U    360 ->   144
+  U-H    432 ->   432
+  U-S    432 ->   216
+  S-K    192 ->   192
+
+the same four plans when one assumption is changed
+change (walk/crossings)           A     W-K     U-H    both
+---------------------------  ------  ------  ------  ------
+base                         1632/5  1568/0  1200/5  1136/0
+trips S-R x 0.5              1524/5  1460/0  1092/5  1028/0
+trips S-R x 2.0              1848/5  1784/0  1416/5  1352/0
+trips R-U x 0.5              1452/5  1388/0  1128/5  1064/0
+trips R-U x 2.0              1992/5  1928/0  1344/5  1280/0
+trips U-H x 0.5              1416/5  1352/0   984/5   920/0
+trips U-H x 2.0              2064/5  2000/0  1632/5  1568/0
+trips U-S x 0.5              1416/5  1352/0  1092/5  1028/0
+trips U-S x 2.0              2064/5  2000/0  1416/5  1352/0
+trips S-K x 0.5              1536/5  1504/0  1104/5  1072/0
+trips S-K x 2.0              1824/5  1696/0  1392/5  1264/0
+corridor 2 m                 1456/5  1424/0   952/5   920/0
+corridor 8 m                 1984/5  1856/0  1696/5  1568/0
+patients leave by east door  1632/3  1568/1  1200/3  1136/1
+patients back through R      1632/5  1568/0  1200/5  1136/0
+no waste from hot lab        1632/3  1568/0  1200/3  1136/0
+also waste from scan rooms   1632/5  1568/1  1200/5  1136/0
+also waste from reception    1632/6  1568/0  1200/6  1136/1
+also waste from staff room   1632/7  1568/2  1200/7  1136/2
+waste leaves by west door    1632/3  1568/1  1200/3  1136/1
+
+walking under random changes of the five trip counts, corridor width, room
+    pitch and end-door offset
+draw within  U-H > W-K  both save  U-H above 80 %
+-----------  ---------  ---------  --------------
+10 %            1.0000     1.0000          1.0000
+25 %            1.0000     1.0000          0.9328
+50 %            0.9876     0.9997          0.7668
+meetings at the shared uptake door, any plan: a day / a year .. 0.150 / 37.5
+
+expected meetings of a bag and a patient on crossing routes
+  A a day / a year ............... 0.225 / 56
+  W-K a day / a year ............. 0.000 / 0
+  U-H a day / a year ............. 0.225 / 56
+  both a day / a year ............ 0.000 / 0
+walk saved by U-H beyond W-K ..... 368 m/d
+  per crossing ................... 73.6 m
+  per bag pass ................... 40.9 m
+walk A - B ....................... 496 m/d
+  per technologist, minutes at 1.2 m/s .. 1.72 min

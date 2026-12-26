@@ -1,0 +1,19 @@
+% Chapter 37: the reference model as a loop.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \tikzset{c/.style={minimum width=29mm, minimum height=12mm, text width=27mm, align=center}}
+  \node[blkWarn, c] (r) at (9.6,0) {واکنش‌پذیری $\rho$};
+  \node[blkB, c] (p) at (4.8,0) {توان $P$\\شش گروه تأخیری};
+  \node[blkC, c] (f) at (0,0) {دمای صفحه‌ها $T_f$};
+  \node[blkA, c] (w) at (0,-2.6) {دمای آب $T_c$};
+  \node[blk, c] (x) at (9.6,2.2) {رویداد: درج};
+  \node[blk, c] (s) at (4.8,2.2) {خاموشی: میله‌ها};
+  \draw[flow] (r) -- (p); \draw[flow] (p) -- (f); \draw[flow] (f) -- (w);
+  \draw[flowinfo] ([xshift=9mm]f.south) -- ++(0,-0.7) -| node[note, pos=0.25, above] {پسخوراند صفحه‌ها، $\alpha_f$} ([xshift=-7mm]r.south);
+  \draw[flowinfo] (w.east) -| node[note, pos=0.25, above] {پسخوراند آب، $\alpha_c$} ([xshift=7mm]r.south);
+  \draw[flow] (x) -- (r); \draw[flowinfo] (p) -- node[note, left] {$12\ \mathrm{MW}$} (s);
+  \draw[flow] (s.east) -- (r.north west);
+  \draw[flow, draw=c1] (w.west) -- ++(-1.3,0) node[note, left] {آب روان};
+\end{tikzpicture}}
+\end{document}

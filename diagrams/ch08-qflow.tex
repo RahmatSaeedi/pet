@@ -1,0 +1,73 @@
+% Chapter 8: the slowing-down density q(E) as a flow across an energy line.
+% Vertical energy axis (logarithmic, high energy at the top). Neutron
+% histories start at the source and fall in jumps (one dot = one collision);
+% the jumps that cross the dashed line at energy E are what q(E) counts per
+% second. Some histories end in absorption (sideways arrows). One jump from
+% E' is shown with its landing interval [alpha E', E']. Schematic, no scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{ml/.style={font=\small, text=cInk, inner sep=2pt},
+           sn/.style={font=\footnotesize, text=cInkB, align=center},
+           jmp/.style={-{Stealth[length=1.7mm]}, line width=0.6pt, draw=cInkB},
+           hot/.style={-{Stealth[length=2.2mm]}, line width=1.3pt, draw=c5},
+           abs/.style={-{Stealth[length=2mm]}, line width=0.9pt, draw=c2},
+           dot/.style={circle, fill=cInk, inner sep=0pt, minimum size=1.3mm}}
+  % ---- energy axis (log scale, high at top)
+  \draw[cRule, line width=0.7pt, -{Stealth[length=2.2mm]}] (-1.5,0.2) -- (-1.5,8.6);
+  \node[ml, anchor=south] at (-1.5,8.65) {انرژی $E$ (لگاریتمی)};
+  \foreach \y/\t in {7.8/E_\mathrm{src}, 5.2/E', 4.0/E, 3.55/\alpha E'}
+    \draw[cRule, line width=0.5pt] (-1.5,\y) -- (-1.62,\y)
+      node[left, font=\footnotesize, text=cInkB] {$\t$};
+  % ---- landing interval of the jump from E'
+  \fill[c1!10] (0.85,3.55) rectangle (2.0,5.2);
+  \draw[cRule, densely dotted] (-1.5,5.2) -- (2.0,5.2) (-1.5,3.55) -- (2.0,3.55);
+  \draw[decorate, decoration={brace, amplitude=4pt}, draw=c1, line width=0.8pt]
+    (0.75,3.55) -- (0.75,5.2);
+  \node[ml, anchor=east, fill=white, inner sep=1pt] at (0.6,4.5) {$[\alpha E',E']$};
+  % ---- the energy line E and its counter q(E)
+  \draw[sLimit] (-1.5,4.0) -- (8.3,4.0);
+  \node[ml, anchor=west] at (8.35,4.0) {$q(E)$};
+  \node[sn, anchor=north west] at (8.35,3.75) {نوترون‌های عبوری از $E$\\ در هر ثانیه و\\ هر سانتی‌متر مکعب};
+  % ---- source
+  \node[star, star points=6, star point ratio=2.2, fill=c1, draw=c1, inner sep=0pt,
+        minimum size=4.5mm] (src) at (4.4,7.8) {};
+  \node[ml, anchor=south] at (4.4,8.05) {چشمه};
+  % ---- histories: jumps above/below the line in ink, crossings in c5
+  % H1 (carries the jump from E')
+  \draw[jmp] (src) -- (1.7,7.0);  \draw[jmp] (1.7,7.0) -- (1.4,6.1);
+  \draw[jmp] (1.4,6.1) -- (1.5,5.2);
+  \draw[hot] (1.5,5.2) -- (1.3,3.7);
+  \draw[jmp] (1.3,3.7) -- (1.45,2.4);  \draw[jmp] (1.45,2.4) -- (1.3,1.2);
+  \draw[jmp] (1.3,1.2) -- (1.4,0.4);
+  \foreach \p in {(1.7,7.0),(1.4,6.1),(1.5,5.2),(1.3,3.7),(1.45,2.4),(1.3,1.2)} \node[dot] at \p {};
+  % H2
+  \draw[jmp] (src) -- (3.0,6.6);  \draw[jmp] (3.0,6.6) -- (2.85,5.7);
+  \draw[jmp] (2.85,5.7) -- (3.0,4.5);
+  \draw[hot] (3.0,4.5) -- (2.85,3.3);
+  \draw[jmp] (2.85,3.3) -- (3.0,2.1);  \draw[jmp] (3.0,2.1) -- (2.9,0.9);
+  \foreach \p in {(3.0,6.6),(2.85,5.7),(3.0,4.5),(2.85,3.3),(3.0,2.1)} \node[dot] at \p {};
+  % H3: absorbed above E (never crosses the line)
+  \draw[jmp] (src) -- (4.5,6.9);  \draw[jmp] (4.5,6.9) -- (4.3,6.0);
+  \draw[jmp] (4.3,6.0) -- (4.45,5.0);
+  \foreach \p in {(4.5,6.9),(4.3,6.0),(4.45,5.0)} \node[dot] at \p {};
+  \draw[abs] (4.45,5.0) -- (3.75,5.0) node[midway, below, sn] {جذب};
+  % H4: crosses, then absorbed below E
+  \draw[jmp] (src) -- (5.8,6.8);  \draw[jmp] (5.8,6.8) -- (6.0,5.6);
+  \draw[jmp] (6.0,5.6) -- (5.85,4.6);
+  \draw[hot] (5.85,4.6) -- (6.0,3.5);
+  \foreach \p in {(5.8,6.8),(6.0,5.6),(5.85,4.6),(6.0,3.5)} \node[dot] at \p {};
+  \draw[abs] (6.0,3.5) -- (6.7,3.5) node[midway, below, sn] {جذب};
+  % H5
+  \draw[jmp] (src) -- (7.2,7.3);  \draw[jmp] (7.2,7.3) -- (7.45,6.2);
+  \draw[jmp] (7.45,6.2) -- (7.3,4.9);  \draw[jmp] (7.3,4.9) -- (7.45,4.3);
+  \draw[hot] (7.45,4.3) -- (7.3,2.9);
+  \draw[jmp] (7.3,2.9) -- (7.45,1.6);  \draw[jmp] (7.45,1.6) -- (7.35,0.6);
+  \foreach \p in {(7.2,7.3),(7.45,6.2),(7.3,4.9),(7.45,4.3),(7.3,2.9),(7.45,1.6)} \node[dot] at \p {};
+  % ---- legend notes at the bottom
+  \draw[hot] (8.3,-0.45) -- (7.6,-0.45);
+  \node[sn, anchor=east] at (7.5,-0.45) {گذر از $E$ (در $q$ شمرده می‌شود)};
+  \draw[jmp] (2.9,-0.45) -- (2.2,-0.45);
+  \node[sn, anchor=east] at (2.1,-0.45) {کاهش انرژی در یک برخورد};
+\end{tikzpicture}}
+\end{document}

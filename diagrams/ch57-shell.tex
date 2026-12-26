@@ -1,0 +1,14 @@
+% Chapter 57: the same shielding in three materials: section of the wall to scale and mass of the shell
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % 1 mm = 0.022 cm
+  \foreach \y/\t/\m/\n/\cc in {3.0/28.2/1.4/سرب/c1, 1.5/74.4/2.7/آهن/c2, 0/243.9/3.4/بتن/c3}{
+    \fill[\cc!35, draw=\cc] (0,\y) rectangle ({-0.022*\t},{\y+0.95});
+    \node[text=cInk, anchor=west] at (0.2,{\y+0.48}) {\n};
+    \fill[\cc!70, draw=\cc] (-7.4,\y+0.25) rectangle ({-7.4-1.2*\m},{\y+0.7});
+    \node[text=cInk, anchor=east] at ({-7.5-1.2*\m},{\y+0.48}) {$\m$};}
+  \node[text=cInk, anchor=east] at (-0.75,3.48) {$28$}; \node[text=cInk, anchor=east] at (-1.75,1.98) {$74$}; \node[text=cInk, anchor=east] at (-5.45,0.48) {$244$};
+  \node[font=\small\bfseries, text=cInk] at (-2.4,4.6) {ضخامت دیوار (میلی‌متر)}; \node[font=\small\bfseries, text=cInk] at (-9.3,4.6) {جرم پوسته (تن)};
+\end{tikzpicture}}
+\end{document}

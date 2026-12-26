@@ -1,0 +1,19 @@
+samples .......................... 100000
+alpha median (per person-Sv) ..... 100000
+
+option  P(best)  P(allowed)  mean regret
+------  -------  ----------  -----------
+none     0.0000      0.0000            0
+A        0.6230      0.8039          630
+B        0.3660      1.0000         1437
+C        0.0110      1.0000         6645
+
+A against B over the same draws
+mean regret of A and of B where A meets the constraint .. 630  1779
+B dearer than A there, on average .. 1148
+B dearer than A over all draws, on average .. 951
+P(B meets the share 0.9 mSv/a) ... 0.9397
+
+standard error of P(A best) ...... 0.0015
+standard error of P(A allowed) ... 0.00126
+formula P(A allowed) ............. 0.80248

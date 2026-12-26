@@ -1,0 +1,32 @@
+WE 34-6: waste store at 1.5 m, F-18 daily + Cu-64 weekly
+tau F-18 / Cu-64 (h) ............. 2.6394 / 18.323
+F-18 a year, no wall (mSv) ....... 78.90
+Cu-64 a year, no wall (mSv) ...... 5.14
+sum (mSv) ........................ 84.03
+
+wall for the zone-b goal; lead and concrete by three routes
+  T        B      lead mm: narrow     MC  TG-108  (concrete cm below)
+1.00   0.00119         37.90  44.38    44.66
+       concrete:     33.2   46.7    48.1
+0.20   0.00595         28.85  34.23    34.23
+       concrete:     25.2   37.2    37.7
+0.05   0.02380         21.04  25.41    25.25
+       concrete:     18.4   28.7    28.7
+
+share of the dose of one deposit delivered by time t
+t =   1.0 h: F-18 0.31537   Cu-64 0.05311
+t =   3.0 h: F-18 0.67910   Cu-64 0.15103
+t =   6.0 h: F-18 0.89702   Cu-64 0.27924
+t =  12.0 h: F-18 0.98940   Cu-64 0.48051
+t =  24.0 h: F-18 0.99989   Cu-64 0.73013
+
+the 1346 keV line of Cu-64 behind the 44.4 mm of lead of T = 1
+share of the line in the constant of Cu-64 .. 0.0304
+the line, no wall (mSv/a) ........ 0.156
+transmission of the line (n = 400000) .. 0.1268 +- 0.0003
+transmission of 511 keV .......... 0.00119
+dose behind the wall / goal ...... 1.20
+share of Cu-64 without / behind the wall .. 0.061 / 0.215
+
+what is NOT in the wall above: the 1346 keV line of Cu-64, Cu-64
+beta- bremsstrahlung, long-lived contaminants (U-335)

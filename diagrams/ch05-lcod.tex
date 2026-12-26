@@ -1,0 +1,23 @@
+% Chapter 5: levelized cost per FDG dose against yearly volume, options A
+% (buy) and B (on-site cyclotron), break-even and the two volumes of the
+% campus. Data: diagrams/data/ch05-lcod.csv (companion/ch05/lcod_curve.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[bookplot, width=118mm, height=74mm, xmin=1500, xmax=20000, ymin=0, ymax=1600,
+      xtick={2000,5000,10000,15000,20000}, xticklabels={$2000$,$5000$,$10\,000$,$15\,000$,$20\,000$},
+      ytick={0,500,1000,1500}, restrict y to domain=0:2500,
+      xlabel={تعداد دوز در سال}, ylabel={هزینه ترازشده هر دوز (واحد پول)}, clip=true]
+    \addplot[s4, mark=none] table[x=n, y=a, col sep=comma] {data/ch05-lcod.csv};
+    \addplot[s2, mark=none] table[x=n, y=b, col sep=comma] {data/ch05-lcod.csv};
+    \draw[cRule, line width=0.7pt] (axis cs:4310,0) -- (axis cs:4310,886);
+    \draw[sLimit] (axis cs:10154,0) -- (axis cs:10154,402);
+    \fill[c2] (axis cs:4310,886) circle (1mm); \fill[c4] (axis cs:4310,513) circle (1mm);
+    \fill[cInk] (axis cs:10154,402) circle (1.2mm);
+    \node[font=\footnotesize, anchor=west] at (axis cs:4500,930) {منطقه پردیس: ۸۸۶ در برابر ۵۱۳};
+    \node[font=\footnotesize, anchor=south west] at (axis cs:10200,430) {حجم سربه‌سر: حدود ۱۰ هزار دوز};
+    \node[font=\footnotesize\bfseries, anchor=south east, text=cInk] at (axis cs:19800,375) {خرید};
+    \node[font=\footnotesize\bfseries, anchor=north east, text=cInk] at (axis cs:19800,215) {سیکلوترون};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

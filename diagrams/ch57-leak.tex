@@ -1,0 +1,12 @@
+% Chapter 57: pressure in the test: the leak alone and with a drift of a tenth of a kelvin
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmin=0, xmax=10, ymin=0, ymax=105, xlabel={زمان از آغاز آزمون (دقیقه)}, ylabel={فشار سلول نسبت به اتاق ($\mathrm{Pa}$)}]
+    \addplot[s2] table[x=min, y=warm, col sep=comma] {data/ch57-leak.csv};
+    \addplot[s1] table[x=min, y=leak, col sep=comma] {data/ch57-leak.csv};
+    \addplot[s4] table[x=min, y=cool, col sep=comma] {data/ch57-leak.csv};
+    \node[text=cInk, anchor=west] at (axis cs:10.1,81) {هوا $0.1\ \mathrm K$ گرم‌تر}; \node[text=cInk, anchor=west] at (axis cs:10.1,46) {دمای ثابت}; \node[text=cInk, anchor=west] at (axis cs:10.1,12) {هوا $0.1\ \mathrm K$ سردتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}
