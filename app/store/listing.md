@@ -43,9 +43,3 @@ How to submit: docs/WINDOWS-APP.md. Pictures: `_app/shots/`.*
 ## Category
 
 Books & reference
-
-## Reason for the restricted capability runFullTrust (Submission options)
-
-This is a classic desktop (Win32) application packaged as MSIX. It shows a book stored inside the package in a
-WebView2 control. runFullTrust is needed only to start the desktop process; the app changes no system settings
-and sends no data.
